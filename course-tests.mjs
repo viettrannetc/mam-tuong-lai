@@ -38,3 +38,34 @@ test('both subjects offer three actual test tiers with independent, valid answer
  const combined={...bank};for(const [tier,qs] of Object.entries(englishTests)){assert.equal(qs.length,6);for(const q of qs){combined[q.id]=q;assert.ok(q.options.includes(q.answers[0]));assert.equal(q.options.filter(x=>x===q.answers[0]).length,1);assert.ok(answerCorrect(q,q.answers))}}
  let s=newState();s.draft=makeDraft('review','EN1.basic',englishTests.basic.map(q=>q.id),15);assert.ok(validCourseState(s,combined));s.draft.ids.forEach((id,i)=>s.draft.answers[i]=combined[id].answers);submitDraft(s,combined);assert.ok(validCourseState(s,combined));assert.ok(s.attempts.every(x=>x.correct));
 });
+
+
+import {profileStorageKeys,buildFullBackup,parseFullBackup} from './dist/course-core.js';
+test('multi-profile storage keys preserve legacy default keys and isolate new profiles',()=>{
+ const def=profileStorageKeys('default'),p2=profileStorageKeys('p_bo');
+ assert.equal(def.course,'mam.grade4.course.v2');
+ assert.equal(def.grade,'mam.selectedGrade');
+ assert.equal(def.notePrefix,'mam.skill.note.');
+ assert.notEqual(p2.course,def.course);
+ assert.notEqual(p2.notePrefix,def.notePrefix);
+ assert.ok(p2.course.includes('p_bo'));
+});
+test('full backup exports and restores course state, skill notes and legacy v2 exports while rejecting corrupt files',()=>{
+ const s=newState();s.read['M01-0']=Date.now();s.draft=makeDraft('practice','M01-C1',['M01-C1'],0);s.draft.answers[0]=bank['M01-C1'].answers;submitDraft(s,bank);
+ const notes={'S01':'Em tự vẽ hình chữ nhật','S02':'Đã kiểm tra lại'};
+ const pack=buildFullBackup({id:'p_na',name:'Bé Na'},s,notes,5,'curriculum');
+ const restored=parseFullBackup(JSON.stringify(pack),bank);
+ assert.equal(restored.ok,true);
+ assert.equal(restored.course.attempts.length,1);
+ assert.deepEqual(restored.skillNotes,notes);
+ assert.equal(restored.selectedGrade,5);
+ // Legacy v2 raw export compatibility
+ const legacyRestored=parseFullBackup(JSON.stringify(s),bank);
+ assert.equal(legacyRestored.ok,true);
+ assert.equal(legacyRestored.course.attempts.length,1);
+ assert.deepEqual(legacyRestored.skillNotes,{});
+ // Corrupt inputs rejected
+ assert.equal(parseFullBackup('{bad json',bank).ok,false);
+ assert.equal(parseFullBackup(JSON.stringify({...pack,skillNotes:'bad'}),bank).ok,false);
+ assert.equal(parseFullBackup(JSON.stringify({version:2,read:{},attempts:'broken'}),bank).ok,false);
+});

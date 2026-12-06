@@ -1,4 +1,30 @@
 export const COURSE_KEY='mam.grade4.course.v2';
+export const PROFILES_KEY='mam.profiles.v1';
+export function profileStorageKeys(id='default'){
+ if(!id||id==='default')return {course:COURSE_KEY,grade:'mam.selectedGrade',enGoal:'mam.englishGoal',notePrefix:'mam.skill.note.'};
+ const safe=String(id).replace(/[^a-zA-Z0-9_-]/g,'');
+ return {course:`mam.p.${safe}.course.v2`,grade:`mam.p.${safe}.selectedGrade`,enGoal:`mam.p.${safe}.englishGoal`,notePrefix:`mam.p.${safe}.skill.note.`};
+}
+export function buildFullBackup(profileMeta,courseState,skillNotes={},selectedGrade=4,englishGoal='curriculum'){
+ return {schema:'mam-full-backup-v1',exportedAt:new Date().toISOString(),profile:{id:profileMeta?.id||'default',name:String(profileMeta?.name||'Hồ sơ chính').slice(0,60)},selectedGrade:Number(selectedGrade)||4,englishGoal:['curriculum','specialized','intl'].includes(englishGoal)?englishGoal:'curriculum',course:courseState,skillNotes:plain(skillNotes)?skillNotes:{}};
+}
+export function parseFullBackup(raw,bank,hydrateFn=null){
+ let data;try{data=typeof raw==='string'?JSON.parse(raw):raw}catch{return {ok:false,error:'Tệp JSON không hợp lệ, không thể đọc.'}}
+ if(!plain(data))return {ok:false,error:'Định dạng bản sao không đúng.'};
+ const isWrapped=data.schema==='mam-full-backup-v1';
+ const course=isWrapped?data.course:data;
+ if(!plain(course))return {ok:false,error:'Thiếu dữ liệu khóa học trong bản sao.'};
+ if(typeof hydrateFn==='function'){
+  (course.attempts||[]).forEach(a=>a?.q&&hydrateFn(a.q,bank));
+  (course.draft?.ids||[]).forEach(id=>hydrateFn(id,bank));
+ }
+ if(!validCourseState(course,bank))return {ok:false,error:'Dữ liệu khóa học bị hỏng hoặc không đúng phiên bản Mầm.'};
+ const notes=isWrapped&&data.skillNotes!==undefined?data.skillNotes:{};
+ if(!plain(notes)||!Object.entries(notes).every(([k,v])=>typeof k==='string'&&k.length<=120&&typeof v==='string'&&v.length<=4000))return {ok:false,error:'Dữ liệu nháp kỹ năng không hợp lệ.'};
+ const g=isWrapped&&Number.isInteger(data.selectedGrade)&&data.selectedGrade>=1&&data.selectedGrade<=12?data.selectedGrade:null;
+ const eg=isWrapped&&['curriculum','specialized','intl'].includes(data.englishGoal)?data.englishGoal:null;
+ return {ok:true,course,skillNotes:notes,selectedGrade:g,englishGoal:eg,profile:isWrapped&&plain(data.profile)?data.profile:null};
+}
 export const newState=()=>({version:2,read:{},attempts:[],draft:null,lastSession:null});
 const plain=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
 export function validCourseState(s,bank){
