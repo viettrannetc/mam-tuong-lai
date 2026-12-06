@@ -69,3 +69,13 @@ test('full backup exports and restores course state, skill notes and legacy v2 e
  assert.equal(parseFullBackup(JSON.stringify({...pack,skillNotes:'bad'}),bank).ok,false);
  assert.equal(parseFullBackup(JSON.stringify({version:2,read:{},attempts:'broken'}),bank).ok,false);
 });
+
+import {makeFeedbackRecord,formatFeedbackForChat} from './dist/feedback.js';
+test('feedback record captures context cleanly and formats chat snippet',()=>{
+ const rec=makeFeedbackRecord({profile:'Bé Na',grade:5,route:'solve/G05T01-V1',tag:'Đề khó hiểu',message:'  Câu này hơi dài  ',viewport:'390x844'});
+ assert.equal(rec.grade,5);
+ assert.equal(rec.route,'solve/G05T01-V1');
+ assert.equal(rec.message,'Câu này hơi dài');
+ const text=formatFeedbackForChat(rec);
+ assert.ok(text.includes('Lớp 5')&&text.includes('#solve/G05T01-V1')&&text.includes('Đề khó hiểu')&&text.includes('Câu này hơi dài'));
+});
