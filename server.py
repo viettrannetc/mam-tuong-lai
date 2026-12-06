@@ -1,0 +1,48 @@
+"""Mầm local website. No login, external service, or learner database."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+import json
+import threading
+import sys
+
+ROOT = Path(__file__).resolve().parent
+HOST, PORT = '127.0.0.1', 8092
+
+class Handler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path == '/__mam_health':
+            body = json.dumps({'app': 'mam-local', 'root': str(ROOT)}).encode()
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json')
+            self.send_header('Content-Length', str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        super().do_GET()
+
+    def do_POST(self):
+        # Explicit launcher shutdown only. Cross-origin websites cannot stop it.
+        if self.path != '/__mam_stop' or self.headers.get('X-Mam-Launcher') != 'stop':
+            self.send_error(403)
+            return
+        self.send_response(204)
+        self.end_headers()
+        threading.Thread(target=self.server.shutdown, daemon=True).start()
+
+    def end_headers(self):
+        self.send_header('Cache-Control', 'no-store')
+        self.send_header('X-Content-Type-Options', 'nosniff')
+        super().end_headers()
+
+    def log_message(self, *_args):
+        pass
+
+if __name__ == '__main__':
+    server = ThreadingHTTPServer((HOST, PORT), partial(Handler, directory=str(ROOT / 'dist')))
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()

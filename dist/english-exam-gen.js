@@ -1,0 +1,187 @@
+/**
+ * Deterministic 500-exam assembler for English Grades 4, 5, 6 (Basic / Advanced / Challenge).
+ * Combines the structured englishCourse bank with a dedicated Phonetics, Listening (hidden-script),
+ * Word Formation, Reading, and Sentence Transformation pool to assemble balanced 15-question / 35-minute exams.
+ */
+import {englishCourse} from './english-data.js';
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffle(arr, rng) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+const E = (g, cat, prompt, answers, solution, options = null, listen = '', listeningOnly = false) => ({
+  g, cat, prompt,
+  answers: Array.isArray(answers) ? answers : [answers],
+  solution, options, listen, listeningOnly
+});
+
+// Dedicated exam pool for Grades 4, 5, 6 (Phonetics, Hidden-script Listening, Grammar/Word Form, Reading, Transformation)
+const EXTRA_POOL = [
+  // ---- PHONETICS & STRESS (G4-G6) ----
+  E(4, 'phonetics', 'Phonetics: Which word has the underlined part pronounced differently?\nA. sch(oo)l   B. f(oo)d   C. b(oo)k   D. m(oo)n', 'book', '“book” đọc là /ʊ/, các từ còn lại đọc là /uː/.', ['school', 'food', 'book', 'moon']),
+  E(4, 'phonetics', 'Phonetics: Which word has the underlined part pronounced differently?\nA. c(a)t   B. h(a)t   C. b(a)g   D. c(a)ke', 'cake', '“cake” đọc là /eɪ/, các từ còn lại đọc là /æ/.', ['cat', 'hat', 'bag', 'cake']),
+  E(4, 'phonetics', 'Phonetics: Which word has the underlined part pronounced differently?\nA. b(i)ke   B. k(i)te   C. f(i)sh   D. l(i)ke', 'fish', '“fish” đọc là /ɪ/, các từ còn lại đọc là /aɪ/.', ['bike', 'kite', 'fish', 'like']),
+  E(4, 'phonetics', 'Phonetics: Which word has a DIFFERENT ending sound?\nA. book(s)   B. cat(s)   C. dog(s)   D. map(s)', 'dogs', '“dogs” phát âm /z/, các từ còn lại phát âm /s/.', ['books', 'cats', 'dogs', 'maps']),
+  E(5, 'phonetics', 'Word Stress: Which word has a DIFFERENT stress pattern?', 'engineer', '“engineer” nhấn âm 3; các từ còn lại nhấn âm 1.', ['teacher', 'doctor', 'engineer', 'student']),
+  E(5, 'phonetics', 'Word Stress: Which word has a DIFFERENT stress pattern?', 'begin', '“begin” nhấn âm 2; các từ còn lại nhấn âm 1.', ['happy', 'begin', 'pencil', 'morning']),
+  E(5, 'phonetics', 'Phonetics: Which word has a DIFFERENT “-ed” ending sound?\nA. watch(ed)   B. wash(ed)   C. play(ed)   D. stopp(ed)', 'played', '“played” đọc là /d/, các từ còn lại đọc là /t/.', ['watched', 'washed', 'played', 'stopped']),
+  E(5, 'phonetics', 'Phonetics: Which word has a DIFFERENT “th” sound?\nA. (th)ink   B. (th)ree   C. (th)is   D. (th)ank', 'this', '“this” đọc là /ð/, các từ còn lại đọc là /θ/.', ['think', 'three', 'this', 'thank']),
+  E(6, 'phonetics', 'Word Stress: Which word is stressed on the SECOND syllable?', 'protect', '“protect” nhấn âm 2 (/prəˈtekt/); các từ còn lại nhấn âm 1.', ['library', 'protect', 'holiday', 'mountain']),
+  E(6, 'phonetics', 'Word Stress: Which word has a DIFFERENT stress pattern?', 'museum', '“museum” nhấn âm 2; các từ còn lại nhấn âm 1.', ['museum', 'festival', 'capital', 'bicycle']),
+  E(6, 'phonetics', 'Phonetics: Which word has a DIFFERENT “-ed” ending sound?\nA. want(ed)   B. need(ed)   C. visit(ed)   D. work(ed)', 'worked', '“worked” đọc là /t/, các từ còn lại đọc là /ɪd/.', ['wanted', 'needed', 'visited', 'worked']),
+  E(6, 'phonetics', 'Phonetics: Which word has a DIFFERENT “ch” sound?\nA. (ch)air   B. (ch)ess   C. s(ch)ool   D. (ch)icken', 'school', '“school” đọc là /k/, các từ còn lại đọc là /tʃ/.', ['chair', 'chess', 'school', 'chicken']),
+
+  // ---- HIDDEN-SCRIPT LISTENING (G4-G6) ----
+  E(4, 'listening', 'Listen: What time does the music lesson start today?', '3:30 PM', 'Giờ thường lệ là 3:15, nhưng hôm nay đổi sang 3:30 PM.', ['3:00 PM', '3:15 PM', '3:30 PM', '4:00 PM'], 'Attention students. Music club usually starts at three fifteen, but today the music room is being cleaned, so we will start at three thirty.', true),
+  E(4, 'listening', 'Listen: How much do 3 notebooks cost altogether?', '30,000 VND', '1 quyển 10,000 VND ⇒ 3 quyển 30,000 VND.', ['10,000 VND', '20,000 VND', '30,000 VND', '40,000 VND'], 'Each notebook at the school shop costs ten thousand dong. Mai buys three notebooks for her new term.', true),
+  E(4, 'listening', 'Listen: Which pet does Nam want to adopt?', 'a small brown puppy', 'Nam muốn nhận nuôi chú cún nâu nhỏ, không phải mèo.', ['a white cat', 'a small brown puppy', 'a green parrot', 'two goldfish'], 'Nam visited the animal shelter with his dad. He liked the white cat, yet he chose to adopt a small brown puppy.', true),
+  E(4, 'listening', 'Listen: Where did Hoa leave her red umbrella?', 'on the school bus', 'Hoa để quên ô đỏ trên xe buýt trường.', ['in the classroom', 'at the library', 'on the school bus', 'at home'], 'Hoa looked under her desk and in the library before realizing she had left her red umbrella on the school bus.', true),
+  E(5, 'listening', 'Listen: What should students bring for tomorrow’s field trip?', 'a water bottle and a cap', 'Trường đã chuẩn bị bữa trưa nên chỉ cần mang bình nước và mũ.', ['snacks only', 'a water bottle and a cap', 'a heavy blanket', 'a laptop'], 'Reminder for Grade five: lunch is provided on tomorrow’s farm trip, so please bring only a water bottle and a cap.', true),
+  E(5, 'listening', 'Listen: Which floor is the robotics workshop on?', 'the third floor', 'Phòng 201 bị sửa nên chuyển lên tầng 3.', ['the first floor', 'the second floor', 'the third floor', 'the basement'], 'The robotics workshop was originally in Room two zero one on the second floor, but it has moved up to the third floor.', true),
+  E(5, 'listening', 'Listen: Why couldn’t Ben play football yesterday?', 'he hurt his ankle', 'Ben bị đau mắt cá chân nên phải nghỉ.', ['it rained heavily', 'he hurt his ankle', 'he lost his shoes', 'he had a cold'], 'The weather was sunny yesterday, yet Ben watched from the bench because he hurt his ankle during warm-up.', true),
+  E(5, 'listening', 'Listen (type 1 word): What colour is the recycling bin for clean paper?', 'blue', 'Thùng xanh dương (blue) dùng cho giấy sạch.', null, 'At our school, food waste goes into the green bin, plastic goes into the yellow bin, and clean paper goes into the blue bin.', true),
+  E(6, 'listening', 'Listen: What is the new deadline for the science poster?', 'Thursday morning', 'Hạn nộp dời từ Thứ Tư sang sáng Thứ Năm.', ['Tuesday afternoon', 'Wednesday afternoon', 'Thursday morning', 'Friday noon'], 'Due to the school assembly on Wednesday afternoon, the science poster deadline has been moved from Wednesday to Thursday morning at nine.', true),
+  E(6, 'listening', 'Listen: Why did the school bus arrive 10 minutes late?', 'road repairs on Main Street', 'Đường Main Street đang sửa chữa nên xe phải đi vòng.', ['a flat tyre', 'heavy snow', 'road repairs on Main Street', 'the driver overslept'], 'Sorry for the ten-minute delay this morning. Road repairs on Main Street forced the bus to take a longer route.', true),
+  E(6, 'listening', 'Listen (type a number): How many books can a Grade 6 student borrow at one time?', '4', 'Học sinh lớp 6 được mượn tối đa 4 cuốn (tăng từ 3 cuốn năm ngoái).', null, 'Good news from the library: while students could borrow only three books last year, Grade six students can now borrow up to four books at a time.', true),
+  E(6, 'listening', 'Listen: Which club meets on BOTH Tuesday and Thursday?', 'chess club', 'Câu lạc bộ cờ vua sinh hoạt Thứ Ba và Thứ Năm.', ['art club', 'music club', 'chess club', 'swim club'], 'Art club meets on Monday, music club meets on Wednesday, and chess club meets twice a week on Tuesday and Thursday.', true),
+
+  // ---- GRAMMAR & WORD FORMATION (G4-G6) ----
+  E(4, 'grammar', 'Complete: “There _______ some orange juice in the glass.”', 'is', 'orange juice không đếm được → dùng is.', ['is', 'are', 'am', 'were']),
+  E(4, 'grammar', 'Complete: “My sister _______ her homework right now.”', 'is doing', 'Dấu hiệu “right now” → hiện tại tiếp diễn is doing.', ['does', 'is doing', 'did', 'do']),
+  E(4, 'grammar', 'Complete (1 word): “How _______ apples do we need for the pie?”', 'many', 'apples đếm được số nhiều → many.', null),
+  E(4, 'grammar', 'Complete (1 word): “Yesterday, Tom _______ a very interesting film.” (watch)', 'watched', 'Quá khứ đơn có quy tắc: watched.', null),
+  E(5, 'grammar', 'Complete: “Neither Nam nor his friends _______ going to the park today.”', 'are', 'Neither A nor B chia theo chủ ngữ gần nhất (his friends → are).', ['is', 'are', 'was', 'has']),
+  E(5, 'grammar', 'Word Formation (1 word): “Lan speaks English very _______.” (FLUENT)', 'fluently', 'Bổ nghĩa cho động từ speaks → trạng từ fluently.', null),
+  E(5, 'grammar', 'Word Formation (1 word): “Eating vegetables is very _______ for children.” (HEALTH)', 'healthy', 'Sau be + very cần tính từ healthy.', null),
+  E(5, 'grammar', 'Complete: “If it _______ tomorrow, we will stay at home.”', 'rains', 'Điều kiện loại 1: mệnh đề If chia hiện tại đơn → rains.', ['rain', 'rains', 'will rain', 'rained']),
+  E(6, 'grammar', 'Complete: “We haven’t seen our cousin _______ last summer.”', 'since', 'last summer là mốc thời gian → since.', ['for', 'since', 'in', 'during']),
+  E(6, 'grammar', 'Word Formation (1 word): “Air _______ is a major problem in big cities.” (POLLUTE)', 'pollution', 'Cần danh từ làm chủ ngữ: Air pollution.', null),
+  E(6, 'grammar', 'Word Formation (1 word): “The students listened to the guide with great _______.” (EXCITE)', 'excitement', 'Sau tính từ great cần danh từ excitement.', null),
+  E(6, 'grammar', 'Complete: “My brother enjoys _______ model airplanes in his free time.”', 'building', 'Sau enjoy dùng V-ing → building.', ['build', 'to build', 'building', 'built']),
+
+  // ---- READING COMPREHENSION (G4-G6) ----
+  E(4, 'reading', 'Passage: “Every Saturday morning, Minh helps his grandfather water the tomato plants. After that, they pick ripe tomatoes and make fresh salad for lunch.” When does Minh help his grandfather?', 'On Saturday morning', 'Đoạn văn nêu rõ “Every Saturday morning”.', ['On Sunday morning', 'On Saturday morning', 'Every afternoon', 'On Friday']),
+  E(4, 'reading', 'Passage: “The Blue Train leaves Station A at 8:00 and reaches Station B at 8:45. The Red Train leaves at 8:10 and reaches Station B at 8:40.” Which train is faster?', 'The Red Train', 'Tàu xanh đi 45 phút, tàu đỏ đi 30 phút → tàu đỏ nhanh hơn.', ['The Blue Train', 'The Red Train', 'Both take the same time', 'Not stated']),
+  E(5, 'reading', 'Passage: “Bees are essential pollinators. Without bees, many fruits such as apples, strawberries, and melons would produce far fewer crops.” Why are bees important according to the passage?', 'They help many fruit plants produce crops', 'Ong thụ phấn giúp nhiều cây ăn quả tạo mùa màng.', ['They make sweet sugar from water', 'They help many fruit plants produce crops', 'They chase away all birds', 'They only live in cities']),
+  E(5, 'reading', 'Passage: “Da Nang’s Dragon Bridge breathes fire and water every Saturday and Sunday night at 9:00 PM, attracting hundreds of visitors.” Does the Dragon Bridge breathe fire on Wednesday nights?', 'No', 'Chỉ phun lửa tối Thứ Bảy và Chủ Nhật.', ['Yes', 'No', 'Only in winter', 'Not stated']),
+  E(6, 'reading', 'Passage: “Although cycling to school takes Nam five minutes longer than going by motorbike, he prefers it because he gets daily exercise and produces zero exhaust fumes.” Why does Nam prefer cycling?', 'For exercise and zero exhaust fumes', 'Nam chọn xe đạp vì có vận động hàng ngày và không xả khói.', ['Because it is faster', 'For exercise and zero exhaust fumes', 'Because his motorbike is broken', 'Not stated']),
+  E(6, 'reading', 'Passage: “A community fridge allows neighbours to share extra fresh food that would otherwise go to waste. Anyone may take what they need for free.” What is the main purpose of a community fridge?', 'To reduce food waste and help neighbours', 'Giảm lãng phí thực phẩm và chia sẻ miễn phí cho hàng xóm.', ['To sell cheap snacks', 'To reduce food waste and help neighbours', 'To store medicine only', 'To test new fridges']),
+
+  // ---- SENTENCE TRANSFORMATION (G4-G6) ----
+  E(4, 'transform', 'Sentence Transformation (1 word): “Tom is taller than Ben.” → Ben is _______ than Tom.', 'shorter', 'Trái nghĩa của taller là shorter.', null),
+  E(4, 'transform', 'Sentence Transformation (1 word): “There are four rooms in my house.” → My house _______ four rooms.', 'has', 'There are X in my house ↔ My house has X.', null),
+  E(5, 'transform', 'Sentence Transformation (1 word): “The box is too heavy for me to lift.” → The box is _______ heavy that I cannot lift it.', 'so', 'too adj for sb to V ↔ so adj that S cannot V.', null),
+  E(5, 'transform', 'Sentence Transformation (1 word): “If you don’t study, you will fail.” → _______ you study, you will fail.', 'Unless', 'Unless = If ... not.', null),
+  E(6, 'transform', 'Sentence Transformation (1 word): “It isn’t necessary for you to bring a dictionary.” → You don’t _______ to bring a dictionary.', 'have|need', 'It isn’t necessary to V ↔ don’t have to V / need to V.', null),
+  E(6, 'transform', 'Sentence Transformation (2 words): “People grow rice in Vietnam.” → Rice _______ _______ in Vietnam.', 'is grown', 'Bị động hiện tại đơn của grow → is grown.', null),
+  E(6, 'transform', 'Sentence Transformation (1 word): “Although it was raining, they walked to school.” → _______ the rain, they walked to school.', 'Despite', 'Although + S + V ↔ Despite + Noun phrase.', null),
+  E(6, 'transform', 'Sentence Transformation (1 word): “Let’s visit the museum this weekend.” → How about _______ the museum this weekend?', 'visiting', 'How about + V-ing → visiting.', null)
+];
+
+function collectGradePool(grade, tier) {
+  const g = Number(grade);
+  const allowedGrades = tier === 'basic'
+    ? [Math.max(1, g - 1), g]
+    : [g];
+
+  const courseQs = Object.values(englishCourse.questions).filter(q => allowedGrades.includes(q.grade));
+  const extraQs = EXTRA_POOL.filter(q => allowedGrades.includes(q.g)).map((item, idx) => ({
+    ...item,
+    id: `EXP-${g}-${idx}`,
+    grade: g,
+    unit: `EX${g}`,
+    subject: 'english',
+    englishBankExam: true,
+    method: 'EN-METHOD',
+    tier: tier === 'basic' ? 'C' : tier === 'advanced' ? 'N' : 'T',
+    level: tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : 'Thử thách',
+    labels: [item.options ? 'Chọn đáp án đúng' : 'Nhập đáp án tiếng Anh (hoặc số theo yêu cầu đề)'],
+    why: `Đề luyện Tiếng Anh lớp ${g} — tổng hợp theo ma trận chuẩn.`,
+    hints: ['Đọc kỹ yêu cầu câu hỏi trước khi chọn hoặc gõ đáp án.']
+  }));
+
+  const all = [...courseQs, ...extraQs];
+  const listening = all.filter(q => q.listeningOnly);
+  const phonetics = extraQs.filter(q => q.cat === 'phonetics');
+  const transform = extraQs.filter(q => q.cat === 'transform');
+  const grammar = all.filter(q => !q.listeningOnly && (q.kind === 'grammar' || q.cat === 'grammar' || q.kind === 'vocab'));
+  const reading = all.filter(q => !q.listeningOnly && (q.kind === 'reading' || q.kind === 'cases' || q.cat === 'reading'));
+  return { listening, phonetics, grammar, reading, transform, all };
+}
+
+export function generateEnglishBankExam(grade, tier, examNo, bank) {
+  const g = Number(grade);
+  if (![4, 5, 6].includes(g)) return null;
+  const n = Math.max(1, Math.min(500, Math.floor(Number(examNo) || 1)));
+  const tCode = tier === 'basic' ? 1 : tier === 'advanced' ? 2 : 3;
+  const rng = mulberry32((g * 200003 + tCode * 20011 + n * 6971) >>> 0);
+  const pools = collectGradePool(g, tier);
+
+  const chosen = [];
+  const usedPrompts = new Set();
+  const takeFrom = (list, count) => {
+    for (const q of shuffle(list, rng)) {
+      if (chosen.length >= 15 || count <= 0) break;
+      if (usedPrompts.has(q.prompt)) continue;
+      usedPrompts.add(q.prompt);
+      chosen.push(q);
+      count--;
+    }
+  };
+
+  // Balanced 15-question matrix: 4 Listening + 2 Phonetics + 4 Grammar + 3 Reading + 2 Transform
+  takeFrom(pools.listening, 4);
+  takeFrom(pools.phonetics, 2);
+  takeFrom(pools.grammar, 4);
+  takeFrom(pools.reading, 3);
+  takeFrom(pools.transform, 2);
+  takeFrom(pools.all, 15 - chosen.length);
+
+  const tierCode = tier === 'basic' ? 'C' : tier === 'advanced' ? 'N' : 'T';
+  const tierLabel = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : 'Thử thách';
+  const ids = [];
+  chosen.forEach((src, idx) => {
+    const qid = `EX-${g}-${tier}-${n}-${idx + 1}`;
+    const copy = {
+      ...src,
+      id: qid,
+      grade: g,
+      unit: `EX${g}`,
+      subject: 'english',
+      englishBankExam: true,
+      tier: tierCode,
+      level: tierLabel
+    };
+    if (bank) bank[qid] = copy;
+    ids.push(qid);
+  });
+
+  return {
+    ids,
+    minutes: 35,
+    title: `Tiếng Anh Lớp ${g} · Đề #${n} (${tierLabel})`
+  };
+}
+
+export function hydrateEnglishBankId(qid, bank) {
+  const m = String(qid).match(/^EX-(\d)-(basic|advanced|challenge)-(\d+)-(\d+)$/);
+  if (!m) return false;
+  generateEnglishBankExam(Number(m[1]), m[2], Number(m[3]), bank);
+  return !!bank[qid];
+}

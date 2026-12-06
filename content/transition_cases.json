@@ -1,0 +1,170 @@
+{
+  "5": [
+    [
+      7,
+      "Hai nhóm gói 48 phần quà theo tỉ lệ 5 : 3. Nhóm ít hơn gói bao nhiêu phần?",
+      18,
+      "Chia 48 thành 8 phần bằng nhau. Nhóm nhỏ nhận 3 × 6 phần."
+    ],
+    [
+      12,
+      "Xếp ba khối lập phương cạnh 2 cm thành một hàng sát mặt nhau. Khối hộp tạo thành dài bao nhiêu cm?",
+      6,
+      "Theo chiều dài có ba cạnh nối tiếp nên dài 3 × 2 cm."
+    ],
+    [
+      13,
+      "Xe rời trường lúc 7 giờ 10 và đến nơi lúc 8 giờ 25. Xe nghỉ 15 phút dọc đường. Xe chạy thực tế bao nhiêu phút?",
+      60,
+      "Hai mốc cách nhau 75 phút. Bỏ 15 phút nghỉ còn 60 phút."
+    ],
+    [
+      7,
+      "Mỗi lượt đúng được 4 sao, lượt chưa đúng được 1 sao. Qua 12 lượt An có 39 sao. An đúng bao nhiêu lượt?",
+      9,
+      "Nếu mọi lượt đều được 1 sao thì có 12 sao. Mỗi lượt đúng thêm 3 sao nên có (39 − 12) : 3 lượt đúng."
+    ],
+    [
+      12,
+      "Ba khối lập phương cạnh 2 cm xếp thành một hàng sát mặt trên bàn. Sơn toàn bộ mặt ngoài trừ đáy chạm bàn. Diện tích cần sơn là bao nhiêu cm²?",
+      44,
+      "Khối hộp dài 6, rộng 2, cao 2. Mặt trên 12, hai mặt dài tổng 24 và hai đầu tổng 8 cm²."
+    ],
+    [
+      8,
+      "Giá sau khi giảm 20% là 96 nghìn đồng. Nếu giảm 25% từ giá ban đầu thì phải trả bao nhiêu nghìn đồng?",
+      90,
+      "96 nghìn ứng với 80%. Giá gốc 120 nghìn, lấy 75% được 90 nghìn."
+    ],
+    [
+      7,
+      "Thi 12 lượt, thắng được 4 điểm, hòa được 2, thua được 0. Đội có 32 điểm và số trận hòa bằng số trận thua. Đội thắng bao nhiêu lượt trong 12 lượt, nếu số điểm thưởng ngoài trận là 2 điểm đã tính trong tổng?",
+      6,
+      "Bỏ thưởng còn 30 điểm. Nếu thắng hết sẽ có 48 điểm. Mỗi cặp hòa và thua hụt 6 điểm, vậy có 3 cặp. Sáu lượt còn lại đều thắng."
+    ],
+    [
+      12,
+      "Tầng dưới của một bậc đứng gồm 3 khối lập phương cạnh 2 cm đặt sát nhau thành hàng. Tầng trên có 1 khối đặt khít lên khối giữa. Sơn mọi mặt lộ ra trừ đáy chạm sàn. Cần sơn bao nhiêu cm²?",
+      60,
+      "Bốn khối có 24 mặt nhỏ. Có 3 cặp mặt áp nhau nên bỏ 6 mặt. Bỏ thêm 3 mặt đáy còn 15 mặt, mỗi mặt 4 cm²."
+    ],
+    [
+      1,
+      "Đánh số các tủ bằng các số lẻ từ 1 đến 99. Mỗi chữ số dùng một miếng nhựa riêng. Cần bao nhiêu miếng mang chữ số 3?",
+      15,
+      "Hàng đơn vị có 3 ở 3, 13, …, 93 nên cần 10 miếng. Hàng chục có 3 ở 31, 33, 35, 37, 39 nên thêm 5. Tủ 33 cần hai miếng."
+    ]
+  ],
+  "9": [
+    [
+      1,
+      "Hai vé người lớn và ba vé trẻ em giá 210 nghìn đồng. Một vé mỗi loại giá 90 nghìn đồng. Vé trẻ em giá bao nhiêu nghìn đồng?",
+      30,
+      "Hai cặp vé giá 180 nghìn. Phần còn lại là một vé trẻ em."
+    ],
+    [
+      9,
+      "Một dây dài 16 cm trong đường tròn bán kính 10 cm. Khoảng cách từ tâm đến dây bằng bao nhiêu cm?",
+      6,
+      "Đường vuông góc từ tâm chia đôi dây. Bình phương khoảng cách bằng 100 − 64."
+    ],
+    [
+      6,
+      "Hai nghiệm của x² − 5x + 3 = 0 có tổng bình phương bằng bao nhiêu?",
+      19,
+      "Tổng bình phương bằng bình phương tổng trừ hai lần tích, tức 25 − 6."
+    ],
+    [
+      6,
+      "Phương trình x² − mx + 12 = 0 có hai nghiệm nguyên dương phân biệt. Có bao nhiêu giá trị m?",
+      3,
+      "Các cặp ước là (1,12), (2,6), (3,4). Tổng tương ứng 13, 8, 7 đều khác nhau."
+    ],
+    [
+      9,
+      "Hai đường tròn đồng tâm bán kính 5 và 13 cm. Một dây của đường tròn lớn tiếp xúc với đường tròn nhỏ. Dây dài bao nhiêu cm?",
+      24,
+      "Khoảng cách từ tâm đến dây bằng 5. Nửa dây là căn của 169 − 25, bằng 12."
+    ],
+    [
+      13,
+      "Chọn ngẫu nhiên hai thẻ khác nhau trong sáu thẻ ghi 1 đến 6. Xác suất tích hai số là chẵn bằng bao nhiêu?",
+      "4/5",
+      "Có 15 cặp. Chỉ 3 cặp lấy từ ba số lẻ cho tích lẻ. Xác suất cần tìm là 12/15."
+    ],
+    [
+      6,
+      "Có bao nhiêu cặp số nguyên dương (x,y), x ≤ y, thỏa xy = 2x + 2y + 20?",
+      4,
+      "Cộng 4 sau khi chuyển vế được (x−2)(y−2)=24. Không có nghiệm với x≤2 vì vế trái ban đầu cho y(x−2)=2x+20>0. Các cặp ước (1,24), (2,12), (3,8), (4,6) đều cho nghiệm."
+    ],
+    [
+      9,
+      "Trong đường tròn bán kính 10 cm, hai dây song song dài 12 và 16 cm nằm ở hai phía của tâm. Hình thang có hai đáy là hai dây ấy có diện tích bao nhiêu cm²?",
+      196,
+      "Hạ vuông góc từ tâm tới mỗi dây. Khoảng cách lần lượt là 8 và 6. Chiều cao bằng tổng 14, diện tích bằng (12+16)×14/2."
+    ],
+    [
+      13,
+      "Tô đỏ hoặc xanh mỗi ô của một bảng 2 hàng, 3 cột có đánh dấu vị trí. Có bao nhiêu cách tô sao cho mỗi cột có cả hai màu và mỗi hàng có ít nhất một ô đỏ?",
+      6,
+      "Chọn màu hàng trên của từng cột thì hàng dưới buộc ngược màu. Có 8 lựa chọn. Loại hai lựa chọn hàng trên cùng màu vì một hàng sẽ toàn xanh."
+    ]
+  ],
+  "12": [
+    [
+      1,
+      "Một xe có vận tốc v(t)=12−2t m/s từ giây 0 tới giây 5. Trong khoảng đó xe đi được bao nhiêu mét?",
+      35,
+      "Vận tốc luôn dương. Tích phân bằng 12×5−25=35."
+    ],
+    [
+      12,
+      "Trong 200 đơn có 50 đơn giao nhanh, trong đó 45 đơn đúng hẹn. Biết đơn được chọn là đơn giao nhanh, xác suất đúng hẹn bằng bao nhiêu?",
+      "9/10",
+      "Thu hẹp mẫu còn 50 đơn giao nhanh rồi chia 45 cho 50."
+    ],
+    [
+      6,
+      "Một thiết bị ở (1,2,6) mét. Mặt sàn có phương trình z=2. Khoảng cách ngắn nhất tới sàn là bao nhiêu mét?",
+      4,
+      "Đi vuông góc theo trục z nên khoảng cách là |6−2|."
+    ],
+    [
+      4,
+      "Giá mỗi vé là 100−x nghìn đồng khi bán x vé, với x nguyên từ 1 đến 80. Chi phí là 20x+300 nghìn. Bán bao nhiêu vé thì lãi lớn nhất?",
+      40,
+      "Lãi bằng −x²+80x−300. Đỉnh ở x=40 thuộc miền cho phép."
+    ],
+    [
+      10,
+      "Một cổng parabol cao 4 m ở chính giữa, chạm đất tại hai chân cách nhau 8 m. Diện tích phần dưới vòm phía trên mặt đất là bao nhiêu m²?",
+      "64/3",
+      "Đặt gốc ở giữa hai chân. Vòm y=4−x²/4, lấy tích phân từ −4 đến 4."
+    ],
+    [
+      12,
+      "Xưởng A làm 60% sản phẩm, tỉ lệ lỗi 2%. Xưởng B làm phần còn lại, tỉ lệ lỗi 3%. Chọn ngẫu nhiên một sản phẩm thấy lỗi. Xác suất nó do A làm bằng bao nhiêu?",
+      "1/2",
+      "Hai xưởng đóng góp lần lượt 0,6×0,02 và 0,4×0,03 vào xác suất lỗi. Hai lượng bằng nhau."
+    ],
+    [
+      4,
+      "Từ tấm bìa vuông cạnh 30 cm, cắt bốn hình vuông cạnh x ở bốn góc rồi gấp hộp hở nắp. Thể tích lớn nhất bằng bao nhiêu cm³?",
+      2000,
+      "V=x(30−2x)² với 0<x<15. V′=(30−2x)(30−6x). V tăng đến x=5 rồi giảm. V(5)=2000."
+    ],
+    [
+      7,
+      "Thiết bị đi theo đường P(t)=(−6+2t,3,0) mét với t≥0 tính bằng giây. Vùng thu sóng là khối cầu tâm O bán kính 5 m. Thiết bị nằm trong vùng bao nhiêu giây?",
+      4,
+      "Giải (2t−6)²+9≤25 cho 1≤t≤5. Hiệu hai mốc là 4 giây."
+    ],
+    [
+      12,
+      "Hộp A có 2 bi đỏ, 1 xanh. Hộp B có 1 đỏ, 2 xanh. Chuyển ngẫu nhiên một bi từ A sang B rồi rút ngẫu nhiên một bi từ B. Bi rút ra đỏ. Xác suất bi đã chuyển là đỏ bằng bao nhiêu?",
+      "4/5",
+      "Theo nhánh chuyển đỏ, xác suất đồng thời là (2/3)(2/4)=1/3. Theo nhánh chuyển xanh là (1/3)(1/4)=1/12. Chia 1/3 cho tổng hai nhánh."
+    ]
+  ]
+}

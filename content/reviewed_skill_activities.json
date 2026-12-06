@@ -1,0 +1,419 @@
+{
+  "1": [
+    [
+      "1",
+      "Đếm, đọc rồi viết",
+      "Gom đủ mười vật thành một bó. Đếm bó trước, vật lẻ sau. Hai bó và ba que lẻ là hai mươi ba, viết 23.",
+      "Vẽ 8 chấm, rồi 16 chấm, cuối cùng biểu diễn 42 bằng bó chục và chấm lẻ. Đọc to và viết số dưới mỗi hình.",
+      "8 là tám. 16 gồm một chục sáu đơn vị. 42 gồm bốn chục hai đơn vị. Mỗi chấm chỉ được đếm một lần."
+    ],
+    [
+      "9",
+      "Xếp số theo hàng chục",
+      "So hàng chục trước. Nếu bằng nhau, so hàng đơn vị. Số tròn chục có 0 đơn vị.",
+      "Xếp 40, 14, 41, 24 từ bé đến lớn. Chỉ ra số tròn chục và nói số chục của 41.",
+      "14, 24, 40, 41. Số 40 tròn chục. Số 41 gồm bốn chục và một đơn vị."
+    ],
+    [
+      "3",
+      "Kể chuyện thêm và bớt",
+      "Đặt ba chiếc bút trước mặt. Thêm một chiếc thì nhóm lớn lên. Lấy một chiếc ra thì nhóm nhỏ đi.",
+      "Vẽ 5 quả. Vẽ thêm 2 quả ở hàng thứ hai. Ở một hình khác, bắt đầu lại với 5 quả rồi gạch đi 2. Đọc mỗi phép tính.",
+      "5 + 2 = 7 và 5 − 2 = 3. Hai câu chuyện cùng có 5 và 2 nhưng hành động khác nhau."
+    ],
+    [
+      "10",
+      "Gộp và bớt từng hàng",
+      "Đặt thẳng hàng chục với chục, đơn vị với đơn vị. Với 34 + 12, cộng 4 với 2 và 3 chục với 1 chục.",
+      "Tự tính 43 + 25 rồi dùng phép trừ để quay lại 43.",
+      "43 + 25 = 68. Lấy 68 − 25 = 43. Không cần đổi chục trong hai phép tính này."
+    ],
+    [
+      "4",
+      "Hai dấu tính liên tiếp",
+      "Di chuyển từng lần trên tia số, theo thứ tự từ trái sang phải. Với 6 − 2 + 1, dừng ở 4 rồi mới bước lên 5.",
+      "Bắt đầu ở 9, tính 9 − 4 + 2. Ghi cả số ở điểm dừng giữa.",
+      "Dừng giữa ở 5, sau đó đến 7."
+    ],
+    [
+      "3",
+      "Nhẩm một cặp cộng và trừ",
+      "Muốn thêm 2 vào 6, đếm tiếp 7, 8. Muốn bớt 2 thì đếm lùi hai bước.",
+      "Không viết cột, nhẩm 7 + 2 và 9 − 2. Nói hai số em đã đếm khi làm phép trừ.",
+      "7 + 2 = 9. Từ 9 đếm lùi 8, 7 nên 9 − 2 = 7."
+    ],
+    [
+      "10",
+      "Tính nhẩm số tròn chục",
+      "Đổi 30 thành ba bó chục để nhẩm. Ba bó thêm hai bó là năm bó.",
+      "Nhẩm 40 + 30 và 80 − 50. Trả lời bằng số que nếu mỗi bó có 10 que.",
+      "70 que và 30 que."
+    ],
+    [
+      "4",
+      "Chọn phép tính từ câu chuyện",
+      "Trong chuyện có 4 bạn đang chơi và 2 bạn ra về, nhóm cuối ít hơn nên dùng phép trừ.",
+      "Có 6 bạn trên sân. Ba bạn khác chạy vào. Chọn dấu và tính. Nếu sau đó 2 bạn về thì còn mấy bạn?",
+      "6 + 3 = 9 bạn. Sau đó 9 − 2 = 7 bạn."
+    ],
+    [
+      "3",
+      "Viết cả phép tính và câu trả lời",
+      "Tìm số đã có, số thay đổi rồi xem đề hỏi gì. Viết phép tính trước, đọc kết quả kèm tên đồ vật.",
+      "Mai có 8 viên bi, cho Nam 3 viên. Viết phép tính và một câu trả lời.",
+      "8 − 3 = 5. Mai còn 5 viên bi."
+    ],
+    [
+      "5",
+      "Đổi vị trí đồ vật",
+      "Giữ nguyên hướng nhìn của em. Đặt bút bên trái sách thì sách ở bên phải bút. Đổi chỗ hai vật và quan sát.",
+      "Đặt tẩy giữa hai bút. Di chuyển tẩy lên trên sách rồi xuống dưới sách. Đặt một bút phía trước, một bút phía sau quyển sách và chỉ lại từng vị trí.",
+      "Tự kiểm theo hướng nhìn ban đầu. Khi ở giữa, tẩy có một bút mỗi bên. Khi ở dưới sách, nhấc sách lên mới thấy tẩy."
+    ],
+    [
+      "5",
+      "Tìm hình trên đồ vật",
+      "Lần theo đường bao một mặt phẳng. Hình tam giác có ba cạnh thẳng. Hình tròn có đường bao cong. Hình vuông có bốn cạnh bằng nhau và bốn góc vuông.",
+      "Vẽ một hình tam giác, một hình tròn, một hình vuông, một hình chữ nhật có hai cạnh kề khác nhau. Tìm một vật có mặt giống một hình em vừa vẽ.",
+      "Kiểm từng đường bao. Có thể lấy mặt sách làm mẫu hình chữ nhật. Một hình vuông xoay nghiêng vẫn là hình vuông."
+    ],
+    [
+      "5",
+      "Xếp khối thành một vật",
+      "So hình dạng cả vật với hình dạng của riêng một mặt. Viên xúc xắc có sáu mặt vuông bằng nhau. Hộp bút dài có thể là khối hộp chữ nhật.",
+      "Dùng hộp có sẵn hoặc khối đồ chơi. Chọn một khối lập phương và một khối hộp chữ nhật khác nó. Xếp thành tháp rồi đặt hai khối cạnh nhau. Chỉ ra mặt hai khối chạm nhau mỗi lần.",
+      "Khi xếp tháp, hai mặt chạm nhau ở trên và dưới. Khi đặt cạnh nhau, chúng chạm ở bên. Kiểm trên mô hình mà em đã xếp."
+    ],
+    [
+      "11",
+      "So hai băng giấy",
+      "Đặt hai đầu bên trái trùng nhau. Băng có đầu bên phải xa hơn là băng dài hơn.",
+      "Cắt hoặc vẽ hai dải dài khác nhau. Đặt lệch chúng để dải ngắn nhô sang phải, rồi chỉnh lại và chỉ dải dài hơn.",
+      "Chỉ so sau khi hai dải cùng hướng và cùng điểm đầu. Đầu nhô ra khi đặt lệch có thể thuộc dải ngắn."
+    ],
+    [
+      "11",
+      "Ghi đơn vị sau số đo",
+      "Mỗi khoảng từ một vạch cm tới vạch cm tiếp theo dài 1 cm. Đọc 12 cm là mười hai xăng-ti-mét.",
+      "Viết số đo “hai mươi sáu xăng-ti-mét”, rồi đọc to 40 cm.",
+      "Viết 26 cm. Đọc bốn mươi xăng-ti-mét."
+    ],
+    [
+      "12",
+      "Một vòng tuần lễ",
+      "Đọc từ thứ Hai qua thứ Ba tới Chủ nhật. Sau Chủ nhật lại tới thứ Hai.",
+      "Kể đủ bảy ngày, bắt đầu từ thứ Sáu. Ngày thứ ba em kể là ngày nào?",
+      "Thứ Sáu, thứ Bảy, Chủ nhật, thứ Hai, thứ Ba, thứ Tư, thứ Năm. Ngày thứ ba trong danh sách là Chủ nhật."
+    ],
+    [
+      "12",
+      "Nhận ra giờ đúng",
+      "Kim dài ở số 12 báo giờ đúng. Khi đó nhìn kim ngắn để biết mấy giờ.",
+      "Vẽ mặt đồng hồ và hai kim để chỉ 3 giờ đúng. Nói vì sao phải có hai kim khác độ dài.",
+      "Kim ngắn chỉ 3, kim dài chỉ 12. Đổi chỗ hai kim sẽ biểu thị một thời điểm khác."
+    ],
+    [
+      "11",
+      "Ước lượng rồi đo bằng gang tay",
+      "Trước khi đo, đoán bàn dài mấy gang. Đặt các gang nối tiếp, không hở và không chồng.",
+      "Chọn mép bàn. Ghi số gang em đoán rồi đo thật. Nếu còn một đoạn chưa đủ một gang, mô tả phần còn lại.",
+      "So số đoán và số đo. Hai người có thể cho số gang khác nhau vì gang tay dài khác nhau."
+    ],
+    [
+      "11",
+      "Tự đặt thước lên vật",
+      "Cho đầu vật trùng vạch 0, không mặc định mép nhựa là vạch 0. Nhìn thẳng vào vạch gần đầu còn lại.",
+      "Dùng thước vẽ một đoạn 6 cm rồi đo ngược từ đầu kia. Nếu có bút chì, đo chiều dài thật và ghi kết quả gần nhất theo cm.",
+      "Đoạn tự vẽ phải cho kết quả 6 cm ở cả hai chiều. Với bút thật, tự kiểm bằng cách đặt lại vạch 0."
+    ],
+    [
+      "12",
+      "Đọc kim đồng hồ",
+      "Tìm kim dài trước. Nếu nó chỉ 12, đọc số kim ngắn đang chỉ.",
+      "Vẽ kim dài chỉ 12 và kim ngắn chỉ 8. Đọc giờ. Dịch riêng kim ngắn tới 9 rồi đọc lại.",
+      "Lần đầu 8 giờ, lần sau 9 giờ. Hai hình đều biểu diễn giờ đúng."
+    ],
+    [
+      "12",
+      "Đọc lịch tờ",
+      "Một tờ lịch cho biết cả ngày, tháng và thứ. Ghép đủ ba phần khi đọc.",
+      "Tờ lịch mẫu ghi “THỨ NĂM · 14 · THÁNG 3”. Đọc tờ lịch, rồi cho biết ngày hôm sau là thứ mấy và ngày mấy.",
+      "Thứ Năm ngày 14 tháng 3. Hôm sau là thứ Sáu ngày 15 tháng 3."
+    ],
+    [
+      "12",
+      "Dùng lịch và giờ để chuẩn bị",
+      "Ghi riêng ngày hẹn và giờ hẹn. Khi đọc đồng hồ giờ đúng, kim dài luôn chỉ 12.",
+      "Lịch hôm nay ghi thứ Tư ngày 6. Em hẹn chơi lúc 4 giờ chiều ngày mai. Viết thứ và ngày, vẽ hai kim đồng hồ hẹn. Vẽ thêm một vé dài 5 cm bằng thước.",
+      "Vé ghi thứ Năm ngày 7, 4 giờ chiều. Kim ngắn ở 4 và kim dài ở 12. Đặt thước từ vạch 0 để kiểm chiều dài vé."
+    ]
+  ],
+  "2": [
+    [
+      "1",
+      "Đổi giữa số và cách đọc",
+      "Đọc từng hàng trăm, chục, đơn vị. Hàng chục bằng 0 vẫn cần viết chữ số 0 ở giữa.",
+      "Đọc 406 và 460, rồi viết “tám trăm linh ba”.",
+      "406 là bốn trăm linh sáu, 460 là bốn trăm sáu mươi, số cuối viết 803. Có thể đọc “lẻ” thay cho “linh”."
+    ],
+    [
+      "1",
+      "Tìm số tròn trăm",
+      "Một trăm gồm mười chục. Một số tròn trăm có cả hàng chục lẫn hàng đơn vị bằng 0.",
+      "Trong 200, 203, 230, 900, chọn tất cả số tròn trăm. Đọc số tròn trăm tiếp sau 900.",
+      "200 và 900. Thêm 100 vào 900 được 1 000, đọc là một nghìn."
+    ],
+    [
+      "1",
+      "Bước qua một hàng trăm",
+      "Số liền trước cách một đơn vị về bên trái. Số liền sau cách một đơn vị về bên phải.",
+      "Điền hai số đứng sát 600 ở hai phía. Đọc ba số liên tiếp.",
+      "599, 600, 601."
+    ],
+    [
+      "1",
+      "Tách số thành tổng",
+      "Chữ số 5 trong 507 biểu thị 500 còn chữ số 7 biểu thị 7. Hàng chục giữa hai hàng ấy bằng 0.",
+      "Viết 732 và 904 thành tổng giá trị các hàng.",
+      "732 = 700 + 30 + 2. 904 = 900 + 0 + 4, cũng có thể viết 900 + 4."
+    ],
+    [
+      "1",
+      "Đọc bước nhảy của tia số",
+      "Tìm hiệu hai nhãn kề nhau trước khi điền số. Nếu 200 rồi 210 ở hai vạch liên tiếp, mỗi bước thêm 10.",
+      "Vẽ năm vạch cách đều, từ trái sang phải ghi 340, ô trống, 360, ô trống, ô trống. Điền ba số.",
+      "Ba số lần lượt là 350, 370, 380. Từ 340 tới 360 có hai khoảng bằng nhau."
+    ],
+    [
+      "1",
+      "So số có ba chữ số",
+      "Nếu hàng trăm bằng nhau thì nhìn tới hàng chục. Chỉ khi chục cũng bằng nhau mới xét đơn vị.",
+      "Điền dấu vào 608 □ 680 và 795 □ 759. Nói hàng nào quyết định mỗi lần.",
+      "608 < 680 và 795 > 759. Cả hai lần đều so được ở hàng chục."
+    ],
+    [
+      "1",
+      "Tìm hai đầu của một nhóm số",
+      "So lần lượt, giữ lại số lớn nhất đã gặp. Làm lại với số nhỏ nhất.",
+      "Trong 470, 407, 704, 740, số bé nhất và lớn nhất lần lượt là gì?",
+      "407 và 740. Đối chiếu trước với nhóm cùng hàng trăm."
+    ],
+    [
+      "1",
+      "Xếp thứ tự và ước lượng theo chục",
+      "Để ước lượng một đám chấm, hình dung từng cụm khoảng 10 chấm. Khi cần thứ tự chính xác, đếm và so theo từng hàng.",
+      "Vẽ ba cụm mười chấm và một cụm sáu chấm. Ước lượng theo chục rồi đếm. Xếp 36, 63, 30, 60 theo thứ tự giảm dần.",
+      "Số chấm gần bốn chục, đếm đúng là 36. Thứ tự giảm dần là 63, 60, 36, 30."
+    ],
+    [
+      "8",
+      "Gọi tên từng thành phần",
+      "Trong 15 − 6 = 9, 15 là số bị trừ, 6 là số trừ và 9 là hiệu. Trong phép cộng, hai số được cộng là các số hạng.",
+      "Ở 24 + 13 = 37 và 37 − 13 = 24, chỉ ra tổng, số bị trừ, hiệu và hai số hạng.",
+      "Tổng là 37. Phép trừ có số bị trừ 37 và hiệu 24. Các số hạng là 24 và 13."
+    ],
+    [
+      "2",
+      "Tính trong phạm vi nghìn",
+      "Xếp số theo cột. Nếu các đơn vị cộng lại đủ mười, chuyển một chục sang trái. Khi trừ, đổi một chục nếu thiếu đơn vị.",
+      "Tính 246 + 137 và 383 − 137. Viết dấu nhớ hoặc ghi rõ hàng nào đã đổi.",
+      "246 + 137 = 383, 383 − 137 = 246. Ở cả hai phép tính có một lượt đổi giữa đơn vị và chục."
+    ],
+    [
+      "8",
+      "Tính từ trái sang phải",
+      "Với chuỗi chỉ có cộng trừ, thực hiện phép thứ nhất rồi dùng kết quả ấy cho phép thứ hai.",
+      "Tính 75 − 28 + 13 và ghi kết quả sau mỗi dấu.",
+      "Sau phép trừ được 47. Cộng 13 được 60."
+    ],
+    [
+      "4",
+      "Nối phép nhân với chia",
+      "Xếp 12 nút thành ba hàng đều nhau. Đếm số nút mỗi hàng. Cùng hình đó mô tả được cả nhân và chia.",
+      "Vẽ bốn hàng, mỗi hàng hai chấm. Viết một phép nhân mô tả hình rồi chia lại tổng số chấm cho bốn hàng.",
+      "2 × 4 = 8. Chia đều 8 chấm thành 4 hàng được 8 : 4 = 2."
+    ],
+    [
+      "6",
+      "Tên của các số trong phép chia và nhân",
+      "Trong 20 : 5 = 4, 20 là số bị chia, 5 là số chia, 4 là thương. Phép nhân ngược có hai thừa số 4 và 5.",
+      "Với 18 : 2 = 9 và 9 × 2 = 18, lần lượt chỉ thương, số chia, các thừa số và tích.",
+      "Thương 9, số chia 2. Các thừa số là 9 và 2, tích là 18."
+    ],
+    [
+      "5",
+      "Dùng bảng nhân trong tình huống",
+      "Đôi tất đếm theo 2, bàn có năm chỗ đếm theo 5. Chọn số phần tử trong mỗi nhóm trước khi nhân.",
+      "Sáu đôi tất có mấy chiếc? Tám bàn có năm chỗ mỗi bàn thì có mấy chỗ?",
+      "2 × 6 = 12 chiếc và 5 × 8 = 40 chỗ."
+    ],
+    [
+      "7",
+      "Dùng bảng nhân ngược để chia",
+      "Để tìm 35 : 5, hỏi “5 nhân mấy bằng 35?”. Kiểm lại thương bằng phép nhân.",
+      "Chia 18 nhãn thành các cặp và 45 nhãn thành các nhóm 5. Có bao nhiêu nhóm trong mỗi trường hợp?",
+      "18 : 2 = 9 cặp. 45 : 5 = 9 nhóm."
+    ],
+    [
+      "2",
+      "Nhẩm qua mốc 10",
+      "Muốn tính 8 + 7, lấy 2 trong 7 để bù đủ 10 rồi thêm 5. Với phép trừ, lùi đến 10 rồi lùi tiếp.",
+      "Nhẩm 9 + 6 và 14 − 8. Nói rõ cách tách số.",
+      "9 + 1 + 5 = 15. Từ 14 bớt 4 tới 10 rồi bớt 4 còn 6."
+    ],
+    [
+      "3",
+      "Tính bằng chục hoặc trăm",
+      "Đổi về cùng một loại nhóm để nhẩm: 120 là 12 chục và 30 là 3 chục.",
+      "Nhẩm 160 − 40, rồi 300 + 500. Đổi kết quả về đơn vị.",
+      "16 chục bớt 4 chục còn 12 chục hay 120. 3 trăm thêm 5 trăm là 800."
+    ],
+    [
+      "4",
+      "Một bàn bánh, bốn phép tính",
+      "Gộp hoặc bớt dùng cộng trừ. Nhiều đĩa bằng nhau gợi phép nhân. Chia đều số bánh ra đĩa gợi phép chia.",
+      "Ba đĩa có hai bánh mỗi đĩa. Viết phép tính tìm tổng. Thêm 2 bánh, rồi ăn 4 bánh. Chia đều bánh còn lại cho hai bạn.",
+      "2 × 3 = 6. Sau đó 6 + 2 = 8, 8 − 4 = 4, 4 : 2 = 2 bánh mỗi bạn."
+    ],
+    [
+      "8",
+      "Phân biệt nhiều hơn và ít hơn",
+      "Vẽ một đoạn biểu thị nhóm đã biết. Nhóm cần tìm dài hơn thì thêm phần chênh, ngắn hơn thì bớt phần chênh.",
+      "Lan có 24 nhãn, Bình có ít hơn Lan 7 nhãn. Viết một phép tính và câu trả lời.",
+      "24 − 7 = 17. Bình có 17 nhãn."
+    ],
+    [
+      "12",
+      "Theo nét vẽ",
+      "Đoạn thẳng có hai đầu. Một đường gấp khúc gồm các đoạn thẳng nối tiếp. Đường cong đổi hướng mềm, không có góc gấp như vậy.",
+      "Chấm ba điểm trên một đường kẻ rồi vẽ một điểm lệch khỏi đường. Vẽ riêng một đoạn, một đường cong và một đường gấp khúc hai đoạn.",
+      "Dùng cạnh thước kiểm ba điểm đầu thẳng hàng. Đường gấp khúc có chỗ nối hai đoạn, đường cong em vẽ không có góc gấp."
+    ],
+    [
+      "12",
+      "Lần quanh một tứ giác",
+      "Đi một vòng quanh đường bao và đếm cạnh thẳng. Bốn cạnh nối kín tạo tứ giác.",
+      "Đặt bốn bút thành một hình kín. Dịch một đầu để hình nghiêng đi mà các cạnh vẫn nối kín. Hai hình đều là tứ giác chứ?",
+      "Đều là tứ giác nếu bốn cạnh thẳng nối thành một vòng đơn kín. Hình không cần có góc vuông."
+    ],
+    [
+      "12",
+      "Thử lăn khối trụ và khối cầu",
+      "Một quả bóng tròn có mặt cong ở mọi phía. Một lon hình trụ có hai đáy tròn phẳng và mặt bên cong.",
+      "Tìm lon và quả bóng hoặc quan sát vật tương tự. Đặt mỗi vật theo hai hướng. Vật nào có thể đứng vững trên một đáy tròn phẳng?",
+      "Lon hình trụ có mặt đáy phẳng. Bóng hình cầu không có đáy phẳng. Tự kiểm bằng cách đổi hướng đặt."
+    ],
+    [
+      "9",
+      "Vẽ đoạn có độ dài cho trước",
+      "Đặt bút ở vạch 0, chấm điểm đầu và điểm cuối ở đúng vạch cần dùng. Nối hai điểm theo cạnh thước.",
+      "Vẽ AB dài 7 cm, rồi đặt vạch 2 trùng với A. Khi đó B phải nằm ở vạch nào?",
+      "B ở vạch 9 vì 9 − 2 = 7. Đo lại đoạn đã vẽ theo chiều ngược để kiểm."
+    ],
+    [
+      "12",
+      "Gấp và ghép từ hình vuông",
+      "Gấp một hình vuông theo đường chéo. Hai nửa có thể chồng khít. Nếu tách theo nếp gấp, hai tam giác ghép lại vừa hình vuông ban đầu.",
+      "Gấp tờ giấy vuông. Cắt hoặc xé theo nếp. Ghép lại thành hình vuông rồi đổi vị trí hai mảnh để tạo một tam giác lớn.",
+      "Ghép hình vuông theo hai cạnh dài nhất. Để tạo tam giác lớn, áp hai cạnh góc vuông bằng nhau, hai góc vuông ở cùng điểm và hai mảnh ở hai phía đường ghép."
+    ],
+    [
+      "12",
+      "Chọn đồ vật để xếp chồng",
+      "Tìm hai mặt phẳng làm chỗ tựa. So đáy và mặt trên trước khi chọn chiều đặt.",
+      "Dùng hai hộp chữ nhật tạo một chồng đứng vững. Thử thay hộp dưới bằng quả bóng và dự đoán kết quả.",
+      "Đặt mặt phẳng lên mặt phẳng giúp chồng hộp đứng. Mặt cong của bóng khiến hộp dễ trượt và bóng dễ lăn."
+    ],
+    [
+      "10",
+      "Đọc cân hai đĩa",
+      "Khi cân hoạt động đúng, đĩa thấp hơn mang vật nặng hơn. Nếu hai đĩa ngang nhau thì hai bên cân bằng.",
+      "Một bên có táo, một bên có lê. Đĩa táo thấp hơn. Vẽ lại chiếc cân và viết quả nào nhẹ hơn.",
+      "Quả lê nhẹ hơn. Đổi hai quả sang hai đĩa, đĩa mang táo vẫn phải thấp hơn."
+    ],
+    [
+      "10",
+      "Ghi khối lượng bằng kg",
+      "Đọc số rồi đọc đơn vị. Cân có màn hình “18 kg” nghĩa là mười tám ki-lô-gam.",
+      "Viết “một trăm linh sáu ki-lô-gam” bằng số và đơn vị. Đọc to 250 kg.",
+      "106 kg. Số đo thứ hai đọc là hai trăm năm mươi ki-lô-gam."
+    ],
+    [
+      "10",
+      "Đọc vạch lít",
+      "Xem đơn vị trên bình trước khi đọc. Lít dùng để biểu thị dung tích hoặc lượng chất lỏng.",
+      "Đọc 15 l, rồi viết bằng số “hai trăm lít”. Hai bình chứa 3 l và 5 l có tổng bao nhiêu lít?",
+      "Mười lăm lít. Viết 200 l. Tổng là 8 l."
+    ],
+    [
+      "9",
+      "Đổi đơn vị độ dài",
+      "1 dm = 10 cm, 1 m = 10 dm, 1 km = 1 000 m. Trước khi cộng, đưa hai độ dài về cùng một đơn vị.",
+      "Tính 2 m 3 dm bằng bao nhiêu dm. Đường dài 1 km còn thiếu bao nhiêu mét nếu mới đi 700 m?",
+      "2 m = 20 dm, cộng thêm 3 dm được 23 dm. Còn 300 m."
+    ],
+    [
+      "11",
+      "Một giờ và một ngày",
+      "Kim phút đi hết vòng trong 60 phút. Từ đầu một ngày đến đầu ngày sau là 24 giờ.",
+      "Một bạn đọc sách từ 9 giờ đến 10 giờ. Bạn đọc mấy phút? Từ 7 giờ sáng hôm nay tới 7 giờ sáng ngày mai là mấy giờ?",
+      "60 phút và 24 giờ."
+    ],
+    [
+      "11",
+      "Tìm ngày trong tháng",
+      "Xem số cuối cùng trên tờ lịch tháng. Không mặc định tháng nào cũng 30 ngày.",
+      "Tháng Ba có 31 ngày. Sinh nhật bạn là ngày 29 tháng Ba. Sau sinh nhật hai ngày là ngày nào? Ngày tiếp theo nữa thuộc tháng nào?",
+      "Sau hai ngày là 31 tháng Ba. Ngày kế là 1 tháng Tư."
+    ],
+    [
+      "11",
+      "Nhận biết mệnh giá",
+      "Trên tờ tiền xem số chỉ mệnh giá cùng chữ đồng. Kích thước hoặc màu sắc riêng lẻ chưa cho biết đủ mệnh giá.",
+      "Quan sát hình tờ tiền trong sách hoặc tờ tiền sẵn có, chỉ vào số mệnh giá rồi đọc. Nếu có hai tờ 2 000 đồng thì bằng bao nhiêu đồng?",
+      "Hai tờ là 4 000 đồng. Với tờ tự chọn, đối chiếu số em đọc với dòng ghi bằng chữ trên tờ tiền."
+    ],
+    [
+      "10",
+      "Thực hành với dụng cụ đo",
+      "Xem cân đã về 0 và đơn vị hiển thị. Khi đong nước đặt bình thẳng trên mặt phẳng, đọc vạch ngang tầm mắt.",
+      "Nếu có dụng cụ, cân một vật, đo một mép sách bằng thước, đong một lượng nước rồi ghi ba kết quả kèm đơn vị. Nếu thiếu một dụng cụ, đánh dấu phần đó để thực hành sau.",
+      "Kiểm mỗi số có đúng đơn vị khối lượng, độ dài hoặc dung tích. Đặt lại dụng cụ rồi đo lần hai để kiểm sự ổn định."
+    ],
+    [
+      "11",
+      "Kim phút ở 3 hoặc 6",
+      "Mỗi số trên vòng đồng hồ cách nhau 5 phút. Kim dài ở 3 là 15 phút, ở 6 là 30 phút. Kim ngắn trôi dần về giờ kế.",
+      "Vẽ đồng hồ chỉ 8 giờ 15 và 8 giờ 30. Ở hình thứ hai kim ngắn nằm chỗ nào?",
+      "Hai kim dài lần lượt ở 3 và 6. Lúc 8 giờ 30 kim ngắn ở giữa 8 và 9."
+    ],
+    [
+      "10",
+      "Cộng đúng đại lượng",
+      "Gộp khối lượng với khối lượng, dung tích với dung tích. Khi độ dài khác đơn vị, đổi trước khi cộng.",
+      "Tính riêng 5 kg + 7 kg, 15 l − 8 l và 1 m + 4 dm theo dm.",
+      "12 kg, 7 l và 14 dm. Phép tính cuối dùng 1 m = 10 dm."
+    ],
+    [
+      "9",
+      "Chọn mốc để ước lượng",
+      "Dùng độ dài đã hình dung được, chẳng hạn thước 20 cm. So vật cần ước lượng với vài lần mốc này trước khi đo.",
+      "Ước lượng chiều rộng mặt bàn bằng số lần chiếc thước. Ghi kết quả trước, rồi đo thật và ghi chênh lệch.",
+      "Nếu em đoán ba chiếc thước 20 cm thì ước lượng là 60 cm. Kết quả thật tùy mặt bàn. So hai số cùng đơn vị."
+    ],
+    [
+      "9",
+      "Đi dọc đường gấp khúc",
+      "Lần theo từng đoạn theo đúng thứ tự và cộng độ dài. Khoảng cách thẳng giữa hai đầu có thể ngắn hơn đường đã đi.",
+      "Một đường gấp khúc gồm ba đoạn liên tiếp dài 5 cm, 7 cm, 4 cm. Tính độ dài cả đường và giải thích vì sao dùng cả ba số.",
+      "5 + 7 + 4 = 16 cm. Đi từ đầu đến cuối phải đi qua đủ ba đoạn."
+    ],
+    [
+      "13",
+      "Từ thí nghiệm đến biểu đồ tranh",
+      "Để thu thập dữ liệu, mỗi lượt đánh một vạch rồi đếm theo loại. Vẽ một chấm cho mỗi lượt nếu chú giải là một chấm ứng với một kết quả.",
+      "Cho hai thẻ đỏ và một thẻ xanh vào túi. Rút 6 lượt, mỗi lượt trả thẻ lại. Ghi màu, vẽ biểu đồ hai hàng rồi mô tả màu xuất hiện nhiều hơn hoặc hai màu bằng nhau. Nếu dùng 2 l nước mỗi lượt tưới, 6 lượt dùng mấy lít? Rút thẻ vàng có thể xảy ra không?",
+      "Hai hàng biểu đồ có tổng 6 chấm. Nhận xét phải theo số em rút thật. Mỗi lượt chắc chắn được đỏ hoặc xanh, từng màu đều có thể xuất hiện, vàng không thể. Sáu lượt tưới dùng 12 l."
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-label="4 by 3 grid map with gate, boxes, and tree">
+  <rect width="360" height="180" rx="14" fill="#f7faf7"/>
+  <g stroke="#9ab09e" stroke-width="1.5" fill="#ffffff">
+    <rect x="52" y="28" width="64" height="42"/><rect x="116" y="28" width="64" height="42"/><rect x="180" y="28" width="64" height="42"/><rect x="244" y="28" width="64" height="42"/>
+    <rect x="52" y="70" width="64" height="42"/><rect x="116" y="70" width="64" height="42"/><rect x="180" y="70" width="64" height="42"/><rect x="244" y="70" width="64" height="42"/>
+    <rect x="52" y="112" width="64" height="42"/><rect x="116" y="112" width="64" height="42"/><rect x="180" y="112" width="64" height="42"/><rect x="244" y="112" width="64" height="42"/>
+  </g>
+  <rect x="64" y="120" width="40" height="26" rx="5" fill="#dcead0" stroke="#173e34" stroke-width="1.5"/>
+  <text x="84" y="137" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#173e34">GATE</text>
+  <rect x="192" y="120" width="40" height="26" rx="5" fill="#63a36f" stroke="#173e34" stroke-width="1.5"/>
+  <text x="212" y="137" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">GREEN</text>
+  <rect x="128" y="78" width="40" height="26" rx="5" fill="#e96b5c" stroke="#173e34" stroke-width="1.5"/>
+  <text x="148" y="95" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">RED</text>
+  <circle cx="276" cy="91" r="14" fill="#7ca246" stroke="#173e34" stroke-width="1.5"/>
+  <text x="276" y="95" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#fff">TREE</text>
+  <text x="180" y="18" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">Grid Map · Follow directions carefully</text>
+</svg>

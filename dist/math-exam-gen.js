@@ -1,0 +1,1437 @@
+/**
+ * Deterministic 500-exam generator for Math Grades 4, 5, 6 (Basic / Advanced / Challenge).
+ * Each (grade, tier, examNo) produces a reproducible, mathematically verified exam paper
+ * with exact answers and step-by-step Vietnamese solutions.
+ */
+
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function gcd(a, b) {
+  a = Math.abs(a);
+  b = Math.abs(b);
+  while (b) { const t = a % b; a = b; b = t; }
+  return a || 1;
+}
+function lcm(a, b) { return Math.abs(a * b) / gcd(a, b); }
+function fracStr(n, d) {
+  const g = gcd(n, d);
+  n /= g; d /= g;
+  if (d < 0) { n = -n; d = -d; }
+  return d === 1 ? String(n) : `${n}/${d}`;
+}
+
+function makeRng(grade, tier, examNo) {
+  const tCode = tier === 'basic' ? 1 : tier === 'advanced' ? 2 : tier === 'challenge' ? 3 : 4;
+  const seed = (grade * 100003 + tCode * 10007 + examNo * 7919) >>> 0;
+  const r = mulberry32(seed);
+  return {
+    int: (min, max) => min + Math.floor(r() * (max - min + 1)),
+    pick: arr => arr[Math.floor(r() * arr.length)],
+    shuffle: arr => {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(r() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+  };
+}
+
+const svgUri = body => 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">${body}</svg>`);
+const svgSquareDMN = side => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="85" y="28" width="140" height="140" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<polygon points="85,168 155,28 225,98" fill="#f8d59b" fill-opacity="0.85" stroke="#b56c2a" stroke-width="2.5"/>` +
+  `<circle cx="155" cy="28" r="4" fill="#173e34"/><circle cx="225" cy="98" r="4" fill="#173e34"/>` +
+  `<text x="72" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">A</text>` +
+  `<text x="230" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">B</text>` +
+  `<text x="230" y="178" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">C</text>` +
+  `<text x="70" y="178" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">D</text>` +
+  `<text x="150" y="19" font-family="sans-serif" font-size="13" font-weight="700" fill="#b56c2a">M</text>` +
+  `<text x="233" y="102" font-family="sans-serif" font-size="13" font-weight="700" fill="#b56c2a">N</text>` +
+  `<text x="16" y="102" font-family="sans-serif" font-size="12" fill="#173e34">${side} cm</text>` +
+  `<text x="135" y="120" font-family="sans-serif" font-size="12" font-weight="700" fill="#7a4b1f">DMN</text>`
+);
+const svgTriangleBMNC = (k1, k2) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="155,24 55,168 265,168" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<polygon points="122,72 210,96 265,168 55,168" fill="#c3e6df" fill-opacity="0.75" stroke="#174c3c" stroke-width="2"/>` +
+  `<text x="151" y="18" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">A</text>` +
+  `<text x="42" y="175" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">B</text>` +
+  `<text x="270" y="175" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">C</text>` +
+  `<text x="104" y="72" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">M</text>` +
+  `<text x="216" y="94" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">N</text>` +
+  `<text x="14" y="45" font-family="sans-serif" font-size="11" fill="#4f6359">AM = 1/${k1} AB</text>` +
+  `<text x="225" y="45" font-family="sans-serif" font-size="11" fill="#4f6359">AN = 1/${k2} AC</text>`
+);
+const svgRhombus = (d1, d2) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="160,26 265,100 160,174 55,100" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="55" y1="100" x2="265" y2="100" stroke="#b56c2a" stroke-dasharray="5 4" stroke-width="2"/>` +
+  `<line x1="160" y1="26" x2="160" y2="174" stroke="#2e6f5b" stroke-dasharray="5 4" stroke-width="2"/>` +
+  `<text x="180" y="94" font-family="sans-serif" font-size="12" fill="#b56c2a">d₁ = ${d1} cm</text>` +
+  `<text x="166" y="152" font-family="sans-serif" font-size="12" fill="#2e6f5b">d₂ = ${d2} cm</text>`
+);
+const svgRect3Squares = p => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="40" y="60" width="80" height="80" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="120" y="60" width="80" height="80" fill="#dcead0" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="200" y="60" width="80" height="80" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<text x="160" y="42" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#173e34">Chu vi hình chữ nhật = ${p} cm</text>` +
+  `<text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Gồm 3 hình vuông bằng nhau ghép liền</text>`
+);
+const svgCutSquare = s => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<path d="M90,34 L145,34 L145,62 L175,62 L175,34 L230,34 L230,174 L90,174 Z" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="145" y="34" width="30" height="28" fill="#fbeee6" stroke="#b56c2a" stroke-dasharray="4 3"/>` +
+  `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#b56c2a">Cắt bỏ 1 ô cạnh 1 cm</text>` +
+  `<text x="45" y="108" font-family="sans-serif" font-size="12" fill="#173e34">${s} cm</text>`
+);
+const svgTwoSquares = side => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="60" y="48" width="100" height="100" fill="#c3e6df" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="160" y="48" width="100" height="100" fill="#f8d59b" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="160" y1="48" x2="160" y2="148" stroke="#173e34" stroke-dasharray="4 4" stroke-width="2"/>` +
+  `<text x="105" y="170" font-family="sans-serif" font-size="12" fill="#173e34">${side} cm</text>` +
+  `<text x="205" y="170" font-family="sans-serif" font-size="12" fill="#173e34">${side} cm</text>` +
+  `<text x="20" y="102" font-family="sans-serif" font-size="12" fill="#173e34">${side} cm</text>`
+);
+const svgSegmentMidpoint = (ab, ac) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<text x="160" y="34" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Đoạn thẳng AB = ${ab} cm (M là trung điểm CB)</text>` +
+  `<line x1="28" y1="100" x2="292" y2="100" stroke="#173e34" stroke-width="3"/>` +
+  `<circle cx="28" cy="100" r="5" fill="#173e34"/><circle cx="110" cy="100" r="5" fill="#173e34"/>` +
+  `<circle cx="201" cy="100" r="6" fill="#c85a32"/><circle cx="292" cy="100" r="5" fill="#173e34"/>` +
+  `<line x1="152" y1="92" x2="158" y2="108" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<line x1="244" y1="92" x2="250" y2="108" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<text x="28" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#173e34">A</text>` +
+  `<text x="110" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#173e34">C</text>` +
+  `<text x="201" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c85a32">M</text>` +
+  `<text x="292" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#173e34">B</text>` +
+  `<text x="69" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2f664b">${ac} cm</text>` +
+  `<text x="155" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">CM = ?</text>` +
+  `<text x="247" y="128" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">MB = CM</text>` +
+  `<line x1="28" y1="154" x2="292" y2="154" stroke="#4f6359" stroke-width="1.5" stroke-dasharray="5 4"/>` +
+  `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Cả đoạn AB = ${ab} cm · Hai gạch đỏ biểu thị CM = MB</text>`
+);
+const svgYardFlowerbed = (a, b) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="48" y="40" width="212" height="118" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="124" y="69" width="60" height="60" fill="#f7e3b5" stroke="#b37422" stroke-width="2.5"/>` +
+  `<text x="154" y="28" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Dài ${a} m</text>` +
+  `<text x="270" y="102" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">${b} m</text>` +
+  `<text x="154" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#7a4c11">Bồn hoa</text>` +
+  `<text x="154" y="112" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#7a4c11">2 m × 2 m</text>` +
+  `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Tính diện tích phần sân màu xanh còn lại</text>`
+);
+const svgRect = (l, w, unit = 'cm', caption = 'Hình chữ nhật') => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="64" y="48" width="176" height="104" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<text x="152" y="36" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Chiều dài = ${l} ${unit}</text>` +
+  `<text x="252" y="104" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">${w} ${unit}</text>` +
+  `<text x="160" y="178" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">${caption}</text>`
+);
+const svgRectExtend = (l, add, inc) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="44" y="52" width="156" height="96" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="200" y="52" width="76" height="96" fill="#f7e3b5" stroke="#c85a32" stroke-width="2.5" stroke-dasharray="5 3"/>` +
+  `<text x="122" y="40" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Dài ban đầu = ${l} cm</text>` +
+  `<text x="238" y="40" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c85a32">+${add} cm</text>` +
+  `<text x="238" y="104" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#8a4715">+${inc} cm²</text>` +
+  `<text x="122" y="104" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#173e34">S ban đầu = ?</text>` +
+  `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Giữ nguyên chiều rộng, tăng dài thêm ${add} cm</text>`
+);
+const svgParallelogram = (base, h) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="88,46 268,46 232,148 52,148" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="114" y1="46" x2="114" y2="148" stroke="#c85a32" stroke-width="2.5" stroke-dasharray="5 4"/>` +
+  `<polyline points="114,136 126,136 126,148" fill="none" stroke="#c85a32" stroke-width="2"/>` +
+  `<text x="122" y="102" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">h = ${h} cm</text>` +
+  `<text x="145" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Đáy = ${base} cm</text>`
+);
+const svgTwoSquaresGate = (side, gate) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="64" y="44" width="96" height="96" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="160" y="44" width="96" height="96" fill="#d8ebcf" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="160" y1="44" x2="160" y2="140" stroke="#4f6359" stroke-dasharray="4 4" stroke-width="2"/>` +
+  `<line x1="116" y1="140" x2="152" y2="140" stroke="#f7faf7" stroke-width="5"/>` +
+  `<line x1="116" y1="140" x2="152" y2="140" stroke="#c85a32" stroke-width="3" stroke-dasharray="4 3"/>` +
+  `<text x="134" y="158" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c85a32">Cổng ${gate} m</text>` +
+  `<text x="112" y="34" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">${side} m</text>` +
+  `<text x="208" y="34" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">${side} m</text>` +
+  `<text x="266" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">${side} m</text>` +
+  `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4f6359">Chỉ rào đường bao ngoài, trừ phần cổng ${gate} m</text>`
+);
+const svgTriangleBasic = (base, h) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="150,36 266,150 54,150" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="150" y1="36" x2="150" y2="150" stroke="#c85a32" stroke-width="2.5" stroke-dasharray="5 4"/>` +
+  `<polyline points="150,138 162,138 162,150" fill="none" stroke="#c85a32" stroke-width="2"/>` +
+  `<text x="160" y="102" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">h = ${h} cm</text>` +
+  `<text x="160" y="174" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Đáy = ${base} cm</text>`
+);
+const svgTrapezoidBasic = (a, b, h) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="104,46 216,46 264,148 56,148" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<line x1="104" y1="46" x2="104" y2="148" stroke="#c85a32" stroke-width="2.5" stroke-dasharray="5 4"/>` +
+  `<polyline points="104,136 116,136 116,148" fill="none" stroke="#c85a32" stroke-width="2"/>` +
+  `<text x="160" y="34" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Đáy bé = ${a} m</text>` +
+  `<text x="114" y="102" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">h = ${h} m</text>` +
+  `<text x="160" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Đáy lớn = ${b} m</text>`
+);
+const svgCuboid = (l, w, h, unit = 'cm', caption = 'Hình hộp chữ nhật') => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="74,72 204,72 246,42 116,42" fill="#d8ebcf" stroke="#173e34" stroke-width="2"/>` +
+  `<polygon points="204,72 246,42 246,124 204,154" fill="#c3dec0" stroke="#173e34" stroke-width="2"/>` +
+  `<rect x="74" y="72" width="130" height="82" fill="#edf5e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<text x="139" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">Dài ${l} ${unit}</text>` +
+  `<text x="234" y="152" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2f664b">Rộng ${w} ${unit}</text>` +
+  `<text x="254" y="88" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c85a32">Cao ${h} ${unit}</text>` +
+  `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">${caption}</text>`
+);
+const svgCircleBasic = r => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<circle cx="160" cy="96" r="64" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<circle cx="160" cy="96" r="4" fill="#c85a32"/>` +
+  `<line x1="160" y1="96" x2="224" y2="96" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<text x="192" y="86" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">r = ${r} cm</text>` +
+  `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hình tròn tâm O, bán kính r = ${r} cm (π = 3,14)</text>`
+);
+const svgCubeBasic = (s, caption = 'Hình lập phương') => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="104,70 188,70 222,42 138,42" fill="#f7e3b5" stroke="#8a5a1e" stroke-width="2"/>` +
+  `<polygon points="188,70 222,42 222,126 188,154" fill="#ecd092" stroke="#8a5a1e" stroke-width="2"/>` +
+  `<rect x="104" y="70" width="84" height="84" fill="#fbf0d5" stroke="#8a5a1e" stroke-width="2.5"/>` +
+  `<text x="146" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#6f4b18">Cạnh = ${s}</text>` +
+  `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">${caption}</text>`
+);
+const svgCubeRow = (a, s) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="46" y="76" width="54" height="54" fill="#e2efd4" stroke="#173e34" stroke-width="2"/>` +
+  `<rect x="100" y="76" width="54" height="54" fill="#d8ebcf" stroke="#173e34" stroke-width="2"/>` +
+  `<rect x="154" y="76" width="54" height="54" fill="#e2efd4" stroke="#173e34" stroke-width="2"/>` +
+  `<rect x="208" y="76" width="54" height="54" fill="#d8ebcf" stroke="#173e34" stroke-width="2"/>` +
+  `<polygon points="46,76 262,76 284,56 68,56" fill="#c3dec0" stroke="#173e34" stroke-width="2"/>` +
+  `<polygon points="262,76 284,56 284,110 262,130" fill="#a8cca4" stroke="#173e34" stroke-width="2"/>` +
+  `<text x="160" y="38" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Xếp ${a} khối lập phương cạnh ${s} cm thành 1 hàng</text>` +
+  `<text x="160" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Các mặt ghép sát nhau bị che khuất bên trong</text>`
+);
+const svgExpandSquare = added => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="86" y="42" width="110" height="110" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="196" y="42" width="26" height="110" fill="#f7e3b5" stroke="#c85a32" stroke-width="2"/>` +
+  `<rect x="86" y="152" width="110" height="26" fill="#f7e3b5" stroke="#c85a32" stroke-width="2"/>` +
+  `<rect x="196" y="152" width="26" height="26" fill="#f2b880" stroke="#c85a32" stroke-width="2"/>` +
+  `<text x="141" y="102" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Sân cũ (? × ?)</text>` +
+  `<text x="160" y="26" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c85a32">Phần viền màu cam thêm đúng ${added} ô</text>`
+);
+const svgMidpointSimple = ab => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<line x1="40" y1="98" x2="280" y2="98" stroke="#173e34" stroke-width="3"/>` +
+  `<circle cx="40" cy="98" r="5" fill="#173e34"/><circle cx="160" cy="98" r="6" fill="#c85a32"/><circle cx="280" cy="98" r="5" fill="#173e34"/>` +
+  `<line x1="97" y1="90" x2="103" y2="106" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<line x1="217" y1="90" x2="223" y2="106" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<text x="40" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#173e34">A</text>` +
+  `<text x="160" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c85a32">M</text>` +
+  `<text x="280" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#173e34">B</text>` +
+  `<text x="100" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">AM = ?</text>` +
+  `<text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6359">Cả đoạn AB = ${ab} cm · M là trung điểm (AM = MB)</text>`
+);
+const svgSuppAngles = ang => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<line x1="36" y1="146" x2="284" y2="146" stroke="#173e34" stroke-width="3"/>` +
+  `<line x1="160" y1="146" x2="226" y2="54" stroke="#c85a32" stroke-width="3"/>` +
+  `<circle cx="160" cy="146" r="4.5" fill="#173e34"/>` +
+  `<path d="M 196 146 A 36 36 0 0 0 181 117" fill="none" stroke="#2f664b" stroke-width="2.5"/>` +
+  `<path d="M 181 117 A 36 36 0 0 0 124 146" fill="none" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<text x="218" y="130" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2f664b">${ang}°</text>` +
+  `<text x="116" y="124" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c85a32">?°</text>` +
+  `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hai góc kề bù tạo thành đường thẳng (tổng 180°)</text>`
+);
+const svgCollinearPoints = n => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<line x1="28" y1="100" x2="292" y2="100" stroke="#173e34" stroke-width="2.5"/>` +
+  `<circle cx="52" cy="100" r="5" fill="#c85a32"/><circle cx="100" cy="100" r="5" fill="#c85a32"/>` +
+  `<circle cx="148" cy="100" r="5" fill="#c85a32"/><circle cx="220" cy="100" r="5" fill="#c85a32"/><circle cx="268" cy="100" r="5" fill="#c85a32"/>` +
+  `<text x="184" y="96" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#4f6359">…</text>` +
+  `<text x="52" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₁</text>` +
+  `<text x="100" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₂</text>` +
+  `<text x="148" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₃</text>` +
+  `<text x="268" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A${n}</text>` +
+  `<text x="160" y="150" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">${n} điểm phân biệt trên cùng 1 đường thẳng</text>`
+);
+const svgGridSquares = n => {
+  const size = 120, x0 = 100, y0 = 32, step = size / n;
+  let lines = '';
+  for (let i = 0; i <= n; i++) {
+    lines += `<line x1="${x0 + i * step}" y1="${y0}" x2="${x0 + i * step}" y2="${y0 + size}" stroke="#173e34" stroke-width="1.8"/>`;
+    lines += `<line x1="${x0}" y1="${y0 + i * step}" x2="${x0 + size}" y2="${y0 + i * step}" stroke="#173e34" stroke-width="1.8"/>`;
+  }
+  return svgUri(
+    `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+    `<rect x="${x0}" y="${y0}" width="${size}" height="${size}" fill="#e2efd4"/>` + lines +
+    `<text x="160" y="178" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Lưới ô vuông ${n} × ${n} — đếm mọi cỡ hình vuông</text>`
+  );
+};
+const svgTriangleRays = rays => {
+  let raySvg = '';
+  const segs = rays + 1;
+  for (let i = 1; i <= rays; i++) {
+    const bx = 56 + (208 * i) / segs;
+    raySvg += `<line x1="160" y1="34" x2="${bx.toFixed(1)}" y2="148" stroke="#c85a32" stroke-width="2"/>`;
+  }
+  return svgUri(
+    `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+    `<polygon points="160,34 264,148 56,148" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+    raySvg +
+    `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">Kẻ ${rays} đoạn từ đỉnh xuống đáy (tạo ${segs} đoạn đáy)</text>`
+  );
+};
+const svgCircleInSquare = r => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="96" y="34" width="128" height="128" fill="#f7e3b5" stroke="#173e34" stroke-width="2.5"/>` +
+  `<circle cx="160" cy="98" r="64" fill="#e2efd4" stroke="#2f664b" stroke-width="2.5"/>` +
+  `<line x1="160" y1="98" x2="224" y2="98" stroke="#c85a32" stroke-width="2.5"/>` +
+  `<text x="192" y="90" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c85a32">r=${r}</text>` +
+  `<text x="234" y="102" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">${2 * r} cm</text>` +
+  `<text x="160" y="184" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a4715">Tính diện tích 4 góc màu vàng ngoài hình tròn</text>`
+);
+
+function inferMathMethod(prompt, solution, image) {
+  const txt = `${prompt} ${solution}`.toLowerCase();
+  if (image || /diện tích|chu vi|tam giác|hình vuông|hình chữ nhật|hình tròn|hình thang|lập phương|góc/.test(txt)) return 'measure';
+  if (/ngược|ban đầu|trước khi|lúc đầu/.test(txt)) return 'reverse';
+  if (/tỉ số|phần trăm|tuổi|sơ đồ|lớn hơn|bé hơn|hiệu/.test(txt)) return 'diagram';
+  if (/quy luật|dãy số|chia hết|số dư|tận cùng|mod|lũy thừa/.test(txt)) return 'pattern';
+  if (/có bao nhiêu cách|tổ hợp|bắt tay|tô màu|dirichlet|lập số|ước|bội|tối đa|nhỏ nhất|lớn nhất/.test(txt)) return 'table';
+  return 'group';
+}
+function qItem(id, grade, tier, prompt, answer, solution, label = 'Kết quả', hint = 'Đọc kỹ dữ kiện, viết phép tính rõ ràng rồi thử lại kết quả.', image = '', imageAlt = '') {
+  const tierCode = tier === 'basic' ? 'C' : tier === 'advanced' ? 'V' : tier === 'challenge' ? 'N' : 'T';
+  const tierLabel = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : tier === 'challenge' ? 'Thử thách - Trường chuyên' : 'Đột phá';
+  return {
+    id,
+    grade,
+    unit: `MX${grade}`,
+    subject: 'math',
+    mathBankExam: true,
+    method: inferMathMethod(prompt, solution, image),
+    tier: tierCode,
+    level: tierLabel,
+    prompt,
+    image,
+    imageAlt,
+    labels: [label],
+    answers: [String(answer)],
+    solution,
+    why: `Đề luyện Toán lớp ${grade} (${tierLabel}) — sinh từ ngân hàng dạng bài chuẩn.`,
+    hints: [hint, 'Kiểm tra lại đơn vị và thứ tự phép tính.', 'Thử thay đáp số ngược lại vào đề để kiểm chứng.']
+  };
+}
+
+// ==================== GRADE 4 GENERATORS ====================
+const G4_BASIC = [
+  (rng, id) => {
+    const a = rng.int(12500, 48900), b = rng.int(11400, 39800);
+    return qItem(id, 4, 'basic', `Tính tổng: ${a} + ${b} = ?`, a + b, `Đặt tính cộng thẳng hàng: ${a} + ${b} = ${a + b}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(45000, 95000), b = rng.int(12000, 44000);
+    return qItem(id, 4, 'basic', `Tính hiệu: ${a} − ${b} = ?`, a - b, `Đặt tính trừ thẳng hàng: ${a} − ${b} = ${a - b}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(112, 485), b = rng.int(12, 39);
+    return qItem(id, 4, 'basic', `Tính tích: ${a} × ${b} = ?`, a * b, `Nhân từng chữ số rồi cộng các tích riêng: ${a} × ${b} = ${a * b}.`);
+  },
+  (rng, id) => {
+    const b = rng.int(12, 36), q = rng.int(24, 95), a = b * q;
+    return qItem(id, 4, 'basic', `Tính thương: ${a} : ${b} = ?`, q, `Vì ${b} × ${q} = ${a} nên ${a} : ${b} = ${q}.`);
+  },
+  (rng, id) => {
+    const d = rng.pick([5, 6, 7, 8, 9, 12]), a = rng.int(1, d - 1), b = rng.int(1, d - 1);
+    return qItem(id, 4, 'basic', `Tính tổng hai phân số cùng mẫu (rút gọn nếu cần): ${a}/${d} + ${b}/${d}`, fracStr(a + b, d), `Cộng tử giữ nguyên mẫu: (${a} + ${b})/${d} = ${a + b}/${d} = ${fracStr(a + b, d)}.`);
+  },
+  (rng, id) => {
+    const d1 = rng.pick([2, 3, 4, 5]), k = rng.int(2, 4), d2 = d1 * k;
+    const a = rng.int(1, d1 - 1), b = rng.int(1, d2 - 1);
+    const num = a * k + b;
+    return qItem(id, 4, 'basic', `Tính tổng hai phân số (nhập phân số tối giản): ${a}/${d1} + ${b}/${d2}`, fracStr(num, d2), `Quy đồng mẫu chung ${d2}: ${a * k}/${d2} + ${b}/${d2} = ${num}/${d2} = ${fracStr(num, d2)}.`);
+  },
+  (rng, id) => {
+    const w = rng.int(6, 18), l = w + rng.int(4, 15);
+    return qItem(id, 4, 'basic', `Một hình chữ nhật có chiều dài ${l} cm và chiều rộng ${w} cm. Tính chu vi hình chữ nhật (cm).`, 2 * (l + w), `Chu vi = (${l} + ${w}) × 2 = ${2 * (l + w)} cm.`, 'Chu vi (cm)', 'Chu vi hình chữ nhật = (dài + rộng) × 2.', svgRect(l, w, 'cm', 'Tính chu vi (đường bao xung quanh)'), `Hình chữ nhật dài ${l} cm rộng ${w} cm`);
+  },
+  (rng, id) => {
+    const w = rng.int(5, 16), l = w + rng.int(3, 14);
+    return qItem(id, 4, 'basic', `Một mảnh vườn hình chữ nhật dài ${l} m, rộng ${w} m. Tính diện tích mảnh vườn (m²).`, l * w, `Diện tích = ${l} × ${w} = ${l * w} m².`, 'Diện tích (m²)', 'Diện tích hình chữ nhật = dài × rộng.', svgRect(l, w, 'm', 'Tính diện tích mảnh vườn'), `Mảnh vườn chữ nhật dài ${l} m rộng ${w} m`);
+  },
+  (rng, id) => {
+    const avg = rng.int(18, 45), d1 = rng.int(2, 9), d2 = rng.int(1, 7);
+    const x1 = avg - d1, x2 = avg + d2, x3 = avg + d1 - d2;
+    return qItem(id, 4, 'basic', `Tìm trung bình cộng của ba số: ${x1}, ${x2} và ${x3}.`, avg, `Tổng ba số là ${x1 + x2 + x3}. Trung bình cộng = ${x1 + x2 + x3} : 3 = ${avg}.`);
+  },
+  (rng, id) => {
+    const small = rng.int(14, 48), diff = rng.int(6, 28), big = small + diff, sum = small + big;
+    return qItem(id, 4, 'basic', `Tổng của hai số là ${sum}, hiệu của hai số là ${diff}. Tìm số lớn.`, big, `Số lớn = (Tổng + Hiệu) : 2 = (${sum} + ${diff}) : 2 = ${big}.`);
+  },
+  (rng, id) => {
+    const h = rng.int(2, 6), m = rng.int(10, 50);
+    return qItem(id, 4, 'basic', `Đổi sang phút: ${h} giờ ${m} phút = ? phút.`, h * 60 + m, `1 giờ = 60 phút ⇒ ${h} × 60 + ${m} = ${h * 60 + m} phút.`, 'Số phút');
+  },
+  (rng, id) => {
+    const t = rng.int(2, 8), kg = rng.int(15, 95);
+    return qItem(id, 4, 'basic', `Đổi sang ki-lô-gam: ${t} tạ ${kg} kg = ? kg.`, t * 100 + kg, `1 tạ = 100 kg ⇒ ${t} × 100 + ${kg} = ${t * 100 + kg} kg.`, 'Số kg');
+  }
+];
+
+const G4_ADV = [
+  (rng, id) => {
+    const d = rng.pick([3, 4, 5, 6, 8]), n = rng.int(2, d - 1), unit = rng.int(6, 18), total = d * unit;
+    return qItem(id, 4, 'advanced', `Một thùng có ${total} lít dầu. Người ta lấy ra ${n}/${d} số dầu đó. Hỏi trong thùng còn lại bao nhiêu lít dầu?`, total - n * unit, `Số dầu lấy ra: ${total} × ${n}/${d} = ${n * unit} lít. Còn lại: ${total} − ${n * unit} = ${total - n * unit} lít.`, 'Số lít còn lại');
+  },
+  (rng, id) => {
+    const p1 = rng.int(2, 5), p2 = p1 + rng.int(1, 4), part = rng.int(5, 16), sum = (p1 + p2) * part;
+    return qItem(id, 4, 'advanced', `Hai kho chứa tất cả ${sum} tấn thóc. Tỉ số thóc giữa kho thứ nhất và kho thứ hai là ${p1} : ${p2}. Hỏi kho thứ nhất chứa bao nhiêu tấn thóc?`, p1 * part, `Tổng số phần bằng nhau: ${p1} + ${p2} = ${p1 + p2}. Một phần: ${sum} : ${p1 + p2} = ${part}. Kho thứ nhất: ${p1} × ${part} = ${p1 * part} tấn.`, 'Số tấn');
+  },
+  (rng, id) => {
+    const p1 = rng.int(2, 4), p2 = p1 + rng.int(2, 4), part = rng.int(4, 15), diff = (p2 - p1) * part;
+    return qItem(id, 4, 'advanced', `Hiệu của hai số là ${diff}. Số bé bằng ${p1}/${p2} số lớn. Tìm số lớn.`, p2 * part, `Hiệu số phần: ${p2} − ${p1} = ${p2 - p1} phần ứng với ${diff}. Một phần = ${part} ⇒ số lớn = ${p2} × ${part} = ${p2 * part}.`);
+  },
+  (rng, id) => {
+    const d1 = rng.int(6, 16) * 2, d2 = rng.int(5, 14) * 2;
+    return qItem(id, 4, 'advanced', `Một hình thoi có độ dài hai đường chéo lần lượt là ${d1} cm và ${d2} cm. Tính diện tích hình thoi (cm²).`, (d1 * d2) / 2, `Diện tích hình thoi = (${d1} × ${d2}) : 2 = ${(d1 * d2) / 2} cm².`, 'Diện tích (cm²)', 'Diện tích hình thoi bằng nửa tích hai đường chéo.', svgRhombus(d1, d2), `Hình thoi có hai đường chéo ${d1} cm và ${d2} cm`);
+  },
+  (rng, id) => {
+    const n1 = rng.int(3, 7), price = rng.int(7, 19), n2 = n1 + rng.int(2, 6);
+    return qItem(id, 4, 'advanced', `Mua ${n1} quyển vở cùng loại hết ${n1 * price} nghìn đồng. Hỏi mua ${n2} quyển vở như thế hết bao nhiêu nghìn đồng?`, n2 * price, `Giá 1 quyển: ${n1 * price} : ${n1} = ${price} nghìn. Mua ${n2} quyển hết ${n2} × ${price} = ${n2 * price} nghìn.`, 'Số nghìn đồng');
+  },
+  (rng, id) => {
+    const start = rng.int(2, 9), step = rng.int(3, 7), n = rng.int(12, 25);
+    const nth = start + (n - 1) * step;
+    return qItem(id, 4, 'advanced', `Cho dãy số cách đều: ${start}, ${start + step}, ${start + 2 * step}, … Tìm số hạng thứ ${n} của dãy.`, nth, `Khoảng cách là ${step}. Số hạng thứ ${n} = ${start} + (${n} − 1) × ${step} = ${nth}.`);
+  },
+  (rng, id) => {
+    const init = rng.int(12, 36) * 2, give = rng.int(4, 15), left = init / 2 - give;
+    return qItem(id, 4, 'advanced', `Lan có một số nhãn vở. Lan cho em một nửa số nhãn, rồi cho thêm ${give} nhãn nữa thì Lan còn lại ${left} nhãn. Hỏi lúc đầu Lan có bao nhiêu nhãn vở?`, init, `Đi ngược từ cuối: trước khi cho thêm ${give} nhãn có ${left} + ${give} = ${init / 2} nhãn (ứng với một nửa). Lúc đầu có ${init / 2} × 2 = ${init} nhãn.`);
+  },
+  (rng, id) => {
+    const side = rng.int(4, 11);
+    return qItem(id, 4, 'advanced', `Ghép sát 2 hình vuông bằng nhau cạnh ${side} cm thành một hình chữ nhật. Tính chu vi hình chữ nhật mới (cm).`, 6 * side, `Hình chữ nhật mới dài ${2 * side} cm, rộng ${side} cm ⇒ chu vi = 6 × ${side} = ${6 * side} cm.`, 'Chu vi (cm)', 'Cạnh ghép ở giữa không nằm ngoài đường bao.', svgTwoSquares(side), `Hai hình vuông cạnh ${side} cm ghép thành hình chữ nhật`);
+  },
+  (rng, id) => {
+    const a = rng.int(15, 45), b = rng.int(3, 9), c = rng.int(11, 29);
+    const val = a * (b + c);
+    return qItem(id, 4, 'advanced', `Tính nhanh giá trị biểu thức: ${a} × ${b} + ${a} × ${c}`, val, `Đặt thừa số chung: ${a} × (${b} + ${c}) = ${a} × ${b + c} = ${val}.`);
+  },
+  (rng, id) => {
+    const n = rng.int(6, 15);
+    const sum = (n * (n + 1)) / 2;
+    return qItem(id, 4, 'advanced', `Tính tổng các số tự nhiên liên tiếp từ 1 đến ${n}.`, sum, `Ghép cặp đầu–cuối: (1 + ${n}) × ${n} : 2 = ${sum}.`);
+  },
+  (rng, id) => {
+    const base = rng.int(8, 22), h = rng.int(5, 14);
+    return qItem(id, 4, 'advanced', `Một hình bình hành có độ dài đáy ${base} cm và chiều cao ${h} cm. Tính diện tích hình bình hành (cm²).`, base * h, `Diện tích hình bình hành = đáy × chiều cao = ${base} × ${h} = ${base * h} cm².`, 'Diện tích (cm²)', 'Diện tích hình bình hành = đáy × chiều cao.', svgParallelogram(base, h), `Hình bình hành đáy ${base} cm cao ${h} cm`);
+  },
+  (rng, id) => {
+    const d = rng.pick([3, 4, 5]), x = rng.int(5, 15), rem = (d - 1) * x;
+    return qItem(id, 4, 'advanced', `Sau khi đọc 1/${d} số trang sách, An còn lại ${rem} trang chưa đọc. Hỏi quyển sách có bao nhiêu trang?`, d * x, `${rem} trang ứng với ${d - 1}/${d} quyển sách ⇒ 1 phần là ${x} trang ⇒ cả quyển có ${d * x} trang.`);
+  }
+];
+
+const G4_CHG = [
+  (rng, id) => {
+    // Classic 3-friend doubling backward problem (Ams/Archimedes)
+    const end = rng.int(4, 12) * 4; // divisible by 4
+    const chi0 = end / 2, binh1 = end + chi0, binh0 = binh1 / 2, an0 = end + binh0;
+    const total = end * 3;
+    return qItem(id, 4, 'challenge', `Ba bạn An, Bình, Chi có tổng cộng ${total} viên bi. An cho Bình số bi bằng đúng số bi Bình đang có; sau đó Bình cho Chi số bi bằng đúng số bi Chi đang có thì cả ba bạn có số bi bằng nhau. Hỏi lúc đầu An có mấy viên bi?`, an0, `Cuối cùng mỗi bạn có ${end} bi. Lần ngược: trước khi Bình cho Chi, Chi có ${chi0} và Bình có ${binh1}. Trước khi An cho Bình, Bình có ${binh0} nên An có ${end} + ${binh0} = ${an0} bi.`);
+  },
+  (rng, id) => {
+    // 2-round half + extra backward
+    const left = rng.int(3, 9), e2 = rng.int(1, 5), e1 = rng.int(1, 5);
+    const mid = (left + e2) * 2, init = (mid + e1) * 2;
+    return qItem(id, 4, 'challenge', `Minh cho Tuấn một nửa số thẻ và thêm ${e1} thẻ. Sau đó Minh cho Hùng một nửa số thẻ còn lại và thêm ${e2} thẻ thì Minh còn ${left} thẻ. Lúc đầu Minh có bao nhiêu thẻ?`, init, `Trước lượt Hùng: (${left} + ${e2}) × 2 = ${mid} thẻ. Trước lượt Tuấn: (${mid} + ${e1}) × 2 = ${init} thẻ.`);
+  },
+  (rng, id) => {
+    // Chicken & rabbit / assumption method
+    const chickens = rng.int(4, 14), rabbits = rng.int(3, 12), total = chickens + rabbits, legs = 2 * chickens + 4 * rabbits;
+    return qItem(id, 4, 'challenge', `Một trang trại có tất cả ${total} con gồm gà và thỏ, đếm được tất cả ${legs} chân. Hỏi có bao nhiêu con thỏ?`, rabbits, `Giả sử cả ${total} con đều là gà thì có ${2 * total} chân, thiếu ${legs - 2 * total} chân. Mỗi con thỏ hơn gà 2 chân ⇒ có (${legs - 2 * total}) : 2 = ${rabbits} con thỏ.`);
+  },
+  (rng, id) => {
+    // Case counting: 3-digit numbers divisible by 5 with 0
+    const digits = rng.pick([[0, 1, 2, 5], [0, 1, 3, 5], [0, 2, 4, 5], [0, 1, 2, 3, 5]]);
+    const n = digits.length;
+    const end0 = (n - 1) * (n - 2);
+    const end5 = (n - 2) * (n - 2);
+    return qItem(id, 4, 'challenge', `Từ các chữ số {${digits.join(', ')}} lập được bao nhiêu số có 3 chữ số khác nhau và chia hết cho 5?`, end0 + end5, `Tận cùng 0 có ${n - 1} × ${n - 2} = ${end0} số. Tận cùng 5 có ${n - 2} × ${n - 2} = ${end5} số (hàng trăm khác 0 và 5). Tổng ${end0 + end5} số.`);
+  },
+  (rng, id) => {
+    // Age problem
+    const diff = rng.int(22, 32), k = rng.pick([3, 4, 5]);
+    // Ensure diff divisible by (k-1)
+    const adjDiff = Math.ceil(diff / (k - 1)) * (k - 1);
+    const childNow = adjDiff / (k - 1) - rng.int(1, 3);
+    const years = adjDiff / (k - 1) - childNow;
+    const momNow = childNow + adjDiff;
+    return qItem(id, 4, 'challenge', `Hiện nay mẹ ${momNow} tuổi và con ${childNow} tuổi. Hỏi sau mấy năm nữa thì tuổi mẹ gấp ${k} lần tuổi con?`, years, `Hiệu số tuổi không đổi là ${adjDiff}. Khi tuổi mẹ gấp ${k} lần tuổi con, tuổi con là ${adjDiff} : (${k} − 1) = ${adjDiff / (k - 1)} ⇒ sau ${years} năm nữa.`);
+  },
+  (rng, id) => {
+    // Cut square perimeter increase
+    const s = rng.int(5, 12);
+    return qItem(id, 4, 'challenge', `Một hình vuông cạnh ${s} cm được ghép từ các ô vuông nhỏ cạnh 1 cm. Nếu cắt bỏ đúng 1 ô vuông nhỏ nằm ở giữa cạnh trên (không phải ô góc) thì chu vi hình mới là bao nhiêu cm?`, 4 * s + 2, `Chu vi ban đầu là ${4 * s} cm. Bỏ 1 ô ở giữa cạnh mất 1 đoạn 1 cm nhưng lộ thêm 3 đoạn 1 cm ⇒ chu vi tăng 2 cm thành ${4 * s + 2} cm.`, 'Chu vi mới (cm)', 'Đếm số đoạn bị mất và số đoạn mới lộ ra.', svgCutSquare(s), `Hình vuông cạnh ${s} cm cắt bỏ 1 ô ở giữa cạnh trên`);
+  },
+  (rng, id) => {
+    // Book page digits
+    const pages = rng.int(25, 85);
+    const digits = 9 + (pages - 9) * 2;
+    return qItem(id, 4, 'challenge', `Để đánh số trang một cuốn sách dày ${pages} trang (từ trang 1 đến trang ${pages}), cần dùng tất cả bao nhiêu chữ số?`, digits, `Trang 1–9 dùng 9 chữ số. Trang 10–${pages} có ${pages - 9} trang, mỗi trang 2 chữ số ⇒ 9 + ${pages - 9} × 2 = ${digits} chữ số.`);
+  },
+  (rng, id) => {
+    // Handshakes
+    const n = rng.int(5, 12);
+    return qItem(id, 4, 'challenge', `Trong một buổi gặp mặt có ${n} bạn. Mỗi bạn bắt tay đúng một lần với tất cả các bạn còn lại. Hỏi có tất cả bao nhiêu cái bắt tay?`, (n * (n - 1)) / 2, `Mỗi bạn bắt tay với ${n - 1} bạn khác; chia 2 vì mỗi cặp tính hai lần: ${n} × ${n - 1} : 2 = ${(n * (n - 1)) / 2}.`);
+  },
+  (rng, id) => {
+    // Fencing with gate
+    const side = rng.int(4, 10), gate = rng.int(1, 3);
+    return qItem(id, 4, 'challenge', `Hai mảnh vườn hình vuông cạnh ${side} m ghép sát nhau chung trọn một cạnh. Người ta rào xung quanh cả hai mảnh vườn và chừa một cổng rộng ${gate} m. Cần bao nhiêu mét rào?`, 6 * side - gate, `Đường bao ngoài gồm 6 cạnh dài ${side} m = ${6 * side} m. Trừ cổng ${gate} m còn ${6 * side - gate} m.`, 'Số mét rào', 'Đếm số cạnh ngoài của hình chữ nhật ghép (6 cạnh) rồi trừ chiều rộng cổng.', svgTwoSquaresGate(side, gate), `Hai mảnh vườn hình vuông cạnh ${side} m ghép sát nhau có cổng ${gate} m`);
+  },
+  (rng, id) => {
+    // Change making with 2k and 5k
+    const total = rng.pick([20, 30, 40, 50]);
+    const ways = Math.floor(total / 10) + 1;
+    return qItem(id, 4, 'challenge', `Có bao nhiêu cách đổi ${total} nghìn đồng chỉ dùng hai loại tờ 2 nghìn và 5 nghìn đồng (có thể chỉ dùng một loại)?`, ways, `Số tờ 5 nghìn phải là số chẵn (0, 2, 4, …, ${total / 5}) để phần còn lại chia hết cho 2 ⇒ có ${ways} cách.`);
+  },
+  (rng, id) => {
+    // Fraction work backward
+    const d = rng.pick([3, 4, 5]), add = rng.int(5, 15), part = rng.int(6, 16);
+    const rem = (d - 1) * part - add;
+    return qItem(id, 4, 'challenge', `Buổi sáng cửa hàng bán 1/${d} số gạo, buổi chiều bán thêm ${add} kg thì còn lại ${rem} kg. Hỏi lúc đầu cửa hàng có bao nhiêu kg gạo?`, d * part, `Trước buổi chiều còn ${rem} + ${add} = ${(d - 1) * part} kg, ứng với ${d - 1}/${d} số gạo ⇒ lúc đầu có ${d * part} kg.`, 'Số kg');
+  },
+  (rng, id) => {
+    // Rectangle area change
+    const w = rng.int(5, 14), add = rng.int(3, 8), inc = w * add, l = w + rng.int(4, 10);
+    return qItem(id, 4, 'challenge', `Một hình chữ nhật có chiều dài ${l} cm. Nếu tăng chiều dài thêm ${add} cm (giữ nguyên chiều rộng) thì diện tích tăng thêm ${inc} cm². Tính diện tích hình chữ nhật ban đầu (cm²).`, l * w, `Chiều rộng là ${inc} : ${add} = ${w} cm ⇒ diện tích ban đầu = ${l} × ${w} = ${l * w} cm².`, 'Diện tích (cm²)', 'Phần diện tích tăng thêm là 1 hình chữ nhật nhỏ rộng bằng chiều rộng ban đầu.', svgRectExtend(l, add, inc), `Hình chữ nhật dài ${l} cm mở rộng thêm ${add} cm`);
+  }
+];
+
+// ==================== GRADE 5 GENERATORS ====================
+const G5_BASIC = [
+  (rng, id) => {
+    const a = rng.int(12, 85), b = rng.int(15, 75), c = rng.int(1, 9), d = rng.int(1, 9);
+    const ans = ((a * 10 + c) + (b * 10 + d)) / 10;
+    return qItem(id, 5, 'basic', `Tính: ${a},${c} + ${b},${d} = ?`, ans, `Đặt dấu phẩy thẳng cột: ${a},${c} + ${b},${d} = ${String(ans).replace('.', ',')}.`);
+  },
+  (rng, id) => {
+    const b = rng.int(12, 45), a = b + rng.int(5, 35), c = rng.int(1, 9), d = rng.int(1, 9);
+    const ans = ((a * 10 + c) - (b * 10 + d)) / 10;
+    return qItem(id, 5, 'basic', `Tính: ${a},${c} − ${b},${d} = ?`, ans, `Đặt dấu phẩy thẳng cột: ${a},${c} − ${b},${d} = ${String(ans).replace('.', ',')}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(12, 48), b = rng.pick([2, 4, 5, 8]);
+    const ans = (a * b) / 10;
+    return qItem(id, 5, 'basic', `Tính: ${(a / 10).toFixed(1).replace('.', ',')} × ${b} = ?`, ans, `Nhân như số tự nhiên rồi tách 1 chữ số phần thập phân: ${a} × ${b} = ${a * b} ⇒ ${String(ans).replace('.', ',')}.`);
+  },
+  (rng, id) => {
+    const p = rng.pick([10, 20, 25, 30, 40, 50, 75]), base = rng.int(4, 24) * 20;
+    return qItem(id, 5, 'basic', `Tìm ${p}% của ${base}.`, (base * p) / 100, `${base} × ${p} : 100 = ${(base * p) / 100}.`);
+  },
+  (rng, id) => {
+    const base = rng.int(6, 22), h = rng.int(4, 15) * 2;
+    return qItem(id, 5, 'basic', `Tính diện tích hình tam giác có độ dài đáy ${base} cm và chiều cao ${h} cm (cm²).`, (base * h) / 2, `S = (${base} × ${h}) : 2 = ${(base * h) / 2} cm².`, 'Diện tích (cm²)', 'Diện tích tam giác = (đáy × chiều cao) : 2.', svgTriangleBasic(base, h), `Tam giác đáy ${base} cm cao ${h} cm`);
+  },
+  (rng, id) => {
+    const a = rng.int(6, 16), b = a + rng.int(4, 12), h = rng.int(3, 10) * 2;
+    return qItem(id, 5, 'basic', `Một hình thang có hai đáy dài ${a} m và ${b} m, chiều cao ${h} m. Tính diện tích hình thang (m²).`, ((a + b) * h) / 2, `S = (${a} + ${b}) × ${h} : 2 = ${((a + b) * h) / 2} m².`, 'Diện tích (m²)', 'Diện tích hình thang = (đáy lớn + đáy bé) × chiều cao : 2.', svgTrapezoidBasic(a, b, h), `Hình thang hai đáy ${a} m, ${b} m cao ${h} m`);
+  },
+  (rng, id) => {
+    const l = rng.int(4, 12), w = rng.int(3, 9), h = rng.int(2, 8);
+    return qItem(id, 5, 'basic', `Tính thể tích hình hộp chữ nhật dài ${l} cm, rộng ${w} cm, cao ${h} cm (cm³).`, l * w * h, `V = ${l} × ${w} × ${h} = ${l * w * h} cm³.`, 'Thể tích (cm³)', 'Thể tích hình hộp chữ nhật = dài × rộng × cao.', svgCuboid(l, w, h, 'cm', 'Tính thể tích V = dài × rộng × cao'), `Hình hộp chữ nhật ${l}×${w}×${h} cm`);
+  },
+  (rng, id) => {
+    const v = rng.int(32, 68), t = rng.pick([2, 3, 4, 5]);
+    return qItem(id, 5, 'basic', `Một ô tô đi đều với vận tốc ${v} km/giờ trong ${t} giờ. Tính quãng đường ô tô đi được (km).`, v * t, `s = v × t = ${v} × ${t} = ${v * t} km.`, 'Quãng đường (km)');
+  },
+  (rng, id) => {
+    const r = rng.int(2, 10);
+    const c = Number((2 * r * 3.14).toFixed(2));
+    return qItem(id, 5, 'basic', `Tính chu vi hình tròn có bán kính ${r} cm (lấy π = 3,14).`, c, `C = 2 × ${r} × 3,14 = ${String(c).replace('.', ',')} cm.`, 'Chu vi (cm)', 'Chu vi hình tròn = bán kính × 2 × 3,14.', svgCircleBasic(r), `Hình tròn bán kính ${r} cm`);
+  },
+  (rng, id) => {
+    const ha = rng.int(2, 9), dec = rng.int(1, 9);
+    const m2 = ha * 10000 + dec * 1000;
+    return qItem(id, 5, 'basic', `Đổi sang mét vuông: ${ha},${dec} ha = ? m².`, m2, `1 ha = 10 000 m² ⇒ ${ha},${dec} × 10 000 = ${m2} m².`, 'Số m²');
+  },
+  (rng, id) => {
+    const s = rng.int(2, 7);
+    return qItem(id, 5, 'basic', `Tính diện tích toàn phần của hình lập phương cạnh ${s} cm (cm²).`, 6 * s * s, `Diện tích 1 mặt = ${s} × ${s} = ${s * s} cm². Toàn phần 6 mặt = ${6 * s * s} cm².`, 'Diện tích (cm²)', 'Hình lập phương có 6 mặt vuông bằng nhau.', svgCubeBasic(`${s} cm`, 'Tính diện tích toàn phần (6 mặt)'), `Hình lập phương cạnh ${s} cm`);
+  },
+  (rng, id) => {
+    const a = rng.int(2, 9), b = rng.int(10, 25) * 4;
+    const pct = (a * 100) / (a * 4);
+    const part = rng.pick([1, 2, 3, 4]), whole = rng.pick([5, 10, 20, 25]);
+    const val = (part * 100) / whole;
+    return qItem(id, 5, 'basic', `Tìm tỉ số phần trăm của ${part} và ${whole} (chỉ nhập số, không nhập ký hiệu %).`, val, `${part} : ${whole} × 100% = ${val}%.`, 'Số phần trăm');
+  }
+];
+
+const G5_ADV = [
+  (rng, id) => {
+    const mode = rng.int(0, 3);
+    const item = rng.pick(['chiếc ba lô', 'chiếc xe đạp', 'bộ sách tham khảo', 'chiếc đồng hồ']);
+    if (mode === 0) {
+      const orig = rng.int(6, 25) * 20, disc = rng.pick([15, 20, 25, 30]), after = (orig * (100 - disc)) / 100;
+      return qItem(id, 5, 'advanced', `Giá một ${item} sau khi giảm ${disc}% là ${after} nghìn đồng. Hỏi giá gốc ban đầu là bao nhiêu nghìn đồng?`, orig, `${after} nghìn ứng với ${100 - disc}%. Giá gốc = ${after} : ${100 - disc} × 100 = ${orig} nghìn.`, 'Giá gốc (nghìn)');
+    }
+    if (mode === 1) {
+      const cost = rng.int(5, 20) * 20, profit = rng.pick([15, 20, 25, 30]), sell = (cost * (100 + profit)) / 100;
+      return qItem(id, 5, 'advanced', `Cửa hàng nhập một ${item} với giá ${cost} nghìn đồng. Muốn lãi ${profit}% so với giá nhập thì cửa hàng phải bán với giá bao nhiêu nghìn đồng?`, sell, `Giá bán = ${cost} × (100% + ${profit}%) = ${sell} nghìn đồng.`, 'Giá bán (nghìn)');
+    }
+    if (mode === 2) {
+      const pop = rng.int(20, 80) * 100, rate = rng.pick([2, 4, 5, 10]);
+      const inc = (pop * rate) / 100;
+      return qItem(id, 5, 'advanced', `Đầu năm một thị trấn có ${pop} người. Sau một năm số dân tăng thêm ${rate}%. Hỏi cuối năm thị trấn đó có tất cả bao nhiêu người?`, pop + inc, `Số dân tăng thêm: ${pop} × ${rate}% = ${inc} người ⇒ cuối năm có ${pop + inc} người.`, 'Số dân');
+    }
+    const cost = rng.int(4, 15) * 25, profit = rng.pick([20, 25, 40]), sell = (cost * (100 + profit)) / 100;
+    return qItem(id, 5, 'advanced', `Một ${item} mua vào giá ${cost} nghìn đồng và bán ra giá ${sell} nghìn đồng. Hỏi cửa hàng lãi bao nhiêu phần trăm so với giá mua (chỉ nhập số)?`, profit, `Tiền lãi = ${sell} − ${cost} = ${sell - cost} nghìn. Tỉ lệ lãi = (${sell - cost}) : ${cost} × 100% = ${profit}%.`, 'Số phần trăm');
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 3);
+    const v1 = rng.int(32, 54), v2 = rng.int(38, 60), t = rng.int(2, 5), s = (v1 + v2) * t;
+    if (mode === 0) {
+      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc đi ngược chiều từ A và B cách nhau ${s} km với vận tốc ${v1} km/h và ${v2} km/h. Hỏi sau mấy giờ hai xe gặp nhau?`, t, `Tổng vận tốc: ${v1} + ${v2} = ${v1 + v2} km/h. Thời gian gặp nhau: ${s} : ${v1 + v2} = ${t} giờ.`, 'Số giờ');
+    }
+    if (mode === 1) {
+      return qItem(id, 5, 'advanced', `Xe máy đi từ A (${v1} km/h) và ô tô đi từ B (${v2} km/h) khởi hành cùng lúc ngược chiều nhau trên quãng đường AB dài ${s} km. Chỗ hai xe gặp nhau cách A bao nhiêu km?`, v1 * t, `Thời gian gặp nhau = ${s} : (${v1} + ${v2}) = ${t} giờ ⇒ chỗ gặp cách A: ${v1} × ${t} = ${v1 * t} km.`, 'Khoảng cách (km)');
+    }
+    if (mode === 2) {
+      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc ngược chiều từ A và B cách nhau ${s} km và gặp nhau sau ${t} giờ. Biết xe đi từ A có vận tốc ${v1} km/h, tính vận tốc xe đi từ B (km/h).`, v2, `Tổng vận tốc = ${s} : ${t} = ${v1 + v2} km/h ⇒ vận tốc xe B = ${v1 + v2} − ${v1} = ${v2} km/h.`, 'Vận tốc xe B (km/h)');
+    }
+    const dist = v1 + (v1 + v2) * t;
+    return qItem(id, 5, 'advanced', `Quãng đường AB dài ${dist} km. Xe A (${v1} km/h) đi trước 1 giờ, sau đó xe B (${v2} km/h) mới xuất phát từ B đi ngược chiều về A. Hỏi sau mấy giờ kể từ lúc xe B xuất phát thì hai xe gặp nhau?`, t, `Sau 1 giờ xe A đi được ${v1} km, quãng đường còn lại là ${dist} − ${v1} = ${s} km ⇒ gặp nhau sau ${s} : (${v1} + ${v2}) = ${t} giờ.`, 'Số giờ');
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    const v1 = rng.int(30, 45), diff = rng.int(8, 20), v2 = v1 + diff, t = rng.int(2, 5), gap = diff * t;
+    if (mode === 0) {
+      return qItem(id, 5, 'advanced', `Xe B đi sau xe A ${gap} km và đuổi theo cùng chiều. Vận tốc xe A là ${v1} km/h, xe B là ${v2} km/h. Sau mấy giờ xe B đuổi kịp xe A?`, t, `Hiệu vận tốc: ${v2} − ${v1} = ${diff} km/h. Thời gian đuổi kịp: ${gap} : ${diff} = ${t} giờ.`, 'Số giờ');
+    }
+    if (mode === 1) {
+      return qItem(id, 5, 'advanced', `Lúc 7 giờ, xe đạp (${v1} km/h) đã đi trước xe máy (${v2} km/h) một đoạn ${gap} km trên cùng một đường thẳng. Hỏi khi xe máy đuổi kịp xe đạp thì xe máy đã đi được bao nhiêu km?`, v2 * t, `Thời gian đuổi kịp = ${gap} : (${v2} − ${v1}) = ${t} giờ ⇒ quãng đường xe máy đi được = ${v2} × ${t} = ${v2 * t} km.`, 'Quãng đường (km)');
+    }
+    return qItem(id, 5, 'advanced', `Hai xe đi cùng chiều, xe sau xuất phát cách xe trước ${gap} km và đuổi kịp sau ${t} giờ. Biết vận tốc xe đi trước là ${v1} km/h, tính vận tốc xe đi sau (km/h).`, v2, `Hiệu vận tốc = ${gap} : ${t} = ${diff} km/h ⇒ vận tốc xe sau = ${v1} + ${diff} = ${v2} km/h.`, 'Vận tốc xe sau (km/h)');
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    const side = rng.int(2, 6) * 4;
+    const ans = (side * side * 3) / 8;
+    if (mode === 0) {
+      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm. Lấy M là trung điểm AB, N là trung điểm BC. Tính diện tích tam giác DMN (cm²).`, ans, `S(ABCD) = ${side * side}. Trừ 3 tam giác vuông DAM, MBN, NCD (tổng 5/8 diện tích) còn 3/8 × ${side * side} = ${ans} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ 3 tam giác vuông xung quanh.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với trung điểm M, N và tam giác DMN`);
+    }
+    if (mode === 1) {
+      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD, lấy M là trung điểm AB, N là trung điểm BC. Biết diện tích tam giác DMN bằng ${ans} cm², tính diện tích hình vuông ABCD (cm²).`, side * side, `Tam giác DMN chiếm 3/8 diện tích hình vuông ABCD ⇒ S(ABCD) = ${ans} : 3 × 8 = ${side * side} cm².`, 'Diện tích ABCD (cm²)', 'Tính tỉ số giữa S(DMN) và S(ABCD).', svgSquareDMN('?'), 'Hình vuông ABCD với trung điểm M, N và tam giác DMN');
+    }
+    return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm, M là trung điểm AB và N là trung điểm BC. Hỏi diện tích tam giác DMN chiếm bao nhiêu phần trăm diện tích hình vuông ABCD (nhập số thập phân, ví dụ 12,5)?`, 37.5, `S(DMN) = 3/8 S(ABCD) = 3 : 8 × 100% = 37,5% (không phụ thuộc độ dài cạnh).`, 'Số phần trăm', 'Tính tỉ số diện tích rồi đổi sang phần trăm.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với tam giác DMN`);
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 3);
+    const n = rng.int(3, 7);
+    if (mode === 0) {
+      const twoFaces = 12 * (n - 2);
+      return qItem(id, 5, 'advanced', `Xếp ${n * n * n} khối lập phương đơn vị thành khối lập phương lớn cạnh ${n}, rồi sơn cả 6 mặt ngoài. Có bao nhiêu khối nhỏ được sơn đúng 2 mặt?`, twoFaces, `Các khối sơn 2 mặt nằm trên 12 cạnh (trừ 2 góc mỗi cạnh): 12 × (${n} − 2) = ${twoFaces} khối.`, 'Số khối nhỏ', 'Khối sơn 2 mặt nằm dọc 12 cạnh, trừ 8 khối ở góc.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+    }
+    if (mode === 1) {
+      const zeroFaces = Math.pow(n - 2, 3);
+      return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài của khối lập phương lớn cạnh ${n} (ghép từ ${n * n * n} khối lập phương đơn vị). Có bao nhiêu khối nhỏ KHÔNG bị dính sơn mặt nào?`, zeroFaces, `Các khối không sơn nằm hoàn toàn bên trong lõi cạnh (${n} − 2): (${n} − 2)³ = ${zeroFaces} khối.`, 'Số khối nhỏ', 'Các khối không dính sơn tạo thành lõi lập phương nhỏ bên trong.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+    }
+    if (mode === 2) {
+      const atLeast2 = 12 * (n - 2) + 8;
+      return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài khối lập phương lớn cạnh ${n}. Hỏi có tất cả bao nhiêu khối nhỏ được sơn ÍT NHẤT 2 mặt (tức 2 mặt hoặc 3 mặt)?`, atLeast2, `Có 8 khối góc sơn 3 mặt và 12 × (${n} − 2) khối cạnh sơn 2 mặt ⇒ tổng ${atLeast2} khối.`, 'Số khối nhỏ', 'Cộng số khối ở 8 góc (sơn 3 mặt) với số khối dọc 12 cạnh (sơn 2 mặt).', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+    }
+    const oneFace = 6 * (n - 2) * (n - 2);
+    return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài khối lập phương lớn cạnh ${n}. Có bao nhiêu khối nhỏ được sơn đúng 1 mặt?`, oneFace, `Mỗi mặt có (${n} − 2)² khối ở giữa ⇒ 6 mặt có ${oneFace} khối.`, 'Số khối nhỏ', 'Khối sơn 1 mặt nằm ở giữa 6 mặt, không chạm cạnh ngoài.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    const a = rng.int(4, 10), b = rng.int(3, 8), c = rng.int(2, 6);
+    if (mode === 0) {
+      const surf = 2 * (a * b + b * c + c * a);
+      return qItem(id, 5, 'advanced', `Một thùng tôn CÓ NẮP dạng hình hộp chữ nhật dài ${a} dm, rộng ${b} dm, cao ${c} dm. Tính diện tích tôn cần dùng (dm²).`, surf, `Diện tích toàn phần = 2 × (${a}×${b} + ${b}×${c} + ${c}×${a}) = ${surf} dm².`, 'Diện tích (dm²)', 'Thùng CÓ NẮP gồm diện tích xung quanh cộng 2 mặt đáy.', svgCuboid(a, b, c, 'dm', 'Thùng tôn CÓ NẮP (đủ 6 mặt)'), `Thùng tôn có nắp ${a}×${b}×${c} dm`);
+    }
+    if (mode === 1) {
+      const glass = a * b + 2 * (a + b) * c;
+      return qItem(id, 5, 'advanced', `Một bể cá kính KHÔNG NẮP dạng hình hộp chữ nhật dài ${a} dm, rộng ${b} dm, cao ${c} dm. Tính diện tích kính cần dùng để làm bể (dm²).`, glass, `Diện tích xung quanh 2×(${a}+${b})×${c} = ${2 * (a + b) * c} cộng 1 mặt đáy ${a * b} = ${glass} dm².`, 'Diện tích kính (dm²)', 'Bể KHÔNG NẮP chỉ có 1 mặt đáy (5 mặt tất cả).', svgCuboid(a, b, c, 'dm', 'Bể cá KHÔNG NẮP (chỉ 1 đáy)'), `Bể cá không nắp ${a}×${b}×${c} dm`);
+    }
+    const hWater = rng.int(2, 5), liters = a * b * hWater;
+    return qItem(id, 5, 'advanced', `Một bể hình hộp chữ nhật đáy dài ${a} dm, rộng ${b} dm. Người ta đổ vào bể ${liters} lít nước (1 lít = 1 dm³). Hỏi mực nước trong bể cao bao nhiêu dm?`, hWater, `Diện tích đáy = ${a} × ${b} = ${a * b} dm² ⇒ chiều cao mực nước = ${liters} : ${a * b} = ${hWater} dm.`, 'Chiều cao (dm)', 'Chiều cao mực nước = Thể tích nước : Diện tích đáy.', svgCuboid(a, b, '?', 'dm', `Đổ ${liters} lít nước (1 lít = 1 dm³)`), `Bể nước đáy ${a}×${b} dm`);
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    const a = rng.pick([6, 9, 12]), b = a * 2, together = (2 * a) / 3;
+    const ctx = rng.pick([['Vòi 1', 'vòi 2', 'chảy đầy bể'], ['Đội 1', 'đội 2', 'làm xong đoạn đường'], ['Máy in A', 'máy in B', 'in xong lô sách']]);
+    if (mode === 0) {
+      return qItem(id, 5, 'advanced', `${ctx[0]} làm riêng ${ctx[2]} trong ${a} giờ, ${ctx[1]} làm riêng trong ${b} giờ. Cả hai cùng làm thì sau mấy giờ xong?`, together, `Trong 1 giờ cả hai làm được 1/${a} + 1/${b} = 3/${b} công việc ⇒ xong sau ${b} : 3 = ${together} giờ.`, 'Số giờ');
+    }
+    if (mode === 1) {
+      return qItem(id, 5, 'advanced', `${ctx[0]} và ${ctx[1]} cùng làm thì ${ctx[2]} trong ${together} giờ. Nếu chỉ riêng ${ctx[0]} làm thì mất ${a} giờ. Hỏi riêng ${ctx[1]} làm thì mất mấy giờ?`, b, `Năng suất riêng ${ctx[1]} trong 1 giờ: 1/${together} − 1/${a} = 1/${b} công việc ⇒ cần ${b} giờ.`, 'Số giờ');
+    }
+    const remB = b - 6;
+    return qItem(id, 5, 'advanced', `${ctx[0]} làm riêng xong trong ${a} giờ, ${ctx[1]} làm riêng xong trong ${b} giờ. Cả hai cùng làm 2 giờ rồi ${ctx[0]} nghỉ, ${ctx[1]} làm nốt. Hỏi ${ctx[1]} phải làm thêm mấy giờ?`, remB, `Trong 2 giờ làm chung xong 6/${b} việc, còn ${b - 6}/${b} việc ⇒ ${ctx[1]} làm thêm ${remB} giờ.`, 'Số giờ thêm');
+  },
+  (rng, id) => {
+    const init = rng.int(12, 35) * 4, add = rng.int(8, 25);
+    const left = (init * 3) / 4 + add;
+    const item = rng.pick(['kho gạo', 'thư viện', 'kho vải']);
+    const unit = item === 'kho gạo' ? 'tấn gạo' : item === 'thư viện' ? 'cuốn sách' : 'mét vải';
+    return qItem(id, 5, 'advanced', `Một ${item} xuất đi 25% số lượng rồi nhập thêm ${add} ${unit} thì hiện có ${left} ${unit}. Lúc đầu có bao nhiêu ${unit}?`, init, `Trước khi nhập ${add} có ${left - add}, ứng với 75% (3/4) ban đầu ⇒ lúc đầu có ${init} ${unit}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(2, 6), s = rng.int(3, 9);
+    const totalFaces = 6 * a - 2 * (a - 1);
+    return qItem(id, 5, 'advanced', `Xếp ${a} khối lập phương cạnh ${s} cm thành một hàng thẳng sát mặt nhau. Tính diện tích toàn phần của khối hộp tạo thành (cm²).`, totalFaces * s * s, `Khối mới có ${totalFaces} mặt vuông cạnh ${s} cm lộ ra ngoài ⇒ diện tích = ${totalFaces} × ${s * s} = ${totalFaces * s * s} cm².`, 'Diện tích (cm²)', 'Mỗi chỗ ghép sát che mất 2 mặt vuông.', svgCubeRow(a, s), `Xếp ${a} khối lập phương cạnh ${s} cm thành một hàng`);
+  },
+  (rng, id) => {
+    const p1 = rng.pick([10, 20, 25]), orig = rng.int(5, 20) * 20;
+    const afterUp = (orig * (100 + p1)) / 100;
+    const afterDown = (afterUp * (100 - p1)) / 100;
+    return qItem(id, 5, 'advanced', `Giá một món hàng là ${orig} nghìn đồng. Tháng trước tăng ${p1}%, tháng này lại giảm ${p1}% so với giá đã tăng. Hỏi giá hiện tại là bao nhiêu nghìn đồng?`, afterDown, `Sau tăng ${p1}%: ${afterUp} nghìn. Sau giảm ${p1}%: ${afterUp} × ${100 - p1}% = ${afterDown} nghìn.`, 'Giá hiện tại (nghìn)');
+  },
+  (rng, id) => {
+    const k = rng.int(2, 5), small = rng.int(6, 18), big = k * small;
+    return qItem(id, 5, 'advanced', `Hai số có tỉ số là 1 : ${k} và tổng bằng ${small + big}. Tìm hiệu của hai số đó.`, big - small, `Tổng ${k + 1} phần = ${small + big} ⇒ 1 phần = ${small}. Hiệu = (${k} − 1) × ${small} = ${big - small}.`);
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    const trainLen = rng.int(80, 160), bridgeLen = rng.int(120, 280), speed = rng.pick([10, 12, 15, 20]);
+    const total = Math.ceil((trainLen + bridgeLen) / speed) * speed;
+    const adjBridge = total - trainLen, time = total / speed;
+    if (mode === 0) {
+      return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây đi qua một cây cầu dài ${adjBridge} m. Hỏi từ lúc đầu tàu lên cầu đến lúc toa cuối rời hẳn cầu mất bao nhiêu giây?`, time, `Quãng đường tàu phải đi = ${trainLen} + ${adjBridge} = ${total} m ⇒ thời gian = ${total} : ${speed} = ${time} giây.`, 'Số giây');
+    }
+    if (mode === 1) {
+      return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây đi qua hết một cây cầu trong ${time} giây. Tính chiều dài cây cầu (m).`, adjBridge, `Tổng quãng đường tàu đi trong ${time} giây là ${speed} × ${time} = ${total} m ⇒ chiều dài cầu = ${total} − ${trainLen} = ${adjBridge} m.`, 'Chiều dài cầu (m)');
+    }
+    return qItem(id, 5, 'advanced', `Một đoàn tàu chạy với vận tốc ${speed} m/giây vượt qua một cây cầu dài ${adjBridge} m hết ${time} giây. Tính chiều dài đoàn tàu (m).`, trainLen, `Tổng quãng đường tàu đi = ${speed} × ${time} = ${total} m ⇒ chiều dài tàu = ${total} − ${adjBridge} = ${trainLen} m.`, 'Chiều dài tàu (m)');
+  }
+];
+
+const G5_CHG = [
+  (rng, id) => {
+    // Round-trip average speed / distance
+    const v1 = rng.pick([30, 36, 40, 45]), v2 = rng.pick([45, 50, 60]);
+    const s = lcm(v1, v2) * rng.int(1, 2);
+    const tTotal = s / v1 + s / v2; // exact rational!
+    const tStr = fracStr(s * (v1 + v2), v1 * v2);
+    // Keep tTotal clean half-hour or integer by picking pairs
+    const pairs = [[36, 45, 90, '4 giờ 30 phút'], [30, 60, 60, '3 giờ'], [40, 60, 120, '5 giờ'], [20, 30, 60, '5 giờ'], [24, 40, 120, '8 giờ']];
+    const [a, b, dist, timeTxt] = rng.pick(pairs);
+    const mult = rng.int(1, 2);
+    const realDist = dist * mult;
+    const hrs = (realDist / a + realDist / b);
+    const hrsTxt = Number.isInteger(hrs) ? `${hrs} giờ` : `${Math.floor(hrs)} giờ 30 phút`;
+    return qItem(id, 5, 'challenge', `Một xe đi từ A đến B với vận tốc ${a} km/h rồi quay về A với vận tốc ${b} km/h. Tổng thời gian cả đi và về là ${hrsTxt}. Tính quãng đường AB (km).`, realDist, `Gọi quãng đường là S: S/${a} + S/${b} = ${hrs} ⇒ S = ${realDist} km.`, 'Quãng đường (km)');
+  },
+  (rng, id) => {
+    // Digit insertion: 100a + b = k(10a + b)
+    const cases = [[15, 7], [18, 6], [12, 9]];
+    const [num, k] = rng.pick(cases);
+    return qItem(id, 5, 'challenge', `Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp ${k} lần số ban đầu.`, num, `100a + b = ${k}(10a + b) ⇒ ${(100 - 10 * k)}a = ${k - 1}b ⇒ tìm được số duy nhất là ${num}.`);
+  },
+  (rng, id) => {
+    // 3-class cyclic fraction transfer (Ams/Archimedes)
+    const mult = rng.int(1, 3);
+    const total = 108 * mult, ans = 36 * mult;
+    return qItem(id, 5, 'challenge', `Ba lớp 5A, 5B, 5C trồng tất cả ${total} cây. Lớp 5A chuyển 1/4 số cây cho 5B, rồi 5B chuyển 1/3 số cây hiện có cho 5C, cuối cùng 5C chuyển 1/5 số cây hiện có cho 5A thì ba lớp bằng nhau. Lúc đầu lớp 5A trồng mấy cây?`, ans, `Cuối cùng mỗi lớp có ${36 * mult} cây. Lần ngược từng lượt: trước lượt 3, 5C có ${45 * mult} (chuyển ${9 * mult}) nên 5A có ${27 * mult}; ứng với 3/4 số cây ban đầu của 5A ⇒ lúc đầu 5A có ${ans} cây.`);
+  },
+  (rng, id) => {
+    // Circular colouring
+    const colors = rng.pick([3, 4]);
+    const ways = colors * (colors - 1) * (colors - 1) + colors * (colors - 1) * (colors - 2) * (colors - 2);
+    // For 4 chairs in a circle with c colors: same (1,3): c*(c-1)*(c-1); diff (1,3): c*(c-1)*(c-2)*(c-2)
+    return qItem(id, 5, 'challenge', `Một bàn tròn có 4 ghế đánh số 1, 2, 3, 4 theo vòng tròn. Dùng ${colors} màu khác nhau để tô mỗi ghế một màu sao cho hai ghế cạnh nhau khác màu. Có mấy cách tô?`, ways, `Ghế 1 và 3 cùng màu: ${colors}×${colors - 1}×${colors - 1} = ${colors * (colors - 1) * (colors - 1)}. Ghế 1 và 3 khác màu: ${colors}×${colors - 1}×${colors - 2}×${colors - 2} = ${colors * (colors - 1) * (colors - 2) * (colors - 2)}. Tổng ${ways} cách.`);
+  },
+  (rng, id) => {
+    // Parity case-counting: choose 3 from 1..6 with even sum (or 1..8)
+    const n = rng.pick([6, 8]);
+    const half = n / 2;
+    const c3 = (half * (half - 1) * (half - 2)) / 6;
+    const c1_2 = half * ((half * (half - 1)) / 2);
+    return qItem(id, 5, 'challenge', `Có bao nhiêu cách chọn 3 số khác nhau từ 1 đến ${n} sao cho tổng của ba số đó là số chẵn (không phân biệt thứ tự)?`, c3 + c1_2, `Có ${half} số chẵn và ${half} số lẻ. Chọn 3 số chẵn: ${c3} cách. Chọn 1 chẵn + 2 lẻ: ${half} × ${(half * (half - 1)) / 2} = ${c1_2} cách. Tổng ${c3 + c1_2} cách.`);
+  },
+  (rng, id) => {
+    // Remainder of 2^k mod 3 or 3^k mod 4
+    const exp = rng.int(10, 40) * 2;
+    const odd = rng.pick([0, 1]);
+    const realExp = exp + odd;
+    const ans = odd === 0 ? 1 : 2;
+    return qItem(id, 5, 'challenge', `Tìm số dư khi chia 2^${realExp} cho 3.`, ans, `2 chia 3 dư 2 (hay −1). Với số mũ ${odd === 0 ? 'chẵn' : 'lẻ'} ${realExp}, 2^${realExp} chia 3 dư ${ans}.`, 'Số dư');
+  },
+  (rng, id) => {
+    // Two-day fraction + extra backward
+    const left = rng.int(8, 20), e2 = rng.int(2, 6);
+    // (left + e2) divisible by 2
+    const adjLeft = (left + e2) % 2 === 0 ? left : left + 1;
+    const after1 = ((adjLeft + e2) / 2) * 3;
+    // (after1 + e1) divisible by 3
+    const e1 = 3 - (after1 % 3);
+    const init = ((after1 + e1) / 3) * 4;
+    return qItem(id, 5, 'challenge', `Ngày đầu cửa hàng bán 1/4 số vải và ${e1} m. Ngày thứ hai bán 1/3 số vải còn lại và ${e2} m thì còn ${adjLeft} m. Lúc đầu có bao nhiêu mét vải?`, init, `Trước ngày 2 còn (${adjLeft} + ${e2}) : 2 × 3 = ${after1} m. Trước ngày 1 có (${after1} + ${e1}) : 3 × 4 = ${init} m.`, 'Số mét vải');
+  },
+  (rng, id) => {
+    // 3-digit numbers > 300 div by 5 from {0,1,2,3,5}
+    return qItem(id, 5, 'challenge', `Từ các chữ số {0, 1, 2, 3, 5} lập được bao nhiêu số có 3 chữ số khác nhau lớn hơn 300 và chia hết cho 5?`, 9, `Hàng trăm là 3: tận cùng 0 hoặc 5 (2 cách), hàng chục 3 cách → 6 số. Hàng trăm là 5: tận cùng 0 (1 cách), hàng chục 3 cách → 3 số. Tổng 9 số.`);
+  },
+  (rng, id) => {
+    // Triangular sum extension
+    const n = rng.int(7, 15);
+    return qItem(id, 5, 'challenge', `Một tháp gạch xếp ${n} hàng: hàng trên cùng 1 viên, mỗi hàng dưới nhiều hơn hàng ngay trên 1 viên. Hỏi cả tháp có bao nhiêu viên gạch?`, (n * (n + 1)) / 2, `1 + 2 + … + ${n} = ${n} × ${n + 1} : 2 = ${(n * (n + 1)) / 2} viên.`);
+  },
+  (rng, id) => {
+    // Square expansion
+    const oldSide = rng.int(8, 25);
+    const added = 2 * oldSide + 1;
+    return qItem(id, 5, 'challenge', `Mở rộng một sân hình vuông thêm 1 ô ở cả hai chiều (chiều dài và chiều rộng) thì cần lát thêm ${added} ô vuông đơn vị. Hỏi cạnh sân cũ dài mấy ô?`, oldSide, `Phần thêm gồm 2 dải bằng cạnh cũ và 1 ô góc: 2 × cạnh + 1 = ${added} ⇒ cạnh cũ = ${oldSide} ô.`, 'Cạnh sân cũ (ô)', 'Bỏ 1 ô ở góc ra rồi chia đôi số ô còn lại.', svgExpandSquare(added), `Mở rộng sân vuông thêm ${added} ô`);
+  },
+  (rng, id) => {
+    // Ratio change when adding to one group
+    const unit = rng.int(4, 12), a0 = 2 * unit, b0 = 3 * unit, add = unit; // becomes 3:3 = 1:1
+    return qItem(id, 5, 'challenge', `Tỉ số số sách ngăn trên và ngăn dưới là 2 : 3. Nếu thêm ${add} cuốn vào ngăn trên thì hai ngăn bằng nhau. Hỏi lúc đầu ngăn dưới có bao nhiêu cuốn sách?`, b0, `Hiệu số phần là 3 − 2 = 1 phần, ứng với ${add} cuốn ⇒ ngăn dưới (3 phần) có ${b0} cuốn.`);
+  },
+  (rng, id) => {
+    // Counting digits '3' in odd numbers 1..99
+    const d = rng.pick([1, 3, 5, 7, 9]);
+    return qItem(id, 5, 'challenge', `Đánh số các tủ bằng các số lẻ từ 1 đến 99. Hỏi chữ số ${d} xuất hiện bao nhiêu lần?`, 15, `Hàng đơn vị có 10 lần (${d}, 1${d}, …, 9${d}); hàng chục có 5 lần (${d}1, ${d}3, ${d}5, ${d}7, ${d}9). Tổng 15 lần.`);
+  }
+];
+
+// ==================== GRADE 6 GENERATORS ====================
+const G6_BASIC = [
+  (rng, id) => {
+    const a = rng.int(2, 5), p = rng.int(2, 3), b = rng.int(3, 12), c = rng.int(2, 8);
+    const ans = Math.pow(a, p) + b * c;
+    return qItem(id, 6, 'basic', `Tính giá trị biểu thức: ${a}^${p} + ${b} × ${c}`, ans, `Tính lũy thừa và nhân trước: ${Math.pow(a, p)} + ${b * c} = ${ans}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(6, 25), b = rng.int(6, 25);
+    return qItem(id, 6, 'basic', `Tính tổng hai số nguyên: (−${a}) + ${b}`, b - a, `(−${a}) + ${b} = ${b - a}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(5, 20), b = rng.int(5, 20);
+    return qItem(id, 6, 'basic', `Tính hiệu: (−${a}) − (−${b})`, b - a, `Trừ số âm là cộng số đối: (−${a}) + ${b} = ${b - a}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(3, 12), b = rng.int(2, 9);
+    return qItem(id, 6, 'basic', `Tính tích: (−${a}) × (−${b})`, a * b, `Tích hai số nguyên âm là số dương: ${a} × ${b} = ${a * b}.`);
+  },
+  (rng, id) => {
+    const g = rng.int(3, 9), m1 = rng.pick([2, 3, 5]), m2 = rng.pick([4, 7]);
+    const a = g * m1, b = g * m2;
+    return qItem(id, 6, 'basic', `Tìm ƯCLN(${a}, ${b}).`, gcd(a, b), `Phân tích thừa số nguyên tố của ${a} và ${b} ⇒ ƯCLN(${a}, ${b}) = ${gcd(a, b)}.`);
+  },
+  (rng, id) => {
+    const a = rng.pick([6, 8, 9, 10, 12, 14]), b = rng.pick([8, 12, 15, 16, 18, 20]);
+    return qItem(id, 6, 'basic', `Tìm BCNN(${a}, ${b}).`, lcm(a, b), `BCNN(${a}, ${b}) = (${a} × ${b}) : ƯCLN = ${lcm(a, b)}.`);
+  },
+  (rng, id) => {
+    const x = rng.int(-12, 15), a = rng.int(2, 6), b = rng.int(3, 18), rhs = a * x + b;
+    return qItem(id, 6, 'basic', `Tìm số nguyên x biết: ${a}x + ${b} = ${rhs}`, x, `${a}x = ${rhs} − ${b} = ${rhs - b} ⇒ x = ${x}.`, 'Giá trị x');
+  },
+  (rng, id) => {
+    const d1 = rng.pick([2, 3, 4, 5]), d2 = rng.pick([3, 4, 5, 6]);
+    const n1 = rng.int(1, d1 - 1), n2 = rng.int(1, d2 - 1);
+    const ans = fracStr(n1 * d2 - n2 * d1, d1 * d2);
+    return qItem(id, 6, 'basic', `Tính (nhập phân số tối giản): ${n1}/${d1} − ${n2}/${d2}`, ans, `Quy đồng mẫu: (${n1 * d2} − ${n2 * d1})/${d1 * d2} = ${ans}.`);
+  },
+  (rng, id) => {
+    const ab = rng.int(4, 15) * 2;
+    return qItem(id, 6, 'basic', `Điểm M là trung điểm của đoạn thẳng AB dài ${ab} cm. Tính độ dài đoạn thẳng AM (cm).`, ab / 2, `M là trung điểm AB nên AM = AB : 2 = ${ab / 2} cm.`, 'Độ dài AM (cm)', 'Trung điểm chia đoạn thẳng thành hai phần bằng nhau.', svgMidpointSimple(ab), `Trung điểm M của đoạn AB dài ${ab} cm`);
+  },
+  (rng, id) => {
+    const ang = rng.int(25, 145);
+    return qItem(id, 6, 'basic', `Hai góc kề bù có tổng bằng 180°. Biết một góc bằng ${ang}°, tính số đo góc còn lại (độ).`, 180 - ang, `Góc còn lại = 180° − ${ang}° = ${180 - ang}°.`, 'Số đo (độ)', 'Lấy 180° trừ đi góc đã biết.', svgSuppAngles(ang), `Hai góc kề bù với một góc ${ang} độ`);
+  },
+  (rng, id) => {
+    const n = rng.int(10, 40), a = rng.int(2, 8);
+    return qItem(id, 6, 'basic', `Trong một tập hợp có ${n} phần tử, người ta lấy ra ${a} phần tử khác nhau. Còn lại bao nhiêu phần tử?`, n - a, `${n} − ${a} = ${n - a} phần tử.`);
+  },
+  (rng, id) => {
+    const d = rng.pick([3, 4, 5]), n = rng.int(1, d - 1), m = rng.int(3, 12) * d;
+    return qItem(id, 6, 'basic', `Tính ${n}/${d} của ${m}.`, (m * n) / d, `${m} × ${n}/${d} = ${(m * n) / d}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(12, 35), b = rng.int(15, 45);
+    return qItem(id, 6, 'basic', `Tính nhanh: (−${a}) × 25 + (−${a}) × 75`, -a * 100, `Đặt (−${a}) chung: (−${a}) × (25 + 75) = (−${a}) × 100 = ${-a * 100}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(10, 29), b = rng.int(1, 9);
+    const num = a * 100 + b * 10;
+    const rem = (num) % 9;
+    const digit = (9 - rem) % 9;
+    return qItem(id, 6, 'basic', `Tìm chữ số tận cùng x (0 ≤ x ≤ 9) sao cho số ${a}${b}x chia hết cho 9 (nếu có 2 chữ số thỏa, nhập chữ số nhỏ hơn).`, digit, `Tổng các chữ số đầu là ${String(a * 10 + b).split('').reduce((s, c) => s + Number(c), 0)}. Để chia hết cho 9, chữ số nhỏ nhất là ${digit}.`);
+  },
+  (rng, id) => {
+    const total = rng.int(20, 50), hit = rng.int(5, total - 5);
+    return qItem(id, 6, 'basic', `Tung đồng xu ${total} lần, thấy mặt ngửa xuất hiện ${hit} lần. Tính xác suất thực nghiệm xuất hiện mặt ngửa (nhập phân số tối giản).`, fracStr(hit, total), `Xác suất thực nghiệm = ${hit}/${total} = ${fracStr(hit, total)}.`);
+  }
+];
+
+const G6_ADV = [
+  (rng, id) => {
+    const g = rng.int(4, 12), a = g * rng.pick([2, 3, 5]), b = g * rng.pick([4, 7]);
+    return qItem(id, 6, 'advanced', `Có ${a} quyển vở và ${b} chiếc bút cần chia đều vào nhiều nhất bao nhiêu phần thưởng để mỗi phần đều có số vở và số bút như nhau?`, gcd(a, b), `Số phần thưởng nhiều nhất chính là ƯCLN(${a}, ${b}) = ${gcd(a, b)}.`);
+  },
+  (rng, id) => {
+    const a = rng.pick([6, 8, 10, 12]), b = rng.pick([9, 12, 15, 16]);
+    return qItem(id, 6, 'advanced', `Hai đèn tín hiệu cùng sáng lúc 0 giây. Đèn A nháy mỗi ${a} giây, đèn B nháy mỗi ${b} giây. Sau ít nhất bao nhiêu giây hai đèn lại cùng sáng?`, lcm(a, b), `Thời điểm trùng đầu tiên là BCNN(${a}, ${b}) = ${lcm(a, b)} giây.`);
+  },
+  (rng, id) => {
+    const a = rng.int(2, 4), k = rng.int(2, 4), c = rng.int(1, 5);
+    const val = Math.pow(a, k);
+    return qItem(id, 6, 'advanced', `Tìm số tự nhiên x biết: ${a}^(x − ${c}) = ${val}`, k + c, `Vì ${val} = ${a}^${k} nên x − ${c} = ${k} ⇒ x = ${k + c}.`, 'Giá trị x');
+  },
+  (rng, id) => {
+    const d1 = rng.pick([2, 3, 4]), d2 = rng.pick([3, 5, 6]), n1 = rng.int(1, d1 - 1), n2 = rng.int(1, d2 - 1);
+    // x + n1/d1 = n2/d2
+    const ans = fracStr(n2 * d1 - n1 * d2, d1 * d2);
+    return qItem(id, 6, 'advanced', `Tìm x (nhập phân số tối giản): x + ${n1}/${d1} = ${n2}/${d2}`, ans, `x = ${n2}/${d2} − ${n1}/${d1} = ${ans}.`, 'Giá trị x');
+  },
+  (rng, id) => {
+    const n = rng.int(5, 14);
+    const ans = fracStr(n - 1, n);
+    return qItem(id, 6, 'advanced', `Tính tổng (nhập phân số tối giản): 1/(1×2) + 1/(2×3) + … + 1/(${n - 1}×${n})`, ans, `Tách 1/(k(k+1)) = 1/k − 1/(k+1), triệt tiêu còn 1 − 1/${n} = ${ans}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(2, 8), b = rng.int(4, 15);
+    // Count positive divisors of b
+    let cnt = 0;
+    for (let i = 1; i <= b; i++) if (b % i === 0) cnt++;
+    return qItem(id, 6, 'advanced', `Có bao nhiêu số nguyên dương d sao cho ${b} chia hết cho d?`, cnt, `Đếm tất cả các ước nguyên dương của ${b}: có ${cnt} ước.`);
+  },
+  (rng, id) => {
+    const p1 = rng.int(2, 5), p2 = rng.int(2, 4);
+    const val = Math.pow(2, p1) * Math.pow(3, p2);
+    return qItem(id, 6, 'advanced', `Số ${val} có tất cả bao nhiêu ước nguyên dương?`, (p1 + 1) * (p2 + 1), `${val} = 2^${p1} × 3^${p2} ⇒ số ước nguyên dương là (${p1} + 1)(${p2} + 1) = ${(p1 + 1) * (p2 + 1)}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(2, 5), b = rng.int(3, 9), c = rng.int(-5, 5);
+    // 2*(x - a) + b = c*2 + b
+    const x = a + c;
+    return qItem(id, 6, 'advanced', `Tìm số nguyên x biết: 2(x − ${a}) + ${b} = ${2 * c + b}`, x, `2(x − ${a}) = ${2 * c} ⇒ x − ${a} = ${c} ⇒ x = ${x}.`, 'Giá trị x');
+  },
+  (rng, id) => {
+    const a = rng.int(20, 60), b = rng.int(15, 50), both = rng.int(5, Math.min(a, b) - 2);
+    return qItem(id, 6, 'advanced', `Một khối có ${a} bạn thích Toán, ${b} bạn thích Tiếng Anh, trong đó có ${both} bạn thích cả hai môn và không ai không thích môn nào. Hỏi khối đó có bao nhiêu học sinh?`, a + b - both, `Theo nguyên lý bù trừ: ${a} + ${b} − ${both} = ${a + b - both} học sinh.`);
+  },
+  (rng, id) => {
+    const x = rng.int(3, 12);
+    return qItem(id, 6, 'advanced', `Tính tổng tất cả các số nguyên x thỏa mãn −${x} < x ≤ ${x}.`, x, `Các cặp số đối nhau từ −${x - 1} đến ${x - 1} triệt tiêu nhau, chỉ còn lại ${x}.`);
+  },
+  (rng, id) => {
+    const a = rng.int(4, 10), b = rng.int(3, 8);
+    return qItem(id, 6, 'advanced', `Một sân hình chữ nhật dài ${a} m, rộng ${b} m. Ở chính giữa sân có bồn hoa hình vuông cạnh 2 m. Tính diện tích phần sân còn lại (m²).`, a * b - 4, `Diện tích sân ${a * b} m², trừ bồn hoa 4 m² còn ${a * b - 4} m².`, 'Diện tích (m²)', 'Lấy diện tích cả sân trừ diện tích bồn hoa ở giữa.', svgYardFlowerbed(a, b), `Sân hình chữ nhật ${a} m × ${b} m có bồn hoa vuông cạnh 2 m ở giữa`);
+  },
+  (rng, id) => {
+    const m = rng.int(2, 6), n = rng.int(3, 8);
+    const val = (2 * m + 1) * (2 * n + 1);
+    return qItem(id, 6, 'advanced', `Tìm số nguyên dương x nhỏ nhất lớn hơn 1 sao cho x chia cho ${m + 2} và chia cho ${n + 2} đều dư 1.`, lcm(m + 2, n + 2) + 1, `x − 1 chia hết cho cả ${m + 2} và ${n + 2} ⇒ x − 1 = BCNN(${m + 2}, ${n + 2}) = ${lcm(m + 2, n + 2)} ⇒ x = ${lcm(m + 2, n + 2) + 1}.`);
+  },
+  (rng, id) => {
+    const pct = rng.pick([20, 25, 40]), rem = rng.int(6, 20) * 3;
+    const total = (rem * 100) / (100 - pct);
+    if (!Number.isInteger(total)) {
+      const t2 = rng.int(5, 20) * 20;
+      const r2 = (t2 * (100 - pct)) / 100;
+      return qItem(id, 6, 'advanced', `Một lớp có ${pct}% học sinh đi xe buýt, còn lại ${r2} học sinh đi phương tiện khác. Hỏi lớp đó có bao nhiêu học sinh?`, t2, `${r2} bạn ứng với ${100 - pct}% ⇒ cả lớp có ${t2} học sinh.`);
+    }
+    return qItem(id, 6, 'advanced', `Một lớp có ${pct}% học sinh đi xe buýt, còn lại ${rem} học sinh đi phương tiện khác. Hỏi lớp đó có bao nhiêu học sinh?`, total, `${rem} bạn ứng với ${100 - pct}% ⇒ cả lớp có ${total} học sinh.`);
+  },
+  (rng, id) => {
+    const a = rng.int(3, 9), b = rng.int(2, 6);
+    const ans = -a * b + a * (b + 2);
+    return qItem(id, 6, 'advanced', `Tính hợp lý: (−${a}) × ${b} + ${a} × ${b + 2}`, ans, `Nhóm ${a}: ${a} × (${b + 2} − ${b}) = ${a} × 2 = ${ans}.`);
+  },
+  (rng, id) => {
+    const n = rng.int(10, 30), ac = Math.floor(n / 3);
+    return qItem(id, 6, 'advanced', `Cho đoạn thẳng AB = ${n} cm. Điểm C nằm giữa A và B sao cho AC = ${ac} cm. Gọi M là trung điểm CB. Tính độ dài CM (cm, nhập số thập phân hoặc phân số).`, fracStr(n - ac, 2), `CB = ${n} − ${ac} = ${n - ac} cm ⇒ CM = CB : 2 = ${fracStr(n - ac, 2)} cm.`, 'Độ dài CM', 'Tính độ dài đoạn CB trước, rồi chia đôi vì M là trung điểm CB.', svgSegmentMidpoint(n, ac), `Đoạn thẳng AB = ${n} cm, điểm C nằm giữa với AC = ${ac} cm, M là trung điểm CB`);
+  }
+];
+
+const G6_CHG = [
+  (rng, id) => {
+    // (n + a) | (n + b) -> (n + a) | (b - a)
+    const a = rng.int(1, 4), k = rng.pick([6, 8, 10, 12, 15, 18]), b = a + k;
+    let cnt = 0;
+    for (let d = a + 1; d <= k; d++) if (k % d === 0) cnt++;
+    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên dương n sao cho (n + ${b}) chia hết cho (n + ${a})?`, cnt, `n + ${b} = (n + ${a}) + ${k} ⇒ (n + ${a}) là ước của ${k} và n + ${a} ≥ ${a + 1}. Đếm được ${cnt} giá trị n.`);
+  },
+  (rng, id) => {
+    // Prime-product integer equation (x - a)(y - b) = p
+    const p = rng.pick([5, 7, 11, 13]), a = rng.int(2, 5), b = rng.int(2, 5);
+    const c = p - a * b;
+    // xy - bx - ay = c -> (x - a)(y - b) = p -> positive integer pairs: (a+1, b+p) and (a+p, b+1)
+    // Check if (a-1, b-p) or (a-p, b-1) can be positive: b-p < 0 since b<=5 and p>=5 (if b=5,p=5 -> 0 not positive)
+    const pairs = 2;
+    return qItem(id, 6, 'challenge', `Có bao nhiêu cặp số nguyên dương (x, y) thỏa mãn: (x − ${a})(y − ${b}) = ${p}?`, pairs, `Vì ${p} là số nguyên tố và x, y nguyên dương nên chỉ có hai trường hợp (x − ${a}, y − ${b}) = (1, ${p}) hoặc (${p}, 1) ⇒ 2 cặp.`);
+  },
+  (rng, id) => {
+    // 2^k mod 7 or 3^k mod 5
+    const exp = rng.int(10, 40) * 4 + rng.pick([1, 2, 3]);
+    const rem = [1, 3, 4, 2][exp % 4];
+    return qItem(id, 6, 'challenge', `Tìm số dư khi chia 3^${exp} cho 5.`, rem, `3⁴ = 81 ≡ 1 (mod 5). Chia ${exp} cho 4 dư ${exp % 4} ⇒ 3^${exp} ≡ 3^${exp % 4} ≡ ${rem} (mod 5).`, 'Số dư');
+  },
+  (rng, id) => {
+    // Telescoping sum with step 2: 2/(1*3) + 2/(3*5) + ... + 2/((2n-1)(2n+1))
+    const n = rng.int(5, 14);
+    const ans = fracStr(2 * n, 2 * n + 1);
+    return qItem(id, 6, 'challenge', `Tính tổng (nhập phân số tối giản): 2/(1×3) + 2/(3×5) + … + 2/(${2 * n - 1}×${2 * n + 1})`, ans, `2/((2k−1)(2k+1)) = 1/(2k−1) − 1/(2k+1) ⇒ tổng = 1 − 1/${2 * n + 1} = ${ans}.`);
+  },
+  (rng, id) => {
+    // Inclusion-exclusion 1..N divisible by 3 or 5
+    const N = rng.pick([60, 90, 120, 150]);
+    const ans = Math.floor(N / 3) + Math.floor(N / 5) - Math.floor(N / 15);
+    return qItem(id, 6, 'challenge', `Từ 1 đến ${N} có bao nhiêu số nguyên dương chia hết cho 3 hoặc chia hết cho 5?`, ans, `Chia hết 3: ${N / 3}, chia hết 5: ${N / 5}, chia hết 15: ${N / 15} ⇒ ${N / 3} + ${N / 5} − ${N / 15} = ${ans} số.`);
+  },
+  (rng, id) => {
+    // Min value of |x - a| + b
+    const a = rng.int(3, 19), b = rng.int(2, 15);
+    return qItem(id, 6, 'challenge', `Tìm giá trị nhỏ nhất của biểu thức P = |x − ${a}| + ${b} với x là số nguyên.`, b, `Vì |x − ${a}| ≥ 0 với mọi x nên P ≥ ${b}, đạt được khi x = ${a}.`);
+  },
+  (rng, id) => {
+    // Max value of A = c - (x - a)^2
+    const a = rng.int(2, 12), c = rng.int(15, 50);
+    return qItem(id, 6, 'challenge', `Tìm giá trị lớn nhất của biểu thức A = ${c} − (x − ${a})² với x là số nguyên.`, c, `Vì (x − ${a})² ≥ 0 nên A ≤ ${c}, đạt được khi x = ${a}.`);
+  },
+  (rng, id) => {
+    // Last digit of 7^n
+    const exp = rng.int(10, 50) * 4 + rng.pick([1, 2, 3]);
+    const last = [1, 7, 9, 3][exp % 4];
+    return qItem(id, 6, 'challenge', `Tìm chữ số tận cùng của lũy thừa 7^${exp}.`, last, `Chữ số tận cùng của 7^k lặp theo chu kỳ 4 (7, 9, 3, 1). ${exp} chia 4 dư ${exp % 4} ⇒ tận cùng là ${last}.`, 'Chữ số tận cùng');
+  },
+  (rng, id) => {
+    // Count primes in interval
+    const intervals = [[10, 30, 6], [20, 40, 4], [1, 20, 8], [30, 50, 5], [1, 30, 10]];
+    const [lo, hi, cnt] = rng.pick(intervals);
+    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên tố nằm trong khoảng từ ${lo} đến ${hi} (tính cả hai đầu)?`, cnt, `Liệt kê các số nguyên tố từ ${lo} đến ${hi}: có đúng ${cnt} số.`);
+  },
+  (rng, id) => {
+    // Sum of geometric power of 2: 1 + 2 + 4 + ... + 2^n
+    const n = rng.int(4, 9);
+    const ans = Math.pow(2, n + 1) - 1;
+    return qItem(id, 6, 'challenge', `Tính tổng: S = 1 + 2 + 2² + … + 2^${n}`, ans, `2S − S = 2^${n + 1} − 1 = ${ans}.`);
+  },
+  (rng, id) => {
+    // Remainder problem: chia 4 dư 3, chia 5 dư 4 -> x + 1 chia hết 20
+    const a = rng.pick([3, 4, 5]), b = rng.pick([5, 6, 7]);
+    const L = lcm(a, b);
+    const ans = L - 1;
+    return qItem(id, 6, 'challenge', `Tìm số tự nhiên nhỏ nhất khác 0 biết rằng số đó chia cho ${a} dư ${a - 1} và chia cho ${b} dư ${b - 1}.`, ans, `Gọi số là x ⇒ x + 1 chia hết cho cả ${a} và ${b} ⇒ x + 1 = BCNN(${a}, ${b}) = ${L} ⇒ x = ${ans}.`);
+  },
+  (rng, id) => {
+    // Number of subsets of size 2
+    const n = rng.int(6, 14);
+    return qItem(id, 6, 'challenge', `Cho ${n} điểm trên đường thẳng, không có hai điểm nào trùng nhau. Có tất cả bao nhiêu đoạn thẳng nối hai điểm bất kỳ trong ${n} điểm đó?`, (n * (n - 1)) / 2, `Mỗi cặp 2 điểm tạo 1 đoạn thẳng: ${n} × (${n} − 1) : 2 = ${(n * (n - 1)) / 2} đoạn thẳng.`, 'Số đoạn thẳng', 'Mỗi điểm nối với (n − 1) điểm còn lại rồi chia 2 vì mỗi đoạn được đếm 2 lần.', svgCollinearPoints(n), `${n} điểm thẳng hàng`);
+  },
+  (rng, id) => {
+    // Fraction comparison / integer x between
+    const a = rng.int(2, 6), b = a + rng.int(3, 6);
+    // Count integers strictly between -a and b
+    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên x thỏa mãn −${a} < x < ${b}?`, a + b - 1, `Từ −${a - 1} đến ${b - 1} có (${b - 1}) − (−${a - 1}) + 1 = ${a + b - 1} số nguyên.`);
+  },
+  (rng, id) => {
+    // Divisibility n^2 + k by n + 1
+    const k = rng.pick([5, 7, 11, 13]); // k+1 = 6, 8, 12, 14
+    const m = k + 1;
+    let cnt = 0;
+    for (let d = 2; d <= m; d++) if (m % d === 0) cnt++;
+    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên dương n sao cho n² + ${k} chia hết cho n + 1?`, cnt, `n² + ${k} = (n + 1)(n − 1) + ${m} ⇒ (n + 1) là ước ≥ 2 của ${m}. Đếm được ${cnt} giá trị n.`);
+  },
+  (rng, id) => {
+    // LCM word problem with offset
+    const a = rng.pick([4, 6, 8]), b = rng.pick([6, 9, 10]);
+    const L = lcm(a, b);
+    const mult = rng.int(2, 4);
+    const target = L * mult;
+    return qItem(id, 6, 'challenge', `Số học sinh khối 6 nằm trong khoảng từ ${target - L + 5} đến ${target + L - 5}. Khi xếp hàng ${a} hoặc hàng ${b} đều vừa đủ. Hỏi khối 6 có bao nhiêu học sinh?`, target, `Số học sinh là bội chung của ${a} và ${b} (BCNN = ${L}) nằm trong khoảng đã cho ⇒ ${target} học sinh.`);
+  }
+];
+
+// ==================== BREAKTHROUGH (ĐỘT PHÁ) GENERATORS ====================
+const G4_BRK = [
+  (rng, id) => {
+    // Pigeonhole principle (worst case)
+    const r = rng.int(5, 10), b = rng.int(5, 10), y = rng.int(5, 10), need = rng.int(3, 5);
+    const worst = 3 * (need - 1) + 1;
+    return qItem(id, 4, 'breakthrough', `Trong hộp có ${r} bi đỏ, ${b} bi xanh và ${y} bi vàng (cùng kích thước). Không nhìn vào hộp, cần bốc ít nhất bao nhiêu viên bi để CHẮC CHẮN có ít nhất ${need} viên cùng màu?`, worst, `Trường hợp xấu nhất: mỗi màu chỉ bốc được đúng ${need - 1} viên (tổng 3 × ${need - 1} = ${3 * (need - 1)} viên). Chỉ cần bốc thêm 1 viên nữa chắc chắn có 1 màu đủ ${need} viên ⇒ ${worst} viên.`);
+  },
+  (rng, id) => {
+    // Nim / subtraction game: take 1..3 stones, last wins
+    const k = rng.pick([3, 4]), mult = rng.int(4, 9), rem = rng.int(1, k);
+    const total = mult * (k + 1) + rem;
+    return qItem(id, 4, 'breakthrough', `Trên bàn có ${total} viên sỏi. Hai bạn chơi luân phiên bốc từ 1 đến ${k} viên sỏi, ai bốc được viên cuối cùng sẽ thắng. Bạn đi trước cần bốc bao nhiêu viên ở lượt đầu tiên để CHẮC CHẮN thắng?`, rem, `Chiến thuật bất biến: luôn để lại số sỏi chia hết cho (${k} + 1) = ${k + 1}. Vì ${total} chia ${k + 1} dư ${rem}, người đi trước bốc đúng ${rem} viên ở lượt đầu.`);
+  },
+  (rng, id) => {
+    // 3-step reverse with fraction + add + double
+    const end = rng.int(10, 22) * 2;
+    const step2 = end / 2;
+    const add = rng.int(3, 8);
+    const step1 = step2 + add;
+    // Ensure step1 divisible by 2 so it's 2/3 of initial
+    const adjEnd = step1 % 2 === 0 ? end : end + 2;
+    const s2 = adjEnd / 2, s1 = s2 + add, init = (s1 / 2) * 3;
+    return qItem(id, 4, 'breakthrough', `Một người có một số táo. Lần đầu bán 1/3 số táo, lần hai bán thêm ${add} quả, rồi nhập thêm một lượng táo đúng bằng số táo còn lại thì có tất cả ${adjEnd} quả. Lúc đầu có bao nhiêu quả táo?`, init, `Trước khi gấp đôi có ${adjEnd} : 2 = ${s2} quả. Trước khi bán thêm ${add} quả có ${s2} + ${add} = ${s1} quả, ứng với 2/3 ban đầu ⇒ lúc đầu có ${s1} : 2 × 3 = ${init} quả.`);
+  },
+  (rng, id) => {
+    // 3-digit numbers divisible by 3 and 5 (ends in 0 or 5)
+    // From {0, 1, 2, 3, 5}: sum of 3 digits div by 3 and ends in 0 or 5
+    // Subsets of size 3 with sum div by 3: {0,1,2}(3), {0,1,5}(6), {0,3,5}?8, {1,2,3}(6), {1,3,5}(9), {2,3,5}?10
+    // {0,1,2} ends in 0: 2 numbers (120, 210)
+    // {0,1,5} ends in 0: 2 (150,510); ends in 5: 1 (105) -> 3
+    // {1,2,3} no 0 or 5 -> 0
+    // {1,3,5} ends in 5: 2 (135, 315)
+    // Total = 2 + 3 + 2 = 7
+    return qItem(id, 4, 'breakthrough', `Từ các chữ số {0, 1, 2, 3, 5} lập được bao nhiêu số có 3 chữ số khác nhau vừa chia hết cho 3 vừa chia hết cho 5?`, 7, `Chọn bộ 3 chữ số tổng chia hết 3 có chứa 0 hoặc 5: {0,1,2} lập 2 số tận cùng 0; {0,1,5} lập 2 số tận cùng 0 và 1 số tận cùng 5 (105); {1,3,5} lập 2 số tận cùng 5. Tổng 2 + 3 + 2 = 7 số.`);
+  },
+  (rng, id) => {
+    // Sum of consecutive odd numbers = n^2
+    const n = rng.int(12, 25);
+    return qItem(id, 4, 'breakthrough', `Tính tổng tất cả các số lẻ từ 1 đến ${2 * n - 1}: S = 1 + 3 + 5 + … + ${2 * n - 1}`, n * n, `Có ${n} số lẻ đầu tiên. Tổng ${n} số lẻ đầu tiên bằng ${n} × ${n} = ${n * n}.`);
+  },
+  (rng, id) => {
+    // Rectangle cut into 3 equal squares -> perimeter
+    const s = rng.int(4, 12);
+    const p = 8 * s;
+    return qItem(id, 4, 'breakthrough', `Một hình chữ nhật có thể cắt thành đúng 3 hình vuông bằng nhau. Biết chu vi hình chữ nhật là ${p} cm, tính diện tích hình chữ nhật (cm²).`, 3 * s * s, `Chiều dài gấp 3 lần chiều rộng ⇒ chu vi gồm 8 lần cạnh hình vuông nhỏ. Cạnh hình vuông = ${p} : 8 = ${s} cm ⇒ diện tích = 3 × ${s} × ${s} = ${3 * s * s} cm².`, 'Diện tích (cm²)', 'Đếm số cạnh hình vuông nhỏ tạo nên chu vi hình chữ nhật.', svgRect3Squares(p), `Hình chữ nhật chu vi ${p} cm gồm 3 hình vuông bằng nhau`);
+  },
+  (rng, id) => {
+    // 4-friend transfer backward keeping total invariant
+    const end = rng.int(5, 12) * 2;
+    const x1 = rng.int(2, 6), x2 = rng.int(2, 6), x3 = rng.int(2, 6);
+    // A gives x1 to B, B gives x2 to C, C gives x3 to A -> all equal end
+    // Initial: A - x1 + x3 = end -> A = end + x1 - x3
+    const a0 = end + x1 - x3;
+    return qItem(id, 4, 'breakthrough', `Ba bạn An, Bình, Chi có tổng cộng ${3 * end} nhãn vở. An cho Bình ${x1} nhãn, Bình cho Chi ${x2} nhãn, rồi Chi cho An ${x3} nhãn thì cả ba bạn có số nhãn bằng nhau. Hỏi lúc đầu An có bao nhiêu nhãn vở?`, a0, `Cuối cùng mỗi bạn có ${end} nhãn. An cho đi ${x1} và nhận lại ${x3} ⇒ lúc đầu An có ${end} + ${x1} − ${x3} = ${a0} nhãn.`);
+  },
+  (rng, id) => {
+    // Remainder cycle of days
+    const days = rng.int(30, 100);
+    const rem = days % 7;
+    // Start Monday (2), after days -> (2 + rem): 2=T2,3=T3,4=T4,5=T5,6=T6,7=T7,8=CN(use number of days left to Sunday? Better: numeric mod!)
+    const pos = ((days - 1) % 5) + 1;
+    return qItem(id, 4, 'breakthrough', `Xâu hạt lặp theo chu kỳ 5 hạt mang số thứ tự 1, 2, 3, 4, 5 rồi lại 1, 2, 3, 4, 5… Hỏi hạt thứ ${days} mang số mấy?`, pos, `Chia ${days} cho 5: nếu chia hết là số 5, còn lại lấy số dư. Hạt thứ ${days} mang số ${pos}.`);
+  },
+  (rng, id) => {
+    // Number of squares in an n x n grid
+    const n = rng.pick([3, 4, 5]);
+    const ans = (n * (n + 1) * (2 * n + 1)) / 6;
+    return qItem(id, 4, 'breakthrough', `Trên lưới ô vuông kích thước ${n} × ${n}, đếm tất cả các hình vuông (gồm cả hình vuông cỡ 1×1, 2×2, …, ${n}×${n}). Có bao nhiêu hình vuông?`, ans, `Tổng các bình phương 1² + 2² + … + ${n}² = ${ans} hình vuông.`, 'Số hình vuông', 'Đếm riêng từng cỡ 1×1, 2×2, ... rồi cộng lại.', svgGridSquares(n), `Lưới ô vuông ${n}×${n}`);
+  },
+  (rng, id) => {
+    // Two-tier scoring with penalty
+    const total = 20, right = rng.int(12, 18), wrong = total - right;
+    const score = right * 5 - wrong * 2;
+    return qItem(id, 4, 'breakthrough', `Một bài thi gồm 20 câu. Làm đúng được cộng 5 điểm, làm sai bị trừ 2 điểm (không bỏ câu nào). An đạt ${score} điểm. Hỏi An đã làm đúng bao nhiêu câu?`, right, `Nếu đúng cả 20 câu được 100 điểm, thừa ${100 - score} điểm. Mỗi câu sai làm hụt 5 + 2 = 7 điểm ⇒ số câu sai = (${100 - score}) : 7 = ${wrong} ⇒ số câu đúng = ${right}.`);
+  },
+  (rng, id) => {
+    // Plant trees on closed perimeter
+    const l = rng.int(10, 20) * 2, w = rng.int(6, 12) * 2, step = 2;
+    const trees = (2 * (l + w)) / step;
+    return qItem(id, 4, 'breakthrough', `Xung quanh một hồ hình chữ nhật dài ${l} m, rộng ${w} m, người ta trồng cây cách đều nhau ${step} m (mỗi góc đều có 1 cây). Hỏi cần tất cả bao nhiêu cây?`, trees, `Chu vi khép kín = ${2 * (l + w)} m. Trên đường khép kín, số cây bằng số khoảng cách = ${2 * (l + w)} : ${step} = ${trees} cây.`, 'Số cây', 'Đường bao khép kín: Số cây = Chu vi : khoảng cách.', svgRect(l, w, 'm', `Trồng cây cách đều ${step} m quanh hồ`), `Hồ chữ nhật dài ${l} m rộng ${w} m`);
+  },
+  (rng, id) => {
+    // Sum of 2-digit numbers with fixed digit sum
+    const a = rng.int(3, 6), b = rng.int(7, 9);
+    return qItem(id, 4, 'breakthrough', `Tìm số tự nhiên có 2 chữ số biết tổng hai chữ số bằng ${a + b}, và nếu đổi chỗ hai chữ số cho nhau thì số mới lớn hơn số cũ ${(b - a) * 9}.`, a * 10 + b, `Hiệu hai chữ số là ${(b - a) * 9} : 9 = ${b - a}. Biết tổng ${a + b} và hiệu ${b - a} ⇒ chữ số hàng chục là ${a}, đơn vị là ${b} ⇒ số cần tìm là ${a * 10 + b}.`);
+  }
+];
+
+const G5_BRK = [
+  (rng, id) => {
+    // Second meeting on AB: total distance = 3*AB!
+    const d1 = rng.int(25, 55), d2 = rng.int(15, 45);
+    // Meeting 1 at d1 from A, Meeting 2 at d2 from B -> AB = 3*d1 - d2 (ensure > d1 and > d2)
+    const dist1 = rng.int(30, 55), dist2 = rng.int(15, dist1 - 5);
+    const AB = 3 * dist1 - dist2;
+    return qItem(id, 5, 'breakthrough', `Hai xe xuất phát cùng lúc từ A và B đi ngược chiều nhau. Lần gặp nhau thứ nhất cách A ${dist1} km. Sau đó hai xe tiếp tục đi đến đầu bên kia rồi quay ngay lại và gặp nhau lần thứ hai cách B ${dist2} km. Tính quãng đường AB (km).`, AB, `Khi gặp nhau lần 1, tổng quãng đường hai xe là 1×AB và xe A đi được ${dist1} km. Khi gặp lần 2, tổng quãng đường là 3×AB nên xe A đi được 3 × ${dist1} = ${3 * dist1} km, chính bằng AB + ${dist2} ⇒ AB = ${3 * dist1} − ${dist2} = ${AB} km.`, 'Quãng đường AB (km)');
+  },
+  (rng, id) => {
+    // Triangle area ratio: M on AB (AM = 1/3 AB), N on AC (AN = 1/2 AC) -> S(AMN) = 1/6 S(ABC)
+    const k1 = rng.pick([2, 3, 4]), k2 = rng.pick([2, 3]);
+    const unit = rng.int(4, 15);
+    const S_ABC = k1 * k2 * unit;
+    return qItem(id, 5, 'breakthrough', `Cho tam giác ABC có diện tích ${S_ABC} cm². Trên cạnh AB lấy điểm M sao cho AM = 1/${k1} AB; trên cạnh AC lấy điểm N sao cho AN = 1/${k2} AC. Tính diện tích tứ giác BMNC (cm²).`, S_ABC - unit, `S(AMN) = (1/${k1}) × (1/${k2}) × S(ABC) = ${unit} cm² ⇒ S(BMNC) = ${S_ABC} − ${unit} = ${S_ABC - unit} cm².`, 'Diện tích (cm²)', 'Tính tỉ số diện tích tam giác AMN so với tam giác ABC trước.', svgTriangleBMNC(k1, k2), `Tam giác ABC với điểm M trên AB, N trên AC và phần tứ giác BMNC`);
+  },
+  (rng, id) => {
+    // Pigeonhole worst case with 4 colours
+    const need = rng.int(3, 5);
+    const ans = 4 * (need - 1) + 1;
+    return qItem(id, 5, 'breakthrough', `Một túi chứa 10 bi đỏ, 10 bi xanh, 10 bi vàng và 10 bi trắng. Phải lấy ngẫu nhiên ít nhất bao nhiêu viên bi để CHẮC CHẮN có ít nhất ${need} viên bi cùng màu?`, ans, `Xấu nhất: mỗi màu chỉ lấy ${need - 1} viên (4 × ${need - 1} = ${4 * (need - 1)} viên). Lấy thêm 1 viên nữa chắc chắn có 1 màu đạt ${need} viên ⇒ ${ans} viên.`);
+  },
+  (rng, id) => {
+    // Work with one person leaving early
+    const tA = rng.pick([6, 8, 10, 12]), tB = tA * 2;
+    // Both work together for k hours, then B finishes alone? Better: A works 2 hours, then both finish -> clean integer
+    const a = rng.pick([6, 9, 12]), b = a * 2; // 1/a + 1/b = 3/b -> together takes b/3 hours
+    // A works 1/3 of job alone (a/3 hours), remaining 2/3 done together -> (2/3)*(2a/3)? Keep clean:
+    // Both work 2 hours -> done 2*(3/b) = 6/b. Remaining (b-6)/b done by B alone in b-6 hours!
+    const remB = b - 6;
+    return qItem(id, 5, 'breakthrough', `Người thứ nhất làm một mình xong việc trong ${a} giờ, người thứ hai làm một mình xong trong ${b} giờ. Hai người làm chung trong 2 giờ rồi người thứ nhất nghỉ, người thứ hai làm nốt phần còn lại. Hỏi người thứ hai phải làm thêm mấy giờ nữa?`, remB, `Trong 2 giờ làm chung xong 2 × (1/${a} + 1/${b}) = 6/${b} công việc. Còn lại ${b - 6}/${b} công việc, người hai làm mỗi giờ 1/${b} ⇒ cần thêm ${remB} giờ.`, 'Số giờ thêm');
+  },
+  (rng, id) => {
+    // Invariant: adding same amount to both numbers preserves difference
+    const d = rng.int(12, 36);
+    // Ratio changes from 1:3 (diff 2 parts) to 2:3 (diff 1 part) -> ensure d even
+    const diff = d % 2 === 0 ? d : d + 1;
+    const a0 = diff / 2, b0 = (3 * diff) / 2;
+    // After adding x: ratio becomes 2:3 -> a0 + x = 2*diff -> x = 1.5*diff -> ensure diff div by 4
+    const df = Math.ceil(diff / 4) * 4;
+    const small0 = df / 2, big0 = (3 * df) / 2, add = (3 * df) / 2;
+    return qItem(id, 5, 'breakthrough', `Tỉ số của hai số là 1 : 3. Nếu cùng thêm ${add} vào cả hai số thì tỉ số mới là 2 : 3. Tìm số bé lúc đầu.`, small0, `Hiệu hai số không đổi! Lúc đầu số bé = 1/2 hiệu; lúc sau số bé mới = 2 lần hiệu. Phần thêm ${add} ứng với 2 − 1/2 = 3/2 hiệu ⇒ hiệu = ${df} ⇒ số bé lúc đầu = ${small0}.`);
+  },
+  (rng, id) => {
+    // 3-step reverse with 25% and 50%
+    const left = rng.int(5, 14), add2 = rng.int(2, 7), add1 = rng.int(3, 9);
+    const after1 = (left + add2) * 2;
+    // Ensure (after1 + add1) divisible by 3
+    const fixAdd1 = add1 + ((3 - ((after1 + add1) % 3)) % 3);
+    const init = ((after1 + fixAdd1) / 3) * 4;
+    return qItem(id, 5, 'breakthrough', `Một bể nước lần đầu rút 25% lượng nước và thêm ${fixAdd1} lít nữa. Lần hai rút tiếp 50% lượng nước còn lại và thêm ${add2} lít nữa thì còn ${left} lít. Lúc đầu bể có bao nhiêu lít nước?`, init, `Trước lần hai có (${left} + ${add2}) × 2 = ${after1} lít. Trước lần đầu có (${after1} + ${fixAdd1}) : 3 × 4 = ${init} lít.`, 'Số lít');
+  },
+  (rng, id) => {
+    // Game invariant: 2 players take 1..4 coins
+    const total = rng.int(5, 10) * 5 + rng.int(1, 4);
+    const rem = total % 5;
+    return qItem(id, 5, 'breakthrough', `Có ${total} đồng xu. Hai người luân phiên lấy từ 1 đến 4 đồng xu, ai lấy đồng xu cuối cùng sẽ thắng. Người đi trước phải lấy mấy đồng xu ở nước đầu để luôn thắng?`, rem, `Chia ${total} cho (1 + 4) = 5 được số dư là ${rem}. Người đi trước lấy ${rem} đồng để luôn đưa số còn lại về bội của 5.`);
+  },
+  (rng, id) => {
+    // Count trailing zeros of n!
+    const n = rng.pick([20, 25, 30, 35, 40, 50]);
+    const zeros = Math.floor(n / 5) + Math.floor(n / 25);
+    return qItem(id, 5, 'breakthrough', `Tích của tất cả các số tự nhiên liên tiếp từ 1 đến ${n} (tức 1 × 2 × 3 × … × ${n}) tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Đếm số thừa số 5 trong tích: ⌊${n}/5⌋ + ⌊${n}/25⌋ = ${Math.floor(n / 5)} + ${Math.floor(n / 25)} = ${zeros} chữ số 0.`);
+  },
+  (rng, id) => {
+    // River boat upstream/downstream
+    const vBoat = rng.int(18, 28), vWater = rng.int(2, 5);
+    const vDown = vBoat + vWater, vUp = vBoat - vWater;
+    const tDown = rng.int(2, 4), dist = vDown * tDown;
+    // Ask for upstream time? Keep integer: pick dist = lcm(vDown, vUp)? Better: give tDown and tUp, find vWater!
+    const pairs = [[24, 16, 48, 2, 3, 4], [30, 20, 60, 2, 3, 5], [20, 12, 60, 3, 5, 4], [28, 20, 140, 5, 7, 4]];
+    const [vd, vu, s, td, tu, vw] = rng.pick(pairs);
+    return qItem(id, 5, 'breakthrough', `Một ca nô đi xuôi dòng quãng sông ${s} km hết ${td} giờ và đi ngược dòng quãng sông đó hết ${tu} giờ. Tính vận tốc dòng nước (km/giờ).`, vw, `Vận tốc xuôi dòng: ${s} : ${td} = ${vd} km/h; ngược dòng: ${s} : ${tu} = ${vu} km/h. Vận tốc dòng nước = (${vd} − ${vu}) : 2 = ${vw} km/h.`, 'Vận tốc nước (km/h)');
+  },
+  (rng, id) => {
+    // Sum of unit fractions 1/2 + 1/6 + 1/12 + ... + 1/(n*(n+1))
+    const n = rng.int(8, 19);
+    return qItem(id, 5, 'breakthrough', `Tính tổng (nhập phân số tối giản): 1/2 + 1/6 + 1/12 + 1/20 + … + 1/${n * (n + 1)}`, fracStr(n, n + 1), `Viết 1/(k(k+1)) = 1/k − 1/(k+1), tổng rút gọn còn 1 − 1/${n + 1} = ${fracStr(n, n + 1)}.`);
+  },
+  (rng, id) => {
+    // 3-digit palindrome / digit sum divisible by 9
+    const k = rng.int(2, 5);
+    // Count 3-digit numbers with sum of digits = 3? Better: count triangles in a divided triangle with n rays from top vertex
+    const rays = rng.int(3, 7);
+    const segs = rays + 1;
+    const tris = (segs * (segs + 1)) / 2;
+    return qItem(id, 5, 'breakthrough', `Từ một đỉnh của hình tam giác, kẻ ${rays} đoạn thẳng khác nhau xuống cạnh đáy đối diện (không trùng hai cạnh bên). Hình vẽ có tất cả bao nhiêu hình tam giác?`, tris, `Cạnh đáy bị chia thành ${segs} đoạn nhỏ. Số tam giác bằng số đoạn thẳng trên đáy: ${segs} × ${segs + 1} : 2 = ${tris} tam giác.`, 'Số hình tam giác', 'Mỗi đoạn nhỏ hoặc đoạn ghép trên cạnh đáy tạo thành đúng 1 tam giác.', svgTriangleRays(rays), `Tam giác có ${rays} đoạn kẻ từ đỉnh xuống đáy`);
+  },
+  (rng, id) => {
+    // Clock / overlapping chimes with 3 bells
+    const a = rng.pick([4, 6]), b = rng.pick([6, 8, 9]), c = rng.pick([10, 12]);
+    const L = lcm(lcm(a, b), c);
+    return qItem(id, 5, 'breakthrough', `Ba chuông cùng reo lúc 7 giờ sáng. Chuông 1 reo mỗi ${a} phút, chuông 2 mỗi ${b} phút, chuông 3 mỗi ${c} phút. Hỏi sau ít nhất bao nhiêu phút cả ba chuông lại cùng reo lần tiếp theo?`, L, `Tìm số nhỏ nhất chia hết cho cả ${a}, ${b} và ${c}: BCNN(${a}, ${b}, ${c}) = ${L} phút.`, 'Số phút');
+  }
+];
+
+const G6_BRK = [
+  (rng, id) => {
+    // Sum of 2 powers mod 5: 2^(4k) + 3^(4k) mod 5 = 1 + 1 = 2, or odd powers
+    const k = rng.int(10, 40);
+    const exp = 4 * k + 2; // 2^2 = 4, 3^2 = 9 -> 4 + 9 = 13 ≡ 3 (mod 5)
+    return qItem(id, 6, 'breakthrough', `Tìm số dư khi chia tổng A = 2^${exp} + 3^${exp} cho 5.`, 3, `2⁴ ≡ 1 (mod 5) và 3⁴ ≡ 1 (mod 5). Vì ${exp} chia 4 dư 2 nên 2^${exp} ≡ 4 và 3^${exp} ≡ 9 ≡ 4 (mod 5) ⇒ tổng ≡ 4 + 4 = 8 ≡ 3 (mod 5).`, 'Số dư');
+  },
+  (rng, id) => {
+    // Minimum of |x - a| + |x - b| + |x - c| -> attained at median b, value = c - a!
+    const a = rng.int(1, 8), b = a + rng.int(2, 7), c = b + rng.int(3, 9);
+    return qItem(id, 6, 'breakthrough', `Tìm giá trị nhỏ nhất của biểu thức P = |x − ${a}| + |x − ${b}| + |x − ${c}| với mọi số thực x.`, c - a, `Ta có |x − ${a}| + |x − ${c}| ≥ ${c} − ${a} = ${c - a} và |x − ${b}| ≥ 0. Dấu bằng xảy ra đồng thời tại x = ${b} ⇒ GTNN là ${c - a}.`);
+  },
+  (rng, id) => {
+    // Product telescoping: (1 - 1/2^2)(1 - 1/3^2)...(1 - 1/n^2) = (n+1)/(2n)
+    const n = rng.int(6, 15);
+    return qItem(id, 6, 'breakthrough', `Tính tích (nhập phân số tối giản): (1 − 1/2²)(1 − 1/3²)…(1 − 1/${n}²)`, fracStr(n + 1, 2 * n), `Viết 1 − 1/k² = (k−1)(k+1)/k². Rút gọn liên tiếp còn (1/2) × (${n + 1}/${n}) = ${fracStr(n + 1, 2 * n)}.`);
+  },
+  (rng, id) => {
+    // Chinese Remainder Theorem (3 moduli: div 3 rem 2, div 4 rem 3, div 5 rem 4 -> x + 1 = 60 -> 59)
+    const mult = rng.int(1, 3);
+    const ans = 60 * mult - 1;
+    return qItem(id, 6, 'breakthrough', `Tìm số tự nhiên nhỏ nhất lớn hơn ${60 * (mult - 1)} biết số đó chia 3 dư 2, chia 4 dư 3 và chia 5 dư 4.`, ans, `Số cần tìm cộng thêm 1 chia hết cho 3, 4 và 5 (BCNN = 60). Với mốc lớn hơn ${60 * (mult - 1)}, bội nhỏ nhất là ${60 * mult} ⇒ số cần tìm là ${ans}.`);
+  },
+  (rng, id) => {
+    // Integer solutions of (2x + 1)(y - a) = 2k + 1 (odd target -> every divisor works!)
+    const target = rng.pick([9, 15, 21, 25]);
+    let divCnt = 0;
+    for (let d = 1; d <= target; d++) if (target % d === 0) divCnt++;
+    // Both positive and negative odd divisors work for (2x+1) in Z! So 2 * divCnt integer pairs (x, y)
+    const a = rng.int(2, 7);
+    return qItem(id, 6, 'breakthrough', `Có bao nhiêu cặp số nguyên (x, y) (cả âm và dương) thỏa mãn: (2x + 1)(y − ${a}) = ${target}?`, 2 * divCnt, `Mọi ước nguyên (cả âm và dương) của số lẻ ${target} đều là số lẻ nên luôn cho đúng 1 nghiệm nguyên x và 1 nghiệm nguyên y. ${target} có ${divCnt} ước dương ⇒ ${2 * divCnt} cặp số nguyên.`);
+  },
+  (rng, id) => {
+    // Count integers n so (2n + b)/(n + a) is integer -> 2(n+a) + (b - 2a) -> (n+a) | (b - 2a)
+    const a = rng.int(1, 3), k = rng.pick([6, 8, 10, 12]), b = 2 * a + k;
+    let cnt = 0;
+    for (let d = 1; d <= k; d++) if (k % d === 0) cnt++;
+    // For all integers n: both +d and -d work -> 2 * cnt integer values of n!
+    return qItem(id, 6, 'breakthrough', `Có bao nhiêu số nguyên n (kể cả số âm và 0) để phân số (2n + ${b}) / (n + ${a}) có giá trị là một số nguyên?`, 2 * cnt, `Tách thành 2 + ${k}/(n + ${a}). Để là số nguyên, (n + ${a}) phải là ước nguyên (âm hoặc dương) của ${k}. Vì ${k} có ${cnt} ước dương nên có ${2 * cnt} giá trị nguyên n.`);
+  },
+  (rng, id) => {
+    // 3-set inclusion-exclusion (clean)
+    const A = 20, B = 20, C = 20, ab = rng.int(5, 8), bc = rng.int(5, 8), ca = rng.int(5, 8), abc = rng.int(2, 4);
+    const total = A + B + C - ab - bc - ca + abc;
+    return qItem(id, 6, 'breakthrough', `Một CLB có 3 môn Toán, Lý, Anh (mỗi môn 20 học sinh). Biết có ${ab} bạn học cả Toán & Lý, ${bc} bạn học cả Lý & Anh, ${ca} bạn học cả Anh & Toán, và ${abc} bạn học cả 3 môn. Hỏi CLB có tất cả bao nhiêu học sinh?`, total, `Nguyên lý bù trừ 3 tập hợp: 20 + 20 + 20 − (${ab} + ${bc} + ${ca}) + ${abc} = ${total} học sinh.`);
+  },
+  (rng, id) => {
+    // Trailing zeros of n! for large n
+    const n = rng.pick([60, 75, 100, 125]);
+    const zeros = Math.floor(n / 5) + Math.floor(n / 25) + Math.floor(n / 125);
+    return qItem(id, 6, 'breakthrough', `Tích 1 × 2 × 3 × … × ${n} tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Số thừa số 5 là ⌊${n}/5⌋ + ⌊${n}/25⌋ + ⌊${n}/125⌋ = ${zeros} chữ số 0.`);
+  },
+  (rng, id) => {
+    // Sum 1/(1*2*3) + 1/(2*3*4) + ... + 1/(n(n+1)(n+2)) = 1/4 - 1/(2(n+1)(n+2))
+    const n = rng.int(4, 9);
+    const num = (n + 1) * (n + 2) - 2;
+    const den = 4 * (n + 1) * (n + 2);
+    return qItem(id, 6, 'breakthrough', `Tính tổng (nhập phân số tối giản): 1/(1×2×3) + 1/(2×3×4) + … + 1/(${n}×${n + 1}×${n + 2})`, fracStr(num, den), `Tách 2/(k(k+1)(k+2)) = 1/(k(k+1)) − 1/((k+1)(k+2)) ⇒ tổng = 1/2 × (1/2 − 1/((${n + 1})(${n + 2}))) = ${fracStr(num, den)}.`);
+  },
+  (rng, id) => {
+    // Number of positive divisors of 2^a * 3^b * 5^c
+    const a = rng.int(2, 4), b = rng.int(1, 3), c = rng.int(1, 2);
+    const val = Math.pow(2, a) * Math.pow(3, b) * Math.pow(5, c);
+    const ans = (a + 1) * (b + 1) * (c + 1);
+    return qItem(id, 6, 'breakthrough', `Số ${val} có tất cả bao nhiêu ước nguyên dương?`, ans, `Phân tích thừa số nguyên tố: ${val} = 2^${a} × 3^${b} × 5^${c} ⇒ số ước nguyên dương là (${a}+1)(${b}+1)(${c}+1) = ${ans}.`);
+  },
+  (rng, id) => {
+    // Pigeonhole on remainders mod m
+    const m = rng.int(5, 11);
+    return qItem(id, 6, 'breakthrough', `Cần chọn ít nhất bao nhiêu số nguyên bất kỳ để CHẮC CHẮN tồn tại hai số có hiệu chia hết cho ${m}?`, m + 1, `Khi chia cho ${m} chỉ có ${m} số dư khác nhau (0, 1, …, ${m - 1}). Theo nguyên lý Dirichlet, chọn ${m + 1} số chắc chắn có 2 số cùng số dư ⇒ hiệu của chúng chia hết cho ${m}.`);
+  },
+  (rng, id) => {
+    // Sum of alternating squares: 2^2 - 1^2 + 4^2 - 3^2 + ... + (2n)^2 - (2n-1)^2 = n(2n+1)
+    const n = rng.int(6, 15);
+    const ans = n * (2 * n + 1);
+    return qItem(id, 6, 'breakthrough', `Tính giá trị biểu thức: S = (2² − 1²) + (4² − 3²) + … + (${2 * n}² − ${2 * n - 1}²)`, ans, `Mỗi cặp (k+1)² − k² = 2k + 1 ⇒ S = 1 + 2 + 3 + … + ${2 * n} = ${2 * n} × ${2 * n + 1} : 2 = ${ans}.`);
+  },
+  (rng, id) => {
+    // GCD of 2n+1 and 3n+1 is always 1 -> ask for max possible GCD of (2n+5) and (3n+1) -> 3(2n+5)-2(3n+1)=13
+    const k = rng.pick([7, 11, 13]);
+    // d | (n+1) and d | (2n + 2 + k) -> d | k
+    return qItem(id, 6, 'breakthrough', `Với n là số nguyên dương thay đổi, ước chung lớn nhất của hai số (n + 1) và (2n + ${2 + k}) có thể đạt giá trị lớn nhất là bao nhiêu?`, k, `Gọi d = ƯCLN(n + 1, 2n + ${2 + k}). Khi đó d chia hết cho (2n + ${2 + k}) − 2(n + 1) = ${k} ⇒ lớn nhất là ${k} (đạt khi n = ${k - 1}).`);
+  },
+  (rng, id) => {
+    // Last two digits / remainder mod 4 of 1! + 2! + ... + n!
+    const n = rng.int(10, 50);
+    // 1! + 2! + 3! = 9; from 4! onward all divisible by 4 -> mod 4 is 1!
+    return qItem(id, 6, 'breakthrough', `Tìm số dư khi chia tổng S = 1! + 2! + 3! + … + ${n}! cho 4 (với k! = 1 × 2 × … × k).`, 1, `Từ 4! trở đi mọi số hạng đều chia hết cho 4. Chỉ cần xét 1! + 2! + 3! = 1 + 2 + 6 = 9, chia 4 dư 1.`, 'Số dư');
+  },
+  (rng, id) => {
+    // Sum of 1/(2^1) + 1/(2^2) + ... + 1/(2^n) = (2^n - 1)/2^n
+    const n = rng.int(4, 8);
+    const den = Math.pow(2, n);
+    return qItem(id, 6, 'breakthrough', `Tính tổng (nhập phân số tối giản): 1/2 + 1/4 + 1/8 + … + 1/${den}`, fracStr(den - 1, den), `Nhân 2 vào tổng rồi trừ đi chính nó: S = 1 − 1/${den} = ${fracStr(den - 1, den)}.`);
+  }
+];
+
+// Extra diverse Grade 5 & 6 archetypes so consecutive exams (#1, #2, #3...) vary strongly in problem types
+const G5_EXTRA_ADV = [
+  (rng, id) => {
+    const trainLen = rng.int(80, 160), bridgeLen = rng.int(120, 280), speed = rng.pick([10, 12, 15, 20]);
+    const total = Math.ceil((trainLen + bridgeLen) / speed) * speed;
+    const adjBridge = total - trainLen;
+    return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây đi qua một cây cầu dài ${adjBridge} m. Hỏi từ lúc đầu tàu lên cầu đến lúc toa cuối rời hẳn cầu mất bao nhiêu giây?`, total / speed, `Quãng đường tàu phải đi bằng chiều dài tàu + chiều dài cầu = ${trainLen} + ${adjBridge} = ${total} m ⇒ thời gian = ${total} : ${speed} = ${total / speed} giây.`, 'Số giây');
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 2);
+    if (mode === 0) {
+      const salt = rng.int(10, 30), water = salt * rng.pick([3, 4, 9]);
+      const pct = (salt * 100) / (salt + water);
+      return qItem(id, 5, 'advanced', `Hòa tan ${salt} g muối vào ${water} g nước tinh khiết. Tính tỉ số phần trăm muối trong dung dịch nước muối thu được (chỉ nhập số).`, pct, `Tổng khối lượng dung dịch là ${salt} + ${water} = ${salt + water} g ⇒ nồng độ muối = ${salt} : ${salt + water} × 100% = ${pct}%.`, 'Số phần trăm');
+    }
+    if (mode === 1) {
+      const total = rng.int(2, 8) * 100, pct = rng.pick([5, 10, 15, 20]);
+      return qItem(id, 5, 'advanced', `Một bình chứa ${total} g nước đường nồng độ ${pct}%. Hỏi trong bình có bao nhiêu gam đường?`, (total * pct) / 100, `Lượng đường = ${total} × ${pct}% = ${(total * pct) / 100} g.`, 'Số gam đường');
+    }
+    const total = rng.int(2, 8) * 100;
+    return qItem(id, 5, 'advanced', `Có ${total} g nước muối nồng độ 10%. Cần đổ thêm bao nhiêu gam nước lọc để thu được dung dịch nước muối nồng độ 5%?`, total, `Lượng muối không đổi là ${total / 10} g. Để ${total / 10} g chiếm 5% thì tổng dung dịch mới là ${2 * total} g ⇒ cần đổ thêm ${total} g nước lọc.`, 'Số gam nước lọc');
+  },
+  (rng, id) => {
+    const workers1 = rng.pick([4, 6, 8]), days1 = rng.pick([6, 9, 12]), workers2 = workers1 * 3 / 2;
+    const totalWork = workers1 * days1;
+    const days2 = totalWork / workers2;
+    return qItem(id, 5, 'advanced', `Có ${workers1} người thợ cùng năng suất làm xong một công việc trong ${days1} ngày. Nếu có ${workers2} người thợ như thế thì làm xong công việc đó trong mấy ngày?`, days2, `Tổng số ngày công là ${workers1} × ${days1} = ${totalWork}. Với ${workers2} người cần ${totalWork} : ${workers2} = ${days2} ngày.`, 'Số ngày');
+  },
+  (rng, id) => {
+    const mode = rng.int(0, 1);
+    if (mode === 0) {
+      const avg5 = rng.int(14, 28), avg4 = avg5 - rng.int(1, 4);
+      const fifth = 5 * avg5 - 4 * avg4;
+      return qItem(id, 5, 'advanced', `Trung bình cộng của 5 số là ${avg5}. Nếu bỏ bớt số thứ năm thì trung bình cộng của 4 số còn lại là ${avg4}. Tìm số thứ năm.`, fifth, `Tổng 5 số là ${5 * avg5}; tổng 4 số còn lại là ${4 * avg4} ⇒ số thứ năm = ${5 * avg5} − ${4 * avg4} = ${fifth}.`);
+    }
+    const avg4 = rng.int(12, 24), inc = rng.int(2, 5), added = 5 * (avg4 + inc) - 4 * avg4;
+    return qItem(id, 5, 'advanced', `Trung bình cộng của 4 số là ${avg4}. Khi thêm một số thứ năm vào thì trung bình cộng của 5 số tăng thêm ${inc}. Tìm số thứ năm.`, added, `Tổng mới là 5 × ${avg4 + inc} = ${5 * (avg4 + inc)}; tổng cũ là ${4 * avg4} ⇒ số thứ năm = ${added}.`);
+  },
+  (rng, id) => {
+    const r = rng.pick([4, 5, 6, 8, 10]);
+    const squareArea = 4 * r * r;
+    const circleArea = Number((3.14 * r * r).toFixed(2));
+    const diff = Number((squareArea - circleArea).toFixed(2));
+    return qItem(id, 5, 'advanced', `Một hình tròn bán kính ${r} cm nằm vừa khít bên trong một hình vuông cạnh ${2 * r} cm. Tính diện tích phần góc nằm ngoài hình tròn nhưng bên trong hình vuông (cm², lấy π = 3,14).`, diff, `Diện tích hình vuông = ${squareArea} cm², diện tích hình tròn = ${r}×${r}×3,14 = ${circleArea} cm² ⇒ phần góc còn lại = ${String(diff).replace('.', ',')} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ đi diện tích hình tròn.', svgCircleInSquare(r), `Hình tròn bán kính ${r} cm nội tiếp hình vuông cạnh ${2 * r} cm`);
+  },
+  (rng, id) => {
+    const t1 = rng.int(7, 9), m1 = rng.pick([15, 30, 45]), dur = rng.pick([75, 90, 105, 135]);
+    const totalM = t1 * 60 + m1 + dur, h2 = Math.floor(totalM / 60), m2 = totalM % 60;
+    const rest = rng.pick([15, 20, 25]);
+    return qItem(id, 5, 'advanced', `Xe rời bến lúc ${t1} giờ ${m1} phút và đến nơi lúc ${h2} giờ ${String(m2).padStart(2, '0')} phút. Dọc đường xe nghỉ ${rest} phút. Hỏi xe chạy thực tế hết bao nhiêu phút?`, dur - rest, `Tổng thời gian giữa hai mốc là ${dur} phút. Bỏ ${rest} phút nghỉ còn ${dur - rest} phút.`, 'Số phút');
+  }
+];
+
+// Promoted difficulty + shuffled sampling from expanded pools so consecutive exams (#1, #2, #3...) are genuinely diverse
+const POOLS = {
+  4: { basic: G4_ADV, advanced: [...G4_ADV, ...G4_CHG.slice(0, 8)], challenge: [...G4_CHG, ...G4_BRK.slice(0, 6)], breakthrough: G4_BRK },
+  5: { basic: [...G5_ADV, ...G5_EXTRA_ADV], advanced: [...G5_ADV, ...G5_EXTRA_ADV, ...G5_CHG], challenge: [...G5_CHG, ...G5_BRK.slice(0, 6)], breakthrough: G5_BRK },
+  6: { basic: G6_ADV, advanced: [...G6_ADV, ...G6_CHG], challenge: [...G6_CHG, ...G6_BRK.slice(0, 6)], breakthrough: G6_BRK }
+};
+
+export function generateMathBankExam(grade, tier, examNo, bank) {
+  const g = Number(grade), n = Math.max(1, Math.min(500, Math.floor(Number(examNo) || 1)));
+  const pool = POOLS[g]?.[tier];
+  if (!pool) return null;
+  const rng = makeRng(g, tier, n);
+  const count = g === 6 ? 15 : 12;
+  const selected = rng.shuffle(pool).slice(0, count);
+  const ids = [];
+  selected.forEach((fn, idx) => {
+    const qid = `MX-${g}-${tier}-${n}-${idx + 1}`;
+    const item = fn(rng, qid);
+    if (bank) bank[qid] = item;
+    ids.push(qid);
+  });
+  const tierName = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : tier === 'challenge' ? 'Thử thách - Trường chuyên' : 'Đột phá';
+  return {
+    ids,
+    minutes: tier === 'breakthrough' ? 60 : (g === 6 ? 45 : 40),
+    title: `Toán Lớp ${g} · Đề #${n} (${tierName})`
+  };
+}
+
+export function hydrateMathBankId(qid, bank) {
+  const m = String(qid).match(/^MX-(\d)-(basic|advanced|challenge|breakthrough)-(\d+)-(\d+)$/);
+  if (!m) return false;
+  generateMathBankExam(Number(m[1]), m[2], Number(m[3]), bank);
+  return !!bank[qid];
+}

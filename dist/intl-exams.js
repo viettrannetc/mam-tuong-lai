@@ -1,0 +1,264 @@
+export const examPacks = [
+  {
+    id: 'VN6-MATH',
+    group: 'vn',
+    subject: 'math',
+    minGrade: 5,
+    maxGrade: 5,
+    title: 'Làm quen Toán Vào 6 CLC (6 câu mẫu)',
+    badge: 'MẪU NỀN · TOÁN 5→6',
+    minutes: 25,
+    desc: '6 câu điền đáp số làm quen dạng cấu tạo số, chuyển động, tỉ số phần trăm, diện tích và chia hết.',
+    note: 'Chỉ là 6 câu mẫu ngắn tự biên soạn (chưa tương đương đề khảo sát 45–60 phút của Ams/Archimedes/TĐN).',
+    items: [
+      {id: 'VN6M-1', prompt: 'Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 7 lần số ban đầu.', answers: ['15'], labels: ['Số cần tìm'], solution: 'Gọi số là ab (10a + b). Số mới 100a + b = 7(10a + b) ⇒ 30a = 6b ⇒ b = 5a. Với a = 1, b = 5 được 15.'},
+      {id: 'VN6M-2', prompt: 'Một xe máy đi từ A đến B với vận tốc 36 km/h, rồi quay về A với vận tốc 45 km/h. Tổng thời gian cả đi và về là 4 giờ 30 phút. Tính quãng đường AB (km).', answers: ['90'], labels: ['Quãng đường (km)'], solution: '4 giờ 30 phút = 9/2 giờ. S/36 + S/45 = 9/2 ⇒ 9S/180 = 9/2 ⇒ S = 90 km.'},
+      {id: 'VN6M-3', prompt: 'Giá một chiếc áo sau khi giảm 20% là 160 nghìn đồng. Nếu giảm 25% so với giá niêm yết ban đầu thì giá áo là bao nhiêu nghìn đồng?', answers: ['150'], labels: ['Giá (nghìn đồng)'], solution: 'Giá niêm yết: 160 : 0,8 = 200 nghìn. Giảm 25% còn 200 × 0,75 = 150 nghìn.'},
+      {id: 'VN6M-4', prompt: 'Cho hình vuông ABCD cạnh 12 cm. Lấy M là trung điểm AB, N là trung điểm BC. Tính diện tích tam giác DMN (cm²).', answers: ['54'], labels: ['Diện tích (cm²)'], solution: 'S(ABCD) = 144. Trừ 3 tam giác vuông: S(DAM) = 36, S(MBN) = 18, S(NCD) = 36 ⇒ S(DMN) = 144 − 90 = 54 cm².'},
+      {id: 'VN6M-5', prompt: 'Có bao nhiêu số tự nhiên có 3 chữ số khác nhau chia hết cho 5 lập từ các chữ số 0, 2, 3, 5, 8?', answers: ['21'], labels: ['Số lượng'], solution: 'Tận cùng 0 có 4 × 3 = 12 số. Tận cùng 5 có 3 × 3 = 9 số (hàng trăm khác 0 và 5). Tổng 21 số.'},
+      {id: 'VN6M-6', prompt: 'Tìm số dư khi chia 2²⁰ cho 3.', answers: ['1'], labels: ['Số dư'], solution: '2 ≡ −1 (mod 3), nên 2²⁰ ≡ (−1)²⁰ = 1 (mod 3).'}
+    ]
+  },
+  {
+    id: 'VN6-ENG',
+    group: 'vn',
+    subject: 'english',
+    minGrade: 5,
+    maxGrade: 5,
+    title: 'Làm quen Tiếng Anh Vào 6 CLC (6 câu mẫu)',
+    badge: 'MẪU NỀN · ANH 5→6',
+    minutes: 20,
+    desc: '6 câu tiếng Anh làm quen: nghe ẩn lời thoại, ngữ âm/trọng âm, chia dạng từ, đọc hiểu và viết lại câu.',
+    note: 'Chỉ là 6 câu mẫu ngắn (đề thật vào 6 CLC thường 45–60 câu trong 45 phút).',
+    items: [
+      {id: 'VN6E-1', prompt: '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] Among the foods below, which one contains plant-based protein?', options: ['Tofu', 'Eggs', 'Cheese', 'Fish'], answers: ['Tofu'], labels: ['Chọn đáp án đúng'], solution: 'Nguồn đề chính thức Sở GD&ĐT TP.HCM (Trần Đại Nghĩa 2024): Tofu (đậu hũ) chứa protein thực vật.'},
+      {id: 'VN6E-2', prompt: '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] Which of the following is the main function of the human skeleton?', options: ['Digestion', 'Support', 'Respiration', 'Circulation'], answers: ['Support'], labels: ['Chọn đáp án đúng'], solution: 'Nguồn đề chính thức Trần Đại Nghĩa 2024: Chức năng chính của hệ xương là nâng đỡ (Support).'},
+      {id: 'VN6E-3', prompt: '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] What kind of energy does the sun provide?', options: ['Wind energy', 'Solar energy', 'Nuclear waste', 'Tidal energy'], answers: ['Solar energy'], labels: ['Chọn đáp án đúng'], solution: 'Nguồn đề chính thức Trần Đại Nghĩa 2024: Mặt trời cung cấp năng lượng mặt trời (Solar energy).'},
+      {id: 'VN6E-4', prompt: 'Listen to the announcement. At what time does the Science Club start today?', options: ['3:15 PM', '3:30 PM', '3:45 PM'], answers: ['3:30 PM'], labels: ['Chọn đáp án đúng'], listen: 'Attention students. Science Club usually starts at three fifteen, but today Room 4 is being cleaned, so we will start at three thirty instead.', listeningOnly: true, solution: '3:15 là giờ thường lệ (bẫy); hôm nay bắt đầu lúc 3:30 PM.'},
+      {id: 'VN6E-5', prompt: 'Word Formation (1 word): “Lan speaks English very _______.” (FLUENT)', answers: ['fluently'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Bổ nghĩa cho động từ “speaks” cần trạng từ “fluently”.'},
+      {id: 'VN6E-6', prompt: 'Sentence Transformation (2 words): “The box is too heavy for me to lift.”\n→ The box is _______ heavy that I cannot lift it. (Nhập 1 từ)', answers: ['so'], labels: ['Nhập 1 từ'], solution: 'Cấu trúc “too adj for sb to V” ↔ “so adj that S cannot V”.'}
+    ]
+  },
+  {
+    id: 'VN10-MATH',
+    group: 'vn',
+    subject: 'math',
+    minGrade: 8,
+    maxGrade: 9,
+    title: 'Làm quen dạng bài Toán Chuyên (6 câu mẫu · 45 phút)',
+    badge: 'MẪU NỀN · TOÁN 9→10',
+    minutes: 45,
+    desc: '6 câu điền đáp số ngắn (Vi-ét, AM-GM cơ bản, nghiệm nguyên, hệ thức lượng, phương trình vô tỷ, chia hết).',
+    note: 'Lưu ý trung thực: đây mới là bài tập nền tảng lớp 9 để hệ thống tự chấm đáp số. Đề thi Chuyên Toán thật (Ams/KHTN/SP/PTNK) là 150 phút tự luận 100%, độ khó cao hơn nhiều.',
+    items: [
+      {id: 'VN10M-1', prompt: '[Đề Chuyên Toán Hà Nội 2024–2025 · Câu I.2] Cho a, b, c là các số thực khác 0 thỏa mãn a² + 2a(b + c) = b² + 2b(c + a) = c² + 2c(a + b) (các mẫu số đều khác 0). Tính giá trị biểu thức M = a/(a + b) + b/(b + c) + c/(c + a).', answers: ['3/2'], labels: ['Giá trị M (phân số)'], solution: 'Trừ từng cặp: (a − b)(a + b + 2c) = 0, tương tự với b, c. Nếu a = b = c thì M = 3/2. Nếu hai số bằng nhau (ví dụ a = b) và b + c + 2a = 0 thì c = −3a, thay vào vẫn được M = 1/2 − 1/2 + 3/2 = 3/2.'},
+      {id: 'VN10M-2', prompt: 'Tìm giá trị nhỏ nhất của biểu thức P = x² + 16/x² với x ≠ 0.', answers: ['8'], labels: ['Giá trị nhỏ nhất'], solution: 'Áp dụng AM-GM: x² + 16/x² ≥ 2√16 = 8, dấu bằng khi x = ±2.'},
+      {id: 'VN10M-3', prompt: '[Đề Chuyên Toán Hà Nội 2024–2025 · Câu II.1] Tìm các số nguyên (x, y) thỏa mãn x² + 4y² − 2xy(x − 2y) − 5 = 0. Nhập tổng x + y của nghiệm nguyên duy nhất.', answers: ['-3'], labels: ['Tổng x + y'], solution: 'Đặt u = x, v = 2y (v chẵn). Biến đổi thành (u − v − 2)(u − v + 2 − uv) = 1. Xét ước ±1 tìm được u = −1, v = −4 ⇒ (x, y) = (−1, −2), tổng x + y = −3.'},
+      {id: 'VN10M-4', prompt: 'Cho tam giác ABC vuông tại A, đường cao AH. Biết BH = 4 cm và CH = 9 cm. Tính độ dài đường cao AH (cm).', answers: ['6'], labels: ['Độ dài AH (cm)'], solution: 'AH² = BH · CH = 4 × 9 = 36 ⇒ AH = 6 cm.'},
+      {id: 'VN10M-5', prompt: 'Giải phương trình √(x + 7) = x + 1. Nhập nghiệm thỏa mãn phương trình.', answers: ['2'], labels: ['Nghiệm x'], solution: 'Điều kiện x ≥ −1. Bình phương: x + 7 = x² + 2x + 1 ⇒ x² + x − 6 = 0 ⇒ x = 2 (nhận) hoặc x = −3 (loại).'},
+      {id: 'VN10M-6', prompt: 'Có bao nhiêu số nguyên dương n sao cho n² + 11 chia hết cho n + 1?', answers: ['5'], labels: ['Số giá trị n'], solution: 'n² + 11 = (n + 1)(n − 1) + 12. Cần (n + 1) là ước ≥ 2 của 12: {2, 3, 4, 6, 12} ⇒ 5 giá trị n.'}
+    ]
+  },
+  {
+    id: 'VN10-ENG',
+    group: 'vn',
+    subject: 'english',
+    minGrade: 8,
+    maxGrade: 9,
+    title: 'Làm quen dạng bài Chuyên Anh (6 câu mẫu · 30 phút)',
+    badge: 'MẪU NỀN · ANH 9→10',
+    minutes: 30,
+    desc: '6 câu làm quen các dạng: nghe ẩn lời thoại, Word Formation, Phrasal Verb, đảo ngữ Hardly và đọc hiểu.',
+    note: 'Lưu ý trung thực: đây chỉ là 6 câu mẫu ngắn. Đề Vào 10 Chuyên Anh thật kéo dài 120–150 phút với bài nghe dài, Open Cloze và viết luận.',
+    items: [
+      {id: 'VN10E-1', prompt: 'Listen to the announcement. What is the new deadline for submitting the science project?', options: ['Wednesday afternoon', 'Thursday morning', 'Friday noon'], answers: ['Thursday morning'], labels: ['Chọn đáp án'], listen: 'Attention students. Due to the school assembly on Wednesday afternoon, the science project deadline has been moved from Wednesday to Thursday morning at nine.', listeningOnly: true, solution: 'Thông báo nêu hạn nộp được dời sang “Thursday morning at nine”.'},
+      {id: 'VN10E-2', prompt: 'Word Formation: Complete the sentence with the correct form of “RELY”:\n“Public transport here is remarkably _______; trains almost never run late.”', answers: ['reliable'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Sau động từ “is” và trạng từ “remarkably” cần tính từ “reliable” (đáng tin cậy).'},
+      {id: 'VN10E-3', prompt: 'Word Formation: Complete the sentence with the correct form of “DECIDE”:\n“Her quick _______ during the emergency saved the whole team.”', answers: ['decision'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Sau tính từ “quick” cần danh từ “decision” (quyết định).'},
+      {id: 'VN10E-4', prompt: 'Choose the best phrasal verb: “We had to _______ the outdoor concert because of the sudden storm.”', options: ['call off', 'put up with', 'look up to', 'turn down'], answers: ['call off'], labels: ['Chọn đáp án'], solution: '“call off” = hủy bỏ (cancel).'},
+      {id: 'VN10E-5', prompt: 'Sentence Transformation (Inversion): Complete the second sentence so it means the same:\n“She had barely entered the room when the phone rang.”\n→ Hardly _______ the room when the phone rang. (Nhập 3 từ còn thiếu)', answers: ['had she entered'], labels: ['Nhập 3 từ'], solution: 'Cấu trúc đảo ngữ: Hardly + had + S + V3/ed + when + clause.'},
+      {id: 'VN10E-6', prompt: 'Reading Inference: “While urban vertical farms cut water use by 90%, their high electricity demand currently limits them to leafy greens.” Which is supported?', options: ['Vertical farms grow all crops cheaply', 'High energy cost restricts crop variety', 'Vertical farms waste 90% of water'], answers: ['High energy cost restricts crop variety'], labels: ['Chọn đáp án'], solution: 'Nhu cầu điện cao hiện giới hạn mô hình này ở các loại rau ăn lá.'}
+    ]
+  },
+  {
+    id: 'TOEIC-LR',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 10,
+    maxGrade: 12,
+    title: 'TOEIC Practice · Listening & Reading (Parts 1–7)',
+    badge: 'QUỐC TẾ · TOEIC',
+    minutes: 25,
+    desc: 'Mô phỏng 6 câu theo chuẩn ETS TOEIC: Part 1 (nhìn hình + nghe mô tả), Part 2 (nghe hỏi–đáp ẩn text), Part 3 (nghe hội thoại), Part 5 (ngữ pháp) và Part 7 (đọc hiểu email/lịch).',
+    note: 'Câu mô phỏng chuẩn cấu trúc TOEIC (không sao chép đề thi bản quyền ETS). Phần Listening ẩn hoàn toàn lời thoại khi làm bài.',
+    items: [
+      {id: 'TOEIC-1', prompt: 'TOEIC Part 1 (Listen & look at the picture): Which statement best describes the shelf?', options: ['Statement A', 'Statement B', 'Statement C', 'Statement D'], answers: ['Statement B'], labels: ['Chọn đáp án'], image: './assets/english/boxes-shelf.svg', imageAlt: 'Three boxes on a shelf: red, blue, and green', listen: 'Statement A: All three boxes are empty on the floor. Statement B: Three coloured boxes are placed side by side on a shelf. Statement C: A worker is painting the shelf blue. Statement D: Only two boxes remain on the table.', listeningOnly: true, solution: 'Hình cho thấy 3 hộp màu xếp cạnh nhau trên kệ → Statement B.'},
+      {id: 'TOEIC-2', prompt: 'TOEIC Part 2 (Listen to the question and 3 responses): Choose the best response.', options: ['Response A', 'Response B', 'Response C'], answers: ['Response C'], labels: ['Chọn đáp án'], listen: 'Where did you leave the quarterly sales report? Response A: Yes, I reported it yesterday. Response B: At three thirty in the afternoon. Response C: It is on the manager’s desk.', listeningOnly: true, solution: 'Câu hỏi “Where...” (ở đâu) → đáp án chỉ nơi chốn: Response C (“It is on the manager’s desk”).'},
+      {id: 'TOEIC-3', prompt: 'TOEIC Part 3 (Listen to the conversation): Why does the woman call the supplier?', options: ['To cancel an order', 'To check a delivery time', 'To change the product colour'], answers: ['To check a delivery time'], labels: ['Chọn đáp án'], listen: 'Man: Good morning, Apex Logistics. Woman: Hi, this is Linh from GreenTech. I am calling to ask when our shipment of 20 monitors will arrive. Man: Let me check. It is scheduled for 2 PM tomorrow.', listeningOnly: true, solution: 'Người phụ nữ hỏi khi nào lô hàng đến (“when our shipment will arrive”) → kiểm tra giờ giao hàng.'},
+      {id: 'TOEIC-4', prompt: 'TOEIC Part 5: “All staff members are required _______ the safety briefing before Friday.”', options: ['attend', 'attending', 'to attend', 'attended'], answers: ['to attend'], labels: ['Chọn đáp án'], solution: 'Cấu trúc bị động “be required + to V” → to attend.'},
+      {id: 'TOEIC-5', prompt: 'TOEIC Part 5: “The new software update runs _______ than the previous version.”', options: ['smooth', 'smoothly', 'more smoothly', 'most smoothly'], answers: ['more smoothly'], labels: ['Chọn đáp án'], solution: 'Bổ nghĩa cho động từ “runs” và có “than” → dùng trạng từ so sánh hơn “more smoothly”.'},
+      {id: 'TOEIC-6', prompt: 'TOEIC Part 7: “Notice: The main elevator will be closed for maintenance on May 12 from 9:00 to 13:00. Please use the east stairs or the service lift.” Who CANNOT use the main elevator at 11:00 on May 12?', options: ['Only visitors', 'Everyone', 'Only maintenance staff'], answers: ['Everyone'], labels: ['Chọn đáp án'], solution: 'Thông báo đóng thang máy chính để bảo trì từ 9:00 đến 13:00 và yêu cầu dùng cầu thang bộ/thang hàng.'}
+    ]
+  },
+  {
+    id: 'IELTS-LR',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 10,
+    maxGrade: 12,
+    title: 'IELTS Practice · Listening & Academic Reading',
+    badge: 'QUỐC TẾ · IELTS',
+    minutes: 30,
+    desc: 'Luyện các dạng bẫy kinh điển của IELTS: Listening Note Completion (nghe ẩn text & tự gõ từ/số), True / False / Not Given và Summary Completion (lấy từ chính xác trong bài đọc).',
+    note: 'Câu mô phỏng chuẩn dạng IELTS Academic (không phải đề thi thật của IDP/British Council). Phần Listening ẩn lời thoại khi làm bài.',
+    items: [
+      {id: 'IELTS-1', prompt: 'IELTS Listening · Note Completion (ONE WORD AND/OR A NUMBER): Listen and complete the note:\n“Library Tour — Meeting point: Main _______”', answers: ['entrance'], labels: ['Nhập 1 từ nghe được'], listen: 'Welcome to the City Library orientation. Our guided tour starts at ten fifteen, and please meet your guide at the main entrance, right next to the information desk.', listeningOnly: true, solution: 'Lời thoại nêu rõ: “meet your guide at the main entrance”.'},
+      {id: 'IELTS-2', prompt: 'IELTS Listening · Note Completion (A NUMBER): Listen and write the maximum group size:\n“Maximum group size: _______ people”', answers: ['12'], labels: ['Nhập số nghe được'], listen: 'To keep the workshop interactive, we limit each session to a maximum of twelve people, although twenty chairs are in the room.', listeningOnly: true, solution: 'Audio nói “maximum of twelve people” (20 là số ghế, là bẫy nhiễu).'},
+      {id: 'IELTS-3', prompt: 'IELTS Reading · True / False / Not Given:\nPassage: “Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\nStatement: “Honeybees cannot navigate if there are any clouds in the sky.”', options: ['TRUE', 'FALSE', 'NOT GIVEN'], answers: ['FALSE'], labels: ['Chọn TRUE / FALSE / NOT GIVEN'], solution: 'Bài đọc nói ong vẫn định hướng được ngay cả khi mây che một phần (“even when clouds partially cover the sky”) → trái ngược phát biểu → FALSE.'},
+      {id: 'IELTS-4', prompt: 'IELTS Reading · True / False / Not Given:\nPassage: “Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\nStatement: “Polarized light navigation is faster than landmark navigation.”', options: ['TRUE', 'FALSE', 'NOT GIVEN'], answers: ['NOT GIVEN'], labels: ['Chọn TRUE / FALSE / NOT GIVEN'], solution: 'Bài không hề so sánh tốc độ giữa hai cách định hướng → NOT GIVEN.'},
+      {id: 'IELTS-5', prompt: 'IELTS Reading · Summary Completion (ONE WORD ONLY from the passage):\nPassage: “Urban wetlands act like giant sponges, absorbing excess rainwater during storms and slowly releasing it during dry months.”\nComplete: “Urban wetlands help store extra _______ during storms.”', answers: ['rainwater'], labels: ['Nhập 1 từ từ đoạn văn'], solution: 'Từ cần điền lấy nguyên văn trong bài: “rainwater”.'},
+      {id: 'IELTS-6', prompt: 'IELTS Reading · Inference:\n“Although electric buses reduce tailpipe emissions to zero, their overall environmental benefit depends heavily on how the electricity grid is powered.” What is the writer’s view?', options: ['Electric buses never pollute', 'The power source matters for total impact', 'Diesel buses are cleaner than electric buses'], answers: ['The power source matters for total impact'], labels: ['Chọn đáp án'], solution: 'Lợi ích môi trường tổng thể phụ thuộc lớn vào nguồn điện cung cấp cho lưới điện.'}
+    ]
+  },
+  {
+    id: 'CAMBRIDGE-STARTERS',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 1,
+    maxGrade: 2,
+    title: 'Cambridge Pre-A1 Starters (Lớp 1–2)',
+    badge: 'QUỐC TẾ · STARTERS',
+    minutes: 15,
+    desc: '6 câu làm quen chuẩn Cambridge Starters: nghe ẩn lời thoại về màu sắc, số lượng, vị trí và con vật.',
+    note: 'Tự biên soạn theo khung Pre-A1 Starters; toàn bộ câu nghe ẩn lời thoại khi làm bài.',
+    items: [
+      {id: 'ST-1', prompt: 'Listen: What colour is the bird in the tree?', options: ['red', 'blue', 'yellow', 'green'], answers: ['blue'], labels: ['Chọn màu đúng'], listen: 'Look up in the tree. There is a small blue bird singing.', listeningOnly: true, solution: 'Đoạn nghe nói “a small blue bird”.'},
+      {id: 'ST-2', prompt: 'Listen: How many apples are in the basket?', options: ['3', '4', '5', '6'], answers: ['5'], labels: ['Chọn số đúng'], listen: 'Mom puts three red apples and two green apples into the basket.', listeningOnly: true, solution: '3 + 2 = 5 quả táo.'},
+      {id: 'ST-3', prompt: 'Listen: Where is the cat?', options: ['on the bed', 'under the chair', 'in the box', 'on the table'], answers: ['under the chair'], labels: ['Chọn vị trí đúng'], listen: 'Where is the white cat? Oh, it is sleeping under the chair.', listeningOnly: true, solution: 'Đoạn nghe nói “under the chair”.'},
+      {id: 'ST-4', prompt: 'Choose the correct phrase for “hai chiếc bút mực màu đỏ”:', options: ['two red pen', 'two red pens', 'two pens red', 'a red pens'], answers: ['two red pens'], labels: ['Chọn cụm từ đúng'], solution: 'Màu sắc đứng trước danh từ, số nhiều thêm -s → two red pens.'},
+      {id: 'ST-5', prompt: 'Listen: What drink does Ben want?', options: ['milk', 'water', 'orange juice', 'tea'], answers: ['water'], labels: ['Chọn đồ uống'], listen: 'Ben is thirsty after running. He wants a glass of cold water, not milk.', listeningOnly: true, solution: 'Ben muốn nước lạnh (water), không phải sữa.'},
+      {id: 'ST-6', prompt: 'Type the English word for “con cá”:', answers: ['fish'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Con cá là fish.'}
+    ]
+  },
+  {
+    id: 'CAMBRIDGE-MOVERS',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 3,
+    maxGrade: 4,
+    title: 'Cambridge A1 Movers (Lớp 3–4)',
+    badge: 'QUỐC TẾ · MOVERS',
+    minutes: 20,
+    desc: '6 câu theo khung Cambridge A1 Movers: nghe ẩn lời thoại về thói quen, chỉ đường, so sánh và thì quá khứ đơn.',
+    note: 'Tự biên soạn theo khung A1 Movers dành riêng cho học sinh lớp 3–4.',
+    items: [
+      {id: 'MV-1', prompt: 'Listen: How does Linh usually go to school?', options: ['by bus', 'by bike', 'on foot', 'by car'], answers: ['by bike'], labels: ['Chọn phương tiện'], listen: 'Linh lives close to school. She usually rides her bike, except on rainy days when her dad drives her.', listeningOnly: true, solution: 'Linh thường đi xe đạp (by bike).'},
+      {id: 'MV-2', prompt: 'Listen: Where is the library?', options: ['next to the bank', 'opposite the park', 'behind the bakery', 'in the school'], answers: ['opposite the park'], labels: ['Chọn vị trí'], listen: 'Walk straight down Oak Street. The new library is right opposite the park.', listeningOnly: true, solution: 'Đoạn nghe nói “right opposite the park”.'},
+      {id: 'MV-3', prompt: 'Listen: What was the weather like last Sunday?', options: ['sunny', 'windy', 'rainy', 'snowy'], answers: ['rainy'], labels: ['Chọn thời tiết'], listen: 'We planned a picnic last Sunday, but it was rainy all afternoon, so we stayed indoors.', listeningOnly: true, solution: 'Chủ Nhật tuần trước trời mưa (rainy).'},
+      {id: 'MV-4', prompt: 'Complete: “A giraffe is _______ than a zebra.”', options: ['tall', 'taller', 'tallest', 'more tall'], answers: ['taller'], labels: ['Chọn đáp án đúng'], solution: 'So sánh hơn tính từ ngắn: taller.'},
+      {id: 'MV-5', prompt: 'Read: “You mustn’t eat or drink in the computer room.” What is NOT allowed?', options: ['using a mouse', 'typing a story', 'drinking juice', 'reading on screen'], answers: ['drinking juice'], labels: ['Chọn hành động bị cấm'], solution: 'Cấm ăn uống (drinking juice) trong phòng máy tính.'},
+      {id: 'MV-6', prompt: 'Type the past tense of “go”: “Yesterday we _______ to the zoo.”', answers: ['went'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Quá khứ của go là went.'}
+    ]
+  },
+  {
+    id: 'CAMBRIDGE-EN',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 5,
+    maxGrade: 9,
+    title: 'Cambridge English · Flyers / KET / PET',
+    badge: 'QUỐC TẾ · CAMBRIDGE',
+    minutes: 25,
+    desc: '6 câu theo chuẩn Cambridge (Flyers–KET–PET): nghe thông báo ẩn lời thoại, đọc biển báo, điền từ ngữ pháp, đọc hiểu suy luận và biến đổi câu.',
+    note: 'Tự biên soạn theo cấu trúc Cambridge English; câu nghe dùng giọng đọc thiết bị ẩn lời thoại.',
+    items: [
+      {id: 'CAM-1', prompt: 'Cambridge Listening (Listen to the message): What should students bring for the museum trip?', options: ['snacks', 'a water bottle', 'a camera'], answers: ['a water bottle'], labels: ['Chọn đáp án'], listen: 'Good morning everyone. For tomorrow’s museum trip, please wear your school uniform and bring a water bottle. Lunch will be provided, so do not bring snacks.', listeningOnly: true, solution: 'Thông báo dặn mang “a water bottle” và không mang snacks.'},
+      {id: 'CAM-2', prompt: 'Cambridge KET · Notice: “HALF-PRICE TICKETS FOR STUDENTS UNDER 16 WITH VALID ID.” Who can buy a half-price ticket?', options: ['All students', 'Students aged 15 with a student card', 'Adults with a child'], answers: ['Students aged 15 with a student card'], labels: ['Chọn đáp án'], solution: 'Dưới 16 tuổi (ví dụ 15 tuổi) và có thẻ hợp lệ (valid ID).'},
+      {id: 'CAM-3', prompt: 'Cambridge KET · Open Cloze (1 word): “My sister has lived in Da Nang _______ 2021.”', answers: ['since'], labels: ['Nhập 1 từ tiếng Anh'], solution: 'Thì hiện tại hoàn thành với mốc thời gian cụ thể (2021) dùng “since”.'},
+      {id: 'CAM-4', prompt: 'Cambridge PET · Reading: “Although the new sports hall is smaller than the old one, its lighting and floor are much better.” What is true about the new sports hall?', options: ['It is larger than the old one', 'It has better lighting', 'It is closed on weekends'], answers: ['It has better lighting'], labels: ['Chọn đáp án'], solution: 'Đoạn văn nêu rõ “its lighting and floor are much better”.'},
+      {id: 'CAM-5', prompt: 'Cambridge PET · Listening (Listen to Mia): Why was Mia late for music class?', options: ['She missed the bus at home', 'Her bike had a flat tyre', 'She forgot her music book'], answers: ['Her bike had a flat tyre'], labels: ['Chọn đáp án'], listen: 'Hi Tom, sorry I missed the start of music class. My bike had a flat tyre, so I had to walk to the bus stop and wait for the next bus.', listeningOnly: true, solution: 'Mia nói xe đạp bị xịt lốp (“My bike had a flat tyre”).'},
+      {id: 'CAM-6', prompt: 'Cambridge PET · Sentence Transformation (1 word): “It isn’t necessary for you to bring a dictionary.”\n→ You don’t _______ to bring a dictionary.', answers: ['have|need'], labels: ['Nhập 1 từ tiếng Anh'], solution: '“It isn’t necessary to...” tương đương “You don’t have to...” hoặc “You don’t need to...”.'}
+    ]
+  },
+  {
+    id: 'AEIS-SG',
+    group: 'intl',
+    subject: 'english',
+    minGrade: 5,
+    maxGrade: 9,
+    title: 'AEIS Singapore · English & Math Reasoning',
+    badge: 'QUỐC TẾ · AEIS',
+    minutes: 30,
+    desc: 'Mô phỏng bài thi nhập học Singapore (AEIS): điền từ ngữ cảnh, đọc hiểu, nghe đổi cổng bay ẩn lời thoại, và giải toán/quy luật bằng tiếng Anh.',
+    note: 'Tự biên soạn theo cấu trúc AEIS Singapore; kết hợp Tiếng Anh và Toán tư duy bằng tiếng Anh.',
+    items: [
+      {id: 'AEIS-1', prompt: 'AEIS English · Cloze: “The hikers decided to turn back _______ the sudden fog made the trail unsafe.”', options: ['because', 'although', 'unless'], answers: ['because'], labels: ['Chọn liên từ đúng'], solution: 'Vế sau chỉ nguyên nhân khiến nhóm quay lại → dùng “because”.'},
+      {id: 'AEIS-2', prompt: 'AEIS English · Comprehension: “Singapore’s Changi Airport uses rainwater harvesting to supply water for non-drinking uses such as cooling and watering plants.” What is harvested rainwater used for?', options: ['Drinking water for passengers', 'Cooling and watering plants', 'Washing airplanes only'], answers: ['Cooling and watering plants'], labels: ['Chọn đáp án'], solution: 'Nước mưa thu gom dùng cho việc không uống được như làm mát và tưới cây.'},
+      {id: 'AEIS-3', prompt: 'AEIS Listening (Listen to the airport announcement): Which gate should passengers for Flight SQ108 go to?', answers: ['B7'], labels: ['Nhập mã cổng (ví dụ A1)'], listen: 'Passengers for Singapore Airlines flight S Q one zero eight to Hanoi, please note your departure gate has changed from Gate A four to Gate B seven. Boarding begins in fifteen minutes.', listeningOnly: true, solution: 'Thông báo đổi từ cổng A4 sang cổng B7.'},
+      {id: 'AEIS-4', prompt: 'AEIS Math in English: A ribbon is 3.6 m long. Mei cuts off 1/4 of it and divides the remaining ribbon equally into 3 pieces. How long is each piece in metres?', answers: ['0.9'], labels: ['Chiều dài mỗi đoạn (m)'], solution: 'Phần còn lại: 3,6 × 3/4 = 2,7 m. Chia 3 đoạn: 2,7 : 3 = 0,9 m.'},
+      {id: 'AEIS-5', prompt: 'AEIS Math in English: The ratio of boys to girls in a hall is 3 : 5. There are 24 more girls than boys. How many children are in the hall altogether?', answers: ['96'], labels: ['Tổng số học sinh'], solution: 'Hiệu số phần: 5 − 3 = 2 phần ứng 24 bạn ⇒ 1 phần = 12. Tổng 8 phần = 96 bạn.'},
+      {id: 'AEIS-6', prompt: 'AEIS IQ Pattern: Find the next number in the sequence:\n2, 6, 12, 20, 30, ___', answers: ['42'], labels: ['Số tiếp theo'], solution: 'Khoảng cách tăng dần: +4, +6, +8, +10, +12 ⇒ 30 + 12 = 42.'}
+    ]
+  }
+];
+
+export function installIntlExams(bank, methods) {
+  methods['VN-MATH-EXAMS'] = {
+    title: 'Toán Tư duy & Luyện thi Vào 6 CLC / Chuyên',
+    signal: 'Đọc kỹ giả thiết bài toán, xác định đơn vị và đối tượng cần tìm. Thử vẽ hình, lập bảng hoặc đi ngược từ kết quả cuối.',
+    example: 'Bài toán chuyển qua lại giữa các nhóm: giữ tổng không đổi rồi lần ngược từng lượt từ trạng thái cuối cùng.',
+    steps: ['Tóm tắt dữ kiện bằng sơ đồ hoặc bảng giá trị nhỏ.', 'Kiểm tra lại đáp số bằng cách thế ngược vào mọi điều kiện của đề.'],
+    limit: 'Bộ câu hỏi tự biên soạn theo cấu trúc tham khảo; phần tự luận trình bày chưa được chấm tự động.'
+  };
+  methods['INTL-EXAMS'] = {
+    title: 'Luyện thi Chuyên Anh & Chuẩn Quốc tế',
+    signal: 'Đọc kỹ yêu cầu giới hạn từ/đơn vị. Với câu Listening, nghe kỹ trước khi chọn; với True/False/Not Given, phân biệt điều trái ngược (False) và điều không nêu (Not Given).',
+    example: 'IELTS Note Completion: nghe câu bẫy số ghế (20) vs giới hạn nhóm (12) — phải nghe đúng từ khóa “maximum”.',
+    steps: ['Đọc kỹ yêu cầu định dạng đáp án (số, 1 từ, hay chọn phương án).', 'Không đoán khi văn bản không nêu (Not Stated / Not Given).'],
+    limit: 'Bộ câu hỏi tự biên soạn theo cấu trúc các kỳ thi; phần tự luận viết chưa được chấm tự động.'
+  };
+  for (const pack of examPacks) {
+    pack.items.forEach(item => {
+      bank[item.id] = {
+        id: item.id,
+        grade: pack.id.startsWith('VN6') ? 5 : pack.id.startsWith('VN10') ? 9 : 12,
+        unit: pack.id,
+        subject: pack.subject,
+        method: pack.subject === 'math' ? 'VN-MATH-EXAMS' : 'INTL-EXAMS',
+        intlExam: true,
+        tier: 'T',
+        level: pack.badge,
+        prompt: item.prompt,
+        options: item.options,
+        labels: item.labels,
+        answers: item.answers,
+        solution: item.solution,
+        why: pack.note,
+        listen: item.listen || '',
+        listeningOnly: !!item.listeningOnly,
+        image: item.image || '',
+        imageAlt: item.imageAlt || '',
+        hints: [methods[pack.subject === 'math' ? 'VN-MATH-EXAMS' : 'INTL-EXAMS'].signal]
+      };
+    });
+  }
+}
+
+export function intlTarget(packId) {
+  const pack = examPacks.find(p => p.id === packId);
+  return pack ? {ids: pack.items.map(i => i.id), minutes: pack.minutes} : null;
+}
+
+export function intlExamsPage() {
+  const vnPacks = examPacks.filter(p => p.group === 'vn');
+  const intlPacks = examPacks.filter(p => p.group === 'intl');
+  const renderCard = p => `<article class="year-panel"><span class="pill">${p.badge}</span><h2>${p.title}</h2><p>${p.desc}</p><p class="small">${p.items.length} câu · ${p.minutes} phút · ${p.note}</p><a class="button" href="#intl-test/${p.id}">Làm đề này</a></article>`;
+  return `<a class="back-link" href="#year">← Về Lộ trình</a><div class="section-heading"><span class="eyebrow">MỤC RIÊNG · ĐỘ KHÓ NÂNG CAO</span><h1>Luyện thi Chuyên VN &amp; Chuẩn Quốc tế (TOEIC / IELTS)</h1><p>Các bộ đề điền đáp số, tự gõ từ, nghe ẩn lời thoại và bẫy suy luận theo cấu trúc thật của các kỳ thi chuyên và quốc tế.</p></div>
+  <section><h2>1. Đề thi Chuyên Việt Nam (Vào 6 CLC &amp; Vào 10 Chuyên)</h2><div class="year-detail-grid">${vnPacks.map(renderCard).join('')}</div></section>
+  <section style="margin-top:28px"><h2>2. Đề chuẩn Quốc tế (Cambridge / IELTS / AEIS / TOEIC)</h2><div class="year-detail-grid">${intlPacks.map(renderCard).join('')}</div></section>
+  <section class="year-panel" style="margin-top:24px"><h2>Nguồn tham khảo cấu trúc đề</h2>
+    <p><a href="https://www.ets.org/toeic/test-takers/listening-reading/about.html" target="_blank" rel="noopener">ETS TOEIC Listening &amp; Reading Format (Parts 1–7)</a></p>
+    <p><a href="https://ielts.org/take-a-test/test-types/ielts-academic-test" target="_blank" rel="noopener">IELTS Academic Test Format (Listening &amp; Reading)</a></p>
+    <p><a href="https://ptnk.edu.vn/de-thi-chinh-thuc-ky-thi-tuyen-sinh-vao-lop-10-nam-2026-cua-truong-ptnk/" target="_blank" rel="noopener">Phổ thông Năng khiếu (ĐHQG-HCM) · Đề thi vào 10</a> · <a href="https://www.thpt-lehongphong-tphcm.edu.vn/vi/node/2011" target="_blank" rel="noopener">THPT Chuyên Lê Hồng Phong</a></p>
+    <p class="small">Các câu hỏi trên là đề Mầm tự biên soạn dựa trên cấu trúc tham khảo, không sao chép đề bản quyền và không dùng để dự báo điểm thi chính thức.</p>
+  </section>`;
+}

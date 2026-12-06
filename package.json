@@ -1,1 +1,1 @@
-{"name":"mam-grade4-pilot","private":true,"type":"module","scripts":{"test":"node --test learning-tests.mjs"}}
+{"name":"mam-grade4-pilot","private":true,"type":"module","scripts":{"test":"node --test learning-tests.mjs deep-tests.mjs year-tests.mjs course-tests.mjs all-grades-tests.mjs"}}

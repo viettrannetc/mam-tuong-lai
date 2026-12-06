@@ -1,0 +1,24 @@
+{
+  "grades": {
+    "1": 12,
+    "2": 14,
+    "3": 14,
+    "5": 14,
+    "6": 14,
+    "7": 13,
+    "8": 14,
+    "9": 13,
+    "10": 15,
+    "11": 16,
+    "12": 12
+  },
+  "units": 151,
+  "lessons": 453,
+  "questions": 6882,
+  "retainedGrade4Topics": 22,
+  "totalMathTopics": 173,
+  "totalMathSmallLessons": 519,
+  "totalMathQuestionRecords": 8124,
+  "proofAssessment": "Final answers and choices only;proof writing not automatically evaluated.",
+  "note": "Grade4 is retained separately. Authored families with variants,not distinct calibrated question types."
+}

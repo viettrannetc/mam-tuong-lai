@@ -1,0 +1,74 @@
+[
+  [
+    "3",
+    "7",
+    "19,20",
+    "Chia một toàn thể từ hai tới chín phần",
+    "Để tạo 1/n, tổng thể phải chia thành n phần bằng nhau. Chỉ tô hay khoanh một phần.",
+    "Vẽ tám thanh, mỗi thanh chia đều lần lượt thành 2 tới 9 ô. Tô ô đầu từng thanh và viết phân số. Với mỗi n, xếp 2n chấm thành n nhóm đều rồi khoanh 1/n.",
+    "Các nhãn là 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9. Mỗi nhóm trong thí dụ 2n chấm có 2 chấm. Nếu chia không đều thì không được gọi là 1/n."
+  ],
+  [
+    "7",
+    "8",
+    "45,46",
+    "Điều kiện nào khóa được hình tam giác?",
+    "Hãy thử dựng hai hình theo cùng một bộ dữ kiện. Ba cạnh, hai cạnh và góc xen giữa, hoặc một cạnh và hai góc kề có thể xác định tam giác tới phép dời hình. Với tam giác vuông, biết huyền và một cạnh góc vuông thì cạnh còn lại cũng bị xác định.",
+    "Dựng tam giác với cạnh 3,4,5. Dựng tiếp một tam giác có cạnh 3 và 4 với góc xen giữa 90°. Chứng minh chúng bằng nhau. Nếu chỉ biết hai cạnh 3,4 thì thử dựng hai góc xen giữa khác nhau. Giải thích tại sao cạnh huyền 5 và cạnh góc vuông 3 đủ xác định một tam giác vuông.",
+    "Tam giác 3,4,5 vuông vì 3²+4²=5². Hai hình bằng nhau theo cạnh–góc–cạnh. Thay đổi góc xen giữa làm thay đổi cạnh thứ ba. Trường hợp huyền và cạnh góc vuông cho cạnh còn lại bằng 4 rồi dùng ba cạnh."
+  ],
+  [
+    "8",
+    "11",
+    "43,45,49",
+    "Tự chứng minh tỉ số thay vì học thuộc",
+    "Hai tam giác có chung chiều cao thì tỉ số diện tích bằng tỉ số đáy. Với đường phân giác, hạ hai đường vuông góc từ cùng một điểm trên phân giác đến hai cạnh.",
+    "Trong tam giác ABC, AD là phân giác trong. Chứng minh BD/DC=AB/AC qua hai biểu thức tỉ số diện tích ABD và ACD. Kẻ DE song song AC với E trên AB. Nêu cặp góc làm BED đồng dạng BAC.",
+    "Xét đáy BD,DC và cùng chiều cao từ A cho tỉ số BD/DC. Xét đáy AB,AC thì hai chiều cao kẻ từ D bằng nhau vì D trên phân giác. Do đó cùng tỉ số bằng AB/AC. Góc B chung và góc BED bằng BAC vì DE song song AC."
+  ],
+  [
+    "9",
+    "10",
+    "44,46,48",
+    "Hai bán kính trong tam giác đều và hình vuông",
+    "Trong tam giác đều, trung tuyến đồng thời là đường cao, phân giác và trung trực. Tâm chung chia trung tuyến theo tỉ số 2:1 tính từ đỉnh.",
+    "Vẽ tam giác đều cạnh 6. Tính bán kính nội tiếp và ngoại tiếp. Với hình vuông cạnh 6, tìm tâm và bán kính ngoại tiếp. Với chữ nhật 6×8 làm lại phép dựng.",
+    "Chiều cao tam giác 3√3 nên r=√3 và R=2√3. Tâm các tứ giác là giao hai đường chéo. R hình vuông là 3√2, R chữ nhật là 5."
+  ],
+  [
+    "10",
+    "4",
+    "21",
+    "Kiểm nghiệm khi bình phương hai vế",
+    "Với hai căn bậc hai, hai biểu thức dưới căn phải không âm. Nếu một vế không có căn thì còn cần vế ấy không âm.",
+    "Giải √(x²−1)=√(3x+3), rồi giải √(x²+3)=2x. Ở mỗi bài hãy thay cả các nghiệm ứng viên vào đề gốc.",
+    "Bài đầu cho x²−3x−4=0, hai nghiệm 4 và −1 đều hợp lệ (−1 làm cả hai vế bằng 0). Bài sau cho x=±1, loại −1 vì 2x âm, giữ 1."
+  ],
+  [
+    "11",
+    "1",
+    "5",
+    "Chuyển giữa tích và tổng lượng giác",
+    "Viết công thức cos(u−v) và cos(u+v), cộng hoặc trừ để cô lập từng tích. Đổi chiều công thức bằng cách đặt u,v là nửa tổng và nửa hiệu hai góc.",
+    "Suy ra 2cos u cos v và 2sin u sin v dưới dạng tổng hoặc hiệu hai cos. Rồi biểu diễn cos 5t + cos t dưới dạng tích. Kiểm bằng t=0.",
+    "2cos u cos v=cos(u−v)+cos(u+v). 2sin u sin v=cos(u−v)−cos(u+v). Cos 5t + cos t=2cos 3t cos 2t. Thế 0 vào hai vế cuối cùng đều được 2."
+  ],
+  [
+    "11",
+    "12",
+    "97,99,100,109,110",
+    "Ba đường vuông góc trong một mặt cắt",
+    "Cho H là chân vuông góc từ A đến mặt đáy, B thuộc đáy và khác H. Hình chiếu của AB là HB. Một đường trong đáy qua B vuông góc HB cũng vuông góc AB vì nó vuông góc cả HB và hướng AH.",
+    "Trên giấy kẻ ô lấy H(0,0), B(3,0), D(3,4) trên mặt sàn. Dựng A cao 4 đơn vị ngay trên H. Chứng minh BD vuông góc AB, tìm khoảng cách từ A đến đường BD và vẽ ảnh vuông góc của tam giác ABD xuống sàn.",
+    "BD vuông góc HB, và hướng đứng AH vuông góc sàn. Vì vậy BD vuông góc AB tại B. Khoảng cách bằng AB=5. Hình chiếu là tam giác HBD."
+  ],
+  [
+    "12",
+    "8",
+    "12",
+    "Hoàn thiện bảng nguyên hàm sơ cấp",
+    "Lấy đạo hàm ngược để kiểm. Công thức cho x mũ α cần tách riêng α=−1. Nguyên hàm lượng giác chỉ dùng trên khoảng hàm xác định.",
+    "Tìm nguyên hàm của x^(1/2) với x>0, 1/x với x<0, 1/cos²x, 1/sin²x, 2^x, e^x và sin x. Với từng kết quả lấy đạo hàm lại.",
+    "Các nguyên hàm đại diện là (2/3)x^(3/2), ln|x|, tan x, −cot x, 2^x/ln2, e^x và −cos x. Mỗi họ thêm C trên khoảng đang xét."
+  ]
+]

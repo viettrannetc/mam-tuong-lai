@@ -1,0 +1,122 @@
+[
+  [
+    "G01T11",
+    "Đo từ vạch nào?",
+    "Nếu đầu bút không nằm ở số 0, hãy đếm số khoảng 1 cm giữa hai đầu bút. Hai vạch liên tiếp bao quanh một khoảng.",
+    "Bút bắt đầu ở vạch 2 và kết thúc ở vạch 7. Đếm năm khoảng hoặc tính 7 − 2, được 5 cm.",
+    "Đếm cả sáu vạch sẽ thừa một.",
+    "Dây ruy-băng chạy từ vạch 3 đến vạch 9 trên thước xăng-ti-mét. Dây dài mấy cm?",
+    "6",
+    "Mỗi bước từ vạch này tới vạch kế tiếp dài 1 cm. Từ 3 tới 9 có 6 bước."
+  ],
+  [
+    "G02T11",
+    "Bước qua ranh giới tháng",
+    "Khi đếm số ngày còn phải chờ, bắt đầu đếm từ ngày mai. Xem tháng đang học có bao nhiêu ngày trước khi đếm tiếp.",
+    "Ngày 29 tháng 4 là thứ Hai. Tháng 4 có 30 ngày. Bước một ngày tới thứ Ba 30/4, thêm một ngày tới thứ Tư 1/5.",
+    "Sau ngày cuối tháng, số ghi ngày quay về 1 nhưng thứ trong tuần vẫn tiếp tục.",
+    "Ngày 30 tháng 4 là thứ Ba. Tháng 4 có 30 ngày. Từ ngày đó phải chờ bao nhiêu ngày mới đến ngày 3 tháng 5?",
+    "3",
+    "Ba bước liên tiếp đến ngày 1, 2, rồi 3 tháng 5."
+  ],
+  [
+    "G03T01",
+    "Làm tròn bằng hai mốc",
+    "Muốn làm tròn đến hàng trăm, tìm hai số tròn trăm liền nhau bao quanh số ban đầu. Chọn mốc gần hơn. Nếu đúng giữa, chọn mốc lớn hơn.",
+    "3 748 nằm giữa 3 700 và 3 800. Khoảng cách 48 nhỏ hơn 52 nên chọn 3 700. Với 3 750, chọn 3 800.",
+    "Làm tròn đến hàng trăm phải nhìn hàng chục, không nhìn riêng hàng đơn vị.",
+    "Có 4 652 lượt xem. Khi làm tròn số này đến hàng trăm, em được bao nhiêu?",
+    "4700",
+    "Khoảng cách đến 4 600 là 52, còn đến 4 700 là 48."
+  ],
+  [
+    "M04",
+    "Dựng góc khi tia gốc hướng sang trái",
+    "Trên giấy, vẽ một tia nằm ngang hướng sang trái. Đặt tâm thước đo góc tại gốc tia rồi tìm số 0 phía trái. Dò theo dãy số bắt đầu từ số 0 ấy.",
+    "Để dựng góc 110°, đánh dấu vạch 110 rồi vẽ tia qua dấu vừa chấm. Kiểm bằng mắt: góc phải mở rộng hơn góc vuông.",
+    "Hai dãy số trên thước tăng theo hai chiều khác nhau.",
+    "Hai dãy số ở cùng một vạch ghi 65 và 115. Em đang đo một góc tù. Góc ấy bằng bao nhiêu độ?",
+    "115",
+    "Góc tù lớn hơn 90° và nhỏ hơn 180° nên chọn 115°."
+  ],
+  [
+    "G05T05",
+    "Kiểm tra phép chia bằng ước lượng",
+    "Chia cho 0,25 có thể hiểu là đếm từng phần tư. Một đơn vị có bốn phần tư, nên thương sẽ lớn hơn số bị chia.",
+    "1,5 lít chia vào các chai 0,25 lít được 6 chai. Kiểm lại: 6 × 0,25 = 1,5.",
+    "Nếu tính ra ít hơn một chai, hãy so với dung tích một chai trước.",
+    "Bình có 2,25 lít. Mỗi cốc chứa 0,15 lít. Rót hết được bao nhiêu cốc đầy?",
+    "15",
+    "Đổi cả hai lượng ra mi-li-lít. 2 250 : 150 = 15."
+  ],
+  [
+    "G06T03",
+    "Sàng các số ở một đoạn ngắn",
+    "Để kiểm tra một số nhỏ có nguyên tố hay không, tìm các cặp thừa số. Nếu thừa số nhỏ đã lớn hơn căn bậc hai của số đó, mọi cặp có thể có đã được xét.",
+    "Với 47, thử 2, 3 và 5. Không số nào chia hết 47. Từ 7 trở lên, tích của hai thừa số đều từ 7 sẽ vượt 47.",
+    "Chỉ loại các số chẵn chưa đủ. Chẳng hạn 49 = 7 × 7.",
+    "Trong các số 51, 53, 55, 57 và 59, có bao nhiêu số nguyên tố?",
+    "2",
+    "51 và 57 chia hết cho 3, 55 chia hết cho 5. Thử 2, 3, 5, 7 với 53 và 59 đều không chia hết."
+  ],
+  [
+    "G07T06",
+    "Chia đa thức bằng cách khôi phục tích",
+    "Xếp các hạng tử theo bậc giảm dần. Chia hạng tử bậc cao nhất rồi nhân ngược lại và trừ. Dừng khi phần dư có bậc nhỏ hơn số chia.",
+    "Chia x²+3x+2 cho x+1: hạng đầu của thương là x. Trừ x(x+1) còn 2x+2, bằng 2(x+1). Thương là x+2.",
+    "Trừ một đa thức phải đổi dấu tất cả hạng tử bên trong ngoặc.",
+    "Chia x²+5x+7 cho x+2. Số dư bằng bao nhiêu?",
+    "1",
+    "Trừ x(x+2) còn 3x+7. Trừ tiếp 3(x+2) còn 1."
+  ],
+  [
+    "G08T04",
+    "Vì sao phải giữ điều kiện ở phép chia phân thức?",
+    "Khi chia cho một phân thức, phân thức đó phải xác định và phải khác 0. Hãy xét cả tử lẫn mẫu trước khi nhân nghịch đảo.",
+    "Chia 1/(x+1) cho (x−2)/(x+3). Loại −1, −3 vì có mẫu bằng 0 và loại 2 vì số chia bằng 0.",
+    "Rút gọn biểu thức sau khi chia không phục hồi các giá trị đã loại.",
+    "Biểu thức 1/(x−4) chia cho (x+2)/(x−1) loại bao nhiêu giá trị thực phân biệt của x?",
+    "3",
+    "Loại 4 và 1 từ các mẫu, rồi loại −2 để số chia khác 0."
+  ],
+  [
+    "G09T10",
+    "Từ góc ở tâm đến diện tích hình quạt",
+    "Hãy hình dung cùng một bán kính. Góc ở tâm chiếm bao nhiêu phần của 360° thì hình quạt chiếm bấy nhiêu phần diện tích hình tròn.",
+    "Góc 120° ứng với một phần ba vòng. Bán kính 6 cm cho diện tích quạt bằng 36π/3 = 12π cm². Độ dài cung lại bằng một phần ba chu vi, tức 4π cm.",
+    "Cung đo bằng đơn vị độ dài còn hình quạt đo bằng đơn vị diện tích.",
+    "Hình quạt bán kính 8 cm và góc ở tâm 135° có diện tích bằng kπ cm². Tìm k.",
+    "24",
+    "135/360 = 3/8. Lấy 3/8 của 64π được 24π."
+  ],
+  [
+    "G10T09",
+    "Phân biệt hai tiêu điểm của elip và hai đỉnh",
+    "Với elip có trục lớn nằm ngang, a là nửa trục lớn và b là nửa trục nhỏ. Khoảng cách từ tâm đến mỗi tiêu điểm thỏa c²=a²−b².",
+    "Elip x²/25+y²/9=1 có a=5, b=3. Suy ra c=4. Hai tiêu điểm cách nhau 8, còn hai đỉnh trên trục lớn cách nhau 10.",
+    "Mẫu số trong phương trình là bình phương của nửa trục.",
+    "Elip x²/169+y²/25=1. Hai tiêu điểm cách nhau bao nhiêu đơn vị?",
+    "24",
+    "Ta có c²=169−25=144 nên c=12. Hai tiêu điểm cách nhau 2c."
+  ],
+  [
+    "G11T14",
+    "Ước lượng tứ phân vị từ bảng ghép nhóm",
+    "Tìm vị trí một phần tư tổng số quan sát. Dùng tần số tích lũy để xác định khoảng chứa vị trí đó. Nội suy theo phần độ rộng đã đi trong khoảng.",
+    "Với các khoảng [0,10), [10,20), [20,30) có tần số 2, 10, 8, vị trí Q1 là 5. Sau 2 quan sát đầu cần đi thêm 3 trong 10 quan sát của khoảng thứ hai. Q1 xấp xỉ 10+3=13.",
+    "Tần số của riêng khoảng khác tần số tích lũy trước khoảng.",
+    "Các khoảng [0,10), [10,20), [20,30) có tần số 4, 8, 12. Theo nội suy, tứ phân vị thứ nhất bằng bao nhiêu?",
+    "12.5",
+    "Tổng là 24 nên vị trí là 6. Đi thêm (6−4)/8 bề rộng 10 từ mốc 10, được 12,5."
+  ],
+  [
+    "G12T08",
+    "Họ nguyên hàm và điều kiện ban đầu",
+    "Dùng đạo hàm để kiểm tra nguyên hàm vừa tìm. Với hàm mũ e mũ ax, chia cho hệ số a khi lấy nguyên hàm. Cuối cùng dùng điều kiện ban đầu để tìm hằng số.",
+    "F′(x)=2e^(2x), F(0)=4 cho F(x)=e^(2x)+3. Kiểm riêng hai việc: đạo hàm đúng hàm đề cho và F(0)=4.",
+    "Điều kiện F(0) không nhất thiết bằng hằng số C vì e⁰=1.",
+    "Cho F′(x)=6e^(3x) và F(0)=7. Nếu viết F(x)=2e^(3x)+C thì C bằng bao nhiêu?",
+    "5",
+    "Thế x=0 được 2+C=7, nên C=5."
+  ]
+]

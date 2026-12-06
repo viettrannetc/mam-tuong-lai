@@ -1,0 +1,122 @@
+[
+  [
+    "G01T10",
+    "Nhẩm theo bó chục",
+    "Hãy tưởng tượng mỗi bó có đúng 10 que. Cộng các số tròn chục giống như gộp các bó, rồi đổi số bó về số que.",
+    "30 que thêm 40 que là 3 bó thêm 4 bó, được 7 bó hay 70 que.",
+    "Kết quả 7 là số bó, còn đề có thể hỏi số que.",
+    "Có 80 que, lấy bớt 3 bó, mỗi bó 10 que. Còn bao nhiêu que?",
+    "50",
+    "Tám bó bớt ba bó còn năm bó, bằng 50 que."
+  ],
+  [
+    "G02T03",
+    "Đổi một trăm khi thiếu chục",
+    "Tách số thành trăm, chục và đơn vị. Khi cột chục không đủ để trừ, đổi một trăm thành mười chục rồi mới tính.",
+    "402 − 170: đổi 1 trăm để được 3 trăm, 10 chục và 2 đơn vị. Bớt 1 trăm 7 chục còn 232.",
+    "Sau khi đổi, phải giảm số trăm đi một.",
+    "Một kho có 503 quyển vở rồi chuyển đi 260 quyển. Còn bao nhiêu quyển?",
+    "243",
+    "Đổi 503 thành 4 trăm 10 chục 3 đơn vị. Bớt 2 trăm 6 chục còn 243."
+  ],
+  [
+    "G03T11",
+    "Đọc mặt đồng hồ ghi số La Mã",
+    "I là một, V là năm, X là mười. I đi ngay trước V hoặc X có nghĩa là bớt một. Khi đứng sau, các nét I được cộng vào.",
+    "IV là 4, VI là 6, IX là 9 và XI là 11. Hãy vẽ bốn số này vào đúng vị trí trên mặt đồng hồ.",
+    "IV và VI có cùng hai ký hiệu nhưng thứ tự khác nhau.",
+    "Kim phút chỉ XII, kim giờ chỉ IX. Đồng hồ đang chỉ mấy giờ đúng?",
+    "9",
+    "IX là mười bớt một. Kim phút ở XII báo giờ đúng."
+  ],
+  [
+    "M17",
+    "So hai phân số bằng khoảng cách tới 1",
+    "Với hai phân số bé hơn 1, có thể so phần còn thiếu để đầy một đơn vị. Phân số nào thiếu ít hơn thì lớn hơn.",
+    "7/8 thiếu 1/8, còn 5/6 thiếu 1/6. Vì 1/8 nhỏ hơn 1/6 nên 7/8 lớn hơn.",
+    "Chỉ so theo cách này khi hai phần đều quy về cùng một đơn vị.",
+    "Có hai bình cùng dung tích, một bình đầy 8/9 và một bình đầy 6/7. Bình đầy hơn còn thiếu bao nhiêu phần dung tích?",
+    "1/9",
+    "Hai phần còn thiếu là 1/9 và 1/7. Phần nhỏ hơn là 1/9."
+  ],
+  [
+    "G05T09",
+    "Đáy có thể phải kéo dài",
+    "Chọn một cạnh làm đáy. Từ đỉnh đối diện, hạ vuông góc xuống đường thẳng chứa cạnh ấy. Với tam giác tù, chân đường cao có thể ở ngoài cạnh.",
+    "Vẽ đáy AB dài 6 cm rồi kéo dài về phía B. Đánh dấu H ngoài đoạn AB và dựng CH vuông góc AB dài 4 cm. Dù H ở ngoài, diện tích ABC vẫn là 6 × 4 : 2.",
+    "Không lấy BH làm đáy khi đang tính diện tích tam giác ABC.",
+    "Tam giác ABC có AB=8 cm. Chân đường vuông góc từ C tới đường thẳng AB nằm ngoài AB, cách C 5 cm. Diện tích ABC bằng bao nhiêu cm²?",
+    "20",
+    "Chiều cao ứng với AB là 5 cm. Diện tích bằng 8 × 5 : 2."
+  ],
+  [
+    "G06T10",
+    "Tìm trục đối xứng bằng gấp hình",
+    "Tưởng tượng gấp tờ giấy theo một đường. Nếu hai nửa chồng khít từng điểm thì đường gấp là trục đối xứng.",
+    "Gấp hình chữ nhật theo đường qua trung điểm hai cạnh đối, hai nửa khít nhau. Với hình chữ nhật dài khác rộng, gấp theo đường chéo thì hai cạnh kề không trùng.",
+    "Đường chia hình thành hai phần bằng diện tích có thể không phải trục đối xứng.",
+    "Một hình chữ nhật dài 8 cm rộng 5 cm có bao nhiêu trục đối xứng?",
+    "2",
+    "Hai đường qua trung điểm của từng cặp cạnh đối là trục đối xứng. Đường chéo không phải trục."
+  ],
+  [
+    "G07T09",
+    "Nhận ra đường trung trực",
+    "Đường trung trực vuông góc với đoạn thẳng tại trung điểm. Mọi điểm trên đường này cách đều hai đầu đoạn thẳng.",
+    "Trên giấy kẻ ô, đặt A và B cách nhau 6 ô ngang. Từ trung điểm đi lên 4 ô tới M. Hai tam giác vuông hai bên có cạnh tương ứng bằng nhau, nên MA=MB.",
+    "Đi qua trung điểm mà không vuông góc thì chưa đủ.",
+    "Hai trạm A và B đặt cách nhau 8 km. Trạm M nằm trên đường trung trực của AB, cách A 6 km. Tổng khoảng cách từ M tới A và tới B là bao nhiêu km?",
+    "12",
+    "Vì M cách đều A và B, cả hai khoảng cách đều bằng 6 km."
+  ],
+  [
+    "G08T11",
+    "Đường phân giác chia cạnh đối theo tỉ số nào?",
+    "Trong tam giác ABC, phân giác AD gặp cạnh BC tại D. Tỉ số BD/DC bằng AB/AC. Hãy ghép phần gần B với cạnh AB.",
+    "Nếu AB=6, AC=9 và BC=10 thì BD:DC=2:3. Mỗi phần dài 2 nên BD=4 và DC=6.",
+    "D chỉ là trung điểm khi hai cạnh kề góc A bằng nhau.",
+    "Trong tam giác ABC, AB=8 cm, AC=12 cm và BC=15 cm. Phân giác góc A cắt BC ở D. DC bằng bao nhiêu cm?",
+    "9",
+    "BD:DC=2:3. Đoạn DC chiếm 3/5 của 15 cm."
+  ],
+  [
+    "G09T13",
+    "Tìm lỗi trong bảng tần số",
+    "Trước khi đọc xu hướng, kiểm xem tổng tần số có bằng cỡ mẫu và mỗi người có thuộc đúng một nhóm hay không.",
+    "Lớp có 32 bạn chỉ chọn một môn yêu thích. Nếu ba nhóm đã có 10, 12 và 8 bạn thì nhóm cuối phải có 2.",
+    "Tổng phần trăm có thể xê dịch nhẹ do làm tròn, nhưng tổng số bạn đếm được phải khớp.",
+    "Có 45 phiếu hợp lệ, mỗi phiếu chỉ chọn một mục. Ba mục đầu có 14, 9 và 17 phiếu. Mục cuối phải có bao nhiêu phiếu?",
+    "5",
+    "Ba mục đầu có 40 phiếu. Lấy 45 trừ 40."
+  ],
+  [
+    "G10T10",
+    "Dùng cây lựa chọn khi nhánh có ràng buộc",
+    "Vẽ một nhánh cho mỗi lựa chọn ở bước đầu. Từ mỗi nhánh chỉ vẽ những bước tiếp theo còn hợp lệ. Cộng số lá của từng nhánh.",
+    "Từ ba chữ A, B, C lập mã hai ký tự khác nhau. Mỗi chữ đầu có hai chữ cuối hợp lệ, tổng cộng sáu mã.",
+    "Nếu một nhánh bị hạn chế riêng thì số con của các nhánh có thể khác nhau.",
+    "Lập mã gồm một trong ba chữ A, B, C rồi một chữ số từ 1 tới 4. Nếu bắt đầu bằng A thì chữ số phải chẵn. Có bao nhiêu mã?",
+    "10",
+    "Nhánh A có 2 mã. Hai nhánh còn lại có 4 mã mỗi nhánh. Tổng 2+4+4."
+  ],
+  [
+    "G11T09",
+    "Đạo hàm cho hệ số góc tiếp tuyến",
+    "Muốn viết tiếp tuyến tại một điểm, cần cả hệ số góc lẫn tọa độ điểm tiếp xúc. Đạo hàm tại hoành độ đã cho cung cấp hệ số góc.",
+    "Với y=x² tại x=3, điểm tiếp xúc là (3,9) và hệ số góc là 6. Phương trình là y−9=6(x−3).",
+    "Đạo hàm cho độ dốc, không cho trực tiếp tung độ điểm tiếp xúc.",
+    "Tiếp tuyến của y=x² tại x=2 cắt trục tung ở tung độ bao nhiêu?",
+    "-4",
+    "Tiếp tuyến đi qua (2,4) và có độ dốc 4. Đặt x=0 vào y=4+4(x−2), được −4."
+  ],
+  [
+    "G12T05",
+    "Tách chuyển động theo ba trục",
+    "Độ dời là vectơ nối điểm đầu và điểm cuối. Cộng từng tọa độ để ghép hai chặng rồi mới lấy độ dài của tổng.",
+    "Đi 3 m theo trục x rồi 4 m theo trục y có quãng đường 7 m nhưng độ dài độ dời là 5 m.",
+    "Độ dài tổng hai vectơ có thể nhỏ hơn tổng hai độ dài.",
+    "Robot từ gốc tọa độ đi 2 m theo chiều dương trục x, 3 m theo chiều dương trục y rồi 6 m theo chiều dương trục z. Nó cách gốc bao nhiêu mét?",
+    "7",
+    "Khoảng cách bằng căn của 2²+3²+6², tức căn của 49."
+  ]
+]
