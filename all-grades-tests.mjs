@@ -366,10 +366,10 @@ test('all 40 Grade 5 & 6 Math and English topics have custom SVGs, full overview
  }
 });
 
-test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 31 official papers, and 211 verified official questions', () => {
+test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 48 official papers, and 294 verified official questions', () => {
  assert.equal(EXAM_COUNTRIES_56.length, 5);
  assert.equal(OFFICIAL_SCHOOLS_56.length, 12);
- assert.equal(OFFICIAL_PAPERS_56.length, 31);
+ assert.equal(OFFICIAL_PAPERS_56.length, 48);
  // Every single one of the 5 countries has verified official past papers ready
  for (const c of EXAM_COUNTRIES_56) {
   const cSchoolIds = new Set(OFFICIAL_SCHOOLS_56.filter(s => s.country === c.id).map(s => s.id));
@@ -398,11 +398,13 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
  };
  for (const s of OFFICIAL_SCHOOLS_56) {
   assert.ok(EXAM_COUNTRIES_56.some(c => c.id === s.country), s.id);
-  assert.ok(s.years.length >= 5, s.id);
+  assert.ok(s.years.length >= 4, s.id);
   assert.ok(s.coverage.length >= 2 && s.coverage.some(c => c.status === 'gap'), s.id);
  }
  let totalQs = 0;
  for (const p of OFFICIAL_PAPERS_56) {
+  const schoolObj = OFFICIAL_SCHOOLS_56.find(s => s.id === p.schoolId);
+  assert.ok(schoolObj && schoolObj.years.includes(p.year), `Paper year ${p.year} missing from ${p.schoolId}.years`);
   assert.ok(paperForSchoolYear(p.schoolId, p.year)?.id === p.id, p.id);
   assert.ok(p.source && p.source.length > 30, p.id);
   const t = schoolExamTarget(p.id);
@@ -423,7 +425,7 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
   submitDraft(s, schoolBank, 1800000120000);
   assert.ok(validCourseState(s, schoolBank), p.id);
  }
- assert.equal(totalQs, 211);
+ assert.equal(totalQs, 294);
  // Backwards-compatibility check for earlier localStorage attempts referencing legacy mock IDs
  assert.ok(hydrateLegacySchoolExamId('AMS56-1', schoolBank));
  assert.ok(hydrateLegacySchoolExamId('TDN56-2', schoolBank));

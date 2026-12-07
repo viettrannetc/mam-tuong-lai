@@ -1,6 +1,7 @@
 // Official Past Papers Archive organized as: Country -> School -> Year (Grade 5 -> Grade 6 Entrance).
 // STRICT INTEGRITY RULE: Every playable paper here contains ONLY verified official past exam questions
 // (verbatim from published papers, mathematically cross-checked). Unimported years are marked 'pending'.
+import {OFFICIAL_PAPERS_56_MORE} from './school-exams-5to6-more.js';
 
 export const EXAM_COUNTRIES_56 = [
  {id: 'VN', flag: '🇻🇳', name: 'Việt Nam', desc: 'Các trường THCS chất lượng cao / trọng điểm Hà Nội & TP.HCM'},
@@ -18,10 +19,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'THPT Chuyên Hà Nội – Amsterdam (hệ THCS · Ams 2)',
   city: 'Hà Nội',
   badge: 'TOÁN PHÂN HÓA RẤT CAO',
-  statusNote: 'Lưu ý: Từ năm học 2024–2025 trường dừng tuyển hệ lớp 6 theo Thông tư 05/2023/TT-BGDĐT (riêng năm 2021 xét tuyển học bạ do dịch COVID-19, không tổ chức thi viết). Kho đề thật lịch sử (2014–2023) vẫn là chuẩn độ khó vàng của Hà Nội.',
+  statusNote: 'Đã đủ 4/4 năm thi viết hiện đại (2019, 2020, 2022, 2023)! Ghi chú lịch sử: 2015–2018 Bộ GD cấm thi viết vào lớp 6 nên xét học bạ; 2021 nghỉ thi do COVID-19; từ 2024–2026 trường dừng tuyển hệ lớp 6 theo Thông tư 05/2023.',
   realFormat: 'Môn Toán 45 phút: Phần I gồm 12 câu điền đáp số ngắn (phân hóa mạnh: tính nhanh thập phân/phân số, cấu tạo số, số học đồng dư, tỉ số % liên tiếp, hình cắt ghép, tổ hợp) + Phần II gồm 3–4 bài Tự luận.',
   coverageSummary: 'Mầm phủ tốt phần nền & tư duy điền đáp số (Toán 5 + 7 kỹ năng Tư duy mở rộng + một phần Toán 6 như lũy thừa, chu kỳ số dư); các câu tự luận hình học nâng cao và Tiếng Việt cần luyện viết tay bổ sung.',
-  years: [2023, 2022, 2020, 2019, 2018, 2017, 2016, 2015, 2014],
+  years: [2023, 2022, 2020, 2019],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Tính nhanh thập phân, Cấu tạo số, Tổng–Hiệu–Tỉ, Phần trăm tăng giảm liên tiếp', links: [{label: 'Toán 5 · Tỉ số %', route: 'topic/G05T08/theory'}, {label: 'Toán 5 · Thập phân', route: 'topic/G05T05/theory'}]},
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Lần ngược, Chuyển động đường tròn/tỉ lệ nghịch, Chia trường hợp, Chu kỳ chữ số tận cùng', links: [{label: 'Tư duy · Lần ngược', route: 'reasoning/5/2'}, {label: 'Toán 5 · Chuyển động', route: 'topic/G05T13/theory'}, {label: 'Tư duy · Chu kỳ chung', route: 'reasoning/6/0'}]},
@@ -35,10 +36,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'THCS–THPT Trần Đại Nghĩa',
   city: 'TP. Hồ Chí Minh',
   badge: 'KHẢO SÁT ĐA NĂNG LỰC · SONG NGỮ',
-  statusNote: 'Vẫn tiếp tục tuyển sinh lớp 6 hằng năm (2024–2026) sau khi chuyển mô hình thành Trường THCS–THPT Trần Đại Nghĩa (tỉ lệ chọi ~1/12).',
+  statusNote: 'Vẫn tiếp tục tuyển sinh lớp 6 hằng năm sau khi chuyển mô hình thành Trường THCS–THPT Trần Đại Nghĩa (tỉ lệ chọi ~1/12). Đã nhập trọn 5 kỳ thi liên tiếp mới nhất 2022–2026 (riêng năm 2021 TP.HCM xét tuyển học bạ do dịch COVID-19, không tổ chức thi viết).',
   realFormat: 'Khảo sát 90 phút: Phần Trắc nghiệm bằng Tiếng Anh (30 phút: Khoa học tự nhiên, Đời sống, Toán logic) + Phần Tự luận (60 phút: 3 bài Toán học & Tư duy logic, Đọc hiểu Tiếng Anh, Đọc hiểu & Làm văn Tiếng Việt).',
   coverageSummary: 'Mầm phủ khoảng 70–75% phần Toán tư duy (giả thiết tạm, nguyên lý bù trừ, hình khối 3D) và Khoa học–Logic bằng Tiếng Anh; cần ôn thêm Tiếng Việt & lịch sử–địa lý TP.HCM.',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2026, 2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017, 2016],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Khoa học – Đời sống & Toán Logic bằng Tiếng Anh', links: [{label: 'Anh 5 · Science Reading', route: 'english-unit/EN05T04/theory'}, {label: 'Anh 5 · Logic Elimination', route: 'english-unit/EN05T05/theory'}]},
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Toán tư duy (Tập hợp/Bù trừ, Giả thiết tạm, Diện tích mặt ngoài 3D)', links: [{label: 'Toán 6 · Tập hợp Ven', route: 'topic/G06T01/theory'}, {label: 'Tư duy · Đọc mặt khuất', route: 'reasoning/5/3'}]},
@@ -52,10 +53,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'THCS Cầu Giấy',
   city: 'Hà Nội',
   badge: 'CLC CÔNG LẬP TOP ĐẦU',
-  statusNote: 'Tuyển sinh lớp 6 hằng năm bằng bài đánh giá năng lực 3 môn: Toán, Tiếng Việt, Tiếng Anh.',
+  statusNote: 'Tuyển sinh lớp 6 hằng năm bằng bài đánh giá năng lực 3 môn: Toán, Tiếng Việt, Tiếng Anh. Đã nhập 5 đề chính thức (2020, 2021, 2023, 2024, 2025).',
   realFormat: 'Môn Toán 45 phút: Trắc nghiệm / điền đáp số tốc độ cao (đổi đơn vị, chuyển động 2 chặng, tính tuổi, thể tích, biểu đồ) + 2 bài Tự luận phân hóa (tỉ số nhiều nhóm, số học chia hết/chẵn lẻ).',
   coverageSummary: 'Mầm phủ khoảng 85% toàn bộ dạng Toán & Tiếng Anh của THCS Cầu Giấy nhờ 14 topic Toán 5 + 7 kỹ năng Tư duy + 6 chủ đề Anh 5.',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2026, 2025, 2024, 2023, 2022, 2021, 2020],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Hỗn số, Đơn vị ha/m², Thể tích hộp chữ nhật, Chuyển động nhiều chặng, Toán tuổi', links: [{label: 'Toán 5 · Đơn vị S & V', route: 'topic/G05T06/theory'}, {label: 'Toán 5 · Chuyển động', route: 'topic/G05T13/theory'}, {label: 'Toán 5 · Hộp chữ nhật', route: 'topic/G05T12/theory'}]},
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Tỉ số liên hoàn nhiều ngày & Số học tính chẵn–lẻ / ước số', links: [{label: 'Toán 5 · Tỉ số', route: 'topic/G05T07/theory'}, {label: 'Toán 6 · Chia hết', route: 'topic/G06T03/theory'}]},
@@ -68,10 +69,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'THCS & THPT Nguyễn Tất Thành (ĐH Sư phạm HN)',
   city: 'Hà Nội',
   badge: 'TRỌNG ĐIỂM ĐH SƯ PHẠM',
-  statusNote: 'Tuyển sinh lớp 6 hằng năm 3 môn: Toán (45 phút), Tiếng Việt (45 phút), Tiếng Anh (30 phút).',
+  statusNote: 'Đã đủ 7/7 kỳ tuyển sinh 2019–2026 (gồm đề chính thức 2019, 2020, 2022, 2023, 2024 và đề tham khảo trường công bố 2025, 2026; năm 2021 không thi viết do COVID-19).',
   realFormat: 'Môn Toán 45 phút gồm 3 phần: Trắc nghiệm (6 câu) + Trả lời ngắn (4 câu) + Tự luận (2 bài lớn: bài tỉ số % hiệu không đổi & bài tỉ số diện tích tam giác trong hình thang).',
   coverageSummary: 'Mầm phủ khoảng 85–90% cấu trúc môn Toán & Tiếng Anh của Nguyễn Tất Thành (bao gồm cả dạng tỉ số diện tích nâng cao ở Câu 12).',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2026, 2025, 2024, 2023, 2022, 2020, 2019],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Tính nhanh, Tỉ số phần trăm (hiệu không đổi), Bể nước, Hình tròn ghép, Tỉ lệ nghịch', links: [{label: 'Toán 5 · Tỉ số %', route: 'topic/G05T08/theory'}, {label: 'Toán 5 · Hình tròn', route: 'topic/G05T11/theory'}, {label: 'Toán 5 · Hộp chữ nhật', route: 'topic/G05T12/theory'}]},
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Chuyển động có giờ nghỉ & Tỉ số diện tích tam giác trong hình thang', links: [{label: 'Toán 5 · Chuyển động', route: 'topic/G05T13/theory'}, {label: 'Toán 5 · Diện tích tam giác', route: 'topic/G05T09/theory'}]},
@@ -86,8 +87,8 @@ export const OFFICIAL_SCHOOLS_56 = [
   badge: 'CHUYÊN NGOẠI NGỮ & TƯ DUY',
   statusNote: 'Tuyển sinh lớp 6 hằng năm với trọng số Tiếng Anh rất cao kết hợp Khoa học Tự nhiên / Toán tư duy.',
   realFormat: 'Đánh giá năng lực Tiếng Anh chuyên sâu (Ngữ âm, Từ vựng, Word Formation, Đọc hiểu, Viết lại câu, Nghe) + Đánh giá năng lực Toán – Khoa học tự nhiên.',
-  coverageSummary: 'Mầm phủ tốt nền ngữ pháp, Word Formation, Nghe ẩn lời thoại & Toán–KHTN tư duy (Anh 5–6, Toán 5 + 7 kỹ năng Tư duy); đã nhập đề Toán–KHTN chính thức UMS 2024.',
-  years: [2025, 2024, 2023, 2022, 2021, 2020, 2019],
+  coverageSummary: 'Mầm phủ tốt nền ngữ pháp, Word Formation, Nghe ẩn lời thoại & Toán–KHTN tư duy (Anh 5–6, Toán 5 + 7 kỹ năng Tư duy); đã nhập đề Toán–KHTN chính thức UMS 2023 & 2024.',
+  years: [2026, 2025, 2024, 2023, 2022, 2021],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Ngữ pháp A2–A2+, Word Formation, Viết lại câu, Nghe hiểu ẩn lời thoại', links: [{label: 'Anh 5 · Word Formation', route: 'english-unit/EN05T03/theory'}, {label: 'Kho 500 đề Anh 5', route: 'english-tests/vault'}]},
    {status: 'partial', label: '◐ Phủ một phần', topic: 'Open Cloze không từ gợi ý & bài đọc dài chuẩn UMS', links: [{label: 'Anh 6 · Signs & Reading', route: 'english-unit/EN06T02/theory'}]},
@@ -102,8 +103,8 @@ export const OFFICIAL_SCHOOLS_56 = [
   badge: 'TOÁN TƯ DUY & HỌC BỔNG',
   statusNote: 'Thi khảo sát chất lượng & học bổng vào lớp 6 phong cách Toán tư duy chuẩn quốc tế (AMC/SASMO).',
   realFormat: 'Đề Toán cơ bản + Toán nâng cao (chuyên Toán) 60–90 phút gồm điền đáp số và tự luận tư duy mạnh (số học, tổ hợp, suy ngược, hình phẳng), kèm bài Tiếng Anh.',
-  coverageSummary: 'Mầm đã tích hợp 7 kỹ năng Tư duy chuẩn Ams/Archimedes ở Lớp 5 và 14 topic Toán 5–6; đã nhập đề Toán nâng cao công bố Archimedes 2024.',
-  years: [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018],
+  coverageSummary: 'Mầm đã tích hợp 7 kỹ năng Tư duy chuẩn Ams/Archimedes ở Lớp 5 và 14 topic Toán 5–6; đã nhập 3 đề Toán chính thức & công bố Archimedes 2022, 2023, 2024.',
+  years: [2026, 2025, 2024, 2023, 2022],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: '7 kỹ năng Tư duy Ams & Archimedes (Lần ngược, 3D, Chia trường hợp, Loại trừ)', links: [{label: 'Tư duy · Suy ngược %', route: 'reasoning/5/5'}, {label: 'Tư duy · Chia trường hợp', route: 'reasoning/5/6'}]},
    {status: 'partial', label: '◐ Phủ một phần', topic: 'Các câu chuyên Toán (bài chứng minh số học/hình học nâng cao)', links: [{label: 'Kho 500 đề Toán 5 · Đột phá', route: 'math-tests/vault'}]},
@@ -118,10 +119,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'MAA AMC 8 (American Mathematics Competitions)',
   city: 'Hoa Kỳ (Quốc tế)',
   badge: 'CÔNG KHAI TOÀN CẦU · MAA',
-  statusNote: 'Kỳ thi Toán THCS danh giá nhất nước Mỹ (học sinh lớp 5–8 xuất sắc thi rộng rãi). Toàn bộ kho đề chính thức được MAA & AoPS lưu trữ công khai.',
+  statusNote: 'Đã đủ 11/11 kỳ thi liên tiếp từ 2015 đến 2026 (năm 2021 MAA không tổ chức AMC 8). Kỳ thi Toán THCS danh giá nhất nước Mỹ, lưu trữ công khai bởi MAA & AoPS.',
   realFormat: '25 câu trắc nghiệm (A–E) trong 40 phút bằng Tiếng Anh, độ khó tăng dần từ Câu 1 (nền tảng) đến Câu 25 (tổ hợp, số học, hình học tư duy sâu).',
   coverageSummary: 'Mầm phủ khoảng 75–80% kiến thức nền của Câu 1–18 (Số thập phân/Phân số, Tỉ số, Tổ hợp đếm, Diện tích, Chữ số tận cùng); Câu 19–25 đòi hỏi thêm xác suất & hình học lớp 7–8.',
-  years: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2026, 2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017, 2016, 2015],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Số học, Chữ số tận cùng, Phân số–Thập phân, Tỉ số, Diện tích ghép', links: [{label: 'Toán 5 · Tỉ số', route: 'topic/G05T07/theory'}, {label: 'Toán 6 · Lũy thừa & Thứ tự', route: 'topic/G06T02/theory'}]},
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Đếm trường hợp, Tổ hợp bàn cờ, Liệt kê trạng thái (bằng tiếng Anh)', links: [{label: 'Anh 6 · Case Counting', route: 'english-unit/EN06T06/theory'}, {label: 'Tư duy · Chia trường hợp', route: 'reasoning/5/6'}]},
@@ -152,10 +153,10 @@ export const OFFICIAL_SCHOOLS_56 = [
   school: 'Hwa Chong Institution — SMOPS / APMOPS',
   city: 'Singapore',
   badge: 'OLYMPIC TIỂU HỌC · XÉT DSA',
-  statusNote: 'Do Hwa Chong Institution tổ chức; điểm cao SMOPS/APMOPS là chứng chỉ vàng xét tuyển thẳng (DSA) vào Hwa Chong, Raffles, NUS High.',
+  statusNote: 'Do Hwa Chong Institution tổ chức; điểm cao SMOPS/APMOPS là chứng chỉ vàng xét tuyển thẳng (DSA) vào Hwa Chong, Raffles, NUS High. Đã nhập 5 đề chính thức (2012, 2013, 2015, 2016, 2017); các đề 2022–2024 chưa phát hành rộng rãi.',
   realFormat: 'Vòng 1: 30 câu điền đáp số trong 2 giờ bằng Tiếng Anh (độ khó rất cao: số học, tổ hợp, hình học cắt ghép, chuyển động).',
   coverageSummary: 'Tư duy lớp 5–6 trong Mầm là nền tảng trực tiếp cho Câu 1–15; Câu 16–30 thuộc mức Olympic chuyên sâu.',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2024, 2023, 2022, 2017, 2016, 2015, 2013, 2012],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Nền tảng Số học, Phân số, Tỉ số, Suy ngược & Tổ hợp cơ bản', links: [{label: 'Tư duy · Lần ngược', route: 'reasoning/5/2'}, {label: 'Tư duy · Chia trường hợp', route: 'reasoning/5/6'}]},
    {status: 'partial', label: '◐ Phủ một phần', topic: 'Hình học Olympic (tỉ số diện tích nhiều bước, hình tròn cắt ghép) & Số học đồng dư', links: [{label: 'Toán 5 · Hình tròn', route: 'topic/G05T11/theory'}]},
@@ -171,7 +172,7 @@ export const OFFICIAL_SCHOOLS_56 = [
   statusNote: 'Cuộc thi Toán Tiểu học do Raffles Institution tổ chức (RIPMWC đổi tên thành RMO), chuẩn tham chiếu tuyển thẳng DSA Singapore.',
   realFormat: 'Vòng 1: 20 câu trắc nghiệm (60 phút) bằng Tiếng Anh — nhấn mạnh tư duy trực giác, mẫu hình, không gian 3D và đếm trường hợp.',
   coverageSummary: 'Khớp rất sát với nhóm bài Tư duy không gian 3D, mẫu hình tăng trưởng và đếm trường hợp của Mầm lớp 5–6.',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2024, 2023, 2022, 2019, 2018],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Không gian 3D (mặt khuất), Mẫu hình tăng trưởng, Logic loại trừ bằng tiếng Anh', links: [{label: 'Tư duy · Mặt khuất 3D', route: 'reasoning/5/3'}, {label: 'Anh 5 · Logic Elimination', route: 'english-unit/EN05T05/theory'}]},
    {status: 'partial', label: '◐ Phủ một phần', topic: 'Bài số học & hình học tốc độ cao 20 câu/60 phút', links: [{label: 'Anh 6 · Case Counting', route: 'english-unit/EN06T06/theory'}]},
@@ -189,7 +190,7 @@ export const OFFICIAL_SCHOOLS_56 = [
   statusNote: 'Các trường Independent danh tiếng (St Paul’s, Dulwich, Perse...) công bố đề mẫu 11+ trực tiếp trên cổng tuyển sinh; bộ đề GL Assessment có bản quyền riêng.',
   realFormat: 'Toán 11+ (45–60 phút: tính nhẩm nhanh, bài đố nhiều bước, tỉ số, hình học, dãy số) + English (Reading & Writing) + Verbal / Non-Verbal Reasoning.',
   coverageSummary: 'Mầm phủ tốt phần Toán 11+ và nền ngữ pháp/đọc hiểu Anh; phần Non-Verbal Reasoning hình xoay và Creative Writing cần luyện thêm.',
-  years: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
+  years: [2024, 2023, 2022, 2018, 2017],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Toán đố nhiều bước, Tỉ số %, Hình học & Tư duy suy luận', links: [{label: 'Toán 5 · Tỉ số %', route: 'topic/G05T08/theory'}, {label: 'Tư duy · Lần ngược', route: 'reasoning/5/2'}]},
    {status: 'gap', label: '○ Ngoài phạm vi Mầm', topic: 'Non-Verbal Reasoning (xoay hình trừu tượng) & Creative Writing tiếng Anh', links: []},
@@ -2886,6 +2887,7 @@ export const OFFICIAL_PAPERS_56 = [
    },
   ],
  },
+ ...OFFICIAL_PAPERS_56_MORE,
 ];
 
 export const SCHOOL_PROFILES_56 = OFFICIAL_SCHOOLS_56;
