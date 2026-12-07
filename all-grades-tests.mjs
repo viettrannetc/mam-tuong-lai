@@ -374,7 +374,7 @@ test('all 40 Grade 5 & 6 Math and English topics have custom SVGs, full overview
  }
 });
 
-test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 48 official papers, and 294 verified official questions', () => {
+test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 48 official papers (>= 6q each), and 367 verified official questions', () => {
  assert.equal(EXAM_COUNTRIES_56.length, 5);
  assert.equal(OFFICIAL_SCHOOLS_56.length, 12);
  assert.equal(OFFICIAL_PAPERS_56.length, 48);
@@ -417,6 +417,7 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
   assert.ok(p.source && p.source.length > 30, p.id);
   const t = schoolExamTarget(p.id);
   assert.equal(t.ids.length, p.items.length, p.id);
+  assert.ok(p.items.length >= 6, `${p.id} must have >= 6 items (got ${p.items.length})`);
   totalQs += t.ids.length;
   for (const id of t.ids) {
    const q = schoolBank[id];
@@ -433,7 +434,7 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
   submitDraft(s, schoolBank, 1800000120000);
   assert.ok(validCourseState(s, schoolBank), p.id);
  }
- assert.equal(totalQs, 294);
+ assert.equal(totalQs, 367);
  // Backwards-compatibility check for earlier localStorage attempts referencing legacy mock IDs
  assert.ok(hydrateLegacySchoolExamId('AMS56-1', schoolBank));
  assert.ok(hydrateLegacySchoolExamId('TDN56-2', schoolBank));
@@ -492,6 +493,7 @@ test('Grade 9->10 Official Archive (4 countries, 8 schools, 11 papers) supports 
   assert.equal(paperForSchool910Year(p.schoolId, p.year)?.id, p.id);
   const t = schoolExam910Target(p.id);
   assert.equal(t.ids.length, p.items.length);
+  assert.ok(p.items.length >= 7, `${p.id} must have >= 7 items (got ${p.items.length})`);
   for (const id of t.ids) {
    const q = b910[id];
    assert.ok(q && q.officialPastPaper && q.schoolExam910, id);
@@ -518,7 +520,7 @@ test('Grade 9->10 Official Archive (4 countries, 8 schools, 11 papers) supports 
   submitDraft(s, b910, 1800000120000);
   assert.ok(validCourseState(s, b910), `${p.id} submitted valid`);
  }
- assert.ok(autoCount >= 25 && essayCount >= 5 && g6ReadyCount >= 14, `auto=${autoCount}, essay=${essayCount}, g6=${g6ReadyCount}`);
+ assert.ok(autoCount >= 75 && essayCount >= 10 && g6ReadyCount >= 35, `auto=${autoCount}, essay=${essayCount}, g6=${g6ReadyCount}`);
 });
 
 test('Grade 6 Term Exams Archive (GK1..HK2, 5 schools, 7 papers) verifies all auto-graded & Rubric essay items', () => {
@@ -548,6 +550,7 @@ test('Grade 6 Term Exams Archive (GK1..HK2, 5 schools, 7 papers) verifies all au
  for (const p of G6_TERM_PAPERS) {
   const t = g6TermTarget(p.id);
   assert.equal(t.ids.length, p.items.length);
+  assert.ok(p.items.length >= 7, `${p.id} must have >= 7 items (got ${p.items.length})`);
   totalQs += t.ids.length;
   for (const id of t.ids) {
    const q = bG6[id];
@@ -569,13 +572,19 @@ test('Grade 6 Term Exams Archive (GK1..HK2, 5 schools, 7 papers) verifies all au
   submitDraft(s, bG6, 1800000120000);
   assert.ok(validCourseState(s, bG6), p.id);
  }
- assert.equal(totalQs, 47);
- assert.equal(essayQs, 3);
+ assert.equal(totalQs, 63);
+ assert.equal(essayQs, 5);
 });
 
-test('University Entrance Archive 2005-2025 (Khoi A, Khoi B, THPT) and Olympia Arena verify all answers, Rubrics, and refs', () => {
+test('University Entrance Archive 2005-2025 (31/31 full years: Khoi A, Khoi B, THPT) and Olympia Arena (3 packs / 30q) enforce full-paper standards', () => {
  assert.equal(UNI_TRACKS_12.length, 3);
- assert.equal(OFFICIAL_PAPERS_UNI.length, 29);
+ assert.equal(OFFICIAL_PAPERS_UNI.length, 31);
+ // Hard gate: EVERY declared year in EVERY track must have an actual official paper (0 missing years!)
+ for (const tr of UNI_TRACKS_12) {
+  for (const y of tr.years) {
+   assert.ok(paperForUniTrackYear(tr.id, y), `Missing official paper for ${tr.id} year ${y}`);
+  }
+ }
  const bUni = {...bank, ...englishCourse.questions};
  installUniExams(bUni);
  installOlympiaPacks(bUni);
@@ -591,18 +600,31 @@ test('University Entrance Archive 2005-2025 (Khoi A, Khoi B, THPT) and Olympia A
   return false;
  };
  let uniAuto = 0, uniEssay = 0;
+ const seenGlobalIds = new Set();
+ for (const p of [...OFFICIAL_PAPERS_56, ...OFFICIAL_PAPERS_910, ...G6_TERM_PAPERS, ...OFFICIAL_PAPERS_UNI, ...OLYMPIA_PACKS]) {
+  for (const item of p.items) {
+   assert.ok(!seenGlobalIds.has(item.id), `Duplicate third-party exam item ID: ${item.id}`);
+   seenGlobalIds.add(item.id);
+  }
+ }
  for (const p of OFFICIAL_PAPERS_UNI) {
   const tr = UNI_TRACKS_12.find(x => x.id === p.track);
   assert.ok(tr && tr.years.includes(p.year), `${p.id} year in track`);
   assert.equal(paperForUniTrackYear(p.track, p.year)?.id, p.id);
   const t = uniExamTarget(p.id);
   assert.equal(t.ids.length, p.items.length);
+  // Hard minimum question-count gate per track & year
+  if (p.track === 'KHOI-A') assert.ok(p.items.length >= 8, `${p.id} Khoi A must have >= 8 items (got ${p.items.length})`);
+  else if (p.track === 'KHOI-B') assert.ok(p.items.length >= 7, `${p.id} Khoi B must have >= 7 items (got ${p.items.length})`);
+  else if (p.year === 2025) assert.equal(p.items.length, 22, `${p.id} THPT 2025 must have exact 22 items`);
+  else if (p.year <= 2016) assert.ok(p.items.length >= 9, `${p.id} THPT essay must have >= 9 items`);
+  else assert.ok(p.items.length >= 12, `${p.id} THPT MCQ must have >= 12 items`);
   for (const id of t.ids) {
    const q = bUni[id];
    assert.ok(q && q.uniExam && q.officialPastPaper, id);
    if (q.selfCheck) {
     uniEssay++;
-    assert.ok(Array.isArray(q.rubric) && q.rubric.length >= 3, id);
+    assert.ok(Array.isArray(q.rubric) && q.rubric.length >= 4, `${id} rubric >= 4 steps`);
     assert.equal(answerCorrect(q, ['__SELF_CHECK__']), false, id);
    } else {
     uniAuto++;
@@ -618,17 +640,23 @@ test('University Entrance Archive 2005-2025 (Khoi A, Khoi B, THPT) and Olympia A
   submitDraft(s, bUni, 1800000120000);
   assert.ok(validCourseState(s, bUni), p.id);
  }
- assert.ok(uniAuto >= 28 && uniEssay >= 12, `uniAuto=${uniAuto}, uniEssay=${uniEssay}`);
+ assert.equal(uniAuto + uniEssay, 307);
+ assert.ok(uniAuto >= 180 && uniEssay >= 110, `uniAuto=${uniAuto}, uniEssay=${uniEssay}`);
  assert.equal(OLYMPIA_CURRICULUM_UPGRADES.length, 4);
+ assert.ok(OLYMPIA_PACKS.length >= 3, 'Olympia must have >= 3 packs');
+ let olyTotal = 0;
  for (const pack of OLYMPIA_PACKS) {
   const t = olympiaTarget(pack.id);
   assert.equal(t.ids.length, pack.items.length);
+  assert.ok(pack.items.length >= 10, `${pack.id} must have >= 10 items`);
+  olyTotal += pack.items.length;
   for (const id of t.ids) {
    const q = bUni[id];
    assert.ok(q && q.olympiaExam && answerCorrect(q, [q.answers[0].split('|')[0]]), id);
    for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
   }
  }
+ assert.equal(olyTotal, 30);
 });
 
 test('all 12 grades (1..12) meet full flagship standard: 245 overviews, 2450 quick-checks, 500-exam banks, and 38 SVG reasoning guides', () => {

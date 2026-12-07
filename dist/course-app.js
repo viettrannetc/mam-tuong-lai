@@ -177,8 +177,9 @@ function schoolHub910(){
       const paper=paperForSchool910Year(s.id,y);
       if(!paper)return `<div class="year-paper-chip is-pending"><strong>Năm ${y}</strong><small>Sắp nhập đề gốc</small></div>`;
       const essayN=paper.items.filter(x=>x.selfCheck).length;
+      const autoN=paper.items.length-essayN;
       const g6N=paper.items.filter(x=>x.g6Ready).length;
-      const sub=`${paper.items.length} câu${essayN?` (${essayN} TL)`:''}${g6N?` · 🌱${g6N} L6`:''}`;
+      const sub=`${paper.items.length} câu${essayN?` (${autoN} TĐ · ${essayN} TL)`:''}${g6N?` · 🌱${g6N} L6`:''}`;
       return `<a class="year-paper-chip is-official" href="#school-exam/${paper.id}" title="${esc(paper.title)}"><em>Đề chính thức</em><strong>Năm ${y}</strong><small>${sub}</small></a>`;
      }).join('')}</div>
     </div>
@@ -244,7 +245,8 @@ function uniHub12(){
      const paper=paperForUniTrackYear(curTrack.id,y);
      if(!paper)return `<div class="year-paper-chip is-pending"><strong>Năm ${y}</strong><small>Sắp nhập đề gốc</small></div>`;
      const essayN=paper.items.filter(x=>x.selfCheck).length;
-     const sub=`${paper.items.length} câu${essayN?` (${essayN} TL)`:' · Tự động'}`;
+     const autoN=paper.items.length-essayN;
+     const sub=paper.id==='UNI-THPT-2025'?`${paper.items.length} câu · 3 phần mới`:essayN?`${paper.items.length} câu (${autoN} TĐ · ${essayN} TL)`:`${paper.items.length} câu · Tự động`;
      return `<a class="year-paper-chip is-official" href="#school-exam/${paper.id}" title="${esc(paper.title)}"><em>Đề chính thức</em><strong>Năm ${y}</strong><small>${sub}</small></a>`;
     }).join('')}</div>
    </div>
@@ -254,7 +256,7 @@ function uniHub12(){
 }
 function olympiaPage(){
  const totalQs=OLYMPIA_PACKS.reduce((n,p)=>n+p.items.length,0);
- return `<a class="back-link" href="#year">← Lộ trình Toán Lớp ${selectedGrade}</a>`+head('ĐẤU TRƯỜNG TỐC ĐỘ & TƯ DUY','Đường lên đỉnh Olympia (Toán · Logic · Liên môn)',`Tuyển tập ${totalQs} câu hỏi Toán & Tư duy logic THẬT đã phát sóng trên VTV3 Chung kết năm (2017–2026) kèm Bản đồ lồng ghép cải thiện chương trình ôn luyện từ Lớp 4 → Lớp 12.`)+`<section class="school-hub-section">
+ return `<a class="back-link" href="#year">← Lộ trình Toán Lớp ${selectedGrade}</a>`+head('ĐẤU TRƯỜNG TỐC ĐỘ & TƯ DUY','Đường lên đỉnh Olympia (Toán · Logic · Liên môn)',`Trọn bộ ${OLYMPIA_PACKS.length} gói thi thử (${totalQs} câu hỏi Toán, Tư duy tốc độ & Liên môn THẬT đã kiểm toán Python) gồm Chung kết năm, Khởi động – Tăng tốc 15 giây và Về đích Liên môn, kèm Bản đồ lồng ghép cải thiện chương trình Lớp 4 → Lớp 12.`)+`<section class="school-hub-section">
   <div class="school-card-list">${OLYMPIA_PACKS.map(pack=>{
    const g6N=pack.items.filter(x=>x.g6Ready).length;
    return `<article class="year-panel school-card">

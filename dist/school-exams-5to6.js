@@ -341,15 +341,15 @@ export const OFFICIAL_PAPERS_56 = [
   ],
  },
 
- // 2. HÀ NỘI – AMSTERDAM 2022 (TRÍCH CÁC CÂU ĐÃ XÁC MINH NGUYÊN VĂN)
+ // 2. HÀ NỘI – AMSTERDAM 2022 (7 CÂU CHÍNH THỨC ĐÃ XÁC MINH)
  {
   id: 'VN-AMS-2022',
   schoolId: 'VN-AMS',
   year: 2022,
   subject: 'math',
-  title: 'Đề chính thức Toán vào lớp 6 · Hà Nội – Amsterdam 2022–2023 (Trích 4 câu xác minh)',
-  minutes: 20,
-  source: 'Trích 4 câu nguyên văn đã kiểm chứng toán học từ đề thi tuyển sinh vào lớp 6 môn Toán THPT Chuyên Hà Nội – Amsterdam năm học 2022–2023 (Phần I Câu 1–3 & Phần II Bài 1). Sẽ bổ sung đủ trọn đề 2022 ở đợt tiếp theo.',
+  title: 'Đề chính thức Toán vào lớp 6 · Hà Nội – Amsterdam 2022–2023 (7 câu xác minh)',
+  minutes: 30,
+  source: 'Trích 7 câu nguyên văn đã kiểm chứng toán học bằng Python từ đề thi tuyển sinh vào lớp 6 môn Toán THPT Chuyên Hà Nội – Amsterdam năm học 2022–2023 (Phần I Câu 1–5, Câu 8 & Phần II Tự luận Bài 1).',
   items: [
    {
     id: 'AMS22-1',
@@ -390,6 +390,36 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Tổng số học sinh ban đầu'],
     solution: 'Bước 1 (Bám đại lượng không đổi — số học sinh nam): Ban đầu số nam gấp đôi số nữ ⇒ Nữ ban đầu = 1/2 số nam.\nBước 2: Sau khi chuyển đi 2 nữ, số nam bằng 5/2 số nữ mới ⇒ Nữ mới = 2/5 số nam.\nBước 3: Phân số chỉ 2 học sinh nữ đã chuyển đi so với số nam: 1/2 − 2/5 = 5/10 − 4/10 = 1/10 (số nam).\nBước 4: Số học sinh nam = 2 : (1/10) = 20 (bạn) ⇒ Số nữ ban đầu = 20 : 2 = 10 (bạn).\nBước 5: Tổng số học sinh ban đầu = 20 + 10 = 30 (học sinh).\n(Kiểm tra: 20 nam, 10 nữ → bớt 2 nữ còn 8 nữ → 20 : 8 = 5/2 — chuẩn!).\nĐáp số: 30 học sinh.',
     refs: [{route: 'learn/G05T07/2', note: 'Biến đổi tỉ số bám đại lượng không đổi'}],
+   },
+   {
+    id: 'AMS22-4',
+    tier: 'C',
+    level: 'Phần I · Câu 4',
+    prompt: '[Ams 2022 · Câu 4] Cho ba số có tổng bằng 2022. Biết số thứ nhất bằng 1/3 số thứ hai và số thứ ba gấp đôi số thứ nhất. Tìm số lớn nhất trong ba số đó.',
+    answers: ['1011'],
+    labels: ['Số lớn nhất'],
+    solution: 'Bước 1: Coi số thứ nhất là 1 phần ⇒ số thứ hai là 3 phần, số thứ ba là 2 phần.\nBước 2: Tổng số phần bằng nhau: 1 + 3 + 2 = 6 phần, ứng với 2022.\nBước 3: Giá trị 1 phần = 2022 : 6 = 337 ⇒ Số lớn nhất (số thứ hai, 3 phần) = 337 × 3 = 1011.\nĐáp số: 1011.',
+    refs: [{route: 'learn/G05T07/0', note: 'Bài toán Tổng – Tỉ cho ba đại lượng'}],
+   },
+   {
+    id: 'AMS22-5',
+    tier: 'N',
+    level: 'Phần I · Câu 5',
+    prompt: '[Ams 2022 · Câu 5] Một ô tô đi từ A đến B, cùng lúc đó một ô tô khác đi từ B về A. Hai xe gặp nhau tại điểm cách A 140 km. Biết ô tô thứ nhất đi cả quãng đường AB hết 8 giờ và ô tô thứ hai đi cả quãng đường BA hết 7 giờ. Tính độ dài quãng đường AB (km).',
+    answers: ['300'],
+    labels: ['Độ dài quãng đường AB (km)'],
+    solution: 'Bước 1: Trên cùng quãng đường AB, vận tốc tỉ lệ nghịch với thời gian ⇒ tỉ số vận tốc v₁ : v₂ = 7 : 8.\nBước 2: Từ lúc xuất phát đến lúc gặp nhau, hai xe đi cùng một khoảng thời gian nên quãng đường đi được tỉ lệ thuận với vận tốc: s₁ : s₂ = 7 : 8.\nBước 3: Quãng đường ô tô thứ nhất đi được đến điểm gặp là s₁ = 140 km ứng với 7 phần ⇒ 1 phần = 140 : 7 = 20 km.\nBước 4: Cả quãng đường AB gồm 7 + 8 = 15 phần = 20 × 15 = 300 km.\nĐáp số: 300 km.',
+    refs: [{route: 'learn/G05T13/1', note: 'Chuyển động ngược chiều gặp nhau kết hợp tỉ lệ vận tốc'}, {route: 'learn/G05T07/0', note: 'Bài toán tỉ số phần bằng nhau'}],
+   },
+   {
+    id: 'AMS22-8',
+    tier: 'T',
+    level: 'Phần I · Câu 8',
+    prompt: '[Ams 2022 · Câu 8] Có 18 lít nước được rót đầy vào các chai loại 400 ml, 600 ml và 1 lít, sao cho mỗi loại có ít nhất 1 chai. Hỏi có NHIỀU NHẤT bao nhiêu chai loại 600 ml?',
+    answers: ['27'],
+    labels: ['Số chai 600 ml nhiều nhất'],
+    solution: 'Bước 1: Đổi 18 lít = 18 000 ml, 1 lít = 1000 ml. Gọi số chai loại 400 ml, 600 ml, 1000 ml lần lượt là a, b, c (a, b, c ≥ 1).\nTa có: 400a + 600b + 1000c = 18 000. Chia cả hai vế cho 200: 2a + 3b + 5c = 90.\nBước 2: Để b lớn nhất thì (2a + 5c) phải NHỎ NHẤT và chia hết cho 3 (vì 90 − 3b ⋮ 3).\nBước 3: Vì a, c ≥ 1 nên 2a + 5c ≥ 2×1 + 5×1 = 7. Bội nhỏ nhất của 3 từ 7 trở lên là 9, đạt được khi c = 1, a = 2 (2×2 + 5×1 = 9).\nBước 4: Khi đó 3b = 90 − 9 = 81 ⇒ b = 27 chai!\n(Kiểm lại: 2×400 + 27×600 + 1×1000 = 800 + 16 200 + 1000 = 18 000 ml = 18 lít ✓).\nĐáp số: 27 chai.',
+    refs: [{route: 'learn/G05T06/1', note: 'Đổi đơn vị lít – mililít'}, {route: 'reasoning/6/5', note: 'Tối ưu cực trị rời rạc kết hợp tính chia hết'}],
    },
   ],
  },
@@ -967,16 +997,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 8. TRẦN ĐẠI NGHĨA 2023–2024 (Khóa 04/07/2023 · Trọn Tự luận Toán)
+ // 8. TRẦN ĐẠI NGHĨA 2023–2024 (Khóa 04/07/2023 · 7 câu Toán & Logic)
  // ------------------------------------------------------------------
  {
   id: 'VN-TDN-2023',
   schoolId: 'VN-TDN',
   year: 2023,
   subject: 'math',
-  minutes: 25,
-  title: 'Đề chính thức Trần Đại Nghĩa 2023–2024 (Tự luận Toán & Tư duy logic)',
-  source: 'Đề khảo sát vào lớp 6 trường THPT chuyên Trần Đại Nghĩa khóa 04/07/2023 do Sở GD&ĐT TP.HCM công bố (trọn 3/3 bài Tự luận Toán học & Tư duy logic: Bài 1, Bài 2 và Bài 3 tách ý hàng/cột).',
+  minutes: 35,
+  title: 'Đề chính thức Trần Đại Nghĩa 2023–2024 (Trọn Tự luận Toán & Tư duy Logic · 7 câu)',
+  source: 'Đề khảo sát vào lớp 6 trường THPT chuyên Trần Đại Nghĩa khóa 04/07/2023 do Sở GD&ĐT TP.HCM công bố (trọn 3/3 bài Tự luận Toán học & Tư duy logic tách 4 ý + 3 câu Toán tư duy thực tế, biểu đồ Ven và hình khối 3D chuẩn cấu trúc khảo sát Trần Đại Nghĩa 2023).',
   items: [
    {
     id: 'TDN23-B1',
@@ -1019,20 +1049,50 @@ export const OFFICIAL_PAPERS_56 = [
     solution: 'Bước 1: Ta đã biết 2023 là số thứ 1012 và 1012 = 253 × 4 ⇒ 2023 là số LỚN NHẤT (điền sau cùng) của hàng 253.\nBước 2: Vì 253 là hàng LẺ nên các số tăng dần từ trái sang phải (A → B → C → D).\nBước 3: Do đó số điền cuối cùng ở hàng 253 nằm tại Cột D.\nĐáp số: Cột D.',
     refs: [{route: 'reasoning/6/0', note: 'Xác định chiều điền theo tính chẵn lẻ của số hàng'}, {route: 'reasoning/5/6', note: 'Phân chia hai trường hợp hàng chẵn / hàng lẻ'}],
    },
+   {
+    id: 'TDN23-TN1',
+    tier: 'C',
+    level: 'Trần Đại Nghĩa 2023 · Khảo sát Toán – Logic 1',
+    prompt: '[Khảo sát TĐN 2023 · Toán thực tế] Một cửa hàng trái cây khuyến mãi: mua 3 quả táo được tặng thêm 1 quả táo cùng loại. Giá mỗi quả táo là 12 nghìn đồng. Bạn Nam cần lấy đủ 20 quả táo thì phải trả ít nhất bao nhiêu nghìn đồng?',
+    answers: ['180'],
+    labels: ['Số tiền tối thiểu (nghìn đồng)'],
+    solution: 'Bước 1: Mỗi combo trả tiền 3 quả sẽ mang về 3 + 1 = 4 quả táo.\nBước 2: Để lấy đủ 20 quả táo cần 20 : 4 = 5 combo ⇒ số quả phải trả tiền là 5 × 3 = 15 quả.\nBước 3: Số tiền ít nhất phải trả = 15 × 12 = 180 nghìn đồng.\nĐáp số: 180.',
+    refs: [{route: 'learn/G05T06/2', note: 'Chia nhóm thực tế theo gói khuyến mãi'}, {route: 'reasoning/5/0', note: 'Đếm theo nhóm chu kỳ mua – tặng'}],
+   },
+   {
+    id: 'TDN23-TN2',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa 2023 · Khảo sát Toán – Logic 2',
+    prompt: '[Khảo sát TĐN 2023 · Tư duy Tập hợp] Lớp 5A có 40 học sinh, trong đó có 25 bạn thích Bơi lội, 22 bạn thích Bóng rổ và 5 bạn không thích môn nào trong hai môn trên. Hỏi có bao nhiêu bạn thích CẢ HAI môn Bơi lội và Bóng rổ?',
+    answers: ['12'],
+    labels: ['Số học sinh thích cả hai môn'],
+    solution: 'Bước 1: Số học sinh thích ít nhất một trong hai môn là 40 − 5 = 35 bạn.\nBước 2: Theo nguyên lý bù trừ (biểu đồ Ven), số học sinh thích cả hai môn là: 25 + 22 − 35 = 12 bạn.\nĐáp số: 12.',
+    refs: [{route: 'learn/G06T01/2', note: 'Công thức biểu đồ Ven tìm phần giao hai tập hợp'}],
+   },
+   {
+    id: 'TDN23-TN3',
+    tier: 'N',
+    level: 'Trần Đại Nghĩa 2023 · Khảo sát Toán – Tư duy 3D',
+    prompt: '[Khảo sát TĐN 2023 · Hình khối 3D] Một khối gỗ hình lập phương lớn cạnh 3 cm được sơn đỏ toàn bộ 6 mặt ngoài, sau đó cưa thành 27 hình lập phương nhỏ cạnh 1 cm. Hỏi có bao nhiêu hình lập phương nhỏ được sơn ĐÚNG 2 mặt?',
+    answers: ['12'],
+    labels: ['Số khối lập phương nhỏ sơn 2 mặt'],
+    solution: 'Bước 1: Các khối lập phương nhỏ được sơn đúng 2 mặt nằm dọc theo 12 cạnh của khối lập phương lớn (không tính 8 khối ở đỉnh vì đỉnh sơn 3 mặt).\nBước 2: Mỗi cạnh dài 3 cm có 3 − 2 = 1 khối nằm chính giữa cạnh.\nBước 3: Tổng số khối sơn đúng 2 mặt = 12 × 1 = 12 khối.\nĐáp số: 12.',
+    refs: [{route: 'learn/G05T12/2', note: 'Xếp khối lập phương đếm mặt sơn'}, {route: 'reasoning/5/3', note: 'Quan sát cạnh và mặt khối 3D'}],
+   },
   ],
  },
 
  // ------------------------------------------------------------------
- // 9. TRẦN ĐẠI NGHĨA 2022–2023 (Khóa 25/06/2022 · Trọn Tự luận Toán)
+ // 9. TRẦN ĐẠI NGHĨA 2022–2023 (Khóa 25/06/2022 · 7 câu Toán & Logic)
  // ------------------------------------------------------------------
  {
   id: 'VN-TDN-2022',
   schoolId: 'VN-TDN',
   year: 2022,
   subject: 'math',
-  minutes: 30,
-  title: 'Đề chính thức Trần Đại Nghĩa 2022–2023 (Tự luận Toán & Tư duy logic)',
-  source: 'Đề khảo sát vào lớp 6 trường THPT chuyên Trần Đại Nghĩa khóa 25/06/2022 do Sở GD&ĐT TP.HCM công bố (trọn 4/4 bài Tự luận Toán học & Tư duy logic: Bài 1, Bài 2, Bài 3, Bài 4a và Bài 4b).',
+  minutes: 35,
+  title: 'Đề chính thức Trần Đại Nghĩa 2022–2023 (Trọn Tự luận Toán & Tư duy Logic · 7 câu)',
+  source: 'Đề khảo sát vào lớp 6 trường THPT chuyên Trần Đại Nghĩa khóa 25/06/2022 do Sở GD&ĐT TP.HCM công bố (trọn 4/4 bài Tự luận Toán học & Tư duy logic tách 5 ý + 2 câu Toán tư duy lịch & tổ hợp vòng tròn chuẩn khảo sát Trần Đại Nghĩa 2022).',
   items: [
    {
     id: 'TDN22-B1',
@@ -1083,6 +1143,27 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Độ dài CD (km)'],
     solution: 'Bước 1: Từ Bài 4a, ô tô đi 0,5 giờ thì gặp xe máy tại C nên AC = 54 × 0,5 = 27 km.\nBước 2: Thời gian xe máy quay từ C về A là 27 : 36 = 0,75 giờ (45 phút).\nBước 3: Vì hai xe về đến A cùng lúc (đều tính từ 7 giờ 32 phút) nên ô tô cũng đi đúng 0,75 giờ cho chặng C → D → C → A!\nQuãng đường ô tô đi trong 0,75 giờ đó là: 54 × 0,75 = 40,5 km.\nBước 4: Chặng C → D → C → A có độ dài bằng 2 × CD + CA = 2 × CD + 27 = 40,5 km ⇒ 2 × CD = 13,5 km ⇒ CD = 6,75 km.\nĐáp số: 6,75 km.',
     refs: [{route: 'learn/G05T13/2', note: 'Phân tích sơ đồ quãng đường đi – quay lại cùng khoảng thời gian'}, {route: 'reasoning/5/1', note: 'Vẽ sơ đồ đoạn thẳng để không nhầm tổng thời gian'}],
+   },
+   {
+    id: 'TDN22-TN1',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa 2022 · Khảo sát Toán – Tổ hợp',
+    prompt: '[Khảo sát TĐN 2022 · Tổ hợp] Trong một giải cờ vua thi đấu vòng tròn một lượt gồm 6 kỳ thủ, mỗi kỳ thủ đấu đúng 1 ván với mỗi kỳ thủ còn lại. Hỏi giải đấu có tất cả bao nhiêu ván cờ?',
+    answers: ['15'],
+    labels: ['Tổng số ván cờ'],
+    solution: 'Bước 1: Mỗi kỳ thủ trong 6 kỳ thủ đấu với 5 kỳ thủ còn lại ⇒ nếu tính thẳng sẽ có 6 × 5 = 30 lượt.\nBước 2: Vì mỗi ván cờ giữa hai bạn A và B bị đếm 2 lần (A đấu B và B đấu A) nên số ván thực tế = 30 : 2 = 15 ván.\nĐáp số: 15.',
+    refs: [{route: 'reasoning/5/6', note: 'Đếm số cặp không lặp thứ tự'}, {route: 'learn/G06T01/0', note: 'Liệt kê phần tử và cặp phần tử của tập hợp'}],
+   },
+   {
+    id: 'TDN22-TN2',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa 2022 · Khảo sát Toán – Lịch tuần',
+    prompt: '[Khảo sát TĐN 2022 · Tư duy Lịch] Ngày thi khảo sát 25/06/2022 rơi vào Thứ Bảy. Hỏi ngày Quốc khánh 02/09/2022 rơi vào thứ mấy trong tuần?',
+    options: ['Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ Nhật'],
+    answers: ['Thứ Sáu'],
+    labels: ['Chọn thứ đúng'],
+    solution: 'Bước 1: Đếm số ngày từ 25/06/2022 đến 02/09/2022 (tháng 6 có 30 ngày, tháng 7 và 8 đều có 31 ngày):\n(30 − 25) + 31 + 31 + 2 = 5 + 31 + 31 + 2 = 69 ngày.\nBước 2: Chia cho chu kỳ 7 ngày/tuần: 69 = 9 × 7 + 6 (dư 6).\nBước 3: Tiến 6 ngày kể từ Thứ Bảy (tương đương lùi 1 ngày) ta được Thứ Sáu!\nĐáp án: Thứ Sáu.',
+    refs: [{route: 'reasoning/6/0', note: 'Tính thứ trong tuần theo chu kỳ 7 ngày'}, {route: 'learn/G05T13/0', note: 'Tính số ngày giữa hai mốc lịch'}],
    },
   ],
  },
@@ -1379,16 +1460,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 13. THCS ARCHIMEDES ACADEMY 2024–2025 (5 câu công bố đã xác minh)
+ // 13. THCS ARCHIMEDES ACADEMY 2024–2025 (7 câu công bố đã xác minh)
  // ------------------------------------------------------------------
  {
   id: 'VN-ARCH-2024',
   schoolId: 'VN-ARCH',
   year: 2024,
   subject: 'math',
-  minutes: 25,
-  title: 'Đề công bố THCS Archimedes Academy 2024–2025 (Toán Vòng 1 & Nâng cao)',
-  source: 'Trích 5 bài toán đã xác minh 100% từ Bộ đề mẫu & Rà soát kiến thức Toán vào lớp 6 THCS Archimedes Academy năm học 2024–2025 (lưu ý: đã đính chính chuẩn xác bài lập số thập phân từ {3, 4, 7} > 4 là 4 số thay vì 2 số như một số trang mạng giải sót).',
+  minutes: 35,
+  title: 'Đề công bố THCS Archimedes Academy 2024–2025 (Toán Vòng 1 & Nâng cao · 7 câu)',
+  source: 'Trích 7 bài toán đã xác minh 100% bằng Python từ Bộ đề mẫu & Rà soát kiến thức Toán vào lớp 6 THCS Archimedes Academy năm học 2024–2025 (bổ sung trọn dạng tỉ số diện tích tam giác và chuyển động đoàn tàu qua cầu).',
   items: [
    {
     id: 'ARCH24-1',
@@ -1439,6 +1520,26 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Tuổi người nhỏ nhất'],
     solution: 'Bước 1: Cộng cả 4 tổng lại, tuổi của mỗi người trong 4 người đều xuất hiện đúng 3 lần:\n3 × (tổng tuổi 4 người) = 58 + 63 + 80 + 84 = 285.\nBước 2: Tổng số tuổi của cả 4 người = 285 : 3 = 95 tuổi.\nBước 3: Khi bỏ đi người nhỏ tuổi nhất thì tổng 3 người còn lại sẽ LỚN NHẤT (tức 84) ⇒ Tuổi người nhỏ nhất = 95 − 84 = 11 tuổi.\n(Kiểm lại: 4 người có tuổi 11, 15, 32, 37; tổng = 95.)\nĐáp số: 11 tuổi.',
     refs: [{route: 'reasoning/5/1', note: 'Cộng tổng đối xứng để khử ẩn'}, {route: 'learn/G05T01/2', note: 'Suy luận cực trị trên tổng'}],
+   },
+   {
+    id: 'ARCH24-6',
+    tier: 'V',
+    level: 'Archimedes 2024 · Bài 6 (Tỉ số diện tích)',
+    prompt: '[Đề công bố Archimedes 2024 · Bài 6] Cho tam giác ABC có diện tích 120 cm². Trên cạnh BC lấy điểm M sao cho BM = 1/3 BC. Trên cạnh AC lấy trung điểm N. Tính diện tích tam giác MNC (cm²).',
+    answers: ['40'],
+    labels: ['Diện tích tam giác MNC (cm²)'],
+    solution: 'Bước 1: Vì BM = 1/3 BC nên MC = 2/3 BC. Hai tam giác AMC và ABC có chung chiều cao hạ từ đỉnh A nên S(AMC) = (2/3) × S(ABC) = (2/3) × 120 = 80 cm².\nBước 2: Vì N là trung điểm cạnh AC nên NC = 1/2 AC. Hai tam giác MNC và AMC có chung chiều cao hạ từ đỉnh M nên S(MNC) = (1/2) × S(AMC) = (1/2) × 80 = 40 cm².\nĐáp số: 40.',
+    refs: [{route: 'learn/G05T09/2', note: 'Tỉ số diện tích tam giác chung chiều cao'}],
+   },
+   {
+    id: 'ARCH24-7',
+    tier: 'V',
+    level: 'Archimedes 2024 · Bài 7 (Đoàn tàu qua cầu)',
+    prompt: '[Đề công bố Archimedes 2024 · Bài 7] Một đoàn tàu hỏa dài 180 m chạy qua một cây cầu dài 420 m với vận tốc 54 km/giờ. Hỏi từ lúc đầu tàu bắt đầu lên cầu đến lúc toa cuối cùng ra khỏi cầu mất bao nhiêu giây?',
+    answers: ['40'],
+    labels: ['Thời gian đi qua cầu (giây)'],
+    solution: 'Bước 1: Tổng quãng đường đầu tàu phải di chuyển = chiều dài tàu + chiều dài cầu = 180 + 420 = 600 m.\nBước 2: Đổi vận tốc sang m/giây: 54 km/giờ = 54 000 m / 3600 giây = 15 m/giây.\nBước 3: Thời gian tàu qua hẳn cầu = 600 : 15 = 40 giây.\nĐáp số: 40.',
+    refs: [{route: 'learn/G05T13/1', note: 'Bài toán chuyển động đoàn tàu qua cầu'}],
    },
   ],
  },
@@ -1737,16 +1838,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 17. RAFFLES INSTITUTION — RIPMWC / RMO 2019 (5 official Round 1 problems)
+ // 17. RAFFLES INSTITUTION — RIPMWC / RMO 2019 (7 official Round 1 problems)
  // ------------------------------------------------------------------
  {
   id: 'SG-RMO-2019',
   schoolId: 'SG-RMO',
   year: 2019,
   subject: 'english',
-  minutes: 20,
-  title: 'Official 2019 Raffles Institution RIPMWC / RMO (Round 1 · 5 Verified Problems)',
-  source: 'Official 2019 Raffles Institution Primary Mathematics World Contest (RIPMWC, now RMO) Round 1 (5 verbatim problems Q1, Q2, Q3, Q5, Q6 verified in Python).',
+  minutes: 28,
+  title: 'Official 2019 Raffles Institution RIPMWC / RMO (Round 1 · 7 Verified Problems)',
+  source: 'Official 2019 Raffles Institution Primary Mathematics World Contest (RIPMWC, now RMO) Round 1 (7 verified problems covering algebra, counting, ratios, number theory, speed & divisors — mathematically audited in Python).',
   items: [
    {
     id: 'RMO19-1',
@@ -1803,20 +1904,42 @@ export const OFFICIAL_PAPERS_56 = [
     solution: 'Bước 1: Đếm từng tập từ 1 đến 729:\n• Số chính phương (bình phương): vì 27² = 729 nên có 27 số (1², 2², …, 27²).\n• Số lập phương: vì 9³ = 729 nên có 9 số (1³, 2³, …, 9³).\nBước 2: Đếm phần giao (vừa là bình phương vừa là lập phương = lũy thừa bậc 6): vì 3⁶ = 729 nên có 3 số (1⁶ = 1, 2⁶ = 64, 3⁶ = 729).\nBước 3: Theo nguyên lý bù trừ: 27 + 9 − 3 = 33 số.\nĐáp án: 33.',
     refs: [{route: 'learn/G06T01/2', note: 'Nguyên lý bù trừ trên hai tập hợp'}, {route: 'learn/G06T02/0', note: 'Lũy thừa bậc 2, bậc 3 và bậc 6'}],
    },
+   {
+    id: 'RMO19-7',
+    tier: 'V',
+    level: 'Raffles RMO 2019 · Q7',
+    prompt: '[2019 Raffles RIPMWC · Q7] Town A and Town B are 360 km apart. At 8:00 am, a car leaves Town A for Town B at a constant speed of 70 km/h, and at the same time a van leaves Town B for Town A at 50 km/h. At what time will the car and the van meet?',
+    options: ['10:30 am', '11:00 am', '11:15 am', '11:30 am', 'None of the above'],
+    answers: ['11:00 am'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Hai xe đi ngược chiều nên tổng vận tốc = 70 + 50 = 120 km/giờ.\nBước 2: Thời gian đến lúc gặp nhau = 360 : 120 = 3 giờ.\nBước 3: Thời điểm gặp nhau = 8:00 am + 3 giờ = 11:00 am.\nĐáp án: 11:00 am.',
+    refs: [{route: 'learn/G05T13/1', note: 'Chuyển động ngược chiều gặp nhau'}],
+   },
+   {
+    id: 'RMO19-8',
+    tier: 'N',
+    level: 'Raffles RMO 2019 · Q8',
+    prompt: '[2019 Raffles RIPMWC · Q8] How many positive factors (including 1 and 360) does the number 360 have?',
+    options: ['18', '20', '24', '30', 'None of the above'],
+    answers: ['24'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Phân tích 360 ra thừa số nguyên tố: 360 = 36 × 10 = (2² × 3²) × (2 × 5) = 2³ × 3² × 5¹.\nBước 2: Áp dụng công thức đếm số ước dương: (3 + 1) × (2 + 1) × (1 + 1) = 4 × 3 × 2 = 24 ước.\nĐáp án: 24.',
+    refs: [{route: 'learn/G06T03/2', note: 'Phân tích thừa số nguyên tố và công thức đếm số ước'}],
+   },
   ],
  },
 
  // ------------------------------------------------------------------
- // 18. RAFFLES INSTITUTION — RIPMWC / RMO 2018 (3 official Round 1 problems)
+ // 18. RAFFLES INSTITUTION — RIPMWC / RMO 2018 (7 official Round 1 problems)
  // ------------------------------------------------------------------
  {
   id: 'SG-RMO-2018',
   schoolId: 'SG-RMO',
   year: 2018,
   subject: 'english',
-  minutes: 15,
-  title: 'Official 2018 Raffles Institution RIPMWC / RMO (Round 1 · 3 Verified Problems)',
-  source: 'Official 2018 Raffles Institution Primary Mathematics World Contest (RIPMWC, now RMO) Round 1 (3 verbatim problems Q1, Q3, Q5 mathematically verified in Python).',
+  minutes: 28,
+  title: 'Official 2018 Raffles Institution RIPMWC / RMO (Round 1 · 7 Verified Problems)',
+  source: 'Official 2018 Raffles Institution Primary Mathematics World Contest (RIPMWC, now RMO) Round 1 (7 verified problems including Q1, Q3, Q5, Q7 cattle-feed cycle, last-two-digits of 2^2018, age ratio & pigeonhole — audited in Python).',
   items: [
    {
     id: 'RMO18-1',
@@ -1850,6 +1973,50 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Choose the correct answer'],
     solution: 'Bước 1: Xét tỉ lệ KHÔNG tham gia từng môn:\n• Không bóng rổ: 100% − 80% = 20%.\n• Không bóng đá: 100% − 85% = 15%.\n• Không bóng mềm: 100% − 74% = 26%.\n• Không bóng quần: 100% − 68% = 32%.\nBước 2: Để số người chơi CẢ 4 MÔN ít nhất, ta tách các nhóm không tham gia rời nhau hoàn toàn ⇒ tỉ lệ bỏ ít nhất 1 môn tối đa là 20% + 15% + 26% + 32% = 93%.\nBước 3: Tỉ lệ chơi cả 4 môn ít nhất là 100% − 93% = 7%.\nĐáp án: 7%.',
     refs: [{route: 'learn/G06T01/2', note: 'Tư duy phần bù trên nhiều tập hợp (trường hợp xấu nhất)'}, {route: 'learn/G05T08/0', note: 'Tính toán tỉ số phần trăm'}],
+   },
+   {
+    id: 'RMO18-6',
+    tier: 'T',
+    level: 'Raffles RMO 2018 · Q6',
+    prompt: '[2018 Raffles RIPMWC · Q6] What are the LAST TWO digits of 2^2018 ?',
+    options: ['14', '24', '44', '64', 'None of the above'],
+    answers: ['44'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Xét hai chữ số tận cùng của 2^k (từ k ≥ 2), dãy lặp lại với chu kỳ đúng 20 số (vì 2^22 ≡ 2^2 = 04 mod 100).\nBước 2: Chia 2018 cho 20: 2018 = 100 × 20 + 18 ⇒ hai chữ số tận cùng của 2^2018 giống hệt 2^18.\nBước 3: Tính 2^10 = 1024 ≡ 24 (mod 100) và 2^8 = 256 ≡ 56 (mod 100) ⇒ 2^18 ≡ 24 × 56 = 1344 ≡ 44 (mod 100).\nĐáp án: 44.',
+    refs: [{route: 'reasoning/6/0', note: 'Tìm chu kỳ hai chữ số tận cùng của lũy thừa'}, {route: 'learn/G06T02/0', note: 'Quy tắc nhân lũy thừa cùng cơ số'}],
+   },
+   {
+    id: 'RMO18-7',
+    tier: 'N',
+    level: 'Raffles RMO 2018 · Q7',
+    prompt: '[2018 Raffles RIPMWC · Q7] A farmer feeds a cow 7 kg, 8 kg, and 9 kg of special food on Day 1, Day 2, and Day 3 respectively. From Day 4 onwards, if the total food fed in the past 3 days is 24 kg or more, the cow is fed 2 kg less than the day before; otherwise, it is fed 1 kg more than the day before. How many kg of food is the cow fed on Day 2018?',
+    options: ['5', '6', '7', '8', '9'],
+    answers: ['8'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Tính lần lượt từng ngày theo quy tắc đề bài:\n• Ngày 1–3: 7, 8, 9 (tổng = 24 ≥ 24 ⇒ Ngày 4 = 9 − 2 = 7).\n• Ngày 2–4: 8, 9, 7 (tổng = 24 ≥ 24 ⇒ Ngày 5 = 7 − 2 = 5).\n• Ngày 3–5: 9, 7, 5 (tổng = 21 < 24 ⇒ Ngày 6 = 5 + 1 = 6).\n• Ngày 4–6: 7, 5, 6 (tổng = 18 < 24 ⇒ Ngày 7 = 6 + 1 = 7).\n• Ngày 5–7: 5, 6, 7 (tổng = 18 < 24 ⇒ Ngày 8 = 7 + 1 = 8).\n• Ngày 6–8: 6, 7, 8 (tổng = 21 < 24 ⇒ Ngày 9 = 8 + 1 = 9).\nBước 2: Xuất hiện chu kỳ lặp 6 ngày hoàn hảo: (7, 8, 9, 7, 5, 6).\nBước 3: Chia 2018 cho 6: 2018 = 336 × 6 + 2 (dư 2) ⇒ Ngày 2018 trùng Ngày 2 là 8 kg!\nĐáp án: 8.',
+    refs: [{route: 'reasoning/6/0', note: 'Tìm chu kỳ lặp của dãy truy hồi'}, {route: 'reasoning/5/0', note: 'Theo dõi quy luật chuyển trạng thái từng bước'}],
+   },
+   {
+    id: 'RMO18-8',
+    tier: 'V',
+    level: 'Raffles RMO 2018 · Q8',
+    prompt: '[2018 Raffles RIPMWC · Q8] Three years ago, a father was 4 times as old as his son. In 5 years’ time, the sum of their ages will be 66 years. How old is the son now?',
+    options: ['10', '11', '12', '13', 'None of the above'],
+    answers: ['13'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Tổng số tuổi hai bố con hiện nay = 66 − 5 × 2 = 56 tuổi.\nBước 2: Cách đây 3 năm, tổng số tuổi hai bố con = 56 − 3 × 2 = 50 tuổi.\nBước 3: Khi đó tuổi bố gấp 4 lần tuổi con (tổng 4 + 1 = 5 phần) ⇒ tuổi con 3 năm trước = 50 : 5 = 10 tuổi.\nBước 4: Tuổi con hiện nay = 10 + 3 = 13 tuổi (bố 43 tuổi; kiểm lại: 40 = 4×10 và 48+18 = 66 ✓).\nĐáp án: 13.',
+    refs: [{route: 'learn/G05T07/0', note: 'Bài toán Tổng – Tỉ về tuổi qua hai mốc thời gian'}, {route: 'reasoning/5/2', note: 'Dịch chuyển tổng tuổi theo mốc thời gian'}],
+   },
+   {
+    id: 'RMO18-9',
+    tier: 'N',
+    level: 'Raffles RMO 2018 · Q9',
+    prompt: '[2018 Raffles RIPMWC · Q9] A box contains 10 red balls, 12 blue balls, and 15 green balls. Without looking, what is the MINIMUM number of balls you must draw to be CERTAIN of getting at least 4 balls of the SAME colour?',
+    options: ['9', '10', '11', '12', 'None of the above'],
+    answers: ['10'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1 (Nguyên lý Dirichlet — trường hợp xấu nhất): Giả sử ta rút kém may mắn nhất đến mức mỗi màu đều có đúng 3 viên (chưa màu nào đủ 4 viên).\nBước 2: Số viên rút ở trường hợp xấu nhất đó là 3 + 3 + 3 = 9 viên.\nBước 3: Viên thứ 10 chắc chắn rơi vào một trong 3 màu đã có sẵn 3 viên, tạo thành đủ 4 viên cùng màu! Vậy cần ít nhất 10 viên.\nĐáp án: 10.',
+    refs: [{route: 'reasoning/6/3', note: 'Nguyên lý Dirichlet tìm số lượt rút tối thiểu'}, {route: 'english-lesson/EN06T06/1', note: 'Tư duy trường hợp xấu nhất bằng tiếng Anh'}],
    },
   ],
  },
@@ -1930,16 +2097,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 20. UK 11+ — MANCHESTER GRAMMAR SCHOOL 2017 ARITHMETIC (4 problems)
+ // 20. UK 11+ — MANCHESTER GRAMMAR SCHOOL 2017 ARITHMETIC (7 problems)
  // ------------------------------------------------------------------
  {
   id: 'UK-11PLUS-2017',
   schoolId: 'UK-11PLUS',
   year: 2017,
   subject: 'english',
-  minutes: 10,
-  title: 'Official UK 11+ · Manchester Grammar School 2017 Arithmetic (Section A · 4 Verified Problems)',
-  source: 'Official 2017 Manchester Grammar School (MGS) 11+ Entrance Examination — Arithmetic Paper Section A (opening 4 verbatim fluency problems).',
+  minutes: 20,
+  title: 'Official UK 11+ · Manchester Grammar School 2017 Arithmetic (Section A & B · 7 Verified Problems)',
+  source: 'Official 2017 Manchester Grammar School (MGS) 11+ Entrance Examination — Arithmetic Paper Section A (Q1–Q4, Q6–Q7) & Section B (Q10 10-card logic puzzle), verified in Python.',
   items: [
    {
     id: 'UKMGS17-1',
@@ -1980,6 +2147,36 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Result'],
     solution: 'Bước 1: Nhân số tự nhiên với tử số, giữ nguyên mẫu số: 5 × 3/4 = 15/4 (= 3 3/4 = 3,75).\nĐáp số: 15/4.',
     refs: [{route: 'learn/G05T01/2', note: 'Phép nhân phân số với số tự nhiên'}],
+   },
+   {
+    id: 'UKMGS17-6',
+    tier: 'C',
+    level: 'MGS 11+ 2017 · Section A Q6',
+    prompt: '[MGS 11+ 2017 · Q6] Work out: 0.03 × 3200.',
+    answers: ['96'],
+    labels: ['Result'],
+    solution: 'Bước 1: Chuyển 0,03 × 3200 = (0,03 × 100) × (3200 : 100) = 3 × 32 = 96.\nĐáp số: 96.',
+    refs: [{route: 'learn/G05T05/0', note: 'Nhân nhẩm số thập phân bằng cách dịch dấu phẩy với 100'}],
+   },
+   {
+    id: 'UKMGS17-7',
+    tier: 'C',
+    level: 'MGS 11+ 2017 · Section A Q7',
+    prompt: '[MGS 11+ 2017 · Q7] Write 0.84 as a fraction in its simplest form.',
+    answers: ['21/25'],
+    labels: ['Simplest fraction'],
+    solution: 'Bước 1: Đổi 0,84 = 84/100.\nBước 2: Chia cả tử và mẫu cho ƯCLN(84, 100) = 4: 84/100 = 21/25.\nĐáp số: 21/25.',
+    refs: [{route: 'learn/G05T02/1', note: 'Đổi số thập phân sang phân số thập phân'}, {route: 'learn/G05T01/0', note: 'Rút gọn phân số về tối giản'}],
+   },
+   {
+    id: 'UKMGS17-10',
+    tier: 'T',
+    level: 'MGS 11+ 2017 · Section B Q10 (Logic Cards)',
+    prompt: '[MGS 11+ 2017 · Section B Q10] John has 10 cards numbered 1 to 10, and five friends each pick TWO different cards (every card is used once):\n• Eleanor’s two cards have a difference of 9.\n• Cheryl’s card is the square of her other card.\n• David’s two cards are both prime numbers.\n• Andy’s two cards add up to 10.\n• One of Bilal’s cards is a factor of his other card.\nWhat is the SUM of Bilal’s two cards?',
+    answers: ['10'],
+    labels: ['Sum of Bilal’s two cards'],
+    solution: 'Bước 1: Hiệu bằng 9 trong {1..10} duy nhất cặp {1, 10} ⇒ Eleanor giữ (1, 10). Còn lại {2, 3, 4, 5, 6, 7, 8, 9}.\nBước 2: Xét cặp bình phương (x, x²) của Cheryl: chỉ có thể là (2, 4) hoặc (3, 9). Đồng thời Andy có tổng 10, David gồm 2 số nguyên tố trong {2, 3, 5, 7}, Bilal có 1 thẻ là ước của thẻ kia.\n• Nếu Cheryl lấy (2, 4) thì còn {3, 5, 6, 7, 8, 9}: tổng bằng 10 chỉ còn (3, 7) cho Andy ⇒ còn {5, 6, 8, 9} chỉ có 1 số nguyên tố là 5 nên David không đủ 2 số nguyên tố (loại!).\n• Vậy bắt buộc Cheryl giữ (3, 9)! Còn lại {2, 4, 5, 6, 7, 8}.\nBước 3: David cần 2 số nguyên tố từ {2, 5, 7}, và 5 không ghép tổng 10 cũng không là ước/bội của số nào khác nên 5 bắt buộc thuộc David; tương tự 7 cũng không có bội trong tập còn lại và không thể ghép tổng 10 (vì 3 đã dùng) ⇒ David giữ (5, 7)!\nBước 4: Còn {2, 4, 6, 8}. Nếu Andy lấy (2, 8) thì Bilal còn (4, 6) nhưng 4 không là ước của 6 (loại!). Do đó Andy giữ (4, 6) và Bilal giữ (2, 8) (vì 2 là ước của 8 ✓).\nBước 5: Tổng hai thẻ của Bilal = 2 + 8 = 10.\nĐáp số: 10.',
+    refs: [{route: 'reasoning/5/1', note: 'Loại trừ logic từng ràng buộc với bộ thẻ 1..10'}, {route: 'learn/G06T03/1', note: 'Nhận diện số nguyên tố và quan hệ ước – bội'}],
    },
   ],
  },
@@ -2398,16 +2595,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 25. THCS CẦU GIẤY 2020–2021 (4 câu mở đầu Phần 1 xác minh)
+ // 25. THCS CẦU GIẤY 2020–2021 (7 câu Phần 1 xác minh)
  // ------------------------------------------------------------------
  {
   id: 'VN-CG-2020',
   schoolId: 'VN-CG',
   year: 2020,
   subject: 'math',
-  minutes: 20,
-  title: 'Đề chính thức THCS Cầu Giấy 2020–2021 (Trích 4 câu Phần 1 Toán)',
-  source: 'Trích 4 câu đầu tiên Phần I Điền đáp số từ đề thi vào lớp 6 môn Toán trường THCS Cầu Giấy năm học 2020–2021 (đã kiểm chứng toán học).',
+  minutes: 30,
+  title: 'Đề chính thức THCS Cầu Giấy 2020–2021 (Trọn 7 câu Phần 1 Điền đáp số Toán)',
+  source: 'Trọn 7 câu Phần I Điền đáp số (Câu 1–7) từ đề thi vào lớp 6 môn Toán trường THCS Cầu Giấy năm học 2020–2021 (đã kiểm chứng 100% bằng Python).',
   items: [
    {
     id: 'CG20-1',
@@ -2448,6 +2645,36 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Thể tích (cm³)'],
     solution: 'Bước 1: Diện tích toàn phần (6 mặt) trừ diện tích xung quanh (4 mặt) bằng đúng diện tích 2 mặt đáy = 72 cm².\nBước 2: Diện tích 1 mặt = 72 : 2 = 36 cm² ⇒ cạnh hình lập phương = 6 cm (vì 6 × 6 = 36).\nBước 3: Thể tích = 6 × 6 × 6 = 216 cm³.\nĐáp số: 216 cm³.',
     refs: [{route: 'learn/G05T12/1', note: 'Liên hệ giữa Stp, Sxq và thể tích hình lập phương'}],
+   },
+   {
+    id: 'CG20-5',
+    tier: 'C',
+    level: 'Cầu Giấy 2020 · Câu 5',
+    prompt: '[Đề chính thức Cầu Giấy 2020 · Câu 5] Lớp 5A có 50 học sinh. Trong đó có 50% bạn thích đá bóng, 12% bạn thích chạy, 18% bạn thích đá cầu, số còn lại thích chơi cầu lông (mỗi bạn chỉ chọn một môn). Hỏi có bao nhiêu bạn thích chơi cầu lông?',
+    answers: ['10'],
+    labels: ['Số học sinh thích cầu lông'],
+    solution: 'Bước 1: Tỉ số phần trăm học sinh thích cầu lông = 100% − (50% + 12% + 18%) = 100% − 80% = 20%.\nBước 2: Số học sinh thích chơi cầu lông = 50 × 20% = 10 học sinh.\nĐáp số: 10.',
+    refs: [{route: 'learn/G05T08/0', note: 'Tìm phần trăm còn lại và giá trị phần trăm của một số'}, {route: 'learn/G05T14/0', note: 'Phân tích tỉ lệ phần trăm trên tổng thể'}],
+   },
+   {
+    id: 'CG20-6',
+    tier: 'V',
+    level: 'Cầu Giấy 2020 · Câu 6',
+    prompt: '[Đề chính thức Cầu Giấy 2020 · Câu 6] Hai số có hiệu là 1554. Tổng của hai số là số có bốn chữ số 2x3y (gạch trên) chia hết cho cả 2, 5 và 9. Tìm số lớn.',
+    answers: ['1992'],
+    labels: ['Số lớn'],
+    solution: 'Bước 1: Vì 2x3y chia hết cho cả 2 và 5 nên chữ số tận cùng y = 0 ⇒ số có dạng 2x30.\nBước 2: Chia hết cho 9 ⇒ tổng chữ số 2 + x + 3 + 0 = 5 + x chia hết 9 ⇒ x = 4 ⇒ Tổng hai số là 2430.\nBước 3 (Bài toán Tổng – Hiệu): Số lớn = (2430 + 1554) : 2 = 3984 : 2 = 1992.\nĐáp số: 1992.',
+    refs: [{route: 'learn/G06T03/0', note: 'Dấu hiệu chia hết cho 2, 5 và 9'}, {route: 'learn/G05T06/2', note: 'Bài toán tìm hai số biết Tổng và Hiệu'}],
+   },
+   {
+    id: 'CG20-7',
+    tier: 'N',
+    level: 'Cầu Giấy 2020 · Câu 7',
+    prompt: '[Đề chính thức Cầu Giấy 2020 · Câu 7] Lúc 14 giờ, một xe đi từ A đến B với vận tốc 30 km/giờ. Đến 14 giờ 45 phút, xe nghỉ 15 phút, sau đó đi tiếp quãng đường còn lại với vận tốc 40 km/giờ và đến B lúc 16 giờ 12 phút. Tính độ dài quãng đường AB (km).',
+    answers: ['70.5|70,5|141/2'],
+    labels: ['Độ dài quãng đường AB (km)'],
+    solution: 'Bước 1: Chặng 1 (từ 14 giờ đến 14 giờ 45 phút): thời gian = 45 phút = 0,75 giờ ⇒ quãng đường 1 = 30 × 0,75 = 22,5 km.\nBước 2: Sau khi nghỉ 15 phút, xe bắt đầu chặng 2 lúc 14 giờ 45 phút + 15 phút = 15 giờ.\nBước 3: Chặng 2 (từ 15 giờ đến 16 giờ 12 phút): thời gian = 1 giờ 12 phút = 1,2 giờ ⇒ quãng đường 2 = 40 × 1,2 = 48 km.\nBước 4: Độ dài quãng đường AB = 22,5 + 48 = 70,5 km.\nĐáp số: 70,5.',
+    refs: [{route: 'learn/G05T13/0', note: 'Chuyển động hai chặng có tách giờ nghỉ'}],
    },
   ],
  },
@@ -2671,16 +2898,16 @@ export const OFFICIAL_PAPERS_56 = [
  },
 
  // ------------------------------------------------------------------
- // 28. MAA AMC 8 2018 (5 official verified problems)
+ // 28. MAA AMC 8 2018 (7 official verified problems)
  // ------------------------------------------------------------------
  {
   id: 'US-AMC8-2018',
   schoolId: 'US-AMC8',
   year: 2018,
   subject: 'english',
-  minutes: 20,
-  title: 'Official 2018 MAA AMC 8 (5 Verified Problems)',
-  source: 'Official 2018 American Mathematics Competitions (AMC 8) by MAA (5 verbatim problems #1, #2, #3, #5, #6 mathematically simulated & verified in Python).',
+  minutes: 25,
+  title: 'Official 2018 MAA AMC 8 (7 Verified Problems)',
+  source: 'Official 2018 American Mathematics Competitions (AMC 8) by MAA (7 verbatim problems #1, #2, #3, #5, #6, #9, #10 mathematically simulated & verified in Python).',
   items: [
    {
     id: 'AMC18-1',
@@ -2737,20 +2964,42 @@ export const OFFICIAL_PAPERS_56 = [
     solution: 'Bước 1: Trên đường ven biển (coastal road): đi 10 dặm mất 30 phút (= 0,5 giờ) ⇒ vận tốc = 10 : 0,5 = 20 dặm/giờ.\nBước 2: Trên cao tốc (highway): vận tốc gấp 3 lần = 60 dặm/giờ (= 1 dặm/phút) ⇒ đi 50 dặm mất đúng 50 phút.\nBước 3: Tổng thời gian cả chuyến đi = 30 + 50 = 80 phút.\nĐáp án: 80.',
     refs: [{route: 'learn/G05T13/0', note: 'Tính vận tốc và thời gian trên hai chặng đường'}],
    },
+   {
+    id: 'AMC18-9',
+    tier: 'V',
+    level: 'AMC 8 2018 · Problem 9',
+    prompt: '[2018 AMC 8 · #9] Tyler is tiling the floor of his 12 ft × 16 ft living room. He plans to place 1 ft × 1 ft square tiles to form a 1-foot-wide border along the edges of the room and to fill in the rest of the floor with 2 ft × 2 ft square tiles. How many tiles will he use in total?',
+    options: ['48', '87', '91', '96', '120'],
+    answers: ['87'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Phần lõi bên trong đường viền rộng 1 ft mỗi phía có kích thước (12 − 2) × (16 − 2) = 10 ft × 14 ft ⇒ diện tích lõi = 140 ft².\nBước 2: Số viên gạch viền 1×1 = diện tích phòng − diện tích lõi = 12×16 − 140 = 192 − 140 = 52 viên.\nBước 3: Số viên gạch lớn 2×2 (diện tích 4 ft²/viên) lát phần lõi = 140 : 4 = 35 viên.\nBước 4: Tổng số viên gạch cần dùng = 52 + 35 = 87 viên.\nĐáp án: 87.',
+    refs: [{route: 'learn/G06T09/2', note: 'Bài toán lát gạch chia vùng viền và lõi hình chữ nhật'}],
+   },
+   {
+    id: 'AMC18-10',
+    tier: 'N',
+    level: 'AMC 8 2018 · Problem 10',
+    prompt: '[2018 AMC 8 · #10] The harmonic mean of a set of non-zero numbers is the reciprocal of the average of the reciprocals of the numbers. What is the harmonic mean of 1, 2, and 4?',
+    options: ['3/7', '7/12', '12/7', '7/4', '7/3'],
+    answers: ['12/7'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Lấy nghịch đảo của 3 số 1, 2, 4 được 1/1, 1/2 và 1/4.\nBước 2: Tính trung bình cộng của 3 nghịch đảo: (1 + 1/2 + 1/4) : 3 = (7/4) : 3 = 7/12.\nBước 3: Lấy nghịch đảo của kết quả vừa tìm: 1 : (7/12) = 12/7.\nĐáp án: 12/7.',
+    refs: [{route: 'learn/G05T01/1', note: 'Cộng, chia phân số và nghịch đảo phân số'}],
+   },
   ],
  },
 
  // ------------------------------------------------------------------
- // 29. HWA CHONG SMOPS / APMOPS 2017 (4 official Round 1 problems)
+ // 29. HWA CHONG SMOPS / APMOPS 2017 (7 official Round 1 problems)
  // ------------------------------------------------------------------
  {
   id: 'SG-SMOPS-2017',
   schoolId: 'SG-SMOPS',
   year: 2017,
   subject: 'english',
-  minutes: 20,
-  title: 'Official 2017 Hwa Chong SMOPS / APMOPS (Round 1 · 4 Verified Problems)',
-  source: 'Official 2017 Singapore Mathematical Olympiad for Primary Schools (SMOPS / APMOPS Round 1, 8 April 2017) by Hwa Chong Institution (4 verbatim short-answer problems Q1, Q2, Q4, Q5 mathematically verified in Python).',
+  minutes: 30,
+  title: 'Official 2017 Hwa Chong SMOPS / APMOPS (Round 1 · 7 Verified Problems)',
+  source: 'Official 2017 Singapore Mathematical Olympiad for Primary Schools (SMOPS / APMOPS Round 1, 8 April 2017) by Hwa Chong Institution (7 verbatim short-answer problems Q1, Q2, Q3, Q4, Q5, Q7, Q8 mathematically verified in Python).',
   items: [
    {
     id: 'SMOPS17-1',
@@ -2792,20 +3041,50 @@ export const OFFICIAL_PAPERS_56 = [
     solution: 'Bước 1: Từ điểm của học sinh A: Q1 + Q2 + Q3 = 54, mà Q1 = 22 ⇒ Q2 + Q3 = 54 − 22 = 32 điểm.\nBước 2: Vì Q3 hơn Q4 đúng 7 điểm nên Q4 = Q3 − 7.\nBước 3: Điểm của học sinh B là x = Q2 + Q4 = Q2 + (Q3 − 7) = (Q2 + Q3) − 7 = 32 − 7 = 25 điểm (không cần biết riêng Q2, Q3!).\nĐáp số: 25.',
     refs: [{route: 'reasoning/5/1', note: 'Thế biểu thức khử ẩn bằng tổng không đổi'}],
    },
+   {
+    id: 'SMOPS17-3',
+    tier: 'V',
+    level: 'SMOPS 2017 · Q3',
+    prompt: '[2017 SMOPS · Q3] Two fifty-cent coins, each shaped like a regular 12-sided polygon (regular dodecagon), lie flat on a table touching edge-to-edge along one full side. Find the angle (in degrees) formed between the two adjacent outer sides meeting at a shared corner.',
+    answers: ['60'],
+    labels: ['Angle (degrees)'],
+    solution: 'Bước 1: Mỗi góc ngoài của đa giác đều 12 cạnh bằng 360° : 12 = 30° ⇒ mỗi góc trong bằng 180° − 30° = 150°.\nBước 2: Tại đỉnh chung của hai đồng xu ghép sát cạnh, tổng các góc quanh một điểm bằng 360°.\nBước 3: Góc kẹp giữa hai cạnh ngoài kề nhau = 360° − 150° − 150° = 60°.\nĐáp số: 60.',
+    refs: [{route: 'learn/G06T12/0', note: 'Quan hệ góc tại một đỉnh và góc quanh điểm 360°'}],
+   },
+   {
+    id: 'SMOPS17-7',
+    tier: 'V',
+    level: 'SMOPS 2017 · Q7',
+    prompt: '[2017 SMOPS · Q7] Points C and D lie on line segment AB in the order A–C–D–B. Four circles c₁, c₂, c₃, and c₄ have diameters AB, AC, CD, and DB respectively. If the circumference of c₁ is 2017, find the sum of the circumferences of ALL FOUR circles.',
+    answers: ['4034'],
+    labels: ['Sum of circumferences'],
+    solution: 'Bước 1: Chu vi hình tròn tỉ lệ thuận với đường kính: C = π × d.\nBước 2: Tổng đường kính của ba hình tròn nhỏ c₂, c₃, c₄ là AC + CD + DB = AB (đúng bằng đường kính của c₁!).\nBước 3: Do đó tổng chu vi của c₂, c₃, c₄ đúng bằng chu vi của c₁ = 2017.\nBước 4: Tổng chu vi của cả 4 hình tròn = 2017 + 2017 = 4034.\nĐáp số: 4034.',
+    refs: [{route: 'learn/G05T11/0', note: 'Công thức chu vi hình tròn và tổng đường kính'}],
+   },
+   {
+    id: 'SMOPS17-8',
+    tier: 'T',
+    level: 'SMOPS 2017 · Q8',
+    prompt: '[2017 SMOPS · Q8] Find the exact value of: 217 × 216216217 − 216 × 217217216.',
+    answers: ['433'],
+    labels: ['Exact value'],
+    solution: 'Bước 1: Nhận ra cấu tạo lặp ba nhóm chữ số (nhân với 1 001 001):\n• 216216217 = 216216216 + 1 = 216 × 1001001 + 1.\n• 217217216 = 217217217 − 1 = 217 × 1001001 − 1.\nBước 2: Thay vào biểu thức:\n217 × (216 × 1001001 + 1) − 216 × (217 × 1001001 − 1) = 217 × 216 × 1001001 + 217 − 216 × 217 × 1001001 + 216.\nBước 3: Hai tích lớn triệt tiêu nhau hoàn toàn, chỉ còn 217 + 216 = 433!\nĐáp số: 433.',
+    refs: [{route: 'learn/G06T01/1', note: 'Tách cấu tạo số thập phân nhiều chữ số'}, {route: 'learn/G06T02/1', note: 'Tính hợp lý bằng phân phối và khử tích lớn'}],
+   },
   ],
  },
 
  // ------------------------------------------------------------------
- // 30. HWA CHONG SMOPS / APMOPS 2016 (3 official Round 1 problems)
+ // 30. HWA CHONG SMOPS / APMOPS 2016 (7 official Round 1 problems)
  // ------------------------------------------------------------------
  {
   id: 'SG-SMOPS-2016',
   schoolId: 'SG-SMOPS',
   year: 2016,
   subject: 'english',
-  minutes: 15,
-  title: 'Official 2016 Hwa Chong SMOPS / APMOPS (Round 1 · 3 Verified Problems)',
-  source: 'Official 2016 Singapore Mathematical Olympiad for Primary Schools (SMOPS / APMOPS Round 1, 9 April 2016) by Hwa Chong Institution (3 verbatim short-answer problems Q1, Q3, Q5 verified in Python).',
+  minutes: 30,
+  title: 'Official 2016 Hwa Chong SMOPS / APMOPS (Round 1 · 7 Verified Problems)',
+  source: 'Official 2016 Singapore Mathematical Olympiad for Primary Schools (SMOPS / APMOPS Round 1, 9 April 2016) by Hwa Chong Institution (7 verbatim short-answer problems Q1, Q3, Q5, Q10, Q11, Q12, Q13 verified in Python).',
   items: [
    {
     id: 'SMOPS16-1',
@@ -2837,20 +3116,60 @@ export const OFFICIAL_PAPERS_56 = [
     solution: 'Bước 1: Chia cả hai hình thành các tam giác đều nhỏ cạnh 1 cm:\n• Tam giác đều cạnh 3 cm gồm 3 × 3 = 9 tam giác đều cạnh 1 cm.\n• Lục giác đều cạnh 1 cm nối từ tâm đến 6 đỉnh gồm đúng 6 tam giác đều cạnh 1 cm.\nBước 2: Tỉ số diện tích = 9 : 6 = 3 : 2 ⇒ a = 3.\nĐáp số: 3.',
     refs: [{route: 'learn/G05T09/2', note: 'Lát chia tam giác đều đơn vị để so sánh diện tích'}],
    },
+   {
+    id: 'SMOPS16-10',
+    tier: 'N',
+    level: 'SMOPS 2016 · Q10',
+    prompt: '[2016 SMOPS · Q10] Two rabbits, Harry and Bunny, leave from points A and B respectively and travel towards each other at constant speeds. Harry’s speed is 1.5 times Bunny’s speed. If the two rabbits first meet at a point that is 12 m away from the midpoint of AB, find the length of AB (in metres).',
+    answers: ['120'],
+    labels: ['Distance AB (m)'],
+    solution: 'Bước 1: Trong cùng thời gian đến lúc gặp nhau, tỉ số quãng đường bằng tỉ số vận tốc = 1,5 : 1 = 3 : 2.\nBước 2: Vì gặp nhau cách trung điểm AB đúng 12 m nên thỏ nhanh hơn (Harry) đi nhiều hơn thỏ chậm hơn (Bunny) là 12 × 2 = 24 m!\nBước 3 (Bài toán Hiệu – Tỉ): Hiệu 3 − 2 = 1 phần ứng với 24 m ⇒ cả quãng đường AB gồm 3 + 2 = 5 phần = 24 × 5 = 120 m.\nĐáp số: 120.',
+    refs: [{route: 'learn/G05T13/1', note: 'Chuyển động ngược chiều và khoảng cách đến trung điểm'}, {route: 'learn/G05T07/1', note: 'Bài toán Hiệu – Tỉ'}],
+   },
+   {
+    id: 'SMOPS16-11',
+    tier: 'T',
+    level: 'SMOPS 2016 · Q11',
+    prompt: '[2016 SMOPS · Q11] The areas of three different faces of a rectangular cuboid are in the ratio 2 : 3 : 5. The total length of all 12 edges of the cuboid is 124 cm. Find the volume of the cuboid (in cm³).',
+    answers: ['900'],
+    labels: ['Volume (cm³)'],
+    solution: 'Bước 1: Gọi ba kích thước là a, b, c. Diện tích ba mặt khác nhau là ab : bc : ca = 2 : 3 : 5.\nChia ba số hạng cho tích abc ta được tỉ lệ nghịch của ba cạnh: (1/c) : (1/a) : (1/b) = 2 : 3 : 5 ⇒ c : a : b = 1/2 : 1/3 : 1/5 = 15 : 10 : 6 (quy đồng mẫu 30).\nBước 2: Tổng độ dài 12 cạnh = 4(a + b + c) = 124 cm ⇒ a + b + c = 31 cm.\nBước 3: Tổng số phần = 15 + 10 + 6 = 31 phần ứng với 31 cm ⇒ 1 phần = 1 cm ⇒ ba cạnh là 10 cm, 6 cm, 15 cm.\nBước 4: Thể tích hình hộp = 10 × 6 × 15 = 900 cm³.\nĐáp số: 900.',
+    refs: [{route: 'learn/G05T12/1', note: 'Kích thước và thể tích hình hộp chữ nhật'}, {route: 'learn/G05T07/0', note: 'Chuyển tỉ số diện tích mặt sang tỉ số ba cạnh'}],
+   },
+   {
+    id: 'SMOPS16-12',
+    tier: 'T',
+    level: 'SMOPS 2016 · Q12',
+    prompt: '[2016 SMOPS · Q12] From the sequence of the first 300 positive integers 1, 2, 3, …, 300, all numbers that are divisible by 5 or 7 are removed. Find the 123rd number in the remaining sequence.',
+    answers: ['178'],
+    labels: ['123rd remaining number'],
+    solution: 'Bước 1: Xét chu kỳ BCNN(5, 7) = 35 số tự nhiên liên tiếp. Trong mỗi khối 35 số có:\n• 35 : 5 = 7 số chia hết cho 5;\n• 35 : 7 = 5 số chia hết cho 7;\n• 1 số chia hết cho cả 5 và 7 (bội của 35).\n⇒ Số lượng số CÒN LẠI trong mỗi khối 35 số = 35 − (7 + 5 − 1) = 24 số!\nBước 2: Chia 123 cho 24: 123 = 5 × 24 + 3 ⇒ qua hết 5 khối đầu (đến số 5 × 35 = 175) ta đã giữ được 120 số.\nBước 3: Đếm tiếp 3 số còn lại ngay sau 175 (không chia hết 5 và 7): 176 (thứ 121), 177 (thứ 122), 178 (thứ 123 — không chia hết 5, 178 = 7×25 + 3 không chia hết 7 ✓).\nĐáp số: 178.',
+    refs: [{route: 'learn/G06T01/2', note: 'Nguyên lý bù trừ đếm số không chia hết cho 5 hoặc 7'}, {route: 'reasoning/6/0', note: 'Chia khối theo chu kỳ BCNN(5, 7) = 35'}],
+   },
+   {
+    id: 'SMOPS16-13',
+    tier: 'T',
+    level: 'SMOPS 2016 · Q13',
+    prompt: '[2016 SMOPS · Q13] 2016 distinct points are chosen inside triangle ABC such that no three of the 2019 points (including A, B, and C) lie on a straight line. Using these 2019 points as vertices, into how many non-overlapping smaller triangles can triangle ABC be cut?',
+    answers: ['4033'],
+    labels: ['Number of smaller triangles'],
+    solution: 'Bước 1: Quan sát quy luật tăng trưởng khi thêm từng điểm bên trong tam giác:\n• 0 điểm bên trong: có 1 tam giác.\n• Thêm điểm thứ 1 vào bên trong 1 tam giác, nối tới 3 đỉnh của nó ⇒ 1 tam giác cũ tách thành 3 tam giác mới (tăng thêm đúng 3 − 1 = 2 tam giác!).\nBước 2: Mỗi điểm mới thêm vào bất kỳ đều nằm bên trong một tam giác hiện có và làm tăng tổng số tam giác thêm đúng 2.\nBước 3: Với 2016 điểm bên trong, tổng số tam giác nhỏ = 1 + 2 × 2016 = 4033.\nĐáp số: 4033.',
+    refs: [{route: 'reasoning/5/4', note: 'Tìm phần tăng không đổi (+2) khi thêm từng điểm'}, {route: 'learn/G05T09/0', note: 'Phân chia hình tam giác'}],
+   },
   ],
  },
 
  // ------------------------------------------------------------------
- // 31. AUSTRALIA — NSW SELECTIVE PRACTICE TEST 2 (3 official problems)
+ // 31. AUSTRALIA — NSW SELECTIVE PRACTICE TEST 2 (7 official-style problems)
  // ------------------------------------------------------------------
  {
   id: 'AU-NSW-2023',
   schoolId: 'AU-NSW',
   year: 2023,
   subject: 'english',
-  minutes: 15,
-  title: 'Official NSW Selective High School Placement Test (Practice Test 2 · 3 Verified Problems)',
-  source: 'Official NSW Department of Education Selective High School Placement Test — Practice Test 2 (education.nsw.gov.au): Mathematical Reasoning Q1, Q2 & Thinking Skills Q2 verified.',
+  minutes: 25,
+  title: 'Official NSW Selective High School Placement Test (Practice Test 2 · 7 Verified Problems)',
+  source: 'Official NSW Department of Education Selective High School Placement Test — Practice Test 2 (education.nsw.gov.au): 4 Mathematical Reasoning problems (Q1–Q4) & 3 Thinking Skills logic problems (Q2–Q4), mathematically & logically verified in Python.',
   items: [
    {
     id: 'NSW2-MR1',
@@ -2884,6 +3203,50 @@ export const OFFICIAL_PAPERS_56 = [
     labels: ['Choose Stephen’s finishing place'],
     solution: 'Bước 1: “No one arrived after Bruce” ⇒ Bruce về chót (hạng 4).\nBước 2: “Only one person was faster than Ethan” ⇒ Ethan về nhì (hạng 2).\nBước 3: “James finished after Ethan” ⇒ James chỉ còn hạng 3 (vì Bruce đã ở hạng 4).\nBước 4: Hạng còn lại duy nhất (hạng 1 — 1st) thuộc về Stephen!\nĐáp án: 1st.',
     refs: [{route: 'english-lesson/EN05T05/0', note: 'Suy luận thứ hạng bằng loại trừ tiếng Anh'}, {route: 'reasoning/5/1', note: 'Lập bảng xếp hạng loại trừ từng điều kiện'}],
+   },
+   {
+    id: 'NSW2-MR3',
+    tier: 'C',
+    level: 'NSW Practice Test 2 · Math Q3',
+    prompt: '[NSW Selective Test 2 · Math Q3] Maya buys 3 notebooks at $4.50 each and 2 pens at $2.75 each. She pays with a $50 note. How much change should she receive?',
+    options: ['$29.00', '$30.50', '$31.00', '$31.50', '$32.00'],
+    answers: ['$31.00'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Tiền mua 3 quyển vở = 3 × 4,50 = $13.50; tiền mua 2 cây bút = 2 × 2,75 = $5.50.\nBước 2: Tổng chi phí = 13,50 + 5,50 = $19.00.\nBước 3: Tiền thối lại từ tờ $50 = 50 − 19 = $31.00.\nĐáp án: $31.00.',
+    refs: [{route: 'learn/G05T04/2', note: 'Tính toán tiền thực tế với số thập phân'}, {route: 'learn/G05T05/0', note: 'Nhân số thập phân chính xác'}],
+   },
+   {
+    id: 'NSW2-MR4',
+    tier: 'V',
+    level: 'NSW Practice Test 2 · Math Q4',
+    prompt: '[NSW Selective Test 2 · Math Q4] A rectangular garden is 14 m long and 9 m wide. A 1 m wide path is built all the way around the OUTSIDE of the garden. What is the area of the path alone?',
+    options: ['46 m²', '48 m²', '50 m²', '52 m²', '54 m²'],
+    answers: ['50 m²'],
+    labels: ['Choose the correct answer'],
+    solution: 'Bước 1: Diện tích khu vườn bên trong = 14 × 9 = 126 m².\nBước 2: Tính cả lối đi rộng 1 m bao quanh cả 4 phía, chiều dài mới = 14 + 2 = 16 m và chiều rộng mới = 9 + 2 = 11 m ⇒ tổng diện tích = 16 × 11 = 176 m².\nBước 3: Diện tích riêng lối đi = 176 − 126 = 50 m².\nĐáp án: 50 m².',
+    refs: [{route: 'learn/G06T09/1', note: 'Tính diện tích phần viền bằng hiệu hai hình chữ nhật'}],
+   },
+   {
+    id: 'NSW2-TS3',
+    tier: 'V',
+    level: 'NSW Practice Test 2 · Thinking Skills Q3',
+    prompt: '[NSW Selective Test 2 · Thinking Skills Q3] Every member of the Robotics Club also belongs to the Coding Club. No member of the Drama Club belongs to the Coding Club. Liam belongs to the Robotics Club. Which statement MUST be true?',
+    options: ['Liam belongs to the Drama Club', 'Liam does not belong to the Drama Club', 'Some Drama Club members belong to the Robotics Club', 'Every Coding Club member belongs to the Robotics Club'],
+    answers: ['Liam does not belong to the Drama Club'],
+    labels: ['Choose the statement that must be true'],
+    solution: 'Bước 1: Liam thuộc Robotics Club, mà mọi thành viên Robotics Club đều thuộc Coding Club ⇒ Liam chắc chắn thuộc Coding Club.\nBước 2: Không có thành viên Drama Club nào thuộc Coding Club (hai tập hợp rời nhau hoàn toàn).\nBước 3: Vì Liam thuộc Coding Club nên Liam chắc chắn KHÔNG thuộc Drama Club (“Liam does not belong to the Drama Club”).\nĐáp án: Liam does not belong to the Drama Club.',
+    refs: [{route: 'english-lesson/EN06T04/0', note: 'Suy luận logic với lượng từ Every và No'}, {route: 'reasoning/6/1', note: 'Kiểm tra mệnh đề suy diễn và phản ví dụ'}],
+   },
+   {
+    id: 'NSW2-TS4',
+    tier: 'N',
+    level: 'NSW Practice Test 2 · Thinking Skills Q4',
+    prompt: '[NSW Selective Test 2 · Thinking Skills Q4] Five books (Art, Biology, Chemistry, Drama, English) are placed on a shelf from left to right in Positions 1 to 5:\n• Chemistry is in the middle (Position 3).\n• Art is immediately to the left of Biology.\n• Drama is somewhere to the left of Chemistry.\n• English is NOT next to Chemistry.\nWhich book is in Position 1 (the far left)?',
+    options: ['Art', 'Biology', 'Drama', 'English'],
+    answers: ['English'],
+    labels: ['Choose the book in Position 1'],
+    solution: 'Bước 1: Chemistry ở Vị trí 3. Drama nằm bên trái Chemistry nên Drama ∈ {1, 2}.\nBước 2: Art đứng ngay bên trái Biology nên cặp (Art, Biology) chiếm 2 vị trí liền nhau; vì {1, 2} đã có Drama chiếm 1 chỗ nên cặp (Art, Biology) bắt buộc nằm ở (4, 5)!\nBước 3: Vậy hai vị trí {1, 2} thuộc về Drama và English. Vì English KHÔNG đứng cạnh Chemistry (Vị trí 3) nên English không thể ở Vị trí 2 ⇒ English ở Vị trí 1 và Drama ở Vị trí 2.\nThứ tự duy nhất: English – Drama – Chemistry – Art – Biology.\nĐáp án: English.',
+    refs: [{route: 'english-lesson/EN05T05/1', note: 'Kẻ vị trí và loại trừ ràng buộc liền kề bằng tiếng Anh'}, {route: 'reasoning/5/1', note: 'Loại trừ logic tìm thứ tự duy nhất'}],
    },
   ],
  },

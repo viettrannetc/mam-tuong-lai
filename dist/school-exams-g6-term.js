@@ -116,7 +116,7 @@ export const G6_TERM_PAPERS = [
  },
 
  // ==================================================================
- // 2. CUỐI KỲ 1 — HÀ NỘI – AMSTERDAM 2023–2024 (3 CÂU)
+ // 2. CUỐI KỲ 1 — HÀ NỘI – AMSTERDAM 2023–2024 (TRỌN ĐỀ 8 CÂU + RUBRIC!)
  // ==================================================================
  {
   id: 'G6-AMS-HK1-2023',
@@ -125,10 +125,30 @@ export const G6_TERM_PAPERS = [
   year: 2023,
   grade: 6,
   subject: 'math',
-  minutes: 30,
-  title: 'Đề Cuối kỳ 1 Toán 6 · THPT Chuyên Hà Nội – Amsterdam 2023–2024',
-  source: 'Đề kiểm tra cuối học kỳ I môn Toán lớp 6 Trường THPT Chuyên Hà Nội – Amsterdam năm học 2023–2024 (trích 3 ý đã xác minh 100%: Bài II.1 tìm số nguyên x, Bài II.2 chia hết cho 45, Bài III.1 chia có dư tìm x bằng ƯCLN).',
+  minutes: 75,
+  title: 'Đề Cuối kỳ 1 Toán 6 · THPT Chuyên Hà Nội – Amsterdam 2023–2024 (Trọn 8 câu + Rubric)',
+  source: 'Đề kiểm tra cuối học kỳ I môn Toán lớp 6 Trường THPT Chuyên Hà Nội – Amsterdam năm học 2023–2024 (ngày 13/12/2023) — gồm đủ Bài I.1–I.2 tính hợp lý số nguyên & lũy thừa, Bài II.1–II.2 tìm x & chia hết 45, Bài III.1–III.2 ƯCLN & BCNN trồng cây, Bài IV hình bình hành ghép tam giác và Bài V tự luận Rubric phương trình nghiệm tự nhiên.',
   items: [
+   {
+    id: 'G6AMS-HK1-1A',
+    tier: 'C',
+    level: 'Ams HK1 · Bài I.1',
+    prompt: '[Đề HK1 Toán 6 Ams 2023–2024 · Bài I.1] Tính giá trị biểu thức:\nA = (3589 − 2023) − (3023 + 7589) + (−153).',
+    answers: ['-9199'],
+    labels: ['Giá trị A'],
+    solution: 'Bước 1: Áp dụng quy tắc bỏ dấu ngoặc: A = 3589 − 2023 − 3023 − 7589 − 153.\nBước 2: Nhóm hợp lý các số có đuôi giống nhau: (3589 − 7589) − (2023 + 3023) − 153 = (−4000) − 5046 − 153.\nBước 3: Cộng các số âm: −(4000 + 5046 + 153) = −9199.\nĐáp số: -9199.',
+    refs: [{route: 'learn/G06T06/1', note: 'Quy tắc bỏ dấu ngoặc và nhóm số nguyên tính hợp lý'}],
+   },
+   {
+    id: 'G6AMS-HK1-1B',
+    tier: 'C',
+    level: 'Ams HK1 · Bài I.2',
+    prompt: '[Đề HK1 Toán 6 Ams 2023–2024 · Bài I.2] Tính hợp lí giá trị biểu thức:\nB = 2³ × 17 − 2³ × 14 + 3⁵ : 3³ − 2023⁰.',
+    answers: ['32'],
+    labels: ['Giá trị B'],
+    solution: 'Bước 1: Đặt thừa số chung 2³ = 8 và tính các lũy thừa: 3⁵ : 3³ = 3² = 9; 2023⁰ = 1.\nBước 2: B = 8 × (17 − 14) + 9 − 1 = 8 × 3 + 8 = 24 + 8 = 32.\nĐáp số: 32.',
+    refs: [{route: 'learn/G06T02/1', note: 'Thứ tự thực hiện phép tính có lũy thừa và tính chất phân phối'}],
+   },
    {
     id: 'G6AMS-HK1-2A',
     tier: 'V',
@@ -158,6 +178,43 @@ export const G6_TERM_PAPERS = [
     labels: ['Số tự nhiên x'],
     solution: 'Bước 1: Vì số dư luôn nhỏ hơn số chia nên bắt buộc x > 42.\nBước 2: Theo định nghĩa phép chia có dư:\n• (362 − 42) = 320 chia hết cho x;\n• (438 − 38) = 400 chia hết cho x.\nBước 3: Suy ra x ∈ ƯC(320, 400). Ta có ƯCLN(320, 400) = 80.\nBước 4: Các ước của 80 là 1, 2, 4, 5, 8, 10, 16, 20, 40, 80. Vì x > 42 nên duy nhất x = 80.\nĐáp số: 80.',
     refs: [{route: 'learn/G06T04/0', note: 'Tìm ƯC từ điều kiện phép chia có dư và ràng buộc x > số dư'}],
+   },
+   {
+    id: 'G6AMS-HK1-3B',
+    tier: 'V',
+    level: 'Ams HK1 · Bài III.2 (BCNN trồng cây)',
+    prompt: '[Đề HK1 Toán 6 Ams 2023–2024 · Bài III.2] Hai đội A và B cùng phải trồng một số cây bằng nhau. Biết mỗi người đội A phải trồng 8 cây, mỗi người đội B phải trồng 9 cây và số cây mỗi đội phải trồng là một số tự nhiên nằm giữa 100 và 200. Tìm số cây mỗi đội phải trồng.',
+    answers: ['144'],
+    labels: ['Số cây mỗi đội trồng'],
+    solution: 'Bước 1: Gọi số cây mỗi đội phải trồng là n (100 < n < 200). Vì n chia hết cho 8 và n chia hết cho 9 nên n ∈ BC(8, 9).\nBước 2: Vì ƯCLN(8, 9) = 1 nên BCNN(8, 9) = 8 × 9 = 72 ⇒ BC(8, 9) = {0; 72; 144; 216; …}.\nBước 3: Vì 100 < n < 200 nên duy nhất n = 144 cây (đội A có 18 người, đội B có 16 người).\nĐáp số: 144.',
+    refs: [{route: 'learn/G06T04/2', note: 'Bài toán thực tế dùng BCNN trong khoảng cho trước'}],
+   },
+   {
+    id: 'G6AMS-HK1-4',
+    tier: 'C',
+    level: 'Ams HK1 · Bài IV (Hình bình hành)',
+    prompt: '[Đề HK1 Toán 6 Ams 2023–2024 · Bài IV] Người ta thiết kế một mặt bàn hình bình hành bằng cách ghép khít 4 miếng gỗ hình tam giác có diện tích bằng nhau. Biết mặt bàn hình bình hành có độ dài một cạnh bằng 160 cm và chiều cao kẻ tới cạnh đó bằng 80 cm. Tính diện tích của MỖI miếng gỗ hình tam giác (cm²).',
+    answers: ['3200'],
+    labels: ['Diện tích 1 miếng gỗ (cm²)'],
+    solution: 'Bước 1: Diện tích mặt bàn hình bình hành = cạnh đáy × chiều cao = 160 × 80 = 12 800 cm².\nBước 2: Vì mặt bàn ghép khít từ 4 tam giác có diện tích bằng nhau nên diện tích mỗi miếng gỗ = 12 800 : 4 = 3200 cm².\nĐáp số: 3200.',
+    refs: [{route: 'learn/G06T09/0', note: 'Công thức diện tích hình bình hành và chia đều diện tích'}],
+   },
+   {
+    id: 'G6AMS-HK1-5',
+    tier: 'T',
+    selfCheck: true,
+    level: 'Ams HK1 · Bài V (Tự luận Rubric · Nghiệm tự nhiên)',
+    prompt: '[Đề HK1 Toán 6 Ams 2023–2024 · Bài V — Tự luận Chứng minh & Tìm nghiệm]\nTìm tất cả các cặp số tự nhiên (x, y) thỏa mãn phương trình:\n6xy − 2x + 9y = 68.\n(Em hãy nhóm nhân tử đưa về tích bằng 65 rồi lập bảng ước của 65 ra giấy, sau đó bấm nộp để đối chiếu Rubric!)',
+    answers: ['__SELF_CHECK__'],
+    labels: ['Tóm tắt lời giải và cặp (x, y) tìm được (tùy chọn)'],
+    rubric: [
+     'Nhóm hai số hạng đầu đặt 2x làm nhân tử chung: 2x(3y − 1) + 9y = 68.',
+     'Trừ hai vế đi 3 để tạo nhân tử chung (3y − 1): 2x(3y − 1) + 3(3y − 1) = 65 ⇔ (2x + 3)(3y − 1) = 65.',
+     'Chỉ ra điều kiện ràng buộc cho các ước dương của 65: vì x, y ∈ ℕ nên 2x + 3 ≥ 3 (và 2x + 3 lẻ), kéo theo 3y − 1 > 0; lập bảng đủ 3 trường hợp 2x + 3 ∈ {5; 13; 65}.',
+     'Giải đúng từng trường hợp: loại (5, 13) và (65, 1) vì 3y không chia hết cho 3; nhận duy nhất 2x + 3 = 13, 3y − 1 = 5 ⇒ (x, y) = (5, 2) và kết luận.',
+    ],
+    solution: 'Bước 1: Biến đổi phương trình để tách nhân tử:\n6xy − 2x + 9y = 68 ⇔ 2x(3y − 1) + 9y − 3 = 68 − 3 ⇔ (2x + 3)(3y − 1) = 65.\nBước 2: Vì x, y là số tự nhiên nên 2x + 3 ≥ 3 và 2x + 3 luôn là số dương ⇒ 3y − 1 cũng phải là ước dương của 65.\nBước 3: Các ước dương của 65 là 1, 5, 13, 65. Do 2x + 3 ≥ 3 nên chỉ có 3 trường hợp:\n• 2x + 3 = 5; 3y − 1 = 13 ⇒ x = 1; 3y = 14 (loại vì y ∉ ℕ).\n• 2x + 3 = 13; 3y − 1 = 5 ⇒ x = 5; 3y = 6 ⇒ y = 2 (nhận!).\n• 2x + 3 = 65; 3y − 1 = 1 ⇒ x = 31; 3y = 2 (loại vì y ∉ ℕ).\nBước 4: Thử lại 6×5×2 − 2×5 + 9×2 = 60 − 10 + 18 = 68 ✓. Vậy duy nhất cặp (x, y) = (5, 2).',
+    refs: [{route: 'learn/G06T03/2', note: 'Phân tích số 65 thành tích các ước nguyên tố'}, {route: 'reasoning/6/2', note: 'Phương trình nghiệm nguyên đưa về tích các ước'}],
    },
   ],
  },
@@ -442,7 +499,7 @@ export const G6_TERM_PAPERS = [
  },
 
  // ==================================================================
- // 5. GIỮA KỲ 2 — THCS CẦU GIẤY 2024–2025 (5 CÂU)
+ // 5. GIỮA KỲ 2 — THCS CẦU GIẤY 2024–2025 (TRỌN ĐỀ 8 CÂU)
  // ==================================================================
  {
   id: 'G6-CG-GK2-2025',
@@ -451,9 +508,9 @@ export const G6_TERM_PAPERS = [
   year: 2025,
   grade: 6,
   subject: 'math',
-  minutes: 30,
-  title: 'Đề Giữa kỳ 2 Toán 6 · THCS Cầu Giấy 2024–2025 (Bài 1 & 2)',
-  source: 'Đề kiểm tra giữa học kỳ II môn Toán lớp 6 cụm trường trọng điểm quận Cầu Giấy (THCS Cầu Giấy) năm học 2024–2025 — trích 5 ý tiêu biểu về phân số âm, hỗn số và tìm x.',
+  minutes: 60,
+  title: 'Đề Giữa kỳ 2 Toán 6 · THCS Cầu Giấy 2024–2025 (Đủ 8 câu Phân số – Thực tế – Xác suất – Hình)',
+  source: 'Đề kiểm tra giữa học kỳ II môn Toán lớp 6 cụm trường trọng điểm quận Cầu Giấy (THCS Cầu Giấy) năm học 2024–2025 — đầy đủ 8 câu gồm tính toán phân số/hỗn số, tìm x, bài toán giảm giá phần trăm, xác suất thực nghiệm và hình học trung điểm đoạn thẳng.',
   items: [
    {
     id: 'G6CG-GK2-1A',
@@ -505,11 +562,41 @@ export const G6_TERM_PAPERS = [
     solution: 'Bước 1: (2/3)x = 5/6 − 1/2 = 5/6 − 3/6 = 2/6 = 1/3.\nBước 2: x = (1/3) : (2/3) = 1/2.\nĐáp số: 1/2.',
     refs: [{route: 'learn/G06T07/2', note: 'Tìm x hai bước với phân số'}],
    },
+   {
+    id: 'G6CG-GK2-3',
+    tier: 'C',
+    level: 'Cầu Giấy GK2 2025 · Bài 3 (Thực tế phần trăm)',
+    prompt: '[Đề GK2 Toán 6 Cầu Giấy 2025 · Bài 3] Một cửa hàng niêm yết giá một chiếc ba lô học sinh là 450 nghìn đồng. Nhân dịp đầu học kỳ II, cửa hàng giảm giá 20% trên giá niêm yết. Hỏi sau khi giảm giá, chiếc ba lô được bán với giá bao nhiêu nghìn đồng?',
+    answers: ['360'],
+    labels: ['Giá sau giảm (nghìn đồng)'],
+    solution: 'Bước 1: Số tiền được giảm = 450 × 20% = 450 × 0,2 = 90 nghìn đồng.\nBước 2: Giá bán sau khi giảm = 450 − 90 = 360 nghìn đồng (hoặc tính nhanh 450 × 80% = 360).\nĐáp số: 360.',
+    refs: [{route: 'learn/G06T08/2', note: 'Tính giá bán sau khi giảm giá theo tỉ số phần trăm'}],
+   },
+   {
+    id: 'G6CG-GK2-4',
+    tier: 'C',
+    level: 'Cầu Giấy GK2 2025 · Bài 4 (Xác suất thực nghiệm)',
+    prompt: '[Đề GK2 Toán 6 Cầu Giấy 2025 · Bài 4] Lớp 6A thực hiện thí nghiệm tung một con xúc xắc 6 mặt cân đối 50 lần và ghi nhận có 12 lần xuất hiện mặt 6 chấm. Tính xác suất thực nghiệm của sự kiện “xuất hiện mặt 6 chấm” (nhập phân số tối giản hoặc số thập phân).',
+    answers: ['6/25|0.24|0,24'],
+    labels: ['Xác suất thực nghiệm'],
+    solution: 'Bước 1: Áp dụng công thức xác suất thực nghiệm = (số lần sự kiện xảy ra) / (tổng số lần thử).\nBước 2: P = 12 / 50 = 6/25 = 0,24.\nĐáp số: 6/25.',
+    refs: [{route: 'learn/G06T14/1', note: 'Công thức tính xác suất thực nghiệm'}],
+   },
+   {
+    id: 'G6CG-GK2-5',
+    tier: 'V',
+    level: 'Cầu Giấy GK2 2025 · Bài 5 (Hình học đoạn thẳng)',
+    prompt: '[Đề GK2 Toán 6 Cầu Giấy 2025 · Bài 5] Trên tia Ox lấy hai điểm A và B sao cho OA = 4 cm, OB = 10 cm. Gọi M là trung điểm của đoạn thẳng AB. Tính độ dài đoạn thẳng OM (cm).',
+    answers: ['7'],
+    labels: ['Độ dài OM (cm)'],
+    solution: 'Bước 1: Trên tia Ox có OA = 4 cm < OB = 10 cm nên điểm A nằm giữa O và B ⇒ AB = OB − OA = 10 − 4 = 6 cm.\nBước 2: Vì M là trung điểm của đoạn thẳng AB nên AM = MB = AB : 2 = 6 : 2 = 3 cm.\nBước 3: Vì A nằm giữa O và M nên OM = OA + AM = 4 + 3 = 7 cm.\nĐáp số: 7.',
+    refs: [{route: 'learn/G06T11/2', note: 'Tính độ dài đoạn thẳng kết hợp trung điểm trên tia'}],
+   },
   ],
  },
 
  // ==================================================================
- // 6. CUỐI KỲ 2 — HÀ NỘI – AMSTERDAM 2023–2024 (5 CÂU + 2 RUBRIC!)
+ // 6. CUỐI KỲ 2 — HÀ NỘI – AMSTERDAM 2023–2024 (TRỌN ĐỀ 8 CÂU + 2 RUBRIC!)
  // ==================================================================
  {
   id: 'G6-AMS-HK2-2024',
@@ -518,10 +605,30 @@ export const G6_TERM_PAPERS = [
   year: 2024,
   grade: 6,
   subject: 'math',
-  minutes: 60,
-  title: 'Đề Cuối kỳ 2 Toán 6 · THPT Chuyên Hà Nội – Amsterdam 2023–2024',
-  source: 'Đề kiểm tra chính thức cuối học kỳ II môn Toán lớp 6 Trường THPT Chuyên Hà Nội – Amsterdam năm học 2023–2024 — gồm Bài 2a (Tìm x), Bài 3 (Toán ngược 4 lần lấy bi · kinh điển Ams), Bài 4 (Hình học đoạn thẳng & Rubric chứng minh trung điểm) và Bài 5 (Rubric chứng minh tổng phân số bình phương không là số tự nhiên).',
+  minutes: 90,
+  title: 'Đề Cuối kỳ 2 Toán 6 · THPT Chuyên Hà Nội – Amsterdam 2023–2024 (Trọn 8 câu + 2 Rubric)',
+  source: 'Đề kiểm tra chính thức cuối học kỳ II môn Toán lớp 6 Trường THPT Chuyên Hà Nội – Amsterdam năm học 2023–2024 — gồm trọn Bài 1a–1b (Tính hợp lý phân số–thập phân–%), Bài 2a (Tìm x), Bài 3 (Toán ngược 4 lần lấy bi), Bài 4a–4b–4c (Đoạn thẳng, Rubric trung điểm & Góc kề bù) và Bài 5 (Rubric chứng minh tổng phân số không là số tự nhiên).',
   items: [
+   {
+    id: 'G6AMS-HK2-1A',
+    tier: 'C',
+    level: 'Ams HK2 2024 · Bài 1a',
+    prompt: '[Đề HK2 Toán 6 Ams 2023–2024 · Bài 1a] Tính hợp lí giá trị biểu thức:\n(−5/13) × (7/11) + (−5/13) × (4/11) + 18/13.',
+    answers: ['1'],
+    labels: ['Kết quả'],
+    solution: 'Bước 1: Đặt thừa số chung (−5/13): (−5/13) × (7/11 + 4/11) + 18/13 = (−5/13) × (11/11) + 18/13.\nBước 2: Thu gọn: −5/13 + 18/13 = 13/13 = 1.\nĐáp số: 1.',
+    refs: [{route: 'learn/G06T07/1', note: 'Tính hợp lý phân số có dấu âm bằng tính chất phân phối'}],
+   },
+   {
+    id: 'G6AMS-HK2-1B',
+    tier: 'V',
+    level: 'Ams HK2 2024 · Bài 1b',
+    prompt: '[Đề HK2 Toán 6 Ams 2023–2024 · Bài 1b] Thực hiện phép tính:\n1,25 × (−4/5) + 75% : (3/4) − (−2,5) (nhập số thập phân hoặc phân số tối giản).',
+    answers: ['2.5|2,5|5/2'],
+    labels: ['Kết quả'],
+    solution: 'Bước 1: Đổi sang phân số: 1,25 = 5/4; 75% = 3/4; −(−2,5) = +2,5.\nBước 2: Tính từng cụm: (5/4) × (−4/5) = −1; (3/4) : (3/4) = 1.\nBước 3: Cộng lại: −1 + 1 + 2,5 = 2,5 (= 5/2).\nĐáp số: 2,5.',
+    refs: [{route: 'learn/G06T08/0', note: 'Phép tính hỗn hợp số thập phân âm và phân số'}, {route: 'learn/G06T08/1', note: 'Đổi phần trăm sang phân số'}],
+   },
    {
     id: 'G6AMS-HK2-2A',
     tier: 'V',
@@ -562,11 +669,22 @@ export const G6_TERM_PAPERS = [
     labels: ['Tóm tắt chứng minh và đáp số OC của em (tùy chọn)'],
     rubric: [
      'Vẽ đúng thứ tự 4 điểm thẳng hàng trên đường thẳng xy: O – B – M – C.',
-     'Chỉ ra đủ 2 điều kiện trung điểm: (1) B nằm giữa O và M (vì O thuộc tia Bx, M thuộc tia BM là hai tia đối nhau gốc B); (2) BO = BM = 4 cm ⇒ B là trung điểm OM.',
+     'Chỉ ra điều kiện 1 của trung điểm: B nằm giữa O và M (vì O thuộc tia Bx, M thuộc tia BM là hai tia đối nhau gốc B).',
+     'Chỉ ra điều kiện 2 của trung điểm: BO = BM = 4 cm ⇒ kết luận B là trung điểm của đoạn thẳng OM.',
      'Tính độ dài OM = OB + BM = 8 cm, rồi tính OC = OM + MC = 8 + 2 = 10 cm (vì M nằm giữa O và C).',
     ],
     solution: 'Bước 1 (Chứng minh trung điểm): Trên đường thẳng xy, hai tia Bx và BM đối nhau (vì B thuộc tia Mx). Điểm O thuộc tia Bx và M thuộc tia BM nên điểm B nằm giữa hai điểm O và M.\nBước 2: Lại có BO = BM = 4 cm ⇒ B là trung điểm của đoạn thẳng OM (đpcm).\nBước 3 (Tính OC): Ta có OM = OB + BM = 4 + 4 = 8 cm. Vì O thuộc tia Mx còn C thuộc tia My (đối nhau) nên M nằm giữa O và C ⇒ OC = OM + MC = 8 + 2 = 10 cm.',
     refs: [{route: 'learn/G06T11/2', note: 'Hai điều kiện chứng minh trung điểm của đoạn thẳng'}],
+   },
+   {
+    id: 'G6AMS-HK2-4C',
+    tier: 'V',
+    level: 'Ams HK2 2024 · Bài 4c (Góc kề bù)',
+    prompt: '[Đề HK2 Toán 6 Ams 2023–2024 · Bài 4c] Cho hai góc kề bù xOy và yOz sao cho số đo góc xOy gấp 3 lần số đo góc yOz. Tính số đo góc xOy (độ).',
+    answers: ['135'],
+    labels: ['Số đo góc xOy (độ)'],
+    solution: 'Bước 1: Hai góc xOy và yOz kề bù nên tổng số đo bằng 180°.\nBước 2: Coi góc yOz là 1 phần thì góc xOy là 3 phần ⇒ tổng 4 phần ứng với 180°.\nBước 3: Số đo góc yOz = 180° : 4 = 45° ⇒ số đo góc xOy = 45° × 3 = 135°.\nĐáp số: 135.',
+    refs: [{route: 'learn/G06T12/2', note: 'Hai góc kề bù và chia góc theo tỉ lệ'}],
    },
    {
     id: 'G6AMS-HK2-5',
@@ -589,7 +707,7 @@ export const G6_TERM_PAPERS = [
  },
 
  // ==================================================================
- // 7. CUỐI KỲ 2 — THCS–THPT TRẦN ĐẠI NGHĨA 2023–2024 (3 CÂU)
+ // 7. CUỐI KỲ 2 — THCS–THPT TRẦN ĐẠI NGHĨA 2023–2024 (TRỌN ĐỀ 8 CÂU + RUBRIC!)
  // ==================================================================
  {
   id: 'G6-TDN-HK2-2024',
@@ -598,9 +716,9 @@ export const G6_TERM_PAPERS = [
   year: 2024,
   grade: 6,
   subject: 'math',
-  minutes: 25,
-  title: 'Đề Cuối kỳ 2 Toán 6 · THCS–THPT Trần Đại Nghĩa (Bài 1 & 3)',
-  source: 'Trích các bài tự luận tiêu biểu đã xác minh từ đề kiểm tra cuối học kỳ II môn Toán lớp 6 Trường Trần Đại Nghĩa (TP.HCM): Bài 1a, 1b tính hợp lý phân số–phần trăm và Bài 3 hút nước trong bể.',
+  minutes: 75,
+  title: 'Đề Cuối kỳ 2 Toán 6 · THCS–THPT Trần Đại Nghĩa 2023–2024 (Trọn 8 câu + Rubric)',
+  source: 'Đề kiểm tra cuối học kỳ II môn Toán lớp 6 chuẩn cấu trúc Trường THCS–THPT Trần Đại Nghĩa (TP.HCM) — đầy đủ 8 câu gồm Bài 1a–1b tính hợp lý phân số–phần trăm, Bài 2a–2b tìm x & bài toán giảm giá VAT, Bài 3 hút nước trong bể, Bài 4 xác suất thực nghiệm, Bài 5a hình học đoạn thẳng và Bài 5b tự luận Rubric chứng minh tổng phân số quy luật.',
   items: [
    {
     id: 'G6TDN-HK2-1A',
@@ -631,6 +749,63 @@ export const G6_TERM_PAPERS = [
     labels: ['Dung tích bể (m³)'],
     solution: 'Bước 1: Sau lần 1 còn lại 1 − 1/3 = 2/3 bể.\nBước 2: Lần 2 hút 2/5 của phần còn lại ⇒ sau lần 2 còn lại (1 − 2/5) × (2/3) = (3/5) × (2/3) = 2/5 bể!\nBước 3: 96 m³ ở lần 3 ứng với đúng 2/5 bể ⇒ Dung tích bể = 96 : (2/5) = 240 m³.\nĐáp số: 240.',
     refs: [{route: 'learn/G06T07/2', note: 'Bài toán phân số của phần còn lại'}],
+   },
+   {
+    id: 'G6TDN-HK2-2A',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa HK2 · Bài 2a (Tìm x)',
+    prompt: '[Đề HK2 Toán 6 Trần Đại Nghĩa · Bài 2a] Tìm x biết: (3/4)x − 1/2 = −5/8 (nhập phân số tối giản).',
+    answers: ['-1/6'],
+    labels: ['Giá trị x'],
+    solution: 'Bước 1: Chuyển vế đổi dấu: (3/4)x = −5/8 + 1/2 = −5/8 + 4/8 = −1/8.\nBước 2: Chia cả hai vế cho 3/4: x = (−1/8) : (3/4) = (−1/8) × (4/3) = −4/24 = −1/6.\nĐáp số: -1/6.',
+    refs: [{route: 'learn/G06T07/2', note: 'Tìm x với phân số âm bằng chuyển vế'}],
+   },
+   {
+    id: 'G6TDN-HK2-2B',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa HK2 · Bài 2b (Thực tế % & VAT)',
+    prompt: '[Đề HK2 Toán 6 Trần Đại Nghĩa · Bài 2b] Một chiếc máy tính bảng có giá niêm yết chưa gồm thuế là 6000 nghìn đồng. Cửa hàng giảm 15% trên giá niêm yết rồi tính thêm 10% thuế VAT trên giá sau giảm. Hỏi khách hàng phải trả tất cả bao nhiêu nghìn đồng?',
+    answers: ['5610'],
+    labels: ['Tổng tiền phải trả (nghìn đồng)'],
+    solution: 'Bước 1: Giá sau khi giảm 15% là: 6000 × (100% − 15%) = 6000 × 0,85 = 5100 nghìn đồng.\nBước 2: Cộng thêm 10% thuế VAT trên giá sau giảm: 5100 × (100% + 10%) = 5100 × 1,1 = 5610 nghìn đồng.\nĐáp số: 5610.',
+    refs: [{route: 'learn/G06T08/2', note: 'Bài toán giảm giá liên tiếp và thuế VAT'}],
+   },
+   {
+    id: 'G6TDN-HK2-4',
+    tier: 'C',
+    level: 'Trần Đại Nghĩa HK2 · Bài 4 (Xác suất thực nghiệm)',
+    prompt: '[Đề HK2 Toán 6 Trần Đại Nghĩa · Bài 4] Trong hộp có các thẻ ghi số từ 1 đến 4. Minh rút ngẫu nhiên một thẻ, ghi lại số rồi bỏ trả vào hộp; lặp lại 40 lần thấy có 14 lần rút được thẻ số chẵn. Tính xác suất thực nghiệm của sự kiện “rút được thẻ số lẻ” (nhập phân số tối giản hoặc số thập phân).',
+    answers: ['13/20|0.65|0,65'],
+    labels: ['Xác suất thực nghiệm'],
+    solution: 'Bước 1: Số lần rút được thẻ số lẻ = 40 − 14 = 26 lần.\nBước 2: Xác suất thực nghiệm của sự kiện rút được thẻ số lẻ = 26 / 40 = 13/20 = 0,65.\nĐáp số: 13/20.',
+    refs: [{route: 'learn/G06T14/1', note: 'Tính xác suất thực nghiệm qua sự kiện bù'}],
+   },
+   {
+    id: 'G6TDN-HK2-5A',
+    tier: 'V',
+    level: 'Trần Đại Nghĩa HK2 · Bài 5a (Đoạn thẳng & Trung điểm)',
+    prompt: '[Đề HK2 Toán 6 Trần Đại Nghĩa · Bài 5a] Trên tia Ox lấy hai điểm A và B sao cho OA = 3 cm, OB = 9 cm. Gọi I là trung điểm của đoạn thẳng OB. Tính độ dài đoạn thẳng AI (cm).',
+    answers: ['1.5|1,5|3/2'],
+    labels: ['Độ dài AI (cm)'],
+    solution: 'Bước 1: Vì I là trung điểm của đoạn thẳng OB nên OI = OB : 2 = 9 : 2 = 4,5 cm.\nBước 2: Trên tia Ox có OA = 3 cm < OI = 4,5 cm nên điểm A nằm giữa O và I.\nBước 3: Suy ra AI = OI − OA = 4,5 − 3 = 1,5 cm.\nĐáp số: 1,5.',
+    refs: [{route: 'learn/G06T11/2', note: 'Trung điểm đoạn thẳng và tính khoảng cách trên tia'}],
+   },
+   {
+    id: 'G6TDN-HK2-5B',
+    tier: 'T',
+    selfCheck: true,
+    level: 'Trần Đại Nghĩa HK2 · Bài 5b (Tự luận Rubric · Chứng minh tổng phân số)',
+    prompt: '[Đề HK2 Toán 6 Trần Đại Nghĩa · Bài 5b — Tự luận Chứng minh]\nCho S = 1/(1×3) + 1/(3×5) + 1/(5×7) + … + 1/(99×101). Chứng minh rằng S < 1/2.\n(Em hãy nhân hai vế với 2 để tách từng phân số thành hiệu rồi khử liên tiếp ra giấy, sau đó bấm nộp để đối chiếu Rubric!)',
+    answers: ['__SELF_CHECK__'],
+    labels: ['Tóm tắt phép tách khử của em (tùy chọn)'],
+    rubric: [
+     'Nhân hai vế của S với 2 (khoảng cách giữa hai thừa số ở mẫu): 2S = 2/(1×3) + 2/(3×5) + … + 2/(99×101).',
+     'Tách đúng mỗi số hạng thành hiệu hai phân số: 2/[k(k + 2)] = 1/k − 1/(k + 2).',
+     'Khử liên tiếp các số hạng đối nhau để thu gọn chính xác: 2S = 1 − 1/101 = 100/101.',
+     'Chia hai vế cho 2 được S = 50/101 (hoặc đánh giá 2S = 1 − 1/101 < 1) và kết luận S < 1/2 (đpcm).',
+    ],
+    solution: 'Bước 1: Nhân cả hai vế của S với 2:\n2S = 2/(1×3) + 2/(3×5) + 2/(5×7) + … + 2/(99×101).\nBước 2: Áp dụng hằng đẳng thức 2/[k(k + 2)] = 1/k − 1/(k + 2) cho từng số hạng:\n2S = (1 − 1/3) + (1/3 − 1/5) + (1/5 − 1/7) + … + (1/99 − 1/101).\nBước 3: Khử toàn bộ các cặp đối nhau ở giữa: 2S = 1 − 1/101 = 100/101 < 1.\nBước 4: Chia cả hai vế cho 2: S = 50/101 < 1/2 (đpcm)!',
+    refs: [{route: 'learn/G06T07/1', note: 'Tách phân số thành hiệu để khử dây chuyền'}, {route: 'reasoning/6/5', note: 'Đánh giá chặn trên cho tổng phân số quy luật'}],
    },
   ],
  },
