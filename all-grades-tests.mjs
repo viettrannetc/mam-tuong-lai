@@ -12,6 +12,8 @@ import {generateTopicQuickCheck,hydrateTopicQuickCheckId,topicQuickCheckCount} f
 import {EXAM_COUNTRIES_56,OFFICIAL_SCHOOLS_56,OFFICIAL_PAPERS_56,installSchoolExams,schoolExamTarget,paperForSchoolYear,hydrateLegacySchoolExamId} from './dist/school-exams-5to6.js';
 import {EXAM_COUNTRIES_910,OFFICIAL_SCHOOLS_910,OFFICIAL_PAPERS_910,installSchoolExams910,schoolExam910Target,paperForSchool910Year} from './dist/school-exams-9to10.js';
 import {G6_TERM_PERIODS,G6_TERM_SCHOOLS,G6_TERM_PAPERS,installG6TermExams,g6TermTarget,g6TermPapersFor} from './dist/school-exams-g6-term.js';
+import {UNI_TRACKS_12,OFFICIAL_PAPERS_UNI,installUniExams,uniExamTarget,paperForUniTrackYear} from './dist/school-exams-uni.js';
+import {OLYMPIA_CURRICULUM_UPGRADES,OLYMPIA_PACKS,installOlympiaPacks,olympiaTarget} from './dist/olympia-arena.js';
 import {REASONING_RICH_G56} from './dist/reasoning-rich-g56.js';
 import {englishTests} from './dist/english-tests.js';
 import fs from 'node:fs';
@@ -566,4 +568,62 @@ test('Grade 6 Term Exams Archive (GK1..HK2, 5 schools, 7 papers) verifies all au
  }
  assert.equal(totalQs, 47);
  assert.equal(essayQs, 3);
+});
+
+test('University Entrance Archive 2005-2025 (Khoi A, Khoi B, THPT) and Olympia Arena verify all answers, Rubrics, and refs', () => {
+ assert.equal(UNI_TRACKS_12.length, 3);
+ assert.equal(OFFICIAL_PAPERS_UNI.length, 29);
+ const bUni = {...bank, ...englishCourse.questions};
+ installUniExams(bUni);
+ installOlympiaPacks(bUni);
+ const validRef = route => {
+  if (/^learn\/G\d{2}T\d{2}\/[012]$/.test(route)) {
+   const [, uid, idx] = route.split('/');
+   return Boolean(allGrades.units[uid]?.lessons?.[Number(idx)]);
+  }
+  if (/^reasoning\/\d+\/\d+$/.test(route)) {
+   const [, g, slot] = route.split('/');
+   return Boolean(skillsByGrade[Number(g)]?.[Number(slot)]);
+  }
+  return false;
+ };
+ let uniAuto = 0, uniEssay = 0;
+ for (const p of OFFICIAL_PAPERS_UNI) {
+  const tr = UNI_TRACKS_12.find(x => x.id === p.track);
+  assert.ok(tr && tr.years.includes(p.year), `${p.id} year in track`);
+  assert.equal(paperForUniTrackYear(p.track, p.year)?.id, p.id);
+  const t = uniExamTarget(p.id);
+  assert.equal(t.ids.length, p.items.length);
+  for (const id of t.ids) {
+   const q = bUni[id];
+   assert.ok(q && q.uniExam && q.officialPastPaper, id);
+   if (q.selfCheck) {
+    uniEssay++;
+    assert.ok(Array.isArray(q.rubric) && q.rubric.length >= 3, id);
+    assert.equal(answerCorrect(q, ['__SELF_CHECK__']), false, id);
+   } else {
+    uniAuto++;
+    assert.ok(answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+    assert.ok(!answerCorrect(q, ['']), id);
+   }
+   assert.ok(q.solution.includes('Bước 1'), id);
+   for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
+  }
+  const s = newState();
+  s.draft = makeDraft('review', 'SCHOOL.' + p.id, t.ids, t.minutes, 1800000000000);
+  t.ids.forEach((id, i) => { s.draft.answers[i] = [bUni[id].selfCheck ? 'Đã giải ra giấy' : bUni[id].answers[0].split('|')[0]]; });
+  submitDraft(s, bUni, 1800000120000);
+  assert.ok(validCourseState(s, bUni), p.id);
+ }
+ assert.ok(uniAuto >= 28 && uniEssay >= 12, `uniAuto=${uniAuto}, uniEssay=${uniEssay}`);
+ assert.equal(OLYMPIA_CURRICULUM_UPGRADES.length, 4);
+ for (const pack of OLYMPIA_PACKS) {
+  const t = olympiaTarget(pack.id);
+  assert.equal(t.ids.length, pack.items.length);
+  for (const id of t.ids) {
+   const q = bUni[id];
+   assert.ok(q && q.olympiaExam && answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+   for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
+  }
+ }
 });
