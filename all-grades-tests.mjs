@@ -366,10 +366,15 @@ test('all 40 Grade 5 & 6 Math and English topics have custom SVGs, full overview
  }
 });
 
-test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 13 official papers, and 101 verified official questions', () => {
+test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 21 official papers, and 150 verified official questions', () => {
  assert.equal(EXAM_COUNTRIES_56.length, 5);
  assert.equal(OFFICIAL_SCHOOLS_56.length, 12);
- assert.equal(OFFICIAL_PAPERS_56.length, 13);
+ assert.equal(OFFICIAL_PAPERS_56.length, 21);
+ // Every single one of the 5 countries has verified official past papers ready
+ for (const c of EXAM_COUNTRIES_56) {
+  const cSchoolIds = new Set(OFFICIAL_SCHOOLS_56.filter(s => s.country === c.id).map(s => s.id));
+  assert.ok(OFFICIAL_PAPERS_56.some(p => cSchoolIds.has(p.schoolId)), `Country ${c.id} should have at least 1 official paper`);
+ }
  // All 6 Vietnamese prestigious schools have at least 1 verified official past paper ready
  for (const s of OFFICIAL_SCHOOLS_56.filter(x => x.country === 'VN')) {
   assert.ok(OFFICIAL_PAPERS_56.some(p => p.schoolId === s.id), `${s.id} should have at least 1 official paper`);
@@ -418,7 +423,7 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
   submitDraft(s, schoolBank, 1800000120000);
   assert.ok(validCourseState(s, schoolBank), p.id);
  }
- assert.equal(totalQs, 101);
+ assert.equal(totalQs, 150);
  // Backwards-compatibility check for earlier localStorage attempts referencing legacy mock IDs
  assert.ok(hydrateLegacySchoolExamId('AMS56-1', schoolBank));
  assert.ok(hydrateLegacySchoolExamId('TDN56-2', schoolBank));
