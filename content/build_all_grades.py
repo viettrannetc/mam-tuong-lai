@@ -164,8 +164,10 @@ add_workshops(units, bank)
 diversify_sets(units, reviews, bank)
 revise_exams(bank, transitions, grades, levels)
 from reviewed_skills import attach, attach_sequences
+from grade56_refs import attach_grade56_math_refs
 attach(units)
 attach_sequences(units)
+attach_grade56_math_refs(bank, units)
 for item in bank.values():
  item['prompt']=clean(item['prompt']);item['solution']=clean(item['solution'])
 result=dict(grades=grades,units=units,questions=bank,modules=mods,reviews=reviews,methods=methods,transitions=transitions)

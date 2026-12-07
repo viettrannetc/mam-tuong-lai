@@ -47,7 +47,7 @@
     "Nếu tính ra ít hơn một chai, hãy so với dung tích một chai trước.",
     "Bình có 2,25 lít. Mỗi cốc chứa 0,15 lít. Rót hết được bao nhiêu cốc đầy?",
     "15",
-    "Đổi cả hai lượng ra mi-li-lít. 2 250 : 150 = 15."
+    "Bước 1: Đổi cả hai số đo sang mi-li-lít (nhân 1 000) để chia hai số tự nhiên: 2,25 lít = 2 250 ml và 0,15 lít = 150 ml.\nBước 2: Chia 2 250 : 150 = 15 (cốc).\nKiểm tra ngược: 15 × 0,15 = 2,25 lít (đúng).\nĐáp số: 15 cốc."
   ],
   [
     "G06T03",
@@ -57,7 +57,7 @@
     "Chỉ loại các số chẵn chưa đủ. Chẳng hạn 49 = 7 × 7.",
     "Trong các số 51, 53, 55, 57 và 59, có bao nhiêu số nguyên tố?",
     "2",
-    "51 và 57 chia hết cho 3, 55 chia hết cho 5. Thử 2, 3, 5, 7 với 53 và 59 đều không chia hết."
+    "Bước 1: Loại nhanh các số chia hết cho 3 hoặc 5:\n• 51 có tổng chữ số 5 + 1 = 6 chia hết cho 3 (51 = 3 × 17) → hợp số.\n• 55 tận cùng là 5, chia hết cho 5 (55 = 5 × 11) → hợp số.\n• 57 có tổng chữ số 5 + 7 = 12 chia hết cho 3 (57 = 3 × 19) → hợp số.\nBước 2: Kiểm tra 53 và 59 bằng cách chia thử cho các số nguyên tố 2, 3, 5, 7 (vì 7² = 49 < 59 < 11²): cả hai đều không chia hết nên đều là số nguyên tố.\nĐáp số: 2 số nguyên tố (53 và 59)."
   ],
   [
     "G07T06",

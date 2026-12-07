@@ -4,55 +4,55 @@
       7,
       "Hai nhóm gói 48 phần quà theo tỉ lệ 5 : 3. Nhóm ít hơn gói bao nhiêu phần?",
       18,
-      "Chia 48 thành 8 phần bằng nhau. Nhóm nhỏ nhận 3 × 6 phần."
+      "Bước 1: Tổng số phần bằng nhau: 5 + 3 = 8 (phần).\nBước 2: Giá trị 1 phần: 48 : 8 = 6 (phần quà).\nBước 3: Nhóm ít hơn ứng với 3 phần: 6 × 3 = 18 (phần quà).\nKiểm tra: Nhóm nhiều hơn gói 6 × 5 = 30 phần; 30 + 18 = 48 (đúng).\nĐáp số: 18 phần quà."
     ],
     [
       12,
       "Xếp ba khối lập phương cạnh 2 cm thành một hàng sát mặt nhau. Khối hộp tạo thành dài bao nhiêu cm?",
       6,
-      "Theo chiều dài có ba cạnh nối tiếp nên dài 3 × 2 cm."
+      "Bước 1: Khi xếp 3 khối lập phương cạnh 2 cm thẳng hàng sát mặt nhau, chiều rộng (2 cm) và chiều cao (2 cm) giữ nguyên.\nBước 2: Chiều dài khối hộp mới gấp 3 lần cạnh lập phương: 3 × 2 = 6 (cm).\nĐáp số: 6 cm."
     ],
     [
       13,
       "Xe rời trường lúc 7 giờ 10 và đến nơi lúc 8 giờ 25. Xe nghỉ 15 phút dọc đường. Xe chạy thực tế bao nhiêu phút?",
       60,
-      "Hai mốc cách nhau 75 phút. Bỏ 15 phút nghỉ còn 60 phút."
+      "Bước 1: Tổng thời gian từ lúc đi đến lúc tới nơi: 8 giờ 25 phút − 7 giờ 10 phút = 1 giờ 15 phút = 75 phút.\nBước 2: Trừ 15 phút nghỉ dọc đường: 75 − 15 = 60 (phút).\nĐáp số: 60 phút."
     ],
     [
       7,
       "Mỗi lượt đúng được 4 sao, lượt chưa đúng được 1 sao. Qua 12 lượt An có 39 sao. An đúng bao nhiêu lượt?",
       9,
-      "Nếu mọi lượt đều được 1 sao thì có 12 sao. Mỗi lượt đúng thêm 3 sao nên có (39 − 12) : 3 lượt đúng."
+      "Bước 1 (Giả thiết tạm): Giả sử cả 12 lượt đều chưa đúng (mỗi lượt 1 sao), tổng số sao chỉ là: 12 × 1 = 12 (sao).\nBước 2: Số sao thực tế nhiều hơn giả thiết: 39 − 12 = 27 (sao).\nBước 3: Mỗi lần đổi 1 lượt chưa đúng thành 1 lượt đúng thì tăng thêm: 4 − 1 = 3 (sao).\nBước 4: Số lượt đúng là: 27 : 3 = 9 (lượt).\nKiểm tra: 9 × 4 + 3 × 1 = 36 + 3 = 39 sao (đúng).\nĐáp số: 9 lượt."
     ],
     [
       12,
       "Ba khối lập phương cạnh 2 cm xếp thành một hàng sát mặt trên bàn. Sơn toàn bộ mặt ngoài trừ đáy chạm bàn. Diện tích cần sơn là bao nhiêu cm²?",
       44,
-      "Khối hộp dài 6, rộng 2, cao 2. Mặt trên 12, hai mặt dài tổng 24 và hai đầu tổng 8 cm²."
+      "Bước 1: Khối hộp mới có chiều dài 6 cm, rộng 2 cm, cao 2 cm.\nBước 2: Tính diện tích các mặt cần sơn (bỏ mặt đáy chạm bàn):\n• Mặt trên: 6 × 2 = 12 (cm²).\n• Hai mặt bên dài: 2 × (6 × 2) = 24 (cm²).\n• Hai mặt đầu vuông: 2 × (2 × 2) = 8 (cm²).\nBước 3: Tổng diện tích cần sơn: 12 + 24 + 8 = 44 (cm²).\nĐáp số: 44 cm²."
     ],
     [
       8,
       "Giá sau khi giảm 20% là 96 nghìn đồng. Nếu giảm 25% từ giá ban đầu thì phải trả bao nhiêu nghìn đồng?",
       90,
-      "96 nghìn ứng với 80%. Giá gốc 120 nghìn, lấy 75% được 90 nghìn."
+      "Bước 1: Giá sau khi giảm 20% ứng với 100% − 20% = 80% giá ban đầu.\nBước 2: Giá ban đầu là: 96 : 80 × 100 = 120 (nghìn đồng).\nBước 3: Nếu giảm 25% từ giá ban đầu thì giá mới bằng 100% − 25% = 75% của 120 nghìn: 120 × 75 : 100 = 90 (nghìn đồng).\nĐáp số: 90 nghìn đồng."
     ],
     [
       7,
       "Thi 12 lượt, thắng được 4 điểm, hòa được 2, thua được 0. Đội có 32 điểm và số trận hòa bằng số trận thua. Đội thắng bao nhiêu lượt trong 12 lượt, nếu số điểm thưởng ngoài trận là 2 điểm đã tính trong tổng?",
       6,
-      "Bỏ thưởng còn 30 điểm. Nếu thắng hết sẽ có 48 điểm. Mỗi cặp hòa và thua hụt 6 điểm, vậy có 3 cặp. Sáu lượt còn lại đều thắng."
+      "Bước 1: Trừ 2 điểm thưởng ngoài trận, số điểm kiếm được từ 12 lượt thi là: 32 − 2 = 30 (điểm).\nBước 2: Giả sử thắng cả 12 lượt thì có 12 × 4 = 48 (điểm), dư 48 − 30 = 18 (điểm).\nBước 3: Vì số trận hòa bằng số trận thua, ta ghép từng cặp (1 hòa + 1 thua): 2 trận đó chỉ có 2 + 0 = 2 điểm, hụt so với 2 trận thắng (8 điểm) là: 8 − 2 = 6 (điểm/cặp).\nBước 4: Số cặp (hòa + thua) là: 18 : 6 = 3 cặp (gồm 3 hòa và 3 thua, tổng 6 trận).\nBước 5: Số lượt thắng = 12 − 6 = 6 (lượt).\nKiểm tra: 6×4 + 3×2 + 3×0 + 2 = 32 điểm (đúng).\nĐáp số: 6 lượt."
     ],
     [
       12,
       "Tầng dưới của một bậc đứng gồm 3 khối lập phương cạnh 2 cm đặt sát nhau thành hàng. Tầng trên có 1 khối đặt khít lên khối giữa. Sơn mọi mặt lộ ra trừ đáy chạm sàn. Cần sơn bao nhiêu cm²?",
       60,
-      "Bốn khối có 24 mặt nhỏ. Có 3 cặp mặt áp nhau nên bỏ 6 mặt. Bỏ thêm 3 mặt đáy còn 15 mặt, mỗi mặt 4 cm²."
+      "Bước 1: Có tất cả 4 khối lập phương, tổng số mặt vuông ban đầu là: 4 × 6 = 24 (mặt).\nBước 2: Đếm các mặt bị che không sơn:\n• Có 3 chỗ hai khối áp sát nhau (2 chỗ ở tầng dưới + 1 chỗ giữa tầng trên và tầng dưới), mỗi chỗ che khuất 2 mặt → mất 3 × 2 = 6 mặt.\n• Có 3 mặt đáy của tầng dưới chạm sàn không sơn → mất thêm 3 mặt.\nBước 3: Số mặt vuông cần sơn là: 24 − 6 − 3 = 15 (mặt).\nBước 4: Diện tích mỗi mặt là 2 × 2 = 4 (cm²), nên tổng diện tích cần sơn = 15 × 4 = 60 (cm²).\nĐáp số: 60 cm²."
     ],
     [
       1,
       "Đánh số các tủ bằng các số lẻ từ 1 đến 99. Mỗi chữ số dùng một miếng nhựa riêng. Cần bao nhiêu miếng mang chữ số 3?",
       15,
-      "Hàng đơn vị có 3 ở 3, 13, …, 93 nên cần 10 miếng. Hàng chục có 3 ở 31, 33, 35, 37, 39 nên thêm 5. Tủ 33 cần hai miếng."
+      "Bước 1: Tách riêng chữ số 3 xuất hiện ở hàng đơn vị và hàng chục (không sót số 33 xuất hiện ở cả hai hàng).\nBước 2: Ở hàng đơn vị (các số lẻ tận cùng bằng 3): 3, 13, 23, 33, 43, 53, 63, 73, 83, 93 → có 10 miếng.\nBước 3: Ở hàng chục (các số lẻ đầu 3): 31, 33, 35, 37, 39 → có 5 miếng.\nBước 4: Tổng số miếng mang chữ số 3 là: 10 + 5 = 15 (miếng).\nĐáp số: 15 miếng."
     ]
   ],
   "9": [

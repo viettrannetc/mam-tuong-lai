@@ -306,6 +306,45 @@ const svgCircleInSquare = r => svgUri(
   `<text x="234" y="102" font-family="sans-serif" font-size="12" font-weight="bold" fill="#173e34">${2 * r} cm</text>` +
   `<text x="160" y="184" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a4715">Tính diện tích 4 góc màu vàng ngoài hình tròn</text>`
 );
+const svgRectShrink = (p1, p2) => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="58" y="36" width="204" height="122" fill="#f7e3b5" stroke="#c85a32" stroke-width="2" stroke-dasharray="5 3"/>` +
+  `<rect x="58" y="36" width="174" height="92" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
+  `<rect x="232" y="128" width="30" height="30" fill="#f2b880" stroke="#c85a32" stroke-width="1.8"/>` +
+  `<text x="145" y="86" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Hình mới: P = ${p2} cm</text>` +
+  `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#8a4715">Hình cũ: P = ${p1} cm (phần cam bị cắt bớt)</text>` +
+  `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4f6359">Hai dải bị cắt giao nhau tại 1 hình vuông góc</text>`
+);
+const svgRectDiagAEGD = k => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<rect x="56" y="34" width="208" height="124" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<polygon points="56,34 125,34 185,84 56,158" fill="#f8d59b" fill-opacity="0.85" stroke="#b56c2a" stroke-width="2.2"/>` +
+  `<line x1="56" y1="158" x2="264" y2="34" stroke="#173e34" stroke-width="2"/>` +
+  `<line x1="125" y1="34" x2="264" y2="158" stroke="#2e6f5b" stroke-width="2"/>` +
+  `<circle cx="125" cy="34" r="4" fill="#b56c2a"/><circle cx="185" cy="84" r="4.5" fill="#c85a32"/>` +
+  `<text x="44" y="30" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">A</text>` +
+  `<text x="268" y="30" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">B</text>` +
+  `<text x="268" y="168" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">C</text>` +
+  `<text x="42" y="168" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">D</text>` +
+  `<text x="120" y="24" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b56c2a">E</text>` +
+  `<text x="193" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">G</text>` +
+  `<text x="160" y="185" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">AE = 1/${k} AB · G là giao điểm của DB và EC</text>`
+);
+const svgTrapezoidRatio = k => svgUri(
+  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+  `<polygon points="104,34 184,34 268,156 52,156" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<polygon points="78,95 162,156 52,156" fill="#c3e6df" fill-opacity="0.9" stroke="#174c3c" stroke-width="2"/>` +
+  `<line x1="104" y1="34" x2="268" y2="156" stroke="#173e34" stroke-width="1.8" stroke-dasharray="4 3"/>` +
+  `<line x1="78" y1="95" x2="268" y2="156" stroke="#2e6f5b" stroke-width="1.8"/>` +
+  `<line x1="184" y1="34" x2="52" y2="156" stroke="#c85a32" stroke-width="1.8" stroke-dasharray="4 3"/>` +
+  `<circle cx="78" cy="95" r="4" fill="#174c3c"/>` +
+  `<text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">A</text>` +
+  `<text x="188" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">B</text>` +
+  `<text x="272" y="164" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">C</text>` +
+  `<text x="38" y="164" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">D</text>` +
+  `<text x="60" y="96" font-family="sans-serif" font-size="13" font-weight="bold" fill="#174c3c">N</text>` +
+  `<text x="160" y="184" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hình thang ABCD có CD = ${k} × AB · N là trung điểm AD</text>`
+);
 
 function inferMathMethod(prompt, solution, image) {
   const txt = `${prompt} ${solution}`.toLowerCase();
@@ -316,9 +355,116 @@ function inferMathMethod(prompt, solution, image) {
   if (/có bao nhiêu cách|tổ hợp|bắt tay|tô màu|dirichlet|lập số|ước|bội|tối đa|nhỏ nhất|lớn nhất/.test(txt)) return 'table';
   return 'group';
 }
+function formatMathBankSolution(solution, answer) {
+  const s = String(solution || '').trim();
+  if (!s || s.includes('Bước 1:')) return s;
+  const rawSteps = s
+    .split(/\s*⇒\s*|\.\s+(?=[A-ZĐÂĂÊÔƠƯ0-9])/)
+    .map(x => x.trim().replace(/\.+$/, ''))
+    .filter(Boolean);
+  if (rawSteps.length <= 1) {
+    return `Bước 1: ${s.replace(/\.+$/, '')}.\nĐáp số: ${answer}.`;
+  }
+  const lines = rawSteps.map((step, i) => `Bước ${i + 1}: ${step}.`);
+  if (!/đáp số/i.test(lines.at(-1))) lines.push(`Đáp số: ${answer}.`);
+  return lines.join('\n');
+}
+
+function primeFactorStr(n) {
+  let m = Math.abs(Math.floor(n)), d = 2;
+  const parts = [];
+  while (d * d <= m) {
+    let c = 0;
+    while (m % d === 0) { m = Math.floor(m / d); c++; }
+    if (c) parts.push(c > 1 ? `${d}^${c}` : String(d));
+    d++;
+  }
+  if (m > 1) parts.push(String(m));
+  return parts.join(' × ') || String(n);
+}
+function listPrimesInRange(lo, hi) {
+  const res = [];
+  for (let x = Math.max(2, lo); x <= hi; x++) {
+    let ok = true;
+    for (let d = 2; d * d <= x; d++) if (x % d === 0) { ok = false; break; }
+    if (ok) res.push(x);
+  }
+  return res;
+}
+function inferMathBankRefs(grade, prompt, solution) {
+  const txt = `${prompt} ${solution}`.toLowerCase();
+  const refs = [];
+  const add = (route, note) => {
+    if (!refs.some(r => r.route === route)) refs.push({ route, note });
+  };
+  if (grade === 5) {
+    if (/hình tròn|bán kính|đường kính|3,14|π/.test(txt)) {
+      add(/chu vi/.test(txt) ? 'learn/G05T11/0' : /vành khăn|góc nằm ngoài|bán nguyệt/.test(txt) ? 'learn/G05T11/2' : 'learn/G05T11/1', 'Chu vi, diện tích hình tròn và phần hình ghép');
+    }
+    if (/hình thang/.test(txt)) add(/tăng|kéo dài|đáy bé/.test(txt) ? 'learn/G05T10/2' : 'learn/G05T10/0', 'Diện tích hình thang và tìm đáy/chiều cao');
+    if (/tam giác|dmn|bmnc/.test(txt)) add('learn/G05T09/2', 'Diện tích tam giác, tỉ số diện tích và trừ hình bao quanh');
+    if (/lập phương|hình hộp|mặt lộ ra|không nắp|thể tích/.test(txt)) {
+      if (/không nắp|diện tích toàn phần|diện tích xung quanh/.test(txt)) add('learn/G05T12/0', 'Diện tích xung quanh, toàn phần hình hộp và hộp không nắp');
+      else if (/xếp|sơn|mặt lộ|mực nước|thả/.test(txt)) add('learn/G05T12/2', 'Mực nước và xếp khối lập phương đếm mặt sơn lộ ra');
+      else add('learn/G05T12/1', 'Thể tích hình hộp chữ nhật, hình lập phương và tìm chiều cao');
+    }
+    if (/vận tốc|quãng đường|đoàn tàu|ngược chiều|cùng chiều|km\/h|m\/giây|rời bến|nghỉ.*phút|xuôi dòng|ngược dòng/.test(txt)) {
+      if (/xuôi dòng|ngược dòng|dòng nước/.test(txt)) add('learn/G05T13/2', 'Chuyển động trên dòng nước và vận tốc trung bình');
+      else if (/đoàn tàu|ngược chiều|cùng chiều|gặp nhau|đuổi kịp/.test(txt)) add('learn/G05T13/1', 'Chuyển động ngược chiều, cùng chiều và đoàn tàu qua cầu');
+      else add('learn/G05T13/0', 'Đổi giờ–phút, tách giờ nghỉ và công thức s = v × t');
+    }
+    if (/%|phần trăm|nồng độ|giảm giá|giá gốc|dung dịch/.test(txt)) {
+      add(/nồng độ|dung dịch|nước lọc|liên tiếp/.test(txt) ? 'learn/G05T08/2' : 'learn/G05T08/1', 'Bài toán tỉ số phần trăm, tìm giá gốc và nồng độ');
+      if (/giá gốc|ngược|nước lọc/.test(txt)) add('reasoning/5/5', 'Kỹ năng suy ngược với tỉ số và phần trăm');
+    }
+    if (/tỉ số|tỉ lệ|gấp .* lần|tuổi|năng suất|ngày công|vòi nước|giả thiết tạm|gà.*chó|chân/.test(txt)) {
+      add(/ngày công|năng suất|vòi nước/.test(txt) ? 'learn/G05T07/2' : 'learn/G05T07/0', 'Bài toán tỉ số, chia phần bằng nhau và tổng ngày công');
+    }
+    if (/số thập phân|dấu phẩy/.test(txt) && !/3,14|π|%/.test(txt)) add('learn/G05T05/0', 'Phép tính với số thập phân và quy tắc dấu phẩy');
+    if (/phân số|1\/|tử số|mẫu số|hỗn số|tổng.*1\/\(/.test(txt)) add('learn/G05T01/0', 'Quy đồng, rút gọn và tính nhanh với phân số');
+    if (/héc-ta|ha\b|dm³|cm³|m².*đổi|đổi đơn vị/.test(txt)) add('learn/G05T06/0', 'Đổi đơn vị đo diện tích và thể tích');
+    if (/bcnn|cùng reo|chu kỳ/.test(txt)) add('learn/G06T04/1', 'Tìm BCNN và bài toán chu kỳ gặp lại nhỏ nhất');
+    if (/chữ số|trang sách|đếm số|có bao nhiêu số|tô màu|bắt tay|cách chọn|chia hết|số dư|tận cùng/.test(txt)) {
+      add('reasoning/5/6', 'Kỹ năng chia trường hợp và đếm đủ cấu hình');
+      if (/trang|chữ số/.test(txt)) add('reasoning/5/0', 'Đếm theo điểm đổi quy luật');
+    }
+    if (/trung bình cộng/.test(txt)) add('learn/G05T14/0', 'Đọc bảng số liệu, tính tổng và trung bình cộng');
+    if (/hình vuông|hình chữ nhật|chu vi|diện tích/.test(txt) && !refs.length) add('learn/G05T09/0', 'Tách ghép hình phẳng và công thức diện tích');
+    if (!refs.length) add('learn/G05T01/2', 'Thứ tự phép tính và vận dụng tổng hợp Toán 5');
+  } else if (grade === 6) {
+    if (/trung điểm|đoạn thẳng|điểm phân biệt|tia/.test(txt)) {
+      add(/trung điểm/.test(txt) ? 'learn/G06T11/2' : /nằm giữa|cộng đoạn/.test(txt) ? 'learn/G06T11/1' : 'learn/G06T11/0', 'Đoạn thẳng, điểm nằm giữa và trung điểm');
+    }
+    if (/góc|kề bù|180°|90°|đồng vị/.test(txt)) add(/kề bù|180°|đồng vị|tỉ lệ/.test(txt) ? 'learn/G06T12/2' : 'learn/G06T12/0', 'Phân loại góc và hai góc kề bù (tổng 180°)');
+    if (/đối xứng/.test(txt)) add(/tâm đối xứng/.test(txt) ? 'learn/G06T10/1' : 'learn/G06T10/0', 'Trục đối xứng và tâm đối xứng của hình phẳng');
+    if (/ước chung|ưcln|chia đều.*phần thưởng|chia đều.*nhóm/.test(txt)) add(/phần thưởng|nhóm|chia đều/.test(txt) ? 'learn/G06T04/2' : 'learn/G06T04/0', 'Tìm ƯCLN và bài toán chia đều không dư');
+    if (/bội chung|bcnn|cùng chớp|cùng gặp|chu kỳ|chia 3 dư 2/.test(txt)) {
+      add(/cùng chớp|cùng gặp|chu kỳ/.test(txt) ? 'learn/G06T04/2' : 'learn/G06T04/1', 'Tìm BCNN và bài toán chu kỳ gặp lại nhỏ nhất');
+      add('reasoning/6/0', 'Kỹ năng tìm chu kỳ chung');
+    }
+    if (/số ước|nguyên tố|chia hết|số dư|giai thừa|!|chữ số tận cùng/.test(txt)) {
+      add(/số ước|phân tích/.test(txt) ? 'learn/G06T03/2' : /nguyên tố/.test(txt) ? 'learn/G06T03/1' : 'learn/G06T03/0', 'Chia hết, số nguyên tố và phân tích thừa số nguyên tố');
+    }
+    if (/lũy thừa|2\^|3\^|7\^|²|³|số mũ/.test(txt)) add('learn/G06T02/0', 'Lũy thừa với số mũ tự nhiên và quy luật số mũ');
+    if (/giá trị tuyệt đối|\|x|trục số/.test(txt)) add('learn/G06T05/1', 'Số nguyên, trục số và giá trị tuyệt đối |x|');
+    else if (/tìm số nguyên x|tìm x|chuyển vế|ngoặc/.test(txt)) add('learn/G06T06/1', 'Quy tắc dấu ngoặc và tìm số nguyên x bằng chuyển vế');
+    else if (/tích.*âm|nhân.*âm|chia.*âm/.test(txt)) add('learn/G06T06/2', 'Nhân, chia số nguyên và quy tắc dấu');
+    else if (/số nguyên|nhiệt độ/.test(txt)) add('learn/G06T06/0', 'Cộng và trừ hai số nguyên');
+    if (/phân số|tối giản|1\/\(/.test(txt)) add('learn/G06T07/1', 'Phép tính phân số và kỹ thuật biến đổi phân số');
+    if (/%|phần trăm|giảm giá|lãi/.test(txt)) add(/giá gốc|lãi|vat/.test(txt) ? 'learn/G06T08/2' : 'learn/G06T08/1', 'Tỉ số phần trăm và bài toán giảm giá/lãi suất');
+    if (/tập hợp|giao|hợp|dirichlet|biểu đồ ven|ít nhất.*hai số|3 môn/.test(txt)) add('learn/G06T01/2', 'Tập hợp, biểu đồ Ven và suy luận logic');
+    if (/xác suất|tần số/.test(txt)) add('learn/G06T14/1', 'Công thức tính xác suất thực nghiệm (tần số tương đối)');
+    if (/biểu đồ|bảng thống kê/.test(txt)) add('learn/G06T13/1', 'Đọc biểu đồ tranh, cột và bảng thống kê');
+    if (/hình chữ nhật|hình vuông|hình thoi|bình hành|diện tích|chu vi|lưới ô vuông/.test(txt)) add('learn/G06T09/1', 'Hình phẳng, tách–ghép và diện tích thực tế');
+    if (!refs.length) add('learn/G06T02/1', 'Thứ tự phép tính và biến đổi biểu thức Toán 6');
+  }
+  return refs.slice(0, 2);
+}
+
 function qItem(id, grade, tier, prompt, answer, solution, label = 'Kết quả', hint = 'Đọc kỹ dữ kiện, viết phép tính rõ ràng rồi thử lại kết quả.', image = '', imageAlt = '') {
   const tierCode = tier === 'basic' ? 'C' : tier === 'advanced' ? 'V' : tier === 'challenge' ? 'N' : 'T';
   const tierLabel = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : tier === 'challenge' ? 'Thử thách - Trường chuyên' : 'Đột phá';
+  const refs = (grade === 5 || grade === 6) ? inferMathBankRefs(grade, prompt, solution) : [];
   return {
     id,
     grade,
@@ -333,7 +479,8 @@ function qItem(id, grade, tier, prompt, answer, solution, label = 'Kết quả',
     imageAlt,
     labels: [label],
     answers: [String(answer)],
-    solution,
+    solution: (grade === 5 || grade === 6) ? formatMathBankSolution(solution, answer) : solution,
+    refs,
     why: `Đề luyện Toán lớp ${grade} (${tierLabel}) — sinh từ ngân hàng dạng bài chuẩn.`,
     hints: [hint, 'Kiểm tra lại đơn vị và thứ tự phép tính.', 'Thử thay đáp số ngược lại vào đề để kiểm chứng.']
   };
@@ -739,13 +886,15 @@ const G5_CHG = [
     const realDist = dist * mult;
     const hrs = (realDist / a + realDist / b);
     const hrsTxt = Number.isInteger(hrs) ? `${hrs} giờ` : `${Math.floor(hrs)} giờ 30 phút`;
-    return qItem(id, 5, 'challenge', `Một xe đi từ A đến B với vận tốc ${a} km/h rồi quay về A với vận tốc ${b} km/h. Tổng thời gian cả đi và về là ${hrsTxt}. Tính quãng đường AB (km).`, realDist, `Gọi quãng đường là S: S/${a} + S/${b} = ${hrs} ⇒ S = ${realDist} km.`, 'Quãng đường (km)');
+    const gAB = gcd(a, b), p1 = a / gAB, p2 = b / gAB, tGo = realDist / a;
+    return qItem(id, 5, 'challenge', `Một xe đi từ A đến B với vận tốc ${a} km/h rồi quay về A với vận tốc ${b} km/h. Tổng thời gian cả đi và về là ${hrsTxt}. Tính quãng đường AB (km).`, realDist, `Trên cùng quãng đường AB, tỉ số vận tốc đi và về là ${a} : ${b} = ${p1} : ${p2}, nên tỉ số thời gian đi và về (tỉ lệ nghịch) là ${p2} : ${p1} ⇒ Tổng số phần thời gian là ${p1 + p2} phần ứng với ${String(hrs).replace('.', ',')} giờ ⇒ Thời gian lúc đi là ${String(tGo).replace('.', ',')} giờ ⇒ Quãng đường AB = ${a} × ${String(tGo).replace('.', ',')} = ${realDist} km.`, 'Quãng đường (km)');
   },
   (rng, id) => {
     // Digit insertion: 100a + b = k(10a + b)
     const cases = [[15, 7], [18, 6], [12, 9]];
     const [num, k] = rng.pick(cases);
-    return qItem(id, 5, 'challenge', `Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp ${k} lần số ban đầu.`, num, `100a + b = ${k}(10a + b) ⇒ ${(100 - 10 * k)}a = ${k - 1}b ⇒ tìm được số duy nhất là ${num}.`);
+    const da = Math.floor(num / 10), db = num % 10;
+    return qItem(id, 5, 'challenge', `Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp ${k} lần số ban đầu.`, num, `Gọi số ban đầu là ab (10a + b), số mới là a0b (100a + b) ⇒ 100a + b = ${k} × (10a + b) ⇒ ${100 - 10 * k}a = ${k - 1}b ⇒ b = ${db} × a (với a là chữ số từ 1 đến 9, b ≤ 9) ⇒ Chỉ có a = ${da}, b = ${db} thỏa mãn, số cần tìm là ${num}.`);
   },
   (rng, id) => {
     // 3-class cyclic fraction transfer (Ams/Archimedes)
@@ -811,6 +960,92 @@ const G5_CHG = [
     // Counting digits '3' in odd numbers 1..99
     const d = rng.pick([1, 3, 5, 7, 9]);
     return qItem(id, 5, 'challenge', `Đánh số các tủ bằng các số lẻ từ 1 đến 99. Hỏi chữ số ${d} xuất hiện bao nhiêu lần?`, 15, `Hàng đơn vị có 10 lần (${d}, 1${d}, …, 9${d}); hàng chục có 5 lần (${d}1, ${d}3, ${d}5, ${d}7, ${d}9). Tổng 15 lần.`);
+  },
+  // --- 8 NEW SPECIALIZED-EXAM ARCHETYPES FOR G5_CHG (total 20) ---
+  (rng, id) => {
+    // 1. 3-stage uphill/downhill/flat road (Cau Giay style)
+    const mult = rng.int(1, 3);
+    const vUp = 4, vDown = 6, vFlat = 5;
+    const flatKm = 5 * mult; // 1*mult hours on flat
+    // Choose x so x/4 + x/6 = 5x/12 is integer or 0.5h -> pick x = 2.4 * k
+    const k = rng.int(1, 3);
+    const xKm = Number((2.4 * k).toFixed(1));
+    const tTotalH = mult + k; // exact integer hours!
+    const totalAD = Number((2 * xKm + flatKm).toFixed(1));
+    return qItem(id, 5, 'challenge', `Quãng đường AD gồm đoạn lên dốc AB, đoạn xuống dốc BC (biết AB = BC) và đoạn đường bằng CD dài ${flatKm} km. Một người đi bộ lên dốc ${vUp} km/h, xuống dốc ${vDown} km/h và đi đường bằng ${vFlat} km/h hết tất cả ${tTotalH} giờ. Tính độ dài quãng đường AD (km).`, totalAD, `Thời gian đi đoạn đường bằng CD là ${flatKm} : ${vFlat} = ${mult} giờ ⇒ Thời gian đi cả AB và BC là ${tTotalH} − ${mult} = ${k} giờ. Vì AB = BC nên tỉ số vận tốc lên/xuống là 4 : 6 = 2 : 3 ⇒ tỉ số thời gian lên/xuống là 3 : 2 ⇒ Thời gian lên dốc AB là ${k} : 5 × 3 = ${String(0.6 * k).replace('.', ',')} giờ ⇒ AB = BC = 4 × ${String(0.6 * k).replace('.', ',')} = ${String(xKm).replace('.', ',')} km ⇒ AD = 2 × ${String(xKm).replace('.', ',')} + ${flatKm} = ${String(totalAD).replace('.', ',')} km.`, 'Độ dài AD (km)');
+  },
+  (rng, id) => {
+    // 2. Symmetric triple sums of 4 people (Archimedes style)
+    const a = rng.int(8, 16), b = a + rng.int(3, 8), c = b + rng.int(5, 14), d = c + rng.int(4, 12);
+    const S = a + b + c + d;
+    const sums = [S - d, S - c, S - b, S - a];
+    const askOldest = rng.pick([true, false]);
+    const ans = askOldest ? d : a;
+    return qItem(id, 5, 'challenge', `Một nhóm 4 người cùng ngồi với nhau. Mỗi người lần lượt tính tổng số tuổi của 3 người còn lại và thu được 4 kết quả là ${sums.join(', ')}. Hỏi người ${askOldest ? 'LỚN TUỔI NHẤT' : 'NHỎ TUỔI NHẤT'} trong nhóm bao nhiêu tuổi?`, ans, `Cộng cả 4 tổng lại, mỗi người xuất hiện đúng 3 lần ⇒ Tổng tuổi cả 4 người = (${sums.join(' + ')}) : 3 = ${3 * S} : 3 = ${S} tuổi ⇒ Người ${askOldest ? 'lớn tuổi nhất = ' + S + ' − ' + sums[0] : 'nhỏ tuổi nhất = ' + S + ' − ' + sums[3]} = ${ans} tuổi.`, 'Số tuổi');
+  },
+  (rng, id) => {
+    // 3. Cuboid percentage chain change (Ams style)
+    const cases = [
+      [10, 20, 32, 50],
+      [25, 20, 20, 20],
+      [20, 25, 35, 50],
+      [25, 20, 50, 50],
+      [20, 20, 20, 25]
+    ];
+    const [incL, decW, incV, incH] = rng.pick(cases);
+    const prod = ((100 + incL) * (100 - decW)) / 10000;
+    return qItem(id, 5, 'challenge', `Nếu tăng chiều dài một hình hộp chữ nhật thêm ${incL}% và giảm chiều rộng đi ${decW}% thì để thể tích tăng thêm ${incV}%, chiều cao cần tăng thêm bao nhiêu phần trăm (chỉ nhập số)?`, incH, `Coi kích thước ban đầu là 100% (= 1). Chiều dài mới × chiều rộng mới = ${String((100 + incL) / 100).replace('.', ',')} × ${String((100 - decW) / 100).replace('.', ',')} = ${String(prod).replace('.', ',')}. Để thể tích mới bằng ${String((100 + incV) / 100).replace('.', ',')} thì chiều cao mới = ${String((100 + incV) / 100).replace('.', ',')} : ${String(prod).replace('.', ',')} = ${String((100 + incH) / 100).replace('.', ',')} (${100 + incH}%) ⇒ tăng thêm ${incH}%.`, 'Tăng thêm (%)');
+  },
+  (rng, id) => {
+    // 4. Max 6-digit number a_mid_b divisible by 45 (NTT style)
+    const d1 = rng.int(1, 4), d2 = rng.int(0, 5), d3 = rng.int(1, 6), d4 = rng.int(2, 7);
+    const mid = `${d1}${d2}${d3}${d4}`;
+    const midSum = d1 + d2 + d3 + d4;
+    let best = 0;
+    for (const b of [0, 5]) {
+      for (let a = 1; a <= 9; a++) {
+        if ((a + midSum + b) % 9 === 0) {
+          const val = Number(`${a}${mid}${b}`);
+          if (val > best) best = val;
+        }
+      }
+    }
+    return qItem(id, 5, 'challenge', `Tìm số tự nhiên LỚN NHẤT có 6 chữ số dạng a${mid}b sao cho số đó chia hết cho 45.`, best, `Số chia hết cho 45 phải chia hết đồng thời cho 5 và 9 ⇒ chữ số tận cùng b ∈ {0; 5}. Xét hai trường hợp b = 0 và b = 5 để tổng chữ số (a + ${midSum} + b) chia hết cho 9, chọn chữ số a lớn nhất được số ${best}.`, 'Số lớn nhất');
+  },
+  (rng, id) => {
+    // 5. Rectangle perimeter shrink area loss without knowing L, W (Ams style)
+    const halfP = rng.int(25, 60) * 2;
+    const p1 = halfP * 2;
+    const cut = rng.int(4, 12);
+    const p2 = p1 - 4 * cut;
+    const lost = cut * halfP - cut * cut;
+    return qItem(id, 5, 'challenge', `Một hình chữ nhật có chu vi ${p1} cm. Nếu cùng giảm chiều dài và chiều rộng đi cùng một đoạn thì được hình chữ nhật mới có chu vi ${p2} cm. Tính diện tích phần bị giảm đi (cm²).`, lost, `Nửa chu vi giảm từ ${halfP} cm xuống ${p2 / 2} cm (giảm ${2 * cut} cm) ⇒ mỗi chiều giảm đi ${cut} cm. Phần bị cắt gồm hai dải rộng ${cut} cm giao nhau ở 1 ô vuông cạnh ${cut} cm ⇒ Diện tích phần giảm = ${cut} × ${halfP} − ${cut} × ${cut} = ${lost} cm².`, 'Diện tích giảm (cm²)', 'Tìm độ dài bị giảm ở mỗi chiều từ hiệu nửa chu vi rồi trừ ô góc trùng lặp.', svgRectShrink(p1, p2), `Hình chữ nhật chu vi ${p1} cm giảm còn ${p2} cm`);
+  },
+  (rng, id) => {
+    // 6. Couples handshake with forbidden pairs (Ams style)
+    const couples = rng.int(6, 14);
+    const hh = (couples * (couples - 1)) / 2;
+    const hw = couples * (couples - 1);
+    const total = hh + hw;
+    return qItem(id, 5, 'challenge', `Có ${couples} cặp vợ chồng tham dự buổi gặp mặt. Các ông chồng bắt tay tất cả mọi người trừ vợ của mình, còn các bà vợ không bắt tay nhau. Hỏi có tất cả bao nhiêu cái bắt tay?`, total, `Tách thành 2 nhóm không trùng: (1) Chồng bắt tay chồng: ${couples} × ${couples - 1} : 2 = ${hh} cái; (2) Mỗi ông chồng bắt tay ${couples - 1} bà vợ khác: ${couples} × ${couples - 1} = ${hw} cái ⇒ Tổng cộng ${hh} + ${hw} = ${total} cái bắt tay.`, 'Số cái bắt tay');
+  },
+  (rng, id) => {
+    // 7. Work with mid-way crew reinforcement (UMS style)
+    const g = rng.int(3, 8);
+    const w1 = 6 * g, addW = 3 * g, w2 = w1 + addW; // ratio w1/w2 = 2/3 -> remaining days divisible by 3
+    const remOld = rng.int(4, 10) * 3;
+    const doneDays = rng.int(5, 18);
+    const totalPlan = doneDays + remOld;
+    const remNew = (w1 * remOld) / w2;
+    return qItem(id, 5, 'challenge', `Có ${w1} công nhân cùng năng suất dự định hoàn thành một công trình trong ${totalPlan} ngày. Sau khi làm được ${doneDays} ngày, đội được bổ sung thêm ${addW} công nhân nữa. Hỏi cần làm thêm bao nhiêu ngày nữa để xong phần việc còn lại?`, remNew, `Sau ${doneDays} ngày, phần việc còn lại cần ${w1} công nhân làm trong ${totalPlan} − ${doneDays} = ${remOld} ngày. Khi tăng lên ${w2} người (tỉ lệ nghịch), số ngày làm thêm là (${w1} × ${remOld}) : ${w2} = ${remNew} ngày.`, 'Số ngày thêm');
+  },
+  (rng, id) => {
+    // 8. Zigzag 4-column odd-number table row finder (Tran Dai Nghia style)
+    const row = rng.int(45, 260);
+    const posInRow = rng.int(1, 4);
+    const idx = (row - 1) * 4 + posInRow;
+    const num = 2 * idx - 1;
+    return qItem(id, 5, 'challenge', `Các số tự nhiên lẻ 1, 3, 5, 7, … được điền lần lượt vào một bảng gồm 4 cột (hàng lẻ từ trái sang phải, hàng chẵn từ phải sang trái). Hỏi số ${num} nằm ở HÀNG thứ mấy?`, row, `Số ${num} là số lẻ thứ (${num} − 1) : 2 + 1 = ${idx} trong dãy. Vì mỗi hàng có 4 số và ${idx} = ${row - 1} × 4 + ${posInRow} nên số ${num} nằm ở hàng thứ ${row}.`, 'Số thứ tự hàng');
   }
 ];
 
@@ -836,7 +1071,7 @@ const G6_BASIC = [
   (rng, id) => {
     const g = rng.int(3, 9), m1 = rng.pick([2, 3, 5]), m2 = rng.pick([4, 7]);
     const a = g * m1, b = g * m2;
-    return qItem(id, 6, 'basic', `Tìm ƯCLN(${a}, ${b}).`, gcd(a, b), `Phân tích thừa số nguyên tố của ${a} và ${b} ⇒ ƯCLN(${a}, ${b}) = ${gcd(a, b)}.`);
+    return qItem(id, 6, 'basic', `Tìm ƯCLN(${a}, ${b}).`, gcd(a, b), `Phân tích thừa số nguyên tố: ${a} = ${primeFactorStr(a)} và ${b} = ${primeFactorStr(b)} ⇒ Chọn thừa số chung với số mũ nhỏ nhất được ƯCLN(${a}, ${b}) = ${gcd(a, b)}.`);
   },
   (rng, id) => {
     const a = rng.pick([6, 8, 9, 10, 12, 14]), b = rng.pick([8, 12, 15, 16, 18, 20]);
@@ -987,7 +1222,7 @@ const G6_CHG = [
     // 2^k mod 7 or 3^k mod 5
     const exp = rng.int(10, 40) * 4 + rng.pick([1, 2, 3]);
     const rem = [1, 3, 4, 2][exp % 4];
-    return qItem(id, 6, 'challenge', `Tìm số dư khi chia 3^${exp} cho 5.`, rem, `3⁴ = 81 ≡ 1 (mod 5). Chia ${exp} cho 4 dư ${exp % 4} ⇒ 3^${exp} ≡ 3^${exp % 4} ≡ ${rem} (mod 5).`, 'Số dư');
+    return qItem(id, 6, 'challenge', `Tìm số dư khi chia 3^${exp} cho 5.`, rem, `Xét chu kỳ số dư của 3^k khi chia cho 5: 3¹ = 3 (dư 3), 3² = 9 (dư 4), 3³ = 27 (dư 2), 3⁴ = 81 (dư 1) — lặp lại sau mỗi 4 bước ⇒ Vì ${exp} chia 4 dư ${exp % 4} nên 3^${exp} có cùng số dư khi chia cho 5 với 3^${exp % 4}, tức dư ${rem}.`, 'Số dư');
   },
   (rng, id) => {
     // Telescoping sum with step 2: 2/(1*3) + 2/(3*5) + ... + 2/((2n-1)(2n+1))
@@ -1021,7 +1256,8 @@ const G6_CHG = [
     // Count primes in interval
     const intervals = [[10, 30, 6], [20, 40, 4], [1, 20, 8], [30, 50, 5], [1, 30, 10]];
     const [lo, hi, cnt] = rng.pick(intervals);
-    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên tố nằm trong khoảng từ ${lo} đến ${hi} (tính cả hai đầu)?`, cnt, `Liệt kê các số nguyên tố từ ${lo} đến ${hi}: có đúng ${cnt} số.`);
+    const primesList = listPrimesInRange(lo, hi);
+    return qItem(id, 6, 'challenge', `Có bao nhiêu số nguyên tố nằm trong khoảng từ ${lo} đến ${hi} (tính cả hai đầu)?`, cnt, `Liệt kê đầy đủ các số nguyên tố từ ${lo} đến ${hi}: ${primesList.join(', ')} ⇒ Đếm được đúng ${cnt} số nguyên tố.`);
   },
   (rng, id) => {
     // Sum of geometric power of 2: 1 + 2 + 4 + ... + 2^n
@@ -1216,7 +1452,7 @@ const G5_BRK = [
     // Count trailing zeros of n!
     const n = rng.pick([20, 25, 30, 35, 40, 50]);
     const zeros = Math.floor(n / 5) + Math.floor(n / 25);
-    return qItem(id, 5, 'breakthrough', `Tích của tất cả các số tự nhiên liên tiếp từ 1 đến ${n} (tức 1 × 2 × 3 × … × ${n}) tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Đếm số thừa số 5 trong tích: ⌊${n}/5⌋ + ⌊${n}/25⌋ = ${Math.floor(n / 5)} + ${Math.floor(n / 25)} = ${zeros} chữ số 0.`);
+    return qItem(id, 5, 'breakthrough', `Tích của tất cả các số tự nhiên liên tiếp từ 1 đến ${n} (tức 1 × 2 × 3 × … × ${n}) tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Mỗi cặp thừa số (2 × 5) tạo ra 1 chữ số 0 tận cùng (số thừa số 2 luôn dư nên chỉ cần đếm số thừa số 5) ⇒ Từ 1 đến ${n} có ${Math.floor(n / 5)} bội của 5 (góp 1 thừa số 5) và ${Math.floor(n / 25)} bội của 25 (góp thêm 1 thừa số 5 nữa) ⇒ Tổng cộng ${Math.floor(n / 5)} + ${Math.floor(n / 25)} = ${zeros} chữ số 0.`);
   },
   (rng, id) => {
     // River boat upstream/downstream
@@ -1247,6 +1483,117 @@ const G5_BRK = [
     const a = rng.pick([4, 6]), b = rng.pick([6, 8, 9]), c = rng.pick([10, 12]);
     const L = lcm(lcm(a, b), c);
     return qItem(id, 5, 'breakthrough', `Ba chuông cùng reo lúc 7 giờ sáng. Chuông 1 reo mỗi ${a} phút, chuông 2 mỗi ${b} phút, chuông 3 mỗi ${c} phút. Hỏi sau ít nhất bao nhiêu phút cả ba chuông lại cùng reo lần tiếp theo?`, L, `Tìm số nhỏ nhất chia hết cho cả ${a}, ${b} và ${c}: BCNN(${a}, ${b}, ${c}) = ${L} phút.`, 'Số phút');
+  },
+  // --- 8 NEW SPECIALIZED-EXAM ARCHETYPES FOR G5_BRK (total 20) ---
+  (rng, id) => {
+    // 1. Rectangle ABCD with E on AB (AE = 1/k AB), DB intersects EC at G -> area of AEGD (NTT 2023 Q10b style)
+    const k = rng.pick([3, 4]); // 2k-1 = 5 or 7
+    const unit = rng.int(2, 6);
+    const S = 2 * k * (2 * k - 1) * unit; // guarantees clean integer S(AED) and S(EGD)!
+    const sAED = S / (2 * k);
+    const sECD = S / 2;
+    const sEGD = (sECD * (k - 1)) / (2 * k - 1);
+    const sAEGD = sAED + sEGD;
+    return qItem(id, 5, 'breakthrough', `Cho hình chữ nhật ABCD có diện tích ${S} cm². Trên cạnh AB lấy điểm E sao cho AE = 1/${k} AB. Đường chéo DB cắt đoạn EC tại G. Tính diện tích tứ giác AEGD (cm²).`, sAEGD, `S(AED) = 1/${2 * k} × S(ABCD) = ${sAED} cm². Ta có EB = ${k - 1}/${k} CD ⇒ S(EBD)/S(CBD) = ${k - 1}/${k} ⇒ tỉ số chiều cao từ E và C xuống BD là ${k - 1}/${k} ⇒ S(EGD)/S(CGD) = ${k - 1}/${k}. Vì S(ECD) = ${sECD} cm² nên S(EGD) = ${sECD} : ${2 * k - 1} × ${k - 1} = ${sEGD} cm² ⇒ S(AEGD) = ${sAED} + ${sEGD} = ${sAEGD} cm².`, 'Diện tích AEGD (cm²)', 'Tính S(AED) trước, rồi dùng tỉ số diện tích S(EGD)/S(CGD) = EB/CD.', svgRectDiagAEGD(k), `Hình chữ nhật ABCD với AE = 1/${k} AB và giao điểm G của DB, EC`);
+  },
+  (rng, id) => {
+    // 2. Trapezoid ABCD (CD = k * AB), N midpoint of AD -> find S(DNC) or S(ABN) (NTT 2024 Q12 style)
+    const k = rng.pick([2, 3, 4]);
+    const unit = rng.int(4, 15);
+    // S(ABD) = unit * 2, S(BCD) = k * unit * 2 -> total S = 2*(k+1)*unit
+    const sABD = 2 * unit, sBCD = 2 * k * unit, sTotal = sABD + sBCD;
+    // N is midpoint of AD -> S(AND) = 1/2 S(ACD)? Wait: S(ACD) = S(BCD) = 2*k*unit, so S(NDC) = 1/2 S(ACD) = k*unit!
+    // Even better: AC intersects BN at P -> S(ABN) = 1/2 S(ABD) = unit; S(BCN) = S(ABCD) - S(ABN) - S(NDC) = (2k+2 - 1 - k)*unit = (k+1)*unit!
+    // Wait: let's ask for S(NDC) or S(BNC): S(BNC) = 1/2 S(ABCD) ALWAYS for trapezoid! Let's verify: S(ABN)=1/2 S(ABD), S(NDC)=1/2 S(ACD), and S(ABD)+S(ACD) = S(ABCD) (wait: S(ABD)+S(BCD)=S(ABCD) and S(ACD)=S(BCD) because same base CD & same height!). YES!!
+    // Even sharper: ask for S(DNP) where P = AC ∩ BN? No, let's check NTT 2024 Q12b exact structure:
+    // N midpoint of AD, M midpoint of BC? No: S(AND) with P = AN? Wait: in NTT 2024, M on BC (BM=MC), N midpoint AD? No, N on AB or AD:
+    // Let's use the exact verified NTT 2024 triangle ratio inside trapezoid: CD = k * AB, N midpoint of AD, BD intersects CN at P ->
+    // S(ADN) = 0, wait: S(CDN) = k*unit, S(BDN) = 1/2 S(ABD) = unit -> ratios on CN: P = BD ∩ CN ->
+    // S(BND)/S(CND) = (1/2 S(ABD)) / (1/2 S(ACD)) = AB/CD = 1/k! Wait: let's check with coordinates!
+    // A(0,h), B(1,h), C(k,0), D(0,0), N(0, h/2).
+    // Line BD: from (1,h) to (0,0) -> y = h*x.
+    // Line CN: from (k,0) to (0,h/2) -> x/k + 2y/h = 1.
+    // Intersect P: x/k + 2x = 1 -> x = k/(2k+1), y = h*k/(2k+1).
+    // Area(DNP) = 1/2 * DN * x_P = 1/2 * (h/2) * k/(2k+1) = k*h / (4*(2k+1)).
+    // Area(ABCD) = (k+1)*h/2 -> S(DNP) / S(ABCD) = k / (2*(k+1)*(2k+1))!
+    // Pick unit so S(ABCD) = 2*(k+1)*(2k+1)*u -> S(DNP) = k*u!
+    const u = rng.int(2, 6);
+    const sTrap = 2 * (k + 1) * (2 * k + 1) * u;
+    const sACD = (sTrap * k) / (k + 1);
+    const sCND = sACD / 2;
+    const sDNP = k * u;
+    // Also verify: S(BND) = S(ABD)/2 = sTrap / (2*(k+1)) = (2k+1)*u; S(CND) = k*(2k+1)*u;
+    // Wait: S(BND)/S(CND) = 1/k? NO! Wait: S(BNC) vs S(BND) share BN; S(BCD) = k * S(ABD) = 2*k*(2k+1)*u;
+    // Ratio NP/PC = S(BND)/S(BCD) = ((2k+1)*u) / (2*k*(2k+1)*u) = 1/(2k)!!
+    // YES! NP/PC = 1/(2k) ⇒ NP/NC = 1/(2k+1) ⇒ S(DNP) = 1/(2k+1) × S(DNC) = k*u!
+    return qItem(id, 5, 'breakthrough', `Cho hình thang ABCD có đáy lớn CD gấp ${k} lần đáy bé AB và diện tích bằng ${sTrap} cm². Gọi N là trung điểm cạnh bên AD. Đoạn CN cắt đường chéo BD tại điểm P. Tính diện tích tam giác DNP (cm²).`, sDNP, `Ta có S(ABD) = ${sTrap / (k + 1)} cm² và S(BCD) = S(ACD) = ${sACD} cm². Vì N là trung điểm AD nên S(BND) = 1/2 S(ABD) = ${(2 * k + 1) * u} cm² và S(DNC) = 1/2 S(ACD) = ${sCND} cm². Xét hai tam giác BND và BCD có chung đáy BD ⇒ tỉ số đường cao từ N và C xuống BD (cũng là tỉ số NP/PC) = S(BND)/S(BCD) = 1/${2 * k} ⇒ NP/NC = 1/${2 * k + 1} ⇒ S(DNP) = 1/${2 * k + 1} × ${sCND} = ${sDNP} cm².`, 'Diện tích DNP (cm²)', 'Tìm tỉ số S(BND)/S(BCD) để suy ra tỉ số đoạn NP/PC.', svgTrapezoidRatio(k), `Hình thang ABCD có CD = ${k}×AB và trung điểm N trên AD`);
+  },
+  (rng, id) => {
+    // 3. Breakdown & speed-up arriving on time -> distance at intermediate time (UMS 2024 style)
+    // Planned speed v1, new speed v2, breakdown tStop (hours), distance after repair x2 = tStop / (1/v1 - 1/v2)
+    const cases = [
+      // [v1, v2, stopMin, d1, d2, t1h, checkAfterH, distAtCheck]
+      [35, 50, 36, 35, 70, 1, 2, 55],    // start 8h, 8->9 (35km), 9->9:36 stop, 9:36->10 (0.4h*50=20) -> 55km at 10h
+      [40, 60, 30, 40, 60, 1, 2, 70],    // start 8h, 8->9 (40km), 9->9:30 stop, 9:30->10 (0.5h*60=30) -> 70km at 10h
+      [30, 45, 40, 30, 60, 1, 2, 45],    // start 8h, 8->9 (30km), 9->9:40 stop, 9:40->10 (1/3h*45=15) -> 45km at 10h
+      [45, 60, 30, 45, 90, 1, 2, 75]     // start 8h, 8->9 (45km), 9->9:30 stop, 9:30->10 (0.5h*60=30) -> 75km at 10h
+    ];
+    const [v1, v2, stopMin, d1, d2, t1h, checkAfterH, distAtCheck] = rng.pick(cases);
+    const totalD = d1 + d2;
+    const t2Min = Math.round((d2 / v2) * 60);
+    return qItem(id, 5, 'breakthrough', `Lúc 8 giờ, một ô tô xuất phát đi quãng đường dài ${totalD} km với vận tốc dự định ${v1} km/h. Đi được một đoạn thì xe bị hỏng phải dừng sửa mất ${stopMin} phút, sau đó xe tăng vận tốc lên ${v2} km/h nên vẫn đến nơi đúng giờ dự định. Hỏi đúng lúc 10 giờ, ô tô đã đi được bao nhiêu km?`, distAtCheck, `Trên đoạn đường sau khi sửa xe, tỉ số vận tốc là ${v1}/${v2} ⇒ thời gian rút ngắn được đúng ${stopMin} phút. Từ đó tính được đoạn sau xe chạy ${t2Min} phút (dài ${d2} km) và đoạn đầu dài ${d1} km đi trong ${t1h} giờ (8h → 9h). Sau khi dừng sửa ${stopMin} phút (đến 9h${stopMin}p), còn ${60 - stopMin} phút đến 10h xe đi thêm ${distAtCheck - d1} km ⇒ Lúc 10h xe đã đi được ${d1} + ${distAtCheck - d1} = ${distAtCheck} km.`, 'Quãng đường lúc 10h (km)');
+  },
+  (rng, id) => {
+    // 4. Catch-up & simultaneous return to A (Tran Dai Nghia 2022 B4b style)
+    const cases = [
+      // [v1, v2, headMin, ac, cd] -> tCatch = v1*(headMin/60)/(v2-v1), ac = v2*tCatch, tRet = ac/v1, cd = (v2*tRet - ac)/2
+      [36, 54, 15, 27, 6.75],
+      [30, 45, 20, 30, 7.5],
+      [40, 60, 15, 30, 7.5],
+      [32, 48, 30, 48, 12],
+      [40, 60, 30, 60, 15]
+    ];
+    const [v1, v2, headMin, ac, cd] = rng.pick(cases);
+    const tCatchH = (v1 * (headMin / 60)) / (v2 - v1);
+    const tRetH = ac / v1;
+    return qItem(id, 5, 'breakthrough', `Một xe máy đi từ A với vận tốc ${v1} km/h. Sau đó ${headMin} phút, một ô tô cũng xuất phát từ A đuổi theo với vận tốc ${v2} km/h và gặp xe máy tại điểm C. Ngay tại C, xe máy quay về A, còn ô tô đi tiếp tới D rồi mới quay về A và về đến A CÙNG LÚC với xe máy. Tính quãng đường CD (km).`, cd, `Xe máy đi trước ${headMin} phút được ${v1 * headMin / 60} km ⇒ Ô tô đuổi kịp tại C sau ${String(tCatchH).replace('.', ',')} giờ (AC = ${ac} km). Từ C về A xe máy mất ${ac} : ${v1} = ${String(tRetH).replace('.', ',')} giờ. Trong cùng ${String(tRetH).replace('.', ',')} giờ đó, ô tô đi chặng C → D → C → A dài ${v2} × ${String(tRetH).replace('.', ',')} = ${String(v2 * tRetH).replace('.', ',')} km ⇒ 2 × CD = ${String(v2 * tRetH).replace('.', ',')} − ${ac} = ${String(2 * cd).replace('.', ',')} ⇒ CD = ${String(cd).replace('.', ',')} km.`, 'Độ dài CD (km)');
+  },
+  (rng, id) => {
+    // 5. Boys/girls seating table invariant (Ams 2023 TL2 style)
+    const x = rng.int(5, 14); // 1-boy-1-girl tables -> x boys, x girls
+    // 2-boy tables: k*x/2 -> pick x even so boy2Tables = x/2 -> boys = 2*x, girls = 5*x/2 (since girls = 5/4 boys!)
+    const pairs = rng.int(4, 10) * 2; // even
+    const boys = 2 * pairs;
+    const girls = (5 * pairs) / 2;
+    const total = boys + girls;
+    const girl2Tables = (girls - pairs) / 2; // = 3*pairs/4 -> pick pairs div by 4!
+    const p4 = rng.int(2, 6) * 4;
+    const bCnt = 2 * p4, gCnt = (5 * p4) / 2, tot = bCnt + gCnt, g2 = (gCnt - p4) / 2;
+    return qItem(id, 5, 'breakthrough', `Lớp có ${tot} học sinh ngồi vừa đủ các bàn 2 chỗ. Biết số bạn nam bằng 4/5 số bạn nữ, và một nửa số bạn nam ngồi ở bàn có 1 nam 1 nữ (phần nam còn lại ngồi bàn 2 nam). Hỏi có bao nhiêu bàn ngồi 2 bạn nữ?`, g2, `Tổng số phần = 4 + 5 = 9 phần ⇒ Số bạn nam = ${tot} : 9 × 4 = ${bCnt} bạn; số bạn nữ = ${gCnt} bạn. Một nửa số nam (${p4} bạn) ngồi bàn 1 nam – 1 nữ nên cũng có ${p4} bạn nữ ngồi ở các bàn này ⇒ Còn lại ${gCnt} − ${p4} = ${gCnt - p4} bạn nữ ngồi bàn 2 nữ ⇒ Có ${gCnt - p4} : 2 = ${g2} bàn ngồi 2 bạn nữ.`, 'Số bàn 2 nữ');
+  },
+  (rng, id) => {
+    // 6. Book page digit-counting reverse (classic specialized entrance)
+    const pages = rng.int(120, 380);
+    const digits = 9 + 90 * 2 + (pages - 99) * 3;
+    return qItem(id, 5, 'breakthrough', `Để đánh số trang một cuốn sách (từ trang 1 đến hết) người ta cần dùng tất cả ${digits} chữ số. Hỏi cuốn sách đó dày bao nhiêu trang?`, pages, `Các trang 1–9 dùng 9 chữ số; các trang 10–99 (90 trang) dùng 90 × 2 = 180 chữ số. Còn lại ${digits} − 189 = ${digits - 189} chữ số dùng cho các trang có 3 chữ số ⇒ có ${digits - 189} : 3 = ${pages - 99} trang có 3 chữ số ⇒ Tổng cộng 99 + ${pages - 99} = ${pages} trang.`, 'Số trang');
+  },
+  (rng, id) => {
+    // 7. Non-attacking white & black kings on 3x3 or 4x4 grid (AMC 8 2024 #17 style)
+    const mode = rng.pick([3, 4]);
+    if (mode === 3) {
+      return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 3 × 3, một quân Vua tấn công mọi ô kề với nó theo hàng ngang, cột dọc hoặc đường chéo. Có bao nhiêu cách đặt 1 quân Vua trắng và 1 quân Vua đen vào 2 ô khác nhau sao cho hai quân không ăn nhau?`, 32, `Vua trắng không đặt được ở ô tâm (khống chế cả 8 ô còn lại). • Đặt ở 1 trong 4 ô góc: Vua đen còn 9 − 4 = 5 ô → 4 × 5 = 20 cách. • Đặt ở 1 trong 4 ô cạnh giữa: Vua đen còn 9 − 6 = 3 ô → 4 × 3 = 12 cách. Tổng cộng 20 + 12 = 32 cách.`, 'Số cách đặt');
+    }
+    // On 4x4 (16 squares): 4 corners attack 4 squares -> 12 left (4*12=48); 8 edges attack 6 -> 10 left (8*10=80); 4 inner attack 9 -> 7 left (4*7=28). Total = 48+80+28 = 156!
+    return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 4 × 4, một quân Vua tấn công mọi ô kề với nó theo hàng ngang, cột dọc hoặc đường chéo. Có bao nhiêu cách đặt 1 quân Vua trắng và 1 quân Vua đen vào 2 ô khác nhau sao cho hai quân không ăn nhau?`, 156, `Chia 3 loại ô đặt Vua trắng trên lưới 16 ô: • 4 ô góc (khống chế 4 ô, còn 12 ô): 4 × 12 = 48 cách; • 8 ô cạnh (khống chế 6 ô, còn 10 ô): 8 × 10 = 80 cách; • 4 ô giữa (khống chế 9 ô, còn 7 ô): 4 × 7 = 28 cách ⇒ Tổng cộng 48 + 80 + 28 = 156 cách.`, 'Số cách đặt');
+  },
+  (rng, id) => {
+    // 8. Two trains passing each other in opposite directions (classic Grade 5 specialized)
+    const v1 = rng.pick([12, 15, 18, 20]), v2 = rng.pick([10, 12, 15, 25]);
+    const t = rng.int(8, 16);
+    const totalLen = (v1 + v2) * t;
+    const len1 = rng.int(100, Math.min(220, totalLen - 80));
+    const len2 = totalLen - len1;
+    return qItem(id, 5, 'breakthrough', `Hai đoàn tàu chạy ngược chiều nhau trên hai đường ray song song với vận tốc lần lượt là ${v1} m/giây và ${v2} m/giây. Biết tàu thứ nhất dài ${len1} m và từ lúc hai đầu tàu gặp nhau đến lúc hai toa cuối rời hẳn nhau mất ${t} giây. Tính chiều dài đoàn tàu thứ hai (m).`, len2, `Tổng vận tốc hai tàu là ${v1} + ${v2} = ${v1 + v2} m/giây. Tổng chiều dài hai tàu đúng bằng quãng đường hai tàu cùng đi trong ${t} giây: (${v1 + v2}) × ${t} = ${totalLen} m ⇒ Chiều dài tàu thứ hai = ${totalLen} − ${len1} = ${len2} m.`, 'Chiều dài tàu hai (m)');
   }
 ];
 
@@ -1255,12 +1602,12 @@ const G6_BRK = [
     // Sum of 2 powers mod 5: 2^(4k) + 3^(4k) mod 5 = 1 + 1 = 2, or odd powers
     const k = rng.int(10, 40);
     const exp = 4 * k + 2; // 2^2 = 4, 3^2 = 9 -> 4 + 9 = 13 ≡ 3 (mod 5)
-    return qItem(id, 6, 'breakthrough', `Tìm số dư khi chia tổng A = 2^${exp} + 3^${exp} cho 5.`, 3, `2⁴ ≡ 1 (mod 5) và 3⁴ ≡ 1 (mod 5). Vì ${exp} chia 4 dư 2 nên 2^${exp} ≡ 4 và 3^${exp} ≡ 9 ≡ 4 (mod 5) ⇒ tổng ≡ 4 + 4 = 8 ≡ 3 (mod 5).`, 'Số dư');
+    return qItem(id, 6, 'breakthrough', `Tìm số dư khi chia tổng A = 2^${exp} + 3^${exp} cho 5.`, 3, `Số dư khi chia 2^k và 3^k cho 5 đều lặp theo chu kỳ 4 (vì 2⁴ = 16 và 3⁴ = 81 đều chia 5 dư 1) ⇒ Vì ${exp} = 4 × ${k} + 2 nên 2^${exp} chia 5 dư như 2² = 4 và 3^${exp} chia 5 dư như 3² = 9 (tức dư 4) ⇒ Tổng hai số dư là 4 + 4 = 8, chia 5 dư 3.`, 'Số dư');
   },
   (rng, id) => {
     // Minimum of |x - a| + |x - b| + |x - c| -> attained at median b, value = c - a!
     const a = rng.int(1, 8), b = a + rng.int(2, 7), c = b + rng.int(3, 9);
-    return qItem(id, 6, 'breakthrough', `Tìm giá trị nhỏ nhất của biểu thức P = |x − ${a}| + |x − ${b}| + |x − ${c}| với mọi số thực x.`, c - a, `Ta có |x − ${a}| + |x − ${c}| ≥ ${c} − ${a} = ${c - a} và |x − ${b}| ≥ 0. Dấu bằng xảy ra đồng thời tại x = ${b} ⇒ GTNN là ${c - a}.`);
+    return qItem(id, 6, 'breakthrough', `Tìm giá trị nhỏ nhất của biểu thức P = |x − ${a}| + |x − ${b}| + |x − ${c}| với mọi số nguyên x.`, c - a, `Ta có |x − ${a}| + |x − ${c}| ≥ ${c} − ${a} = ${c - a} và |x − ${b}| ≥ 0. Dấu bằng xảy ra đồng thời tại x = ${b} ⇒ GTNN là ${c - a}.`);
   },
   (rng, id) => {
     // Product telescoping: (1 - 1/2^2)(1 - 1/3^2)...(1 - 1/n^2) = (n+1)/(2n)
@@ -1300,7 +1647,7 @@ const G6_BRK = [
     // Trailing zeros of n! for large n
     const n = rng.pick([60, 75, 100, 125]);
     const zeros = Math.floor(n / 5) + Math.floor(n / 25) + Math.floor(n / 125);
-    return qItem(id, 6, 'breakthrough', `Tích 1 × 2 × 3 × … × ${n} tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Số thừa số 5 là ⌊${n}/5⌋ + ⌊${n}/25⌋ + ⌊${n}/125⌋ = ${zeros} chữ số 0.`);
+    return qItem(id, 6, 'breakthrough', `Tích 1 × 2 × 3 × … × ${n} tận cùng bằng bao nhiêu chữ số 0?`, zeros, `Đếm tổng số thừa số 5 trong tích: có ${Math.floor(n / 5)} bội của 5, ${Math.floor(n / 25)} bội của 25 và ${Math.floor(n / 125)} bội của 125 ⇒ Tổng số thừa số 5 (cũng là số chữ số 0 tận cùng) = ${Math.floor(n / 5)} + ${Math.floor(n / 25)} + ${Math.floor(n / 125)} = ${zeros} chữ số 0.`);
   },
   (rng, id) => {
     // Sum 1/(1*2*3) + 1/(2*3*4) + ... + 1/(n(n+1)(n+2)) = 1/4 - 1/(2(n+1)(n+2))
@@ -1390,7 +1737,7 @@ const G5_EXTRA_ADV = [
     const squareArea = 4 * r * r;
     const circleArea = Number((3.14 * r * r).toFixed(2));
     const diff = Number((squareArea - circleArea).toFixed(2));
-    return qItem(id, 5, 'advanced', `Một hình tròn bán kính ${r} cm nằm vừa khít bên trong một hình vuông cạnh ${2 * r} cm. Tính diện tích phần góc nằm ngoài hình tròn nhưng bên trong hình vuông (cm², lấy π = 3,14).`, diff, `Diện tích hình vuông = ${squareArea} cm², diện tích hình tròn = ${r}×${r}×3,14 = ${circleArea} cm² ⇒ phần góc còn lại = ${String(diff).replace('.', ',')} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ đi diện tích hình tròn.', svgCircleInSquare(r), `Hình tròn bán kính ${r} cm nội tiếp hình vuông cạnh ${2 * r} cm`);
+    return qItem(id, 5, 'advanced', `Một hình tròn bán kính ${r} cm nằm vừa khít bên trong một hình vuông cạnh ${2 * r} cm. Tính diện tích phần góc nằm ngoài hình tròn nhưng bên trong hình vuông (cm², lấy π = 3,14).`, diff, `Diện tích hình vuông = ${2 * r} × ${2 * r} = ${squareArea} cm², diện tích hình tròn = ${r} × ${r} × 3,14 = ${String(circleArea).replace('.', ',')} cm² ⇒ Diện tích 4 góc còn lại = ${squareArea} − ${String(circleArea).replace('.', ',')} = ${String(diff).replace('.', ',')} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ đi diện tích hình tròn.', svgCircleInSquare(r), `Hình tròn bán kính ${r} cm nội tiếp hình vuông cạnh ${2 * r} cm`);
   },
   (rng, id) => {
     const t1 = rng.int(7, 9), m1 = rng.pick([15, 30, 45]), dur = rng.pick([75, 90, 105, 135]);

@@ -47,7 +47,7 @@
     "Không lấy BH làm đáy khi đang tính diện tích tam giác ABC.",
     "Tam giác ABC có AB=8 cm. Chân đường vuông góc từ C tới đường thẳng AB nằm ngoài AB, cách C 5 cm. Diện tích ABC bằng bao nhiêu cm²?",
     "20",
-    "Chiều cao ứng với AB là 5 cm. Diện tích bằng 8 × 5 : 2."
+    "Bước 1: Dù chân đường cao H nằm ngoài đoạn AB (tam giác tù), chiều cao ứng với đáy AB vẫn là đoạn vuông góc CH = 5 cm.\nBước 2: Áp dụng công thức diện tích tam giác: S = (AB × CH) : 2 = (8 × 5) : 2 = 20 (cm²).\nLưu ý: Vẫn lấy đáy là AB = 8 cm, không cộng thêm đoạn kéo dài BH.\nĐáp số: 20 cm²."
   ],
   [
     "G06T10",
@@ -57,7 +57,7 @@
     "Đường chia hình thành hai phần bằng diện tích có thể không phải trục đối xứng.",
     "Một hình chữ nhật dài 8 cm rộng 5 cm có bao nhiêu trục đối xứng?",
     "2",
-    "Hai đường qua trung điểm của từng cặp cạnh đối là trục đối xứng. Đường chéo không phải trục."
+    "Bước 1: Hình chữ nhật có hai đường thẳng đi qua trung điểm của hai cặp cạnh đối: gấp theo hai đường này hai nửa chồng khít lên nhau (2 trục đối xứng).\nBước 2: Vì chiều dài 8 cm khác chiều rộng 5 cm nên gấp theo đường chéo hai nửa KHÔNG chồng khít.\nĐáp số: 2 trục đối xứng."
   ],
   [
     "G07T09",

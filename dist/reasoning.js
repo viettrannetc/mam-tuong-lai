@@ -1,21 +1,43 @@
 import {skillsByGrade} from './reasoning-data.js';
+import {REASONING_RICH_G56} from './reasoning-rich-g56.js';
 
 const levels = ['Cơ bản', 'Vận dụng', 'Nâng cao', 'Thử thách'];
 export const introWeeks = [1, 10, 4, 12, 20, 26, 30];
 const courseTitle = 'Rèn luyện tư duy nâng cao';
 export const reasoningRoute = grade => 'reasoning/' + grade;
+const reasoningCurriculumRefs = {
+  'LOG-5-0': {route: 'learn/G05T01/2', note: 'Vận dụng tách đoạn và đếm chữ số trong bài toán tự nhiên'},
+  'LOG-5-1': {route: 'learn/G05T14/2', note: 'Đọc đúng dữ kiện ràng buộc và loại trừ trường hợp không khớp'},
+  'LOG-5-2': {route: 'learn/G05T01/2', note: 'Tính ngược từ kết quả cuối với phân số và phần trăm'},
+  'LOG-5-3': {route: 'learn/G05T12/2', note: 'Đếm mặt lộ ra và diện tích toàn phần khi ghép hình hộp/lập phương'},
+  'LOG-5-4': {route: 'learn/G05T09/1', note: 'Quan hệ thay đổi kích thước và diện tích hình phẳng'},
+  'LOG-5-5': {route: 'learn/G05T08/1', note: 'Bài toán tỉ số phần trăm và tìm toàn thể (giá gốc)'},
+  'LOG-5-6': {route: 'learn/G05T07/2', note: 'Chia trường hợp và đếm đủ cấu hình không sót, không lặp'},
+  'LOG-6-0': {route: 'learn/G06T04/1', note: 'Tìm BCNN và bài toán chu kỳ gặp lại nhỏ nhất (Toán 6)'},
+  'LOG-6-1': {route: 'learn/G06T01/2', note: 'Phủ định mệnh đề “với mọi” bằng phản ví dụ (Toán 6)'}
+};
+function formatReasoningSolution(grade, solution, answer) {
+  const s = String(solution || '').trim();
+  if ((grade !== 5 && grade !== 6) || !s || s.includes('Bước 1:')) return s;
+  const parts = s.split(/\.\s+(?=[A-ZĐÂĂÊÔƠƯ0-9])/).map(x => x.trim().replace(/\.+$/, '')).filter(Boolean);
+  if (parts.length <= 1) return `Bước 1: ${s.replace(/\.+$/, '')}.\nĐáp số: ${answer}.`;
+  return parts.map((p, i) => `Bước ${i + 1}: ${p}.`).join('\n') + `\nĐáp số: ${answer}.`;
+}
 export function installReasoning(bank, methods) {
   for (const [grade, skills] of Object.entries(skillsByGrade)) {
+    const g = Number(grade);
     skills.forEach((skill, slot) => {
       const id = 'LOG-' + grade + '-' + slot;
       skill.id = id;
       methods[id] = {title: skill.name, signal: skill.signal, example: skill.example,
         steps: [skill.signal, 'Thử kết quả trên từng điều kiện của đề.'], limit: 'Có thể dùng một cách khác nếu em kiểm tra được kết quả.'};
+      const baseRefs = [{route: `reasoning/${g}/${slot}`, note: `Xem lại dấu hiệu nhận biết và 3 ví dụ mẫu của kỹ năng “${skill.name}”`}];
+      if (reasoningCurriculumRefs[id]) baseRefs.push(reasoningCurriculumRefs[id]);
       skill.items.forEach(({prompt, answer, solution}, index) => {
         const qid = id + '-' + index;
-        bank[qid] = {id:qid, grade:Number(grade), unit:id, method:id, reasoning:true, reasoningKind:skill.kind||'answer', transfer:index >= 4,
+        bank[qid] = {id:qid, grade:g, unit:id, method:id, reasoning:true, reasoningKind:skill.kind||'answer', transfer:index >= 4,
           tier:index >= 4 ? (slot >= 5 ? 'T' : 'V') : (['C','V','N','T'][index] || 'V'), level:levels[index] || 'Bài ôn', prompt,
-          labels:['Kết quả'], answers:[answer], solution, why:'', hints:[skill.signal, skill.example, 'Thử đáp số của em vào dữ kiện ban đầu.']};
+          labels:['Kết quả'], answers:[answer], solution:formatReasoningSolution(g, solution, answer), refs:baseRefs, why:'', hints:[skill.signal, skill.example, 'Thử đáp số của em vào dữ kiện ban đầu.']};
       });
     });
   }
@@ -43,19 +65,70 @@ function workedDiagram(grade, slot) {
   return '';
 }
 
-export function reasoningPage(grade, rawSlot) {
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function fmtProse(s) {
+  const lines = String(s || '').split('\n').filter(x => x.trim());
+  let out = '', inList = false;
+  const closeList = () => { if (inList) { out += '</ul>'; inList = false; } };
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (/^[•\-–]\s+/.test(line)) {
+      if (!inList) { out += '<ul class="prose-list">'; inList = true; }
+      const item = esc(line.replace(/^[•\-–]\s+/, '')).replace(/^([^:]{2,42}:)/, '<b>$1</b>');
+      out += `<li>${item}</li>`;
+      continue;
+    }
+    closeList();
+    const safe = esc(line).replace(/^([^:]{2,42}:)/, '<b>$1</b>');
+    const isKey = /^(Công thức|Ghi nhớ|Quy tắc vàng|Mẹo|Bước \d|Ví dụ \d)/i.test(line);
+    out += `<p class="${isKey ? 'prose-callout' : ''}">${safe}</p>`;
+  }
+  closeList();
+  return out;
+}
+
+export function reasoningPage(grade, rawSlot, attempts = []) {
   const skills = skillsByGrade[grade];
   const slot = Number(rawSlot);
   const skill = rawSlot !== undefined && skills[slot];
-  const section = '<div class="section-heading"><span class="eyebrow">TOÁN · LỚP ' + grade + '</span>';
+  const backLink = '<a class="back-link" href="#year">← Lộ trình Toán</a>';
+  const section = '<div class="section-heading"><span class="eyebrow">BÀI HỌC THÊM TƯ DUY · NGOÀI CHƯƠNG TRÌNH BỘ GD&amp;ĐT · LỚP ' + grade + '</span>';
   if (!skill) {
     const ordered = skills.map((s, i) => ({s, i, week: introWeeks[i] || 35})).sort((a, b) => a.week - b.week);
-    return section + '<h1>' + courseTitle + '</h1><p>Mục tiêu: rèn cách phân tích đề, lập luận ngược, chia trường hợp và tự kiểm tra để giải tốt các bài toán khó và đề thi chuyên.</p></div>' +
-      ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${s.name}</h2><p>${s.signal}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
+    return backLink + section + '<h1>' + courseTitle + '</h1><p>Mục tiêu: rèn cách phân tích đề, lập luận ngược, chia trường hợp và tự kiểm tra để giải tốt các bài toán khó và đề thi chuyên (tự chọn, không bắt buộc).</p></div>' +
+      ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${esc(s.name)}</h2><p>${esc(s.signal)}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
   }
-  return section + '<h1>' + skill.name + '</h1></div>' +
-    `<article class="year-panel"><h2>Khi nào dùng cách nghĩ này?</h2><p>${skill.signal}</p><div class="course-worked"><b>Ví dụ minh họa từng bước</b><p>${skill.example.replace(/\n/g, '<br>')}</p>${workedDiagram(grade,slot)}</div></article>
-    <section class="year-panel"><h2>Em tự làm (4 mức)</h2><div class="test-level-links">${levels.map((name,i)=>`<a class="button secondary" href="#solve/${skill.id}-${i}">${name}</a>`).join('')}</div></section><a href="#reasoning/${grade}">← Các kỹ năng lớp ${grade}</a>`;
+  const rich = REASONING_RICH_G56[skill.id];
+  if (rich) {
+    const tierCodes = ['c', 'v', 'n', 't'];
+    const tierDescs = [
+      'Khởi động làm quen đúng cách nghĩ của kỹ năng này',
+      'Kết hợp 2–3 bước biến đổi hoặc ràng buộc thực tế',
+      'Mức phân hóa cao (dạng hay gặp ở đề chọn lọc)',
+      'Thử sức bài khó — tự chọn thêm, không bắt buộc',
+    ];
+    const valueSection = `<section class="year-panel pilot-value-section">
+      <div class="pilot-section-head"><div><span class="eyebrow">TỔNG QUAN KỸ NĂNG TƯ DUY</span><h2>Giá trị của cách nghĩ này</h2></div><span class="logic-sub-pill">Mở rộng tự chọn</span></div>
+      <div class="pilot-core-idea"><h3>💡 Ý chính</h3><p>${esc(rich.coreIdea)}</p></div>
+      <div class="pilot-visual-grid"><div class="pilot-visual-wrap">${rich.svg}</div><div class="pilot-image-why"><span class="pill">SƠ ĐỒ TRỰC QUAN &amp; LIÊN HỆ Ý CHÍNH</span><h3>Vì sao sơ đồ này giúp em hiểu cách nghĩ?</h3><p>${esc(rich.imageWhy)}</p></div></div>
+      <div class="pilot-apply-wrap"><h3>🚀 Áp dụng vào đâu?</h3><div class="pilot-apply-grid"><article class="pilot-apply-card pilot-apply-math"><h4>📐 Trong Toán học</h4><ul>${rich.applications.math.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article><article class="pilot-apply-card pilot-apply-real"><h4>🌍 Ứng dụng thực tế</h4><ul>${rich.applications.realWorld.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article></div></div>
+    </section>`;
+    const lessonsSection = `<section class="pilot-lessons-section"><div class="pilot-section-head"><div><span class="eyebrow">HƯỚNG DẪN CHI TIẾT (${rich.lessons.length} PHẦN)</span><h2>Nắm chắc cách nghĩ &amp; Ví dụ mẫu</h2></div><p class="small">Bấm từng thanh ngang để mở rộng hoặc thu gọn.</p></div><div class="lesson-accordion-list">${rich.lessons.map((l, i) => `<details class="lesson-accordion" ${i === 0 ? 'open' : ''}><summary class="lesson-accordion-bar"><span class="lesson-num-pill">PHẦN ${i + 1}</span><div class="lesson-bar-main"><h3>${esc(l.title)}</h3><p>${esc(l.body.split('\n')[0].replace(/^Hiểu trực quan:\s*/, ''))}</p></div><span class="lesson-bar-status"><span class="lesson-open-lbl">Mở xem ⌄</span><span class="lesson-close-lbl">Thu gọn ⌃</span></span></summary><div class="lesson-accordion-body"><div class="lesson-body-block"><h4>1. Nguyên tắc &amp; Cách hiểu</h4><div class="theory-prose">${fmtProse(l.body)}</div></div><div class="lesson-body-block"><h4>2. Ví dụ mẫu từng bước</h4><div class="course-worked">${fmtProse(l.example)}</div></div><div class="theory-trap"><h4>⚠ Lỗi hay sai &amp; Cách tránh</h4>${fmtProse(l.trap)}</div></div></details>`).join('')}</div></section>`;
+    const groups = [['home', '🏠 Trong nhà'], ['road', '🚶 Trên đường đi học'], ['school', '🏫 Ở trường']].map(([key, label]) => ({key, label, items: rich.lifeQuestions.filter(x => x.place === key)})).filter(g => g.items.length);
+    let qIdx = 0;
+    const lifeSection = `<section class="year-panel pilot-life-section"><span class="eyebrow">VẬN DỤNG THỰC TẾ MỖI NGÀY</span><h2>🌱 Hãy thử áp dụng trong cuộc sống xung quanh em</h2><p class="small" style="margin:-4px 0 14px">Thử dùng chính cách nghĩ này cho vài tình huống quanh em để thấy tư duy Toán thật sống động!</p><div class="life-groups-grid">${groups.map(g => `<article class="life-group-card life-${g.key}"><h3>${g.label}</h3><ol class="life-q-list" start="${qIdx + 1}">${g.items.map(it => { qIdx++; return `<li>${esc(it.q)}</li>`; }).join('')}</ol></article>`).join('')}</div></section>`;
+    const practiceSection = `<section class="pilot-practice-section"><div class="pilot-section-head"><div><span class="eyebrow">THỰC HÀNH 4 MỨC · CÓ GỢI Ý &amp; LỜI GIẢI CHI TIẾT</span><h2>Em tự làm (${levels.length} mức)</h2></div></div><div class="tier-accordion-list">${levels.map((lv, i) => {
+      const qid = `${skill.id}-${i}`;
+      const item = skill.items[i];
+      const last = attempts.filter(a => a.q === qid).at(-1);
+      const status = last ? (last.correct ? '✓ Đã làm đúng' : 'Cần xem lại') : 'Chưa làm';
+      return `<details class="tier-accordion tier-${tierCodes[i]}" ${i === 0 ? 'open' : ''}><summary class="tier-accordion-bar"><span class="pill tier-pill-${tierCodes[i]}">${lv}</span><div class="tier-bar-main"><h3>Mức ${lv}</h3><p>${tierDescs[i]}</p></div><span class="tier-bar-stat">${status}</span></summary><div class="tier-accordion-body"><a class="year-question-link" href="#solve/${qid}"><b>${lv[0]}</b><span>${esc(item?.prompt || '')}<small class="course-last">${status}${last?.assisted ? ' · Có hỗ trợ' : ''}</small></span><span>Làm bài →</span></a></div></details>`;
+    }).join('')}</div></section>`;
+    return backLink + section + '<h1>' + esc(skill.name) + '</h1><p>' + esc(skill.signal) + '</p></div>' + valueSection + lessonsSection + lifeSection + practiceSection;
+  }
+  return backLink + section + '<h1>' + esc(skill.name) + '</h1></div>' +
+    `<article class="year-panel"><h2>Khi nào dùng cách nghĩ này?</h2><p>${esc(skill.signal)}</p><div class="course-worked"><b>Ví dụ minh họa từng bước</b><p>${esc(skill.example).replace(/\n/g, '<br>')}</p>${workedDiagram(grade,slot)}</div></article>
+    <section class="year-panel"><h2>Em tự làm (4 mức)</h2><div class="test-level-links">${levels.map((name,i)=>`<a class="button secondary" href="#solve/${skill.id}-${i}">${name}</a>`).join('')}</div></section>`;
 }
 
 export function reasoningEvidence(grade, attempts) {

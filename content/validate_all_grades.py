@@ -27,7 +27,7 @@ for id,q in data['questions'].items():
  p=q['prompt'];nums=[F(v) for v in re.findall(r'(?<![\w])[-−]?\d+(?:/\d+)?',p.replace('−','-'))];ans=q['answers']
  if p.startswith('Tung hai xúc xắc'):
   check(id+' dice',F(sum(a+b==7 for a in range(1,7) for b in range(1,7)),36)==F(ans[0]))
- if 'Có bao nhiêu số nguyên x' in p and '|x|' in p:
+ if 'Có bao nhiêu số nguyên x' in p and '|x|<' in p:
   bound=int(re.search(r'\|x\|<(\d+)',p)[1]);check(id+' integer interval',sum(abs(x)<bound for x in range(-100,101))==int(ans[0]))
  if p.startswith('Giải hệ x+y='):
   n=list(map(int,re.findall(r'-?\d+',p)));x,y=map(F,ans);check(id+' system forward',x+y==n[0] and x-y==n[1])

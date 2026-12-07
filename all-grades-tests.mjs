@@ -8,6 +8,8 @@ import {englishCourse} from './dist/english-data.js';
 import {installIntlExams,examPacks,intlTarget} from './dist/intl-exams.js';
 import {generateMathBankExam,hydrateMathBankId} from './dist/math-exam-gen.js';
 import {generateEnglishBankExam,hydrateEnglishBankId} from './dist/english-exam-gen.js';
+import {generateTopicQuickCheck,hydrateTopicQuickCheckId,topicQuickCheckCount} from './dist/topic-quick-checks.js';
+import {EXAM_COUNTRIES_56,OFFICIAL_SCHOOLS_56,OFFICIAL_PAPERS_56,installSchoolExams,schoolExamTarget,paperForSchoolYear,hydrateLegacySchoolExamId} from './dist/school-exams-5to6.js';
 import {englishTests} from './dist/english-tests.js';
 import fs from 'node:fs';
 import {skillsByGrade} from './dist/reasoning-data.js';
@@ -191,4 +193,237 @@ test('500-exam Math & English banks for Grades 4, 5, 6 generate reproducible, va
  const s = newState();
  s.draft = makeDraft('review', 'EN_GEN.6.advanced.412', Array.from({length:15}, (_, i) => `EX-6-advanced-412-${i+1}`), 35);
  assert.ok(validCourseState(s, freshBank));
+});
+
+test('grades 5 and 6 have structured self-study theory and 100% valid lesson references across all question banks', () => {
+ const validRoute = (route) => {
+  const mLearn = route.match(/^learn\/([^/]+)\/(\d+)$/);
+  if (mLearn) return !!allGrades.units[mLearn[1]]?.lessons?.[Number(mLearn[2])];
+  const mEn = route.match(/^english-lesson\/([^/]+)\/(\d+)$/);
+  if (mEn) return !!englishCourse.units[mEn[1]]?.lessons?.[Number(mEn[2])];
+  const mReason = route.match(/^reasoning\/(\d+)\/(\d+)$/);
+  if (mReason) return !!skillsByGrade[Number(mReason[1])]?.[Number(mReason[2])];
+  return false;
+ };
+ // 1. Rich structured theory for all Grade 5 & 6 Math (28 topics × 3) and English (12 topics × 3)
+ for (const g of [5, 6]) {
+  for (const uid of allGrades.grades[String(g)].units) {
+   for (const [idx, l] of allGrades.units[uid].lessons.entries()) {
+    assert.ok(l.body.includes('Hiểu trực quan:') && l.body.includes('Vận dụng:'), `${uid}/${idx} missing intuitive structure`);
+    assert.ok(l.trap.includes('Sai:') && l.trap.includes('Đúng:'), `${uid}/${idx} missing Sai/Đúng contrast`);
+   }
+  }
+  for (const uid of englishCourse.grades[String(g)].units) {
+   for (const [idx, l] of englishCourse.units[uid].lessons.entries()) {
+    assert.ok(l.body.includes('Vận dụng:') && l.body.length >= 200, `${uid}/${idx} English theory too brief`);
+    assert.ok(l.trap.includes('Sai:') && l.trap.includes('Đúng:'), `${uid}/${idx} missing Sai/Đúng contrast`);
+    assert.ok(l.listen && l.listen.length > 10, `${uid}/${idx} missing listen sample`);
+   }
+  }
+ }
+ // 2. Every Grade 5 & 6 Math question (practice, check, recall, review, exit5, workshop) has valid refs
+ for (const q of Object.values(allGrades.questions)) {
+  if (q.grade !== 5 && q.grade !== 6) continue;
+  assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, `Missing refs on ${q.id}`);
+  for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${q.id}`);
+ }
+ // 3. Every Grade 5 & 6 English course question has valid refs
+ for (const q of Object.values(englishCourse.questions)) {
+  if (q.grade !== 5 && q.grade !== 6) continue;
+  assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, `Missing refs on ${q.id}`);
+  for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${q.id}`);
+ }
+ // 4. Grade 5 & 6 Reasoning questions have valid refs
+ for (const g of [5, 6]) {
+  for (let slot = 0; slot < skillsByGrade[g].length; slot++) {
+   for (let i = 0; i < skillsByGrade[g][slot].items.length; i++) {
+    const q = reasoningBank[`LOG-${g}-${slot}-${i}`];
+    assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, `Missing refs on ${q.id}`);
+    for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${q.id}`);
+   }
+  }
+ }
+ // 5. Grade 5 & 6 Math/English 500-exam banks and VN6/CAM/AEIS packs have valid refs
+ const testBank = {...bank, ...englishCourse.questions};
+ installIntlExams(testBank, {...course.methods});
+ for (const packId of ['VN6-MATH', 'VN6-ENG', 'CAMBRIDGE-EN', 'AEIS-SG']) {
+  for (const id of intlTarget(packId).ids) {
+   const q = testBank[id];
+   assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, `Missing refs on ${id}`);
+   for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${id}`);
+  }
+ }
+ for (const g of [5, 6]) {
+  for (const tier of ['basic', 'advanced', 'challenge', 'breakthrough']) {
+   const ex = generateMathBankExam(g, tier, 7, testBank);
+   for (const id of ex.ids) {
+    const q = testBank[id];
+    assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, `Missing refs on ${id}`);
+    for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${id}`);
+   }
+  }
+  for (const tier of ['basic', 'advanced', 'challenge']) {
+   const ex = generateEnglishBankExam(g, tier, 7, testBank);
+   for (const id of ex.ids) {
+    const q = testBank[id];
+    if (q.refs?.length) {
+     for (const r of q.refs) assert.ok(validRoute(r.route), `Invalid ref ${r.route} on ${id}`);
+    }
+   }
+  }
+ }
+});
+
+test('all 40 Grade 5 & 6 Math and English topics have custom SVGs, full overviews with 10 life prompts, and 10 valid quick-check papers', () => {
+ const mathIds = [...allGrades.grades[5].units, ...allGrades.grades[6].units];
+ const enIds = [...englishCourse.grades['5'].units, ...englishCourse.grades['6'].units];
+ assert.equal(mathIds.length, 28);
+ assert.equal(enIds.length, 12);
+
+ for (const uid of mathIds) {
+  const u = allGrades.units[uid];
+  assert.equal(u.overview?.pilotLayout, true, uid);
+  assert.ok(u.overview.coreIdea.length > 40, uid);
+  assert.ok(u.overview.imageWhy.length > 40, uid);
+  assert.ok(u.overview.applications.math.length >= 3, uid);
+  assert.ok(u.overview.applications.realWorld.length >= 3, uid);
+  assert.ok(u.overview.takeaways.length >= 3, uid);
+  assert.equal(u.overview.lifeQuestions.length, 10, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'home').length, 4, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'road').length, 3, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'school').length, 3, uid);
+  const svg = fs.readFileSync(new URL(`./dist/assets/math-grades/${uid}.svg`, import.meta.url), 'utf8');
+  assert.ok(svg.includes('viewBox="0 0 800 470"'), uid);
+  assert.ok(!svg.includes('y = x²') && !svg.includes('parabol'), uid);
+
+  assert.equal(topicQuickCheckCount(uid), 10, uid);
+  const qcBank = {...bank};
+  for (let no = 1; no <= 10; no++) {
+   const ex = generateTopicQuickCheck(uid, no, qcBank);
+   assert.equal(ex.ids.length, 6, `${uid}#${no}`);
+   assert.equal(ex.minutes, 15, `${uid}#${no}`);
+   for (const id of ex.ids) {
+    const q = qcBank[id];
+    assert.ok(q, id);
+    assert.equal(q.unit, uid, id);
+    assert.ok(answerCorrect(q, q.answers), id);
+    assert.ok(!answerCorrect(q, ['']), id);
+    assert.ok(q.solution && q.solution.length > 15, id);
+    assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, id);
+    for (const r of q.refs) assert.match(r.route, /^learn\/G0[56]T\d{2}\/[012]$/, `${id}:${r.route}`);
+   }
+  }
+ }
+
+ for (const uid of enIds) {
+  const u = englishCourse.units[uid];
+  assert.equal(u.overview?.pilotLayout, true, uid);
+  assert.ok(u.overview.coreIdea.length > 40, uid);
+  assert.ok(u.overview.imageWhy.length > 40, uid);
+  assert.ok(u.overview.applications.math.length >= 3, uid);
+  assert.ok(u.overview.applications.realWorld.length >= 3, uid);
+  assert.ok(u.overview.takeaways.length >= 3, uid);
+  assert.ok(u.overview.methods.length >= 2, uid);
+  assert.equal(u.overview.lifeQuestions.length, 10, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'home').length, 4, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'road').length, 3, uid);
+  assert.equal(u.overview.lifeQuestions.filter(x => x.place === 'school').length, 3, uid);
+  const svg = fs.readFileSync(new URL(`./dist/assets/english-grades/${uid}.svg`, import.meta.url), 'utf8');
+  assert.ok(svg.includes('viewBox="0 0 800 470"'), uid);
+  assert.ok(!svg.includes('>Listen</text><text') && !svg.includes('>Step 1</text>'), uid);
+
+  assert.equal(topicQuickCheckCount(uid), 10, uid);
+  const qcBank = {...bank, ...englishCourse.questions};
+  for (let no = 1; no <= 10; no++) {
+   const ex = generateTopicQuickCheck(uid, no, qcBank);
+   assert.equal(ex.ids.length, 6, `${uid}#${no}`);
+   assert.equal(ex.minutes, 12, `${uid}#${no}`);
+   for (const id of ex.ids) {
+    const q = qcBank[id];
+    assert.ok(q, id);
+    assert.equal(q.unit, uid, id);
+    assert.equal(q.subject, 'english', id);
+    assert.ok(answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+    assert.ok(!answerCorrect(q, ['']), id);
+    assert.ok(q.solution && q.solution.length > 15, id);
+    assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, id);
+    for (const r of q.refs) assert.match(r.route, /^(?:english-lesson\/EN0[56]T0[1-6]|learn\/G0[56]T\d{2})\/[012]$/, `${id}:${r.route}`);
+   }
+  }
+ }
+
+ // Verify hydration & persistence across reload for both Math and English quick checks
+ for (const [uid, setNo] of [['G06T02', 4], ['G05T12', 7], ['EN05T01', 3], ['EN06T05', 8]]) {
+  const freshBank = {...bank, ...englishCourse.questions};
+  const s = newState();
+  const ex = generateTopicQuickCheck(uid, setNo, freshBank);
+  s.draft = makeDraft('check', `QUICK.${uid}.${setNo}`, ex.ids, ex.minutes, 1800000000000);
+  ex.ids.forEach((id, i) => { s.draft.answers[i] = [freshBank[id].answers[0].split('|')[0]]; });
+  submitDraft(s, freshBank, 1800000060000);
+  const reloadedBank = {...bank, ...englishCourse.questions};
+  s.attempts.forEach(a => assert.ok(hydrateTopicQuickCheckId(a.q, reloadedBank), a.q));
+  assert.ok(validCourseState(s, reloadedBank), uid);
+ }
+});
+
+test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 countries, 12 schools, 13 official papers, and 101 verified official questions', () => {
+ assert.equal(EXAM_COUNTRIES_56.length, 5);
+ assert.equal(OFFICIAL_SCHOOLS_56.length, 12);
+ assert.equal(OFFICIAL_PAPERS_56.length, 13);
+ // All 6 Vietnamese prestigious schools have at least 1 verified official past paper ready
+ for (const s of OFFICIAL_SCHOOLS_56.filter(x => x.country === 'VN')) {
+  assert.ok(OFFICIAL_PAPERS_56.some(p => p.schoolId === s.id), `${s.id} should have at least 1 official paper`);
+ }
+ const schoolBank = {...bank, ...englishCourse.questions};
+ installSchoolExams(schoolBank);
+ const validRef = route => {
+  if (/^learn\/G0[56]T\d{2}\/[012]$/.test(route)) {
+   const [, uid, idx] = route.split('/');
+   return Boolean(allGrades.units[uid]?.lessons?.[Number(idx)]);
+  }
+  if (/^english-lesson\/EN0[56]T0[1-6]\/[012]$/.test(route)) {
+   const [, uid, idx] = route.split('/');
+   return Boolean(englishCourse.units[uid]?.lessons?.[Number(idx)]);
+  }
+  if (/^reasoning\/[56]\/\d+$/.test(route)) {
+   const [, g, slot] = route.split('/');
+   return Boolean(skillsByGrade[Number(g)]?.[Number(slot)]);
+  }
+  return false;
+ };
+ for (const s of OFFICIAL_SCHOOLS_56) {
+  assert.ok(EXAM_COUNTRIES_56.some(c => c.id === s.country), s.id);
+  assert.ok(s.years.length >= 5, s.id);
+  assert.ok(s.coverage.length >= 2 && s.coverage.some(c => c.status === 'gap'), s.id);
+ }
+ let totalQs = 0;
+ for (const p of OFFICIAL_PAPERS_56) {
+  assert.ok(paperForSchoolYear(p.schoolId, p.year)?.id === p.id, p.id);
+  assert.ok(p.source && p.source.length > 30, p.id);
+  const t = schoolExamTarget(p.id);
+  assert.equal(t.ids.length, p.items.length, p.id);
+  totalQs += t.ids.length;
+  for (const id of t.ids) {
+   const q = schoolBank[id];
+   assert.ok(q && q.officialPastPaper, id);
+   assert.ok(answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+   assert.ok(!answerCorrect(q, ['']), id);
+   assert.ok(q.solution.includes('Bước 1'), id);
+   assert.ok(Array.isArray(q.refs) && q.refs.length >= 1, id);
+   for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
+  }
+  const s = newState();
+  s.draft = makeDraft('review', 'SCHOOL.' + p.id, t.ids, t.minutes, 1800000000000);
+  t.ids.forEach((id, i) => { s.draft.answers[i] = [schoolBank[id].answers[0].split('|')[0]]; });
+  submitDraft(s, schoolBank, 1800000120000);
+  assert.ok(validCourseState(s, schoolBank), p.id);
+ }
+ assert.equal(totalQs, 101);
+ // Backwards-compatibility check for earlier localStorage attempts referencing legacy mock IDs
+ assert.ok(hydrateLegacySchoolExamId('AMS56-1', schoolBank));
+ assert.ok(hydrateLegacySchoolExamId('TDN56-2', schoolBank));
+ const legacyState = newState();
+ legacyState.draft = makeDraft('review', 'SCHOOL.SCHOOL-AMS-56', ['AMS56-1', 'TDN56-2'], 30, 1800000000000);
+ submitDraft(legacyState, schoolBank, 1800000120000);
+ assert.ok(validCourseState(legacyState, schoolBank));
 });

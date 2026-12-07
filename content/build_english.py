@@ -2,6 +2,7 @@
 from pathlib import Path
 import html, json
 from english_catalog import ENGLISH_CATALOG
+from deep_english_56 import apply_deep_english_56
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
@@ -217,6 +218,7 @@ def build():
             'reviews': g_reviews
         }
 
+    apply_deep_english_56(units, questions, ASSETS)
     bundle = {
         'grades': grades,
         'modules': modules,
