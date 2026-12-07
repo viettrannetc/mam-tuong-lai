@@ -1,5 +1,6 @@
-// Deterministic 10-set quick-check generator for all Grade 5 & 6 Math (28 topics) and English (12 topics).
+// Deterministic 10-set quick-check generator for ALL 12 grades: Math (173 topics) and English (72 topics).
 import {allGrades} from './all-grades-data.js';
+import {course} from './course-data.js';
 import {englishCourse} from './english-data.js';
 import {ENGLISH_QUICK_POOL} from './english-quick-pool.js';
 
@@ -425,12 +426,13 @@ function makeG06T02Items(setNo) {
 }
 
 function makeMathUnitQuickItems(uid, setNo) {
- const u = allGrades.units[uid];
+ const u = allGrades.units[uid] || course.units[uid];
  if (!u) return null;
+ const qSource = allGrades.units[uid] ? allGrades.questions : course.questions;
  const n = Math.max(1, Math.min(10, Number(setNo) || 1));
  const rng = mulberry32(hashStr(`${uid}#QC#${n}`));
  const allIds = [...new Set([...u.checks.flat(), ...u.recalls.flat(), ...u.practice])];
- const pool = allIds.map(id => allGrades.questions[id]).filter(Boolean);
+ const pool = allIds.map(id => qSource[id]).filter(Boolean);
  const byTier = {
   C: shuffle(pool.filter(q => q.tier === 'C'), rng),
   V: shuffle(pool.filter(q => q.tier === 'V'), rng),
@@ -438,11 +440,12 @@ function makeMathUnitQuickItems(uid, setNo) {
  };
  const chosen = [];
  const seenPrompt = new Set();
- const take = (list, count) => {
+ const take = (list, count, keyFn = q => q.prompt) => {
   for (const q of list) {
    if (count <= 0) break;
-   if (seenPrompt.has(q.prompt)) continue;
-   seenPrompt.add(q.prompt);
+   const k = keyFn(q);
+   if (seenPrompt.has(k)) continue;
+   seenPrompt.add(k);
    chosen.push(q);
    count--;
   }
@@ -451,6 +454,7 @@ function makeMathUnitQuickItems(uid, setNo) {
  take(byTier.V, 2);
  take(byTier.N, 1);
  if (chosen.length < 6) take(shuffle(pool, rng), 6 - chosen.length);
+ if (chosen.length < 6) take(shuffle(pool, rng), 6 - chosen.length, q => q.id);
  return chosen.slice(0, 6).map((q, i) => ({
   ...q,
   id: `QC-${uid}-${n}-${i + 1}`,
@@ -513,8 +517,9 @@ function makeEnglishUnitQuickItems(uid, setNo) {
 }
 
 export function topicQuickCheckCount(uid) {
- if (/^G0[56]T\d{2}$/.test(uid) && allGrades.units[uid]) return 10;
- if (/^EN0[56]T\d{2}$/.test(uid) && englishCourse.units[uid]) return 10;
+ if (/^G(?:0[1-9]|1[0-2])T\d{2}$/.test(uid) && allGrades.units[uid]) return 10;
+ if (/^M\d{2}$/.test(uid) && course.units[uid]) return 10;
+ if (/^EN(?:0[1-9]|1[0-2])T\d{2}$/.test(uid) && englishCourse.units[uid]) return 10;
  return 0;
 }
 
@@ -540,7 +545,7 @@ export function generateTopicQuickCheck(uid, setNo, bank) {
 }
 
 export function hydrateTopicQuickCheckId(id, bank) {
- const m = String(id || '').match(/^QC-((?:G|EN)0[56]T\d{2})-(\d+)-(\d+)$/);
+ const m = String(id || '').match(/^QC-((?:G|EN)(?:0[1-9]|1[0-2])T\d{2}|M\d{2})-(\d+)-(\d+)$/);
  if (!m) return false;
  const [, uid, setNo] = m;
  if (!topicQuickCheckCount(uid)) return false;

@@ -1,8 +1,9 @@
 /**
- * Deterministic 500-exam generator for Math Grades 4, 5, 6 (Basic / Advanced / Challenge).
- * Each (grade, tier, examNo) produces a reproducible, mathematically verified exam paper
- * with exact answers and step-by-step Vietnamese solutions.
+ * Deterministic 500-exam generator for Math Grades 1-12 (Basic / Advanced / Challenge / Breakthrough).
+ * Grades 4, 5, 6 use specialized procedural generators; Grades 1-3 and 7-12 assemble stratified
+ * reproducible exams across every grade topic and difficulty tier from verified question banks.
  */
+import {allGrades} from './all-grades-data.js';
 
 function mulberry32(seed) {
   let a = seed >>> 0;
@@ -1754,10 +1755,76 @@ const POOLS = {
   6: { basic: G6_ADV, advanced: [...G6_ADV, ...G6_CHG], challenge: [...G6_CHG, ...G6_BRK.slice(0, 6)], breakthrough: G6_BRK }
 };
 
+function generateGradeBankFromCurriculum(g, tier, n, bank) {
+  const meta = allGrades.grades[g];
+  if (!meta) return null;
+  const rng = makeRng(g, tier, n);
+  const count = g <= 3 ? 10 : g <= 9 ? 15 : 18;
+  const allIds = [];
+  for (const uid of meta.units) {
+    const u = allGrades.units[uid];
+    if (!u) continue;
+    allIds.push(...u.practice, ...u.checks.flat(), ...u.recalls.flat());
+  }
+  const uniqueQs = [...new Set(allIds)].map(id => allGrades.questions[id]).filter(Boolean);
+  const byTier = {
+    C: rng.shuffle(uniqueQs.filter(q => q.tier === 'C')),
+    V: rng.shuffle(uniqueQs.filter(q => q.tier === 'V')),
+    N: rng.shuffle(uniqueQs.filter(q => q.tier === 'N')),
+    T: rng.shuffle(uniqueQs.filter(q => q.tier === 'T')),
+  };
+  const plan = tier === 'basic'
+    ? [['C', Math.ceil(count * 0.6)], ['V', Math.floor(count * 0.4)]]
+    : tier === 'advanced'
+      ? [['C', Math.floor(count * 0.2)], ['V', Math.ceil(count * 0.5)], ['N', Math.ceil(count * 0.3)]]
+      : tier === 'challenge'
+        ? [['V', Math.floor(count * 0.25)], ['N', Math.ceil(count * 0.45)], ['T', Math.ceil(count * 0.3)]]
+        : [['N', Math.ceil(count * 0.45)], ['T', Math.ceil(count * 0.55)]];
+  const chosen = [];
+  const seenPrompt = new Set();
+  const seenUnits = new Map();
+  const take = (list, quota, capPerUnit = 2) => {
+    for (const q of list) {
+      if (chosen.length >= count || quota <= 0) break;
+      if (seenPrompt.has(q.prompt)) continue;
+      if ((seenUnits.get(q.unit) || 0) >= capPerUnit) continue;
+      seenPrompt.add(q.prompt);
+      seenUnits.set(q.unit, (seenUnits.get(q.unit) || 0) + 1);
+      chosen.push(q);
+      quota--;
+    }
+  };
+  for (const [tc, qn] of plan) take(byTier[tc], qn, 2);
+  if (chosen.length < count) take(rng.shuffle(uniqueQs), count - chosen.length, 4);
+  const tierCode = tier === 'basic' ? 'C' : tier === 'advanced' ? 'V' : tier === 'challenge' ? 'N' : 'T';
+  const tierName = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : tier === 'challenge' ? 'Thử thách - Trường chuyên' : 'Đột phá';
+  const ids = [];
+  chosen.slice(0, count).forEach((src, idx) => {
+    const qid = `MX-${g}-${tier}-${n}-${idx + 1}`;
+    const item = {
+      ...src,
+      id: qid,
+      grade: g,
+      unit: `MX${g}`,
+      mathBankExam: true,
+      tier: src.tier || tierCode,
+      level: `${tierName} · Câu ${idx + 1}`,
+    };
+    if (bank) bank[qid] = item;
+    ids.push(qid);
+  });
+  return {
+    ids,
+    minutes: tier === 'breakthrough' ? 60 : (g <= 3 ? 25 : g <= 9 ? 45 : 50),
+    title: `Toán Lớp ${g} · Đề #${n} (${tierName})`
+  };
+}
+
 export function generateMathBankExam(grade, tier, examNo, bank) {
   const g = Number(grade), n = Math.max(1, Math.min(500, Math.floor(Number(examNo) || 1)));
+  if (!['basic', 'advanced', 'challenge', 'breakthrough'].includes(tier)) return null;
   const pool = POOLS[g]?.[tier];
-  if (!pool) return null;
+  if (!pool) return g >= 1 && g <= 12 ? generateGradeBankFromCurriculum(g, tier, n, bank) : null;
   const rng = makeRng(g, tier, n);
   const count = g === 6 ? 15 : 12;
   const selected = rng.shuffle(pool).slice(0, count);
@@ -1777,7 +1844,7 @@ export function generateMathBankExam(grade, tier, examNo, bank) {
 }
 
 export function hydrateMathBankId(qid, bank) {
-  const m = String(qid).match(/^MX-(\d)-(basic|advanced|challenge|breakthrough)-(\d+)-(\d+)$/);
+  const m = String(qid).match(/^MX-(\d+)-(basic|advanced|challenge|breakthrough)-(\d+)-(\d+)$/);
   if (!m) return false;
   generateMathBankExam(Number(m[1]), m[2], Number(m[3]), bank);
   return !!bank[qid];

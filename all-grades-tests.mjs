@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {allGrades} from './dist/all-grades-data.js';
 import {course} from './dist/course-data.js';
 import {answerCorrect,newState,makeDraft,submitDraft,validCourseState,unitEvidence} from './dist/course-core.js';
-import {introWeeks,installReasoning,reviewMix,reasoningEvidence} from './dist/reasoning.js';
+import {introWeeks,installReasoning,reviewMix,reasoningEvidence,REASONING_RICH_ALL} from './dist/reasoning.js';
 import {englishCourse} from './dist/english-data.js';
 import {installIntlExams,examPacks,intlTarget} from './dist/intl-exams.js';
 import {generateMathBankExam,hydrateMathBankId} from './dist/math-exam-gen.js';
@@ -15,6 +15,9 @@ import {G6_TERM_PERIODS,G6_TERM_SCHOOLS,G6_TERM_PAPERS,installG6TermExams,g6Term
 import {UNI_TRACKS_12,OFFICIAL_PAPERS_UNI,installUniExams,uniExamTarget,paperForUniTrackYear} from './dist/school-exams-uni.js';
 import {OLYMPIA_CURRICULUM_UPGRADES,OLYMPIA_PACKS,installOlympiaPacks,olympiaTarget} from './dist/olympia-arena.js';
 import {REASONING_RICH_G56} from './dist/reasoning-rich-g56.js';
+import {OVERVIEWS_G14} from './dist/overviews-g14.js';
+import {OVERVIEWS_G79} from './dist/overviews-g79.js';
+import {OVERVIEWS_G1012} from './dist/overviews-g1012.js';
 import {englishTests} from './dist/english-tests.js';
 import fs from 'node:fs';
 import {skillsByGrade} from './dist/reasoning-data.js';
@@ -626,4 +629,72 @@ test('University Entrance Archive 2005-2025 (Khoi A, Khoi B, THPT) and Olympia A
    for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
   }
  }
+});
+
+test('all 12 grades (1..12) meet full flagship standard: 245 overviews, 2450 quick-checks, 500-exam banks, and 38 SVG reasoning guides', () => {
+ const allOverviews = {...OVERVIEWS_G14, ...OVERVIEWS_G79, ...OVERVIEWS_G1012};
+ const mathUnits = {...course.units, ...allGrades.units};
+ const mathIds = Object.keys(mathUnits);
+ const enIds = Object.keys(englishCourse.units);
+ assert.equal(mathIds.length, 173);
+ assert.equal(enIds.length, 72);
+
+ const qcBank = {...bank, ...englishCourse.questions};
+ for (const uid of [...mathIds, ...enIds]) {
+  const u = mathUnits[uid] || englishCourse.units[uid];
+  const ov = u.overview?.pilotLayout ? u.overview : allOverviews[uid];
+  assert.equal(ov?.pilotLayout, true, `${uid} missing pilotLayout overview`);
+  assert.ok(ov.coreIdea?.length >= 20, `${uid} short coreIdea`);
+  assert.ok(ov.imageWhy?.length >= 15, `${uid} short imageWhy`);
+  assert.ok(Array.isArray(ov.applications?.math) && ov.applications.math.length >= 2, `${uid} math apps`);
+  assert.ok(Array.isArray(ov.applications?.realWorld) && ov.applications.realWorld.length >= 2, `${uid} realWorld apps`);
+  assert.ok(Array.isArray(ov.takeaways) && ov.takeaways.length >= 3, `${uid} takeaways`);
+  assert.equal(ov.lifeQuestions?.length, 10, `${uid} lifeQuestions`);
+  assert.equal(ov.lifeQuestions.filter(x => x.place === 'home').length, 4, `${uid} home`);
+  assert.equal(ov.lifeQuestions.filter(x => x.place === 'road').length, 3, `${uid} road`);
+  assert.equal(ov.lifeQuestions.filter(x => x.place === 'school').length, 3, `${uid} school`);
+  assert.ok(u.image && fs.existsSync(new URL(`./dist/${u.image}`, import.meta.url)), `${uid} svg missing`);
+
+  assert.equal(topicQuickCheckCount(uid), 10, `${uid} qc count`);
+  const ex = generateTopicQuickCheck(uid, 1, qcBank);
+  assert.equal(ex.ids.length, 6, `${uid} qc len`);
+  for (const qid of ex.ids) {
+   const q = qcBank[qid];
+   assert.ok(q && answerCorrect(q, q.answers.map(a => String(a).split('|')[0])), `${qid} answer`);
+  }
+  const fresh = {};
+  assert.ok(hydrateTopicQuickCheckId(ex.ids[0], fresh), `${ex.ids[0]} hydrate`);
+ }
+
+ const bank500 = {...bank, ...englishCourse.questions};
+ for (let g = 1; g <= 12; g++) {
+  for (const tier of ['basic', 'advanced', 'challenge', 'breakthrough']) {
+   const ex = generateMathBankExam(g, tier, 17, bank500);
+   assert.ok(ex.ids.length >= 10, `Math G${g} ${tier}`);
+   for (const qid of ex.ids) assert.ok(answerCorrect(bank500[qid], bank500[qid].answers.map(a => String(a).split('|')[0])), qid);
+   const h = {};
+   assert.ok(hydrateMathBankId(ex.ids[0], h), `hydrate ${ex.ids[0]}`);
+  }
+  for (const tier of ['basic', 'advanced', 'challenge']) {
+   const ex = generateEnglishBankExam(g, tier, 17, bank500);
+   assert.ok(ex.ids.length >= 12, `EN G${g} ${tier}`);
+   for (const qid of ex.ids) assert.ok(answerCorrect(bank500[qid], bank500[qid].answers.map(a => String(a).split('|')[0])), qid);
+   const h = {};
+   assert.ok(hydrateEnglishBankId(ex.ids[0], h), `hydrate ${ex.ids[0]}`);
+  }
+ }
+
+ let totalSkills = 0;
+ for (let g = 1; g <= 12; g++) {
+  for (let slot = 0; slot < skillsByGrade[g].length; slot++) {
+   totalSkills++;
+   const key = `LOG-${g}-${slot}`;
+   const rich = REASONING_RICH_ALL[key];
+   assert.ok(rich, `${key} missing rich guide`);
+   assert.ok(rich.svg?.includes('<svg') && rich.svg.includes('</svg>'), `${key} svg`);
+   assert.equal(rich.lessons?.length, 3, `${key} 3 lessons`);
+   assert.ok(Array.isArray(rich.lifeQuestions) && rich.lifeQuestions.length >= 6, `${key} lifeQuestions`);
+  }
+ }
+ assert.equal(totalSkills, 38);
 });

@@ -127,7 +127,7 @@ function collectGradePool(grade, tier) {
 
 export function generateEnglishBankExam(grade, tier, examNo, bank) {
   const g = Number(grade);
-  if (![4, 5, 6].includes(g)) return null;
+  if (!(g >= 1 && g <= 12)) return null;
   const n = Math.max(1, Math.min(500, Math.floor(Number(examNo) || 1)));
   const tCode = tier === 'basic' ? 1 : tier === 'advanced' ? 2 : 3;
   const rng = mulberry32((g * 200003 + tCode * 20011 + n * 6971) >>> 0);
@@ -135,23 +135,24 @@ export function generateEnglishBankExam(grade, tier, examNo, bank) {
 
   const chosen = [];
   const usedPrompts = new Set();
-  const takeFrom = (list, count) => {
+  const count = g <= 3 ? 12 : 15;
+  const takeFrom = (list, nTake) => {
     for (const q of shuffle(list, rng)) {
-      if (chosen.length >= 15 || count <= 0) break;
+      if (chosen.length >= count || nTake <= 0) break;
       if (usedPrompts.has(q.prompt)) continue;
       usedPrompts.add(q.prompt);
       chosen.push(q);
-      count--;
+      nTake--;
     }
   };
 
-  // Balanced 15-question matrix: 4 Listening + 2 Phonetics + 4 Grammar + 3 Reading + 2 Transform
-  takeFrom(pools.listening, 4);
+  // Balanced matrix: Listening + Phonetics + Grammar + Reading + Transform
+  takeFrom(pools.listening, g <= 3 ? 3 : 4);
   takeFrom(pools.phonetics, 2);
   takeFrom(pools.grammar, 4);
   takeFrom(pools.reading, 3);
   takeFrom(pools.transform, 2);
-  takeFrom(pools.all, 15 - chosen.length);
+  takeFrom(pools.all, count - chosen.length);
 
   const tierCode = tier === 'basic' ? 'C' : tier === 'advanced' ? 'N' : 'T';
   const tierLabel = tier === 'basic' ? 'Cơ bản' : tier === 'advanced' ? 'Nâng cao' : 'Thử thách';
@@ -180,7 +181,7 @@ export function generateEnglishBankExam(grade, tier, examNo, bank) {
 }
 
 export function hydrateEnglishBankId(qid, bank) {
-  const m = String(qid).match(/^EX-(\d)-(basic|advanced|challenge)-(\d+)-(\d+)$/);
+  const m = String(qid).match(/^EX-(\d+)-(basic|advanced|challenge)-(\d+)-(\d+)$/);
   if (!m) return false;
   generateEnglishBankExam(Number(m[1]), m[2], Number(m[3]), bank);
   return !!bank[qid];

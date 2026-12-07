@@ -1,5 +1,7 @@
 import {skillsByGrade} from './reasoning-data.js';
 import {REASONING_RICH_G56} from './reasoning-rich-g56.js';
+import {REASONING_RICH_OTHER} from './reasoning-rich-all.js';
+export const REASONING_RICH_ALL = {...REASONING_RICH_G56, ...REASONING_RICH_OTHER};
 
 const levels = ['Cơ bản', 'Vận dụng', 'Nâng cao', 'Thử thách'];
 export const introWeeks = [1, 10, 4, 12, 20, 26, 30];
@@ -105,7 +107,7 @@ export function reasoningPage(grade, rawSlot, attempts = []) {
     return backLink + section + '<h1>' + courseTitle + '</h1><p>Mục tiêu: rèn cách phân tích đề, lập luận ngược, chia trường hợp và tự kiểm tra để giải tốt các bài toán khó và đề thi chuyên (tự chọn, không bắt buộc).</p></div>' +
       ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${esc(s.name)}</h2><p>${esc(s.signal)}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
   }
-  const rich = REASONING_RICH_G56[skill.id];
+  const rich = REASONING_RICH_ALL[skill.id];
   if (rich) {
     const tierCodes = ['c', 'v', 'n', 't'];
     const tierDescs = [
