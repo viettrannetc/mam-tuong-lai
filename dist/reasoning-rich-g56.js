@@ -933,4 +933,381 @@ export const REASONING_RICH_G56 = {
    {place: 'school', q: 'Nếu bạn nói “Hai hình chữ nhật cùng chu vi thì diện tích bằng nhau”, em vẽ ngay 2 hình chữ nhật nào trên giấy ô li để phản biện?'},
   ],
  },
+
+ 'LOG-6-2': {
+  coreIdea:
+   'Trong các đề thi Chuyên Toán vào lớp 10 (PTNK, KHTN, Hà Nội, AMC 10), câu Số học gần như luôn xoay quanh 3 công cụ nền từ Lớp 6: phân tích thừa số nguyên tố (số chính phương có mọi số mũ đều CHẴN), xét chữ số tận cùng / số dư, và tách ước số để giải phương trình nghiệm nguyên.',
+  svg: wrapSvg('Nền Chuyên 10 · Số chính phương & Nghiệm nguyên sơ cấp',
+   '<rect x="30" y="64" width="355" height="156" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">1. Dấu hiệu Số chính phương (n²)</text>' +
+   '<text x="48" y="120" font-family="Arial,sans-serif" font-size="14" fill="#1f4638">• Phân tích nguyên tố: MỌI số mũ đều CHẴN</text>' +
+   '<text x="48" y="144" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#245c3f">  72 = 2³ × 3² → thiếu một thừa số 2 → k = 2!</text>' +
+   '<text x="48" y="170" font-family="Arial,sans-serif" font-size="14" fill="#1f4638">• Tận cùng chỉ thuộc {0, 1, 4, 5, 6, 9}</text>' +
+   '<text x="48" y="196" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9b3a1d">✗ KHÔNG BAO GIỜ tận cùng 2, 3, 7, 8!</text>' +
+   '<rect x="410" y="64" width="360" height="156" rx="14" fill="#f2f7fc" stroke="#4272a1" stroke-width="2"/>' +
+   '<text x="428" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#193d63">2. Tách ước giải Nghiệm nguyên</text>' +
+   '<text x="428" y="120" font-family="Arial,sans-serif" font-size="14" fill="#21466d">Tìm cặp (x, y) tự nhiên: (x + 1)(y + 2) = 12</text>' +
+   '<text x="428" y="148" font-family="Arial,sans-serif" font-size="14" fill="#21466d">• Vì y ≥ 0 ⇒ y + 2 ≥ 2 và (y + 2) ∈ Ư(12)</text>' +
+   '<text x="428" y="174" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#193d63">• Lập bảng 5 giá trị: 2, 3, 4, 6, 12</text>' +
+   '<text x="428" y="198" font-family="Arial,sans-serif" font-size="14" fill="#2b5885">⇒ Đúng 5 cặp (x, y), không sót trường hợp!</text>' +
+   '<rect x="30" y="240" width="740" height="142" rx="14" fill="#fffdf6" stroke="#c8922d" stroke-width="2"/>' +
+   '<text x="50" y="270" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7c4d14">3. Tách phần chia hết: (n + 9) ⋮ (n + 1)</text>' +
+   '<rect x="52" y="288" width="215" height="66" rx="10" fill="#fff" stroke="#c8922d" stroke-width="1.5"/>' +
+   '<text x="68" y="316" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#173e34">n + 9 = (n + 1) + 8</text>' +
+   '<text x="68" y="340" font-family="Arial,sans-serif" font-size="13.5" fill="#5b4a2a">Tách bội của (n + 1)</text>' +
+   '<text x="278" y="328" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#7c4d14">⇒</text>' +
+   '<rect x="310" y="288" width="185" height="66" rx="10" fill="#fff" stroke="#c8922d" stroke-width="1.5"/>' +
+   '<text x="328" y="316" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#173e34">8 ⋮ (n + 1)</text>' +
+   '<text x="328" y="340" font-family="Arial,sans-serif" font-size="13.5" fill="#5b4a2a">(n + 1) ∈ {2, 4, 8}</text>' +
+   '<text x="506" y="328" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#7c4d14">⇒</text>' +
+   '<rect x="538" y="288" width="212" height="66" rx="10" fill="#244d3e"/>' +
+   '<text x="556" y="316" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#d9ecc4">n ∈ {1, 3, 7}</text>' +
+   '<text x="556" y="340" font-family="Arial,sans-serif" font-size="13.5" fill="#ffffff">Chặn điều kiện n ≥ 1!</text>'
+  ),
+  imageWhy:
+   'Cả 3 khối trên đều dùng đúng kiến thức Toán 6 (thừa số nguyên tố & ước số) nhưng chính là “xương sống” của câu Số học 2 điểm trong đề thi Chuyên vào lớp 10.',
+  applications: {
+   math: [
+    'Giải trực tiếp các câu Số học chia hết, số chính phương và phương trình nghiệm nguyên trong đề chuyên 10 (PTNK, KHTN, Hà Nội, AMC 10).',
+    'Kết nối liền mạch từ Toán 6 (G06T03 Phân tích thừa số nguyên tố) lên Toán 7–9.',
+   ],
+   realWorld: [
+    'Xếp gạch vuông lát kín mặt sân không phải cắt viên nào (diện tích phải là số chính phương hoặc chia hết đẹp).',
+    'Mật mã học hiện đại (RSA) dựa trực tiếp trên tính chất phân tích thừa số nguyên tố của số cực lớn!',
+   ],
+  },
+  lessons: [
+   {
+    title: 'Hai tính chất vàng nhận diện Số chính phương',
+    body:
+     'Hiểu trực quan: Số chính phương là bình phương của một số tự nhiên (0, 1, 4, 9, 16, 25...).\n' +
+     '• Tính chất 1 (Thừa số nguyên tố): Khi phân tích ra thừa số nguyên tố, MỌI số mũ đều phải CHẴN (vd 36 = 2² × 3²). Nếu thiếu thừa số nào mang mũ lẻ, ta nhân thêm đúng thừa số đó để “lấp chẵn”.\n' +
+     '• Tính chất 2 (Chữ số tận cùng & Số dư): Số chính phương KHÔNG BAO GIỜ tận cùng bằng 2, 3, 7, 8; khi chia cho 3 hoặc cho 4 chỉ có thể dư 0 hoặc 1.',
+    example:
+     'Ví dụ: Tìm số tự nhiên nhỏ nhất k > 0 để 180 × k là số chính phương.\n' +
+     '• Bước 1: 180 = 2² × 3² × 5¹.\n' +
+     '• Bước 2: Thừa số 2 và 3 đã có số mũ chẵn, chỉ thừa số 5 có mũ 1 (lẻ).\n' +
+     '• Bước 3: Nhân thêm k = 5 ⇒ 180 × 5 = 2² × 3² × 5² = 30².',
+    trap:
+     'Sai: Thấy số tận cùng là 4 hoặc 6 (như 2024) rồi vội kết luận là số chính phương.\n' +
+     'Đúng: Tận cùng {0,1,4,5,6,9} chỉ là điều kiện CẦN; muốn chắc chắn phải kiểm tra căn hoặc phân tích thừa số!',
+   },
+   {
+    title: 'Kỹ thuật tách bội & lập bảng ước số cho nghiệm nguyên',
+    body:
+     'Khi gặp dạng “(a·n + b) chia hết cho (n + c)” hoặc “(x + a)(y + b) = k”:\n' +
+     '• Bước 1: Biến đổi tử thành [hệ số] × (mẫu) + [hằng số nguyên r].\n' +
+     '• Bước 2: Vì phần đầu luôn chia hết cho mẫu nên hằng số r bắt buộc chia hết cho mẫu ⇒ mẫu thuộc tập ước của r.\n' +
+     '• Bước 3: Kiểm tra điều kiện đề (số tự nhiên ≥ 0 hay nguyên dương ≥ 1) để loại giá trị không hợp lệ.',
+    example:
+     'Ví dụ: Tìm tất cả số nguyên dương n sao cho (2n + 10) ⋮ (n + 1).\n' +
+     '• Tách: 2n + 10 = 2(n + 1) + 8.\n' +
+     '• Suy ra 8 ⋮ (n + 1). Vì n nguyên dương (n ≥ 1) nên n + 1 ≥ 2.\n' +
+     '• Các ước ≥ 2 của 8 là 2, 4, 8 ⇒ n ∈ {1, 3, 7}.',
+    trap:
+     'Sai: Quên điều kiện n ≥ 1 nên nhận luôn n + 1 = 1 (ra n = 0, không phải nguyên dương!).\n' +
+     'Đúng: Luôn gạch chân cụm từ “tự nhiên (≥ 0)”, “nguyên dương (≥ 1)” hay “nguyên (cả âm)” trước khi lọc bảng.',
+   },
+   {
+    title: 'Cầu nối lên đề thi Chuyên lớp 10 (#exit/9)',
+    body:
+     'Hầu hết câu Số học trong đề PTNK, Chuyên KHTN, Hà Nội và AMC 10 đều mở rộng trực tiếp từ kỹ thuật đưa về tích `(x + a)(y + b) = k` và xét số dư số chính phương. Khi nắm vững bước lập bảng ước từ Lớp 6, lên Lớp 8–9 em chỉ cần thêm hằng đẳng thức là giải mượt!',
+    example:
+     'Ví dụ kiểu Chuyên 10: Tìm (x, y) tự nhiên sao cho xy + 2x + y = 10.\n' +
+     '• Cộng thêm 2 vào hai vế: xy + 2x + y + 2 = 12 ⇔ (x + 1)(y + 2) = 12 → quay đúng về bài Lớp 6 em vừa học!',
+    trap:
+     'Sai: Thử mò ngẫu nhiên vài giá trị rồi dừng nên bỏ sót nghiệm.\n' +
+     'Đúng: Đưa về tích bằng hằng số để khóa chặt số trường hợp hữu hạn.',
+   },
+  ],
+  lifeQuestions: [
+   {place: 'home', q: 'Nếu nhà em có 50 viên gạch vuông giống nhau, em ghép được hình vuông lớn nhất cạnh mấy viên (số chính phương lớn nhất ≤ 50)?'},
+   {place: 'home', q: 'Đếm số phòng hoặc số ô cửa sổ nhà em: con số đó phân tích ra thừa số nguyên tố gồm những số nào?'},
+   {place: 'road', q: 'Nhìn biển số xe 4 chữ số trên đường: em có loại nhanh được các biển số KHÔNG THỂ là số chính phương chỉ bằng chữ số tận cùng không?'},
+   {place: 'school', q: 'Lớp em có thể xếp hàng thành hình vuông (số hàng = số cột) không? Cần thêm ít nhất mấy bạn để xếp vừa khít hình vuông?'},
+   {place: 'school', q: 'Nếu cô chia đều 36 quyển vở thành các phần quà bằng nhau, có mấy cách chọn số phần quà (số ước dương của 36)?'},
+   {place: 'school', q: 'Thử đố bạn: năm 2025 là bình phương của số nào (45²), và phải đợi tới năm nào tiếp theo mới lại là một năm chính phương (46² = 2116)?'},
+  ],
+ },
+
+ 'LOG-6-3': {
+  coreIdea:
+   'Nguyên lý Dirichlet (Chuồng chim bồ câu) phát biểu cực kỳ giản dị: nếu nhốt nhiều hơn k con chim vào k cái chuồng thì CHẮC CHẮN có ít nhất 1 chuồng chứa từ 2 con trở lên. Đây là vũ khí số 1 cho các câu Tổ hợp phân loại 9–10 điểm ở đề Chuyên 10 mà bé Lớp 6 hiểu trọn vẹn không cần công thức lớp trên!',
+  svg: wrapSvg('Nguyên lý Dirichlet · Xét tình huống XUI XẺO NHẤT + 1',
+   '<rect x="30" y="64" width="740" height="154" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
+   '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">Ví dụ: Hộp có bi Đỏ, Xanh, Vàng — cần bốc ít nhất mấy viên để CHẮC CHẮN có 4 viên cùng màu?</text>' +
+   '<rect x="52" y="112" width="160" height="86" rx="10" fill="#fdeaea" stroke="#c04747" stroke-width="1.8"/>' +
+   '<text x="86" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8b2222">Chuồng Đỏ</text>' +
+   '<text x="82" y="168" font-family="Arial,sans-serif" font-size="22" fill="#c04747">● ● ●</text>' +
+   '<text x="80" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#7a2c2c">Tối đa 3 viên</text>' +
+   '<rect x="232" y="112" width="160" height="86" rx="10" fill="#e6f1fb" stroke="#3b78b0" stroke-width="1.8"/>' +
+   '<text x="260" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4d7a">Chuồng Xanh</text>' +
+   '<text x="262" y="168" font-family="Arial,sans-serif" font-size="22" fill="#2f6ea8">● ● ●</text>' +
+   '<text x="260" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#1d4d7a">Tối đa 3 viên</text>' +
+   '<rect x="412" y="112" width="160" height="86" rx="10" fill="#fdf6dc" stroke="#b9861f" stroke-width="1.8"/>' +
+   '<text x="440" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7d5610">Chuồng Vàng</text>' +
+   '<text x="442" y="168" font-family="Arial,sans-serif" font-size="22" fill="#c7911c">● ● ●</text>' +
+   '<text x="440" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#7d5610">Tối đa 3 viên</text>' +
+   '<rect x="594" y="112" width="156" height="86" rx="10" fill="#244d3e"/>' +
+   '<text x="612" y="142" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#d9ecc4">Viên thứ +1!</text>' +
+   '<text x="612" y="168" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">9 + 1 = 10</text>' +
+   '<text x="612" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#cbe4d3">Chắc chắn 4 cùng màu</text>' +
+   '<rect x="30" y="238" width="740" height="144" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
+   '<text x="50" y="268" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">3 kiểu “Chuồng” hay gặp nhất trong đề Chuyên 10 &amp; AMC 10:</text>' +
+   '<text x="50" y="300" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">1. Chuồng theo SỐ DƯ: chia cho k có đúng k chuồng số dư (0, 1, …, k−1) ⇒ chọn k+1 số chắc chắn có hiệu ⋮ k.</text>' +
+   '<text x="50" y="328" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">2. Chuồng theo CẶP TỔNG: ghép (1,20), (2,19)... thành 10 chuồng ⇒ chọn 11 số chắc chắn trúng 1 cặp tổng 21.</text>' +
+   '<text x="50" y="356" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#8b4212">⚠ Chú ý bẫy: Nếu một màu có ít hơn mức “xui xẻo” (vd chỉ có 4 bút tím mà cần 5), chỉ được cộng hết cả 4 bút đó!</text>'
+  ),
+  imageWhy:
+   'Hình trực quan hóa tư duy “Xui xẻo nhất + 1”: lấp đầy mỗi chuồng sát nút mục tiêu (3 viên/màu = 9 viên) để thấy ngay chỉ cần thêm đúng 1 viên thứ 10 là mọi kịch bản đều bị phá vỡ.',
+  applications: {
+   math: [
+    'Giải thẳng các bài Tổ hợp & Số học chia hết trong đề Chuyên 10 (PTNK, KHTN, Sư phạm, Hà Nội) và AMC 10 / SMO Junior.',
+    'Khẳng định sự tồn tại chắc chắn mà không cần liệt kê hết hàng triệu khả năng.',
+   ],
+   realWorld: [
+    'Lý do định lý nén dữ liệu: không tồn tại phần mềm nén không mất dữ liệu nào nén nhỏ được MỌI file (vì số file nhỏ hơn ít hơn số file gốc!).',
+    'Quản lý kho hàng, bốc tất trong bóng tối và dự báo trùng lịch sinh nhật trong lớp học.',
+   ],
+  },
+  lessons: [
+   {
+    title: 'Quy tắc vàng “Trường hợp XUI XẺO NHẤT + 1”',
+    body:
+     'Hiểu trực quan: Đề hỏi “cần chọn ít nhất bao nhiêu để CHẮC CHẮN đạt tính chất P” nghĩa là dù em có đen đủi đến mức nào đi nữa thì vẫn phải đạt!\n' +
+     '• Bước 1: Hình dung em bị “xui xẻo tối đa” — lấy được nhiều nhất có thể mà VẪN CHƯA đạt yêu cầu.\n' +
+     '• Bước 2: Đếm tổng số vật trong trường hợp xui xẻo tối đa đó.\n' +
+     '• Bước 3: Cộng thêm đúng 1 vật nữa ⇒ chắc chắn phá vỡ thế xui xẻo và đạt yêu cầu!',
+    example:
+     'Ví dụ: Hộp có 7 bút đỏ, 9 bút xanh, 4 bút tím. Cần lấy ít nhất bao nhiêu bút để chắc chắn có 5 bút cùng màu?\n' +
+     '• Xui xẻo nhất: lấy 4 đỏ + 4 xanh + hết sạch 4 tím = 12 bút (chưa màu nào đủ 5).\n' +
+     '• Bút thứ 13 chắc chắn chỉ có thể là đỏ hoặc xanh ⇒ đạt 5 bút cùng màu!\n' +
+     '• Đáp số: 13 bút.',
+    trap:
+     'Sai: Giả sử mỗi màu có 10 chiếc dù thực tế màu tím chỉ có 2 chiếc.\n' +
+     'Đúng: Với màu có số lượng ít hơn (m − 1), trường hợp xui xẻo nhất chỉ lấy hết đúng số lượng thực có của màu đó!',
+   },
+   {
+    title: 'Cách tự tạo “Chuồng” cho bài Toán Số học (Sáng tạo kiểu Chuyên 10)',
+    body:
+     'Bài khó sẽ KHÔNG cho sẵn màu sắc hay tháng sinh — em phải tự thiết kế các “chuồng” sao cho 2 số rơi vào cùng 1 chuồng thì tự động thỏa yêu cầu đề!\n' +
+     '• Cần hiệu 2 số chia hết cho k → tạo k chuồng là k số dư khi chia cho k.\n' +
+     '• Cần tổng 2 số bằng S → ghép thành các chuồng cặp đôi (a, S − a).\n' +
+     '• Cần 2 bạn có cùng số bạn quen → chia chuồng theo số người quen có thể (0 đến n − 1).',
+    example:
+     'Ví dụ: Từ 1 đến 20, chọn ít nhất mấy số để chắc chắn có 2 số tổng bằng 21?\n' +
+     '• Thiết kế 10 chuồng: {1,20}, {2,19}, {3,18}, ..., {10,11}.\n' +
+     '• Xui xẻo nhất: mỗi chuồng lấy đúng 1 số (10 số).\n' +
+     '• Số thứ 11 bắt buộc rơi vào 1 trong 10 chuồng đã chọn ⇒ tạo thành cặp tổng 21!',
+    trap:
+     'Sai: Đếm nhầm số cặp tổng 21 là 20 cặp vì tính lặp (1,20) và (20,1).\n' +
+     'Đúng: Mỗi cặp chứa 2 số khác nhau nên 20 số chỉ chia thành 20 : 2 = 10 chuồng.',
+   },
+   {
+    title: 'Phiên bản tổng quát: Nhốt N chim vào k chuồng',
+    body:
+     'Khi chia N con chim vào k chuồng: thực hiện phép chia có dư N = q × k + r (với 0 ≤ r < k).\n' +
+     '• Nếu r = 0: chắc chắn có ít nhất 1 chuồng chứa ≥ q con.\n' +
+     '• Nếu r > 0: chắc chắn có ít nhất 1 chuồng chứa ≥ q + 1 con.',
+    example:
+     'Ví dụ: 37 học sinh xếp vào 12 tháng sinh. Ta có 37 = 3 × 12 + 1 (dư 1 > 0) ⇒ chắc chắn có một tháng chứa ít nhất 3 + 1 = 4 học sinh.',
+    trap:
+     'Sai: Thấy 37 : 12 = 3 dư 1 rồi kết luận chỉ cần 3 học sinh.\n' +
+     'Đúng: Nếu mọi tháng đều ≤ 3 thì tổng tối đa chỉ là 36 < 37, nên PHẢI cộng thêm 1 thành 4!',
+   },
+  ],
+  lifeQuestions: [
+   {place: 'home', q: 'Trong ngăn kéo có 6 chiếc tất trắng và 6 chiếc tất đen lẫn lộn (không phân biệt trái–phải). Mất điện tối om, em cần lấy ít nhất mấy chiếc để chắc chắn có 1 đôi cùng màu?'},
+   {place: 'home', q: 'Nhà em có bao nhiêu người? Nếu xét theo 7 thứ trong tuần (Thứ 2 → Chủ nhật), cần ít nhất mấy người để chắc chắn có 2 người sinh cùng một thứ?'},
+   {place: 'road', q: 'Nếu đi ngang qua 11 chiếc ô tô đỗ ven đường, chắc chắn có ít nhất 2 chiếc có chữ số tận cùng trên biển số giống hệt nhau — em giải thích cho ba mẹ vì sao nhé!'},
+   {place: 'school', q: 'Lớp em có bao nhiêu học sinh? Dùng phép chia cho 12, em tính ngay tháng đông sinh nhật nhất chắc chắn có ít nhất mấy bạn?'},
+   {place: 'school', q: 'Trong một bài kiểm tra chỉ chấm điểm nguyên từ 0 đến 10 (11 mức điểm), lớp có 35 bạn thì chắc chắn có ít nhất mấy bạn bằng điểm nhau?'},
+   {place: 'school', q: 'Một trường tiểu học có 400 học sinh, vì sao chắc chắn có ít nhất 2 học sinh sinh cùng ngày cùng tháng (kể cả năm nhuận 366 ngày)?'},
+  ],
+ },
+
+ 'LOG-6-4': {
+  coreIdea:
+   'Trong các bài toán biến đổi lặp đi lặp lại hoặc trò chơi hai người, thay vì mô phỏng hàng trăm bước, hãy tìm đại lượng BẤT BIẾN (không bao giờ đổi sau mỗi nước đi: tính chẵn–lẻ, tổng điều chỉnh, màu ô bàn cờ) hoặc thế ĐỐI XỨNG / BỘI SỐ AN TOÀN để nắm chắc phần thắng ngay từ nước đầu tiên!',
+  svg: wrapSvg('Bất biến (Chẵn–lẻ · Tô màu bàn cờ) & Chiến lược trò chơi',
+   '<rect x="30" y="64" width="350" height="156" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#173e34">1. Tô màu bàn cờ 4×4 cắt 2 góc đối diện</text>' +
+   '<g transform="translate(54,104)">' +
+   '<rect x="0" y="0" width="24" height="24" fill="#f3e7d2" stroke="#c85a32" stroke-dasharray="3 2"/><text x="7" y="17" font-size="13" fill="#c85a32">✕</text>' +
+   '<rect x="24" y="0" width="24" height="24" fill="#244d3e"/><rect x="48" y="0" width="24" height="24" fill="#fff" stroke="#7aa088"/><rect x="72" y="0" width="24" height="24" fill="#244d3e"/>' +
+   '<rect x="0" y="24" width="24" height="24" fill="#244d3e"/><rect x="24" y="24" width="24" height="24" fill="#fff" stroke="#7aa088"/><rect x="48" y="24" width="24" height="24" fill="#244d3e"/><rect x="72" y="24" width="24" height="24" fill="#fff" stroke="#7aa088"/>' +
+   '<rect x="0" y="48" width="24" height="24" fill="#fff" stroke="#7aa088"/><rect x="24" y="48" width="24" height="24" fill="#244d3e"/><rect x="48" y="48" width="24" height="24" fill="#fff" stroke="#7aa088"/><rect x="72" y="48" width="24" height="24" fill="#244d3e"/>' +
+   '<rect x="0" y="72" width="24" height="24" fill="#244d3e"/><rect x="24" y="72" width="24" height="24" fill="#fff" stroke="#7aa088"/><rect x="48" y="72" width="24" height="24" fill="#244d3e"/><rect x="72" y="72" width="24" height="24" fill="#f3e7d2" stroke="#c85a32" stroke-dasharray="3 2"/><text x="79" y="89" font-size="13" fill="#c85a32">✕</text>' +
+   '</g>' +
+   '<text x="166" y="128" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#173e34">Còn: 8 Đen, 6 Trắng</text>' +
+   '<text x="166" y="152" font-family="Arial,sans-serif" font-size="13" fill="#254c3d">1 domino = 1 Đen + 1 Trắng</text>' +
+   '<text x="166" y="176" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9b3a1d">⇒ Tối đa chỉ 6 quân!</text>' +
+   '<text x="166" y="198" font-family="Arial,sans-serif" font-size="12.5" fill="#466357">(Không bao giờ phủ kín 7 quân)</text>' +
+   '<rect x="400" y="64" width="370" height="156" rx="14" fill="#fffdf6" stroke="#c58b2a" stroke-width="2"/>' +
+   '<text x="418" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#7c4d14">2. Trò chơi bốc sỏi 1–3 viên (21 viên)</text>' +
+   '<text x="418" y="122" font-family="Arial,sans-serif" font-size="13.5" fill="#4f3715">• Chia bội số an toàn: 1 + 3 = 4</text>' +
+   '<text x="418" y="148" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#173e34">• 21 = 4 × 5 + 1 ⇒ Lượt đầu bốc 1 viên!</text>' +
+   '<text x="418" y="174" font-family="Arial,sans-serif" font-size="13.5" fill="#4f3715">• Đối thủ bốc k → ta bốc (4 − k)</text>' +
+   '<text x="418" y="198" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1e6b3f">→ Luôn ép đối thủ về 20, 16, 12, 8, 4, 0!</text>' +
+   '<rect x="30" y="240" width="740" height="142" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
+   '<text x="50" y="270" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">3. Bất biến trên bảng số: Xóa a, b và thay bằng (a + b − 1)</text>' +
+   '<text x="50" y="302" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">• Dù chọn cặp nào để xóa, tổng các số trên bảng luôn GIẢM ĐÚNG 1 sau mỗi lượt!</text>' +
+   '<text x="50" y="330" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#245c3f">• Bắt đầu với 10 số (tổng 55) → sau 9 lượt còn 1 số ⇒ Số cuối LUÔN là 55 − 9 = 46!</text>' +
+   '<text x="50" y="358" font-family="Arial,sans-serif" font-size="13.5" fill="#556b5e">Không phụ thuộc thứ tự xóa — đây chính là vẻ đẹp của tư duy Bất biến!</text>'
+  ),
+  imageWhy:
+   'Bàn cờ tô 2 màu giải thích ngay lập tức vì sao KHÔNG THỂ đặt 7 quân domino (chỉ có 6 ô trắng!), còn sơ đồ bốc sỏi cho thấy cách gom cặp (4 − k) khóa chặt phần thắng.',
+  applications: {
+   math: [
+    'Giải câu Tổ hợp khó nhất (câu 5) trong đề Chuyên Toán vào 10 (PTNK, KHTN, Sư phạm, Hà Nội) và các kỳ thi Olympic THCS.',
+    'Rèn khả năng chứng minh “KHÔNG THỂ thực hiện được” chỉ trong 3 dòng lập luận sắc bén.',
+   ],
+   realWorld: [
+    'Chứng minh tính đúng đắn của thuật toán tin học (Loop Invariant — bất biến vòng lặp).',
+    'Chiến thuật trong các trò chơi bàn cờ, giải câu đố 15-puzzle và kiểm tra lỗi truyền dữ liệu bằng bit chẵn–lẻ (Parity Bit).',
+   ],
+  },
+  lessons: [
+   {
+    title: 'Bất biến chẵn–lẻ & Bất biến tổng trên bảng số',
+    body:
+     'Hiểu trực quan: Khi đề cho một phép biến đổi lặp lại nhiều lần và hỏi trạng thái cuối cùng, đừng thử chạy từng bước — hãy tính xem sau MỘT bước, đại lượng nào KHÔNG ĐỔI (hoặc đổi đúng một hằng số cố định)!\n' +
+     '• Lật 2 đồng xu cùng lúc: số đồng xu sấp tăng 2, giảm 2, hoặc giữ nguyên ⇒ tính CHẴN–LẺ của số xu sấp không bao giờ đổi.\n' +
+     '• Thay (a, b) bằng (a + b − 1): tổng giảm đi đúng 1 ở MỌI bước ⇒ sau k bước, tổng giảm đúng k.',
+    example:
+     'Ví dụ: Trên bảng có 10 số 1..10 (tổng 55). Mỗi bước thay a, b bằng a + b − 1. Sau 9 bước chỉ còn 1 số.\n' +
+     '• Không cần quan tâm ta xóa cặp nào trước: mỗi bước tổng giảm 1.\n' +
+     '• Sau 9 bước, tổng còn lại (chính là số cuối cùng) = 55 − 9 = 46!',
+    trap:
+     'Sai: Cố gắng chọn bừa thứ tự xóa 9 bước dễ cộng nhầm giữa chừng.\n' +
+     'Đúng: Luôn kiểm tra lượng thay đổi Δ = (số mới) − (tổng hai số bị xóa) trước khi tính!',
+   },
+   {
+    title: 'Bất biến Tô màu bàn cờ (Phá vỡ bài toán phủ hình)',
+    body:
+     'Khi gặp bài toán phủ lưới ô vuông bằng quân domino 1×2 hoặc quân mã đi trên bàn cờ:\n' +
+     '• Tô lưới xen kẽ Đen – Trắng như bàn cờ vua.\n' +
+     '• Mỗi quân domino 1×2 LUÔN phủ đúng 1 ô Đen và 1 ô Trắng ⇒ nếu số ô Đen ≠ số ô Trắng thì CHẮC CHẮN không thể phủ kín!',
+    example:
+     'Ví dụ: Bàn cờ 4×4 cắt 2 ô góc đối diện còn 14 ô.\n' +
+     '• Hai ô góc đối diện luôn cùng màu (ví dụ cùng Trắng) ⇒ còn 8 Đen, 6 Trắng.\n' +
+     '• Vì mỗi domino cần 1 Đen + 1 Trắng nên nhiều nhất chỉ đặt được min(8, 6) = 6 quân.',
+    trap:
+     'Sai: Chỉ nhìn 14 chia hết cho 2 nên tưởng phủ được 7 quân domino!\n' +
+     'Đúng: Điều kiện chia hết cho 2 là chưa đủ — phải kiểm tra cân bằng màu Đen / Trắng.',
+   },
+   {
+    title: 'Chiến lược bội số an toàn trong trò chơi 2 người',
+    body:
+     'Trong trò chơi bốc từ 1 đến M viên (ai bốc viên cuối thắng):\n' +
+     '• Gọi bước khóa là B = M + 1 (nếu bốc 1..3 thì B = 4; nếu bốc 1..4 thì B = 5).\n' +
+     '• Nếu số viên ban đầu chia cho B dư r ≠ 0: người đi trước bốc ngay r viên để đưa về bội của B, rồi luôn bốc bù (B − k) để thắng tuyệt đối!',
+    example:
+     'Ví dụ: 27 viên sỏi, mỗi lượt bốc 1..4 viên → B = 1 + 4 = 5.\n' +
+     '• 27 = 5 × 5 + 2 ⇒ Người đi trước bốc 2 viên (còn 25), sau đó cứ đối thủ bốc k thì ta bốc (5 − k).',
+    trap:
+     'Sai: Chọn bừa nước đầu tiên rồi bị đối thủ kéo về bội của (M + 1).\n' +
+     'Đúng: Luôn tính số dư của N khi chia cho (M + 1) ngay trước lượt 1.',
+   },
+  ],
+  lifeQuestions: [
+   {place: 'home', q: 'Thử chơi trò bốc 21 que tăm (mỗi lượt 1–3 que) với ba hoặc mẹ: nếu em đi trước và bốc 1 que đầu tiên, ba mẹ có phá được thế thắng của em không?'},
+   {place: 'home', q: 'Đặt 5 cái cốc úp xuống bàn. Nếu mỗi lần chỉ được lật đồng thời ĐÚNG 2 cốc, em có bao giờ làm cả 5 cốc cùng ngửa lên được không? Vì sao?'},
+   {place: 'road', q: 'Quân Mã trên bàn cờ vua mỗi bước nhảy từ ô trắng sang ô đen và ngược lại. Nếu quân Mã nhảy 15 bước từ ô đen, nó đang đứng ở ô màu gì?'},
+   {place: 'school', q: 'Đố bạn cùng bàn bài bàn cờ 8×8 cắt 2 góc đối diện: bạn có mất 10 phút xếp thử trước khi em giải thích bằng 2 dòng Đen–Trắng không?'},
+   {place: 'school', q: 'Nếu lớp có 31 bạn đổi chỗ theo từng cặp (mỗi lượt 2 bạn đổi chỗ cho nhau), sau số lượt lẻ thì có thể tất cả đứng đúng chỗ cũ không?'},
+   {place: 'school', q: 'Ghi các số 1 đến 7 lên bảng, mỗi bước xóa 2 số và viết hiệu của chúng. Vì sao số cuối cùng không thể là 0 (gợi ý: tổng 1..7 = 28 chẵn)?'},
+  ],
+ },
+
+ 'LOG-6-5': {
+  coreIdea:
+   'Tìm Giá trị lớn nhất (GTLN) hay nhỏ nhất (GTNN) là dạng câu 0,5–1 điểm chốt hạ trong hầu hết đề vào 10 công lập và đề Chuyên. Tư duy chuẩn từ Lớp 6 gồm ĐỦ 2 NHỊP: (1) Đánh giá chặn để chứng tỏ không thể vượt ngưỡng đó, và (2) Chỉ ra 1 trường hợp cụ thể đạt dấu bằng!',
+  svg: wrapSvg('Tư duy Cực trị rời rạc · Luôn đủ 2 bước: CHẶN + DẤU BẰNG',
+   '<rect x="30" y="64" width="350" height="154" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">1. Chặn bằng Bình phương / Trị tuyệt đối</text>' +
+   '<text x="48" y="122" font-family="Arial,sans-serif" font-size="14" fill="#1f4638">• Luôn có: (x − a)² ≥ 0 và |x − a| ≥ 0</text>' +
+   '<text x="48" y="150" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#245c3f">• A = (x − 4)² + 7 ≥ 7  (dấu = khi x = 4)</text>' +
+   '<text x="48" y="176" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4d7a">• B = 12 / (|x − 3| + 2) ≤ 12 / 2 = 6 (x = 3)</text>' +
+   '<text x="48" y="202" font-family="Arial,sans-serif" font-size="13" fill="#466357">Tử dương cố định: mẫu càng NHỎ → phân số càng LỚN!</text>' +
+   '<rect x="400" y="64" width="370" height="154" rx="14" fill="#fffdf6" stroke="#c58b2a" stroke-width="2"/>' +
+   '<text x="418" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7c4d14">2. Tổng không đổi → Gần nhau tích CÀNG LỚN</text>' +
+   '<text x="418" y="122" font-family="Arial,sans-serif" font-size="14" fill="#4f3715">Lập 2 số từ {1, 2, 3, 4} để tích LỚN NHẤT:</text>' +
+   '<rect x="418" y="136" width="155" height="62" rx="8" fill="#fdeaea" stroke="#c04747"/>' +
+   '<text x="434" y="162" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#8b2222">42 × 31 = 1302</text>' +
+   '<text x="434" y="184" font-family="Arial,sans-serif" font-size="12.5" fill="#7a2c2c">Cách nhau 11 (nhỏ hơn)</text>' +
+   '<rect x="588" y="136" width="164" height="62" rx="8" fill="#e2f3e6" stroke="#246642" stroke-width="2"/>' +
+   '<text x="602" y="162" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#154d2e">41 × 32 = 1312 ✓</text>' +
+   '<text x="602" y="184" font-family="Arial,sans-serif" font-size="12.5" fill="#1e5e3b">Cách nhau 9 (LỚN NHẤT!)</text>' +
+   '<rect x="30" y="238" width="740" height="144" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
+   '<text x="50" y="268" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">3. Phân bổ cực hạn: 5 số nguyên dương khác nhau tổng 25 → Số lớn nhất tối đa?</text>' +
+   '<text x="50" y="300" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">• Muốn 1 số LỚN HẾT CỠ, hãy ép 4 số còn lại NHỎ HẾT CỠ có thể: 1 + 2 + 3 + 4 = 10.</text>' +
+   '<text x="50" y="328" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#245c3f">• Vậy số lớn nhất ≤ 25 − 10 = 15 (đạt dấu bằng với bộ {1, 2, 3, 4, 15})!</text>' +
+   '<text x="50" y="356" font-family="Arial,sans-serif" font-size="13.5" fill="#9a4a12">⚠ Nguyên tắc tự luận Chuyên 10: Chỉ ra bất đẳng thức mà QUÊN chỉ dấu bằng sẽ mất nửa số điểm!</text>'
+  ),
+  imageWhy:
+   'Sơ đồ so sánh ngay bẫy kinh điển 42 × 31 = 1302 thua 41 × 32 = 1312, đồng thời khắc sâu công thức 2 nhịp của mọi bài cực trị: Chặn + Chỉ dấu bằng.',
+  applications: {
+   math: [
+    'Đặt nền móng trực tiếp cho câu Cực trị / Bất đẳng thức trong đề vào 10 công lập (Hà Nội, TP.HCM) và đề Chuyên (PTNK, KHTN, Sư phạm).',
+    'Kết nối hình học (cùng chu vi thì hình vuông có diện tích lớn nhất) với đại số (tổng không đổi, hai số càng gần nhau tích càng lớn).',
+   ],
+   realWorld: [
+    'Tối ưu diện tích rào vườn với lượng lưới có sẵn, hoặc chia ngân sách sao cho mua được nhiều nhất.',
+    'Tối ưu hóa chi phí vận chuyển, xếp lịch học để đạt hiệu quả cao nhất trong quỹ thời gian cố định.',
+   ],
+  },
+  lessons: [
+   {
+    title: 'Luôn đủ 2 bước: (1) Đánh giá chặn & (2) Chỉ dấu bằng',
+    body:
+     'Hiểu trực quan: Nếu em nói “Điểm cao nhất lớp là 9” thì phải chứng minh được HAI việc:\n' +
+     '• Bước 1 (Chặn): Không ai trong lớp cao hơn 9 điểm (A ≤ 9).\n' +
+     '• Bước 2 (Dấu bằng): Thật sự CÓ ít nhất một bạn đạt 9 điểm.\n' +
+     'Với biểu thức đại số lớp 6, hai công cụ chặn nền tảng nhất là (x − a)² ≥ 0 và |x − a| ≥ 0.',
+    example:
+     'Ví dụ: Tìm GTLN của P = 20 − (n + 2)² với n nguyên.\n' +
+     '• Bước 1 (Chặn): Vì (n + 2)² ≥ 0 nên −(n + 2)² ≤ 0 ⇒ P ≤ 20.\n' +
+     '• Bước 2 (Dấu bằng): P = 20 khi n + 2 = 0 ⇔ n = −2 (là số nguyên ✓).\n' +
+     '• Kết luận: GTLN của P là 20.',
+    trap:
+     'Sai: Quên kiểm tra dấu bằng có xảy ra trong tập cho phép không (ví dụ đề đòi n NGUYÊN DƯƠNG mà dấu bằng lại rơi vào n = −2!).\n' +
+     'Đúng: Luôn kiểm tra nghiệm đạt dấu bằng có thỏa điều kiện đề không; nếu không, chọn số nguyên hợp lệ gần điểm đó nhất!',
+   },
+   {
+    title: 'Quy tắc “Tổng không đổi — Gần nhau tích càng lớn”',
+    body:
+     'Khi tổng a + b cố định, hai số a và b càng gần nhau thì tích a × b càng lớn (tương ứng hình chữ nhật cùng chu vi thì hình gần hình vuông nhất có diện tích lớn nhất!).',
+    example:
+     'Ví dụ: Dùng 4 chữ số 1, 2, 3, 4 lập hai số có 2 chữ số có tích lớn nhất.\n' +
+     '• Đặt 4 và 3 ở hàng chục; 2 và 1 ở hàng đơn vị.\n' +
+     '• Cả (42, 31) và (41, 32) đều có cùng tổng 73! Nhưng 41 và 32 gần nhau hơn (hiệu 9 < 11) ⇒ 41 × 32 = 1312 > 42 × 31 = 1302.',
+    trap:
+     'Sai: Thấy 42 là số lớn nhất nên ghép 42 × 31 mà quên thử 41 × 32.\n' +
+     'Đúng: Khi hai chữ số hàng chục đã cố định, luôn ghép chữ số đơn vị LỚN HƠN vào hàng chục NHỎ HƠN để kéo hai số lại gần nhau!',
+   },
+   {
+    title: 'Kỹ thuật Phân bổ cực hạn cho bài toán tập số',
+    body:
+     'Khi tổng nhiều đại lượng cố định:\n' +
+     '• Muốn 1 đại lượng LỚN NHẤT có thể → ép tất cả các đại lượng còn lại NHỎ NHẤT có thể (chú ý chữ “khác nhau” và “nguyên dương”).\n' +
+     '• Muốn 1 đại lượng NHỎ NHẤT có thể → kéo các đại lượng còn lại lên lớn nhất có thể.',
+    example:
+     'Ví dụ: 5 số nguyên dương khác nhau có tổng 25. Số lớn nhất tối đa là bao nhiêu?\n' +
+     '• 4 số nhỏ nhất khác nhau nguyên dương là 1, 2, 3, 4 (tổng 10).\n' +
+     '• Số lớn nhất ≤ 25 − 10 = 15 (đạt với {1, 2, 3, 4, 15}).',
+    trap:
+     'Sai: Bỏ qua chữ “khác nhau” nên chọn 1, 1, 1, 1 (sai!) hoặc quên “nguyên dương” nên chọn số 0.\n' +
+     'Đúng: Gạch chân ngay hai từ khóa “khác nhau” và “nguyên dương / tự nhiên”.',
+   },
+  ],
+  lifeQuestions: [
+   {place: 'home', q: 'Nếu có 20 m lưới để quây một mảnh vườn hình chữ nhật có cạnh nguyên mét, em chọn dài × rộng bằng bao nhiêu để diện tích lớn nhất?'},
+   {place: 'home', q: 'Mẹ cho 100 nghìn đi siêu thị mua 4 món khác giá (mỗi món ít nhất 10 nghìn, bội số của 5 nghìn). Món đắt nhất em mua được tối đa bao nhiêu nghìn?'},
+   {place: 'road', q: 'Hai chiếc xe cùng đi 12 km với tổng thời gian hai chặng cố định: vì sao đi đều vận tốc thường đỡ tốn xăng hơn lúc vọt cực nhanh lúc dừng hẳn?'},
+   {place: 'school', q: 'Tổng điểm 5 môn của em là 45 (thang 10, có thể trùng nhau). Nếu có một môn bị 7 điểm thì 4 môn còn lại điểm trung bình tối đa là mấy?'},
+   {place: 'school', q: 'Dùng 4 thẻ số 2, 3, 5, 6 lập hai số 2 chữ số: thử đoán nhanh trong 5 giây xem 63 × 52 hay 62 × 53 lớn hơn rồi nhân kiểm chứng!'},
+   {place: 'school', q: 'Nếu 3 bạn làm chung 15 bài tập (mỗi bạn làm khác số bài và ít nhất 1 bài), bạn làm nhiều nhất có thể làm tối đa mấy bài?'},
+  ],
+ },
 };

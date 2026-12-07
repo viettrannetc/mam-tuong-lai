@@ -290,3 +290,25 @@
 .dual-vault-actions{display:flex;flex-wrap:wrap;gap:10px}
 .exit-sources-accordion{margin:18px 0 8px!important}
 @media(max-width:760px){.dual-vault-grid{grid-template-columns:1fr}}
+.country-tabs-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.essay-box{margin:14px 0 4px;padding:14px 16px;border-radius:12px;background:#fffdf6;border:1.5px solid #e3d0a0}
+.essay-box-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.essay-badge{display:inline-block;padding:3px 10px;border-radius:999px;background:#8a5314;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.2px}
+.g6-ready-badge{display:inline-block;padding:3px 10px;border-radius:999px;background:#e1f3e6;color:#185a34;border:1px solid #a8d8b7;font-size:11.5px;font-weight:700}
+.essay-box textarea{width:100%;box-sizing:border-box;margin-top:6px;padding:10px 12px;border-radius:10px;border:1px solid #d5ccb3;font:inherit;font-size:14.5px;background:#fff;resize:vertical}
+.essay-quick-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px}
+.result-card.is-essay{border-left:4px solid #b87a22;background:linear-gradient(180deg,#fffef9,#fff)}
+.rubric-box{margin:12px 0;padding:12px 14px;border-radius:10px;background:#f7fbf4;border:1px solid #cfe0c7}
+.rubric-box b{display:block;margin-bottom:8px;color:#173e34}
+.rubric-list{display:flex;flex-direction:column;gap:7px}
+.rubric-item{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.5;color:#223e33;cursor:pointer}
+.rubric-item input{margin-top:4px;accent-color:#1e6b3f;width:16px;height:16px;flex-shrink:0}
+.essay-self-rate{margin-top:12px;padding-top:12px;border-top:1px dashed #d7e2d1}
+.essay-self-rate-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.essay-rate-btn{padding:7px 12px;border-radius:999px;border:1.5px solid #cbd9c7;background:#fff;color:#1f3e32;font-size:13px;font-weight:600;cursor:pointer;transition:all .12s}
+.essay-rate-btn:hover{background:#f1f7ee;border-color:#4d825f}
+.essay-rate-btn.is-selected{background:#173e34;color:#fff;border-color:#173e34}
+.essay-rate-btn[data-rate="partial"].is-selected{background:#9a5d10;border-color:#9a5d10}
+.essay-rate-btn[data-rate="review"].is-selected{background:#7d3228;border-color:#7d3228}
+.g6-bridge-banner{border-left:4px solid #2a6e4c;background:linear-gradient(180deg,#f5fbf1,#fff)}
+@media(max-width:900px){.country-tabs-4{grid-template-columns:repeat(2,minmax(0,1fr))}}

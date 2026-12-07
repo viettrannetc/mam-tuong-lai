@@ -14,7 +14,11 @@ const reasoningCurriculumRefs = {
   'LOG-5-5': {route: 'learn/G05T08/1', note: 'Bài toán tỉ số phần trăm và tìm toàn thể (giá gốc)'},
   'LOG-5-6': {route: 'learn/G05T07/2', note: 'Chia trường hợp và đếm đủ cấu hình không sót, không lặp'},
   'LOG-6-0': {route: 'learn/G06T04/1', note: 'Tìm BCNN và bài toán chu kỳ gặp lại nhỏ nhất (Toán 6)'},
-  'LOG-6-1': {route: 'learn/G06T01/2', note: 'Phủ định mệnh đề “với mọi” bằng phản ví dụ (Toán 6)'}
+  'LOG-6-1': {route: 'learn/G06T01/2', note: 'Phủ định mệnh đề “với mọi” bằng phản ví dụ (Toán 6)'},
+  'LOG-6-2': {route: 'learn/G06T03/2', note: 'Phân tích thừa số nguyên tố & ước số (Toán 6 · nền Chuyên 10)'},
+  'LOG-6-3': {route: 'learn/G06T01/2', note: 'Chia nhóm / phân hoạch tập hợp & nguyên lý Dirichlet (nền Chuyên 10)'},
+  'LOG-6-4': {route: 'learn/G06T06/1', note: 'Tính chẵn–lẻ, bất biến & quy luật số nguyên (nền Chuyên 10)'},
+  'LOG-6-5': {route: 'learn/G06T02/2', note: 'Lũy thừa không âm & đánh giá cực trị rời rạc (nền Chuyên 10)'}
 };
 function formatReasoningSolution(grade, solution, answer) {
   const s = String(solution || '').trim();
@@ -50,6 +54,9 @@ export function reviewMix(grade, milestone) {
     schedule[0].push([2,4]);
     schedule[1].push([3,4]);
     schedule[grade === 4 ? 4 : 2].push([4,4]);
+  }
+  if (skills.length === 6) {
+    schedule[3].push([5,4]);
   }
   if (skills.length >= 7) {
     schedule[2].push([6,4]);

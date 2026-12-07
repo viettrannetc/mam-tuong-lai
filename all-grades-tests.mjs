@@ -10,6 +10,9 @@ import {generateMathBankExam,hydrateMathBankId} from './dist/math-exam-gen.js';
 import {generateEnglishBankExam,hydrateEnglishBankId} from './dist/english-exam-gen.js';
 import {generateTopicQuickCheck,hydrateTopicQuickCheckId,topicQuickCheckCount} from './dist/topic-quick-checks.js';
 import {EXAM_COUNTRIES_56,OFFICIAL_SCHOOLS_56,OFFICIAL_PAPERS_56,installSchoolExams,schoolExamTarget,paperForSchoolYear,hydrateLegacySchoolExamId} from './dist/school-exams-5to6.js';
+import {EXAM_COUNTRIES_910,OFFICIAL_SCHOOLS_910,OFFICIAL_PAPERS_910,installSchoolExams910,schoolExam910Target,paperForSchool910Year} from './dist/school-exams-9to10.js';
+import {G6_TERM_PERIODS,G6_TERM_SCHOOLS,G6_TERM_PAPERS,installG6TermExams,g6TermTarget,g6TermPapersFor} from './dist/school-exams-g6-term.js';
+import {REASONING_RICH_G56} from './dist/reasoning-rich-g56.js';
 import {englishTests} from './dist/english-tests.js';
 import fs from 'node:fs';
 import {skillsByGrade} from './dist/reasoning-data.js';
@@ -433,4 +436,134 @@ test('Grade 5->6 Official Past Papers Archive (Country -> School -> Year) has 5 
  legacyState.draft = makeDraft('review', 'SCHOOL.SCHOOL-AMS-56', ['AMS56-1', 'TDN56-2'], 30, 1800000000000);
  submitDraft(legacyState, schoolBank, 1800000120000);
  assert.ok(validCourseState(legacyState, schoolBank));
+});
+
+test('Grade 6 has 6 rich reasoning skills including 4 Early Specialized-10 skills with SVGs, 6 verified items each, and milestone mixing', () => {
+ const g6Skills = skillsByGrade[6];
+ assert.equal(g6Skills.length, 6);
+ for (let slot = 0; slot < 6; slot++) {
+  const id = `LOG-6-${slot}`;
+  assert.ok(REASONING_RICH_G56[id]?.svg?.includes('<svg'), `${id} svg`);
+  assert.ok(REASONING_RICH_G56[id]?.lessons?.length >= 3, `${id} lessons`);
+  assert.ok(REASONING_RICH_G56[id]?.lifeQuestions?.length >= 6, `${id} lifeQuestions`);
+  assert.equal(g6Skills[slot].items.length, 6, `${id} items`);
+  for (let i = 0; i < 6; i++) {
+   const q = reasoningBank[`${id}-${i}`];
+   assert.ok(q && answerCorrect(q, q.answers), `${id}-${i}`);
+  }
+ }
+ for (let m = 0; m < 4; m++) {
+  const ids = reviewMix(6, m);
+  assert.ok(ids.length >= 2, `grade 6 milestone ${m}`);
+  for (const qid of ids) assert.ok(reasoningBank[qid], qid);
+ }
+});
+
+test('Grade 9->10 Official Archive (4 countries, 8 schools, 11 papers) supports auto-graded + selfCheck Rubric essays + g6Ready items', () => {
+ assert.equal(EXAM_COUNTRIES_910.length, 4);
+ assert.equal(OFFICIAL_SCHOOLS_910.length, 8);
+ assert.equal(OFFICIAL_PAPERS_910.length, 11);
+ const b910 = {...bank, ...englishCourse.questions};
+ installSchoolExams910(b910);
+ const validRef = route => {
+  if (/^learn\/G0[5-9]T\d{2}\/[012]$/.test(route)) {
+   const [, uid, idx] = route.split('/');
+   return Boolean(allGrades.units[uid]?.lessons?.[Number(idx)]);
+  }
+  if (/^reasoning\/[56]\/\d+$/.test(route)) {
+   const [, g, slot] = route.split('/');
+   return Boolean(skillsByGrade[Number(g)]?.[Number(slot)]);
+  }
+  return false;
+ };
+ let autoCount = 0, essayCount = 0, g6ReadyCount = 0;
+ for (const c of EXAM_COUNTRIES_910) {
+  const cIds = new Set(OFFICIAL_SCHOOLS_910.filter(s => s.country === c.id).map(s => s.id));
+  assert.ok(OFFICIAL_PAPERS_910.some(p => cIds.has(p.schoolId)), `Country ${c.id} has paper`);
+ }
+ for (const p of OFFICIAL_PAPERS_910) {
+  const sch = OFFICIAL_SCHOOLS_910.find(s => s.id === p.schoolId);
+  assert.ok(sch && sch.years.includes(p.year), `${p.id} year in school.years`);
+  assert.equal(paperForSchool910Year(p.schoolId, p.year)?.id, p.id);
+  const t = schoolExam910Target(p.id);
+  assert.equal(t.ids.length, p.items.length);
+  for (const id of t.ids) {
+   const q = b910[id];
+   assert.ok(q && q.officialPastPaper && q.schoolExam910, id);
+   if (q.g6Ready) g6ReadyCount++;
+   if (q.selfCheck) {
+    essayCount++;
+    assert.ok(Array.isArray(q.rubric) && q.rubric.length >= 3, `${id} rubric`);
+    assert.equal(answerCorrect(q, ['__SELF_CHECK__']), false, `${id} must never auto-pass`);
+    assert.equal(answerCorrect(q, ['Tự giải ra giấy']), false, `${id} must never auto-pass`);
+   } else {
+    autoCount++;
+    assert.ok(answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+    assert.ok(!answerCorrect(q, ['']), id);
+   }
+   assert.ok(q.solution.includes('Bước 1'), id);
+   for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
+  }
+  const s = newState();
+  s.draft = makeDraft('review', 'SCHOOL.' + p.id, t.ids, t.minutes, 1800000000000);
+  t.ids.forEach((id, i) => {
+   s.draft.answers[i] = [b910[id].selfCheck ? 'Em đã tự chứng minh ra giấy theo 3 bước: đặt d = UCLN, xét mod 4, và kiểm tra trường hợp biên.'.repeat(4) : b910[id].answers[0].split('|')[0]];
+  });
+  assert.ok(validCourseState(s, b910), `${p.id} draft valid`);
+  submitDraft(s, b910, 1800000120000);
+  assert.ok(validCourseState(s, b910), `${p.id} submitted valid`);
+ }
+ assert.ok(autoCount >= 25 && essayCount >= 5 && g6ReadyCount >= 14, `auto=${autoCount}, essay=${essayCount}, g6=${g6ReadyCount}`);
+});
+
+test('Grade 6 Term Exams Archive (GK1..HK2, 5 schools, 7 papers) verifies all auto-graded & Rubric essay items', () => {
+ assert.equal(G6_TERM_PERIODS.length, 4);
+ assert.equal(G6_TERM_SCHOOLS.length, 5);
+ assert.equal(G6_TERM_PAPERS.length, 7);
+ for (const term of G6_TERM_PERIODS) {
+  assert.ok(g6TermPapersFor(term.id).length >= 1, `Term ${term.id} has paper`);
+ }
+ for (const sch of G6_TERM_SCHOOLS) {
+  assert.ok(G6_TERM_PAPERS.some(p => p.schoolId === sch.id), `School ${sch.id} has paper`);
+ }
+ const bG6 = {...bank, ...englishCourse.questions};
+ installG6TermExams(bG6);
+ const validRef = route => {
+  if (/^learn\/G06T\d{2}\/[012]$/.test(route)) {
+   const [, uid, idx] = route.split('/');
+   return Boolean(allGrades.units[uid]?.lessons?.[Number(idx)]);
+  }
+  if (/^reasoning\/[56]\/\d+$/.test(route)) {
+   const [, g, slot] = route.split('/');
+   return Boolean(skillsByGrade[Number(g)]?.[Number(slot)]);
+  }
+  return false;
+ };
+ let totalQs = 0, essayQs = 0;
+ for (const p of G6_TERM_PAPERS) {
+  const t = g6TermTarget(p.id);
+  assert.equal(t.ids.length, p.items.length);
+  totalQs += t.ids.length;
+  for (const id of t.ids) {
+   const q = bG6[id];
+   assert.ok(q && q.g6TermExam && q.grade === 6, id);
+   if (q.selfCheck) {
+    essayQs++;
+    assert.ok(Array.isArray(q.rubric) && q.rubric.length >= 3, id);
+    assert.equal(answerCorrect(q, ['__SELF_CHECK__']), false, id);
+   } else {
+    assert.ok(answerCorrect(q, [q.answers[0].split('|')[0]]), id);
+    assert.ok(!answerCorrect(q, ['']), id);
+   }
+   assert.ok(q.solution.includes('Bước 1'), id);
+   for (const r of q.refs) assert.ok(validRef(r.route), `${id}:${r.route}`);
+  }
+  const s = newState();
+  s.draft = makeDraft('review', 'SCHOOL.' + p.id, t.ids, t.minutes, 1800000000000);
+  t.ids.forEach((id, i) => { s.draft.answers[i] = [bG6[id].selfCheck ? 'Đã giải ra giấy' : bG6[id].answers[0].split('|')[0]]; });
+  submitDraft(s, bG6, 1800000120000);
+  assert.ok(validCourseState(s, bG6), p.id);
+ }
+ assert.equal(totalQs, 47);
+ assert.equal(essayQs, 3);
 });
