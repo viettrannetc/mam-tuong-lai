@@ -70,3 +70,16 @@ Transition stages at5→6,9→10,12→university include originalMathpractice pa
 - Đã thực hiện kiểm thử mù (blind testing) bằng trình duyệt trên các cổng QA cô lập cho 6 lớp trọng điểm (`1, 4, 5, 6, 9, 12`) theo ma trận `Device (Mobile 390×844 / Tablet 768×1024 / Laptop 1366×768) × Học lực × Tính cách`.
 - Đã sửa đồng bộ: đồng hồ đếm giờ dạng pill cố định không che đề trên mobile, breakpoint tablet `<= 820px` (bỏ sticky sidebar), sửa lỗi console `learning-app.js:30`, bỏ ô text thừa dưới câu trắc nghiệm, thêm nút bấm `<, >, =` (Lớp 1) và `Đúng`/`Sai` 4 ý (Lớp 12), chấp nhận đơn vị đo quen thuộc khi chấm đáp số (`6 cm`, `5,4 nghìn đồng`), tách phương pháp `VN-MATH-EXAMS` khỏi Tiếng Anh, phân loại `method` tự động trong `math-exam-gen.js`, lọc đúng lớp cho `english-exam-gen.js` và `VN6-*`, chấp nhận `have|need` ở `CAM-6`, sửa `clean()` không tách biến đại số (`2x`), chuẩn hóa ký hiệu tập hợp `{...}`, sửa tia số `0..10` cho `G01T02.svg`, hình `M01.svg` Lớp 4 và lỗi toán học ở `G12T01`.
 - Chạy lại toàn bộ `build_course.py`, `build_all_grades.py`, `review_evidence.py` và bộ kiểm tra Node: **44/44 test đạt**.
+
+## Cập nhật 2026-12-07 → 2026-12-09 · Hoàn thiện 12 lớp, Kho đề bên thứ 3 & Phiêu lưu Pilot Lớp 5–6
+- **Chuẩn flagship trọn bộ 12 lớp (1→12):** 245/245 chủ đề (173 Toán + 72 Tiếng Anh) đều có `pilotLayout` Overview (`overviews-g14.js`, `overviews-g79.js`, `overviews-g1012.js`), 10 câu hỏi đời sống/chủ đề, 10 đề Quick-Check/chủ đề (2.450 đề trong `topic-quick-checks.js`), Kho 500 đề Toán & Tiếng Anh cho cả 12 lớp (`math-exam-gen.js`, `english-exam-gen.js`) và 38/38 kỹ năng Tư duy suy luận có SVG riêng (`reasoning-rich-all.js`).
+- **Kho đề chính thức bên thứ 3 (858 câu thật kiểm toán Python 100%, khóa chuẩn bằng unit test):**
+  - Đại học 2005–2025 (`school-exams-uni.js`, `-ka.js`, `-kb.js`, `-thpt.js`): **31/31 năm** (10 Khối A · 89 câu, 10 Khối B đủ 2007 & 2009 · 80 câu, 11 THPT · 138 câu gồm trọn 22 câu 3 phần mới năm 2025) = **307 câu**.
+  - Tuyển sinh 9→10 (`school-exams-9to10.js`): **11 đề · 91 câu** (7–10 câu/đề, 51 câu gắn nhãn 🌱 Lớp 6 giải thử được).
+  - Lớp 6 Giữa kỳ & Học kỳ (`school-exams-g6-term.js`): **7 đề · 63 câu** (7–16 câu/đề).
+  - Tuyển sinh 5→6 (`school-exams-5to6.js`, `school-exams-5to6-more.js`): **48 đề · 367 câu** (100% đề ≥ 6 câu).
+  - Đấu trường Đường lên đỉnh Olympia (`olympia-arena.js`): **3 gói · 30 câu thật** + Bản đồ 4 hạng mục cải tiến chương trình.
+- **Chế độ Phiêu lưu tương tác Pilot Lớp 5 & Lớp 6 (`dist/adventure-engine.js`, `dist/adventure.css`):**
+  - 2 nhiệm vụ tương tác trực tiếp trên hình động SVG (`#adventure/5` & `#adventure/6`), 5 chặng/lớp + bản đồ di chuyển + Cây Mầm lớn dần nở hoa + âm thanh Web Audio offline + lưu tách biệt tại `mam_adventure_pilot_v1`.
+  - Hiện mới phủ 5/14 topic Lớp 5 và 5/14 topic Lớp 6. Xem bản đồ khoảng trống và spec viết kịch bản tiếp cho ChatGPT/Codex tại `CODEX-HANDOVER-ADVENTURE.md` và quy tắc phát triển tại `AGENTS.md`.
+- **Kiểm thử hiện tại:** **56/56 unit tests PASS** (`node --test learning-tests.mjs deep-tests.mjs year-tests.mjs course-tests.mjs all-grades-tests.mjs`) + Browser QA độc lập PASS 100%.
