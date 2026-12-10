@@ -1,6 +1,5 @@
-// Tùy chọn: nếu muốn bản online (GitHub Pages) tự gửi góp ý về Google Sheet / Formspree,
-// chỉ cần dán URL nhận POST JSON vào biến dưới đây. Để trống khi chỉ dùng local + chép gửi Zalo.
-export const FEEDBACK_ENDPOINT = '';
+// Endpoint Google Apps Script nhận góp ý trực tiếp từ bản online (GitHub Pages) về Google Sheet.
+export const FEEDBACK_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9E-hCE78d5ps-zhv1F4lzslLByUqPYyCfINCLSjniCxwRQFZET9KqIo0WGDtQqYrx/exec';
 export const FEEDBACK_KEY = 'mam.feedback.v1';
 
 const TAGS = [
@@ -43,6 +42,50 @@ function saveLocal(list) {
   try {
     localStorage.setItem(FEEDBACK_KEY, JSON.stringify(list.slice(-200)));
   } catch {}
+}
+
+async function postToEndpoint(payload) {
+  if (!FEEDBACK_ENDPOINT) return false;
+  try {
+    const res = await fetch(FEEDBACK_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+    if (!res.ok) return false;
+    try {
+      const data = await res.json();
+      return data?.ok !== false;
+    } catch {
+      return true;
+    }
+  } catch {
+    return false;
+  }
+}
+
+let syncRunning = false;
+async function syncPendingFeedback() {
+  if (syncRunning || !FEEDBACK_ENDPOINT) return 0;
+  const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  if (isLocal) return 0;
+  const all = loadLocal();
+  const pendingIdx = [];
+  all.forEach((rec, i) => { if (rec && !rec.synced) pendingIdx.push(i); });
+  if (!pendingIdx.length) return 0;
+  syncRunning = true;
+  try {
+    const batch = pendingIdx.map(i => all[i]);
+    const ok = await postToEndpoint(batch);
+    if (ok) {
+      pendingIdx.forEach(i => { all[i].synced = true; });
+      saveLocal(all);
+      return pendingIdx.length;
+    }
+    return 0;
+  } finally {
+    syncRunning = false;
+  }
 }
 
 export function initFeedback(getContext) {
@@ -146,17 +189,19 @@ export function initFeedback(getContext) {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(rec)
           });
-          if (res.ok) remoteSaved = 'Đã lưu thẳng vào tệp feedback/pilot-feedback.jsonl trong thư mục dự án.';
+          if (res.ok) {
+            rec.synced = true;
+            saveLocal(all);
+            remoteSaved = 'Đã lưu thẳng vào tệp feedback/pilot-feedback.jsonl trong thư mục dự án.';
+          }
         } catch {}
       } else if (FEEDBACK_ENDPOINT) {
-        try {
-          const res = await fetch(FEEDBACK_ENDPOINT, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(rec)
-          });
-          if (res.ok) remoteSaved = 'Đã gửi góp ý thành công.';
-        } catch {}
+        const syncedNow = await syncPendingFeedback();
+        if (syncedNow > 0) {
+          remoteSaved = syncedNow > 1
+            ? `Đã gửi thẳng góp ý này (cùng ${syncedNow - 1} góp ý cũ chưa gửi) về bảng theo dõi của Mầm!`
+            : 'Đã gửi thẳng về bảng theo dõi của Mầm — cảm ơn bạn rất nhiều!';
+        }
       }
 
       const chatText = formatFeedbackForChat(rec);
@@ -184,4 +229,5 @@ export function initFeedback(getContext) {
   };
 
   fab.onclick = openModal;
+  setTimeout(() => { syncPendingFeedback(); }, 1500);
 }
