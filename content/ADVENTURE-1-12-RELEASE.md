@@ -68,4 +68,11 @@ Giữ `mam_adventure_pilot_v1`, các ID và cấu trúc lưu lớp 5–6. Mỗi 
 
 Đích đã được chủ dự án cho phép: repo `viettrannetc/mam-tuong-lai`, nhánh `main`, GitHub Pages hiện có tại `https://viettrannetc.github.io/mam-tuong-lai/`. Workflow `.github/workflows/pages.yml` kiểm thử trước khi tải đúng thư mục `dist` lên Pages. Không tạo website hoặc repo thay thế.
 
-Trạng thái xuất bản và kiểm tra public được cập nhật sau khi workflow hoàn tất. Lệnh kiểm public dùng cùng kịch bản giao diện với `--base` và một chặng đại diện mỗi lớp, kết hợp đối chiếu hash tài nguyên; không suy public thành công chỉ từ việc push Git.
+**Đã xuất bản và kiểm tra thành công ngày 10/12/2026.** Commit triển khai mã ứng dụng: `77990eb581ca3d53e36cfe956a25a386fb774df6`; [workflow Pages đã đạt](https://github.com/viettrannetc/mam-tuong-lai/actions/runs/48442163527).
+
+- Trang thật: [Mầm trên GitHub Pages](https://viettrannetc.github.io/mam-tuong-lai/#adventure/1). Chọn “Đổi lớp” để mở đủ 1–12; từng lớp cũng có điểm vào từ lộ trình.
+- `python -X utf8 content/verify_adventure_pages.py`: định danh bản phát hành cùng **7/7 hash tài nguyên chính khớp** bản đã kiểm thử. Báo cáo `adventure-qa/report-public-assets.json`.
+- Chạy lại giao diện trên URL public với `--base` và 12 chặng đại diện đủ 12 lớp: desktop **12 chặng/14 bước**, mobile **12 chặng/14 bước**, tất cả đạt; không lỗi console, trang hoặc tải tài nguyên. Có thử sai→sửa, tải lại, bàn phím và bảo toàn dữ liệu trong hồ sơ thử riêng. Báo cáo `adventure-qa/report-public.json`.
+- Bản phát hành: `mam-adventure-1-12-2026-12-10`. Các commit ghi bổ sung báo cáo sau triển khai không thay đổi các hash tài nguyên này.
+
+Tiến độ vẫn lưu theo trình duyệt và địa chỉ web. Dữ liệu từ `127.0.0.1` không tự chuyển sang GitHub Pages; bản mới giữ dữ liệu sẵn có trên từng địa chỉ, không tự di chuyển hoặc xóa chúng.

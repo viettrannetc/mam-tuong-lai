@@ -112,3 +112,5 @@ Có bộ chọn đủ 12 lớp trong game và điểm vào từ lộ trình từ
 **Kiểm tra:** 279 kiểm toán số học/đại số đạt; 60/60 unit tests; desktop và mobile mỗi bản đi đủ 175 chặng/209 bước, không lỗi console/trang/tải tài nguyên. Sau sửa hình, 23 chặng liên quan được thử lại cả hai kích thước. Phủ mã chủ đề không đồng nghĩa luyện hết mọi dạng bài hoặc chứng nhận thành thạo; Phiêu lưu Tiếng Anh chưa thuộc phạm vi này.
 
 Chủ dự án đã yêu cầu xuất bản lên GitHub Pages hiện có. Xem [báo cáo triển khai và trạng thái public](content/ADVENTURE-1-12-RELEASE.md). Workflow Pages đã có kiểm thử chặn lỗi trước khi xuất bản; `adventure-release.json` dùng đối chiếu đúng phiên bản public.
+
+**Đã lên GitHub Pages ngày 10/12/2026:** [Mở Phiêu lưu lớp 1–12](https://viettrannetc.github.io/mam-tuong-lai/#adventure/1). Workflow triển khai thành công, 7/7 hash tài nguyên public khớp bản đã kiểm; đi thử trực tiếp 12 chặng đại diện đủ 12 lớp trên desktop/mobile (14 bước mỗi bản), không lỗi trang/console/tải tài nguyên. Chi tiết và báo cáo public ở tài liệu phát hành liên kết phía trên.

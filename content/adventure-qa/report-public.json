@@ -1,0 +1,220 @@
+{
+  "origin": "https://viettrannetc.github.io/mam-tuong-lai",
+  "scope": [
+    "g1-world-01",
+    "g10-world-01",
+    "g11-world-01",
+    "g12-world-12",
+    "g2-world-01",
+    "g3-world-01",
+    "g4-world-01",
+    "g5-pizza",
+    "g6-elevator",
+    "g7-world-01",
+    "g8-world-01",
+    "g9-world-01"
+  ],
+  "viewports": [
+    {
+      "device": "desktop",
+      "stages_passed": 12,
+      "steps_passed": 14,
+      "checks": [
+        {
+          "stage": "g1-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-pizza",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-elevator",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "stages_passed": 12,
+      "steps_passed": 14,
+      "checks": [
+        {
+          "stage": "g1-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-pizza",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-elevator",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network_errors": [],
+  "screenshots": [
+    "public-desktop-g1-world-01-step1.png",
+    "public-desktop-g2-world-01-step1.png",
+    "public-desktop-g3-world-01-step1.png",
+    "public-desktop-g4-world-01-step1.png",
+    "public-desktop-g5-pizza-step1.png",
+    "public-desktop-g5-pizza-step2.png",
+    "public-desktop-g6-elevator-step1.png",
+    "public-desktop-g6-elevator-step2.png",
+    "public-desktop-g7-world-01-step1.png",
+    "public-desktop-g8-world-01-step1.png",
+    "public-desktop-g9-world-01-step1.png",
+    "public-desktop-g10-world-01-step1.png",
+    "public-desktop-g11-world-01-step1.png",
+    "public-desktop-g12-world-12-step1.png",
+    "public-mobile-g1-world-01-step1.png",
+    "public-mobile-g2-world-01-step1.png",
+    "public-mobile-g3-world-01-step1.png",
+    "public-mobile-g4-world-01-step1.png",
+    "public-mobile-g5-pizza-step1.png",
+    "public-mobile-g5-pizza-step2.png",
+    "public-mobile-g6-elevator-step1.png",
+    "public-mobile-g6-elevator-step2.png",
+    "public-mobile-g7-world-01-step1.png",
+    "public-mobile-g8-world-01-step1.png",
+    "public-mobile-g9-world-01-step1.png",
+    "public-mobile-g10-world-01-step1.png",
+    "public-mobile-g11-world-01-step1.png",
+    "public-mobile-g12-world-12-step1.png"
+  ],
+  "extra_checks": [
+    "SVG keyboard Enter",
+    "unfinished draft reload",
+    "one-click submit after typing",
+    "legacy awards preserved without skipping new content",
+    "malformed storage preserved",
+    "SVG text bounding boxes",
+    "focus stays in activity"
+  ],
+  "passed": true,
+  "temporary_server_stopped": false
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://viettrannetc.github.io/mam-tuong-lai/",
+  "release": "mam-adventure-1-12-2026-12-10",
+  "checked_at_utc": "2026-12-10T00:46:30.871432+00:00",
+  "assets": [
+    {
+      "asset": "adventure-engine.js",
+      "sha256": "9e0c47bad9fb7c39dd098eb1ab62dd3d341b5cf729bdcd2db7411876b635f9ab",
+      "passed": true
+    },
+    {
+      "asset": "adventure-content.js",
+      "sha256": "c1f73ef9ae70c78fe61d5d1a801ab43fcbc522e114ca011d0d85da3f5d314303",
+      "passed": true
+    },
+    {
+      "asset": "adventure-scenes.js",
+      "sha256": "2c504ff3aeb4fc0f3695780f789fd11584a97a4f94dcbb2160edd58734e3e5e4",
+      "passed": true
+    },
+    {
+      "asset": "adventure-worlds.js",
+      "sha256": "5463032413e395a2d02879c19a150048cde230cf9ed20fe4b41b34c92b786380",
+      "passed": true
+    },
+    {
+      "asset": "adventure-world-scenes.js",
+      "sha256": "cd0449421e70aab7eb5052cb085c0c33a1b6560c7e5d62089dd35396cfb15e8a",
+      "passed": true
+    },
+    {
+      "asset": "course-app.js",
+      "sha256": "b7a006ce4d763775f1d2302a5620ad05911153efd363bf1722f3a201f00764fd",
+      "passed": true
+    },
+    {
+      "asset": "adventure.css",
+      "sha256": "4db2b00001e250f066b73340898eabbf5a9b231144867d158f603aa3500d09bc",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
