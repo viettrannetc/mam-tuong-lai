@@ -83,3 +83,32 @@ Transition stages at5→6,9→10,12→university include originalMathpractice pa
   - 2 nhiệm vụ tương tác trực tiếp trên hình động SVG (`#adventure/5` & `#adventure/6`), 5 chặng/lớp + bản đồ di chuyển + Cây Mầm lớn dần nở hoa + âm thanh Web Audio offline + lưu tách biệt tại `mam_adventure_pilot_v1`.
   - Hiện mới phủ 5/14 topic Lớp 5 và 5/14 topic Lớp 6. Xem bản đồ khoảng trống và spec viết kịch bản tiếp cho ChatGPT/Codex tại `CODEX-HANDOVER-ADVENTURE.md` và quy tắc phát triển tại `AGENTS.md`.
 - **Kiểm thử hiện tại:** **56/56 unit tests PASS** (`node --test learning-tests.mjs deep-tests.mjs year-tests.mjs course-tests.mjs all-grades-tests.mjs`) + Browser QA độc lập PASS 100%.
+
+## Cập nhật 2026-12-09 · Review và bổ sung kịch bản phiêu lưu lớp 5–6
+
+- Bản [Kịch bản phiêu lưu Toán lớp 5 và lớp 6](ADVENTURE-STORY-G5-G6.md) gồm 3 chương × 5 chặng/lớp: biên tập 10 chặng cũ, bổ sung 20 chặng mới, ánh xạ đủ 14/14 chủ đề mỗi lớp trong danh mục hiện hành. Mỗi chặng có lời thoại, thao tác trên hình, phản hồi đúng/sai, gợi ý và lời giải đối chiếu.
+- Đã chỉnh ở cấp kịch bản các điểm chưa hợp lý: trả tiền mới mở cổng nhà, dùng diện tích để kết luận vừa hình, tốc độ không gắn đáp án, thiếu phân số âm/nguyên tố/ƯCLN; thêm mạch truyện nối cả ba chương và giới hạn phát biểu về xác suất.
+- Trạng thái: **kịch bản chờ chủ dự án duyệt trước khi code**, game vẫn là Pilot 5 chặng/lớp. Phủ mã chủ đề chưa có nghĩa đủ mọi dạng bài hay thành thạo chương trình.
+- Kiểm tra riêng kịch bản: `python content/validate_adventure_story.py` — **47 kiểm tra số học/cấu trúc đạt**, báo cáo `content/adventure-story-audit.json`. Mã chạy, giao diện và dữ liệu người học không đổi trong lần biên tập này.
+
+## Cập nhật 2026-12-09 · Đã triển khai đủ phiêu lưu lớp 5–6
+
+Chủ dự án đã duyệt đưa kịch bản vào web và cho phép thêm tình huống/nhân vật nối truyện. Bản cục bộ hiện có **6 chương, 30 chặng, 64 bước tương tác bắt buộc**, đủ 14/14 chủ đề Toán mỗi lớp. Đây là độ phủ chủ đề của ứng dụng, không phải chứng nhận học sinh thành thạo hoặc đã luyện hết mọi dạng bài.
+
+- Lớp 5: Chiều trước ngày hội → Hội chợ và bếp bánh → Xưởng vườn Mầm; có robot xe kéo Nếp.
+- Lớp 6: Bản đồ trong thư viện → Trạm quan sát dưới mặt nước → Xưởng thành phố đối xứng; có robot khảo sát Rêu.
+- Mỗi chương có mở truyện, mỗi chặng có kết quả dẫn tới nhiệm vụ tiếp theo; lời thoại ngắn, thao tác trên hình, gợi ý tăng dần và lời giải mở chủ động sau khi thử nộp. Đã sửa hình thang/tam giác, khai triển hộp, ghép quạt tròn, cấu hình kề bù, lưới đối xứng và chú giải biểu đồ.
+- Route `#adventure/5` và `#adventure/6` có bộ chọn ba chương; route trực tiếp `#adventure/<grade>/<missionId>`. Học lý thuyết rồi quay về đúng chặng; nháp được lưu qua tải lại.
+- Giữ khóa `mam_adventure_pilot_v1`, huy hiệu Pilot cũ và các ID cũ. Bản ghi mới dùng phiên bản 2 theo chương, không tự cho qua nội dung mới từ huy hiệu cũ; không ghi vào điểm học thuật.
+- **Kiểm tra toán:** 47 kiểm toán số học/cấu trúc đạt; **kiểm thử:** 60/60 đạt; **trình duyệt:** desktop và mobile mỗi bản đủ 30 chặng/64 bước, không lỗi console, trang hay tải tài nguyên. Có thử sai→sửa, bàn phím, lưu nháp/tải lại, quay từ bài học và giữ dữ liệu cũ/hỏng.
+- Xem [báo cáo triển khai](content/ADVENTURE-RELEASE-REVIEW.md), [kịch bản](ADVENTURE-STORY-G5-G6.md), [báo cáo browser QA](content/adventure-qa/report.json). Mã chính: `adventure-content.js`, `adventure-scenes.js`, `adventure-engine.js`; lời thoại sinh từ kịch bản bằng `python content/build_adventure_story.py`. Lần này chưa commit/push hoặc cập nhật GitHub Pages.
+
+## Cập nhật 2026-12-10 · Phiêu lưu Toán đủ lớp 1–12
+
+Theo yêu cầu chủ dự án, đã mở rộng Phiêu lưu thành **12 hành trình, 39 chương, 175 chặng, 209 bước**, có nhiệm vụ cho đúng **173/173 chủ đề Toán** hiện hành. Giữ tiến độ và các chương lớp 5–6, thêm 145 chặng cho 10 lớp còn lại. Lớp 4 có 5 chương để đủ 22 chủ đề, lớp 11 có 4 chương để đủ 16 chủ đề; không ép thiếu vào 15 chặng/lớp.
+
+Có bộ chọn đủ 12 lớp trong game và điểm vào từ lộ trình từng lớp: `#adventure/1` … `#adventure/12`. Nguồn mới ở `content/build_adventure_worlds.py`, hình ở `dist/adventure-world-scenes.js`; mô hình phù hợp độ tuổi, từ nhặt hạt/bó chục/đồng hồ đến đồ thị, Oxyz và tích phân. Mỗi chương có bối cảnh và các tình huống nối nhiệm vụ.
+
+**Kiểm tra:** 279 kiểm toán số học/đại số đạt; 60/60 unit tests; desktop và mobile mỗi bản đi đủ 175 chặng/209 bước, không lỗi console/trang/tải tài nguyên. Sau sửa hình, 23 chặng liên quan được thử lại cả hai kích thước. Phủ mã chủ đề không đồng nghĩa luyện hết mọi dạng bài hoặc chứng nhận thành thạo; Phiêu lưu Tiếng Anh chưa thuộc phạm vi này.
+
+Chủ dự án đã yêu cầu xuất bản lên GitHub Pages hiện có. Xem [báo cáo triển khai và trạng thái public](content/ADVENTURE-1-12-RELEASE.md). Workflow Pages đã có kiểm thử chặn lỗi trước khi xuất bản; `adventure-release.json` dùng đối chiếu đúng phiên bản public.

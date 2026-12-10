@@ -9,7 +9,7 @@ import {EXAM_COUNTRIES_910, OFFICIAL_SCHOOLS_910, OFFICIAL_PAPERS_910, installSc
 import {G6_TERM_PERIODS, G6_TERM_SCHOOLS, G6_TERM_PAPERS, installG6TermExams, g6TermTarget, g6TermPapersFor} from './school-exams-g6-term.js';
 import {UNI_TRACKS_12, OFFICIAL_PAPERS_UNI, installUniExams, uniExamTarget, paperForUniTrackYear} from './school-exams-uni.js';
 import {OLYMPIA_CURRICULUM_UPGRADES, OLYMPIA_PACKS, installOlympiaPacks, olympiaTarget} from './olympia-arena.js';
-import {ADVENTURE_MISSIONS, renderAdventureBanner, renderAdventureSession, createAdventureSession, handleAdventureAction} from './adventure-engine.js';
+import {ADVENTURE_MISSIONS, renderAdventureBanner, renderAdventureSession, createAdventureSession, handleAdventureAction, rememberAdventureSession, renderAdventureReturnLink, loadAdventureProgress} from './adventure-engine.js';
 import {OVERVIEWS_G14} from './overviews-g14.js';
 import {OVERVIEWS_G79} from './overviews-g79.js';
 import {OVERVIEWS_G1012} from './overviews-g1012.js';
@@ -41,7 +41,7 @@ const schoolPaperBackLabel=paper=>paper?.id?.startsWith('OLY-')?'Đấu trườn
 const hydrateBankId=(id,b)=>{hydrateMathBankId(id,b);hydrateEnglishBankId(id,b);hydrateTopicQuickCheckId(id,b);hydrateLegacySchoolExamId(id,b)};
 const openPilotLessons=new Set();
 const adventureSessions={};
-function getAdventureSession(g){if(!adventureSessions[g])adventureSessions[g]=createAdventureSession(g);return adventureSessions[g]}
+function getAdventureSession(g,id){const key=g+'/'+(id||ADVENTURE_MISSIONS[g]?.id||'');if(!adventureSessions[key])adventureSessions[key]=createAdventureSession(g,id);const p=loadAdventureProgress();if(adventureSessions[key]&&!p.storageBlocked)adventureSessions[key].muted=Boolean(p.muted);return adventureSessions[key]}
 let profiles={active:'default',list:[{id:'default',name:'Hồ sơ chính',grade:4}]};
 try{const rawP=localStorage.getItem(PROFILES_KEY);if(rawP){const p=JSON.parse(rawP);if(p&&Array.isArray(p.list)&&p.list.length&&p.list.every(x=>x&&typeof x.id==='string'&&typeof x.name==='string')){profiles={active:p.list.some(x=>x.id===p.active)?p.active:p.list[0].id,list:p.list}}}}catch{}
 const saveProfiles=()=>{try{localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles))}catch{}};
@@ -647,7 +647,7 @@ export function renderYear(r){
  syncGrade(r);if(r.startsWith('grade/'))r='year';
  if(legacy(r))return legacyRender(r==='year-legacy'?'year-progress':r);
  if(state.draft&&(r.startsWith('learn/')||r.startsWith('english-lesson/')||r.startsWith('reasoning/')||r.startsWith('english-challenge/')||r.startsWith('methods')||(r.startsWith('topic/')&&r.endsWith('/theory'))||(r.startsWith('english-unit/')&&r.endsWith('/theory'))||(r.startsWith('english-topic/')&&r.endsWith('/theory')))){state.draft.supported=true;save()}
- let html=r.startsWith('adventure/')?renderAdventureSession(Number(r.split('/')[1])||5,getAdventureSession(Number(r.split('/')[1])||5)):r==='intl-exams'?intlExamsPage():r==='olympia'?olympiaPage():r.startsWith('term-exams/')?g6TermExamsPage():r.startsWith('school-exam/')?assessment('review','SCHOOL.'+r.split('/')[1]):r.startsWith('quick-check/')?assessment('check','QUICK.'+r.split('/')[1]+'.'+(r.split('/')[2]||'1')):r.startsWith('english-bank-exam/')?assessment('review','EN_GEN.'+r.split('/').slice(1).join('.')):r.startsWith('math-bank-exam/')?assessment('review','MATH_GEN.'+r.split('/').slice(1).join('.')):r.startsWith('english-exam/')?assessment('review','EN_PACK.'+r.split('/')[1]):r.startsWith('english-review/')?assessment('review','EN_REV.'+r.split('/')[1]+'.'+r.split('/')[2]):r.startsWith('english-unit/')?englishUnitPage(r.split('/')[1],r.split('/')[2]||'theory'):r.startsWith('english-lesson/')?englishLessonPage(r.split('/')[1],+r.split('/')[2]||0):r.startsWith('math-exam/')?assessment('review','MATH_PACK.'+r.split('/')[1]):r.startsWith('intl-test/')?assessment('review','INTL.'+r.split('/')[1]):r.startsWith('reasoning/')?reasoningPage(selectedGrade,r.split('/')[2],state.attempts):r.startsWith('english-challenge/')?tabs('english')+englishChallengeTab(selectedGrade):r.startsWith('exit-test/')?assessment('review','EXIT.'+r.split('/')[1]):r.startsWith('exit/')?exitPage(Number(r.split('/')[1])):r==='english'?englishPage():r==='english-tests'||r==='english-tests/vault'?englishPage(true):r.startsWith('english-topic/')?englishTopic(r.split('/')[1],r.split('/')[2]):r.startsWith('english-test/')?assessment('review','EN1.'+r.split('/')[1]):r==='english-result'?resultPage():r==='math-tests'||r==='math-tests/vault'?mathTestsPage():r.startsWith('topic/')?topicPage(r.split('/')[1],r.split('/')[2],r.split('/')[3]):r==='year'?overview():r==='sources'?sourcesPage():r==='family'?familyPage():r.startsWith('unit/')?unitPage(r.split('/')[1]):r.startsWith('learn/')?lessonPage(r.split('/')[1],+r.split('/')[2]||0):r.startsWith('methods')?methodsPage(r.split('/')[1]):r.startsWith('practice/')?practicePage(r.split('/')[1]):r.startsWith('solve/')?assessment('practice',r.split('/')[1]):r.startsWith('check/')?assessment('check',r.split('/')[1]):r.startsWith('recall/')?assessment('recall',r.split('/')[1]):r.startsWith('review-test/')?assessment('review',r.split('/')[1]):r.startsWith('review/')?reviewPage(r.split('/')[1],r.split('/')[2]):r==='course-result'?resultPage():progressPage(r.split('/')[1]);
+ let html=r.startsWith('adventure/')?renderAdventureSession(Number(r.split('/')[1]),getAdventureSession(Number(r.split('/')[1]),r.split('/')[2]),r.split('/')[2]):r==='intl-exams'?intlExamsPage():r==='olympia'?olympiaPage():r.startsWith('term-exams/')?g6TermExamsPage():r.startsWith('school-exam/')?assessment('review','SCHOOL.'+r.split('/')[1]):r.startsWith('quick-check/')?assessment('check','QUICK.'+r.split('/')[1]+'.'+(r.split('/')[2]||'1')):r.startsWith('english-bank-exam/')?assessment('review','EN_GEN.'+r.split('/').slice(1).join('.')):r.startsWith('math-bank-exam/')?assessment('review','MATH_GEN.'+r.split('/').slice(1).join('.')):r.startsWith('english-exam/')?assessment('review','EN_PACK.'+r.split('/')[1]):r.startsWith('english-review/')?assessment('review','EN_REV.'+r.split('/')[1]+'.'+r.split('/')[2]):r.startsWith('english-unit/')?englishUnitPage(r.split('/')[1],r.split('/')[2]||'theory'):r.startsWith('english-lesson/')?englishLessonPage(r.split('/')[1],+r.split('/')[2]||0):r.startsWith('math-exam/')?assessment('review','MATH_PACK.'+r.split('/')[1]):r.startsWith('intl-test/')?assessment('review','INTL.'+r.split('/')[1]):r.startsWith('reasoning/')?reasoningPage(selectedGrade,r.split('/')[2],state.attempts):r.startsWith('english-challenge/')?tabs('english')+englishChallengeTab(selectedGrade):r.startsWith('exit-test/')?assessment('review','EXIT.'+r.split('/')[1]):r.startsWith('exit/')?exitPage(Number(r.split('/')[1])):r==='english'?englishPage():r==='english-tests'||r==='english-tests/vault'?englishPage(true):r.startsWith('english-topic/')?englishTopic(r.split('/')[1],r.split('/')[2]):r.startsWith('english-test/')?assessment('review','EN1.'+r.split('/')[1]):r==='english-result'?resultPage():r==='math-tests'||r==='math-tests/vault'?mathTestsPage():r.startsWith('topic/')?renderAdventureReturnLink(r.split('/')[1])+topicPage(r.split('/')[1],r.split('/')[2],r.split('/')[3]):r==='year'?overview():r==='sources'?sourcesPage():r==='family'?familyPage():r.startsWith('unit/')?unitPage(r.split('/')[1]):r.startsWith('learn/')?lessonPage(r.split('/')[1],+r.split('/')[2]||0):r.startsWith('methods')?methodsPage(r.split('/')[1]):r.startsWith('practice/')?practicePage(r.split('/')[1]):r.startsWith('solve/')?assessment('practice',r.split('/')[1]):r.startsWith('check/')?assessment('check',r.split('/')[1]):r.startsWith('recall/')?assessment('recall',r.split('/')[1]):r.startsWith('review-test/')?assessment('review',r.split('/')[1]):r.startsWith('review/')?reviewPage(r.split('/')[1],r.split('/')[2]):r==='course-result'?resultPage():progressPage(r.split('/')[1]);
  if(r==='family'||r==='year-progress')html=measurableProgress(selectedGrade,state.attempts)+reasoningEvidence(selectedGrade,state.attempts)+englishCourseEvidence(selectedGrade,state.attempts)+html;
  const d=state.draft,showResume=d&&r!==sessionRoute(d);return (warning?`<p class="warning" role="alert">${warning}</p>`:'')+(showResume?`<div class="resume-banner"><span>Đang làm ${d.mode==='practice'?'câu luyện':'bài tính giờ'} · câu ${d.index+1}/${d.ids.length}${d.deadline?' · đồng hồ vẫn chạy':''}</span>${a('Tiếp tục',sessionRoute(d),true)}</div>`:'')+html;
 }
@@ -674,16 +674,41 @@ export function bindYear(r,render){
  document.querySelectorAll('[data-g6-term]').forEach(b=>b.onclick=()=>{selectedG6Term=b.dataset.g6Term;render()});
  document.querySelectorAll('[data-unitrack]').forEach(b=>b.onclick=()=>{selectedUniTrack=b.dataset.unitrack;render()});
  if(r.startsWith('adventure/')){
-  const advG=Number(r.split('/')[1])||5,sess=getAdventureSession(advG);
-  document.querySelectorAll('[data-adv-action]').forEach(el=>{
-   const run=()=>{handleAdventureAction(sess,el.dataset.advAction,el.dataset.advVal);render()};
+  const advG=Number(r.split('/')[1]),sess=getAdventureSession(advG,r.split('/')[2]);
+  const bindAdvActions=(root=document)=>root.querySelectorAll('[data-adv-action]').forEach(el=>{
+   const run=()=>{
+    if(!sess)return;
+    const invalid=[...document.querySelectorAll('[data-adv-field]')].find(input=>!input.checkValidity());
+    if(invalid&&el.dataset.advAction==='check'){invalid.reportValidity();return;}
+    const action=el.dataset.advAction,val=el.dataset.advVal;
+    handleAdventureAction(sess,action,val);render();
+    const next=[...document.querySelectorAll('[data-adv-action]')].find(node=>node.dataset.advAction===action&&node.dataset.advVal===val);
+    if(['next-part','next-stage','goto-stage'].includes(action)){
+     const card=document.querySelector('.adv-stage-card');if(card){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'start'});}
+    }else if(next)next.focus({preventScroll:true});
+    else document.querySelector('.adv-stage-card>.adv-btn-row button')?.focus({preventScroll:true});
+   };
    el.onclick=run;
    if(el.tagName!=='BUTTON')el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();run()}};
   });
-  document.querySelectorAll('[data-adv-slider]').forEach(sl=>{
-   sl.oninput=()=>{handleAdventureAction(sess,sl.dataset.advSlider,sl.value);const lbl=sl.previousElementSibling;if(lbl)lbl.innerHTML=`🎚 Kéo thử tốc độ xe đạp: <b>${sl.value} km/giờ</b>`};
-   sl.onchange=()=>{handleAdventureAction(sess,sl.dataset.advSlider,sl.value);render()};
+  bindAdvActions();
+  document.querySelectorAll('[data-adv-field]').forEach(el=>{
+   // Keep the input node while typing: replacing it on blur would swallow a
+   // click on Check or reset Tab focus to the first link on the page.
+   el.oninput=()=>{
+    if(!sess)return;
+    const ok=el.value!==''&&handleAdventureAction(sess,'set',el.dataset.advField+':'+el.value);
+    el.setCustomValidity(ok?'':'Chọn số trong giới hạn và đúng bước của ô này nhé.');
+    el.setAttribute('aria-invalid',String(!ok));
+    if(ok){
+     const template=document.createElement('template');template.innerHTML=renderAdventureSession(advG,sess,r.split('/')[2]);
+     const fresh=template.content.querySelector('.adv-scene-wrap'),current=document.querySelector('.adv-scene-wrap');
+     if(fresh&&current){current.replaceWith(fresh);bindAdvActions(fresh);}
+     document.querySelector('.adv-feedback')?.remove();
+    }
+   };
   });
+  document.querySelectorAll('[data-adv-lesson]').forEach(el=>el.onclick=()=>{if(sess)rememberAdventureSession(sess)});
  }
  document.querySelectorAll('[data-essay-done]').forEach(b=>b.onclick=()=>{if(!state.draft)return;const idx=state.draft.index;if(!String(state.draft.answers[idx][0]||'').trim())state.draft.answers[idx][0]='Đã tự giải ra giấy';save();render()});
  document.querySelectorAll('[data-rubric-check]').forEach(cb=>cb.onchange=()=>{const key=activeKeys().notePrefix+cb.dataset.rubricCheck;try{if(cb.checked)localStorage.setItem(key,'1');else localStorage.removeItem(key)}catch{}});

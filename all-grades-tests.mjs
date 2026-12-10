@@ -14,7 +14,6 @@ import {EXAM_COUNTRIES_910,OFFICIAL_SCHOOLS_910,OFFICIAL_PAPERS_910,installSchoo
 import {G6_TERM_PERIODS,G6_TERM_SCHOOLS,G6_TERM_PAPERS,installG6TermExams,g6TermTarget,g6TermPapersFor} from './dist/school-exams-g6-term.js';
 import {UNI_TRACKS_12,OFFICIAL_PAPERS_UNI,installUniExams,uniExamTarget,paperForUniTrackYear} from './dist/school-exams-uni.js';
 import {OLYMPIA_CURRICULUM_UPGRADES,OLYMPIA_PACKS,installOlympiaPacks,olympiaTarget} from './dist/olympia-arena.js';
-import {ADVENTURE_MISSIONS,createAdventureSession,handleAdventureAction,evaluateAdventureStage,renderAdventureSession,renderAdventureBanner} from './dist/adventure-engine.js';
 import {REASONING_RICH_G56} from './dist/reasoning-rich-g56.js';
 import {OVERVIEWS_G14} from './dist/overviews-g14.js';
 import {OVERVIEWS_G79} from './dist/overviews-g79.js';
@@ -728,72 +727,5 @@ test('all 12 grades (1..12) meet full flagship standard: 245 overviews, 2450 qui
  assert.equal(totalSkills, 38);
 });
 
-test('Interactive Adventure Pilot for Grade 5 & Grade 6 validates all 10 stages, lesson refs, and full playthrough rendering', () => {
- assert.ok(ADVENTURE_MISSIONS[5] && ADVENTURE_MISSIONS[6]);
- for (const g of [5, 6]) {
-  const m = ADVENTURE_MISSIONS[g];
-  assert.equal(m.stages.length, 5);
-  assert.ok(renderAdventureBanner(g).includes(`#adventure/${g}`));
-  for (const st of m.stages) {
-   const uid = st.lessonRef.split('/')[1];
-   assert.ok(allGrades.units[uid], `Invalid lessonRef ${st.lessonRef}`);
-  }
- }
- // Grade 5 exact stage validation
- assert.equal(evaluateAdventureStage('g5-pizza', {slices: [0, 1, 2]}).ok, false);
- assert.equal(evaluateAdventureStage('g5-pizza', {slices: [0, 1, 2, 3, 4, 5]}).ok, true);
- assert.equal(evaluateAdventureStage('g5-bridge', {selected: [0, 1]}).ok, false);
- assert.equal(evaluateAdventureStage('g5-bridge', {selected: [1, 2]}).ok, true);
- assert.equal(evaluateAdventureStage('g5-garden', {picked: 'A'}).ok, false);
- assert.equal(evaluateAdventureStage('g5-garden', {picked: 'B'}).ok, true);
- assert.equal(evaluateAdventureStage('g5-bike', {speed: 12, pickedMin: 15}).ok, false);
- assert.equal(evaluateAdventureStage('g5-bike', {speed: 12, pickedMin: 12}).ok, true);
- assert.equal(evaluateAdventureStage('g5-gate', {bills: [0, 1, 2, 3, 4]}).ok, false);
- assert.equal(evaluateAdventureStage('g5-gate', {bills: [0, 1, 2]}).ok, true);
-
- // Grade 6 exact stage validation
- assert.equal(evaluateAdventureStage('g6-elevator', {floor: -5, hasKey: false}).ok, false);
- assert.equal(evaluateAdventureStage('g6-elevator', {floor: -5, hasKey: true}).ok, true);
- assert.equal(evaluateAdventureStage('g6-gears', {teeth: 16, picked: 16}).ok, false);
- assert.equal(evaluateAdventureStage('g6-gears', {teeth: 24, picked: 24}).ok, true);
- assert.equal(evaluateAdventureStage('g6-scale', {placed: [0]}).ok, false);
- assert.equal(evaluateAdventureStage('g6-scale', {placed: [0, 3]}).ok, true);
- assert.equal(evaluateAdventureStage('g6-scale', {placed: [1, 2]}).ok, true);
- assert.equal(evaluateAdventureStage('g6-laser', {angle: 120}).ok, false);
- assert.equal(evaluateAdventureStage('g6-laser', {angle: 130}).ok, true);
- assert.equal(evaluateAdventureStage('g6-vault', {d1: 4, d2: 5, d3: 0}).ok, false);
- assert.equal(evaluateAdventureStage('g6-vault', {d1: 4, d2: 9, d3: 5}).ok, true);
-
- // Full playthrough simulation for Grade 6 via handleAdventureAction
- const s6 = createAdventureSession(6);
- assert.ok(renderAdventureSession(6, s6).includes('<svg'));
- handleAdventureAction(s6, 'elev-move', 3);
- handleAdventureAction(s6, 'elev-move', 3);
- handleAdventureAction(s6, 'elev-move', 1); // reaches +4, picks key!
- assert.equal(s6.states['g6-elevator'].hasKey, true);
- handleAdventureAction(s6, 'elev-move', -3);
- handleAdventureAction(s6, 'elev-move', -3);
- handleAdventureAction(s6, 'elev-move', -3); // reaches -5
- handleAdventureAction(s6, 'check');
- assert.equal(s6.cleared[0], true);
- handleAdventureAction(s6, 'next-stage');
- handleAdventureAction(s6, 'gear-pick', 24);
- handleAdventureAction(s6, 'check');
- assert.equal(s6.cleared[1], true);
- handleAdventureAction(s6, 'next-stage');
- handleAdventureAction(s6, 'scale-weight', 0);
- handleAdventureAction(s6, 'scale-weight', 3);
- handleAdventureAction(s6, 'check');
- assert.equal(s6.cleared[2], true);
- handleAdventureAction(s6, 'next-stage');
- s6.states['g6-laser'].angle = 130;
- handleAdventureAction(s6, 'check');
- assert.equal(s6.cleared[3], true);
- handleAdventureAction(s6, 'next-stage');
- s6.states['g6-vault'] = {d1: 4, d2: 9, d3: 5};
- handleAdventureAction(s6, 'check');
- assert.equal(s6.cleared[4], true);
- handleAdventureAction(s6, 'show-victory');
- const winHtml = renderAdventureSession(6, s6);
- assert.ok(winHtml.includes('Cây Mầm đã nở hoa') && winHtml.includes('topic/G06T03/theory'));
-});
+// Complete adventure tests are part of the required all-grades suite.
+import './adventure-tests.mjs';

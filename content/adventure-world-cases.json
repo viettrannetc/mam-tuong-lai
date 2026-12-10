@@ -1,0 +1,1297 @@
+{
+  "g1-world-01": [
+    [
+      "select",
+      0
+    ],
+    [
+      "select",
+      1
+    ],
+    [
+      "select",
+      2
+    ],
+    [
+      "select",
+      3
+    ],
+    [
+      "select",
+      4
+    ],
+    [
+      "select",
+      5
+    ],
+    [
+      "select",
+      6
+    ],
+    "CHECK"
+  ],
+  "g1-world-02": [
+    [
+      "set",
+      "n:1"
+    ],
+    "CHECK"
+  ],
+  "g1-world-03": [
+    [
+      "set",
+      "n:9"
+    ],
+    "CHECK"
+  ],
+  "g1-world-04": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g1-world-05": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g1-world-06": [
+    [
+      "set",
+      "a:1"
+    ],
+    [
+      "set",
+      "b:4"
+    ],
+    "CHECK"
+  ],
+  "g1-world-07": [
+    [
+      "set",
+      "n:13"
+    ],
+    "CHECK"
+  ],
+  "g1-world-08": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g1-world-09": [
+    [
+      "set",
+      "a:4"
+    ],
+    [
+      "set",
+      "b:7"
+    ],
+    "CHECK"
+  ],
+  "g1-world-10": [
+    [
+      "set",
+      "a:5"
+    ],
+    [
+      "set",
+      "b:9"
+    ],
+    "CHECK"
+  ],
+  "g1-world-11": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g1-world-12": [
+    [
+      "set",
+      "hour:9"
+    ],
+    [
+      "set",
+      "minute:0"
+    ],
+    "CHECK"
+  ],
+  "g2-world-01": [
+    [
+      "set",
+      "a:3"
+    ],
+    [
+      "set",
+      "b:0"
+    ],
+    [
+      "set",
+      "c:6"
+    ],
+    "CHECK"
+  ],
+  "g2-world-02": [
+    [
+      "set",
+      "a:7"
+    ],
+    [
+      "set",
+      "b:5"
+    ],
+    "CHECK"
+  ],
+  "g2-world-03": [
+    [
+      "set",
+      "a:2"
+    ],
+    [
+      "set",
+      "b:5"
+    ],
+    "CHECK"
+  ],
+  "g2-world-04": [
+    [
+      "set",
+      "n:12"
+    ],
+    "CHECK"
+  ],
+  "g2-world-05": [
+    [
+      "set",
+      "n:40"
+    ],
+    "CHECK"
+  ],
+  "g2-world-06": [
+    [
+      "set",
+      "n:6"
+    ],
+    "CHECK"
+  ],
+  "g2-world-07": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g2-world-08": [
+    [
+      "set",
+      "x:25"
+    ],
+    "CHECK"
+  ],
+  "g2-world-09": [
+    [
+      "set",
+      "n:230"
+    ],
+    "CHECK"
+  ],
+  "g2-world-10": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g2-world-11": [
+    [
+      "set",
+      "hour:8"
+    ],
+    [
+      "set",
+      "minute:45"
+    ],
+    "CHECK"
+  ],
+  "g2-world-12": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g2-world-13": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g2-world-14": [
+    [
+      "set",
+      "n:0"
+    ],
+    "CHECK"
+  ],
+  "g3-world-01": [
+    [
+      "set",
+      "n:35"
+    ],
+    "CHECK"
+  ],
+  "g3-world-02": [
+    [
+      "set",
+      "n:56"
+    ],
+    "CHECK"
+  ],
+  "g3-world-03": [
+    [
+      "set",
+      "n:492"
+    ],
+    "CHECK"
+  ],
+  "g3-world-04": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g3-world-05": [
+    [
+      "set",
+      "n:4"
+    ],
+    "CHECK"
+  ],
+  "g3-world-06": [
+    [
+      "set",
+      "n:35"
+    ],
+    "CHECK"
+  ],
+  "g3-world-07": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g3-world-08": [
+    [
+      "set",
+      "n:20"
+    ],
+    "CHECK"
+  ],
+  "g3-world-09": [
+    [
+      "set",
+      "n:24"
+    ],
+    "CHECK"
+  ],
+  "g3-world-10": [
+    [
+      "set",
+      "n:2050"
+    ],
+    "CHECK"
+  ],
+  "g3-world-11": [
+    [
+      "set",
+      "hour:9"
+    ],
+    [
+      "set",
+      "minute:15"
+    ],
+    "CHECK"
+  ],
+  "g3-world-12": [
+    [
+      "set",
+      "n:26"
+    ],
+    "CHECK"
+  ],
+  "g3-world-13": [
+    [
+      "set",
+      "n:90"
+    ],
+    "CHECK"
+  ],
+  "g3-world-14": [
+    [
+      "set",
+      "n:30"
+    ],
+    [
+      "set",
+      "d:4"
+    ],
+    "CHECK"
+  ],
+  "g4-world-01": [
+    [
+      "set",
+      "q:8"
+    ],
+    [
+      "set",
+      "r:2"
+    ],
+    "CHECK"
+  ],
+  "g4-world-02": [
+    [
+      "set",
+      "n:30000"
+    ],
+    "CHECK"
+  ],
+  "g4-world-03": [
+    [
+      "set",
+      "n:20"
+    ],
+    "CHECK"
+  ],
+  "g4-world-04": [
+    [
+      "set",
+      "n:120"
+    ],
+    "CHECK"
+  ],
+  "g4-world-05": [
+    [
+      "set",
+      "n:2035"
+    ],
+    "CHECK"
+  ],
+  "g4-world-06": [
+    [
+      "set",
+      "n:6424"
+    ],
+    "CHECK"
+  ],
+  "g4-world-07": [
+    [
+      "set",
+      "n:864"
+    ],
+    "CHECK"
+  ],
+  "g4-world-08": [
+    [
+      "set",
+      "q:36"
+    ],
+    [
+      "set",
+      "r:0"
+    ],
+    "CHECK"
+  ],
+  "g4-world-09": [
+    [
+      "set",
+      "n:12"
+    ],
+    "CHECK"
+  ],
+  "g4-world-10": [
+    [
+      "set",
+      "n:49"
+    ],
+    "CHECK"
+  ],
+  "g4-world-11": [
+    [
+      "set",
+      "n:300"
+    ],
+    "CHECK"
+  ],
+  "g4-world-12": [
+    [
+      "set",
+      "n:90"
+    ],
+    [
+      "set",
+      "relation:1"
+    ],
+    "CHECK"
+  ],
+  "g4-world-13": [
+    [
+      "set",
+      "n:24"
+    ],
+    "CHECK"
+  ],
+  "g4-world-14": [
+    [
+      "set",
+      "n:45"
+    ],
+    [
+      "set",
+      "d:6"
+    ],
+    "CHECK"
+  ],
+  "g4-world-15": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:8"
+    ],
+    "CHECK"
+  ],
+  "g4-world-16": [
+    [
+      "set",
+      "n:6"
+    ],
+    "CHECK"
+  ],
+  "g4-world-17": [
+    [
+      "set",
+      "n:-1"
+    ],
+    "CHECK"
+  ],
+  "g4-world-18": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g4-world-19": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g4-world-20": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g4-world-21": [
+    [
+      "set",
+      "n:12"
+    ],
+    "CHECK"
+  ],
+  "g4-world-22": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:5"
+    ],
+    "CHECK"
+  ],
+  "g7-world-01": [
+    [
+      "set",
+      "n:-1"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g7-world-02": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g7-world-03": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g7-world-04": [
+    [
+      "set",
+      "a:16"
+    ],
+    [
+      "set",
+      "b:24"
+    ],
+    "CHECK"
+  ],
+  "g7-world-05": [
+    [
+      "set",
+      "n:9"
+    ],
+    "CHECK"
+  ],
+  "g7-world-06": [
+    [
+      "set",
+      "n:10"
+    ],
+    "CHECK"
+  ],
+  "g7-world-07": [
+    [
+      "set",
+      "n:65"
+    ],
+    "CHECK"
+  ],
+  "g7-world-08": [
+    [
+      "set",
+      "n:1"
+    ],
+    "CHECK"
+  ],
+  "g7-world-09": [
+    [
+      "set",
+      "n:70"
+    ],
+    "CHECK"
+  ],
+  "g7-world-10": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g7-world-11": [
+    [
+      "set",
+      "n:60"
+    ],
+    "CHECK"
+  ],
+  "g7-world-12": [
+    [
+      "set",
+      "n:45"
+    ],
+    [
+      "set",
+      "d:6"
+    ],
+    "CHECK"
+  ],
+  "g7-world-13": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g8-world-01": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g8-world-02": [
+    [
+      "set",
+      "b:6"
+    ],
+    [
+      "set",
+      "c:9"
+    ],
+    "CHECK"
+  ],
+  "g8-world-03": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g8-world-04": [
+    [
+      "set",
+      "x:1"
+    ],
+    [
+      "set",
+      "excluded:1"
+    ],
+    "CHECK"
+  ],
+  "g8-world-05": [
+    [
+      "set",
+      "x:4"
+    ],
+    "CHECK"
+  ],
+  "g8-world-06": [
+    [
+      "set",
+      "x:4"
+    ],
+    "CHECK"
+  ],
+  "g8-world-07": [
+    [
+      "set",
+      "m:2"
+    ],
+    [
+      "set",
+      "b:1"
+    ],
+    "CHECK"
+  ],
+  "g8-world-08": [
+    [
+      "set",
+      "n:20"
+    ],
+    "CHECK"
+  ],
+  "g8-world-09": [
+    [
+      "set",
+      "n:24"
+    ],
+    [
+      "set",
+      "p:22"
+    ],
+    "CHECK"
+  ],
+  "g8-world-10": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g8-world-11": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g8-world-12": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g8-world-13": [
+    [
+      "set",
+      "n:48"
+    ],
+    "CHECK"
+  ],
+  "g8-world-14": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:5"
+    ],
+    "CHECK"
+  ],
+  "g9-world-01": [
+    [
+      "set",
+      "x:3"
+    ],
+    [
+      "set",
+      "y:2"
+    ],
+    "CHECK"
+  ],
+  "g9-world-02": [
+    [
+      "set",
+      "bound:-3"
+    ],
+    [
+      "set",
+      "side:1"
+    ],
+    "CHECK"
+  ],
+  "g9-world-03": [
+    [
+      "set",
+      "n:6"
+    ],
+    "CHECK"
+  ],
+  "g9-world-04": [
+    [
+      "set",
+      "n:-3"
+    ],
+    "CHECK"
+  ],
+  "g9-world-05": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g9-world-06": [
+    [
+      "set",
+      "a:2"
+    ],
+    [
+      "set",
+      "b:3"
+    ],
+    "CHECK"
+  ],
+  "g9-world-07": [
+    [
+      "set",
+      "a:6"
+    ],
+    [
+      "set",
+      "b:4"
+    ],
+    "CHECK"
+  ],
+  "g9-world-08": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:5"
+    ],
+    "CHECK"
+  ],
+  "g9-world-09": [
+    [
+      "set",
+      "n:8"
+    ],
+    "CHECK"
+  ],
+  "g9-world-10": [
+    [
+      "set",
+      "n:50"
+    ],
+    "CHECK"
+  ],
+  "g9-world-11": [
+    [
+      "set",
+      "n:60"
+    ],
+    "CHECK"
+  ],
+  "g9-world-12": [
+    [
+      "set",
+      "n:45"
+    ],
+    "CHECK"
+  ],
+  "g9-world-13": [
+    [
+      "set",
+      "n:14"
+    ],
+    [
+      "set",
+      "p:35"
+    ],
+    "CHECK"
+  ],
+  "g10-world-01": [
+    [
+      "set",
+      "low:3"
+    ],
+    [
+      "set",
+      "high:5"
+    ],
+    "CHECK"
+  ],
+  "g10-world-02": [
+    [
+      "set",
+      "y:3"
+    ],
+    "CHECK"
+  ],
+  "g10-world-03": [
+    [
+      "set",
+      "x:2"
+    ],
+    [
+      "set",
+      "y:-1"
+    ],
+    "CHECK"
+  ],
+  "g10-world-04": [
+    [
+      "set",
+      "low:2"
+    ],
+    [
+      "set",
+      "high:5"
+    ],
+    "CHECK"
+  ],
+  "g10-world-05": [
+    [
+      "set",
+      "n:19"
+    ],
+    "CHECK"
+  ],
+  "g10-world-06": [
+    [
+      "set",
+      "n:5"
+    ],
+    "CHECK"
+  ],
+  "g10-world-07": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "value:0"
+    ],
+    "CHECK"
+  ],
+  "g10-world-08": [
+    [
+      "set",
+      "x:2"
+    ],
+    [
+      "set",
+      "y:-3"
+    ],
+    [
+      "set",
+      "r:5"
+    ],
+    "CHECK"
+  ],
+  "g10-world-09": [
+    [
+      "set",
+      "n:4"
+    ],
+    "CHECK"
+  ],
+  "g10-world-10": [
+    [
+      "set",
+      "a:10"
+    ],
+    [
+      "set",
+      "b:20"
+    ],
+    "CHECK"
+  ],
+  "g10-world-11": [
+    [
+      "set",
+      "n:6"
+    ],
+    "CHECK"
+  ],
+  "g10-world-12": [
+    [
+      "set",
+      "mean:4"
+    ],
+    [
+      "set",
+      "n:8"
+    ],
+    [
+      "set",
+      "d:3"
+    ],
+    "CHECK"
+  ],
+  "g10-world-13": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g10-world-14": [
+    [
+      "set",
+      "excluded:2"
+    ],
+    [
+      "set",
+      "bound:3"
+    ],
+    "CHECK"
+  ],
+  "g10-world-15": [
+    [
+      "set",
+      "focus:2"
+    ],
+    [
+      "set",
+      "directrix:-2"
+    ],
+    "CHECK"
+  ],
+  "g11-world-01": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "d:6"
+    ],
+    "CHECK"
+  ],
+  "g11-world-02": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g11-world-03": [
+    [
+      "set",
+      "n:19"
+    ],
+    [
+      "set",
+      "sum:55"
+    ],
+    "CHECK"
+  ],
+  "g11-world-04": [
+    [
+      "set",
+      "n:54"
+    ],
+    "CHECK"
+  ],
+  "g11-world-05": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:2"
+    ],
+    "CHECK"
+  ],
+  "g11-world-06": [
+    [
+      "set",
+      "n:4"
+    ],
+    "CHECK"
+  ],
+  "g11-world-07": [
+    [
+      "set",
+      "x:3"
+    ],
+    "CHECK"
+  ],
+  "g11-world-08": [
+    [
+      "set",
+      "x:9"
+    ],
+    "CHECK"
+  ],
+  "g11-world-09": [
+    [
+      "set",
+      "m:6"
+    ],
+    [
+      "set",
+      "b:-9"
+    ],
+    "CHECK"
+  ],
+  "g11-world-10": [
+    [
+      "set",
+      "velocity:-2"
+    ],
+    [
+      "set",
+      "speed:2"
+    ],
+    "CHECK"
+  ],
+  "g11-world-11": [
+    [
+      "set",
+      "n:2"
+    ],
+    "CHECK"
+  ],
+  "g11-world-12": [
+    [
+      "set",
+      "n:13"
+    ],
+    "CHECK"
+  ],
+  "g11-world-13": [
+    [
+      "set",
+      "n:1"
+    ],
+    [
+      "set",
+      "d:4"
+    ],
+    "CHECK"
+  ],
+  "g11-world-14": [
+    [
+      "set",
+      "n:11"
+    ],
+    "CHECK"
+  ],
+  "g11-world-15": [
+    [
+      "set",
+      "n:24"
+    ],
+    "CHECK"
+  ],
+  "g11-world-16": [
+    [
+      "set",
+      "bound:0"
+    ],
+    [
+      "set",
+      "side:-1"
+    ],
+    "CHECK"
+  ],
+  "g12-world-01": [
+    [
+      "set",
+      "a:-1"
+    ],
+    [
+      "set",
+      "b:1"
+    ],
+    "CHECK"
+  ],
+  "g12-world-02": [
+    [
+      "set",
+      "min:1"
+    ],
+    [
+      "set",
+      "max:10"
+    ],
+    "CHECK"
+  ],
+  "g12-world-03": [
+    [
+      "set",
+      "a:3"
+    ],
+    [
+      "set",
+      "b:2"
+    ],
+    "CHECK"
+  ],
+  "g12-world-04": [
+    [
+      "set",
+      "x:10"
+    ],
+    [
+      "set",
+      "area:100"
+    ],
+    "CHECK"
+  ],
+  "g12-world-05": [
+    [
+      "set",
+      "n:7"
+    ],
+    "CHECK"
+  ],
+  "g12-world-06": [
+    [
+      "set",
+      "n:3"
+    ],
+    "CHECK"
+  ],
+  "g12-world-07": [
+    [
+      "set",
+      "x:5"
+    ],
+    [
+      "set",
+      "y:2"
+    ],
+    [
+      "set",
+      "z:1"
+    ],
+    "CHECK"
+  ],
+  "g12-world-08": [
+    [
+      "set",
+      "c:2"
+    ],
+    "CHECK"
+  ],
+  "g12-world-09": [
+    [
+      "set",
+      "n:8"
+    ],
+    [
+      "set",
+      "panels:4"
+    ],
+    "CHECK"
+  ],
+  "g12-world-10": [
+    [
+      "set",
+      "area:2"
+    ],
+    [
+      "set",
+      "n:8"
+    ],
+    [
+      "set",
+      "d:3"
+    ],
+    "CHECK"
+  ],
+  "g12-world-11": [
+    [
+      "set",
+      "mean:10"
+    ],
+    [
+      "set",
+      "n:25"
+    ],
+    "CHECK"
+  ],
+  "g12-world-12": [
+    [
+      "set",
+      "n:3"
+    ],
+    [
+      "set",
+      "d:8"
+    ],
+    "CHECK"
+  ]
+}

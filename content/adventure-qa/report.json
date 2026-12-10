@@ -1,0 +1,2552 @@
+{
+  "temporary_origin": "http://127.0.0.1:59774",
+  "viewports": [
+    {
+      "device": "desktop",
+      "stages_passed": 175,
+      "steps_passed": 209,
+      "checks": [
+        {
+          "stage": "g1-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-16",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-17",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-18",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-19",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-20",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-21",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-22",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-pizza",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-bridge",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-bike",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-gate",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-place",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-round",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-pour",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-ratio",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-data",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-units",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-triangle",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-circle",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-box",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-finale",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-elevator",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-gears",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-scale",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-laser",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-vault",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-sets",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-powers",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-depth",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-budget",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-chance",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-tiles",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-symmetry",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-midpoint",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-chart",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-finale",
+          "steps": 4,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-16",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "stages_passed": 175,
+      "steps_passed": 209,
+      "checks": [
+        {
+          "stage": "g1-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g1-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-16",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-17",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-18",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-19",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-20",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-21",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-22",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-pizza",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-bridge",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-bike",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-gate",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-place",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-round",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-pour",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-ratio",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-fair-data",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-units",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-triangle",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-circle",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-box",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g5-garden-finale",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-elevator",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-gears",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-scale",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-laser",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-vault",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-sets",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-powers",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-depth",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-budget",
+          "steps": 3,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-station-chance",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-tiles",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-symmetry",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-midpoint",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-chart",
+          "steps": 2,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g6-city-finale",
+          "steps": 4,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-13",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-14",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-15",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g11-world-16",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-09",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-12",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network_errors": [],
+  "screenshots": [
+    "desktop-g1-world-01-step1.png",
+    "desktop-g1-world-02-step1.png",
+    "desktop-g1-world-03-step1.png",
+    "desktop-g1-world-04-step1.png",
+    "desktop-g1-world-05-step1.png",
+    "desktop-g1-world-06-step1.png",
+    "desktop-g1-world-07-step1.png",
+    "desktop-g1-world-08-step1.png",
+    "desktop-g1-world-09-step1.png",
+    "desktop-g1-world-10-step1.png",
+    "desktop-g1-world-11-step1.png",
+    "desktop-g1-world-12-step1.png",
+    "desktop-g2-world-01-step1.png",
+    "desktop-g2-world-02-step1.png",
+    "desktop-g2-world-03-step1.png",
+    "desktop-g2-world-04-step1.png",
+    "desktop-g2-world-05-step1.png",
+    "desktop-g2-world-06-step1.png",
+    "desktop-g2-world-07-step1.png",
+    "desktop-g2-world-08-step1.png",
+    "desktop-g2-world-09-step1.png",
+    "desktop-g2-world-10-step1.png",
+    "desktop-g2-world-11-step1.png",
+    "desktop-g2-world-12-step1.png",
+    "desktop-g2-world-13-step1.png",
+    "desktop-g2-world-14-step1.png",
+    "desktop-g3-world-01-step1.png",
+    "desktop-g3-world-02-step1.png",
+    "desktop-g3-world-03-step1.png",
+    "desktop-g3-world-04-step1.png",
+    "desktop-g3-world-05-step1.png",
+    "desktop-g3-world-06-step1.png",
+    "desktop-g3-world-07-step1.png",
+    "desktop-g3-world-08-step1.png",
+    "desktop-g3-world-09-step1.png",
+    "desktop-g3-world-10-step1.png",
+    "desktop-g3-world-11-step1.png",
+    "desktop-g3-world-12-step1.png",
+    "desktop-g3-world-13-step1.png",
+    "desktop-g3-world-14-step1.png",
+    "desktop-g4-world-01-step1.png",
+    "desktop-g4-world-02-step1.png",
+    "desktop-g4-world-03-step1.png",
+    "desktop-g4-world-04-step1.png",
+    "desktop-g4-world-05-step1.png",
+    "desktop-g4-world-06-step1.png",
+    "desktop-g4-world-07-step1.png",
+    "desktop-g4-world-08-step1.png",
+    "desktop-g4-world-09-step1.png",
+    "desktop-g4-world-10-step1.png",
+    "desktop-g4-world-11-step1.png",
+    "desktop-g4-world-12-step1.png",
+    "desktop-g4-world-13-step1.png",
+    "desktop-g4-world-14-step1.png",
+    "desktop-g4-world-15-step1.png",
+    "desktop-g4-world-16-step1.png",
+    "desktop-g4-world-17-step1.png",
+    "desktop-g4-world-18-step1.png",
+    "desktop-g4-world-19-step1.png",
+    "desktop-g4-world-20-step1.png",
+    "desktop-g4-world-21-step1.png",
+    "desktop-g4-world-22-step1.png",
+    "desktop-g5-pizza-step1.png",
+    "desktop-g5-pizza-step2.png",
+    "desktop-g5-bridge-step1.png",
+    "desktop-g5-garden-step1.png",
+    "desktop-g5-bike-step1.png",
+    "desktop-g5-gate-step1.png",
+    "desktop-g5-gate-step2.png",
+    "desktop-g5-fair-place-step1.png",
+    "desktop-g5-fair-round-step1.png",
+    "desktop-g5-fair-round-step2.png",
+    "desktop-g5-fair-pour-step1.png",
+    "desktop-g5-fair-pour-step2.png",
+    "desktop-g5-fair-ratio-step1.png",
+    "desktop-g5-fair-ratio-step2.png",
+    "desktop-g5-fair-data-step1.png",
+    "desktop-g5-fair-data-step2.png",
+    "desktop-g5-fair-data-step3.png",
+    "desktop-g5-garden-units-step1.png",
+    "desktop-g5-garden-units-step2.png",
+    "desktop-g5-garden-units-step3.png",
+    "desktop-g5-garden-triangle-step1.png",
+    "desktop-g5-garden-triangle-step2.png",
+    "desktop-g5-garden-triangle-step3.png",
+    "desktop-g5-garden-circle-step1.png",
+    "desktop-g5-garden-circle-step2.png",
+    "desktop-g5-garden-box-step1.png",
+    "desktop-g5-garden-box-step2.png",
+    "desktop-g5-garden-box-step3.png",
+    "desktop-g5-garden-finale-step1.png",
+    "desktop-g5-garden-finale-step2.png",
+    "desktop-g5-garden-finale-step3.png",
+    "desktop-g6-elevator-step1.png",
+    "desktop-g6-elevator-step2.png",
+    "desktop-g6-gears-step1.png",
+    "desktop-g6-gears-step2.png",
+    "desktop-g6-scale-step1.png",
+    "desktop-g6-scale-step2.png",
+    "desktop-g6-laser-step1.png",
+    "desktop-g6-laser-step2.png",
+    "desktop-g6-vault-step1.png",
+    "desktop-g6-vault-step2.png",
+    "desktop-g6-station-sets-step1.png",
+    "desktop-g6-station-sets-step2.png",
+    "desktop-g6-station-powers-step1.png",
+    "desktop-g6-station-powers-step2.png",
+    "desktop-g6-station-depth-step1.png",
+    "desktop-g6-station-depth-step2.png",
+    "desktop-g6-station-budget-step1.png",
+    "desktop-g6-station-budget-step2.png",
+    "desktop-g6-station-budget-step3.png",
+    "desktop-g6-station-chance-step1.png",
+    "desktop-g6-station-chance-step2.png",
+    "desktop-g6-city-tiles-step1.png",
+    "desktop-g6-city-tiles-step2.png",
+    "desktop-g6-city-symmetry-step1.png",
+    "desktop-g6-city-symmetry-step2.png",
+    "desktop-g6-city-midpoint-step1.png",
+    "desktop-g6-city-midpoint-step2.png",
+    "desktop-g6-city-chart-step1.png",
+    "desktop-g6-city-chart-step2.png",
+    "desktop-g6-city-finale-step1.png",
+    "desktop-g6-city-finale-step2.png",
+    "desktop-g6-city-finale-step3.png",
+    "desktop-g6-city-finale-step4.png",
+    "desktop-g7-world-01-step1.png",
+    "desktop-g7-world-02-step1.png",
+    "desktop-g7-world-03-step1.png",
+    "desktop-g7-world-04-step1.png",
+    "desktop-g7-world-05-step1.png",
+    "desktop-g7-world-06-step1.png",
+    "desktop-g7-world-07-step1.png",
+    "desktop-g7-world-08-step1.png",
+    "desktop-g7-world-09-step1.png",
+    "desktop-g7-world-10-step1.png",
+    "desktop-g7-world-11-step1.png",
+    "desktop-g7-world-12-step1.png",
+    "desktop-g7-world-13-step1.png",
+    "desktop-g8-world-01-step1.png",
+    "desktop-g8-world-02-step1.png",
+    "desktop-g8-world-03-step1.png",
+    "desktop-g8-world-04-step1.png",
+    "desktop-g8-world-05-step1.png",
+    "desktop-g8-world-06-step1.png",
+    "desktop-g8-world-07-step1.png",
+    "desktop-g8-world-08-step1.png",
+    "desktop-g8-world-09-step1.png",
+    "desktop-g8-world-10-step1.png",
+    "desktop-g8-world-11-step1.png",
+    "desktop-g8-world-12-step1.png",
+    "desktop-g8-world-13-step1.png",
+    "desktop-g8-world-14-step1.png",
+    "desktop-g9-world-01-step1.png",
+    "desktop-g9-world-02-step1.png",
+    "desktop-g9-world-03-step1.png",
+    "desktop-g9-world-04-step1.png",
+    "desktop-g9-world-05-step1.png",
+    "desktop-g9-world-06-step1.png",
+    "desktop-g9-world-07-step1.png",
+    "desktop-g9-world-08-step1.png",
+    "desktop-g9-world-09-step1.png",
+    "desktop-g9-world-10-step1.png",
+    "desktop-g9-world-11-step1.png",
+    "desktop-g9-world-12-step1.png",
+    "desktop-g9-world-13-step1.png",
+    "desktop-g10-world-01-step1.png",
+    "desktop-g10-world-02-step1.png",
+    "desktop-g10-world-03-step1.png",
+    "desktop-g10-world-04-step1.png",
+    "desktop-g10-world-05-step1.png",
+    "desktop-g10-world-06-step1.png",
+    "desktop-g10-world-07-step1.png",
+    "desktop-g10-world-08-step1.png",
+    "desktop-g10-world-09-step1.png",
+    "desktop-g10-world-10-step1.png",
+    "desktop-g10-world-11-step1.png",
+    "desktop-g10-world-12-step1.png",
+    "desktop-g10-world-13-step1.png",
+    "desktop-g10-world-14-step1.png",
+    "desktop-g10-world-15-step1.png",
+    "desktop-g11-world-01-step1.png",
+    "desktop-g11-world-02-step1.png",
+    "desktop-g11-world-03-step1.png",
+    "desktop-g11-world-04-step1.png",
+    "desktop-g11-world-05-step1.png",
+    "desktop-g11-world-06-step1.png",
+    "desktop-g11-world-07-step1.png",
+    "desktop-g11-world-08-step1.png",
+    "desktop-g11-world-09-step1.png",
+    "desktop-g11-world-10-step1.png",
+    "desktop-g11-world-11-step1.png",
+    "desktop-g11-world-12-step1.png",
+    "desktop-g11-world-13-step1.png",
+    "desktop-g11-world-14-step1.png",
+    "desktop-g11-world-15-step1.png",
+    "desktop-g11-world-16-step1.png",
+    "desktop-g12-world-01-step1.png",
+    "desktop-g12-world-02-step1.png",
+    "desktop-g12-world-03-step1.png",
+    "desktop-g12-world-04-step1.png",
+    "desktop-g12-world-05-step1.png",
+    "desktop-g12-world-06-step1.png",
+    "desktop-g12-world-07-step1.png",
+    "desktop-g12-world-08-step1.png",
+    "desktop-g12-world-09-step1.png",
+    "desktop-g12-world-10-step1.png",
+    "desktop-g12-world-11-step1.png",
+    "desktop-g12-world-12-step1.png",
+    "mobile-g1-world-01-step1.png",
+    "mobile-g1-world-02-step1.png",
+    "mobile-g1-world-03-step1.png",
+    "mobile-g1-world-04-step1.png",
+    "mobile-g1-world-05-step1.png",
+    "mobile-g1-world-06-step1.png",
+    "mobile-g1-world-07-step1.png",
+    "mobile-g1-world-08-step1.png",
+    "mobile-g1-world-09-step1.png",
+    "mobile-g1-world-10-step1.png",
+    "mobile-g1-world-11-step1.png",
+    "mobile-g1-world-12-step1.png",
+    "mobile-g2-world-01-step1.png",
+    "mobile-g2-world-02-step1.png",
+    "mobile-g2-world-03-step1.png",
+    "mobile-g2-world-04-step1.png",
+    "mobile-g2-world-05-step1.png",
+    "mobile-g2-world-06-step1.png",
+    "mobile-g2-world-07-step1.png",
+    "mobile-g2-world-08-step1.png",
+    "mobile-g2-world-09-step1.png",
+    "mobile-g2-world-10-step1.png",
+    "mobile-g2-world-11-step1.png",
+    "mobile-g2-world-12-step1.png",
+    "mobile-g2-world-13-step1.png",
+    "mobile-g2-world-14-step1.png",
+    "mobile-g3-world-01-step1.png",
+    "mobile-g3-world-02-step1.png",
+    "mobile-g3-world-03-step1.png",
+    "mobile-g3-world-04-step1.png",
+    "mobile-g3-world-05-step1.png",
+    "mobile-g3-world-06-step1.png",
+    "mobile-g3-world-07-step1.png",
+    "mobile-g3-world-08-step1.png",
+    "mobile-g3-world-09-step1.png",
+    "mobile-g3-world-10-step1.png",
+    "mobile-g3-world-11-step1.png",
+    "mobile-g3-world-12-step1.png",
+    "mobile-g3-world-13-step1.png",
+    "mobile-g3-world-14-step1.png",
+    "mobile-g4-world-01-step1.png",
+    "mobile-g4-world-02-step1.png",
+    "mobile-g4-world-03-step1.png",
+    "mobile-g4-world-04-step1.png",
+    "mobile-g4-world-05-step1.png",
+    "mobile-g4-world-06-step1.png",
+    "mobile-g4-world-07-step1.png",
+    "mobile-g4-world-08-step1.png",
+    "mobile-g4-world-09-step1.png",
+    "mobile-g4-world-10-step1.png",
+    "mobile-g4-world-11-step1.png",
+    "mobile-g4-world-12-step1.png",
+    "mobile-g4-world-13-step1.png",
+    "mobile-g4-world-14-step1.png",
+    "mobile-g4-world-15-step1.png",
+    "mobile-g4-world-16-step1.png",
+    "mobile-g4-world-17-step1.png",
+    "mobile-g4-world-18-step1.png",
+    "mobile-g4-world-19-step1.png",
+    "mobile-g4-world-20-step1.png",
+    "mobile-g4-world-21-step1.png",
+    "mobile-g4-world-22-step1.png",
+    "mobile-g5-pizza-step1.png",
+    "mobile-g5-pizza-step2.png",
+    "mobile-g5-bridge-step1.png",
+    "mobile-g5-garden-step1.png",
+    "mobile-g5-bike-step1.png",
+    "mobile-g5-gate-step1.png",
+    "mobile-g5-gate-step2.png",
+    "mobile-g5-fair-place-step1.png",
+    "mobile-g5-fair-round-step1.png",
+    "mobile-g5-fair-round-step2.png",
+    "mobile-g5-fair-pour-step1.png",
+    "mobile-g5-fair-pour-step2.png",
+    "mobile-g5-fair-ratio-step1.png",
+    "mobile-g5-fair-ratio-step2.png",
+    "mobile-g5-fair-data-step1.png",
+    "mobile-g5-fair-data-step2.png",
+    "mobile-g5-fair-data-step3.png",
+    "mobile-g5-garden-units-step1.png",
+    "mobile-g5-garden-units-step2.png",
+    "mobile-g5-garden-units-step3.png",
+    "mobile-g5-garden-triangle-step1.png",
+    "mobile-g5-garden-triangle-step2.png",
+    "mobile-g5-garden-triangle-step3.png",
+    "mobile-g5-garden-circle-step1.png",
+    "mobile-g5-garden-circle-step2.png",
+    "mobile-g5-garden-box-step1.png",
+    "mobile-g5-garden-box-step2.png",
+    "mobile-g5-garden-box-step3.png",
+    "mobile-g5-garden-finale-step1.png",
+    "mobile-g5-garden-finale-step2.png",
+    "mobile-g5-garden-finale-step3.png",
+    "mobile-g6-elevator-step1.png",
+    "mobile-g6-elevator-step2.png",
+    "mobile-g6-gears-step1.png",
+    "mobile-g6-gears-step2.png",
+    "mobile-g6-scale-step1.png",
+    "mobile-g6-scale-step2.png",
+    "mobile-g6-laser-step1.png",
+    "mobile-g6-laser-step2.png",
+    "mobile-g6-vault-step1.png",
+    "mobile-g6-vault-step2.png",
+    "mobile-g6-station-sets-step1.png",
+    "mobile-g6-station-sets-step2.png",
+    "mobile-g6-station-powers-step1.png",
+    "mobile-g6-station-powers-step2.png",
+    "mobile-g6-station-depth-step1.png",
+    "mobile-g6-station-depth-step2.png",
+    "mobile-g6-station-budget-step1.png",
+    "mobile-g6-station-budget-step2.png",
+    "mobile-g6-station-budget-step3.png",
+    "mobile-g6-station-chance-step1.png",
+    "mobile-g6-station-chance-step2.png",
+    "mobile-g6-city-tiles-step1.png",
+    "mobile-g6-city-tiles-step2.png",
+    "mobile-g6-city-symmetry-step1.png",
+    "mobile-g6-city-symmetry-step2.png",
+    "mobile-g6-city-midpoint-step1.png",
+    "mobile-g6-city-midpoint-step2.png",
+    "mobile-g6-city-chart-step1.png",
+    "mobile-g6-city-chart-step2.png",
+    "mobile-g6-city-finale-step1.png",
+    "mobile-g6-city-finale-step2.png",
+    "mobile-g6-city-finale-step3.png",
+    "mobile-g6-city-finale-step4.png",
+    "mobile-g7-world-01-step1.png",
+    "mobile-g7-world-02-step1.png",
+    "mobile-g7-world-03-step1.png",
+    "mobile-g7-world-04-step1.png",
+    "mobile-g7-world-05-step1.png",
+    "mobile-g7-world-06-step1.png",
+    "mobile-g7-world-07-step1.png",
+    "mobile-g7-world-08-step1.png",
+    "mobile-g7-world-09-step1.png",
+    "mobile-g7-world-10-step1.png",
+    "mobile-g7-world-11-step1.png",
+    "mobile-g7-world-12-step1.png",
+    "mobile-g7-world-13-step1.png",
+    "mobile-g8-world-01-step1.png",
+    "mobile-g8-world-02-step1.png",
+    "mobile-g8-world-03-step1.png",
+    "mobile-g8-world-04-step1.png",
+    "mobile-g8-world-05-step1.png",
+    "mobile-g8-world-06-step1.png",
+    "mobile-g8-world-07-step1.png",
+    "mobile-g8-world-08-step1.png",
+    "mobile-g8-world-09-step1.png",
+    "mobile-g8-world-10-step1.png",
+    "mobile-g8-world-11-step1.png",
+    "mobile-g8-world-12-step1.png",
+    "mobile-g8-world-13-step1.png",
+    "mobile-g8-world-14-step1.png",
+    "mobile-g9-world-01-step1.png",
+    "mobile-g9-world-02-step1.png",
+    "mobile-g9-world-03-step1.png",
+    "mobile-g9-world-04-step1.png",
+    "mobile-g9-world-05-step1.png",
+    "mobile-g9-world-06-step1.png",
+    "mobile-g9-world-07-step1.png",
+    "mobile-g9-world-08-step1.png",
+    "mobile-g9-world-09-step1.png",
+    "mobile-g9-world-10-step1.png",
+    "mobile-g9-world-11-step1.png",
+    "mobile-g9-world-12-step1.png",
+    "mobile-g9-world-13-step1.png",
+    "mobile-g10-world-01-step1.png",
+    "mobile-g10-world-02-step1.png",
+    "mobile-g10-world-03-step1.png",
+    "mobile-g10-world-04-step1.png",
+    "mobile-g10-world-05-step1.png",
+    "mobile-g10-world-06-step1.png",
+    "mobile-g10-world-07-step1.png",
+    "mobile-g10-world-08-step1.png",
+    "mobile-g10-world-09-step1.png",
+    "mobile-g10-world-10-step1.png",
+    "mobile-g10-world-11-step1.png",
+    "mobile-g10-world-12-step1.png",
+    "mobile-g10-world-13-step1.png",
+    "mobile-g10-world-14-step1.png",
+    "mobile-g10-world-15-step1.png",
+    "mobile-g11-world-01-step1.png",
+    "mobile-g11-world-02-step1.png",
+    "mobile-g11-world-03-step1.png",
+    "mobile-g11-world-04-step1.png",
+    "mobile-g11-world-05-step1.png",
+    "mobile-g11-world-06-step1.png",
+    "mobile-g11-world-07-step1.png",
+    "mobile-g11-world-08-step1.png",
+    "mobile-g11-world-09-step1.png",
+    "mobile-g11-world-10-step1.png",
+    "mobile-g11-world-11-step1.png",
+    "mobile-g11-world-12-step1.png",
+    "mobile-g11-world-13-step1.png",
+    "mobile-g11-world-14-step1.png",
+    "mobile-g11-world-15-step1.png",
+    "mobile-g11-world-16-step1.png",
+    "mobile-g12-world-01-step1.png",
+    "mobile-g12-world-02-step1.png",
+    "mobile-g12-world-03-step1.png",
+    "mobile-g12-world-04-step1.png",
+    "mobile-g12-world-05-step1.png",
+    "mobile-g12-world-06-step1.png",
+    "mobile-g12-world-07-step1.png",
+    "mobile-g12-world-08-step1.png",
+    "mobile-g12-world-09-step1.png",
+    "mobile-g12-world-10-step1.png",
+    "mobile-g12-world-11-step1.png",
+    "mobile-g12-world-12-step1.png"
+  ],
+  "extra_checks": [
+    "SVG keyboard Enter",
+    "unfinished draft reload",
+    "one-click submit after typing",
+    "legacy awards preserved without skipping new content",
+    "malformed storage preserved",
+    "SVG text bounding boxes",
+    "focus stays in activity"
+  ],
+  "passed": true,
+  "temporary_server_stopped": true
+}

@@ -1,0 +1,381 @@
+{
+  "origin": "http://127.0.0.1:61322",
+  "scope": [
+    "g1-world-11",
+    "g10-world-08",
+    "g10-world-11",
+    "g12-world-02",
+    "g12-world-03",
+    "g12-world-05",
+    "g12-world-06",
+    "g12-world-07",
+    "g12-world-08",
+    "g2-world-04",
+    "g2-world-05",
+    "g2-world-06",
+    "g2-world-07",
+    "g3-world-02",
+    "g3-world-04",
+    "g3-world-06",
+    "g4-world-10",
+    "g4-world-20",
+    "g7-world-01",
+    "g7-world-07",
+    "g8-world-01",
+    "g8-world-03",
+    "g9-world-04"
+  ],
+  "viewports": [
+    {
+      "device": "desktop",
+      "stages_passed": 23,
+      "steps_passed": 23,
+      "checks": [
+        {
+          "stage": "g1-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-20",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "stages_passed": 23,
+      "steps_passed": 23,
+      "checks": [
+        {
+          "stage": "g1-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g2-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g3-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-10",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g4-world-20",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g7-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-01",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g8-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g9-world-04",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g10-world-11",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-02",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-03",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-05",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-06",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-07",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        },
+        {
+          "stage": "g12-world-08",
+          "steps": 1,
+          "wrong_then_correct": true,
+          "reload": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network_errors": [],
+  "screenshots": [
+    "desktop-g1-world-11-step1.png",
+    "desktop-g2-world-04-step1.png",
+    "desktop-g2-world-05-step1.png",
+    "desktop-g2-world-06-step1.png",
+    "desktop-g2-world-07-step1.png",
+    "desktop-g3-world-02-step1.png",
+    "desktop-g3-world-04-step1.png",
+    "desktop-g3-world-06-step1.png",
+    "desktop-g4-world-10-step1.png",
+    "desktop-g4-world-20-step1.png",
+    "desktop-g7-world-01-step1.png",
+    "desktop-g7-world-07-step1.png",
+    "desktop-g8-world-01-step1.png",
+    "desktop-g8-world-03-step1.png",
+    "desktop-g9-world-04-step1.png",
+    "desktop-g10-world-08-step1.png",
+    "desktop-g10-world-11-step1.png",
+    "desktop-g12-world-02-step1.png",
+    "desktop-g12-world-03-step1.png",
+    "desktop-g12-world-05-step1.png",
+    "desktop-g12-world-06-step1.png",
+    "desktop-g12-world-07-step1.png",
+    "desktop-g12-world-08-step1.png",
+    "mobile-g1-world-11-step1.png",
+    "mobile-g2-world-04-step1.png",
+    "mobile-g2-world-05-step1.png",
+    "mobile-g2-world-06-step1.png",
+    "mobile-g2-world-07-step1.png",
+    "mobile-g3-world-02-step1.png",
+    "mobile-g3-world-04-step1.png",
+    "mobile-g3-world-06-step1.png",
+    "mobile-g4-world-10-step1.png",
+    "mobile-g4-world-20-step1.png",
+    "mobile-g7-world-01-step1.png",
+    "mobile-g7-world-07-step1.png",
+    "mobile-g8-world-01-step1.png",
+    "mobile-g8-world-03-step1.png",
+    "mobile-g9-world-04-step1.png",
+    "mobile-g10-world-08-step1.png",
+    "mobile-g10-world-11-step1.png",
+    "mobile-g12-world-02-step1.png",
+    "mobile-g12-world-03-step1.png",
+    "mobile-g12-world-05-step1.png",
+    "mobile-g12-world-06-step1.png",
+    "mobile-g12-world-07-step1.png",
+    "mobile-g12-world-08-step1.png"
+  ],
+  "extra_checks": [
+    "SVG keyboard Enter",
+    "unfinished draft reload",
+    "one-click submit after typing",
+    "legacy awards preserved without skipping new content",
+    "malformed storage preserved",
+    "SVG text bounding boxes",
+    "focus stays in activity"
+  ],
+  "passed": true,
+  "temporary_server_stopped": true
+}

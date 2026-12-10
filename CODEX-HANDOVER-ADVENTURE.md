@@ -1,5 +1,9 @@
 # Handover & Spec viết kịch bản Phiêu lưu tương tác cho App Mầm (ChatGPT / Codex)
 
+> **Tiếp nối 10/12/2026:** Chủ dự án đã yêu cầu làm đủ Phiêu lưu Toán 1–12 và xuất bản GitHub Pages. Đã mở rộng thành 39 chương, 175 chặng/209 bước, phủ đúng 173 chủ đề thật; giữ các chương và tiến độ lớp 5–6. Xem [báo cáo mới nhất](content/ADVENTURE-1-12-RELEASE.md) và phần cuối README. Các mô tả chỉ có Pilot hoặc chỉ lớp 5–6 bên dưới là lịch sử. Không ghi tiến độ trò chơi vào điểm học thuật.
+
+> **Đã triển khai ngày 09/12/2026 theo duyệt của chủ dự án:** Web cục bộ có đủ 3 chương × 5 chặng/lớp, tổng 30 chặng và 64 bước bắt buộc, đủ 14/14 mã chủ đề mỗi lớp. Đã biên tập Pilot, thêm Nếp/Rêu cùng các tình huống nối truyện, sửa hình và điều kiện chấm. Xem [kịch bản cập nhật](ADVENTURE-STORY-G5-G6.md) và [báo cáo triển khai, kiểm toán, chạy thử](content/ADVENTURE-RELEASE-REVIEW.md). Kiểm tra: 47 kiểm toán số học/cấu trúc; 60/60 unit tests; desktop và mobile mỗi bản 30/30 chặng, 64/64 bước, không lỗi console/trang/tải tài nguyên. Tiến độ cũ giữ nguyên; chưa push hoặc xuất bản public. Các phần mô tả Pilot và prompt trước khi duyệt dưới đây là bối cảnh lịch sử, được cập nhật bởi bản triển khai này.
+
 Tài liệu này giúp **ChatGPT / Codex** nắm ngay toàn bộ hiện trạng App Mầm tính đến ngày **2026-12-09** và có thể bắt tay ngay vào việc **viết kịch bản + mở rộng Chế độ Phiêu lưu tương tác** phủ đủ 100% chương trình (trước mắt là trọn bộ 14 topic Lớp 5 và 14 topic Lớp 6, sau đó mở rộng sang các khối lớp khác).
 
 ---

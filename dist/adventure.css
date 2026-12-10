@@ -1,5 +1,47 @@
 /* Interactive Story-Adventure Pilot styles (Grade 5 & Grade 6) */
 
+.adv-chapter-nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.adv-chapter-link {display:flex;flex-direction:column;gap:5px;padding:14px;border:2px solid #c5d9ce;border-radius:14px;text-decoration:none;color:#173d2e;background:#fff}
+.adv-chapter-link small {font-size:.75rem;font-weight:800}
+.adv-chapter-link.is-active {border-color:#247b58;background:#e8f5ec;box-shadow:inset 0 -3px #247b58}
+.adv-grade-picker {position:relative}
+.adv-grade-picker summary {padding:8px 14px;border:1px solid #bdd1c4;border-radius:10px;background:#fff;color:#173d2e;cursor:pointer}
+.adv-grade-picker nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:absolute;right:0;top:100%;z-index:25;width:260px;padding:10px;background:#fff;border:1px solid #bdd1c4;border-radius:12px;box-shadow:0 8px 24px #173d2e25}
+.adv-grade-picker nav a {display:block;padding:8px;border-radius:7px;text-align:center;white-space:nowrap}
+.adv-grade-picker nav a[aria-current] {background:#d9eddf;font-weight:800}
+.adv-number-field {display:flex;flex-direction:column;gap:5px;color:#173d2e;font-weight:650;font-size:.9rem;min-width:0}
+.adv-field-options {margin:0;padding:10px;border:1px solid #b9d2c3;border-radius:12px;min-width:0}
+.adv-field-options legend {font-size:.9rem;font-weight:700;color:#173d2e;padding:0 5px}
+.adv-number-row {display:grid;grid-template-columns:44px minmax(70px,1fr) 44px;gap:6px;align-items:stretch}
+.adv-number-row input {box-sizing:border-box;width:100%;min-width:0;padding:10px;border:2px solid #93b9a3;border-radius:10px;font:700 1rem system-ui;color:#173d2e;background:#fff;text-align:center}
+.adv-number-row button {padding:8px;min-height:44px}
+.adv-object {cursor:pointer;outline:none}
+.adv-object:focus-visible {filter:drop-shadow(0 0 3px #164fce);outline:3px solid #164fce}
+.adv-shell :is(button,a,input):focus-visible {outline:3px solid #164fce;outline-offset:3px}
+.adv-scene-wrap {min-width:0;align-self:start;position:sticky;top:16px}
+.adv-stage-grid.adv-scene-only {grid-template-columns:1fr}
+.adv-scene-only .adv-scene-wrap {max-width:520px;width:100%;margin:auto}
+.adv-scene-only .adv-controls-panel {display:none!important}
+.adv-scene-caption {margin:8px 0;padding:10px 12px;border-radius:10px;background:#edf5ef;color:#284c3a;line-height:1.5;font-size:.9rem}
+.adv-step-heading {padding:0 0 12px;color:#173d2e}
+.adv-step-heading p {margin:5px 0;line-height:1.5}
+.adv-step-heading strong {display:inline-block;padding:4px 9px;border-radius:8px;background:#f6e9c9}
+.adv-help {margin:14px 0;padding:12px;border:1px solid #d3e4d9;border-radius:12px;background:#f6faf7}
+.adv-help>button {font-size:.85rem;display:inline-flex}
+.adv-solution {padding:12px;background:#fff7df;border-radius:10px;line-height:1.6}
+.adv-legacy-note {padding:12px;border:1px solid #e0c26e;border-radius:10px;background:#fff8df}
+.adv-story-intro,.adv-story-after {padding:14px 16px;border-radius:14px;background:#fff8e8;border:1px solid #e6c888;color:#553e18;line-height:1.6}
+.adv-story-intro p,.adv-story-after p {margin:5px 0 0}
+.adv-story-after {margin-top:14px;background:#edf7f0;border-color:#a1cbb1;color:#234e35}
+.adv-interaction.is-solved {opacity:.85}
+.adv-stage-card>.adv-btn-row {margin-top:14px}
+.adv-theme-station .adv-hud {background:linear-gradient(135deg,#dcf1f8,#edf8f2)}
+.adv-theme-fair .adv-hud {background:linear-gradient(135deg,#fff3d5,#fce5df)}
+.adv-theme-city .adv-hud {background:linear-gradient(135deg,#e4edf9,#e8f7ed)}
+@media(max-width:1100px) {.adv-stage-grid {grid-template-columns:1fr!important}.adv-scene-wrap {position:static}.adv-controls-panel {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}.adv-controls-panel>.adv-choice-row {grid-column:1/-1}}
+@media(max-width:600px) {.adv-chapter-nav {grid-template-columns:1fr}.adv-chapter-link {padding:10px}.adv-controls-panel {grid-template-columns:1fr!important}.adv-stage-card {padding:12px!important}.adv-map-wrap {overflow:auto!important}.adv-map-svg {min-width:550px}.adv-shell .adv-tile-btn {min-height:44px}.adv-hud {padding:12px!important}}
+@media(prefers-reduced-motion:reduce) {.adv-shell * {animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
 .adv-entry-banner {
  display: flex;
  align-items: center;

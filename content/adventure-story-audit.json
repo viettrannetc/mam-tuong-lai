@@ -1,0 +1,197 @@
+{
+  "checked_at": "2026-12-10T00:43:24.733454+00:00",
+  "scope": "Story specification arithmetic and topic coverage only; runtime unchanged",
+  "story": "ADVENTURE-STORY-G5-G6.md",
+  "stages": 30,
+  "checks_passed": 47,
+  "checks": [
+    {
+      "check": "30 stage headings",
+      "passed": true
+    },
+    {
+      "check": "unique stage IDs",
+      "passed": true
+    },
+    {
+      "check": "grade 5 exact topic coverage",
+      "passed": true
+    },
+    {
+      "check": "grade 5 all 14 topics exist",
+      "passed": true
+    },
+    {
+      "check": "grade 5 chapter 1 stages",
+      "passed": true
+    },
+    {
+      "check": "grade 5 chapter 2 stages",
+      "passed": true
+    },
+    {
+      "check": "grade 5 chapter 3 stages",
+      "passed": true
+    },
+    {
+      "check": "grade 6 exact topic coverage",
+      "passed": true
+    },
+    {
+      "check": "grade 6 all 14 topics exist",
+      "passed": true
+    },
+    {
+      "check": "grade 6 chapter 1 stages",
+      "passed": true
+    },
+    {
+      "check": "grade 6 chapter 2 stages",
+      "passed": true
+    },
+    {
+      "check": "grade 6 chapter 3 stages",
+      "passed": true
+    },
+    {
+      "check": "5.1.1 fraction and mixed number",
+      "passed": true
+    },
+    {
+      "check": "5.1.2 all valid plank pairs (cm)",
+      "passed": true
+    },
+    {
+      "check": "5.1.2 missing plank",
+      "passed": true
+    },
+    {
+      "check": "5.1.3 all deck areas",
+      "passed": true
+    },
+    {
+      "check": "5.1.4 exact travel minutes",
+      "passed": true
+    },
+    {
+      "check": "5.1.4 arrival times and strict boundary",
+      "passed": true
+    },
+    {
+      "check": "5.1.5 discount and all banknote combinations",
+      "passed": true
+    },
+    {
+      "check": "5.2.1 place value and mass conversion",
+      "passed": true
+    },
+    {
+      "check": "5.2.2 decimal order",
+      "passed": true
+    },
+    {
+      "check": "5.2.2 hundredths rounding",
+      "passed": true
+    },
+    {
+      "check": "5.2.3 volume division and inverse",
+      "passed": true
+    },
+    {
+      "check": "5.2.4 total ratio, difference ratio, unit rate",
+      "passed": true
+    },
+    {
+      "check": "5.2.5 vote percentages and sample frequency",
+      "passed": true
+    },
+    {
+      "check": "5.3.1 area and volume conversions",
+      "passed": true
+    },
+    {
+      "check": "5.3.2 obtuse triangle and equal bases",
+      "passed": true
+    },
+    {
+      "check": "5.3.3 circumference, circle, annulus, semicircle",
+      "passed": true
+    },
+    {
+      "check": "5.3.4 box faces, open box, volume and cube",
+      "passed": true
+    },
+    {
+      "check": "5.3.5 garden finale",
+      "passed": true
+    },
+    {
+      "check": "6.1.1 signed arithmetic",
+      "passed": true
+    },
+    {
+      "check": "6.1.2 cycles and partition",
+      "passed": true
+    },
+    {
+      "check": "6.1.3 positive weights and signed changes",
+      "passed": true
+    },
+    {
+      "check": "6.1.4 supplementary angle",
+      "passed": true
+    },
+    {
+      "check": "6.1.5 enumerate valid codes, primes and factorization",
+      "passed": true
+    },
+    {
+      "check": "6.2.1 Venn regions",
+      "passed": true
+    },
+    {
+      "check": "6.2.2 powers and nested expression",
+      "passed": true
+    },
+    {
+      "check": "6.2.3 opposites and order",
+      "passed": true
+    },
+    {
+      "check": "6.2.4 successive percentage bases and deficit",
+      "passed": true
+    },
+    {
+      "check": "6.2.5 empirical frequency with added observations",
+      "passed": true
+    },
+    {
+      "check": "6.3.1 L shape area and boundary",
+      "passed": true
+    },
+    {
+      "check": "6.3.1 polygon agrees with grid dimensions",
+      "passed": true
+    },
+    {
+      "check": "6.3.2 axis reflection",
+      "passed": true
+    },
+    {
+      "check": "6.3.2 central reflection",
+      "passed": true
+    },
+    {
+      "check": "6.3.3 midpoint and distances",
+      "passed": true
+    },
+    {
+      "check": "6.3.4 double bars and pictogram",
+      "passed": true
+    },
+    {
+      "check": "6.3.5 city finale",
+      "passed": true
+    }
+  ]
+}
