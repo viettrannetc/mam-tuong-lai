@@ -1,0 +1,176 @@
+[
+  {
+    "key": "insert",
+    "grade": 5,
+    "prompt": "Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.",
+    "guess": "12",
+    "check": "Chèn 0 vào giữa hai chữ số của 12, em được 102. Nhân số ban đầu với 9, em được 12 × 9 = 108. Vì 102 khác 108, số 12 chưa thỏa mãn đề bài.",
+    "responses": [
+      {
+        "key": "insert",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.\nEm đã trả lời 12.\nMầm cho em thử lại: Chèn 0 vào giữa hai chữ số của 12, em được 102. Nhân số ban đầu với 9, em được 12 × 9 = 108. Vì 102 khác 108, số 12 chưa thỏa mãn đề bài.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em sai ở bước kiểm tra kết quả. Khi em chèn số 0 vào giữa số 12 thì được số 102. Nhưng khi lấy 12 nhân với 9 thì kết quả là 108. Vì 102 không bằng 108 nên số 12 không đúng.",
+        "vuong": ""
+      },
+      {
+        "key": "insert",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.\nEm đã trả lời 12.\nMầm cho em thử lại: Chèn 0 vào giữa hai chữ số của 12, em được 102. Nhân số ban đầu với 9, em được 12 × 9 = 108. Vì 102 khác 108, số 12 chưa thỏa mãn đề bài.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em nhầm ở bước nhân số ban đầu với 9. Em tính 12 nhân 9 bằng 108, nhưng đề bài yêu cầu số mới sau khi chèn số 0 phải bằng kết quả này. Khi em chèn số 0 vào giữa số 12 thì được số 102, mà 102 thì không bằng 108.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "key": "insertAlt",
+    "grade": 5,
+    "prompt": "Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.",
+    "guess": "23",
+    "check": "Chèn 0 vào giữa hai chữ số của 23, em được 203. Nhân số ban đầu với 9, em được 23 × 9 = 207. Vì 203 khác 207, số 23 chưa thỏa mãn đề bài.",
+    "responses": [
+      {
+        "key": "insertAlt",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.\nEm đã trả lời 23.\nMầm cho em thử lại: Chèn 0 vào giữa hai chữ số của 23, em được 203. Nhân số ban đầu với 9, em được 23 × 9 = 207. Vì 203 khác 207, số 23 chưa thỏa mãn đề bài.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Số 23 chưa đúng vì khi em chèn số 0 vào giữa thì được 203, nhưng khi lấy 23 nhân với 9 thì kết quả là 207. Hai số này lệch nhau 4 đơn vị nên không bằng nhau.",
+        "vuong": ""
+      },
+      {
+        "key": "insertAlt",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.\nEm đã trả lời 23.\nMầm cho em thử lại: Chèn 0 vào giữa hai chữ số của 23, em được 203. Nhân số ban đầu với 9, em được 23 × 9 = 207. Vì 203 khác 207, số 23 chưa thỏa mãn đề bài.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em nhầm ở bước nhân số ban đầu với 9. Em tính 23 nhân 9 bằng 207, nhưng khi em chèn số 0 vào giữa số 23 thì em được số 203. Vì 203 không bằng 207 nên số 23 là sai.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "key": "sameBase",
+    "grade": 5,
+    "prompt": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?",
+    "guess": "16",
+    "check": "Nếu đáy AB dài 16 cm, diện tích hai tam giác lần lượt là 16 × 3 : 2 = 24 cm² và 16 × 5 : 2 = 40 cm². Cộng lại được 64 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.",
+    "responses": [
+      {
+        "key": "sameBase",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nEm đã trả lời 16.\nMầm cho em thử lại: Nếu đáy AB dài 16 cm, diện tích hai tam giác lần lượt là 16 × 3 : 2 = 24 cm² và 16 × 5 : 2 = 40 cm². Cộng lại được 64 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em sai ở chỗ tính tổng diện tích. Khi em lấy đáy 16 cm nhân với chiều cao rồi chia 2, em ra kết quả là 24 và 40. Khi cộng hai số này lại thì bằng 64 chứ không phải là 32 như đề bài cho.",
+        "vuong": ""
+      },
+      {
+        "key": "sameBase",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nEm đã trả lời 16.\nMầm cho em thử lại: Nếu đáy AB dài 16 cm, diện tích hai tam giác lần lượt là 16 × 3 : 2 = 24 cm² và 16 × 5 : 2 = 40 cm². Cộng lại được 64 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em nhầm ở chỗ tính tổng diện tích ạ. Em lấy 16 nhân với 3 rồi chia 2 ra 24, sau đó lấy 16 nhân với 5 rồi chia 2 ra 40. Khi em cộng 24 với 40 thì nó ra 64 chứ không phải là 32 như đề bài cho ạ.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "key": "sameBaseAlt",
+    "grade": 5,
+    "prompt": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?",
+    "guess": "4",
+    "check": "Nếu đáy AB dài 4 cm, diện tích hai tam giác lần lượt là 4 × 3 : 2 = 6 cm² và 4 × 5 : 2 = 10 cm². Cộng lại được 16 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.",
+    "responses": [
+      {
+        "key": "sameBaseAlt",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nEm đã trả lời 4.\nMầm cho em thử lại: Nếu đáy AB dài 4 cm, diện tích hai tam giác lần lượt là 4 × 3 : 2 = 6 cm² và 4 × 5 : 2 = 10 cm². Cộng lại được 16 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em tính diện tích hai tam giác khi đáy là 4 cm thì tổng chỉ được 16 cm², nhưng đề bài cho tổng diện tích là 32 cm². Vậy con số 4 cm là chưa đúng vì nó làm cho tổng diện tích bị nhỏ hơn so với đề bài yêu cầu.",
+        "vuong": ""
+      },
+      {
+        "key": "sameBaseAlt",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nEm đã trả lời 4.\nMầm cho em thử lại: Nếu đáy AB dài 4 cm, diện tích hai tam giác lần lượt là 4 × 3 : 2 = 6 cm² và 4 × 5 : 2 = 10 cm². Cộng lại được 16 cm², trong khi đề cho 32 cm². Em kiểm tra lại độ dài đáy nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em sai ở chỗ tính tổng diện tích. Nếu đáy AB là 4 cm thì diện tích hai tam giác là 6 cộng 10 bằng 16 cm². Nhưng đề bài bảo tổng diện tích phải là 32 cm². Vì 16 không bằng 32 nên đáp án 4 là sai.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "key": "passengers",
+    "grade": 2,
+    "prompt": "Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?",
+    "guess": "4",
+    "check": "4 xe chỉ có 4 × 2 = 8 chỗ. Vẫn còn 1 hành khách chưa có chỗ ngồi.",
+    "responses": [
+      {
+        "key": "passengers",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 2, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?\nEm đã trả lời 4.\nMầm cho em thử lại: 4 xe chỉ có 4 × 2 = 8 chỗ. Vẫn còn 1 hành khách chưa có chỗ ngồi.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em sai vì 4 xe chỉ chở được 8 người, mà nhóm có tận 9 người nên vẫn còn thừa ra 1 người chưa có chỗ ngồi.",
+        "vuong": ""
+      },
+      {
+        "key": "passengers",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 2, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?\nEm đã trả lời 4.\nMầm cho em thử lại: 4 xe chỉ có 4 × 2 = 8 chỗ. Vẫn còn 1 hành khách chưa có chỗ ngồi.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em nhầm vì 4 xe chỉ chở được 4 nhân 2 bằng 8 người thôi. Nhưng đề bài có tận 9 người nên vẫn còn dư ra 1 người chưa có chỗ ngồi ạ.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "key": "passengersAlt",
+    "grade": 2,
+    "prompt": "Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?",
+    "guess": "6",
+    "check": "Bớt một xe, 5 xe vẫn có 10 chỗ, đủ cho 9 hành khách. Em thử tìm số xe ít nhất nhé.",
+    "responses": [
+      {
+        "key": "passengersAlt",
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 2, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?\nEm đã trả lời 6.\nMầm cho em thử lại: Bớt một xe, 5 xe vẫn có 10 chỗ, đủ cho 9 hành khách. Em thử tìm số xe ít nhất nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em chọn 6 xe là chưa đúng vì 5 xe đã có thể chở được 10 người rồi (5 nhân 2 bằng 10), mà nhóm mình chỉ có 9 người thôi.",
+        "vuong": ""
+      },
+      {
+        "key": "passengersAlt",
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 2, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, em nêu chỗ sai và giải thích bằng số cụ thể. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Đề đã làm: Có 9 hành khách. Mỗi xe chở được nhiều nhất 2 hành khách. Cả nhóm cần đi cùng một lượt. Cần ít nhất bao nhiêu xe để chở hết mọi người?\nEm đã trả lời 6.\nMầm cho em thử lại: Bớt một xe, 5 xe vẫn có 10 chỗ, đủ cho 9 hành khách. Em thử tìm số xe ít nhất nhé.\nEm hãy nói lại bằng lời của mình vì sao kết quả em đã nhập chưa đúng. Chỉ cần chỉ ra chỗ sai, không cần tìm đáp số mới.",
+        "ke": "Em sai vì em tính là 6 xe. Nhưng nếu em bớt đi 1 xe thì còn 5 xe. Mỗi xe chở được 2 người nên 5 xe chở được 5 nhân 2 bằng 10 chỗ. Vì 10 chỗ lớn hơn 9 hành khách nên 5 xe là đủ để chở hết mọi người rồi.",
+        "vuong": ""
+      }
+    ]
+  }
+]

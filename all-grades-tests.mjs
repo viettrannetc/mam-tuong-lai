@@ -1,7 +1,7 @@
 import test from 'node:test';
 import {questionPicture,lessonPicture} from './dist/question-pictures.js';
 import assert from 'node:assert/strict';
-import {questionAudio,reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
+import {questionAudio,checkSubmission,reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
 import {allGrades} from './dist/all-grades-data.js';
 import {course} from './dist/course-data.js';
 import {answerCorrect,newState,makeDraft,submitDraft,validCourseState,unitEvidence} from './dist/course-core.js';
@@ -1368,4 +1368,25 @@ test('geometry labels, tree shares and experimental frequencies match the givens
   }else assert.fail(q.id);
  }
  assert.deepEqual([...seen].sort(),['annulus','base-heights','grid','trees']);
+});
+
+test('review checks the proposed value against the givens without altering the answer or the saved input',()=>{
+ const bank={};generateMathBankExam(5,'advanced',31,bank);
+ const q=bank['MX-5-advanced-31-3'];
+ const before=JSON.stringify(q),values=Object.freeze(['12']);
+ assert.match(checkSubmission(q,values),/được 102.*12 × 9 = 108.*102 khác 108/u);
+ assert.match(checkSubmission(q,['45']),/45 × 9 = 405.*đều cho 405/u);
+ assert.match(checkSubmission(q,['405']),/hai chữ số/u);
+ for(const value of ['','   ','<img>','12x','-12','12.50','1/2'])assert.equal(checkSubmission(q,[value]),'');
+ assert.equal(JSON.stringify(q),before);
+ const labels=[...questionPicture(q,true).matchAll(/<text [^>]+>([^<]+)<\/text>/gu)].map(m=>m[1]);
+ assert.deepEqual(labels.slice(-3),['4','0','5']);
+ const t=allGrades.questions['G05T09-T1'];
+ assert.match(checkSubmission(t,['16']),/24 cm².*40 cm².*64 cm².*32 cm²/u);
+ assert.match(checkSubmission(t,['8']),/32 cm², đúng/u);
+ const passengers=allGrades.questions['G02T06-V1'];
+ assert.match(checkSubmission(passengers,['4']),/1 hành khách chưa có chỗ/u);
+ assert.match(checkSubmission(passengers,['5']),/ít nhất 5 xe/u);
+ assert.match(checkSubmission(passengers,['6']),/5 xe vẫn có 10 chỗ/u);
+ assert.equal(checkSubmission({...q,selfCheck:true},values),'');
 });

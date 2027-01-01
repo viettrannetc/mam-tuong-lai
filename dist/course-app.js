@@ -1,7 +1,7 @@
 import {topicMethod} from './primary-methods.js';
 import {questionPicture,lessonPicture,skillPicture} from './question-pictures.js';
 import {visualGuide,bindFigures} from './visual-guide.js';
-import {questionAudio, solutionText, reviewFields, promptParts, answerInstruction, answerPlaceholder, paperBreakdown, essayMethod} from './question-reading.js';
+import {questionAudio, solutionText, reviewFields, checkSubmission, promptParts, answerInstruction, answerPlaceholder, paperBreakdown, essayMethod} from './question-reading.js';
 import {introWeeks, installReasoning, reasoningPage, reasoningEvidence, reviewMix} from './reasoning.js';
 import {englishCourse} from './english-data.js';
 import {installIntlExams, intlExamsPage, intlTarget, examPacks} from './intl-exams.js';
@@ -614,7 +614,11 @@ function measurableProgress(grade,attempts){
 }
 function reviewComparison(q, values) {
  const rows=reviewFields(q,values);
- if(!rows.length)return `<div class="explain-answer"><span class="explain-label">Đáp án đúng</span><strong>${esc(formatAnswerDisplay(q.answers,q))}</strong></div>`;
+ if(!rows.length){
+  const note=checkSubmission(q,values);
+  const check=note?`<div class="explain-block" data-answer-check><b>Thử lại với số em đã nhập</b><p>${esc(note)}</p></div>`:'';
+  return `${check}<div class="explain-answer"><span class="explain-label">Đáp án đúng</span><strong>${esc(formatAnswerDisplay(q.answers,q))}</strong></div>`;
+ }
  const parts=rows.map(({label,value,answer})=>{
   const correct=answerCorrect({answers:[answer]},[value]);
   const status=correct?'✓ Khớp':String(value).trim()?'Xem lại':'Chưa trả lời';

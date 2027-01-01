@@ -603,7 +603,7 @@ function insertZero(factor,worked){
  const match=worked?range(90).map(i=>10+i).find(n=>100*Math.floor(n/10)+n%10===factor*n):null;
  const tens=worked?Math.floor(match/10):'a',units=worked?match%10:'b';
  const card=(x,y,v,fill)=>`<rect x="${x}" y="${y}" width="33" height="38" rx="6" fill="${fill}"/>`+label(x+16.5,y+25,v);
- const digits=(x,y,zero)=>card(x,y,tens,'#d9eeff')+card(x+(zero?90:45),y,units,'#fce4ef')+(zero?card(x+45,y,0,'#ffedb4'):'');
+ const digits=(x,y,zero)=>card(x,y,tens,'#d9eeff')+(zero?card(x+45,y,0,'#ffedb4'):'')+card(x+(zero?90:45),y,units,'#fce4ef');
  return figure('insert-zero',drawing(worked?`Số ban đầu ${match}. Số mới ${factor*match}.`:`Hai chữ số theo thứ tự a, b. Số mới có thứ tự a, 0, b.`,
   label(58,35,'Lúc đầu')+digits(165,11,false)+path('M139 54v21l-5-7M139 75l5-7')+label(58,72,`Gấp ${factor} lần`)+label(58,110,'Sau khi chèn')+digits(142.5,86,true),132),
   worked?`Kiểm tra lại bằng phép nhân. ${match} × ${factor} = ${factor*match}.`:'Hai ô cùng màu giữ cùng một chữ số. Chỉ ô vàng ghi số 0 là ô mới. Chữ số hàng đơn vị vẫn ở bên phải.');

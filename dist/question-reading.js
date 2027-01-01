@@ -118,6 +118,36 @@ export function solutionText(q) {
   }).join('\n');
 }
 
+// Recreate the proposed result directly from the submitted number. This is
+// only for review. Scoring and the saved response remain in course-core.
+export function checkSubmission(q,values){
+  if(q.selfCheck||q.options||q.answers?.length!==1)return '';
+  const input=String(values?.[0]??'').trim();
+  if(!input||!/^\d{1,4}$/u.test(input))return '';
+  const n=Number(input),s=q.prompt||'';
+  let match;
+  if(q.mathBankExam&&(match=s.match(/viết thêm chữ số 0 vào giữa hai chữ số.*gấp ([679]) lần/u))){
+    if(n<10||n>99)return 'Đề yêu cầu số ban đầu có hai chữ số, từ 10 đến 99. Em kiểm tra lại xem mình đã nhập số trước hay sau khi chèn 0 nhé.';
+    const factor=Number(match[1]),inserted=100*Math.floor(n/10)+n%10;
+    const product=n*factor;
+    return `Chèn 0 vào giữa hai chữ số của ${n}, em được ${inserted}. Nhân số ban đầu với ${factor}, em được ${n} × ${factor} = ${product}. `+
+      (inserted===product?`Hai cách đều cho ${product}, đúng như đề yêu cầu.`:`Vì ${inserted} khác ${product}, số ${n} chưa thỏa mãn đề bài.`);
+  }
+  if((match=s.match(/^Hai tam giác có chung đáy AB\. Chiều cao ứng với AB của tam giác thứ nhất là (\d+) cm, của tam giác thứ hai là (\d+) cm\. Tổng diện tích hai tam giác bằng (\d+) cm²/u))){
+    const [h,k,total]=match.slice(1).map(Number),area=n*(h+k)/2;
+    const show=value=>String(value).replace('.',',');
+    return `Nếu đáy AB dài ${n} cm, diện tích hai tam giác lần lượt là ${n} × ${h} : 2 = ${show(n*h/2)} cm² và ${n} × ${k} : 2 = ${show(n*k/2)} cm². `+
+      (area===total?`Cộng lại được ${total} cm², đúng bằng tổng đề cho.`:`Cộng lại được ${show(area)} cm², trong khi đề cho ${total} cm². Em kiểm tra lại độ dài đáy nhé.`);
+  }
+  if((match=s.match(/^Có (\d+) hành khách\. Mỗi xe chở được nhiều nhất (\d+) hành khách\./u))){
+    const people=Number(match[1]),seats=Number(match[2]);
+    if(n*seats<people)return `${n} xe chỉ có ${n} × ${seats} = ${n*seats} chỗ. Vẫn còn ${people-n*seats} hành khách chưa có chỗ ngồi.`;
+    if((n-1)*seats>=people)return `Bớt một xe, ${n-1} xe vẫn có ${(n-1)*seats} chỗ, đủ cho ${people} hành khách. Em thử tìm số xe ít nhất nhé.`;
+    return `${n} xe có ${n*seats} chỗ. Bớt một xe thì chỉ còn ${(n-1)*seats} chỗ, không đủ cho ${people} hành khách. Vậy cần ít nhất ${n} xe.`;
+  }
+  return '';
+}
+
 // A four-part paper can store one choice (a sequence) or four separate answers.
 // These rows explain a submitted response only. Scoring is still per question.
 export function reviewFields(q, values) {

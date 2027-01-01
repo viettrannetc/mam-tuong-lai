@@ -60,6 +60,22 @@ READ = r"""async () => {
    check($('.explain-steps .theory-prose').innerText.includes('1 + 15 = 16'),'lost position');
   }
  }
+ for(const [route,slot,value,valid,expected] of [
+  ['math-bank-exam/5/advanced/31',2,'12',false,'12 × 9 = 108'],
+  ['solve/G05T09-T1',0,'16',false,'64 cm²'],
+  ['math-bank-exam/5/advanced/31',2,'45',true,'45 × 9 = 405'],
+  ['solve/G02T06-V1',0,'4',false,'1 hành khách chưa có chỗ']
+ ]){
+  await go(route);$('[data-start]').click();if(slot)$(`[data-question="${slot}"]`).click();
+  const input=$('#course-form input:not([type=hidden])');input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));
+  check(!$('#course-form [data-answer-check]')&&!$('#course-form').innerText.includes(expected),'premature feedback');
+  const ready=new Promise(resolve=>window.addEventListener('hashchange',resolve,{once:true}));$('#course-form').requestSubmit();$('#course-confirm-submit')?.click();await ready;
+  const card=document.querySelectorAll('.result-card')[slot],note=card.querySelector('[data-answer-check]');
+  check(card.classList.contains(valid?'is-correct':'is-wrong')&&note&&!note.checkVisibility(),'incorrect review state '+route);
+  card.querySelector('.explain-box summary').click();
+  check(note.checkVisibility()&&note.innerText.includes(expected),'unexpected review '+note.innerText);
+  check(note.scrollWidth<=note.clientWidth+2&&document.documentElement.scrollWidth<=innerWidth+2,'review overflow');
+ }
  await go('reasoning/6/0');const section=$('[data-reading="LOG-6-0-1"]');section.closest('details').open=true;
  const next=section.querySelector('[data-reading-next]');section.querySelector('[data-reading-start]').click();
  check(!section.querySelector('.math-sketch').getClientRects().length,'spoiler in reader');

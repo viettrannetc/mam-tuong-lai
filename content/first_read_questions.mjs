@@ -43,8 +43,8 @@ function visibleFigure(q){
   const sketch=questionPicture(q);
   if(!sketch)return alt;
   const labels=Array.from(sketch.matchAll(/aria-label="([^"]+)"/gu),m=>m[1]);
-  // The middle zero is painted last, between two existing digits. The
-  // accessible label describes their visual order, unlike the paint order.
+  // The accessible description already gives both digit orders. Do not
+  // append a second, unpunctuated copy of their individual labels.
   if(sketch.includes('data-sketch="insert-zero"')){
     assert.ok(labels.some(s=>s.includes('a, 0, b')),q.id);
     return [alt,...labels].filter(Boolean).join(' · ');

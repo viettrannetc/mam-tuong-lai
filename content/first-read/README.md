@@ -76,6 +76,14 @@ Khi được yêu cầu tự giải trọn bài, hai bạn đều tính đúng 8
 
 Với bài chèn 0, cả hai tìm đúng 18, 15 và 45 ứng với số mới gấp 6, 7 và 9 lần. Kiểm thử trong `all-grades-tests.mjs` thử đủ các số từ 10 tới 99. Trong 415 lượt câu này, 123 lượt nhân 9 trước đây chấm 12. Đã sửa thành 45 vì 405 = 9 × 45. Mã đề và vị trí câu vẫn giữ nguyên. Phần đọc mô phỏng dùng nhãn của sơ đồ để đọc đúng thứ tự a, 0, b.
 
+## Thử lại với số vừa nhập
+
+Sau khi nộp và mở phần giải thích, học sinh có thể so trực tiếp số mình nhập với dữ kiện của ba dạng bài. Bài chèn số 0 đối chiếu số mới với phép nhân. Bài hai tam giác chung đáy tính lại tổng diện tích. Bài xếp khách lên xe kiểm tra xem đã đủ chỗ chưa và bớt một xe có còn đủ không. Để trống hoặc nhập dạng khác số nguyên thì vẫn có lời giải mẫu. Các bước đối chiếu không ghi lại điểm hay sửa câu trả lời cũ.
+
+`all-grades-tests.mjs` kiểm tra các ví dụ đúng, sai, trống và ngoài phạm vi. `qa_question_pictures.py` còn kiểm tra trực tiếp thời điểm hiển thị và nội dung sau khi nộp. Thử đề `MX-5-advanced-31-3` với 12 cho hai số khác nhau là 102 và 108. Thử 45 cho cùng kết quả 405. Ở bài `G05T09-T1`, nếu nhập 16, hai diện tích là 24 và 40 cm², cộng lại gấp đôi tổng 32 cm² trong đề. Ở bài `G02T06-V1`, bốn xe hai chỗ chỉ chở được tám trong chín người.
+
+`answer-checks.json` lưu sáu tình huống với hai số nhập sai cho mỗi dạng. Sau khi đọc phần thử lại, cả Mai và Nam đều nêu được sự chênh lệch giữa số mới và tích, giữa tổng hai diện tích và tổng đề cho, hoặc giữa số chỗ và số hành khách. Đây là lượt đọc sau khi nộp, có cung cấp phép kiểm tra. Kết quả đó không cho biết hai bạn có tự làm đúng trước khi mở lời giải hay không.
+
 ## Phạm vi kiểm tra ngày 01/01/2027
 
 `qa_first_read.py` thu 15.844 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
