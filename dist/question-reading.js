@@ -1,3 +1,5 @@
+import {submissionKind,submittedNumber} from './course-core.js';
+
 // Some vocabulary recordings pronounce the completed answer. During an
 // attempt only play a listening task or a passage printed in the question.
 export function questionAudio(q) {
@@ -65,6 +67,10 @@ export function paperBreakdown(paper) {
 }
 
 export function answerInstruction(q) {
+  const format=submissionKind(q);
+  if(format==='centimetres')return 'Nhập độ dài đáy theo xăng-ti-mét. Em có thể ghi số hoặc thêm cm sau số.';
+  if(format==='vehicles')return 'Nhập số xe ít nhất. Em có thể ghi thêm chữ “xe” sau số.';
+  if(format==='digits')return 'Nhập số có hai chữ số trước khi chèn số 0.';
   if (q.id === 'LOG-6-0-4') return 'Điền số thứ tự của ô em tìm được.';
   if (q.selfCheck) return 'Làm bài trên giấy. Em có thể ghi lại ý chính vào ô bên dưới.';
   if (q.id.startsWith('EXIT12-TF-')) return 'Với mỗi ý từ a đến d, hãy chọn Đúng hoặc Sai.';
@@ -121,10 +127,18 @@ export function solutionText(q) {
 // Recreate the proposed result directly from the submitted number. This is
 // only for review. Scoring and the saved response remain in course-core.
 export function checkSubmission(q,values){
-  if(q.selfCheck||q.options||q.answers?.length!==1)return '';
+  const kind=submissionKind(q);
+  if(!kind)return '';
   const input=String(values?.[0]??'').trim();
-  if(!input||!/^\d{1,4}$/u.test(input))return '';
-  const n=Number(input),s=q.prompt||'';
+  const {value,wrongUnit}=submittedNumber(kind,input);
+  if(wrongUnit){
+    if(kind==='centimetres')return 'Đề hỏi độ dài đáy AB. Em dùng đơn vị cm cho độ dài, còn cm² là đơn vị diện tích.';
+    if(kind==='vehicles')return 'Đề hỏi số xe. Em nhập số xe, có thể thêm chữ “xe” ngay sau số.';
+    return '';
+  }
+  if(!value||value[0]%value[1]!==0n)return '';
+  const n=Number(value[0]/value[1]),s=q.prompt||'';
+  if(n<0||n>9999)return '';
   let match;
   if(q.mathBankExam&&(match=s.match(/viết thêm chữ số 0 vào giữa hai chữ số.*gấp ([679]) lần/u))){
     if(n<10||n>99)return 'Đề yêu cầu số ban đầu có hai chữ số, từ 10 đến 99. Em kiểm tra lại xem mình đã nhập số trước hay sau khi chèn 0 nhé.';

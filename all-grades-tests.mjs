@@ -1390,3 +1390,30 @@ test('review checks the proposed value against the givens without altering the a
  assert.match(checkSubmission(passengers,['6']),/5 xe vẫn có 10 chỗ/u);
  assert.equal(checkSubmission({...q,selfCheck:true},values),'');
 });
+
+test('grading, entry instructions and numerical review agree about the unit of a submitted answer',()=>{
+ const b={};generateMathBankExam(5,'advanced',31,b);
+ const digits=b['MX-5-advanced-31-3'],length=allGrades.questions['G05T09-T1'],vehicles=allGrades.questions['G02T06-V1'];
+ assert.match(answerInstruction(length),/xăng-ti-mét/);
+ assert.match(answerInstruction(vehicles),/số xe/);
+ assert.match(answerInstruction(digits),/trước khi chèn/);
+ for(const v of ['8','8cm','8 cm','8 CM','8 xăng-ti-mét','8,0 cm','16 / 2 cm']){
+  assert.equal(answerCorrect(length,[v]),true,v);
+  assert.match(checkSubmission(length,[v]),/32 cm², đúng/u,v);
+ }
+ for(const v of ['8 kg','8 cm2','8 cm²','8%','8 m','8 xe']){
+  assert.equal(answerCorrect(length,[v]),false,v);
+  assert.match(checkSubmission(length,[v]),/đơn vị cm/u,v);
+ }
+ assert.match(checkSubmission(length,['16 cm']),/64 cm².*32 cm²/u);
+ for(const v of ['5','5 xe','5 chiếc xe','5 xe ô tô','5,0 xe']){
+  assert.equal(answerCorrect(vehicles,[v]),true,v);
+  assert.match(checkSubmission(vehicles,[v]),/ít nhất 5 xe/u,v);
+ }
+ for(const v of ['5 kg','5 người','5 xe tải <b>','5 cm'])assert.equal(answerCorrect(vehicles,[v]),false,v);
+ assert.equal(answerCorrect(digits,['45 kg']),false);
+ assert.match(checkSubmission(digits,['90/2']),/45 × 9 = 405/u);
+ assert.equal(answerCorrect({answers:['8']},['8 kg']),true);
+ assert.equal(answerCorrect({answers:['8','9']},['8 cm','9 m']),true);
+ assert.equal(answerCorrect({...length,selfCheck:true},['8 cm']),false);
+});

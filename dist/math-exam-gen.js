@@ -939,7 +939,7 @@ const G5_CHG = [
     const [num, k] = rng.pick(cases);
     const da = Math.floor(num / 10), db = num % 10;
     const relation = k === 9
-      ? '10a = 8b, tức 5a = 4b. Chữ số a phải chia hết cho 4, nên chỉ có thể là 4 hoặc 8. Nếu a = 8 thì b = 10, không phải chữ số. Vậy a = 4 và b = 5'
+      ? '10a = 8b, tức 5a = 4b. Vì 4b chia hết cho 4 nên 5a cũng phải chia hết cho 4. Thử a từ 1 đến 9, ta có các tích 5, 10, 15, 20, 25, 30, 35, 40, 45. Chỉ 20 và 40 chia hết cho 4. Nếu 5a = 40 thì b = 40 : 4 = 10, không phải chữ số. Do đó 5a = 20, suy ra a = 4 và b = 5'
       : `${100-10*k}a = ${k-1}b, tức b = ${db} × a. Nếu a từ 2 trở lên, b ít nhất là ${2*db}, vượt quá 9. Vậy a = ${da} và b = ${db}`;
     return qItem(id, 5, 'challenge', `Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp ${k} lần số ban đầu.`, num, `Gọi a là chữ số hàng chục và b là chữ số hàng đơn vị. Số ban đầu là 10a + b, với a từ 1 đến 9. Chèn 0 vào giữa thì a chuyển sang hàng trăm, còn b vẫn ở hàng đơn vị. Số mới là 100a + b. Theo đề, 100a + b = ${k} × (10a + b) = ${10*k}a + ${k}b. Bớt ${10*k}a và b ở cả hai vế, ta được ${relation}. Thử lại, ${num} × ${k} = ${da}0${db}.`);
   },

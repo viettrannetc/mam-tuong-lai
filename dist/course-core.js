@@ -38,7 +38,41 @@ const normalize=x=>String(x??'').trim().toLowerCase().normalize('NFD').replace(/
 export function rational(raw){const s=String(raw).trim().replace(/\s/g,'').replace(',','.').replace('−','-');let m=s.match(/^(-?\d+)\/(\d+)$/);if(m){let n=BigInt(m[1]),d=BigInt(m[2]);return d>0n?[n,d]:null}m=s.match(/^(-?)(\d+)(?:\.(\d+))?$/);if(!m)return null;const decimals=m[3]||'';return [BigInt((m[1]||'')+m[2]+decimals),10n**BigInt(decimals.length)];}
 const UNIT_SUFFIX=/^([-\d.,/+\s−]+?)\s*(?:cm²|cm2|m²|m2|dm²|dm2|mm²|mm2|km²|km2|cm³|cm3|m³|m3|dm³|dm3|km\/h|m\/s|m\/phút|cm|mm|dm|km|m|kg|g|tấn|tan|tạ|ta|yến|yen|lít|lit|ml|l|giờ|gio|phút|phut|giây|giay|nghìn đồng|nghin dong|triệu đồng|trieu dong|đồng|dong|nghìn|nghin|đ|d|cái|cai|viên|vien|quyển|quyen|cây|cay|cuốn|cuon|quả|qua|chiếc|chiec|bạn|ban|học sinh|hs|cặp|cap|cách|cach|độ|do|°|%)$/i;
 function rationalWithUnit(raw){const direct=rational(raw);if(direct)return direct;const m=String(raw).trim().match(UNIT_SUFFIX);return m?rational(m[1]):null;}
-export function answerCorrect(q,values){if(q.selfCheck)return false;if(values.length!==q.answers.length)return false;return q.answers.every((a,i)=>{if(!String(values[i]).trim())return false;return String(a).split('|').some(alt=>{const expected=rational(alt),got=rationalWithUnit(values[i]);return expected?!!got&&expected[0]*got[1]===got[0]*expected[1]:normalize(alt)===normalize(values[i]);});});}
+// The same three explicit task formats are used in the input instructions,
+// the grader and the numerical check after submitting. Other exercises keep
+// their own units, equivalent fractions, spellings and multi-field rules.
+export function submissionKind(q){
+ if(q.selfCheck||q.options||q.answers?.length!==1)return '';
+ const s=q.prompt||'';
+ if(q.mathBankExam&&/viết thêm chữ số 0 vào giữa hai chữ số.*gấp [679] lần/u.test(s))return 'digits';
+ if(s.startsWith('Hai tam giác có chung đáy AB. Chiều cao ứng với AB')&&s.includes('Đáy AB dài bao nhiêu xăng-ti-mét?'))return 'centimetres';
+ if(/^Có \d+ hành khách\. Mỗi xe chở được nhiều nhất \d+ hành khách\./u.test(s))return 'vehicles';
+ return '';
+}
+export function submittedNumber(kind,raw){
+ const text=String(raw??'').normalize('NFC').trim();
+ if(!kind)return {value:rationalWithUnit(text)};
+ const match=text.match(/^([−-]?\d+(?:(?:[.,]\d+)|(?:\s*\/\s*\d+))?)\s*(.*)$/u);
+ if(!match)return {value:null};
+ const suffix=normalize(match[2]);
+ if(suffix){
+  const fits=kind==='centimetres'?/^(?:cm|xang[- ]ti[- ]met)$/u.test(suffix):kind==='vehicles'&&/^(?:chiec )?xe(?: o to)?$/u.test(suffix);
+  if(!fits)return {value:null,wrongUnit:true};
+ }
+ return {value:rational(match[1])};
+}
+export function answerCorrect(q,values){
+ if(q.selfCheck||values.length!==q.answers.length)return false;
+ const kind=submissionKind(q);
+ return q.answers.every((a,i)=>{
+  if(!String(values[i]).trim())return false;
+  const got=submittedNumber(kind,values[i]).value;
+  return String(a).split('|').some(alt=>{
+   const expected=rational(alt);
+   return expected?!!got&&expected[0]*got[1]===got[0]*expected[1]:normalize(alt)===normalize(values[i]);
+  });
+ });
+}
 export const signature=q=>JSON.stringify([q.prompt,q.answers]);
 export function makeDraft(mode,context,ids,minutes,now=Date.now()){return {id:'s'+now+'-'+Math.random().toString(36).slice(2,8),mode,context,ids,answers:ids.map(()=>[]),hints:ids.map(()=>0),start:now,deadline:mode==='practice'?0:now+minutes*60000,index:0,supported:false};}
 export function submitDraft(state,bank,now=Date.now()){

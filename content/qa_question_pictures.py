@@ -64,7 +64,11 @@ READ = r"""async () => {
   ['math-bank-exam/5/advanced/31',2,'12',false,'12 × 9 = 108'],
   ['solve/G05T09-T1',0,'16',false,'64 cm²'],
   ['math-bank-exam/5/advanced/31',2,'45',true,'45 × 9 = 405'],
-  ['solve/G02T06-V1',0,'4',false,'1 hành khách chưa có chỗ']
+  ['solve/G02T06-V1',0,'4',false,'1 hành khách chưa có chỗ'],
+  ['solve/G05T09-T1',0,'16 cm',false,'64 cm²'],
+  ['solve/G05T09-T1',0,'8 kg',false,'đơn vị cm'],
+  ['solve/G05T09-T1',0,'8 cm',true,'32 cm², đúng'],
+  ['solve/G02T06-V1',0,'5 xe',true,'ít nhất 5 xe']
  ]){
   await go(route);$('[data-start]').click();if(slot)$(`[data-question="${slot}"]`).click();
   const input=$('#course-form input:not([type=hidden])');input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));
