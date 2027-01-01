@@ -577,7 +577,7 @@ const G4_ADV = [
   },
   (rng, id) => {
     const n1 = rng.int(3, 7), price = rng.int(7, 19), n2 = n1 + rng.int(2, 6);
-    return qItem(id, 4, 'advanced', `Mua ${n1} quyển vở cùng loại hết ${n1 * price} nghìn đồng. Hỏi mua ${n2} quyển vở như thế hết bao nhiêu nghìn đồng?`, n2 * price, `Các quyển vở cùng giá nên chia đều số tiền cho ${n1} quyển. Mỗi quyển giá ${n1 * price} : ${n1} = ${price} nghìn đồng. Mua ${n2} quyển hết ${price} × ${n2} = ${n2 * price} nghìn đồng.`, 'Số nghìn đồng');
+    return qItem(id, 4, 'advanced', `Mỗi quyển vở có cùng một giá. Lan mua ${n1} quyển hết ${n1 * price} nghìn đồng. Minh mua ${n2} quyển. Minh phải trả bao nhiêu nghìn đồng?`, n2 * price, `Lan trả ${n1 * price} nghìn đồng cho ${n1} quyển. Chia đều số tiền đó cho ${n1}, em tìm được giá một quyển là ${n1 * price} : ${n1} = ${price} nghìn đồng. Minh mua ${n2} quyển nên trả ${n2} × ${price} = ${n2 * price} nghìn đồng.`, 'Số nghìn đồng');
   },
   (rng, id) => {
     const start = rng.int(2, 9), step = rng.int(3, 7), n = rng.int(12, 25);
@@ -1142,7 +1142,8 @@ const G6_BASIC = [
 const G6_ADV = [
   (rng, id) => {
     const g = rng.int(4, 12), a = g * rng.pick([2, 3, 5]), b = g * rng.pick([4, 7]);
-    return qItem(id, 6, 'advanced', `Có ${a} quyển vở và ${b} chiếc bút cần chia đều vào nhiều nhất bao nhiêu phần thưởng để mỗi phần đều có số vở và số bút như nhau?`, gcd(a, b), `Số phần thưởng nhiều nhất chính là ƯCLN(${a}, ${b}) = ${gcd(a, b)}.`);
+    const count = gcd(a,b);
+    return qItem(id, 6, 'advanced', `Cô có ${a} quyển vở và ${b} chiếc bút. Cô muốn chia hết số vở và bút thành các phần thưởng. Phần nào cũng có số vở bằng nhau và số bút bằng nhau. Cô chia được nhiều nhất bao nhiêu phần thưởng?`, count, `Chia hết vở thì ${a} phải chia hết cho số phần. Chia hết bút thì ${b} cũng phải chia hết cho số phần. Số phần lớn nhất là ước chung lớn nhất của ${a} và ${b}, bằng ${count}. Mỗi phần có ${a} : ${count} = ${a/count} quyển vở và ${b} : ${count} = ${b/count} chiếc bút.`, 'Số phần thưởng');
   },
   (rng, id) => {
     const a = rng.pick([6, 8, 10, 12]), b = rng.pick([9, 12, 15, 16]);
@@ -1739,7 +1740,7 @@ const G5_EXTRA_ADV = [
     const workers1 = rng.pick([4, 6, 8]), days1 = rng.pick([6, 9, 12]), workers2 = workers1 * 3 / 2;
     const totalWork = workers1 * days1;
     const days2 = totalWork / workers2;
-    return qItem(id, 5, 'advanced', `Có ${workers1} người thợ cùng năng suất làm xong một công việc trong ${days1} ngày. Nếu có ${workers2} người thợ như thế thì làm xong công việc đó trong mấy ngày?`, days2, `Tổng số ngày công là ${workers1} × ${days1} = ${totalWork}. Với ${workers2} người cần ${totalWork} : ${workers2} = ${days2} ngày.`, 'Số ngày');
+    return qItem(id, 5, 'advanced', `Một nhóm ${workers1} người thợ làm xong một công việc trong ${days1} ngày. Mỗi người làm được cùng một lượng việc mỗi ngày. Nếu ngay từ đầu có ${workers2} người cùng làm thì họ làm xong công việc đó trong bao nhiêu ngày?`, days2, `Coi lượng việc một người làm trong một ngày là một phần. Mỗi ngày ${workers1} người làm được ${workers1} phần. Cả công việc có ${workers1} × ${days1} = ${totalWork} phần. Nhóm ${workers2} người làm được ${workers2} phần mỗi ngày nên cần ${totalWork} : ${workers2} = ${days2} ngày.`, 'Số ngày');
   },
   (rng, id) => {
     const mode = rng.int(0, 1);

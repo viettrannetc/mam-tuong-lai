@@ -26,8 +26,18 @@ function cardPractice(){
   <div class="card-actions"><button type="button" data-single>Để thẻ này đứng riêng</button><button type="button" data-clear>Xếp lại</button></div>
   <p class="card-message" aria-live="polite" role="status"></p>
   <ul class="card-rows" aria-label="Các hàng đã xếp"></ul>
-  <div data-card-end hidden><p>Bây giờ em lấy thẻ đầu của từng hàng. Thẻ đứng riêng cũng lấy. Em thử đếm số thẻ đã lấy rồi xem thẻ nào còn trên bàn.</p>
-   <details><summary>Kiểm tra cách lấy</summary><p></p></details></div>
+  <div data-card-end hidden>
+   <h3>Lấy thẻ từ bàn lên tay</h3>
+   <div class="card-piles">
+    <section><b>Trên bàn</b><div data-on-table></div></section>
+    <section><b>Trong tay em</b><div data-in-hand></div></section>
+   </div>
+   <p role="status" data-take-prompt></p>
+   <div class="card-actions" data-take-options></div>
+   <p data-no-pair hidden></p>
+   <details hidden><summary>Kiểm tra cách lấy</summary><p></p></details>
+   <button type="button" data-take-again>Lấy lại từ đầu</button>
+  </div>
   <button type="button" data-card-next>Đổi bộ thẻ</button></details>`;
 }
 
@@ -35,12 +45,15 @@ function bindCards(box){
  const get=selector=>box.querySelector(selector);
  const hand=get('.number-hand'), rows=get('.card-rows'), status=get('.card-message');
  const single=get('[data-single]'), end=get('[data-card-end]'), review=get('[data-card-end] details');
- let index=0, target, remaining, selected, pairs;
+ const table=get('[data-on-table]'), held=get('[data-in-hand]'), options=get('[data-take-options]');
+ const prompt=get('[data-take-prompt]'), again=get('[data-take-again]');
+ let index=0, target, remaining, selected, pairs, taken;
  function start(){
   const [size,sum]=cardSets[index];target=sum;
   remaining=new Set(Array.from({length:size},(_,i)=>size-i));selected=null;pairs=[];
-  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Hai thẻ ghép thành đôi khi tổng bằng ${sum}. Chọn thẻ lớn nhất chưa xếp. Lấy ${sum} trừ số vừa chọn để tìm thẻ ghép cùng. Nếu không có thẻ thứ hai phù hợp, em để thẻ đã chọn đứng riêng. Xếp hết thẻ rồi đếm lại xem đủ chưa.`;
+  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Hai thẻ ghép thành đôi khi tổng bằng ${sum}. Chọn thẻ lớn nhất chưa xếp. Nếu số trên thẻ lớn hơn ${sum}, thẻ đó đứng riêng. Nếu không, lấy ${sum} trừ số trên thẻ để tìm bạn ghép cùng. Nếu không có thẻ thứ hai phù hợp, em để thẻ đã chọn đứng riêng. Xếp hết thẻ rồi đếm lại xem đủ chưa.`;
   hand.replaceChildren();rows.replaceChildren();end.hidden=true;review.open=false;review.querySelector('p').textContent='';
+  options.replaceChildren();table.replaceChildren();held.replaceChildren();prompt.textContent='';taken=[];review.hidden=true;
   single.disabled=true;status.textContent=`Còn ${size} thẻ chưa xếp.`;
   for(const n of remaining){
    const button=document.createElement('button');button.type='button';button.textContent=n;
@@ -50,7 +63,7 @@ function bindCards(box){
  function choose(n,button){
   if(selected===null){
    selected=n;button.setAttribute('aria-pressed','true');single.disabled=false;
-   status.textContent=`Em đã chọn ${n}. Tìm thẻ còn lại bằng phép trừ ${target} − ${n}. Mỗi thẻ chỉ dùng được một lần.`;
+   status.textContent=n>target?`Thẻ ${n} lớn hơn ${target}. Ghép thêm thẻ nào thì tổng cũng lớn hơn ${target}. Em để thẻ ${n} đứng riêng nhé.`:`Em đã chọn ${n}. Tìm thẻ còn lại bằng phép trừ ${target} − ${n}. Mỗi thẻ chỉ dùng được một lần.`;
   }else if(selected===n){
    selected=null;single.disabled=true;button.setAttribute('aria-pressed','false');status.textContent='Em có thể chọn lại một thẻ.';
   }else if(selected+n!==target){
@@ -63,23 +76,69 @@ function bindCards(box){
   for(const b of hand.children)if(!remaining.has(Number(b.textContent))){b.disabled=true;b.setAttribute('aria-pressed','false');}
   pairs.push(row);
   const [a,b]=row,missing=target-a;
-  item.textContent=b?`${a} + ${b} = ${target}`:`Thẻ ${a} đứng riêng. ${missing===a?`Chỉ có một thẻ ${a}.`:`Không có thẻ ${missing}.`}`;
+  item.textContent=b?`${a} + ${b} = ${target}`:`Thẻ ${a} đứng riêng. ${missing===a?`Chỉ có một thẻ ${a}.`:a>target?`${a} lớn hơn ${target}.`:`Không có thẻ ${missing}.`}`;
   rows.append(item);single.disabled=true;selected=null;
   const count=remaining.size;
   status.textContent=`Đã xếp ${cardSets[index][0]-count} thẻ. Còn ${count} thẻ chưa xếp.`;
   if(count){hand.querySelector('button:enabled').focus({preventScroll:true});return;}
-  const picked=pairs.map(r=>r[0]), rest=pairs.filter(r=>r.length===2).map(r=>r[1]);
   end.hidden=false;
-  const list=review.querySelector('p');
-  list.textContent=`Có ${pairs.length} hàng. Lấy thẻ đầu mỗi hàng được ${picked.join(', ')}. `+(rest.length?
-   `Còn ${rest.join(', ')}. Mỗi thẻ còn lại đều ghép được với một thẻ đã lấy. Lấy ${pairs.length} thẻ có thể chưa có đôi. Với ${pairs.length+1} thẻ, chắc chắn một hàng phải được lấy cả đôi.`:
-   `Mỗi thẻ nằm riêng một hàng. Hết thẻ rồi. Ngay cả khi lấy tất cả các thẻ, em vẫn không có đôi nào có tổng bằng ${target}.`);
-  if(rest.length){
-   const connections=pairs.filter(r=>r.length===2).map(([a,b])=>`Lấy thêm ${b} thì ghép với ${a} đã lấy, vì ${b} + ${a} = ${target}.`);
-   list.textContent+=' '+connections.join(' ');
-  }
-  review.querySelector('summary').focus({preventScroll:true});
+  takeFromRows();
  }
+ // First take one card per row. Only then may a second card leave a row.
+ function takeFromRows(){
+  const picked=new Set(taken), rest=pairs.flat().filter(n=>!picked.has(n));
+  const full=taken.length>=pairs.length, extra=taken.length>pairs.length;
+  review.open=false;review.hidden=!full;
+  const limit=get('[data-no-pair]');limit.hidden=true;limit.textContent='';
+  again.disabled=!taken.length;
+  const chips=(dest,numbers)=>{
+   dest.replaceChildren();
+   if(!numbers.length){dest.textContent='Trống';return;}
+   for(const number of numbers){
+    const chip=document.createElement('span');chip.textContent=number;
+    if(extra&&number===taken.at(-1))chip.className='new-card';
+    dest.append(chip);
+   }
+  };
+  chips(table,rest);chips(held,taken);
+  const row=pairs[taken.length];
+  if(!full){
+   prompt.textContent=`Mỗi hàng em lấy đúng 1 thẻ. `+(row.length===1?
+    `Hàng này chỉ có thẻ ${row[0]}. Em lấy thẻ đó lên tay.`:
+    `Hàng này có thẻ ${row[0]} và thẻ ${row[1]}. Em chọn một thẻ để cầm. Để thẻ kia trên bàn.`);
+  }else if(extra){
+   const last=taken.at(-1);
+   prompt.textContent=`Trong tay em có các thẻ ${taken.slice(0,-1).join(', ')}. Em lấy thêm thẻ ${last} từ trên bàn. Em cần ghép thẻ ${last} với thẻ nào đã có sẵn trong tay để được tổng ${target}? Viết phép cộng để kiểm tra.`;
+   review.querySelector('p').textContent=`Thẻ mới là ${last}. Em đã cầm thẻ ${target-last}, nên ${last} + ${target-last} = ${target}. `+review.querySelector('p').textContent;
+  }else{
+   const heldList=`Trong tay em có các thẻ ${taken.join(', ')}. `;
+   prompt.textContent=heldList+'Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?';
+   if(!rest.length){
+    limit.textContent=heldList+`Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt ${target} không? Giải thích bằng một phép cộng.`;
+    limit.hidden=false;
+   }
+   const links=rest.map(n=>`${n} + ${target-n} = ${target}`).join(', ');
+   review.querySelector('p').textContent=`Có ${pairs.length} hàng. Mỗi hàng em lấy một thẻ, nên em cầm ${pairs.length} thẻ mà chưa có đôi. `+(rest.length?
+    `Thẻ còn trên bàn ghép với thẻ trong tay theo các phép cộng sau. ${links}. Với ${pairs.length+1} thẻ, chắc chắn em đã lấy cả hai thẻ của ít nhất một hàng. Vì thế em chắc chắn có một đôi.`:
+    `Hết thẻ rồi. Hai thẻ lớn nhất là ${taken.length} và ${taken.length-1}. Tổng lớn nhất là ${taken.length} + ${taken.length-1} = ${2*taken.length-1}, vẫn nhỏ hơn ${target}.`);
+  }
+  options.replaceChildren();
+  for(const n of (extra?[]:full?rest:row)){
+   const button=document.createElement('button');button.type='button';button.dataset.takeCard=n;
+   button.textContent=full?`Lấy thêm thẻ ${n}`:`Lấy thẻ ${n}`;
+   button.onclick=()=>{if(!options.contains(button))return;taken.push(n);takeFromRows();};
+   options.append(button);
+  }
+  (options.firstElementChild||review.querySelector('summary')).focus();
+ }
+ review.ontoggle=()=>{
+  if(taken.length<=pairs.length)return;
+  for(const chip of held.children){
+   const n=Number(chip.textContent);
+   chip.classList.toggle('paired',review.open&&(n===taken.at(-1)||n+taken.at(-1)===target));
+  }
+ };
+ again.onclick=()=>{taken=[];takeFromRows();};
  single.onclick=()=>{
   if(selected===null)return;
   const missing=target-selected;
@@ -102,6 +161,7 @@ function bindDraw(box){
   for(const button of choices)button.setAttribute('aria-pressed',String(button.dataset.marble===colour));
   question.textContent=colour?`Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên ${colour}. Bây giờ em có mấy viên ${colour}? Em thắng chưa?`:'';
   total.hidden=tried.size<2;
+  box.querySelector('[data-draw-why]').hidden=total.hidden;
   reset.disabled=!colour;
   if(!colour)choices[0].focus({preventScroll:true});
  }

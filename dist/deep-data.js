@@ -43,7 +43,7 @@ export const deepQuestions = [
     "level": "Nâng cao",
     "points": 4,
     "image": "assets/deep0002/cau-02-dien-tich.png",
-    "q": "Một hình chữ nhật được chia bởi một đường ngang và một đường dọc thành bốn hình chữ nhật A, B, C, D như hình. Các đường chia đi thẳng xuyên qua cả hình.\n\nBiết diện tích A là 24 cm², B là 36 cm², C là 40 cm².\na) Tính diện tích D.\nb) Diện tích D bằng bao nhiêu phần diện tích cả hình lớn?\n\nDùng dữ kiện của đề; không đo kích thước trên hình.",
+    "q": "Kẻ một đường ngang và một đường dọc qua hết hình chữ nhật. Hàng trên có hai hình A, B từ trái sang phải. Hàng dưới có C ngay dưới A và D ngay dưới B.\n\nBiết diện tích A là 24 cm², B là 36 cm², C là 40 cm².\na) Tính diện tích D.\nb) Diện tích D bằng bao nhiêu phần diện tích cả hình lớn?\n\nEm dùng các diện tích đã cho để tính. Hình vẽ chỉ giúp em thấy vị trí từng phần.",
     "answer": "A và B có cùng chiều cao. Diện tích B = diện tích A + một nửa diện tích A, vì 36 = 24 + 12. Vì vậy chiều rộng B cũng bằng chiều rộng A cộng thêm một nửa chiều rộng A.\n\nC và D có cùng chiều cao; hai cột có các chiều rộng như ở hàng trên. Vậy D có diện tích 40 + 40 : 2 = 60 cm².\n\nDiện tích cả hình là 24 + 36 + 40 + 60 = 160 cm². D chiếm 60/160 = 3/8 cả hình.",
     "why": "Không có độ dài cạnh để thế vào công thức. Con phải suy quan hệ giữa hai cột từ hàng trên rồi dùng quan hệ đó ở hàng dưới.",
     "clarity": "Gắn A, B, C, D và đơn vị vào từng ô; nói rõ cả bốn ô đều là hình chữ nhật và đường chia đi xuyên qua hình.",
@@ -76,7 +76,7 @@ export const deepQuestions = [
     ],
     "topicId": "linkedArea",
     "topicLabel": "Quan hệ các phần diện tích",
-    "imageAlt": "Hình chữ nhật chia hai hàng, hai cột. A ở trên trái:24 cm²; B trên phải:36 cm²; C dưới trái:40 cm²; D dưới phải:chưa biết."
+    "imageAlt": "Hình chữ nhật có hai hàng và hai cột. Hàng trên có A bên trái (24 cm²) và B bên phải (36 cm²). Hàng dưới có C bên trái (40 cm²) và D bên phải (chưa biết diện tích)."
   },
   {
     "n": 3,
@@ -84,7 +84,7 @@ export const deepQuestions = [
     "level": "Nâng cao",
     "points": 4,
     "image": "assets/deep0002/cau-03-chu-vi.png",
-    "q": "Khu vườn ban đầu là hình chữ nhật dài 18 m, rộng 12 m. Người ta bỏ đi một phần hình chữ nhật ở giữa cạnh trên, như hình. Miệng chỗ khoét rộng 6 m; chưa biết khoét sâu bao nhiêu.\n\nChu vi phần vườn còn lại, đi theo toàn bộ đường đậm trong hình, là 68 m. Chu vi này có tính cả hai cạnh đi xuống và đi lên quanh chỗ khoét.\na) Chỗ khoét sâu bao nhiêu mét?\nb) Phần vườn còn lại có diện tích bao nhiêu mét vuông?",
+    "q": "Khu vườn ban đầu là hình chữ nhật dài 18 m, rộng 12 m. Người ta bỏ đi một phần hình chữ nhật ở giữa cạnh trên, như hình. Miệng chỗ khoét rộng 6 m. Em chưa biết chỗ khoét sâu bao nhiêu.\n\nChu vi phần vườn còn lại, đi theo toàn bộ đường đậm trong hình, là 68 m. Chu vi này có tính cả hai cạnh đi xuống và đi lên quanh chỗ khoét.\na) Chỗ khoét sâu bao nhiêu mét?\nb) Phần vườn còn lại có diện tích bao nhiêu mét vuông?",
     "answer": "Chu vi ban đầu: (18 + 12) × 2 = 60 m.\n\nĐoạn ngang dài 6 m ở miệng chỗ khoét được thay bằng một đoạn ngang dài 6 m ở đáy chỗ khoét. Tổng chiều dài các đoạn ngang không đổi. Chu vi chỉ tăng thêm hai lần độ sâu.\n\nĐộ sâu: (68 − 60) : 2 = 4 m.\n\nDiện tích ban đầu: 18 × 12 = 216 m². Phần bỏ đi: 6 × 4 = 24 m². Còn lại: 216 − 24 = 192 m².",
     "why": "Phải nhận ra đoạn biên nào mất, đoạn nào được thêm và vì sao chiều ngang triệt tiêu; sau đó suy ngược độ sâu rồi tính diện tích.",
     "clarity": "Đánh đậm đúng biên cần tính, phân biệt chỗ đã bỏ với phần còn lại, ghi rõ 68 m đã tính cả biên của chỗ khoét.",
@@ -116,7 +116,7 @@ export const deepQuestions = [
     ],
     "topicId": "notchPerimeter",
     "topicLabel": "Chu vi và diện tích phần khoét",
-    "imageAlt": "Vườn ban đầu18 m × 12 m; khoét hình chữ nhật từ cạnh trên, miệng 6 m, sâu chưa biết. Đường đậm bao quanh toàn bộ phần còn lại."
+    "imageAlt": "Vườn ban đầu dài 18 m, rộng 12 m. Phần khoét hình chữ nhật ở giữa cạnh trên có miệng rộng 6 m, chưa biết độ sâu. Đường đậm bao quanh phần vườn còn lại."
   },
   {
     "n": 4,
@@ -255,7 +255,7 @@ export const deepQuestions = [
     "level": "Thử thách",
     "points": 6,
     "image": "assets/deep0002/cau-06-can.png",
-    "q": "Có ba loại vật, được ký hiệu bằng hình tròn, tam giác và hình vuông. Các vật cùng ký hiệu có cùng khối lượng.\n\nMỗi dòng trong hình mô tả một cân đang thăng bằng. Các khối ghi 14 g, 22 g, 34 g là quả cân đã biết khối lượng.\n\nTìm khối lượng của mỗi loại vật. Kiểm tra kết quả bằng cả ba dòng. Con có thể dùng hình và phép tính; không cần đặt ẩn x, y, z.",
+    "q": "Có ba loại vật, được ký hiệu bằng hình tròn, tam giác và hình vuông. Các vật cùng ký hiệu có cùng khối lượng.\n\nMỗi dòng là một chiếc cân thăng bằng. Nghĩa là hai bên cân nặng bằng nhau. Các quả cân có ghi sẵn khối lượng 14 g, 22 g hoặc 34 g.\n\nTìm khối lượng của mỗi loại vật. Kiểm tra kết quả bằng cả ba dòng. Em có thể giải bằng hình vẽ và phép tính.",
     "answer": "Gộp hai dòng đầu: ba tam giác, một hình tròn và một hình vuông cân bằng với một hình vuông, một hình tròn và 36 g. Bỏ cùng một hình tròn và một hình vuông ở hai bên, còn ba tam giác bằng 36 g. Mỗi tam giác nặng 36 : 3 = 12 g.\n\nDòng hai cho thấy hình vuông nặng hơn hình tròn 22 − 12 = 10 g.\n\nDòng ba cho tổng khối lượng hình tròn và hình vuông là 12 + 12 + 34 = 58 g. Dùng tổng–hiệu: hình tròn nặng (58 − 10) : 2 = 24 g; hình vuông nặng 24 + 10 = 34 g.\n\nKiểm tra: 12 + 12 + 24 = 34 + 14 = 48 g; 34 + 12 = 24 + 22 = 46 g; 24 + 34 = 12 + 12 + 34 = 58 g.",
     "why": "Phải phối hợp ba quan hệ cân bằng, nghĩ ra cách gộp rồi bỏ các vật giống nhau hai bên; chưa có dòng nào cho trực tiếp một loại vật.",
     "clarity": "Ba hình phân biệt ba loại vật; quả cân đã biết có số và đơn vị. Hình không biểu diễn diện tích hay kích thước vật thật. Dấu cộng là gộp khối lượng.",
@@ -294,7 +294,7 @@ export const deepQuestions = [
     ],
     "topicId": "symbolBalance",
     "topicLabel": "Cân bằng bằng ký hiệu",
-    "imageAlt": "Dòng 1: hai tam giác cộng một tròn bằng một vuông cộng 14 g. Dòng 2: một vuông cộng một tam giác bằng một tròn cộng 22 g. Dòng 3: một tròn cộng một vuông bằng hai tam giác cộng 34 g."
+    "imageAlt": "Ba cân đều thăng bằng. Cân 1 có hai tam giác và một hình tròn bên trái, một hình vuông và quả cân 14 g bên phải. Cân 2 có một hình vuông và một tam giác bên trái, một hình tròn và quả cân 22 g bên phải. Cân 3 có một hình tròn và một hình vuông bên trái, hai tam giác và quả cân 34 g bên phải."
   },
   {
     "n": 7,
@@ -302,7 +302,7 @@ export const deepQuestions = [
     "level": "Thử thách",
     "points": 6,
     "image": "assets/deep0002/cau-07-ve.png",
-    "q": "Có 72 vé, đánh số từ 1 đến 72.\n1. Màu vé lặp theo thứ tự: đỏ, đỏ, xanh; rồi lại đỏ, đỏ, xanh. Vé số 1 màu đỏ.\n2. Vé số 2 có ngôi sao. Sau đó cứ tăng số vé thêm 4 thì có một vé gắn sao: 2, 6, 10, 14, …\n3. Bỏ tất cả vé có số chia hết cho 5.\n\nTrong các vé còn lại, có bao nhiêu vé vừa màu đỏ vừa có ngôi sao? Liệt kê các số vé đó. Hình chỉ minh họa 12 vé đầu, không phải toàn bộ 72 vé.",
+    "q": "Có 72 vé, đánh số từ 1 đến 72.\n1. Vé 1 và 2 màu đỏ, vé 3 màu xanh. Vé 4 và 5 màu đỏ, vé 6 màu xanh. Cứ hai vé đỏ lại đến một vé xanh cho tới vé 72.\n2. Vé số 2 có ngôi sao. Sau đó cứ tăng số vé thêm 4 thì có một vé gắn sao: 2, 6, 10, 14, …\n3. Bỏ tất cả vé có số chia hết cho 5.\n\nTrong các vé còn lại, có bao nhiêu vé vừa màu đỏ vừa có ngôi sao? Liệt kê các số vé đó. Hình chỉ minh họa 12 vé đầu, không phải toàn bộ 72 vé.",
     "answer": "Trong mỗi nhóm 12 vé, chu kỳ đỏ–đỏ–xanh lặp bốn lần và vị trí ngôi sao cũng lặp lại. Các vé vừa đỏ vừa có sao ở vị trí tương ứng 2 và 10.\n\nSáu nhóm cho các cặp: (2, 10), (14, 22), (26, 34), (38, 46), (50, 58), (62, 70).\n\nBỏ 10, 50, 70 vì chia hết cho 5. Còn 9 vé: 2, 14, 22, 26, 34, 38, 46, 58, 62.\n\nMột cách khác: liệt kê tất cả 18 vé có sao từ 2 đến 70, rồi lần lượt loại vé xanh và vé chia hết cho 5.",
     "why": "Phải kết hợp đồng thời chu kỳ màu, chu kỳ ngôi sao và một điều kiện loại bỏ. Đếm riêng vé đỏ hoặc vé có sao không giải được câu hỏi.",
     "clarity": "Ghi điểm bắt đầu của từng chu kỳ, hiển thị chữ Đ và X ngoài màu, xác định rõ chỉ bỏ vé chia hết cho 5 rồi xét hai điều kiện còn lại.",
@@ -351,7 +351,7 @@ export const deepQuestions = [
     ],
     "topicId": "combinedPatterns",
     "topicLabel": "Kết hợp nhiều quy luật",
-    "imageAlt": "Mười hai vé đầu: màu đỏ, đỏ, xanh lặp lại; vé 2, 6, 10 có sao. Đ ghi đỏ, X ghi xanh."
+    "imageAlt": "Hình vẽ 12 vé đầu. Cứ hai vé đỏ lại đến một vé xanh. Các vé 2, 6 và 10 có sao. Chữ Đ chỉ màu đỏ, chữ X chỉ màu xanh."
   },
   {
     "n": 8,
@@ -359,7 +359,7 @@ export const deepQuestions = [
     "level": "Thử thách",
     "points": 6,
     "image": "assets/deep0002/cau-08-the.png",
-    "q": "Có năm thẻ mang ký tự A, B, C, D, E. Xếp tất cả thành một hàng từ trái sang phải, mỗi thẻ dùng đúng một lần, sao cho:\n1. A đứng trước B, nhưng A và B không đứng ngay sát nhau.\n2. C đứng trước D; C và D được phép đứng sát nhau.\n3. E không đứng đầu hàng và cũng không đứng cuối hàng.\n\nCó tất cả bao nhiêu cách xếp? Liệt kê và giải thích cách em biết đã tìm đủ. Tính cả ví dụ hợp lệ trong hình.\n\nVí dụ: A C E B D hợp lệ. A B E C D không hợp lệ vì A và B đứng sát nhau.",
+    "q": "Có năm thẻ mang ký tự A, B, C, D, E. Xếp tất cả thành một hàng từ trái sang phải, mỗi thẻ dùng đúng một lần, sao cho:\n1. A đứng trước B, nhưng A và B không đứng ngay sát nhau.\n2. C đứng trước D. Hai thẻ này được phép đứng sát nhau.\n3. E không đứng đầu hàng và cũng không đứng cuối hàng.\n\nCó tất cả bao nhiêu cách xếp? Liệt kê và giải thích cách em biết đã tìm đủ. Tính cả ví dụ hợp lệ trong hình.\n\nVí dụ: A C E B D hợp lệ. A B E C D không hợp lệ vì A và B đứng sát nhau.",
     "answer": "Có 12 cách. Tạm bỏ E, bốn thẻ còn lại chỉ có 6 thứ tự thỏa A trước B và C trước D:\n\n| Thứ tự khi chưa có E | Các cách chèn E hợp lệ | Số cách |\n|---|---|---:|\n| ABCD | AEBCD | 1 |\n| ACBD | AECBD, ACEBD, ACBED | 3 |\n| ACDB | AECDB, ACEDB, ACDEB | 3 |\n| CABD | CAEBD | 1 |\n| CADB | CEADB, CAEDB, CADEB | 3 |\n| CDAB | CDAEB | 1 |\n\nNếu A và B đang sát nhau, phải chèn E giữa chúng. Nếu đã cách nhau, E được chèn vào bất kỳ một trong 3 khe giữa. Không chèn E ở hai đầu.\n\nTổng: 1 + 3 + 3 + 1 + 3 + 1 = 12.\n\nMỗi cách xếp năm thẻ khi xóa E chỉ trở về một thứ tự bốn thẻ, nên không đếm trùng giữa các nhóm. Sáu thứ tự bốn thẻ đã được liệt kê đầy đủ bằng cách xét thẻ đầu là A hoặc C.",
     "why": "Phải tổ chức nhiều điều kiện, chọn cách chia trường hợp, rồi kiểm tra cả tính đủ và không trùng. Khó hơn bài bốn thẻ vì có vị trí cấm và điều kiện không sát nhau.",
     "clarity": "Dùng ký tự trên thẻ thay tên người; phân biệt đứng trước và đứng ngay sát; nói rõ C và D có thể sát nhau, E không ở hai đầu; ví dụ đúng/sai giúp kiểm tra cách hiểu.",
@@ -414,6 +414,6 @@ export const deepQuestions = [
     ],
     "topicId": "cardOrder",
     "topicLabel": "Đếm cách xếp có điều kiện",
-    "imageAlt": "Bộ thẻ A B C D E. Ví dụ ACEBD hợp lệ; ABECD không hợp lệ vì A và B sát nhau."
+    "imageAlt": "Năm thẻ A, B, C, D, E. Cách xếp A C E B D hợp lệ. Cách xếp A B E C D vi phạm quy tắc vì A và B ở cạnh nhau."
   }
 ];

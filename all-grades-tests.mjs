@@ -1187,3 +1187,26 @@ test('two possible next colours each add one marble to the same six',async()=>{
  }
  assert.throws(()=>marbleDraw('vàng'),RangeError);
 });
+
+test('TĐN 2023 shows the odd-number table in each question without solving it',()=>{
+ const bank={};installSchoolExams(bank);
+ const a=bank['TDN23-B3A'], b=bank['TDN23-B3B'];
+ const rows=[];
+ for(let i=1;i<=2023;i+=2){
+  if(!rows.length||rows.at(-1).length===4)rows.push([]);
+  const row=rows.at(-1);
+  if(rows.length%2)row.push(i);else row.unshift(i);
+ }
+ assert.ok(answerCorrect(a,[String(rows.length)]));
+ assert.ok(answerCorrect(b,['Cột '+'ABCD'[rows.at(-1).indexOf(2023)]]));
+ for(const item of [a,b]){
+  const html=questionPicture(item);
+  assert.doesNotMatch(item.prompt,/như trên|ziczac/iu);
+  assert.match(item.prompt,/Hàng lẻ viết từ A sang D. Hàng chẵn viết từ D sang A/u);
+  assert.doesNotMatch(html,/2023|253|1012/);
+  const cells=[...html.matchAll(/<text [^>]*>([^<]+)<\/text>/gu)].map(m=>m[1]);
+  assert.deepEqual(cells.slice(0,4),Array.from('ABCD'));
+  assert.deepEqual(cells.filter(x=>/^\d+$/u.test(x)).map(Number),rows.slice(0,3).flat());
+  assert.equal(html,questionPicture({...item,answers:[],solution:''}));
+ }
+});

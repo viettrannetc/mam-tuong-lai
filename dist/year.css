@@ -360,6 +360,15 @@
 .card-practice .card-message{color:#154834;font-weight:600}
 .card-rows{padding-left:1.4rem;line-height:1.6}
 .card-rows:empty{display:none}
+.card-piles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.card-piles section{border:1px solid #ceb887;background:#fff6df;border-radius:10px;padding:9px;color:#503d19}
+.card-piles section+section{background:#e1f2e9;border-color:#98c9ae;color:#184736}
+.card-piles div{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.card-piles span{display:grid;place-items:center;width:2rem;height:2.45rem;background:white;border:1px solid;border-radius:6px;font-weight:700}
+.card-piles span.new-card{outline:3px solid #a35e00;background:#ffedc8}
+.card-piles span.paired{background:#18593e;color:white;outline:2px solid #18593e}
+.card-practice [data-take-options] button{background:#18593e;color:white}
+.card-practice [data-take-again]{margin:8px 0}
 .card-practice [data-card-next]{margin:10px 0 3px}
 .tray-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:6px 0 10px}
 .tray-controls button{min-height:44px;padding:8px 12px;border-radius:12px;background:#1c624d;color:white;border:1px solid #235e4a;font:inherit;font-weight:650;cursor:pointer}

@@ -251,6 +251,7 @@ export function checkPicture(id){
    <button type="button" data-marble="xanh" aria-pressed="false">Thử thêm 1 viên xanh</button>
    <button type="button" data-draw-reset disabled>Xếp lại</button></div>
   <p role="status" data-draw-question></p>
+  <p data-draw-why hidden>Luật chơi là chỉ cần một màu đạt 4 viên thì em thắng. Đỏ hay xanh đều được. Em có 3 viên đỏ và 3 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.</p>
   <p data-draw-total hidden>Em đã bốc 6 viên. Em bốc thêm đúng 1 viên rồi dừng. Em đã bốc tất cả bao nhiêu viên?</p>
  </div>`;
  return '';
@@ -516,6 +517,30 @@ function blocks(w,h){
  }
  return figure('blocks',drawing(`${h} hàng, ${w} khối mỗi hàng, cao một tầng.`,faces.join(''),top+u+9),'Mỗi ô vàng là mặt trên của một khối. Các mặt áp vào nhau bị khuất bên trong.');
 }
+function oddTable(){
+ const columns=Array.from('ABCD',(c,i)=>label(93+i*53,19,c)).join('');
+ const rows=range(3).map(r=>{
+  const y=27+48*r;
+  const cells=range(4).map(c=>{
+   const n=1+2*(4*r+(r%2?3-c:c));
+   return `<rect x="${67+c*53}" y="${y}" width="53" height="48" fill="${r%2?'#fff2cd':'#e4f5eb'}"/>`+label(93+c*53,y+23,n);
+  }).join('');
+  const arrow=r%2?'M254 0H86l7 -5M86 0l7 5':'M86 0H254l-7 -5M254 0l-7 5';
+  return cells+label(32,y+27,'Hàng '+(r+1))+`<g transform="translate(0 ${y+35})">${path(arrow)}</g>`;
+ }).join('');
+ return figure('zigzag',drawing('Từ cột A sang D, hàng 1 có 1, 3, 5, 7. Hàng 2 có 15, 13, 11, 9. Hàng 3 có 17, 19, 21, 23.',columns+rows,180),
+  'Theo chiều mũi tên, sau 7 em viết 9 ngay bên dưới. Sau 15 em viết 17 ngay bên dưới rồi lại đi sang phải.');
+}
+function notebookPrices(first,cost,second,worked){
+ const price=cost/first;
+ const row=(n,y,name,total)=>label(36,y+17,name)+range(n).map(i=>{
+  const x=72+i*18;
+  return `<rect x="${x}" y="${y}" width="14" height="22" rx="2" fill="#e3f2eb"/>`+path(`M${x+3} ${y+2}v18M${x+6} ${y+6}h6`);
+ }).join('')+label(155,y+45,`${n} quyển hết ${total} nghìn đồng`);
+ const alt=`Lan mua ${first} quyển hết ${cost} nghìn đồng. Minh mua ${second} quyển.`;
+ return figure('notebooks',drawing(alt,row(first,7,'Lan',cost)+row(second,69,'Minh',worked?price*second:'?'),126),
+  worked?`Mỗi quyển đều có giá ${cost} : ${first} = ${price} nghìn đồng.`:'Mỗi hình là một quyển vở. Giá mỗi quyển ở hai hàng đều như nhau.');
+}
 // Use anchored wording for families reused by the curriculum, quick quizzes
 // and generated papers. Interpolate only bounded numbers and static labels.
 export function questionPicture(q,worked=false){
@@ -532,6 +557,9 @@ export function questionPicture(q,worked=false){
  const s=q.prompt||'';
  let m;
  if(q.mathBankExam){
+  if((m=s.match(/^Mỗi quyển vở có cùng một giá\. Lan mua ([3-7]) quyển hết (\d{2,3}) nghìn đồng\. Minh mua ([5-9]|1[0-3]) quyển\./u)))return notebookPrices(+m[1],+m[2],+m[3],worked);
+  if((m=s.match(/^Cô có (\d+) quyển vở và (\d+) chiếc bút\. Cô muốn chia hết/u)))return splitRows([['Vở',`${m[1]} quyển`],['Bút',`${m[2]} chiếc`],['Số phần','?']],'Cùng một số phần thưởng cho cả hai hàng. Chia xong phải hết cả vở lẫn bút.');
+  if((m=s.match(/^Một nhóm (\d+) người thợ làm xong một công việc trong (\d+) ngày\..*ngay từ đầu có (\d+) người/u)))return splitRows([[`${m[1]} người`,`${m[2]} ngày`],[`${m[3]} người`,'? ngày']],'Hai hàng là hai cách làm cùng một công việc. Cả hai nhóm đều bắt đầu từ lúc chưa làm gì.');
   if((m=s.match(/^Hộp có (10|[5-9]) viên bi đỏ, (10|[5-9]) viên bi xanh và (10|[5-9]) viên bi vàng\.[\s\S]*em cũng có ([3-5]) viên cùng màu\?$/u)))return marbleBox(m.slice(1,4).map(Number),+m[4],worked);
   if((m=s.match(/^Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng\.[\s\S]*chắc chắn có ([3-5]) viên cùng màu,/u)))return marbleBox([10,10,10,10],+m[1],worked);
  }
@@ -549,7 +577,7 @@ export function questionPicture(q,worked=false){
  if((m=s.match(/^Một xe máy đi từ A với vận tốc (\d+) km\/h\. Sau (\d+) phút, một ô tô xuất phát từ A/)))return splitRows([['Lượt đi',`Xe máy rời A trước ${m[2]} phút. Hai xe gặp ở C.`],['Xe máy','C → A'],['Ô tô','C → D → C → A']],'Hai hàng cuối bắt đầu cùng lúc ở C và kết thúc cùng lúc ở A. Ô tô đi qua đoạn CD hai lần.');
  if(s.startsWith('Một tháp gạch xếp '))return steps(4,'Bốn hàng trên cùng của tháp. Mỗi ô là một viên gạch. Hãy thêm từng hàng theo quy luật này.');
  if((m=s.match(/^Một khối có (\d+) bạn thích Toán, (\d+) bạn thích Tiếng Anh, trong đó có (\d+) bạn thích cả hai môn/)))return figure('sets',drawing('Hai vòng tròn giao nhau. Mỗi bạn ở phần chung được tính vào cả hai nhóm.',`<circle cx="116" cy="111" r="80" fill-opacity=".6"/><circle cx="194" cy="111" r="80" fill-opacity=".6"/>`+label(84,22,'Toán ('+m[1]+')')+label(155,103,'Cả hai')+label(155,124,m[3])+label(227,22,'Anh ('+m[2]+')'),198),`Cả vòng bên trái có ${m[1]} bạn, cả vòng bên phải có ${m[2]} bạn. ${m[3]} bạn ở giữa thuộc cả hai vòng.`);
- if(s.startsWith('Lan viết các số lẻ từ 1 vào bảng, mỗi hàng 4 số.'))return figure('zigzag',drawing('Hàng một từ trái qua phải là 1, 3, 5, 7. Hàng hai đọc từ phải qua trái là 9, 11, 13, 15.',[1,3,5,7,15,13,11,9].map((v,i)=>`<rect x="${56+i%4*50}" y="${30+40*Math.floor(i/4)}" width="50" height="40"/>`+label(81+i%4*50,55+40*Math.floor(i/4),v)).join('')+path('M60 16H250l-8-7M250 16l-8 7M250 124H60l8-7M60 124l8 7'),139),'Tới 7, em đi xuống một ô để viết 9. Tới 15, em lại xuống một ô rồi viết tiếp từ trái sang phải.');
+ if(/^TDN23-B3[AB]$/.test(q.id)||s.startsWith('Lan viết các số lẻ từ 1 vào bảng, mỗi hàng 4 số.'))return oddTable();
  if(s.startsWith('Một người đi bộ từ A lên đỉnh dốc B, xuống dốc đến C rồi đi trên đường bằng đến D.'))return figure('hill',drawing('Hai dốc AB và BC dài bằng nhau. Đoạn CD nằm ngang.',path('M18 98L100 25 182 98H293')+label(18,119,'A')+label(100,18,'B')+label(182,119,'C')+label(293,119,'D')+label(35,47,'4 km/h')+label(171,47,'6 km/h')+label(239,84,'5 km/h'),127),'Đọc từ A đến D. Các số ghi trên hình là vận tốc. Em cần tìm độ dài cả ba đoạn cộng lại.');
  if((m=s.match(/^Trên bàn cờ ô vuông ([34]) × \1, hai quân vua/)))return kings(+m[1]);
  if((m=s.match(/^Mỗi ngôi sao trong bảng thay cho (\d+) quyển sách\. Có (\d{1,2}) ngôi sao/))&&+m[2]<=18)return splitRows([['Bảng','★ '.repeat(+m[2])],['Mỗi ★',m[1]+' quyển sách']],'Em đếm sao trước rồi tìm số sách.');

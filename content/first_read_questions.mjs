@@ -65,7 +65,11 @@ for(const [unit,items] of Object.entries(questions))for(const [mode,list] of Obj
   for(const q of list)add('intro',unit+'/'+mode+'/'+q.id,4,[q.passage,q.prompt,q.options.join(' | ')].filter(Boolean).join('\n'),{answers:[q.options[q.answer]],solution:q.explanation});
 }
 for(const q of Object.values(practice))record('year',q,4);
-for(const q of deepQuestions)add('deep',String(q.n),4,q.q,{solution:q.answer,rubric:q.rubric});
+for(const q of deepQuestions){
+  if(q.image)assert.ok(q.imageAlt?.trim(),`Missing diagram description for deep question ${q.n}`);
+  const body=[q.q,q.image&&'Hình: '+q.imageAlt].filter(Boolean).join('\n');
+  add('deep',String(q.n),4,body,{solution:q.answer,rubric:q.rubric});
+}
 // The legacy mission lookup intentionally exposes only chapter 1 of each grade.
 // Traverse the actual chapter list, retaining the order and the speaker shown on screen.
 const chapters=Object.values(ADVENTURE_CHAPTERS).flat();

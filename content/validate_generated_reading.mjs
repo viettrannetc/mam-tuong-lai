@@ -16,6 +16,9 @@ const covered = new Set();
 const illustrated = [
   [/^Hộp có \d+ viên bi đỏ, \d+ viên bi xanh và \d+ viên bi vàng\. Em nhắm mắt/, 'groups'],
   [/^Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng\./, 'groups'],
+  [/^Mỗi quyển vở có cùng một giá\./, 'notebooks'],
+  [/^Cô có \d+ quyển vở và \d+ chiếc bút\. Cô muốn chia hết/, 'groups'],
+  [/^Một nhóm \d+ người thợ làm xong một công việc trong/, 'groups'],
   [/^Lan viết các số lẻ từ 1 vào bảng/, 'zigzag'],
   [/^Bốn ghế đặt quanh/, 'seats'],
   [/^Một người đi bộ từ A lên đỉnh dốc B/, 'hill'],
@@ -63,6 +66,26 @@ function inspectIllustration(q,stats){
     assert.ok(!html.includes('Nếu lấy thêm')&&worked.includes('Nếu lấy thêm'),q.id);
   }
   let m;
+  if(s.startsWith('Mỗi quyển vở có cùng một giá.')){
+    const [a,cost,b]=s.match(/\d+/g).map(Number);
+    const total=Number(q.answers[0]);
+    assert.ok(Number.isInteger(cost/a)&&a*total===cost*b&&answerCorrect(q,[String(total)]),q.id);
+    assert.equal(html.match(/<rect /gu)?.length,a+b,q.id);
+    assert.ok(html.includes(`${b} quyển hết ? nghìn đồng`)&&!html.includes(`giá ${cost/a} nghìn đồng`),q.id);
+    assert.ok(worked.includes(`${b} quyển hết ${total} nghìn đồng`),q.id);
+  }
+  if(s.startsWith('Cô có ')&&s.includes('chiếc bút. Cô muốn chia hết')){
+    const [a,b]=s.match(/\d+/g).map(Number);
+    const possible=Array.from({length:Math.min(a,b)},(_,i)=>i+1).filter(k=>!(a%k||b%k));
+    assert.ok(answerCorrect(q,[String(possible.at(-1))]),q.id);
+    assert.ok(html.includes(`${a} quyển`)&&html.includes(`${b} chiếc`),q.id);
+  }
+  if(/^Một nhóm \d+ người thợ làm xong một công việc trong/u.test(s)){
+    const [a,days,b]=s.match(/\d+/g).map(Number);
+    const result=Number(q.answers[0]);
+    assert.ok(result>0&&result<days&&Number.isInteger(result)&&a*days===b*result,q.id);
+    assert.ok(html.includes(`${a} người`)&&html.includes(`${b} người`)&&html.includes(`${days} ngày`)&&html.includes('? ngày'),q.id);
+  }
   if((m=s.match(/^Lan có một số nhãn vở.*thêm (\d+) nhãn.*còn (\d+) nhãn/))){
     assert.ok(+m[2]>0&&answerCorrect(q,[String(2*(+m[1]+ +m[2]))]),q.id);
   }

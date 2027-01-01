@@ -90,7 +90,7 @@ WALK = r'''async grade=>{
          b.click();add('check',$('[data-draw-question]',self));
          check(!$('details',self).open,'draw answer');
        }
-       add('check',total);$('[data-draw-reset]',self).click();check(await picture(self)===source,'draw reset');
+       add('check',$('[data-draw-why]',self));add('check',total);$('[data-draw-reset]',self).click();check(await picture(self)===source,'draw reset');
      }
      const move=$('[data-egg-move]',self);
      if(move){
@@ -118,6 +118,24 @@ WALK = r'''async grade=>{
        const prompt=$('[data-card-prompt]',cards);
        check(!seen.has(txt(prompt))&&seen.size<12&&$('[data-card-end]',cards).hidden,'unexpected card state');
        seen.add(txt(prompt));add('check',prompt);
+       const size=Number(txt(prompt).match(/^Có (\d+) thẻ/u)[1]),target=Number(txt(prompt).match(/tổng bằng (\d+)/u)[1]);
+       const buttons=()=>all('.number-hand button:enabled',cards);
+       check(buttons().length===size,'size');
+       while(buttons().length){
+         const [a,...rest]=buttons(), b=rest.find(el=>+el.textContent + +a.textContent===target);
+         a.click();(b||$('[data-single]',cards)).click();check(buttons().length<=rest.length && a.disabled,'place');
+       }
+       const take=$('[data-card-end]',cards), panel=$('details',take);
+       check(!take.hidden && panel.hidden,'premature explanation');
+       while(panel.hidden){
+         const b=$('[data-take-card]',take);check(b,'no row');
+         add('check',$('[data-take-prompt]',take));b.click();
+       }
+       check(!panel.open,'answer shown');add('check',$('[data-take-prompt]',take));
+       const extra=all('[data-take-card]',take);
+       if(extra.length){
+         extra.at(-1).click();check(!panel.open,'premature pair');add('check',$('[data-take-prompt]',take));
+       }else add('check',$('[data-no-pair]',take));
        $('[data-card-next]',cards).click();
      }while(txt($('[data-card-prompt]',cards))!==firstPrompt);
      check(seen.size===6,'card sets');$('summary',cards).click();

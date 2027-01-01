@@ -81,10 +81,10 @@ READ = r'''async ({grade,reader})=>{
    for(const [i,b] of [colours[0],colours[0],colours[1]].entries()){
     b.click();const current=get('.figure-check > svg');
     if(current.querySelectorAll('circle:not([fill=none])').length!==7||current.querySelectorAll('circle[stroke-dasharray]').length!==1)fail('double draw');
-    if(!text('[data-draw-question]').includes(`1 viên ${b.dataset.marble}`)||total.hidden!==(i<2)||details.open)fail('draw question');
+    if(!text('[data-draw-question]').includes(`1 viên ${b.dataset.marble}`)||total.hidden!==(i<2)||get('[data-draw-why]').hidden!==total.hidden||details.open)fail('draw question');
    }
    resetDraw.click();
-   if(!total.hidden||text('[data-draw-question]')||get('.figure-check > svg').outerHTML!==checkArt.outerHTML)fail('draw reset');
+   if(!total.hidden||!get('[data-draw-why]').hidden||text('[data-draw-question]')||get('.figure-check > svg').outerHTML!==checkArt.outerHTML)fail('draw reset');
    const box=get('.card-practice'), hand=get('.number-hand'), single=get('[data-single]');
    const end=get('[data-card-end]'), explain=end.querySelector('details');
    const buttons=()=>[...hand.querySelectorAll('button:enabled')];
@@ -102,9 +102,40 @@ READ = r'''async ({grade,reader})=>{
      if(buttons().length!==left||end.hidden!==!!left||explain.open)fail('lost card or leaked answer');
     }
     if(get('.card-rows').children.length!==lines)fail('wrong number of groups');
-    explain.querySelector('summary').click();
-    if(!explain.innerText.includes(`Có ${lines} hàng`)||!explain.innerText.includes(lines===size?'Hết thẻ':`Với ${lines+1} thẻ`))fail('incorrect guarantee');
-    if(document.documentElement.scrollWidth>innerWidth+2)fail('card overflow');
+    const chips=selector=>[...get(selector).children].map(n=>+n.textContent);
+    const choices=()=>[...end.querySelectorAll('[data-take-card]')];
+    const state=step=>{
+     const held=chips('[data-in-hand]'),rest=chips('[data-on-table]');
+     if(held.length!==step||rest.length!==size-step||new Set(held.concat(rest)).size!==size||held.concat(rest).some(n=>n<1||n>size))fail('card conservation');
+     if(held.some((x,i)=>held.slice(i+1).includes(target-x))!==(step>lines))fail('wrong step for pair');
+     if(explain.hidden!==(step<lines)||explain.open||get('[data-take-again]').disabled!==(step===0))fail('card disclosure');
+     if(document.documentElement.scrollWidth>innerWidth+2)fail('card overflow');
+     const buttons=choices();
+     if(!buttons.length&&step<lines||buttons.some(b=>b.getBoundingClientRect().height<44||!rest.includes(+b.dataset.takeCard)))fail('invalid take action');
+     if(buttons.length&&document.activeElement!==buttons[0])fail('take card focus');
+     if(step===lines&&buttons.length!==size-lines||step>lines&&buttons.length)fail('extra take action');
+    };
+    const take=()=>{
+     state(0);
+     for(let k=1;k<=lines;k++){
+      const btns=choices(),btn=reader==='Mai'?btns[0]:btns.at(-1);
+      if(![1,2].includes(btns.length)||btns.length===2&&+btns[0].dataset.takeCard + +btns[1].dataset.takeCard!==target)fail('choices outside row');
+      btn.click();btn.click();state(k);
+      if(!chips('[data-in-hand]').includes(+btn.dataset.takeCard))fail('wrong card transferred');
+     }
+     if(get('[data-no-pair]').hidden!==(size>lines))fail('impossible set');
+     explain.querySelector('summary').click();
+     if(!explain.innerText.includes(`Có ${lines} hàng`)||!explain.innerText.includes(lines===size?'Hết thẻ':`Với ${lines+1} thẻ`))fail('incorrect guarantee');
+    };
+    take();
+    for(let k=0;k<size-lines;k++){
+     if(k){get('[data-take-again]').click();take();}
+     const b=choices()[k],n=+b.dataset.takeCard;b.click();state(lines+1);
+     if(get('[data-in-hand]').querySelectorAll('.paired').length||get('.new-card').textContent!==String(n)||!text('[data-take-prompt]').includes(`ghép thẻ ${n} với thẻ nào`))fail('answer before attempt');
+     explain.querySelector('summary').click();await new Promise(done=>setTimeout(done,0));
+     if(get('[data-in-hand]').querySelectorAll('.paired').length!==2||!explain.innerText.includes(`${n} + ${target-n} = ${target}`))fail('pair not explained');
+    }
+    get('[data-take-again]').click();state(0);
     get('[data-card-next]').click();
    }
    box.querySelector('summary').click();

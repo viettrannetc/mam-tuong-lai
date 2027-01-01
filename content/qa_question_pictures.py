@@ -22,7 +22,10 @@ class Quiet(SimpleHTTPRequestHandler):
 
 READ = r"""async () => {
  const [{questionPicture},{installReasoning},{allGrades},{course},{generateMathBankExam},{englishCourse}]=await Promise.all(['question-pictures','reasoning','all-grades-data','course-data','math-exam-gen','english-data'].map(k=>import('./'+k+'.js')));
+ const {installSchoolExams}=await import('./school-exams-5to6.js');
+ const {promptParts}=await import('./question-reading.js');
  const bank={...allGrades.questions,...course.questions,...englishCourse.questions};installReasoning(bank,{});
+ const archive={};installSchoolExams(archive);for(const id of ['TDN23-B3A','TDN23-B3B'])bank[id]=archive[id];
  for(let n=1;n<=35;n++)for (const g of [4,5,6])for(const tier of ['basic','advanced','challenge','breakthrough'])generateMathBankExam(g,tier,n,bank);
  const $=s=>document.querySelector(s), check=(ok,msg)=>{if(!ok)throw Error(msg+' '+location.hash)};
  const go=async(path)=>{if(location.hash==='#'+path)return;const ready=new Promise(resolve=>window.addEventListener('hashchange',resolve,{once:true}));location.hash=path;await ready;};
@@ -30,7 +33,7 @@ READ = r"""async () => {
  for(const q of Object.values(bank)){
   const html=questionPicture(q);if(!html&&q.id!=='EN06T06-R1')continue;
   const kind=!html?'audio-review':html.match(/data-sketch="([a-z-]+)"/)[1];kinds.add(kind);grades.add(q.grade||4);
-  const key=q.reasoning?q.id:(q.mathBankExam?'exam-':'')+kind+q.prompt.replace(/[\d−.,]+/gu,'#');
+  const key=q.reasoning||q.schoolExam?q.id:(q.mathBankExam?'exam-':'')+kind+q.prompt.replace(/[\d−.,]+/gu,'#');
   if(!samples.has(key))samples.set(key,q);
  }
  function measure(where){
@@ -43,7 +46,7 @@ READ = r"""async () => {
   const [,g,tier,n,slot]=q.id.split('-');
   await go(q.mathBankExam?`math-bank-exam/${g}/${tier}/${n}`:'solve/'+q.id);if(!$('[data-start]'))throw Error('cannot start '+q.id+' '+$('#main').innerText.slice(0,150));$('[data-start]').click();
   if(q.mathBankExam)$(`[data-question="${slot-1}"]`).click();
-  check($('.course-prompt').innerText.replace(/\s+/g,' ')===q.prompt.replace(/\s+/g,' '),'wrong prompt '+q.id);
+  check($('.course-prompt').innerText.replace(/\s+/g,' ')===promptParts(q).text.replace(/\s+/g,' '),'wrong prompt '+q.id);
   if(q.listeningOnly)check(!$('#course-form .math-sketch'),'audio leak');else measure('#course-form .math-sketch');forms++;
   if(q.id==='LOG-6-0-4'){
    check(document.querySelectorAll('#course-form .stamp').length===7,'incorrect preview');
@@ -85,6 +88,7 @@ READ = r"""async () => {
   }
   check(shown,'no visible drawing '+key);reader.querySelector('[data-reading-start]').click();
  }
+ check(kinds.has('notebooks')&&samples.has('TDN23-B3A')&&samples.has('TDN23-B3B'),'missing exam figures');
  check(grades.size===12,'grade coverage');return {forms,reviewed,grades:[...grades].sort((a,b)=>a-b),kinds:[...kinds],overflow};
 }"""
 

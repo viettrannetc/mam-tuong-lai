@@ -1,0 +1,626 @@
+[
+  {
+    "run": 28,
+    "key": "both0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em có 3 viên đỏ và 3 viên xanh. Hộp chỉ có hai màu này. Em bốc thêm đúng 1 viên. Nếu bốc được bi đỏ, em có mấy viên đỏ? Nếu bốc được bi xanh, em có mấy viên xanh? Dù bốc được màu nào, em có chắc được 4 viên cùng màu không? Vì sao?",
+        "ke": "1. Bốc được bi đỏ: 3 + 1 = 4 (viên đỏ). Lý do: Đang có 3 viên đỏ, bốc thêm 1 viên đỏ nên cộng thêm 1. \n2. Bốc được bi xanh: 3 + 1 = 4 (viên xanh). Lý do: Đang có 3 viên xanh, bốc thêm 1 viên xanh nên cộng thêm 1. \n3. Có chắc chắn có 4 viên cùng màu không? Không. Lý do: Vì nếu bốc được bi đỏ thì có 4 viên đỏ nhưng chỉ có 3 viên xanh; nếu bốc được bi xanh thì có 4 viên xanh nhưng chỉ có 3 viên đỏ. Không có trường hợp nào có cả 2 loại đều là 4 viên.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em có 3 viên đỏ và 3 viên xanh. Hộp chỉ có hai màu này. Em bốc thêm đúng 1 viên. Nếu bốc được bi đỏ, em có mấy viên đỏ? Nếu bốc được bi xanh, em có mấy viên xanh? Dù bốc được màu nào, em có chắc được 4 viên cùng màu không? Vì sao?",
+        "ke": "1. Có 3 viên đỏ + 1 viên đỏ = 4 viên đỏ. Đáp số: 4 viên đỏ. Lý do: Đang có 3 viên đỏ, bốc thêm 1 viên đỏ nữa nên cộng thêm 1.\n2. Có 3 viên xanh + 1 viên xanh = 4 viên xanh. Đáp số: 4 viên xanh. Lý do: Đang có 3 viên xanh, bốc thêm 1 viên xanh nữa nên cộng thêm 1.\n3. Không chắc được 4 viên cùng màu. Đáp số: Không. Lý do: Vì có thể bốc trúng bi đỏ (thì có 4 đỏ, 3 xanh) hoặc bốc trúng bi xanh (thì có 3 đỏ, 4 xanh), không phải lúc nào cũng là 4 viên cùng một màu.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 28,
+    "key": "held0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cầm các thẻ 9, 8, 7, 6, 5, 4. Em đang cầm mấy thẻ? Trên bàn còn 1, 2, 3. Em thử lấy thêm đúng 1 thẻ. Thẻ em vừa lấy ghép với thẻ nào trong tay để được tổng 8?",
+        "ke": "1. Em đang cầm: 9, 8, 7, 6, 5, 4. Số thẻ là: 6 thẻ (Vì đếm từng thẻ: 1-9, 2-8, 3-7, 4-6, 5-5, 6-4). \n2. Thẻ trên bàn là: 1, 2, 3. \n3. Em lấy thêm 1 thẻ (giả sử lấy thẻ số 2). \n4. Thẻ vừa lấy là 2. Để có tổng bằng 8, ta có phép tính: 8 - 2 = 6. \n5. Đáp số: Thẻ số 6. \nLý do: Vì 2 + 6 = 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cầm các thẻ 9, 8, 7, 6, 5, 4. Em đang cầm mấy thẻ? Trên bàn còn 1, 2, 3. Em thử lấy thêm đúng 1 thẻ. Thẻ em vừa lấy ghép với thẻ nào trong tay để được tổng 8?",
+        "ke": "1. Số thẻ em đang cầm là: 6 (Vì em có các thẻ 9, 8, 7, 6, 5, 4). \n2. Phép tính lấy thêm thẻ: 6 + 1 = 7 (Em lấy thêm 1 thẻ nên tổng số thẻ sẽ là 7). \n3. Thẻ em vừa lấy là thẻ số 4 (Vì trên bàn còn 1, 2, 3, và các thẻ em đang cầm là 9, 8, 7, 6, 5, 4. Để lấy thêm 1 thẻ từ trên bàn, em phải lấy thẻ 1, 2 hoặc 3. Nhưng đề bài yêu cầu ghép với thẻ trong tay để được tổng là 8). \n4. Phép tính tìm thẻ ghép: 8 - 4 = 4 (Không có thẻ 4 nào khác để ghép). \n5. Xét lại: Nếu em lấy thẻ số 2 từ trên bàn, em sẽ ghép với thẻ số 6 trong tay: 2 + 6 = 8. \nĐáp số: Thẻ 2.",
+        "vuong": "Em chưa rõ là phải lấy thẻ nào trên bàn để ghép với thẻ nào trong tay cho đúng tổng là 8."
+      }
+    ]
+  },
+  {
+    "run": 28,
+    "key": "held2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cầm các thẻ 8, 7, 6, 5, 4. Em đang cầm mấy thẻ? Trên bàn còn 1, 2, 3. Em thử lấy thêm đúng 1 thẻ. Thẻ em vừa lấy ghép với thẻ nào trong tay để được tổng 8?",
+        "ke": "1. Em đang cầm 5 thẻ (vì có các thẻ 8, 7, 6, 5, 4). Đáp số: 5 thẻ. Lý do: Đếm số lượng thẻ em đang cầm.\n2. Thẻ lấy thêm là thẻ 5 (vì 3 + 5 = 8). Đáp số: Thẻ 5. Lý do: Lấy thẻ trên bàn cộng với thẻ trong tay để bằng 8.\n3. Thẻ vừa lấy (thẻ 5) ghép với thẻ 3 trong tay để được tổng 8. Đáp số: Thẻ 3. Lý do: 5 + 3 = 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cầm các thẻ 8, 7, 6, 5, 4. Em đang cầm mấy thẻ? Trên bàn còn 1, 2, 3. Em thử lấy thêm đúng 1 thẻ. Thẻ em vừa lấy ghép với thẻ nào trong tay để được tổng 8?",
+        "ke": "1. Số thẻ em đang cầm là: 5 (Vì em cầm các thẻ 8, 7, 6, 5, 4). \n2. Thẻ em vừa lấy thêm là thẻ số 3 (Vì trên bàn còn 1, 2, 3 và em lấy thêm đúng 1 thẻ để ghép với thẻ có sẵn cho bằng 8, trong đó 8 - 5 = 3). \n3. Thẻ em vừa lấy ghép với thẻ số 5 để được tổng 8 (Vì 3 + 5 = 8). \nĐáp số: Thẻ số 5.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "either0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 4 viên thì em thắng. Đỏ hay xanh đều được. Em có 3 viên đỏ và 3 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Câu 1: \nTrường hợp 1: Bốc được bi đỏ. \nPhép tính: 3 + 1 = 4 (viên đỏ). \nĐáp số: Thắng. \nLý do: Vì có đủ 4 viên đỏ.\n\nTrường hợp 2: Bốc được bi xanh. \nPhép tính: 3 + 1 = 4 (viên xanh). \nĐáp số: Thắng. \nLý do: Vì có đủ 4 viên xanh.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 4 viên thì em thắng. Đỏ hay xanh đều được. Em có 3 viên đỏ và 3 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Trường hợp 1: Bốc được bi đỏ. Phép tính: 3 + 1 = 4. Đáp số: 4 viên đỏ. Lý do: Có đủ 4 viên đỏ nên thắng. \nTrường hợp 2: Bốc được bi xanh. Phép tính: 3 + 1 = 4. Đáp số: 4 viên xanh. Lý do: Có đủ 4 viên xanh nên thắng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "either1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 3 viên thì em thắng. Đỏ hay xanh đều được. Em có 2 viên đỏ và 2 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Trường hợp 1: Bốc được bi đỏ. Phép tính: 2 + 1 = 3. Đáp số: Có 3 viên đỏ. Lý do: Đạt điều kiện thắng vì có 3 viên đỏ. \nTrường hợp 2: Bốc được bi xanh. Phép tính: 2 + 1 = 3. Đáp số: Có 3 viên xanh. Lý do: Đạt điều kiện thắng vì có 3 viên xanh.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 3 viên thì em thắng. Đỏ hay xanh đều được. Em có 2 viên đỏ và 2 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Trường hợp 1: Bốc được bi đỏ. Phép tính: 2 + 1 = 3. Đáp số: Có 3 viên đỏ. Lý do: Đủ 3 viên đỏ nên thắng. \nTrường hợp 2: Bốc được bi xanh. Phép tính: 2 + 1 = 3. Đáp số: Có 3 viên xanh. Lý do: Đủ 3 viên xanh nên thắng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "either2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 5 viên thì em thắng. Đỏ hay xanh đều được. Em có 4 viên đỏ và 4 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Câu 1: \nTrường hợp 1: Bốc được bi đỏ. \nPhép tính: 4 + 1 = 5. \nĐáp số: Có 5 viên đỏ. \nLý do: Đạt đủ 5 viên đỏ nên thắng. \n\nTrường hợp 2: Bốc được bi xanh. \nPhép tính: 4 + 1 = 5. \nĐáp số: Có 5 viên xanh. \nLý do: Đạt đủ 5 viên xanh nên thắng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Luật chơi là chỉ cần một màu đạt 5 viên thì em thắng. Đỏ hay xanh đều được. Em có 4 viên đỏ và 4 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.",
+        "ke": "Trường hợp 1: Bốc được bi đỏ. Phép tính: 4 + 1 = 5. Đáp số: 5 viên đỏ. Lý do: Có đủ 5 viên đỏ nên thắng. \nTrường hợp 2: Bốc được bi xanh. Phép tính: 4 + 1 = 5. Đáp số: 5 viên xanh. Lý do: Có đủ 5 viên xanh nên thắng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 9 (1 thẻ)\n2. 8 (2 thẻ)\n3. 7 (3 thẻ)\n4. 6 (4 thẻ)\n5. 5 (5 thẻ)\n6. 4 (6 thẻ)\nĐáp số: 6 thẻ\nLý do: Đếm lần lượt từng thẻ từ 9 đến 4, tổng cộng có 6 số.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 9 (thẻ thứ nhất)\n2. 8 (thẻ thứ hai)\n3. 7 (thẻ thứ ba)\n4. 6 (thẻ thứ tư)\n5. 5 (thẻ thứ năm)\n6. 4 (thẻ thứ sáu)\nĐáp số: 6 thẻ\nLý do: Vì em đếm từ thẻ đầu tiên đến thẻ cuối cùng là 6 lần.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 6 (thẻ thứ nhất)\n2. 5 (thẻ thứ hai)\n3. 4 (thẻ thứ ba)\n4. 3 (thẻ thứ tư)\nĐáp số: 4 thẻ\nLý do: Đếm lần lượt từng thẻ từ đầu đến cuối.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. Thẻ thứ nhất là 6\n2. Thẻ thứ hai là 5\n3. Thẻ thứ ba là 4\n4. Thẻ thứ tư là 3\nPhép tính: 1 + 1 + 1 + 1 = 4\nĐáp số: 4 thẻ\nLý do: Vì em đếm lần lượt từng thẻ một từ thẻ đầu tiên đến thẻ cuối cùng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 8 (1 thẻ)\n2. 7 (2 thẻ)\n3. 6 (3 thẻ)\n4. 5 (4 thẻ)\n5. 4 (5 thẻ)\nĐáp số: 5 thẻ\nLý do: Đếm lần lượt từng thẻ từ đầu đến cuối.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. Thẻ thứ nhất là 8\n2. Thẻ thứ hai là 7\n3. Thẻ thứ ba là 6\n4. Thẻ thứ tư là 5\n5. Thẻ thứ năm là 4\nĐáp số: 5 thẻ\nLý do: Vì em đếm lần lượt từ thẻ đầu tiên đến thẻ cuối cùng là 5 lần.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count3",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 8 (1 thẻ)\n2. 7 (2 thẻ)\n3. 6 (3 thẻ)\n4. 5 (4 thẻ)\nĐáp số: 4 thẻ\nLý do: Đếm lần lượt từng thẻ từ đầu đến cuối.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. Thẻ thứ nhất là 8\n2. Thẻ thứ hai là 7\n3. Thẻ thứ ba là 6\n4. Thẻ thứ tư là 5\nPhép tính: 1 + 1 + 1 + 1 = 4\nĐáp số: 4 thẻ\nLý do: Em đếm lần lượt từng thẻ từ đầu đến cuối nên tổng số thẻ là 4.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count4",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 5 + 1 = 6\n2. 6 + 1 = 7\n3. 7 + 1 = 8\n4. 8 + 1 = 9\n5. 9 + 1 = 10\nĐáp số: 5 thẻ\nLý do: Đếm từng thẻ một từ thẻ đầu tiên đến thẻ cuối cùng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. Thẻ thứ nhất là số 5\n2. Thẻ thứ hai là số 4\n3. Thẻ thứ ba là số 3\n4. Thẻ thứ tư là số 2\n5. Thẻ thứ năm là số 1\nĐáp số: 5 thẻ\nLý do: Em đếm từ thẻ đầu tiên đến thẻ cuối cùng, tổng cộng có 5 lần đếm.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "count5",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. 7 (thẻ thứ nhất)\n2. 6 (thẻ thứ hai)\n3. 5 (thẻ thứ ba)\n4. 4 (thẻ thứ tư)\n5. 3 (thẻ thứ năm)\nĐáp số: 5 thẻ\nLý do: Đếm lần lượt từng thẻ từ thẻ đầu tiên đến thẻ cuối cùng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?",
+        "ke": "1. Thẻ thứ nhất là 7\n2. Thẻ thứ hai là 6\n3. Thẻ thứ ba là 5\n4. Thẻ thứ tư là 4\n5. Thẻ thứ năm là 3\nPhép tính: 1 + 1 + 1 + 1 + 1 = 5\nĐáp số: 5 thẻ\nLý do: Em đếm lần lượt từng thẻ từ thẻ đầu tiên đến thẻ cuối cùng nên tổng cộng có 5 thẻ.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 5 = 8. Đáp số: Thẻ 5. Lý do: Vì 3 cộng với 5 bằng đúng 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 5 = 8. Đáp số: 5. Vì 3 cộng với 5 bằng 8.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 6? Viết phép cộng để kiểm tra.",
+        "ke": "2 + 4 = 6. Đáp số: Thẻ 4. Lý do: Vì 2 cộng với 4 bằng đúng 6.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 6? Viết phép cộng để kiểm tra.",
+        "ke": "2 + 4 = 6. Đáp số: 4. Vì 2 cộng với 4 bằng 6.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 5 = 8. Đáp số: Thẻ 5. Lý do: Vì 3 cộng với 5 bằng đúng 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 5 = 8. Đáp số: 5. Lý do: Vì 3 cộng với 5 bằng 8.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra3",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Em lấy thêm thẻ 4 từ trên bàn. Em cần ghép thẻ 4 với thẻ nào đã có sẵn trong tay để được tổng 9? Viết phép cộng để kiểm tra.",
+        "ke": "Câu 1: 4 + 5 = 9. Đáp số: Thẻ 5. Lý do: Vì 4 cộng với 5 bằng 9.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Em lấy thêm thẻ 4 từ trên bàn. Em cần ghép thẻ 4 với thẻ nào đã có sẵn trong tay để được tổng 9? Viết phép cộng để kiểm tra.",
+        "ke": "4 + 5 = 9. Đáp số: 5. Vì 4 cộng với 5 bằng 9.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra4",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Lấy hai thẻ có số lớn nhất trong tay, cộng lại được bao nhiêu? Có thể ghép hai thẻ để có tổng 15 không?",
+        "ke": "Câu 1: 5 + 4 = 9. Đáp số: 9. Lý do: Hai thẻ lớn nhất trong tay là 5 và 4.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Lấy hai thẻ có số lớn nhất trong tay, cộng lại được bao nhiêu? Có thể ghép hai thẻ để có tổng 15 không?",
+        "ke": "Câu 1: 5 + 4 = 9. Đáp số: 9. Lý do: Hai thẻ lớn nhất trong tay là 5 và 4.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 29,
+    "key": "extra5",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 5? Viết phép cộng để kiểm tra.",
+        "ke": "2 + 3 = 5. Đáp số: Thẻ 3. Lý do: Vì 2 cộng với 3 bằng đúng 5.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 5? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 2 = 5. Đáp số: 3. Vì 3 cộng với 2 bằng 5.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "empty0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 15 không? Giải thích bằng một phép cộng.",
+        "ke": "5 + 4 = 9. Đáp số: Không. Lý do: Vì tổng lớn nhất của hai thẻ là 9, mà 9 nhỏ hơn 15.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 15 không? Giải thích bằng một phép cộng.",
+        "ke": "5 + 4 = 9. Đáp số: 9. Lý do: Hai thẻ lớn nhất trong tay là 5 và 4, tổng của chúng là 9, nhỏ hơn 15.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "empty1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 14 không? Giải thích bằng một phép cộng.",
+        "ke": "6 + 5 = 11. Đáp số: Không. Lý do: Vì 11 nhỏ hơn 14.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 14 không? Giải thích bằng một phép cộng.",
+        "ke": "6 + 5 = 11. Đáp số: 11. Lý do: Để có tổng lớn nhất, ta chọn hai thẻ có giá trị lớn nhất là 6 và 5.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "empty2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 10 không? Giải thích bằng một phép cộng.",
+        "ke": "4 + 3 = 7. Đáp số: Không. Lý do: Vì 7 nhỏ hơn 10.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 4, 3, 2, 1. Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt 10 không? Giải thích bằng một phép cộng.",
+        "ke": "4 + 3 = 7. Đáp số: 7. Lý do: Vì 7 nhỏ hơn 10 nên tổng lớn nhất không đạt 10.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "variant0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "7 + 1 = 8. Đáp số: Thẻ 7. Lý do: Vì 7 cộng với 1 bằng đúng 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 9, 8, 7, 6, 5, 4. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "1 + 7 = 8. Đáp số: 7. Lý do: Vì 1 cộng với 7 thì bằng 8.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "variant1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 6? Viết phép cộng để kiểm tra.",
+        "ke": "1 + 5 = 6. Đáp số: Thẻ 5. Lý do: Vì 1 cộng với 5 bằng đúng 6.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 6, 5, 4, 3. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 6? Viết phép cộng để kiểm tra.",
+        "ke": "1 + 5 = 6. Đáp số: 5. Vì 1 cộng với 5 thì bằng 6.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "variant2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "2 + 6 = 8. Đáp số: Thẻ 6. Lý do: Vì 2 cộng với 6 bằng 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5, 4. Em lấy thêm thẻ 2 từ trên bàn. Em cần ghép thẻ 2 với thẻ nào đã có sẵn trong tay để được tổng 8? Viết phép cộng để kiểm tra.",
+        "ke": "2 + 6 = 8. Đáp số: 6. Vì 2 cộng với 6 thì bằng 8.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "variant3",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 9? Viết phép cộng để kiểm tra.",
+        "ke": "1. Thẻ 3 + thẻ 6 = 9 (Vì 3 + 6 = 9)\nĐáp số: Thẻ 6\nLý do: Vì 3 cộng với 6 thì bằng đúng 9.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 8, 7, 6, 5. Em lấy thêm thẻ 3 từ trên bàn. Em cần ghép thẻ 3 với thẻ nào đã có sẵn trong tay để được tổng 9? Viết phép cộng để kiểm tra.",
+        "ke": "3 + 6 = 9. Đáp số: 6. Lý do: Vì 3 cộng với 6 bằng 9.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 30,
+    "key": "variant4",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 5? Viết phép cộng để kiểm tra.",
+        "ke": "1 + 4 = 5. Đáp số: 4. Lý do: Vì 1 cộng với 4 bằng 5.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trong tay em có các thẻ 7, 6, 5, 4, 3. Em lấy thêm thẻ 1 từ trên bàn. Em cần ghép thẻ 1 với thẻ nào đã có sẵn trong tay để được tổng 5? Viết phép cộng để kiểm tra.",
+        "ke": "4 + 1 = 5. Đáp số: 5. Vì 4 cộng với 1 bằng 5.",
+        "vuong": ""
+      }
+    ]
+  }
+]

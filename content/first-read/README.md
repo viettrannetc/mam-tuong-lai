@@ -45,11 +45,22 @@ Phần mở đầu hiện tại cho sẵn một lần bốc được 3 đỏ, 3 
 - `cards4` cho thấy Nam ghép đúng nhưng viết ngược phép trừ. Ở `stage0`, cả hai lẫn giữa những thẻ còn trên bàn và những thẻ đã cầm. Trong `stage1`, Nam lấy cả hai thẻ ở một hàng dù đề yêu cầu lấy một thẻ. Cần thử tiếp bước này.
 - `example0` có hai đáp số đúng là ô 7. Mai viết thêm phép cộng số màu với số hình, còn Nam tự sửa màu ô thứ 3. Cần kiểm tra lý do và thử lại với số màu, số hình khác.
 
+## Khi chỉ cần một màu và khi phải lấy thêm một thẻ
+
+Trong `take-cards.json`, mỗi lượt gồm câu hỏi bằng chữ và hai câu trả lời độc lập. `run` là số đợt thử. Câu hỏi của đợt thử có thể là bản cũ hoặc biến thể đổi dữ kiện. Đọc phần `text` để biết chính xác đề từng bạn nhận.
+
+- `both0` ở đợt 28 cho thấy cả hai tính đúng từng màu mà cùng kết luận sai. Mai tưởng cần cả hai màu đủ 4 viên. Nam tưởng phải biết trước màu nào sẽ đủ 4. Khi nhắc ngay trong đề rằng màu nào đạt trước cũng được, cả hai giải thích được hai khả năng ở `either0`, `either1` và `either2` cho mục tiêu 4, 3 và 5 viên.
+- `held0` và `held2` cho thấy việc vừa đếm vừa tự chọn thẻ khiến các bạn lẫn thẻ trên bàn và thẻ trong tay. Trên web, em lấy đúng một thẻ mỗi hàng rồi tự đếm. Khi em chọn thêm một thẻ, câu hỏi mới nêu rõ số trên thẻ vừa lấy. Chỉ khi em mở phần kiểm tra thì cả đôi mới được tô đậm.
+- Trong `count0` đến `count5`, cả hai ghi đúng số thẻ. Ở `count4`, Mai lại viết một dãy phép cộng không giải thích được số thẻ. Không tính đó là lời giải đúng. Ở năm câu `extra` có thẻ để lấy thêm, hai bạn đã chỉ được thẻ ghép cùng và viết đúng phép cộng. Đổi thẻ ở `variant4` thì Nam ghi đáp số 5, là tổng, dù phép cộng cho thấy thẻ ghép là 4.
+- Ở `extra4`, cả hai tính được 5 + 4 = 9 nhưng quên so với 15. Khi hỏi thẳng tổng lớn nhất có đạt 15 không, cả hai so sánh đúng ở `empty0`. Đổi dữ kiện ở `empty1` thì Nam chưa kết luận rõ. Vì vậy các lượt này vẫn cần được xem lại theo từng ý.
+
+`python content/first-read/check_take_cards.py` kiểm tra dữ kiện, các phép cộng ghép thẻ và cấu trúc của 26 cặp lời kể. Kiểm thử trình duyệt trong `qa_visual_reading.py` còn kiểm tra cả hai thứ tự lấy, từng thẻ lấy thêm, số thẻ hai bên và thời điểm mở lời giải.
+
 ## Phạm vi kiểm tra ngày 01/01/2027
 
-`qa_first_read.py` thu 15.802 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
+`qa_first_read.py` thu 15.844 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
 
-`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.751 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
+`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.751 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Năm bài chuyên sâu có hình nhận thêm phần mô tả, gồm cả ba cân thăng bằng ở bài 6. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
 
 | Nội dung | Lượt xuất hiện |
 |---|---:|
