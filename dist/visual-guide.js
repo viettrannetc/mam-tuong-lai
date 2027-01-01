@@ -51,7 +51,7 @@ function bindCards(box){
  function start(){
   const [size,sum]=cardSets[index];target=sum;
   remaining=new Set(Array.from({length:size},(_,i)=>size-i));selected=null;pairs=[];
-  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Hai thẻ ghép thành đôi khi tổng bằng ${sum}. Chọn thẻ lớn nhất chưa xếp. Nếu số trên thẻ lớn hơn ${sum}, thẻ đó đứng riêng. Nếu không, lấy ${sum} trừ số trên thẻ để tìm bạn ghép cùng. Nếu không có thẻ thứ hai phù hợp, em để thẻ đã chọn đứng riêng. Xếp hết thẻ rồi đếm lại xem đủ chưa.`;
+  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Em cần ghép hai thẻ khác nhau sao cho tổng bằng ${sum}. Mỗi thẻ chỉ dùng một lần. Em chọn một thẻ rồi tìm thẻ thứ hai trong số thẻ chưa xếp. Nếu không tìm được, chọn “Để thẻ này đứng riêng”.`;
   hand.replaceChildren();rows.replaceChildren();end.hidden=true;review.open=false;review.querySelector('p').textContent='';
   options.replaceChildren();table.replaceChildren();held.replaceChildren();prompt.textContent='';taken=[];review.hidden=true;
   single.disabled=true;status.textContent=`Còn ${size} thẻ chưa xếp.`;
@@ -63,7 +63,11 @@ function bindCards(box){
  function choose(n,button){
   if(selected===null){
    selected=n;button.setAttribute('aria-pressed','true');single.disabled=false;
-   status.textContent=n>target?`Thẻ ${n} lớn hơn ${target}. Ghép thêm thẻ nào thì tổng cũng lớn hơn ${target}. Em để thẻ ${n} đứng riêng nhé.`:`Em đã chọn ${n}. Tìm thẻ còn lại bằng phép trừ ${target} − ${n}. Mỗi thẻ chỉ dùng được một lần.`;
+   const other=target-n;
+   if(n>target)status.textContent=`Thẻ ${n} lớn hơn ${target}. Ghép thêm thẻ nào thì tổng cũng lớn hơn ${target}. Em để thẻ ${n} đứng riêng nhé.`;
+   else if(other===n)status.textContent=`${target} − ${n} = ${n}. Muốn ghép đôi, em cần hai thẻ cùng ghi số ${n}. Em chỉ có một thẻ ${n} nên hãy để thẻ này đứng riêng.`;
+   else if(!remaining.has(other))status.textContent=`${target} − ${n} = ${other}. Không có thẻ ${other} để ghép với ${n}. Em để thẻ ${n} đứng riêng nhé.`;
+   else status.textContent=`Em đã chọn thẻ ${n}. Lấy tổng cần tìm trừ đi số trên thẻ, tức ${target} − ${n}. Em chọn thẻ mang số còn thiếu nhé.`;
   }else if(selected===n){
    selected=null;single.disabled=true;button.setAttribute('aria-pressed','false');status.textContent='Em có thể chọn lại một thẻ.';
   }else if(selected+n!==target){
@@ -105,16 +109,16 @@ function bindCards(box){
   if(!full){
    prompt.textContent=`Mỗi hàng em lấy đúng 1 thẻ. `+(row.length===1?
     `Hàng này chỉ có thẻ ${row[0]}. Em lấy thẻ đó lên tay.`:
-    `Hàng này có thẻ ${row[0]} và thẻ ${row[1]}. Em chọn một thẻ để cầm. Để thẻ kia trên bàn.`);
+    `Hàng này có thẻ ${row[0]} và thẻ ${row[1]}. Em lấy thẻ nào cũng được, miễn là chỉ lấy một thẻ. Thẻ kia ở lại trên bàn.`);
   }else if(extra){
    const last=taken.at(-1);
    prompt.textContent=`Trong tay em có các thẻ ${taken.slice(0,-1).join(', ')}. Em lấy thêm thẻ ${last} từ trên bàn. Em cần ghép thẻ ${last} với thẻ nào đã có sẵn trong tay để được tổng ${target}? Viết phép cộng để kiểm tra.`;
    review.querySelector('p').textContent=`Thẻ mới là ${last}. Em đã cầm thẻ ${target-last}, nên ${last} + ${target-last} = ${target}. `+review.querySelector('p').textContent;
   }else{
    const heldList=`Trong tay em có các thẻ ${taken.join(', ')}. `;
-   prompt.textContent=heldList+'Đếm từng thẻ một. Em đang cầm bao nhiêu thẻ?';
+   prompt.textContent=heldList+'Em đếm từng thẻ, mỗi thẻ tính một lần dù trên đó ghi số nào. Em đang cầm bao nhiêu thẻ?';
    if(!rest.length){
-    limit.textContent=heldList+`Trên bàn đã hết thẻ. Tổng lớn nhất của hai thẻ trong tay em có đạt ${target} không? Giải thích bằng một phép cộng.`;
+    limit.textContent=heldList+`Đây là toàn bộ số thẻ của trò chơi. Em chọn hai thẻ khác nhau có số lớn nhất rồi cộng lại. Tổng đó nhỏ hơn, bằng hay lớn hơn ${target}? Em có thể ghép được đôi nào có tổng bằng ${target} không?`;
     limit.hidden=false;
    }
    const links=rest.map(n=>`${n} + ${target-n} = ${target}`).join(', ');

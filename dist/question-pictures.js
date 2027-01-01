@@ -599,6 +599,35 @@ function factories(a,b,worked){
    label(78+154*i,70,i?'Xưởng B':'Xưởng A')+label(78+154*i,91,i?'Làm 40%':'Làm 60%')+label(78+154*i,112,`${rate}% bị lỗi`)).join('')+result,worked?158:131),
   'Tỉ lệ làm ra sản phẩm tính trên cả hai xưởng. Tỉ lệ bị lỗi của mỗi xưởng chỉ tính trên những sản phẩm do chính xưởng đó làm.');
 }
+function insertZero(factor,worked){
+ const match=worked?range(90).map(i=>10+i).find(n=>100*Math.floor(n/10)+n%10===factor*n):null;
+ const tens=worked?Math.floor(match/10):'a',units=worked?match%10:'b';
+ const card=(x,y,v,fill)=>`<rect x="${x}" y="${y}" width="33" height="38" rx="6" fill="${fill}"/>`+label(x+16.5,y+25,v);
+ const digits=(x,y,zero)=>card(x,y,tens,'#d9eeff')+card(x+(zero?90:45),y,units,'#fce4ef')+(zero?card(x+45,y,0,'#ffedb4'):'');
+ return figure('insert-zero',drawing(worked?`Số ban đầu ${match}. Số mới ${factor*match}.`:`Hai chữ số theo thứ tự a, b. Số mới có thứ tự a, 0, b.`,
+  label(58,35,'Lúc đầu')+digits(165,11,false)+path('M139 54v21l-5-7M139 75l5-7')+label(58,72,`Gấp ${factor} lần`)+label(58,110,'Sau khi chèn')+digits(142.5,86,true),132),
+  worked?`Kiểm tra lại bằng phép nhân. ${match} × ${factor} = ${factor*match}.`:'Hai ô cùng màu giữ cùng một chữ số. Chỉ ô vàng ghi số 0 là ô mới. Chữ số hàng đơn vị vẫn ở bên phải.');
+}
+function ringArea(outer,inner){
+ const small=82*inner/outer;
+ return figure('annulus',drawing(`Hai đường tròn cùng tâm có bán kính ${outer} cm và ${inner} cm. Phần giữa hai đường tròn được tô màu.`,
+ `<circle cx="155" cy="97" r="82" fill="#f7cb70"/><circle cx="155" cy="97" r="${small}" fill="white"/>`+
+ path(`M73 97H155V${97-small}`)+'<circle cx="155" cy="97" r="3"/>'+label(110,89,`${outer} cm`)+label(181,80,`${inner} cm`)+label(166,117,'O'),192),
+ 'Phần trắng ở giữa đã bị cắt bỏ. Phần màu vàng là phần bìa còn lại. Cả hai bán kính đều bắt đầu từ tâm O.');
+}
+function sharedBase(h,k){
+ const base=24+h*12;
+ return figure('base-heights',drawing(`Hai tam giác nằm ở hai phía của đáy chung AB, có chiều cao ${h} cm và ${k} cm.`,
+ `<path d="M47 ${base}L106 24L263 ${base}Z" fill="#fce1a7"/><path d="M47 ${base}L193 ${base+12*k}L263 ${base}Z" fill="#cee6ff"/>`+
+ path(`M106 24V${base}M106 ${base-9}h9v9M193 ${base}v${12*k}M184 ${base}v9h9`)+
+ label(27,base+5,'A')+label(281,base+5,'B')+label(140,base-11,`${h} cm`)+label(156,base+24,`${k} cm`),base+12*k+14),
+ 'Cạnh AB thuộc cả hai tam giác. Hai đoạn vuông góc với AB cho biết hai chiều cao. Hình chỉ minh họa, em dùng số đo trong đề.');
+}
+function treeRatio(total,a,b,worked){
+ const parts=(n,y,who)=>label(35,y+21,who)+range(n).map(i=>`<rect x="${73+43*i}" y="${y}" width="43" height="32" fill="${y===36?'#d9eddf':'#ffe6aa'}"/>`+label(94+43*i,y+22,worked?total/(a+b):'?')).join('');
+ return figure('trees',drawing(`Lớp A có ${a} phần, lớp B có ${b} phần bằng nhau. Tổng cộng ${total} cây.`,label(155,21,`Cả hai lớp trồng ${total} cây`)+parts(a,36,'Lớp A')+parts(b,81,'Lớp B'),126),
+  worked?`Mỗi phần ứng với ${total} : (${a} + ${b}) = ${total/(a+b)} cây.`:'Các ô đều ứng với cùng một số cây. Cả hai hàng gộp lại mới là tổng số cây trong đề.');
+}
 function englishCases(s,worked){
  if(s.startsWith('A flag has a top stripe and a bottom stripe.')){
   const flag=`<rect x="82" y="8" width="146" height="44" fill="#fff"/><rect x="82" y="52" width="146" height="44" fill="#fff"/>`+label(155,35,'Top')+label(155,79,'Bottom');
@@ -654,6 +683,11 @@ export function questionPicture(q,worked=false){
  }
  if((m=s.match(/^Mỗi quyển vở có cùng một giá\. Lan mua ([2-9]|10) quyển hết (\d{2,5}) (nghìn đồng|đồng)\. Minh mua ([5-9]|1[0-3]) quyển\./u)))return notebookPrices(+m[1],+m[2],+m[4],worked,m[3]);
  if((m=s.match(/^Các quyển vở đều có cùng giá\. Lan mua 4 quyển hết (\d+) đồng\. Minh mua 7 quyển và đưa cho người bán (\d+) đồng\./u)))return notebookPrices(4,+m[1],7,worked,'đồng',+m[2]);
+ if((m=s.match(/^Một tấm bìa hình tròn có bán kính (\d+) cm\. Người ta cắt bỏ một hình tròn nhỏ hơn, cùng tâm và có bán kính (\d+) cm\./u))&&+m[2]>0&&+m[2]<+m[1])return ringArea(+m[1],+m[2]);
+ if((m=s.match(/^Hai tam giác có chung đáy AB\. Chiều cao ứng với AB của tam giác thứ nhất là ([3-5]) cm, của tam giác thứ hai là ([5-7]) cm/u)))return sharedBase(+m[1],+m[2]);
+ if((m=s.match(/^Hai lớp A và B trồng tất cả (\d+) cây\..*có tỉ số ([1-5]) : ([1-5])\./u)))return treeRatio(+m[1],+m[2],+m[3],worked);
+ if((m=s.match(/^An ném bóng vào rổ (\d+) lần\. Có (\d+) lần bóng lọt vào rổ\./u))&&+m[1]<=16&&+m[2]<=+m[1])return grid(1,+m[1],(_,i)=>i<+m[2],`Mỗi ô là một lần ném. ${m[2]} ô tô màu là những lần bóng vào rổ. Hình chỉ gom theo kết quả, không cho biết thứ tự ném.`);
+ if(q.mathBankExam&&(m=s.match(/viết thêm chữ số 0 vào giữa hai chữ số.*gấp ([679]) lần/u)))return insertZero(+m[1],worked);
  if(q.mathBankExam){
   if((m=s.match(/^Cô có (\d+) quyển vở và (\d+) chiếc bút\. Cô muốn chia hết/u)))return splitRows([['Vở',`${m[1]} quyển`],['Bút',`${m[2]} chiếc`],['Số phần','?']],'Cùng một số phần thưởng cho cả hai hàng. Chia xong phải hết cả vở lẫn bút.');
   if((m=s.match(/^Một nhóm (\d+) người thợ làm xong một công việc trong (\d+) ngày\..*ngay từ đầu có (\d+) người/u)))return splitRows([[`${m[1]} người`,`${m[2]} ngày`],[`${m[3]} người`,'? ngày']],'Hai hàng là hai cách làm cùng một công việc. Cả hai nhóm đều bắt đầu từ lúc chưa làm gì.');

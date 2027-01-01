@@ -463,6 +463,40 @@ function makeMathUnitQuickItems(uid, setNo) {
  }));
 }
 
+// A typed response needs a label that matches its format. The cue on each
+// quick-pool item is kept out of the question until a learner asks for help.
+function englishQuickLabel(item){
+ if(item.options)return 'Chọn đáp án đúng';
+ if(item.prompt.includes('Type the year'))return 'Năm gồm 4 chữ số';
+ if(item.prompt.includes('Type the letter'))return 'Mã cổng, viết liền chữ và số';
+ if(item.prompt.includes('Type one name'))return 'Tên một bạn';
+ if(item.prompt.includes('Type the number of dong'))return 'Số tiền (đồng)';
+ if(item.prompt.includes('Type the number of minutes'))return 'Số phút';
+ if(item.prompt.includes('Type the number of seconds'))return 'Số giây';
+ if(item.prompt.includes('Type a number'))return 'Nhập một số';
+ if(item.prompt.includes('type two words'))return 'Hai từ còn thiếu';
+ return 'Một từ tiếng Anh';
+}
+
+function englishQuickHints(item){
+ const cue=item.refs[0].note;
+ if(item.listeningOnly)return [
+  'Đọc câu hỏi trước khi bấm nghe để biết mình cần tìm thông tin gì.',cue,
+  'Nghe lại phần có thông tin em vừa chọn. Kiểm tra xem em đã trả lời đúng điều được hỏi chưa.'
+ ];
+ if(item.kind==='cases')return [
+  'Ghi từng dữ kiện ra nháp. Đánh dấu chỗ có điều kiện bắt buộc hoặc điều bị loại.',cue,
+  'Đối chiếu với từng điều kiện rồi kiểm tra xem có trường hợp nào bị sót hoặc đếm hai lần không.'
+ ];
+ if(item.kind==='reading')return [
+  'Đọc câu hỏi rồi tìm câu liên quan nhất trong đoạn văn.',cue,
+  'Thử chỉ ra chi tiết trong bài giúp em chọn câu trả lời này.'
+ ];
+ return ['Đọc trọn câu trước để biết người nói muốn diễn đạt điều gì.',cue,
+  item.options?'Thử từng lựa chọn rồi đọc lại xem câu có đúng nghĩa và đúng ngữ pháp không.':'Điền thử, đọc lại cả câu rồi kiểm tra chính tả.'
+ ];
+}
+
 function makeEnglishUnitQuickItems(uid, setNo) {
  const u = englishCourse.units[uid];
  if (!u) return null;
@@ -477,15 +511,11 @@ function makeEnglishUnitQuickItems(uid, setNo) {
   subject: 'english',
   englishCourse: true,
   method: 'EN-METHOD',
-  labels: [item.options ? 'Chọn đáp án đúng' : 'Nhập đáp án tiếng Anh (hoặc số theo yêu cầu đề)'],
+  labels: [englishQuickLabel(item)],
   why: `Bài kiểm tra nhanh chủ đề ${u.title} (Chuẩn ${u.cefr}).`,
   image: '',
   imageAlt: '',
-  hints: [
-   'Đọc kỹ từ khóa, dấu hiệu thời gian hoặc điều kiện phủ định trước khi chọn.',
-   'Kiểm tra lại dạng động từ, từ loại và chính tả trước khi nộp.',
-   'Với câu nghe: nghe hết câu và chú ý thông tin cập nhật ở vế sau.',
-  ],
+  hints: englishQuickHints(item),
  }));
  const all = [...extraQs, ...coreQs];
  const byTier = {

@@ -20,6 +20,7 @@ const illustrated = [
   [/^Cô có \d+ quyển vở và \d+ chiếc bút\. Cô muốn chia hết/, 'groups'],
   [/^Một nhóm \d+ người thợ làm xong một công việc trong/, 'groups'],
   [/^Lan viết các số lẻ từ 1 vào bảng/, 'zigzag'],
+  [/viết thêm chữ số 0 vào giữa hai chữ số/, 'insert-zero'],
   [/^Bốn ghế đặt quanh/, 'seats'],
   [/^Một người đi bộ từ A lên đỉnh dốc B/, 'hill'],
   [/^Một xe máy đi từ A với vận tốc .*một ô tô xuất phát/, 'groups'],
@@ -66,6 +67,18 @@ function inspectIllustration(q,stats){
     assert.ok(!html.includes('Nếu lấy thêm')&&worked.includes('Nếu lấy thêm'),q.id);
   }
   let m;
+  if(s.includes('viết thêm chữ số 0 vào giữa hai chữ số')){
+    const factor=Number(s.match(/gấp (\d+) lần/u)[1]);
+    const [key]=q.answers.map(Number);
+    assert.equal(q.method,'place',q.id);
+    assert.ok(q.refs.some(r=>r.route==='reasoning/5/6'),q.id);
+    assert.equal(Number(String(key)[0]+'0'+String(key)[1]),factor*key,q.id);
+    assert.equal((html.match(/<rect /gu)||[]).length,5,q.id);
+  }
+  if(/^(Vòi 1 cần|Mở cả hai vòi|Đội 1 cần|Máy in A cần|Hai người cùng làm một công việc)/u.test(s)){
+    assert.equal(q.method,'unit',q.id);
+    if(q.grade===5)assert.equal(q.refs[0]?.route,'learn/G05T07/2',q.id);
+  }
   if(s.startsWith('Mỗi quyển vở có cùng một giá.')){
     const [a,cost,b]=s.match(/\d+/g).map(Number);
     const unit=s.includes('nghìn đồng')?'nghìn đồng':'đồng';

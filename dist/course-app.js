@@ -493,7 +493,7 @@ function enReviewLinks(rid){return `<div class="test-level-links">${testLevels.m
 function pilotEnglishUnitPage(uid,u,view){
  const ov=u.overview;
  const header=`<a class="back-link" href="#english">← Lộ trình Tiếng Anh lớp ${u.grade}</a>`+head(`ANH · LỚP ${u.grade} · CHUẨN ${u.cefr}`,u.title,esc(view==='theory'?(u.opening||u.goal):'Đọc yêu cầu của từng câu. Khi làm xong, em có thể xem lời giải và thử lại.'))+`<nav class="year-tabs course-tabs" aria-label="Trong chủ đề Tiếng Anh">${a('Lý thuyết','english-unit/'+uid+'/theory',view!=='theory')}${a('Thực hành','english-unit/'+uid+'/practice',view!=='practice')}</nav>`;
- const methodAccordions=renderMethodAccordions(ov.methods?.length?ov.methods:[course.methods['EN-METHOD']]);
+ const methodAccordions=renderMethodAccordions(ov.methods?.length?ov.methods:[u.readingMethod||course.methods['EN-METHOD']]);
  if(view==='theory'){
   const readCount=u.lessons.filter((_,i)=>state.read[uid+'-'+i]).length;
   const valueSection=`<section class="year-panel pilot-value-section">

@@ -95,6 +95,11 @@ READ = r'''async ({grade,reader})=>{
     one.click();buttons().at(-2).click();if(buttons().length!==size)fail('incorrect pair accepted');
     if(target!==15){single.click();if(buttons().length!==size)fail('incorrect single accepted');}
     get('[data-clear]').click();
+    for(const n of [target,target/2].filter(n=>Number.isInteger(n)&&n<=size)){
+     const chosen=buttons().find(b=>+b.textContent===n);chosen.click();
+     if(!text('.card-message').includes(n===target?'Không có thẻ 0':`chỉ có một thẻ ${n}`))fail('missing explanation for singleton');
+     chosen.click();
+    }
     let left=size;
     while(left){
      const a=buttons()[reader==='Mai'?0:left-1],b=buttons().find(v=>v!==a&&+v.textContent + +a.textContent===target);

@@ -4,6 +4,7 @@ import json
 from reading_figures import write_readings
 from english_catalog import ENGLISH_CATALOG
 from english_lesson_steps import short_lessons
+from english_methods import english_method
 from deep_english_56 import apply_deep_english_56
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -99,6 +100,8 @@ def build():
                 'practice': practice_ids,
                 'reviewPool': review_pool
             }
+            if grade not in (5, 6):
+                units[uid]['readingMethod'] = english_method(grade, idx+1)
             modules.append({
                 'id': uid,
                 'grade': grade,

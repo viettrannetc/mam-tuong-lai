@@ -68,11 +68,19 @@ Trong 24 lời kể ban đầu, 8 lời nhắc sang bi hoặc màu. Sau khi đ�
 
 Trong 428 đoạn truyện, 39 đoạn mở đầu không nhận ngữ cảnh trước đó. 389 đoạn còn lại được nối với văn bản đã hiện. Lượt tự làm nhiệm vụ vẫn giữ riêng dữ kiện và các lựa chọn của đề. Phần chấm lưu đáp án và lời giải ở tệp khác.
 
+## Thử lại bài tam giác chung đáy và chèn chữ số 0
+
+`triangles-and-digits.json` lưu hai kiểu yêu cầu cho hai hồ sơ độc lập. Khi được yêu cầu kể lại đề và nêu bước đầu, Nam tìm đúng tổng chiều cao 3 + 5 nhưng ghi đáy 16 cm, dù phép tính kiểm tra của bạn dùng 8 cm. Đề cho tổng diện tích 32 cm². Đáy phải dài 32 × 2 : (3 + 5) = 8 cm.
+
+Khi được yêu cầu tự giải trọn bài, hai bạn đều tính đúng 8, 10 và 12 cm ở ba đề trong kho. Đổi chiều cao thành 4 và 7 cm, tổng diện tích 33 cm², hai bạn tìm được đáy 6 cm. Đổi chiều cao thành 3 và 6 cm, tổng diện tích 45 cm², cả hai tìm được 10 cm. Yêu cầu giữa hai lượt khác nhau nên chỉ dựa vào lượt sau để kết luận về bài tự giải.
+
+Với bài chèn 0, cả hai tìm đúng 18, 15 và 45 ứng với số mới gấp 6, 7 và 9 lần. Kiểm thử trong `all-grades-tests.mjs` thử đủ các số từ 10 tới 99. Trong 415 lượt câu này, 123 lượt nhân 9 trước đây chấm 12. Đã sửa thành 45 vì 405 = 9 × 45. Mã đề và vị trí câu vẫn giữ nguyên. Phần đọc mô phỏng dùng nhãn của sơ đồ để đọc đúng thứ tự a, 0, b.
+
 ## Phạm vi kiểm tra ngày 01/01/2027
 
 `qa_first_read.py` thu 15.844 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
 
-`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.784 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Năm bài chuyên sâu có hình nhận thêm phần mô tả, gồm cả ba cân thăng bằng ở bài 6. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
+`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.785 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Năm bài chuyên sâu có hình nhận thêm phần mô tả, gồm cả ba cân thăng bằng ở bài 6. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
 
 | Nội dung | Lượt xuất hiện |
 |---|---:|

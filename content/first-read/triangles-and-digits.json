@@ -1,0 +1,192 @@
+{
+  "model": "gemma4:12b",
+  "firstRead": {
+    "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nHình: Hai tam giác nằm ở hai phía của đáy chung AB, có chiều cao 3 cm và 5 cm. · A B 3 cm 5 cm\nÔ trả lời: Kết quả",
+    "responses": {
+      "Mai": {
+        "h": "adcaff0edfc727b8ae251d140ad8f137ebbf5203a62cc2ac78015f9c039d7b3e",
+        "name": "Mai",
+        "seed": 1307,
+        "ke": "Đề cho hai tam giác chung đáy AB, cao lần lượt là 3cm và 5cm, tổng diện tích là 32cm². Em cần tìm độ dài AB.",
+        "vuong": "Đầu tiên, em tính tổng chiều cao của hai tam giác là 3 + 5 = 8 cm."
+      },
+      "Nam": {
+        "h": "bb093bd38512a68c389209bbf6a35ba2aed2d07953777e8df3d5004b7230d804",
+        "name": "Nam",
+        "seed": 3139,
+        "ke": "Đề cho hai tam giác chung đáy AB, cao 3cm và 5cm, tổng diện tích 32cm². Em cần tìm độ dài AB. Đầu tiên em tính tổng chiều cao.",
+        "vuong": "Đáy AB bằng 16 cm vì (3+5) nhân 8 bằng 64, rồi chia 2 là 32."
+      }
+    }
+  },
+  "solve": [
+    {
+      "key": "tri0",
+      "expected": 8,
+      "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 5 cm. Tổng diện tích hai tam giác bằng 32 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nHình: Hai tam giác nằm ở hai phía của đáy chung AB, có chiều cao 3 cm và 5 cm. · A B 3 cm 5 cm\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Câu 1: (3 + 5) * AB / 2 = 32. Vì tổng diện tích là 32, nên tổng chiều cao nhân với đáy chia đôi phải bằng 32. \nPhép tính: 32 * 2 = 64 (Tổng chiều cao nhân với đáy). \nPhép tính: 64 / (3 + 5) = 8 (Độ dài đáy AB). \nĐáp số: 8 cm.\nLý do: Tổng diện tích hai tam giác bằng tổng chiều cao của hai tam giác nhân với đáy chung rồi chia cho 2.",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất là (AB x 3) : 2\nCâu 2: Diện tích tam giác thứ hai là (AB x 5) : 2\nCâu 3: Tổng diện tích là (AB x 3 : 2) + (AB x 5 : 2) = 32\nCâu 4: AB x (3 + 5) : 2 = 32\nCâu 5: AB x 8 : 2 = 32\nCâu 6: AB x 4 = 32\nCâu 7: AB = 32 : 4\nCâu 8: AB = 8\nĐáp số: 8 cm",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "tri1",
+      "expected": 10,
+      "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 4 cm, của tam giác thứ hai là 6 cm. Tổng diện tích hai tam giác bằng 50 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nHình: Hai tam giác nằm ở hai phía của đáy chung AB, có chiều cao 4 cm và 6 cm. · A B 4 cm 6 cm\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất là (AB × 4) : 2\nCâu 2: Diện tích tam giác thứ hai là (AB × 6) : 2\nCâu 3: Tổng diện tích là (AB × 4 : 2) + (AB × 6 : 2) = 50\nCâu 4: AB × (4/2 + 6/2) = 50\nCâu 5: AB × (2 + 3) = 50\nCâu 6: AB × 5 = 50\nCâu 7: AB = 50 : 5 = 10\nĐáp số: 10 cm",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "1. Diện tích tam giác thứ nhất là: (AB * 4) : 2\n2. Diện tích tam giác thứ hai là: (AB * 6) : 2\n3. Tổng diện tích hai tam giác là: (AB * 4 : 2) + (AB * 6 : 2) = 50\n4. Rút gọn biểu thức: AB * 2 + AB * 3 = 50\n5. AB * 5 = 50\n6. AB = 50 : 5 = 10\nĐáp số: 10 cm",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "tri2",
+      "expected": 12,
+      "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 5 cm, của tam giác thứ hai là 7 cm. Tổng diện tích hai tam giác bằng 72 cm². Đáy AB dài bao nhiêu xăng-ti-mét?\nHình: Hai tam giác nằm ở hai phía của đáy chung AB, có chiều cao 5 cm và 7 cm. · A B 5 cm 7 cm\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất là (AB $\times$ 5) : 2\nCâu 2: Diện tích tam giác thứ hai là (AB $\times$ 7) : 2\nCâu 3: Tổng diện tích là (AB $\times$ 5 : 2) + (AB $\times$ 7 : 2) = 72\nCâu 4: AB $\times$ (5 + 7) : 2 = 72\nCâu 5: AB $\times$ 6 = 72\nCâu 6: AB = 72 : 6 = 12\nĐáp số: 12 cm",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "Bước 1: Tính tổng diện tích theo công thức: (Diện tích tam giác 1 + Diện tích tam giác 2) = Tổng diện tích.\nBước 2: Công thức diện tích là (Đáy x Chiều cao) : 2. Vậy (AB x 5 : 2) + (AB x 7 : 2) = 72.\nBước 3: Gom chung AB lại: AB x (5 + 7) : 2 = 72.\nBước 4: Tính tổng chiều cao: 5 + 7 = 12 cm.\nBước 5: AB x 12 : 2 = 72 => AB x 6 = 72.\nBước 6: Tìm AB: 72 : 6 = 12 cm.\nĐáp số: 12 cm.",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "newtri0",
+      "expected": 6,
+      "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 4 cm, của tam giác thứ hai là 7 cm. Tổng diện tích hai tam giác bằng 33 cm². Đáy AB dài bao nhiêu xăng-ti-mét?",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất là (AB × 4) : 2\nCâu 2: Diện tích tam giác thứ hai là (AB × 7) : 2\nCâu 3: Tổng diện tích là (AB × 4 : 2) + (AB × 7 : 2) = 33\nCâu 4: AB × (4/2 + 7/2) = 33\nCâu 5: AB × 5,5 = 33\nCâu 6: AB = 33 : 5,5 = 6\nĐáp số: 6 cm\nLý do: Tính diện tích từng tam giác theo đáy AB rồi cộng lại để tìm AB.",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "1. Diện tích tam giác thứ nhất là: (AB * 4) / 2\n2. Diện tích tam giác thứ hai là: (AB * 7) / 2\n3. Tổng diện tích hai tam giác là: (AB * 4 / 2) + (AB * 7 / 2) = 33\n4. Rút gọn biểu thức: AB * (4/2 + 7/2) = 33\n5. Tính tổng hệ số: AB * (11/2) = 33\n6. Tìm AB: AB = 33 / (11/2) = 33 * 2 / 11 = 6\nĐáp số: 6 cm",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "newtri1",
+      "expected": 10,
+      "question": "Hai tam giác có chung đáy AB. Chiều cao ứng với AB của tam giác thứ nhất là 3 cm, của tam giác thứ hai là 6 cm. Tổng diện tích hai tam giác bằng 45 cm². Đáy AB dài bao nhiêu xăng-ti-mét?",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất = (AB × 3) : 2\nCâu 2: Diện tích tam giác thứ hai = (AB × 6) : 2\nCâu 3: Tổng diện tích = [(AB × 3) : 2] + [(AB × 6) : 2] = 45\nCâu 4: AB × (3/2 + 6/2) = 45\nCâu 5: AB × 4,5 = 45\nCâu 6: AB = 45 : 4,5 = 10\nĐáp số: 10 cm\nLý do: Tính diện tích từng tam giác theo đáy AB, sau đó lập phương trình tổng diện tích để tìm độ dài đáy.",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "Câu 1: Diện tích tam giác thứ nhất là (AB * 3) / 2\nCâu 2: Diện tích tam giác thứ hai là (AB * 6) / 2\nCâu 3: Tổng diện tích hai tam giác là (AB * 3 / 2) + (AB * 6 / 2) = 45\nCâu 4: AB * (3/2 + 6/2) = 45\nCâu 5: AB * 4.5 = 45\nCâu 6: AB = 45 / 4.5 = 10\nĐáp số: 10 cm",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "zero0",
+      "expected": 18,
+      "question": "Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 6 lần số ban đầu.\nHình: Hai chữ số theo thứ tự a, b. Số mới có thứ tự a, 0, b.\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Số ban đầu là $\\overline{ab} = 10a + b$. \nSố mới là $\\overline{a0b} = 100a + b$. \nTheo đề bài: $\\overline{a0b} = 6 \\times \\overline{ab}$. \nTa có: $100a + b = 6(10a + b)$ \n$100a + b = 60a + 6b$\n$40a = 5b$\n$8a = b$\nVì $a, b$ là chữ số và $a \\neq 0$, nên $a=1$ thì $b=8$. \nSố đó là 18. \nĐáp số: 18",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "1. Gọi số cần tìm là $\\overline{ab}$ (với $a, b$ là chữ số, $a \\neq 0$).\n2. Số mới sau khi viết thêm chữ số 0 vào giữa là $\\overline{a0b}$.\n3. Phép tính giá trị số ban đầu: $\\overline{ab} = 10a + b$.\n4. Phép tính giá trị số mới: $\\overline{a0b} = 100a + 0 \times 10 + b = 100a + b$.\n5. Theo đề bài, số mới gấp 6 lần số ban đầu nên ta có phương trình: $100a + b = 6 \\times (10a + b)$.\n6. Giải phương trình: $100a + b = 60a + 6b \\Rightarrow 40a = 5b \\Rightarrow 8a = b$.\n7. Vì $a, b$ là chữ số và $a \\neq 0$, nên $a$ chỉ có thể bằng 1 (vì nếu $a=2$ thì $b=16$, không phải là chữ số).\n8. Thay $a=1$ vào ta được $b = 8 \times 1 = 8$.\n9. Đáp số: 18.\n\nLý do: Sử dụng cấu tạo số để lập phương trình và tìm ra giá trị của từng chữ số.",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "zero1",
+      "expected": 15,
+      "question": "Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 7 lần số ban đầu.\nHình: Hai chữ số theo thứ tự a, b. Số mới có thứ tự a, 0, b.\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Số ban đầu là $\\overline{ab} = 10a + b$. \nSố mới là $\\overline{a0b} = 100a + b$. \nTheo đề bài: $\\overline{a0b} = 7 \\times \\overline{ab}$ \n$\\Rightarrow 100a + b = 7(10a + b)$ \n$\\Rightarrow 100a + b = 70a + 7b$\n$\\Rightarrow 30a = 6b$\n$\\Rightarrow 5a = b$\nVì $a, b$ là chữ số nên $a$ phải là 1 (nếu $a=2$ thì $b=10$ không phải là chữ số). \nKhi $a=1$ thì $b=5$. \nSố cần tìm là 15. \nĐáp số: 15",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "1. Gọi số cần tìm là $\\overline{ab}$ (với $a, b$ là chữ số, $a \\neq 0$).\n2. Viết thêm chữ số 0 vào giữa ta được số mới là $\\overline{a0b}$.\n3. Phép tính: $\\overline{a0b} = 7 \\times \\overline{ab}$.\n4. Phân tích cấu tạo số: $(100a + b) = 7 \\times (10a + b)$.\n5. Biến đổi: $100a + b = 70a + 7b$.\n6. Chuyển vế: $100a - 70a = 7b - b \\Rightarrow 30a = 6b$.\n7. Rút gọn: $5a = b$.\n8. Vì $a, b$ là chữ số và $a \\neq 0$, nên $a=1$ thì $b=5$. (Nếu $a=2$ thì $b=10$ loại).\n9. Đáp số: 15.",
+          "vuong": ""
+        }
+      ]
+    },
+    {
+      "key": "zero2",
+      "expected": 45,
+      "question": "Tìm số tự nhiên có 2 chữ số, biết rằng nếu viết thêm chữ số 0 vào giữa hai chữ số của số đó thì được số mới gấp 9 lần số ban đầu.\nHình: Hai chữ số theo thứ tự a, b. Số mới có thứ tự a, 0, b.\nÔ trả lời: Kết quả",
+      "responses": [
+        {
+          "name": "Mai",
+          "prompt": "Em là Mai, học lớp 5, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 1307,
+          "ke": "Số ban đầu là $\\overline{ab} = 10a + b$. \nSố mới là $\\overline{a0b} = 100a + b$. \nTheo đề bài: $\\overline{a0b} = 9 \\times \\overline{ab}$. \nTa có: $100a + b = 9(10a + b)$ \n$\\Rightarrow 100a + b = 90a + 9b$ \n$\\Rightarrow 10a = 8b$ \n$\\Rightarrow 5a = 4b$. \nVì $a, b$ là chữ số (với $a \\neq 0$), nên $a$ phải chia hết cho 4 và $b$ phải chia hết cho 5. \nChọn $a = 4$ thì $b = 5$. \nSố đó là 45. \nĐáp số: 45",
+          "vuong": ""
+        },
+        {
+          "name": "Nam",
+          "prompt": "Em là Nam, học lớp 5, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+          "seed": 3139,
+          "ke": "1. Gọi số cần tìm là $\\overline{ab}$ (với $a, b$ là chữ số, $a \\neq 0$).\n2. Viết thêm chữ số 0 vào giữa ta được số mới là $\\overline{a0b}$.\n3. Phép tính: $\\overline{a0b} = 9 \\times \\overline{ab}$.\n4. Phân tích cấu tạo số: $100a + b = 9 \\times (10a + b)$.\n5. Giải phép tính: $100a + b = 90a + 9b \\Rightarrow 10a = 8b \\Rightarrow 5a = 4b$.\n6. Vì $a, b$ là chữ số nên $a=4$ và $b=5$ là cặp số duy nhất thỏa mãn.\n7. Đáp số: 45.",
+          "vuong": ""
+        }
+      ]
+    }
+  ]
+}

@@ -173,8 +173,12 @@ WALK = r'''async grade=>{
    if(u.workshop){const workshop=$('section.year-theory');start(id+'-workshop',txt($('h2',workshop)));starter(workshop);add('workshop',$(':scope > p',workshop));}
    start(id+'-recap',heading);
    for(const e of all('.pilot-takeaway-list li'))add('takeaway',e);
+   if(isEn)check(all('details.method-accordion').length===([5,6].includes(grade)?3:1),'English methods missing');
    for(const [i,method] of all('details.method-accordion').entries()){
      open(method);start(id+'-method-'+i,txt($('summary h3',method)));
+     if(isEn&&u.readingMethod){
+       check(title===u.readingMethod.title&&txt($('.course-worked p',method))===u.readingMethod.example,'wrong English method');
+     }
      const parts=all('.method-block p, .method-block li, .method-limit',method);check(parts.length,'no steps');
      parts.forEach((e,j)=>add('strategy',e,j?previous:''));withhold($('.course-worked',method));
    }

@@ -1293,3 +1293,79 @@ test('English puzzles spell out order and keep solved diagrams out of the attemp
  check('EN09T06-V1',pos.reduce((n,z)=>n+ways(pos,(x,y)=>Math.min(Math.abs(x-y),Math.abs(x-z),Math.abs(y-z))>1),0));
  check('EN12T06-R1',pos.reduce((n,z)=>n+ways(pos,(x,y)=>z!==1&&new Set([x,y,z]).size===3),0));
 });
+
+test('all English units show a method tied to their topic, with the deep lessons kept for grades 5 and 6',()=>{
+ const examples=new Set();
+ for(const [id,unit] of Object.entries(englishCourse.units)){
+  if([5,6].includes(unit.grade)){
+   assert.equal(unit.overview.methods.length,3,id);
+   assert.equal(unit.readingMethod,undefined,id);
+   continue;
+  }
+  const m=unit.readingMethod;
+  assert.equal(m.steps.length,2,id);
+  for(const text of [m.title,m.signal,...m.steps,m.example,m.limit])assert.ok(text.trim()&&!text.includes('maximum 12 people'),id);
+  assert.ok(!examples.has(m.example),id);
+  examples.add(m.example);
+ }
+ assert.equal(examples.size,60);
+ assert.match(englishCourse.units.EN01T01.readingMethod.example,/purple bag/);
+ assert.match(englishCourse.units.EN12T06.readingMethod.example,/3\/12 = 1\/4/);
+});
+
+test('insert a zero in a two-digit number and check every factor against all 90 inputs',()=>{
+ const visits=new Map([[6,0],[7,0],[9,0]]);
+ for(const tier of ['basic','advanced','challenge','breakthrough'])for(let n=1;n<=500;n++){
+  const bank={};generateMathBankExam(5,tier,n,bank);
+  for(const q of Object.values(bank)){
+   if(!q.prompt.includes('viết thêm chữ số 0 vào giữa hai chữ số'))continue;
+   const k=Number(q.prompt.match(/gấp (\d+) lần/u)[1]);
+   assert.ok(visits.has(k),q.id);
+   visits.set(k,visits.get(k)+1);
+   const valid=[];
+   for(let x=10;x<=99;x++){
+    const [a,b]=String(x);
+    if(Number(`${a}0${b}`)===x*k)valid.push(x);
+   }
+   assert.equal(valid.length,1,q.id);
+   const x=valid[0];
+   assert.ok(answerCorrect(q,[String(x)]),q.id);
+   assert.ok(q.solution.includes(`${x} × ${k} = ${x*k}`),q.id);
+   if(k===9)assert.ok(x===45&&!answerCorrect(q,['12']),q.id);
+   const before=questionPicture(q),after=questionPicture(q,true);
+   assert.ok(before.includes('data-sketch="insert-zero"')&&before.includes('>a<')&&before.includes('>b<'),q.id);
+   assert.ok(!before.includes(`Số ban đầu ${x}`)&&after.includes(`${x} × ${k} = ${x*k}`),q.id);
+  }
+ }
+ assert.deepEqual([...visits],[[6,153],[7,139],[9,123]]);
+});
+
+test('geometry labels, tree shares and experimental frequencies match the givens',()=>{
+ const seen=new Set();
+ for(const q of Object.values(allGrades.questions)){
+  const text=q.prompt;
+  if(!/^(Một tấm bìa hình tròn có bán kính|Hai tam giác có chung đáy AB|Hai lớp A và B trồng tất cả|An ném bóng vào rổ)/u.test(text))continue;
+  const [a,b,c]=text.match(/\d+/gu).map(Number);
+  const sketch=questionPicture(q),kind=sketch.match(/data-sketch="([a-z-]+)"/u)?.[1];
+  assert.ok(kind,q.id);seen.add(kind);
+  if(kind==='annulus'){
+   const [top,bottom=1]=q.answers[0].split('/').map(Number);
+   assert.equal(100*top,bottom*314*(a*a-b*b),q.id);
+   const radii=[...sketch.matchAll(/<circle [^>]* r="([.\d]+)"/gu)].map(m=>+m[1]);
+   assert.ok(Math.abs(radii[0]*b-radii[1]*a)<1e-6,q.id);
+  }else if(kind==='base-heights'){
+   assert.equal(Number(q.answers[0])*(a+b),2*c,q.id);
+   assert.ok(sketch.includes(`${a} cm`)&&sketch.includes(`${b} cm`),q.id);
+  }else if(kind==='trees'){
+   const [left,right]=q.answers.map(Number);
+   assert.equal(left+right,a,q.id);assert.equal(left*c,right*b,q.id);
+   assert.equal([...sketch.matchAll(/<rect /gu)].length,b+c,q.id);
+  }else if(kind==='grid'){
+   assert.equal([...sketch.matchAll(/<rect /gu)].length,a,q.id);
+   assert.equal([...sketch.matchAll(/fill="#ebbc56"/gu)].length,b,q.id);
+   if(text.includes('tiếp theo'))assert.ok(answerCorrect(q,['không']),q.id);
+   else {const [num,den=1]=q.answers[0].split('/').map(Number);assert.equal(num*a,b*den,q.id);}
+  }else assert.fail(q.id);
+ }
+ assert.deepEqual([...seen].sort(),['annulus','base-heights','grid','trees']);
+});
