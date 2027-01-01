@@ -34,10 +34,10 @@ ENGLISH_CATALOG = [
       'Look! It is a blue bag.', 'classroom',
       [
         Q('vocab', 'Which word means “màu xanh lá”?', 'green', 'green = màu xanh lá; red = đỏ, blue = xanh dương.', ['red', 'blue', 'green', 'yellow'], 'green', False, 'Chọn từ chỉ màu xanh lá.'),
-        Q('listening', 'Listen and choose: What colour is Tom’s bag?', 'red', 'Đoạn nghe nói “Tom has a red bag.”', ['red', 'blue', 'yellow', 'green'], 'Tom has a red bag. His pen is blue.', True, 'Nghe đoạn thoại rồi chọn màu cặp của Tom.'),
+        Q('listening', 'Listen and choose the answer.\nWhat colour is Tom’s bag?', 'red', 'Đoạn nghe nói “Tom has a red bag.”', ['red', 'blue', 'yellow', 'green'], 'Tom has a red bag. His pen is blue.', True, 'Nghe đoạn thoại rồi chọn màu cặp của Tom.'),
         Q('grammar', 'Choose the correct phrase for “một quyển sách màu vàng”:', 'a yellow book', 'Màu sắc đứng trước danh từ: a yellow book.', ['a book yellow', 'a yellow book', 'yellow a book', 'books yellow'], 'a yellow book', False, 'Chọn cụm từ đúng thứ tự.'),
         Q('listening', 'Listen carefully. Which object is on the desk?', 'pencil', 'Đoạn nghe nói “The pencil is on the desk. The book is in the bag.”', ['book', 'bag', 'pencil', 'ruler'], 'The pencil is on the desk. The book is in the bag.', True, 'Nghe kỹ xem món đồ nào ở trên bàn.'),
-        Q('listening', 'Listen: What colour is Mia’s hat?', 'yellow', 'Đoạn nghe nói “Mia wears a yellow hat.”', ['red', 'green', 'yellow', 'blue'], 'Mia wears a yellow hat and carries a green bag.', True, 'Nghe và chọn màu mũ của Mia.'),
+        Q('listening', 'Listen.\nWhat colour is Mia’s hat?', 'yellow', 'Đoạn nghe nói “Mia wears a yellow hat.”', ['red', 'green', 'yellow', 'blue'], 'Mia wears a yellow hat and carries a green bag.', True, 'Nghe và chọn màu mũ của Mia.'),
         Q('grammar', 'Type the missing colour word: “The sky is _______.” (màu xanh dương)', 'blue', 'Màu xanh dương là blue.', None, 'The sky is blue.', False, 'Gõ từ tiếng Anh chỉ màu xanh dương.')
       ]),
     T(1, 'Pre-A1', 'Numbers 1–10 & Counting (Số đếm 1–10)',
@@ -49,10 +49,10 @@ ENGLISH_CATALOG = [
       'I have four red balls.', 'numbers',
       [
         Q('vocab', 'Which number is “seven”?', '7', 'seven = 7.', ['5', '6', '7', '8'], 'seven', False, 'Chọn số ứng với từ seven.'),
-        Q('listening', 'Listen and choose: How many cats does Sam have?', 'three', 'Đoạn nghe nói “Sam has three cats and one dog.”', ['one', 'two', 'three', 'four'], 'Sam has three cats and one dog.', True, 'Nghe xem Sam có mấy con mèo.'),
-        Q('grammar', 'Complete: “There are five _______ on the table.”', 'apples', 'Có 5 quả (số nhiều) nên dùng apples.', ['apple', 'apples', 'an apple', 'apple is'], 'There are five apples on the table.', False, 'Chọn dạng đúng cho số nhiều.'),
+        Q('listening', 'Listen and choose the answer.\nHow many cats does Sam have?', 'three', 'Đoạn nghe nói “Sam has three cats and one dog.”', ['one', 'two', 'three', 'four'], 'Sam has three cats and one dog.', True, 'Nghe xem Sam có mấy con mèo.'),
+        Q('grammar', 'Complete the sentence.\n“There are five _______ on the table.”', 'apples', 'Có 5 quả (số nhiều) nên dùng apples.', ['apple', 'apples', 'an apple', 'apple is'], 'There are five apples on the table.', False, 'Chọn dạng đúng cho số nhiều.'),
         Q('listening', 'Listen and count: How many balls are there in total?', '6', '2 quả bóng đỏ + 4 quả bóng xanh = 6 quả.', ['4', '5', '6', '7'], 'Lan has two red balls and four blue balls.', True, 'Nghe rồi tính tổng số bóng.'),
-        Q('listening', 'Listen: How many pencils are in the box?', 'eight', 'Đoạn nghe nói “There are eight pencils in the box.”', ['six', 'seven', 'eight', 'nine'], 'There are eight pencils in the box.', True, 'Nghe số bút chì trong hộp.'),
+        Q('listening', 'Listen.\nHow many pencils are in the box?', 'eight', 'Đoạn nghe nói “There are eight pencils in the box.”', ['six', 'seven', 'eight', 'nine'], 'There are eight pencils in the box.', True, 'Nghe số bút chì trong hộp.'),
         Q('vocab', 'Type the English word for the number 5:', 'five', 'Số 5 trong tiếng Anh viết là five.', None, 'five', False, 'Gõ từ tiếng Anh của số 5.')
       ]),
     T(1, 'Pre-A1', 'Family & Friends (Gia đình & Bạn bè)',
@@ -64,10 +64,10 @@ ENGLISH_CATALOG = [
       'This is my sister. She is six.', 'family',
       [
         Q('vocab', 'Who is your “brother”?', 'anh hoặc em trai', 'brother = anh trai hoặc em trai.', ['mẹ', 'chị gái', 'anh hoặc em trai', 'bố'], 'brother', False, 'Chọn nghĩa đúng của từ brother.'),
-        Q('listening', 'Listen: Who is seven years old?', 'Ben', 'Đoạn nghe nói “Ben is my brother. He is seven.”', ['Anna', 'Ben', 'Mia', 'Tom'], 'This is my brother Ben. He is seven years old. My sister Anna is five.', True, 'Nghe xem ai 7 tuổi.'),
+        Q('listening', 'Listen.\nWho is seven years old?', 'Ben', 'Đoạn nghe nói “Ben is my brother. He is seven.”', ['Anna', 'Ben', 'Mia', 'Tom'], 'This is my brother Ben. He is seven years old. My sister Anna is five.', True, 'Nghe xem ai 7 tuổi.'),
         Q('grammar', 'Choose the right word: “This is Hoa. _______ is my friend.”', 'She', 'Hoa là bạn nữ nên dùng She.', ['He', 'She', 'It', 'They'], 'This is Hoa. She is my friend.', False, 'Chọn đại từ đúng cho bạn Hoa.'),
-        Q('listening', 'Listen: How many sisters does Nam have?', 'two', 'Đoạn nghe nói “Nam has two sisters and no brothers.”', ['one', 'two', 'three', 'zero'], 'Nam lives with his mom, his dad, and two sisters.', True, 'Nghe xem Nam có mấy chị/em gái.'),
-        Q('listening', 'Listen: Who is cooking in the kitchen?', 'dad', 'Đoạn nghe nói “My dad is cooking in the kitchen.”', ['mom', 'dad', 'sister', 'brother'], 'My mom is reading a book. My dad is cooking in the kitchen.', True, 'Nghe xem ai đang nấu ăn.'),
+        Q('listening', 'Listen.\nHow many sisters does Nam have?', 'two', 'Đoạn nghe nói “Nam has two sisters and no brothers.”', ['one', 'two', 'three', 'zero'], 'Nam lives with his mom, his dad, and two sisters.', True, 'Nghe xem Nam có mấy chị/em gái.'),
+        Q('listening', 'Listen.\nWho is cooking in the kitchen?', 'dad', 'Đoạn nghe nói “My dad is cooking in the kitchen.”', ['mom', 'dad', 'sister', 'brother'], 'My mom is reading a book. My dad is cooking in the kitchen.', True, 'Nghe xem ai đang nấu ăn.'),
         Q('grammar', 'Type “He” or “She”: “This is my father. _______ is tall.”', 'He', 'Father là bố (nam) nên dùng He.', None, 'This is my father. He is tall.', False, 'Gõ He hoặc She.')
       ]),
     T(1, 'Pre-A1', 'Animals & Actions (Con vật & Hành động)',
@@ -79,10 +79,10 @@ ENGLISH_CATALOG = [
       'A frog can jump, but it cannot fly.', 'animals',
       [
         Q('vocab', 'Which animal can swim in water?', 'fish', 'fish = con cá (biết bơi).', ['bird', 'fish', 'cat', 'rabbit'], 'fish', False, 'Chọn con vật biết bơi.'),
-        Q('listening', 'Listen: What can the little bird do?', 'sing', 'Đoạn nghe nói “The little bird can sing and fly.”', ['swim', 'sing', 'run', 'cook'], 'Look at the little bird in the tree. It can sing and fly.', True, 'Nghe xem chú chim nhỏ làm được gì.'),
-        Q('grammar', 'Choose the correct sentence:', 'A rabbit can jump.', 'Sau can là động từ nguyên mẫu jump.', ['A rabbit can jumps.', 'A rabbit can jump.', 'A rabbit can jumping.', 'A rabbit jump can.'], 'A rabbit can jump.', False, 'Chọn câu đúng ngữ pháp.'),
-        Q('listening', 'Listen carefully: Which animal is NOT mentioned?', 'dog', 'Đoạn nghe chỉ nhắc tới cat, bird và fish.', ['cat', 'bird', 'fish', 'dog'], 'In the garden, there is a white cat, a green bird, and a small orange fish.', True, 'Nghe kỹ xem con vật nào KHÔNG được nhắc tới.'),
-        Q('listening', 'Listen: Can the duck swim?', 'yes', 'Đoạn nghe nói “The yellow duck can swim fast.”', ['yes', 'no', 'not stated'], 'The yellow duck can swim fast in the pond.', True, 'Nghe xem con vịt có biết bơi không.'),
+        Q('listening', 'Listen.\nWhat can the little bird do?', 'sing', 'Đoạn nghe nói “The little bird can sing and fly.”', ['swim', 'sing', 'run', 'cook'], 'Look at the little bird in the tree. It can sing and fly.', True, 'Nghe xem chú chim nhỏ làm được gì.'),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'A rabbit can jump.', 'Sau can là động từ nguyên mẫu jump.', ['A rabbit can jumps.', 'A rabbit can jump.', 'A rabbit can jumping.', 'A rabbit jump can.'], 'A rabbit can jump.', False, 'Chọn câu đúng ngữ pháp.'),
+        Q('listening', 'Listen carefully.\nWhich animal is NOT mentioned?', 'dog', 'Đoạn nghe chỉ nhắc tới cat, bird và fish.', ['cat', 'bird', 'fish', 'dog'], 'In the garden, there is a white cat, a green bird, and a small orange fish.', True, 'Nghe kỹ xem con vật nào KHÔNG được nhắc tới.'),
+        Q('listening', 'Listen.\nCan the duck swim?', 'yes', 'Đoạn nghe nói “The yellow duck can swim fast.”', ['yes', 'no', 'not stated'], 'The yellow duck can swim fast in the pond.', True, 'Nghe xem con vịt có biết bơi không.'),
         Q('vocab', 'Type the action word: “A bird can _______.” (bay)', 'fly', 'Bay trong tiếng Anh là fly.', None, 'A bird can fly.', False, 'Gõ từ tiếng Anh nghĩa là bay.')
       ]),
     T(1, 'Pre-A1', 'Food & Drinks (Đồ ăn & Thức uống)',
@@ -94,10 +94,10 @@ ENGLISH_CATALOG = [
       'I like bananas and milk.', 'food',
       [
         Q('vocab', 'Which one is a drink?', 'milk', 'milk = sữa (đồ uống).', ['bread', 'apple', 'milk', 'cake'], 'milk', False, 'Chọn từ chỉ đồ uống.'),
-        Q('listening', 'Listen: What does Lan want to drink?', 'orange juice', 'Đoạn nghe nói “Lan wants orange juice, not milk.”', ['water', 'milk', 'orange juice', 'tea'], 'For breakfast, Lan eats bread and drinks orange juice. She does not want milk today.', True, 'Nghe xem Lan muốn uống gì.'),
-        Q('grammar', 'Complete: “_______ you like bananas?”', 'Do', 'Câu hỏi với you dùng trợ động từ Do.', ['Is', 'Are', 'Do', 'Does'], 'Do you like bananas?', False, 'Chọn từ điền vào đầu câu hỏi.'),
-        Q('listening', 'Listen: Which fruit does Ben NOT like?', 'pears', 'Đoạn nghe nói “Ben likes apples and grapes, but he does not like pears.”', ['apples', 'grapes', 'pears', 'bananas'], 'Ben likes apples and grapes, but he does not like pears.', True, 'Nghe xem Ben KHÔNG thích loại quả nào.'),
-        Q('listening', 'Listen: How many apples are on the plate?', 'three', 'Đoạn nghe nói “There are three red apples on the plate.”', ['two', 'three', 'four', 'five'], 'There are three red apples and two bananas on the plate.', True, 'Nghe số quả táo trên đĩa.'),
+        Q('listening', 'Listen.\nWhat does Lan want to drink?', 'orange juice', 'Đoạn nghe nói “Lan wants orange juice, not milk.”', ['water', 'milk', 'orange juice', 'tea'], 'For breakfast, Lan eats bread and drinks orange juice. She does not want milk today.', True, 'Nghe xem Lan muốn uống gì.'),
+        Q('grammar', 'Complete the sentence.\n“_______ you like bananas?”', 'Do', 'Câu hỏi với you dùng trợ động từ Do.', ['Is', 'Are', 'Do', 'Does'], 'Do you like bananas?', False, 'Chọn từ điền vào đầu câu hỏi.'),
+        Q('listening', 'Listen.\nWhich fruit does Ben NOT like?', 'pears', 'Đoạn nghe nói “Ben likes apples and grapes, but he does not like pears.”', ['apples', 'grapes', 'pears', 'bananas'], 'Ben likes apples and grapes, but he does not like pears.', True, 'Nghe xem Ben KHÔNG thích loại quả nào.'),
+        Q('listening', 'Listen.\nHow many apples are on the plate?', 'three', 'Đoạn nghe nói “There are three red apples on the plate.”', ['two', 'three', 'four', 'five'], 'There are three red apples and two bananas on the plate.', True, 'Nghe số quả táo trên đĩa.'),
         Q('vocab', 'Type the English word for “nước lọc”:', 'water', 'Nước lọc là water.', None, 'water', False, 'Gõ từ tiếng Anh nghĩa là nước.')
       ]),
     T(1, 'Pre-A1', 'Where Is It? (In, On, Under)',
@@ -109,10 +109,10 @@ ENGLISH_CATALOG = [
       'The cat is under the table.', 'positions',
       [
         Q('vocab', 'Which word means “ở dưới”?', 'under', 'under = ở dưới; in = trong, on = trên.', ['in', 'on', 'under', 'at'], 'under', False, 'Chọn từ nghĩa là ở dưới.'),
-        Q('listening', 'Listen: Where is the blue ball?', 'under the chair', 'Đoạn nghe nói “The blue ball is under the chair.”', ['on the table', 'in the box', 'under the chair', 'on the bed'], 'The red ball is in the box, and the blue ball is under the chair.', True, 'Nghe xem quả bóng xanh ở đâu.'),
+        Q('listening', 'Listen.\nWhere is the blue ball?', 'under the chair', 'Đoạn nghe nói “The blue ball is under the chair.”', ['on the table', 'in the box', 'under the chair', 'on the bed'], 'The red ball is in the box, and the blue ball is under the chair.', True, 'Nghe xem quả bóng xanh ở đâu.'),
         Q('grammar', 'Choose: “The books _______ on the desk.”', 'are', 'The books là số nhiều nên dùng are.', ['is', 'are', 'am', 'be'], 'The books are on the desk.', False, 'Chọn động từ đúng cho số nhiều.'),
-        Q('listening', 'Listen: Is the toy car on the table?', 'no', 'Đoạn nghe nói xe đồ chơi ở trong hộp (in the box), không phải trên bàn.', ['yes', 'no', 'not stated'], 'My toy car is inside the green box, not on the table.', True, 'Nghe xem xe đồ chơi có ở trên bàn không.'),
-        Q('listening', 'Listen: Where is the key?', 'in the red bag', 'Đoạn nghe nói “The key is in the red bag.”', ['under the desk', 'in the red bag', 'on the chair', 'in the blue box'], 'Please look in the red bag. The key is in there.', True, 'Nghe xem chìa khóa ở đâu.'),
+        Q('listening', 'Listen.\nIs the toy car on the table?', 'no', 'Đoạn nghe nói xe đồ chơi ở trong hộp (in the box), không phải trên bàn.', ['yes', 'no', 'not stated'], 'My toy car is inside the green box, not on the table.', True, 'Nghe xem xe đồ chơi có ở trên bàn không.'),
+        Q('listening', 'Listen.\nWhere is the key?', 'in the red bag', 'Đoạn nghe nói “The key is in the red bag.”', ['under the desk', 'in the red bag', 'on the chair', 'in the blue box'], 'Please look in the red bag. The key is in there.', True, 'Nghe xem chìa khóa ở đâu.'),
         Q('grammar', 'Type “in”, “on”, or “under”: “The fish swims _______ the water.”', 'in', 'Cá bơi trong nước → in.', None, 'The fish swims in the water.', False, 'Gõ in, on hoặc under.')
       ]),
 
@@ -126,10 +126,10 @@ ENGLISH_CATALOG = [
       'I play football on Sunday.', 'schedule',
       [
         Q('vocab', 'Which day comes right after Tuesday?', 'Wednesday', 'Thứ Ba (Tuesday) → Thứ Tư (Wednesday).', ['Monday', 'Wednesday', 'Thursday', 'Friday'], 'Wednesday', False, 'Chọn ngày liền sau Thứ Ba.'),
-        Q('listening', 'Listen: On which day does Mai visit her grandma?', 'Saturday', 'Đoạn nghe nói “On Saturday, Mai visits her grandma.”', ['Friday', 'Saturday', 'Sunday', 'Monday'], 'Mai goes to school from Monday to Friday. On Saturday, she visits her grandma.', True, 'Nghe xem Mai thăm bà vào thứ mấy.'),
-        Q('grammar', 'Complete: “We have Music _______ Friday.”', 'on', 'Trước ngày trong tuần dùng giới từ on.', ['in', 'on', 'at', 'to'], 'We have Music on Friday.', False, 'Chọn giới từ đúng trước ngày.'),
-        Q('listening', 'Listen: Does Ben swim on Thursday?', 'not stated', 'Đoạn chỉ nhắc tới Thứ Hai và Thứ Tư, không nói gì về Thứ Năm.', ['yes', 'no', 'not stated'], 'Ben plays chess on Monday and draws pictures on Wednesday.', True, 'Nghe kỹ xem đoạn có nhắc tới Thứ Năm không.'),
-        Q('listening', 'Listen: What does Tom do on Sunday morning?', 'rides his bike', 'Đoạn nghe nói “On Sunday morning, Tom rides his bike in the park.”', ['goes to school', 'rides his bike', 'watches TV', 'sleeps late'], 'On Sunday morning, Tom rides his bike in the park with his dad.', True, 'Nghe hoạt động sáng Chủ Nhật của Tom.'),
+        Q('listening', 'Listen.\nOn which day does Mai visit her grandma?', 'Saturday', 'Đoạn nghe nói “On Saturday, Mai visits her grandma.”', ['Friday', 'Saturday', 'Sunday', 'Monday'], 'Mai goes to school from Monday to Friday. On Saturday, she visits her grandma.', True, 'Nghe xem Mai thăm bà vào thứ mấy.'),
+        Q('grammar', 'Complete the sentence.\n“We have Music _______ Friday.”', 'on', 'Trước ngày trong tuần dùng giới từ on.', ['in', 'on', 'at', 'to'], 'We have Music on Friday.', False, 'Chọn giới từ đúng trước ngày.'),
+        Q('listening', 'Listen.\nDoes Ben swim on Thursday?', 'not stated', 'Đoạn chỉ nhắc tới Thứ Hai và Thứ Tư, không nói gì về Thứ Năm.', ['yes', 'no', 'not stated'], 'Ben plays chess on Monday and draws pictures on Wednesday.', True, 'Nghe kỹ xem đoạn có nhắc tới Thứ Năm không.'),
+        Q('listening', 'Listen.\nWhat does Tom do on Sunday morning?', 'rides his bike', 'Đoạn nghe nói “On Sunday morning, Tom rides his bike in the park.”', ['goes to school', 'rides his bike', 'watches TV', 'sleeps late'], 'On Sunday morning, Tom rides his bike in the park with his dad.', True, 'Nghe hoạt động sáng Chủ Nhật của Tom.'),
         Q('vocab', 'Type the day after Saturday:', 'Sunday', 'Sau Thứ Bảy (Saturday) là Chủ Nhật (Sunday).', None, 'Sunday', False, 'Gõ tên ngày sau Thứ Bảy.')
       ]),
     T(2, 'Pre-A1', 'Weather & Clothes (Thời tiết & Trang phục)',
@@ -141,10 +141,10 @@ ENGLISH_CATALOG = [
       'It is cold today. Put on your warm coat.', 'weather',
       [
         Q('vocab', 'What do you need when it is rainy?', 'an umbrella', 'Trời mưa cần ô (an umbrella).', ['sunglasses', 'an umbrella', 'shorts', 'a fan'], 'an umbrella', False, 'Chọn vật dụng khi trời mưa.'),
-        Q('listening', 'Listen: What is the weather like today?', 'windy', 'Đoạn nghe nói “Today it is windy, so let’s fly a kite.”', ['rainy', 'snowy', 'windy', 'hot'], 'Look at the trees moving! Today it is windy, so let us fly a kite in the park.', True, 'Nghe xem thời tiết hôm nay thế nào.'),
+        Q('listening', 'Listen.\nWhat is the weather like today?', 'windy', 'Đoạn nghe nói “Today it is windy, so let’s fly a kite.”', ['rainy', 'snowy', 'windy', 'hot'], 'Look at the trees moving! Today it is windy, so let us fly a kite in the park.', True, 'Nghe xem thời tiết hôm nay thế nào.'),
         Q('grammar', 'Choose the correct article: “Take _______ umbrella with you.”', 'an', 'Trước nguyên âm u dùng an.', ['a', 'an', 'two', 'many'], 'Take an umbrella with you.', False, 'Chọn a hoặc an.'),
-        Q('listening', 'Listen: What colour is Lucy’s raincoat?', 'yellow', 'Đoạn nghe nói “Lucy puts on her yellow raincoat.”', ['red', 'blue', 'yellow', 'pink'], 'It is starting to rain. Lucy puts on her yellow raincoat and blue boots.', True, 'Nghe màu áo mưa của Lucy.'),
-        Q('listening', 'Listen: Where did Sam leave his hat?', 'at school', 'Đoạn nghe nói “Sam left his hat at school.”', ['at home', 'in the park', 'at school', 'on the bus'], 'Sam cannot find his blue hat. Oh! He left it at school.', True, 'Nghe xem Sam để quên mũ ở đâu.'),
+        Q('listening', 'Listen.\nWhat colour is Lucy’s raincoat?', 'yellow', 'Đoạn nghe nói “Lucy puts on her yellow raincoat.”', ['red', 'blue', 'yellow', 'pink'], 'It is starting to rain. Lucy puts on her yellow raincoat and blue boots.', True, 'Nghe màu áo mưa của Lucy.'),
+        Q('listening', 'Listen.\nWhere did Sam leave his hat?', 'at school', 'Đoạn nghe nói “Sam left his hat at school.”', ['at home', 'in the park', 'at school', 'on the bus'], 'Sam cannot find his blue hat. Oh! He left it at school.', True, 'Nghe xem Sam để quên mũ ở đâu.'),
         Q('vocab', 'Type the weather word for “trời nắng”:', 'sunny', 'Trời nắng là sunny.', None, 'sunny', False, 'Gõ từ tiếng Anh nghĩa là trời nắng.')
       ]),
     T(2, 'Pre-A1', 'Rooms in the House (Các phòng trong nhà)',
@@ -156,10 +156,10 @@ ENGLISH_CATALOG = [
       'There are three chairs in the kitchen.', 'house',
       [
         Q('vocab', 'Where do you usually cook food?', 'kitchen', 'Nấu ăn ở nhà bếp (kitchen).', ['bedroom', 'kitchen', 'bathroom', 'garden'], 'kitchen', False, 'Chọn tên căn phòng dùng để nấu ăn.'),
-        Q('listening', 'Listen: Where is the cat sleeping?', 'on the sofa', 'Đoạn nghe nói “The cat is sleeping on the sofa in the living room.”', ['under the bed', 'in the kitchen', 'on the sofa', 'on the table'], 'Mom is in the kitchen, and the cat is sleeping on the sofa in the living room.', True, 'Nghe xem con mèo đang ngủ ở đâu.'),
-        Q('grammar', 'Complete: “There _______ a big lamp next to my bed.”', 'is', 'a big lamp là số ít → dùng is.', ['is', 'are', 'am', 'be'], 'There is a big lamp next to my bed.', False, 'Chọn is hoặc are.'),
-        Q('listening', 'Listen: How many chairs are around the dining table?', 'four', 'Đoạn nghe nói “four wooden chairs around the table”.', ['two', 'three', 'four', 'six'], 'In the dining room, there is one round table and four wooden chairs.', True, 'Nghe số chiếc ghế quanh bàn ăn.'),
-        Q('listening', 'Listen: Which room has a green rug?', 'bedroom', 'Đoạn nghe nói “There is a green rug in my bedroom.”', ['kitchen', 'living room', 'bedroom', 'bathroom'], 'My bedroom has a small desk and a soft green rug on the floor.', True, 'Nghe xem phòng nào có tấm thảm xanh.'),
+        Q('listening', 'Listen.\nWhere is the cat sleeping?', 'on the sofa', 'Đoạn nghe nói “The cat is sleeping on the sofa in the living room.”', ['under the bed', 'in the kitchen', 'on the sofa', 'on the table'], 'Mom is in the kitchen, and the cat is sleeping on the sofa in the living room.', True, 'Nghe xem con mèo đang ngủ ở đâu.'),
+        Q('grammar', 'Complete the sentence.\n“There _______ a big lamp next to my bed.”', 'is', 'a big lamp là số ít → dùng is.', ['is', 'are', 'am', 'be'], 'There is a big lamp next to my bed.', False, 'Chọn is hoặc are.'),
+        Q('listening', 'Listen.\nHow many chairs are around the dining table?', 'four', 'Đoạn nghe nói “four wooden chairs around the table”.', ['two', 'three', 'four', 'six'], 'In the dining room, there is one round table and four wooden chairs.', True, 'Nghe số chiếc ghế quanh bàn ăn.'),
+        Q('listening', 'Listen.\nWhich room has a green rug?', 'bedroom', 'Đoạn nghe nói “There is a green rug in my bedroom.”', ['kitchen', 'living room', 'bedroom', 'bathroom'], 'My bedroom has a small desk and a soft green rug on the floor.', True, 'Nghe xem phòng nào có tấm thảm xanh.'),
         Q('grammar', 'Type “is” or “are”: “There _______ two windows in this room.”', 'are', 'two windows là số nhiều → are.', None, 'There are two windows in this room.', False, 'Gõ is hoặc are.')
       ]),
     T(2, 'Pre-A1', 'At the Zoo & Adjectives (Sở thú & Tính từ so sánh)',
@@ -171,10 +171,10 @@ ENGLISH_CATALOG = [
       'An elephant is bigger than a monkey.', 'animals',
       [
         Q('vocab', 'Which animal has a very long neck?', 'giraffe', 'Hươu cao cổ (giraffe) có cổ rất dài.', ['monkey', 'giraffe', 'frog', 'duck'], 'giraffe', False, 'Chọn con vật có cổ dài.'),
-        Q('listening', 'Listen: Which animal is the tallest in the story?', 'giraffe', 'Đoạn nghe nói hươu cao cổ cao hơn cả voi và ngựa vằn.', ['elephant', 'zebra', 'giraffe', 'lion'], 'At the zoo, the zebra is tall, the elephant is taller, and the giraffe is the tallest of all.', True, 'Nghe xem con vật nào cao nhất.'),
-        Q('grammar', 'Complete: “A tiger is _______ than a cat.”', 'bigger', 'big → bigger (gấp đôi chữ g).', ['big', 'biger', 'bigger', 'biggest'], 'A tiger is bigger than a cat.', False, 'Chọn dạng so sánh hơn đúng.'),
-        Q('listening', 'Listen: What is the monkey eating?', 'a banana', 'Đoạn nghe nói “The funny monkey is eating a yellow banana.”', ['an apple', 'a carrot', 'a banana', 'bread'], 'Look up in the tree! The funny monkey is eating a yellow banana.', True, 'Nghe xem con khỉ đang ăn gì.'),
-        Q('listening', 'Listen: How many elephants did Hoa see?', 'three', 'Đoạn nghe nói “two big elephants and one baby elephant” → tổng 3 con.', ['one', 'two', 'three', 'four'], 'Hoa saw two big elephants and one baby elephant drinking water.', True, 'Nghe rồi đếm tổng số con voi.'),
+        Q('listening', 'Listen.\nWhich animal is the tallest in the story?', 'giraffe', 'Đoạn nghe nói hươu cao cổ cao hơn cả voi và ngựa vằn.', ['elephant', 'zebra', 'giraffe', 'lion'], 'At the zoo, the zebra is tall, the elephant is taller, and the giraffe is the tallest of all.', True, 'Nghe xem con vật nào cao nhất.'),
+        Q('grammar', 'Complete the sentence.\n“A tiger is _______ than a cat.”', 'bigger', 'big → bigger (gấp đôi chữ g).', ['big', 'biger', 'bigger', 'biggest'], 'A tiger is bigger than a cat.', False, 'Chọn dạng so sánh hơn đúng.'),
+        Q('listening', 'Listen.\nWhat is the monkey eating?', 'a banana', 'Đoạn nghe nói “The funny monkey is eating a yellow banana.”', ['an apple', 'a carrot', 'a banana', 'bread'], 'Look up in the tree! The funny monkey is eating a yellow banana.', True, 'Nghe xem con khỉ đang ăn gì.'),
+        Q('listening', 'Listen.\nHow many elephants did Hoa see?', 'three', 'Đoạn nghe nói “two big elephants and one baby elephant” → tổng 3 con.', ['one', 'two', 'three', 'four'], 'Hoa saw two big elephants and one baby elephant drinking water.', True, 'Nghe rồi đếm tổng số con voi.'),
         Q('grammar', 'Type the comparative of “tall”: “Nam is _______ than Minh.”', 'taller', 'tall → taller.', None, 'Nam is taller than Minh.', False, 'Gõ dạng so sánh hơn của tall.')
       ]),
     T(2, 'Pre-A1', 'Telling Time (Xem giờ đúng & giờ rưỡi)',
@@ -186,10 +186,10 @@ ENGLISH_CATALOG = [
       'School starts at eight o clock.', 'clock',
       [
         Q('vocab', 'What time is “half past six”?', '6:30', 'half past six = 6 giờ 30.', ['6:00', '6:15', '6:30', '7:30'], 'half past six', False, 'Chọn giờ tương ứng với half past six.'),
-        Q('listening', 'Listen: At what time does Nam wake up?', '6:30', 'Đoạn nghe nói “Nam wakes up at six thirty every morning.”', ['6:00', '6:30', '7:00', '7:30'], 'Nam wakes up at six thirty every morning and eats breakfast at seven.', True, 'Nghe giờ thức dậy của Nam.'),
+        Q('listening', 'Listen.\nAt what time does Nam wake up?', '6:30', 'Đoạn nghe nói “Nam wakes up at six thirty every morning.”', ['6:00', '6:30', '7:00', '7:30'], 'Nam wakes up at six thirty every morning and eats breakfast at seven.', True, 'Nghe giờ thức dậy của Nam.'),
         Q('grammar', 'Choose the preposition: “We eat lunch _______ twelve o’clock.”', 'at', 'Trước giờ luôn dùng giới từ at.', ['in', 'on', 'at', 'to'], 'We eat lunch at twelve o clock.', False, 'Chọn giới từ đúng trước giờ.'),
-        Q('listening', 'Listen: When does the cartoon start?', '5:00', 'Đoạn nghe nói phim hoạt hình bắt đầu lúc 5 giờ, sau khi làm xong bài tập lúc 4:30.', ['4:00', '4:30', '5:00', '5:30'], 'Mia finishes her homework at four thirty. Her favourite cartoon starts at five o clock.', True, 'Nghe giờ bắt đầu phim hoạt hình.'),
-        Q('listening', 'Listen: How long is the art class?', '1 hour', 'Từ 2 giờ đến 3 giờ là 1 tiếng (1 hour).', ['30 minutes', '1 hour', '2 hours', '3 hours'], 'The art class starts at two o clock and ends at three o clock.', True, 'Nghe giờ bắt đầu và kết thúc để tính thời lượng.'),
+        Q('listening', 'Listen.\nWhen does the cartoon start?', '5:00', 'Đoạn nghe nói phim hoạt hình bắt đầu lúc 5 giờ, sau khi làm xong bài tập lúc 4:30.', ['4:00', '4:30', '5:00', '5:30'], 'Mia finishes her homework at four thirty. Her favourite cartoon starts at five o clock.', True, 'Nghe giờ bắt đầu phim hoạt hình.'),
+        Q('listening', 'Listen.\nHow long is the art class?', '1 hour', 'Từ 2 giờ đến 3 giờ là 1 tiếng (1 hour).', ['30 minutes', '1 hour', '2 hours', '3 hours'], 'The art class starts at two o clock and ends at three o clock.', True, 'Nghe giờ bắt đầu và kết thúc để tính thời lượng.'),
         Q('grammar', 'Type the preposition (“in”, “on”, or “at”): “I go to bed _______ nine o’clock.”', 'at', 'Trước giờ dùng at.', None, 'I go to bed at nine o clock.', False, 'Gõ giới từ trước giờ.')
       ]),
     T(2, 'Pre-A1', 'Directions & Order (Chỉ đường & Thứ tự bước)',
@@ -201,10 +201,10 @@ ENGLISH_CATALOG = [
       'First, wash your hands. Next, eat lunch.', 'grid',
       [
         Q('vocab', 'Which word means “sang phải”?', 'right', 'right = phải; left = trái.', ['left', 'right', 'up', 'down'], 'right', False, 'Chọn từ nghĩa là sang phải.'),
-        Q('listening', 'Listen: What should you do FIRST?', 'open the book', 'Đoạn nghe nói “First, open the book. Next, read page two.”', ['write your name', 'open the book', 'read page two', 'close the book'], 'First, open the book. Next, read page two. Then draw a star.', True, 'Nghe xem bước ĐẦU TIÊN là gì.'),
+        Q('listening', 'Listen.\nWhat should you do FIRST?', 'open the book', 'Đoạn nghe nói “First, open the book. Next, read page two.”', ['write your name', 'open the book', 'read page two', 'close the book'], 'First, open the book. Next, read page two. Then draw a star.', True, 'Nghe xem bước ĐẦU TIÊN là gì.'),
         Q('reading', 'First, put on your socks. Next, put on your shoes. Finally, open the door. What comes right AFTER putting on your socks?', 'put on your shoes', 'Ngay sau socks là shoes.', ['open the door', 'put on your shoes', 'wash your hands', 'stop'], 'First, put on your socks. Next, put on your shoes. Finally, open the door.', False, 'Đọc trình tự và chọn bước ngay sau khi đi tất.'),
-        Q('listening', 'Listen carefully: Which box should you pick up?', 'the green box', 'Đoạn nghe dặn nhặt hộp xanh lá, không nhặt hộp đỏ.', ['the red box', 'the blue box', 'the green box', 'both boxes'], 'Walk to the table. Pick up the green box, not the red box.', True, 'Nghe kỹ xem cần nhặt hộp màu nào.'),
-        Q('listening', 'Listen: How many steps left does the robot move?', 'two', 'Đoạn nghe nói “Move two steps left.”', ['one', 'two', 'three', 'four'], 'Robot, turn around. Move two steps left, then stop.', True, 'Nghe số bước robot đi sang trái.'),
+        Q('listening', 'Listen carefully.\nWhich box should you pick up?', 'the green box', 'Đoạn nghe dặn nhặt hộp xanh lá, không nhặt hộp đỏ.', ['the red box', 'the blue box', 'the green box', 'both boxes'], 'Walk to the table. Pick up the green box, not the red box.', True, 'Nghe kỹ xem cần nhặt hộp màu nào.'),
+        Q('listening', 'Listen.\nHow many steps left does the robot move?', 'two', 'Đoạn nghe nói “Move two steps left.”', ['one', 'two', 'three', 'four'], 'Robot, turn around. Move two steps left, then stop.', True, 'Nghe số bước robot đi sang trái.'),
         Q('vocab', 'Type the opposite of “left”:', 'right', 'Trái nghĩa của left là right.', None, 'right', False, 'Gõ từ trái nghĩa với left.')
       ]),
 
@@ -218,10 +218,10 @@ ENGLISH_CATALOG = [
       'Look! The boys are playing football in the yard.', 'classroom',
       [
         Q('grammar', 'Choose the correct verb: “Listen! Mia _______ a song.”', 'is singing', 'Có dấu hiệu “Listen!” và chủ ngữ Mia (số ít) → is singing.', ['sings', 'is singing', 'are singing', 'sing'], 'Listen! Mia is singing a song.', False, 'Chọn dạng đúng cho hành động đang diễn ra.'),
-        Q('listening', 'Listen: What is Nam doing right now?', 'drawing a picture', 'Đoạn nghe nói “Nam is drawing a picture of a train.”', ['reading a book', 'drawing a picture', 'eating lunch', 'sleeping'], 'Where is Nam? He is at his desk. He is drawing a picture of a train.', True, 'Nghe xem Nam đang làm gì lúc này.'),
+        Q('listening', 'Listen.\nWhat is Nam doing right now?', 'drawing a picture', 'Đoạn nghe nói “Nam is drawing a picture of a train.”', ['reading a book', 'drawing a picture', 'eating lunch', 'sleeping'], 'Where is Nam? He is at his desk. He is drawing a picture of a train.', True, 'Nghe xem Nam đang làm gì lúc này.'),
         Q('grammar', 'Choose the correct spelling of “run + ing”:', 'running', 'run là nguyên âm ngắn + 1 phụ âm nên gấp đôi n → running.', ['runing', 'running', 'runingg', 'ranning'], 'running', False, 'Chọn cách viết đúng khi thêm -ing.'),
-        Q('listening', 'Listen: Who is playing the piano?', 'Hoa', 'Đoạn nghe nói “Lan is reading, and Hoa is playing the piano.”', ['Lan', 'Hoa', 'Minh', 'Mom'], 'In the living room, Lan is reading a comic, and Hoa is playing the piano.', True, 'Nghe xem ai đang chơi đàn piano.'),
-        Q('listening', 'Listen: Are the children watching TV now?', 'no', 'Đoạn nghe nói các bé đang làm bài tập, không xem TV.', ['yes', 'no', 'not stated'], 'The TV is off. The children are doing their homework at the table.', True, 'Nghe xem các bạn nhỏ có đang xem TV không.'),
+        Q('listening', 'Listen.\nWho is playing the piano?', 'Hoa', 'Đoạn nghe nói “Lan is reading, and Hoa is playing the piano.”', ['Lan', 'Hoa', 'Minh', 'Mom'], 'In the living room, Lan is reading a comic, and Hoa is playing the piano.', True, 'Nghe xem ai đang chơi đàn piano.'),
+        Q('listening', 'Listen.\nAre the children watching TV now?', 'no', 'Đoạn nghe nói các bé đang làm bài tập, không xem TV.', ['yes', 'no', 'not stated'], 'The TV is off. The children are doing their homework at the table.', True, 'Nghe xem các bạn nhỏ có đang xem TV không.'),
         Q('grammar', 'Type the -ing form of “write”: “She is _______ a letter.”', 'writing', 'write bỏ e rồi thêm ing → writing.', None, 'She is writing a letter.', False, 'Gõ dạng thêm -ing của write.')
       ]),
     T(3, 'A1', 'Present Simple & Habits (Thói quen hàng ngày)',
@@ -232,11 +232,11 @@ ENGLISH_CATALOG = [
       '“Tom walks to school every morning, but he doesn’t walk on rainy days.”',
       'Tom walks to school every morning, but he does not walk on rainy days.', 'schedule',
       [
-        Q('grammar', 'Complete: “My brother _______ to school by bus every day.”', 'goes', 'My brother là ngôi thứ ba số ít → go thêm -es thành goes.', ['go', 'goes', 'going', 'is go'], 'My brother goes to school by bus every day.', False, 'Chia động từ với chủ ngữ số ít.'),
-        Q('listening', 'Listen: How does Linh usually go to school?', 'by bike', 'Đoạn nghe nói “Linh usually rides her bike to school.”', ['by bus', 'on foot', 'by bike', 'by car'], 'Linh lives near her school. She usually rides her bike, and only takes the bus when it rains.', True, 'Nghe xem Linh thường đi học bằng gì.'),
-        Q('grammar', 'Choose the correct sentence:', 'He doesn’t like coffee.', 'Sau doesn’t động từ giữ nguyên mẫu like.', ['He doesn’t likes coffee.', 'He don’t like coffee.', 'He doesn’t like coffee.', 'He isn’t like coffee.'], 'He does not like coffee.', False, 'Chọn câu phủ định đúng ngữ pháp.'),
-        Q('listening', 'Listen: What does Mr. Binh NEVER do on Sunday?', 'work at the office', 'Đoạn nghe nói “He never works at the office on Sunday.”', ['cook dinner', 'read the news', 'work at the office', 'water the plants'], 'On Sunday, Mr. Binh always waters his plants and cooks lunch. He never works at the office.', True, 'Nghe xem chú Bình KHÔNG BAO GIỜ làm gì vào Chủ Nhật.'),
-        Q('listening', 'Listen: How often does Anna go to the library?', 'twice a week', 'Đoạn nghe nói Thứ Ba và Thứ Năm → 2 lần một tuần (twice a week).', ['once a week', 'twice a week', 'every day', 'never'], 'Anna goes to the library every Tuesday and Thursday after school.', True, 'Nghe tần suất Anna đi thư viện.'),
+        Q('grammar', 'Complete the sentence.\n“My brother _______ to school by bus every day.”', 'goes', 'My brother là ngôi thứ ba số ít → go thêm -es thành goes.', ['go', 'goes', 'going', 'is go'], 'My brother goes to school by bus every day.', False, 'Chia động từ với chủ ngữ số ít.'),
+        Q('listening', 'Listen.\nHow does Linh usually go to school?', 'by bike', 'Đoạn nghe nói “Linh usually rides her bike to school.”', ['by bus', 'on foot', 'by bike', 'by car'], 'Linh lives near her school. She usually rides her bike, and only takes the bus when it rains.', True, 'Nghe xem Linh thường đi học bằng gì.'),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'He doesn’t like coffee.', 'Sau doesn’t động từ giữ nguyên mẫu like.', ['He doesn’t likes coffee.', 'He don’t like coffee.', 'He doesn’t like coffee.', 'He isn’t like coffee.'], 'He does not like coffee.', False, 'Chọn câu phủ định đúng ngữ pháp.'),
+        Q('listening', 'Listen.\nWhat does Mr. Binh NEVER do on Sunday?', 'work at the office', 'Đoạn nghe nói “He never works at the office on Sunday.”', ['cook dinner', 'read the news', 'work at the office', 'water the plants'], 'On Sunday, Mr. Binh always waters his plants and cooks lunch. He never works at the office.', True, 'Nghe xem chú Bình KHÔNG BAO GIỜ làm gì vào Chủ Nhật.'),
+        Q('listening', 'Listen.\nHow often does Anna go to the library?', 'twice a week', 'Đoạn nghe nói Thứ Ba và Thứ Năm → 2 lần một tuần (twice a week).', ['once a week', 'twice a week', 'every day', 'never'], 'Anna goes to the library every Tuesday and Thursday after school.', True, 'Nghe tần suất Anna đi thư viện.'),
         Q('grammar', 'Type the correct form of “watch”: “She _______ cartoons at 6 PM.”', 'watches', 'watch kết thúc bằng ch nên thêm -es → watches.', None, 'She watches cartoons at six PM.', False, 'Gõ dạng đúng của động từ watch.')
       ]),
     T(3, 'A1', 'Places in Town & Giving Directions (Nơi chốn & Chỉ đường)',
@@ -248,10 +248,10 @@ ENGLISH_CATALOG = [
       'The bakery is between the bank and the post office.', 'grid',
       [
         Q('vocab', 'Which place is where you borrow books?', 'library', 'library = thư viện.', ['hospital', 'library', 'bakery', 'station'], 'library', False, 'Chọn nơi em đến để mượn sách.'),
-        Q('listening', 'Listen: Where is the supermarket?', 'opposite the school', 'Đoạn nghe nói “The supermarket is opposite the school.”', ['next to the bank', 'opposite the school', 'behind the park', 'between two shops'], 'Walk straight past the park. The supermarket is right opposite the school.', True, 'Nghe vị trí của siêu thị.'),
+        Q('listening', 'Listen.\nWhere is the supermarket?', 'opposite the school', 'Đoạn nghe nói “The supermarket is opposite the school.”', ['next to the bank', 'opposite the school', 'behind the park', 'between two shops'], 'Walk straight past the park. The supermarket is right opposite the school.', True, 'Nghe vị trí của siêu thị.'),
         Q('reading', 'Map note: The bank is between the café and the library. The post office is opposite the bank. Which building is next to the bank on one side?', 'the library', 'Ngân hàng nằm giữa quán cà phê và thư viện → thư viện ở cạnh ngân hàng.', ['the post office', 'the library', 'the hospital', 'the zoo'], 'The bank is between the cafe and the library. The post office is opposite the bank.', False, 'Đọc mô tả vị trí và tìm tòa nhà sát cạnh ngân hàng.'),
-        Q('listening', 'Listen: Which turn should Ben take after the traffic lights?', 'turn right', 'Đoạn nghe nói “At the traffic lights, turn right.”', ['turn left', 'turn right', 'go back', 'stop there'], 'Go straight along Green Street. At the traffic lights, turn right to see the museum.', True, 'Nghe xem Ben cần rẽ hướng nào ở đèn giao thông.'),
-        Q('listening', 'Listen: How many minutes does it take to walk to the station?', '10 minutes', 'Đoạn nghe nói “ten minutes on foot”.', ['5 minutes', '10 minutes', '15 minutes', '20 minutes'], 'The train station is very close. It takes only ten minutes on foot.', True, 'Nghe thời gian đi bộ tới nhà ga.'),
+        Q('listening', 'Listen.\nWhich turn should Ben take after the traffic lights?', 'turn right', 'Đoạn nghe nói “At the traffic lights, turn right.”', ['turn left', 'turn right', 'go back', 'stop there'], 'Go straight along Green Street. At the traffic lights, turn right to see the museum.', True, 'Nghe xem Ben cần rẽ hướng nào ở đèn giao thông.'),
+        Q('listening', 'Listen.\nHow many minutes does it take to walk to the station?', '10 minutes', 'Đoạn nghe nói “ten minutes on foot”.', ['5 minutes', '10 minutes', '15 minutes', '20 minutes'], 'The train station is very close. It takes only ten minutes on foot.', True, 'Nghe thời gian đi bộ tới nhà ga.'),
         Q('vocab', 'Type the preposition for “ở giữa” (between / opposite / behind):', 'between', 'Ở giữa hai vật là between.', None, 'between', False, 'Gõ từ tiếng Anh nghĩa là ở giữa.')
       ]),
     T(3, 'A1', 'Countable, Uncountable & Quantities (Some / Any / Much / Many)',
@@ -262,11 +262,11 @@ ENGLISH_CATALOG = [
       '“Are there any eggs? Yes, there are some eggs, but there isn’t any milk.”',
       'Are there any eggs? Yes, there are some eggs, but there is not any milk.', 'food',
       [
-        Q('grammar', 'Choose the correct word: “We don’t have _______ sugar left.”', 'any', 'Câu phủ định dùng any.', ['some', 'any', 'a', 'many'], 'We do not have any sugar left.', False, 'Chọn some hoặc any cho câu phủ định.'),
-        Q('listening', 'Listen: What do they need to buy at the shop?', 'milk and eggs', 'Đoạn nghe nói “We have bread, but we need milk and eggs.”', ['bread and rice', 'milk and eggs', 'apples and tea', 'juice and cake'], 'Let me check the fridge. We have plenty of bread, but we need to buy milk and eggs.', True, 'Nghe xem họ cần mua những gì.'),
-        Q('grammar', 'Complete: “How _______ oranges are in the basket?”', 'many', 'oranges đếm được số nhiều → How many.', ['much', 'many', 'any', 'some'], 'How many oranges are in the basket?', False, 'Chọn much hoặc many.'),
-        Q('listening', 'Listen: How much does one bottle of water cost?', '10,000 VND', '2 chai giá 20,000 → 1 chai giá 10,000 VND.', ['5,000 VND', '10,000 VND', '15,000 VND', '20,000 VND'], 'Two bottles of water cost twenty thousand dong altogether.', True, 'Nghe giá 2 chai rồi tính giá 1 chai.'),
-        Q('listening', 'Listen: Is there any orange juice in the fridge?', 'no', 'Đoạn nghe nói “There isn’t any orange juice left.”', ['yes', 'no', 'not stated'], 'We have some milk and cold water, but there is not any orange juice left.', True, 'Nghe xem trong tủ lạnh còn nước cam không.'),
+        Q('grammar', 'Choose the word that completes the sentence.\n“We don’t have _______ sugar left.”', 'any', 'Câu phủ định dùng any.', ['some', 'any', 'a', 'many'], 'We do not have any sugar left.', False, 'Chọn some hoặc any cho câu phủ định.'),
+        Q('listening', 'Listen.\nWhat do they need to buy at the shop?', 'milk and eggs', 'Đoạn nghe nói “We have bread, but we need milk and eggs.”', ['bread and rice', 'milk and eggs', 'apples and tea', 'juice and cake'], 'Let me check the fridge. We have plenty of bread, but we need to buy milk and eggs.', True, 'Nghe xem họ cần mua những gì.'),
+        Q('grammar', 'Complete the sentence.\n“How _______ oranges are in the basket?”', 'many', 'oranges đếm được số nhiều → How many.', ['much', 'many', 'any', 'some'], 'How many oranges are in the basket?', False, 'Chọn much hoặc many.'),
+        Q('listening', 'Listen.\nHow much does one bottle of water cost?', '10,000 VND', '2 chai giá 20,000 → 1 chai giá 10,000 VND.', ['5,000 VND', '10,000 VND', '15,000 VND', '20,000 VND'], 'Two bottles of water cost twenty thousand dong altogether.', True, 'Nghe giá 2 chai rồi tính giá 1 chai.'),
+        Q('listening', 'Listen.\nIs there any orange juice in the fridge?', 'no', 'Đoạn nghe nói “There isn’t any orange juice left.”', ['yes', 'no', 'not stated'], 'We have some milk and cold water, but there is not any orange juice left.', True, 'Nghe xem trong tủ lạnh còn nước cam không.'),
         Q('grammar', 'Type “much” or “many”: “How _______ water do you drink every day?”', 'much', 'water là danh từ không đếm được → much.', None, 'How much water do you drink every day?', False, 'Gõ much hoặc many.')
       ]),
     T(3, 'A1', 'Past Simple — Was / Were (Quá khứ với Was / Were)',
@@ -277,11 +277,11 @@ ENGLISH_CATALOG = [
       '“Yesterday was Sunday. We were at the park.” → Hôm qua là Chủ Nhật. Chúng em đã ở công viên.',
       'Yesterday was Sunday. We were at the park.', 'schedule',
       [
-        Q('grammar', 'Complete: “Yesterday, Mai _______ at her grandparents’ house.”', 'was', 'Yesterday (quá khứ) + Mai (số ít) → was.', ['is', 'was', 'were', 'are'], 'Yesterday, Mai was at her grandparents house.', False, 'Chọn was hoặc were cho chủ ngữ số ít.'),
-        Q('listening', 'Listen: Where were Tom and his family last weekend?', 'at the beach', 'Đoạn nghe nói “Last weekend, we were at the beach.”', ['at school', 'in the mountains', 'at the beach', 'at the zoo'], 'Last weekend was sunny and warm. Tom and his family were at the beach all day.', True, 'Nghe xem nhà Tom đã ở đâu cuối tuần trước.'),
-        Q('grammar', 'Complete: “_______ you tired after the football match yesterday?”', 'Were', 'Chủ ngữ you ở quá khứ dùng Were.', ['Was', 'Were', 'Are', 'Did'], 'Were you tired after the football match yesterday?', False, 'Chọn trợ động từ quá khứ cho you.'),
-        Q('listening', 'Listen: Why was Minh absent from class yesterday?', 'he had a cold', 'Đoạn nghe nói “Minh wasn’t at school yesterday because he had a cold.”', ['he was on holiday', 'he missed the bus', 'he had a cold', 'not stated'], 'Minh was not at school yesterday because he had a cold. Today he feels much better.', True, 'Nghe lý do Minh nghỉ học hôm qua.'),
-        Q('listening', 'Listen: How was the weather last Sunday?', 'rainy', 'Đoạn nghe nói “It was rainy all afternoon.”', ['sunny', 'rainy', 'snowy', 'windy'], 'We wanted to play outside last Sunday, but it was rainy all afternoon.', True, 'Nghe thời tiết Chủ Nhật tuần trước.'),
+        Q('grammar', 'Complete the sentence.\n“Yesterday, Mai _______ at her grandparents’ house.”', 'was', 'Yesterday (quá khứ) + Mai (số ít) → was.', ['is', 'was', 'were', 'are'], 'Yesterday, Mai was at her grandparents house.', False, 'Chọn was hoặc were cho chủ ngữ số ít.'),
+        Q('listening', 'Listen.\nWhere were Tom and his family last weekend?', 'at the beach', 'Đoạn nghe nói “Last weekend, we were at the beach.”', ['at school', 'in the mountains', 'at the beach', 'at the zoo'], 'Last weekend was sunny and warm. Tom and his family were at the beach all day.', True, 'Nghe xem nhà Tom đã ở đâu cuối tuần trước.'),
+        Q('grammar', 'Complete the sentence.\n“_______ you tired after the football match yesterday?”', 'Were', 'Chủ ngữ you ở quá khứ dùng Were.', ['Was', 'Were', 'Are', 'Did'], 'Were you tired after the football match yesterday?', False, 'Chọn trợ động từ quá khứ cho you.'),
+        Q('listening', 'Listen.\nWhy was Minh absent from class yesterday?', 'he had a cold', 'Đoạn nghe nói “Minh wasn’t at school yesterday because he had a cold.”', ['he was on holiday', 'he missed the bus', 'he had a cold', 'not stated'], 'Minh was not at school yesterday because he had a cold. Today he feels much better.', True, 'Nghe lý do Minh nghỉ học hôm qua.'),
+        Q('listening', 'Listen.\nHow was the weather last Sunday?', 'rainy', 'Đoạn nghe nói “It was rainy all afternoon.”', ['sunny', 'rainy', 'snowy', 'windy'], 'We wanted to play outside last Sunday, but it was rainy all afternoon.', True, 'Nghe thời tiết Chủ Nhật tuần trước.'),
         Q('grammar', 'Type “was” or “were”: “The two puppies _______ very playful yesterday.”', 'were', 'The two puppies là số nhiều → were.', None, 'The two puppies were very playful yesterday.', False, 'Gõ was hoặc were.')
       ]),
     T(3, 'A1', 'Reading Clues & Counting Cases (Đọc manh mối & Xét đủ cách)',
@@ -293,9 +293,9 @@ ENGLISH_CATALOG = [
       'Two cakes and three drinks make six pairs.', 'logic',
       [
         Q('reading', 'Read: “The key is not in the red box or the blue box. There are only red, blue, and green boxes.” Where is the key?', 'green box', 'Loại đỏ và xanh dương thì chỉ còn hộp xanh lá.', ['red box', 'blue box', 'green box', 'not stated'], '', False, 'Đọc manh mối để loại trừ hộp sai.'),
-        Q('listening', 'Listen: Who is the slowest runner?', 'Leo', 'Đoạn nghe nói Ben nhanh hơn Tom, Leo chậm hơn Tom → Leo chậm nhất.', ['Ben', 'Tom', 'Leo', 'not stated'], 'In the race, Ben runs faster than Tom, and Leo runs slower than Tom.', True, 'Nghe so sánh tốc độ rồi chọn người chạy chậm nhất.'),
+        Q('listening', 'Listen.\nWho is the slowest runner?', 'Leo', 'Đoạn nghe nói Ben nhanh hơn Tom, Leo chậm hơn Tom → Leo chậm nhất.', ['Ben', 'Tom', 'Leo', 'not stated'], 'In the race, Ben runs faster than Tom, and Leo runs slower than Tom.', True, 'Nghe so sánh tốc độ rồi chọn người chạy chậm nhất.'),
         Q('cases', 'A café sells 2 cakes (chocolate, lemon) and 3 drinks (tea, juice, milk). You cannot order lemon cake with milk. How many pairs can you order?', '5', 'Chocolate ghép 3 đồ uống; Lemon ghép 2 đồ uống (trừ milk) → 5 cặp.', ['4', '5', '6', '3'], '', False, 'Đếm đủ các cặp hợp lệ.'),
-        Q('listening', 'Listen: Does Anna read on Wednesday?', 'not stated', 'Đoạn nghe chỉ nói Thứ Hai và Thứ Ba, không nhắc tới Thứ Tư.', ['yes', 'no', 'not stated'], 'Anna reads ten pages on Monday and fifteen pages on Tuesday.', True, 'Nghe kỹ xem đoạn có nói về Thứ Tư không.'),
+        Q('listening', 'Listen.\nDoes Anna read on Wednesday?', 'not stated', 'Đoạn nghe chỉ nói Thứ Hai và Thứ Ba, không nhắc tới Thứ Tư.', ['yes', 'no', 'not stated'], 'Anna reads ten pages on Monday and fifteen pages on Tuesday.', True, 'Nghe kỹ xem đoạn có nói về Thứ Tư không.'),
         Q('cases', 'How many 2-digit numbers with DIFFERENT digits can you make from {1, 2, 3}?', '6', 'Hàng chục có 3 cách, hàng đơn vị còn 2 cách: 3 × 2 = 6 số.', None, '', False, 'Nhập số lượng số lập được.'),
         Q('cases', 'A flag has 2 stripes (top and bottom) using {red, blue, green}. The two stripes must have DIFFERENT colours. How many flags can you make?', '6', 'Sọc trên 3 cách, sọc dưới 2 cách khác màu → 6 lá cờ.', None, '', False, 'Nhập số lá cờ lập được.')
       ]),
@@ -309,11 +309,11 @@ ENGLISH_CATALOG = [
       '“Yesterday I went to the bookstore and bought two comics.”',
       'Yesterday I went to the bookstore and bought two comics.', 'schedule',
       [
-        Q('grammar', 'Complete: “Last Sunday, we _______ to the science museum.”', 'went', 'Quá khứ của go là went.', ['go', 'went', 'goed', 'going'], 'Last Sunday, we went to the science museum.', False, 'Chọn quá khứ bất quy tắc của go.'),
-        Q('listening', 'Listen: What did Mai buy at the bookstore?', 'a dictionary', 'Đoạn nghe nói Mai mua 1 cuốn từ điển, không mua truyện tranh.', ['a comic book', 'a dictionary', 'three pencils', 'a backpack'], 'Mai went to the bookstore with her mom. She looked at some comics, but she bought an English dictionary.', True, 'Nghe xem Mai đã mua gì.'),
+        Q('grammar', 'Complete the sentence.\n“Last Sunday, we _______ to the science museum.”', 'went', 'Quá khứ của go là went.', ['go', 'went', 'goed', 'going'], 'Last Sunday, we went to the science museum.', False, 'Chọn quá khứ bất quy tắc của go.'),
+        Q('listening', 'Listen.\nWhat did Mai buy at the bookstore?', 'a dictionary', 'Đoạn nghe nói Mai mua 1 cuốn từ điển, không mua truyện tranh.', ['a comic book', 'a dictionary', 'three pencils', 'a backpack'], 'Mai went to the bookstore with her mom. She looked at some comics, but she bought an English dictionary.', True, 'Nghe xem Mai đã mua gì.'),
         Q('grammar', 'Choose the correct negative sentence:', 'He didn’t see the film.', 'Sau didn’t động từ giữ nguyên mẫu see.', ['He didn’t saw the film.', 'He wasn’t see the film.', 'He didn’t see the film.', 'He not saw the film.'], 'He did not see the film.', False, 'Chọn câu phủ định quá khứ đúng.'),
-        Q('listening', 'Listen: Did Tom finish his math homework before dinner?', 'yes', 'Đoạn nghe nói Tom làm xong Toán trước bữa tối và đọc sách sau bữa tối.', ['yes', 'no', 'not stated'], 'Tom finished his math homework at six, ate dinner at six thirty, and read a storybook at eight.', True, 'Nghe thứ tự thời gian xem Tom có xong bài Toán trước bữa tối không.'),
-        Q('listening', 'Listen: Where did Ben lose his water bottle?', 'at the playground', 'Đoạn nghe nói Ben để quên bình nước ở sân chơi.', ['on the bus', 'in the classroom', 'at the playground', 'in the library'], 'Ben looked in his bag and in the classroom, then remembered he left his water bottle at the playground.', True, 'Nghe xem Ben làm mất bình nước ở đâu.'),
+        Q('listening', 'Listen.\nDid Tom finish his math homework before dinner?', 'yes', 'Đoạn nghe nói Tom làm xong Toán trước bữa tối và đọc sách sau bữa tối.', ['yes', 'no', 'not stated'], 'Tom finished his math homework at six, ate dinner at six thirty, and read a storybook at eight.', True, 'Nghe thứ tự thời gian xem Tom có xong bài Toán trước bữa tối không.'),
+        Q('listening', 'Listen.\nWhere did Ben lose his water bottle?', 'at the playground', 'Đoạn nghe nói Ben để quên bình nước ở sân chơi.', ['on the bus', 'in the classroom', 'at the playground', 'in the library'], 'Ben looked in his bag and in the classroom, then remembered he left his water bottle at the playground.', True, 'Nghe xem Ben làm mất bình nước ở đâu.'),
         Q('grammar', 'Type the past tense of “buy”: “My dad _______ a new bike for me.”', 'bought', 'Quá khứ của buy là bought.', None, 'My dad bought a new bike for me.', False, 'Gõ dạng quá khứ của động từ buy.')
       ]),
     T(4, 'A1+', 'Comparatives & Superlatives (So sánh hơn & So sánh nhất)',
@@ -324,11 +324,11 @@ ENGLISH_CATALOG = [
       '“The blue bag is heavier than the red bag, but the green bag is the heaviest.”',
       'The blue bag is heavier than the red bag, but the green bag is the heaviest.', 'boxes',
       [
-        Q('grammar', 'Complete: “Mount Fansipan is _______ mountain in Vietnam.”', 'the highest', 'So sánh nhất của high phải có the → the highest.', ['higher', 'highest', 'the highest', 'most high'], 'Mount Fansipan is the highest mountain in Vietnam.', False, 'Chọn dạng so sánh nhất đúng.'),
-        Q('listening', 'Listen: Which box is the heaviest?', 'the green box', 'Đoạn nghe: đỏ 2 kg, xanh dương 4 kg, xanh lá 5 kg → xanh lá nặng nhất.', ['the red box', 'the blue box', 'the green box', 'all equal'], 'The red box weighs two kilograms. The blue box is twice as heavy as the red box, and the green box weighs five kilograms.', True, 'Nghe khối lượng từng hộp để tìm hộp nặng nhất.'),
-        Q('grammar', 'Complete: “This puzzle is _______ than the first one.”', 'more difficult', 'difficult là tính từ dài → dùng more difficult.', ['difficulter', 'more difficult', 'most difficult', 'the difficult'], 'This puzzle is more difficult than the first one.', False, 'Chọn dạng so sánh hơn của tính từ dài.'),
-        Q('listening', 'Listen: Who is the youngest child?', 'Chi', 'An 11, Bình 10, Chi 8 → Chi nhỏ tuổi nhất.', ['An', 'Binh', 'Chi', 'not stated'], 'An is eleven years old. Binh is one year younger than An, and Chi is eight.', True, 'Nghe tuổi các bạn để tìm người nhỏ nhất.'),
-        Q('listening', 'Listen: Which train ticket is cheaper?', 'the morning train', 'Chuyến sáng 80k, chuyến chiều 100k → chuyến sáng rẻ hơn.', ['the morning train', 'the afternoon train', 'both cost the same'], 'The morning train costs eighty thousand dong, while the afternoon train costs one hundred thousand dong.', True, 'Nghe giá vé hai chuyến tàu.'),
+        Q('grammar', 'Complete the sentence.\n“Mount Fansipan is _______ mountain in Vietnam.”', 'the highest', 'So sánh nhất của high phải có the → the highest.', ['higher', 'highest', 'the highest', 'most high'], 'Mount Fansipan is the highest mountain in Vietnam.', False, 'Chọn dạng so sánh nhất đúng.'),
+        Q('listening', 'Listen.\nWhich box is the heaviest?', 'the green box', 'Đoạn nghe: đỏ 2 kg, xanh dương 4 kg, xanh lá 5 kg → xanh lá nặng nhất.', ['the red box', 'the blue box', 'the green box', 'all equal'], 'The red box weighs two kilograms. The blue box is twice as heavy as the red box, and the green box weighs five kilograms.', True, 'Nghe khối lượng từng hộp để tìm hộp nặng nhất.'),
+        Q('grammar', 'Complete the sentence.\n“This puzzle is _______ than the first one.”', 'more difficult', 'difficult là tính từ dài → dùng more difficult.', ['difficulter', 'more difficult', 'most difficult', 'the difficult'], 'This puzzle is more difficult than the first one.', False, 'Chọn dạng so sánh hơn của tính từ dài.'),
+        Q('listening', 'Listen.\nWho is the youngest child?', 'Chi', 'An 11, Bình 10, Chi 8 → Chi nhỏ tuổi nhất.', ['An', 'Binh', 'Chi', 'not stated'], 'An is eleven years old. Binh is one year younger than An, and Chi is eight.', True, 'Nghe tuổi các bạn để tìm người nhỏ nhất.'),
+        Q('listening', 'Listen.\nWhich train ticket is cheaper?', 'the morning train', 'Chuyến sáng 80k, chuyến chiều 100k → chuyến sáng rẻ hơn.', ['the morning train', 'the afternoon train', 'both cost the same'], 'The morning train costs eighty thousand dong, while the afternoon train costs one hundred thousand dong.', True, 'Nghe giá vé hai chuyến tàu.'),
         Q('grammar', 'Type the superlative of “good” (2 words, include “the”): “She is _______ singer in our class.”', 'the best', 'good → better → the best.', None, 'She is the best singer in our class.', False, 'Gõ dạng so sánh nhất của good (gồm cả từ the).')
       ]),
     T(4, 'A1+', 'Future Plans — Going to & Will (Kế hoạch tương lai)',
@@ -339,11 +339,11 @@ ENGLISH_CATALOG = [
       '“Nam is going to join the robotics club next month.”',
       'Nam is going to join the robotics club next month.', 'schedule',
       [
-        Q('grammar', 'Complete: “We _______ going to visit the zoo tomorrow.”', 'are', 'Chủ ngữ we đi với are.', ['is', 'are', 'am', 'will'], 'We are going to visit the zoo tomorrow.', False, 'Chọn động từ to be phù hợp.'),
-        Q('listening', 'Listen: What is Lan going to do on Saturday afternoon?', 'bake a cake', 'Đoạn nghe nói sáng học bơi, chiều làm bánh với mẹ.', ['go swimming', 'bake a cake', 'visit the museum', 'play chess'], 'On Saturday morning, Lan is going to have a swimming lesson. In the afternoon, she is going to bake a cake with her mom.', True, 'Nghe kế hoạch chiều Thứ Bảy của Lan.'),
-        Q('grammar', 'Choose the correct sentence:', 'I will help you carry that bag.', 'Sau will là động từ nguyên mẫu không to.', ['I will to help you.', 'I will helping you.', 'I will help you carry that bag.', 'I am will help you.'], 'I will help you carry that bag.', False, 'Chọn câu dùng will đúng ngữ pháp.'),
-        Q('listening', 'Listen: When will the school bus leave?', '7:45', 'Đoạn nghe nói tập trung 7:30, xe chạy lúc 7:45.', ['7:15', '7:30', '7:45', '8:00'], 'Please arrive at the school gate by seven thirty. The bus will leave at seven forty five sharp.', True, 'Nghe kỹ giờ xe khởi hành (tránh bẫy giờ tập trung).'),
-        Q('listening', 'Listen: Will Minh bring a camera to the picnic?', 'no', 'Đoạn nghe nói Minh mang nước và bản đồ, còn An mới mang máy ảnh.', ['yes', 'no', 'not stated'], 'For the picnic, Minh is going to bring water and a map. An will bring the camera.', True, 'Nghe xem Minh có mang máy ảnh không.'),
+        Q('grammar', 'Complete the sentence.\n“We _______ going to visit the zoo tomorrow.”', 'are', 'Chủ ngữ we đi với are.', ['is', 'are', 'am', 'will'], 'We are going to visit the zoo tomorrow.', False, 'Chọn động từ to be phù hợp.'),
+        Q('listening', 'Listen.\nWhat is Lan going to do on Saturday afternoon?', 'bake a cake', 'Đoạn nghe nói sáng học bơi, chiều làm bánh với mẹ.', ['go swimming', 'bake a cake', 'visit the museum', 'play chess'], 'On Saturday morning, Lan is going to have a swimming lesson. In the afternoon, she is going to bake a cake with her mom.', True, 'Nghe kế hoạch chiều Thứ Bảy của Lan.'),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'I will help you carry that bag.', 'Sau will là động từ nguyên mẫu không to.', ['I will to help you.', 'I will helping you.', 'I will help you carry that bag.', 'I am will help you.'], 'I will help you carry that bag.', False, 'Chọn câu dùng will đúng ngữ pháp.'),
+        Q('listening', 'Listen.\nWhen will the school bus leave?', '7:45', 'Đoạn nghe nói tập trung 7:30, xe chạy lúc 7:45.', ['7:15', '7:30', '7:45', '8:00'], 'Please arrive at the school gate by seven thirty. The bus will leave at seven forty five sharp.', True, 'Nghe kỹ giờ xe khởi hành (tránh bẫy giờ tập trung).'),
+        Q('listening', 'Listen.\nWill Minh bring a camera to the picnic?', 'no', 'Đoạn nghe nói Minh mang nước và bản đồ, còn An mới mang máy ảnh.', ['yes', 'no', 'not stated'], 'For the picnic, Minh is going to bring water and a map. An will bring the camera.', True, 'Nghe xem Minh có mang máy ảnh không.'),
         Q('grammar', 'Type 1 word to complete: “She is _______ to study French next year.”', 'going', 'Cấu trúc dự định: is going to + V.', None, 'She is going to study French next year.', False, 'Gõ 1 từ còn thiếu.')
       ]),
     T(4, 'A1+', 'Modals — Must, Mustn’t & Should (Nội quy & Lời khuyên)',
@@ -357,8 +357,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'In a library, you _______ talk loudly.', 'mustn’t', 'Trong thư viện không được phép nói to → mustn’t.', ['must', 'mustn’t', 'should', 'can'], 'In a library, you must not talk loudly.', False, 'Chọn động từ khuyết thiếu chỉ điều cấm.'),
         Q('listening', 'Listen to the park rule: Which activity is NOT allowed?', 'feeding the ducks', 'Đoạn nghe nói không được cho vịt ăn bánh mì.', ['walking on the path', 'taking photos', 'feeding the ducks', 'sitting on benches'], 'Welcome to Lotus Park. Visitors may walk on the paths and take photos, but you must not feed bread to the ducks.', True, 'Nghe nội quy công viên để chọn hành động bị cấm.'),
         Q('grammar', 'Your friend has a toothache. What should you say?', 'You should see a dentist.', 'Lời khuyên dùng should + V nguyên mẫu.', ['You should to see a dentist.', 'You should see a dentist.', 'You mustn’t see a dentist.', 'You should seeing a dentist.'], 'You should see a dentist.', False, 'Chọn câu khuyên đúng ngữ pháp.'),
-        Q('listening', 'Listen: What MUST every cyclist wear on this road?', 'a helmet', 'Đoạn nghe nói “Every cyclist must wear a helmet.”', ['gloves', 'a helmet', 'sunglasses', 'a scarf'], 'Safety notice: Every cyclist on this bike lane must wear a helmet and turn on a light after six PM.', True, 'Nghe vật dụng bắt buộc phải đội khi đi xe đạp.'),
-        Q('listening', 'Listen: Can you take photos inside the art room?', 'no', 'Đoạn nghe nói “Cameras are not allowed inside the art room.”', ['yes', 'no', 'only with flash'], 'You may look at the paintings closely, but cameras are not allowed inside the art room.', True, 'Nghe xem có được chụp ảnh trong phòng tranh không.'),
+        Q('listening', 'Listen.\nWhat MUST every cyclist wear on this road?', 'a helmet', 'Đoạn nghe nói “Every cyclist must wear a helmet.”', ['gloves', 'a helmet', 'sunglasses', 'a scarf'], 'Safety notice: Every cyclist on this bike lane must wear a helmet and turn on a light after six PM.', True, 'Nghe vật dụng bắt buộc phải đội khi đi xe đạp.'),
+        Q('listening', 'Listen.\nCan you take photos inside the art room?', 'no', 'Đoạn nghe nói “Cameras are not allowed inside the art room.”', ['yes', 'no', 'only with flash'], 'You may look at the paintings closely, but cameras are not allowed inside the art room.', True, 'Nghe xem có được chụp ảnh trong phòng tranh không.'),
         Q('grammar', 'Type “should” or “mustn’t”: “You _______ cross the street when the light is red.”', 'mustn’t|must not', 'Đèn đỏ cấm sang đường → mustn’t (hoặc must not).', None, 'You must not cross the street when the light is red.', False, 'Gõ should hoặc mustn’t.')
       ]),
     T(4, 'A1+', 'Reading Clues & Not Stated (Ams & Archimedes)',
@@ -370,10 +370,10 @@ ENGLISH_CATALOG = [
       'Mia puts two books in a red bag.', 'boxes',
       [
         Q('reading', 'Read: “Three boxes are on a shelf: red, blue, and green. The toy is not in the red box. The ball is in the green box. Each box has one item: a toy, a ball, or a book.” Which box holds the book?', 'red box', 'Ball ở xanh lá; toy không ở đỏ nên toy ở xanh dương; còn lại book ở hộp đỏ.', ['red box', 'blue box', 'green box', 'not stated'], '', False, 'Loại trừ từng hộp để tìm hộp đựng sách.'),
-        Q('listening', 'Listen carefully: How many days a week does the library open?', 'not stated', 'Đoạn nghe chỉ nói ngày Anna đi thư viện, không nói thư viện mở mấy ngày một tuần.', ['two days', 'five days', 'seven days', 'not stated'], 'Anna goes to the library on Tuesday and Thursday after school.', True, 'Nghe kỹ xem đoạn có nêu số ngày mở cửa của thư viện không.'),
+        Q('listening', 'Listen carefully.\nHow many days a week does the library open?', 'not stated', 'Đoạn nghe chỉ nói ngày Anna đi thư viện, không nói thư viện mở mấy ngày một tuần.', ['two days', 'five days', 'seven days', 'not stated'], 'Anna goes to the library on Tuesday and Thursday after school.', True, 'Nghe kỹ xem đoạn có nêu số ngày mở cửa của thư viện không.'),
         Q('reading', 'Read: “Ben leaves home at 7:15. He walks for 20 minutes to the bus stop, waits 5 minutes, and rides for 15 minutes to school.” At what time does Ben arrive at school?', '7:55', '20 + 5 + 15 = 40 phút; 7:15 + 40 phút = 7:55.', ['7:45', '7:50', '7:55', '8:00'], '', False, 'Cộng đủ cả thời gian đi bộ, chờ xe và ngồi xe.'),
-        Q('listening', 'Listen: Where is the eraser?', 'not stated', 'Đoạn nghe chỉ nhắc notebook, ruler và red folder trống; không hề nhắc tới eraser.', ['in the red folder', 'in the yellow folder', 'in the green folder', 'not stated'], 'Lan puts her notebook in the yellow folder and her ruler in the green folder. She leaves the red folder empty.', True, 'Nghe xem cục tẩy (eraser) ở đâu.'),
-        Q('listening', 'Listen: Who is FIRST in the line?', 'Hoa', 'Thứ tự: Hoa → Mai → Nam → Minh.', ['Hoa', 'Mai', 'Nam', 'Minh'], 'Four children stand in a line. Nam is behind Mai. Hoa is in front of Mai. Minh is right behind Nam.', True, 'Nghe thứ tự đứng hàng để tìm người đầu hàng.'),
+        Q('listening', 'Listen.\nWhere is the eraser?', 'not stated', 'Đoạn nghe chỉ nhắc notebook, ruler và red folder trống; không hề nhắc tới eraser.', ['in the red folder', 'in the yellow folder', 'in the green folder', 'not stated'], 'Lan puts her notebook in the yellow folder and her ruler in the green folder. She leaves the red folder empty.', True, 'Nghe xem cục tẩy (eraser) ở đâu.'),
+        Q('listening', 'Listen.\nWho is FIRST in the line?', 'Hoa', 'Thứ tự: Hoa → Mai → Nam → Minh.', ['Hoa', 'Mai', 'Nam', 'Minh'], 'Four children stand in a line. Nam is behind Mai. Hoa is in front of Mai. Minh is right behind Nam.', True, 'Nghe thứ tự đứng hàng để tìm người đầu hàng.'),
         Q('reading', 'Read: “Four boxes hold 1, 2, 3, and 4 coins. Box A has more than Box B. Box C has 4 coins. Box B has 2 coins.” How many coins are in Box A?', '3', 'C = 4, B = 2, A > B mà còn {1, 3} nên A = 3.', None, '', False, 'Nhập số xu trong hộp A.')
       ]),
     T(4, 'A1+', 'Grid Paths & Step Cases (Xét đủ đường đi & trường hợp)',
@@ -388,7 +388,7 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen to the steps: Which step happens RIGHT BEFORE you walk to the gate?', 'put on your shoes', 'Ngay trước Finally (walk to the gate) là Then (put on your shoes).', ['open the door', 'take the map', 'put on your shoes', 'lock the window'], 'First, open the door. Next, take the map. Then put on your shoes. Finally, walk to the gate.', True, 'Nghe trình tự các bước và tìm bước ngay trước khi ra cổng.'),
         Q('cases', 'Mia has 2 T-shirts (white, blue) and 3 caps (red, green, yellow). She never wears blue with green. How many valid T-shirt and cap pairs can she choose?', '5', 'Trắng ghép 3 mũ; xanh dương ghép 2 mũ (trừ xanh lá) → 5 cặp.', ['4', '5', '6', '3'], '', False, 'Xét từng màu áo rồi cộng lại.'),
         Q('cases', 'On a grid, start at (0,0) and reach (3,1) using only RIGHT and UP moves, without stepping on the blocked square (1,1). How many shortest paths are there?', '3', 'Tổng 4 đường (chọn vị trí bước UP thứ 1, 2, 3, 4); loại đường đi qua (1,1) (UP ở bước 2) còn 3 đường.', None, '', False, 'Nhập số đường đi ngắn nhất hợp lệ.'),
-        Q('listening', 'Listen carefully: How many valid 2-letter codes can you make?', '4', 'Chữ đầu A (AB, AC) hoặc B (BA, BC) → 4 mã.', ['2', '3', '4', '6'], 'A code has two different letters chosen from A, B, and C. The first letter cannot be C.', True, 'Nghe điều kiện tạo mã rồi đếm đủ số mã.'),
+        Q('listening', 'Listen carefully.\nHow many valid 2-letter codes can you make?', '4', 'Chữ đầu A (AB, AC) hoặc B (BA, BC) → 4 mã.', ['2', '3', '4', '6'], 'A code has two different letters chosen from A, B, and C. The first letter cannot be C.', True, 'Nghe điều kiện tạo mã rồi đếm đủ số mã.'),
         Q('cases', 'Type the number: How many 2-digit EVEN numbers with different digits can be made from {0, 1, 2, 3}?', '5', 'Tận cùng 0: 10, 20, 30 (3 số). Tận cùng 2: 12, 32 (2 số, hàng chục khác 0). Tổng 5 số.', None, '', False, 'Nhập số lượng số chẵn lập được.')
       ]),
 
@@ -401,11 +401,11 @@ ENGLISH_CATALOG = [
       '“She has studied English since 2021.” → Bạn ấy đã học tiếng Anh từ năm 2021.',
       'She has studied English since twenty twenty one.', 'schedule',
       [
-        Q('grammar', 'Complete: “My family has lived in Hanoi _______ five years.”', 'for', 'five years là khoảng thời gian → dùng for.', ['since', 'for', 'in', 'from'], ''),
-        Q('listening', 'Listen: Has Minh ever visited Da Nang?', 'yes', 'Đoạn nghe nói Minh đã đến Đà Nẵng 2 lần.', ['yes', 'no', 'not stated'], 'Minh has visited Da Nang twice with his family, but he has never been to Phu Quoc.', True),
+        Q('grammar', 'Complete the sentence.\n“My family has lived in Hanoi _______ five years.”', 'for', 'five years là khoảng thời gian → dùng for.', ['since', 'for', 'in', 'from'], ''),
+        Q('listening', 'Listen.\nHas Minh ever visited Da Nang?', 'yes', 'Đoạn nghe nói Minh đã đến Đà Nẵng 2 lần.', ['yes', 'no', 'not stated'], 'Minh has visited Da Nang twice with his family, but he has never been to Phu Quoc.', True),
         Q('grammar', 'Complete (1 word): “Have you finished your science project _______?”', 'yet', 'Cuối câu hỏi hiện tại hoàn thành dùng yet.', None, ''),
-        Q('listening', 'Listen: Since what year has Ms. Hoa taught at this school?', '2019', 'Đoạn nghe nói “since 2019”.', ['2017', '2018', '2019', '2020'], 'Ms. Hoa is our favourite teacher. She has taught English at this school since twenty nineteen.', True),
-        Q('grammar', 'Choose the correct sentence:', 'They have already packed their bags.', 'already đứng giữa have và V3/ed.', ['They already has packed their bags.', 'They have already packed their bags.', 'They have pack already their bags.', 'They are already packed their bags.'], ''),
+        Q('listening', 'Listen.\nSince what year has Ms. Hoa taught at this school?', '2019', 'Đoạn nghe nói “since 2019”.', ['2017', '2018', '2019', '2020'], 'Ms. Hoa is our favourite teacher. She has taught English at this school since twenty nineteen.', True),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'They have already packed their bags.', 'already đứng giữa have và V3/ed.', ['They already has packed their bags.', 'They have already packed their bags.', 'They have pack already their bags.', 'They are already packed their bags.'], ''),
         Q('grammar', 'Type 1 word (“since” or “for”): “He has played the violin _______ he was six.”', 'since', 'Trước mệnh đề chỉ mốc thời gian dùng since.', None, '')
       ]),
     T(5, 'A2', 'First Conditional & Conjunctions (Câu điều kiện loại 1)',
@@ -416,10 +416,10 @@ ENGLISH_CATALOG = [
       '“If we leave at 7:00, we will catch the early train.”',
       'If we leave at seven, we will catch the early train.', 'weather',
       [
-        Q('grammar', 'Complete: “If it _______ tomorrow, we will cancel the picnic.”', 'rains', 'Mệnh đề If chia hiện tại đơn → rains.', ['rain', 'rains', 'will rain', 'rained'], ''),
-        Q('listening', 'Listen: What will the class do if the playground is wet?', 'play board games indoors', 'Đoạn nghe nói nếu sân ướt sẽ chơi board game trong lớp.', ['go home early', 'play board games indoors', 'visit the library', 'run in the hall'], 'If the playground is dry, we will play football. If it is wet, we will play board games indoors.', True),
+        Q('grammar', 'Complete the sentence.\n“If it _______ tomorrow, we will cancel the picnic.”', 'rains', 'Mệnh đề If chia hiện tại đơn → rains.', ['rain', 'rains', 'will rain', 'rained'], ''),
+        Q('listening', 'Listen.\nWhat will the class do if the playground is wet?', 'play board games indoors', 'Đoạn nghe nói nếu sân ướt sẽ chơi board game trong lớp.', ['go home early', 'play board games indoors', 'visit the library', 'run in the hall'], 'If the playground is dry, we will play football. If it is wet, we will play board games indoors.', True),
         Q('grammar', 'Choose the right connector: “We stayed at home _______ the heavy storm.”', 'because of', 'Sau because of là cụm danh từ (the heavy storm); sau because phải là mệnh đề.', ['because', 'because of', 'although', 'unless'], ''),
-        Q('listening', 'Listen: Will Nam get a bonus sticker?', 'no', 'Đoạn nghe nói chỉ nhận sticker nếu nộp trước Thứ Năm; Nam nộp Thứ Sáu.', ['yes', 'no', 'not stated'], 'Students will get a bonus sticker only if they submit the poster before Thursday. Nam submitted his on Friday.', True),
+        Q('listening', 'Listen.\nWill Nam get a bonus sticker?', 'no', 'Đoạn nghe nói chỉ nhận sticker nếu nộp trước Thứ Năm; Nam nộp Thứ Sáu.', ['yes', 'no', 'not stated'], 'Students will get a bonus sticker only if they submit the poster before Thursday. Nam submitted his on Friday.', True),
         Q('grammar', 'Sentence Transformation (1 word): “If you don’t hurry, you will miss the bus.” → _______ you hurry, you will miss the bus.', 'Unless', 'Unless = If ... not.', None, ''),
         Q('grammar', 'Type 1 word: “Although she was tired, she _______ her homework.” (finish — quá khứ)', 'finished', 'Vế trước quá khứ (was) nên vế sau chia quá khứ finished.', None, '')
       ]),
@@ -432,10 +432,10 @@ ENGLISH_CATALOG = [
       'Lan speaks English fluently.', 'classroom',
       [
         Q('grammar', 'Word Formation (1 word): “Please listen _______ to the instructions.” (CAREFUL)', 'carefully', 'Bổ nghĩa cho động từ listen → trạng từ carefully.', None, ''),
-        Q('listening', 'Listen: Which word best describes the new library?', 'quiet and spacious', 'Đoạn nghe mô tả thư viện mới rất yên tĩnh và rộng rãi.', ['noisy and small', 'quiet and spacious', 'old and dark', 'crowded'], 'Our school opened a new library upstairs. Students love it because it is quiet and spacious.', True),
+        Q('listening', 'Listen.\nWhich word best describes the new library?', 'quiet and spacious', 'Đoạn nghe mô tả thư viện mới rất yên tĩnh và rộng rãi.', ['noisy and small', 'quiet and spacious', 'old and dark', 'crowded'], 'Our school opened a new library upstairs. Students love it because it is quiet and spacious.', True),
         Q('grammar', 'Word Formation (1 word): “What is the _______ between these two maps?” (DIFFER)', 'difference', 'Sau mạo từ the cần danh từ difference.', None, ''),
-        Q('grammar', 'Choose the correct word: “The soup smells _______.”', 'delicious', 'Sau động từ tri giác smells dùng tính từ delicious.', ['delicious', 'deliciously', 'delicacy', 'delight'], ''),
-        Q('listening', 'Listen: Why did the teacher praise Minh?', 'for his helpfulness', 'Đoạn nghe nói cô khen Minh vì luôn sẵn sàng giúp bạn mới.', ['for running fast', 'for his helpfulness', 'for winning chess', 'for singing well'], 'The teacher praised Minh today because he was very helpful to the new student in class.', True),
+        Q('grammar', 'Choose the word that completes the sentence.\n“The soup smells _______.”', 'delicious', 'Sau động từ tri giác smells dùng tính từ delicious.', ['delicious', 'deliciously', 'delicacy', 'delight'], ''),
+        Q('listening', 'Listen.\nWhy did the teacher praise Minh?', 'for his helpfulness', 'Đoạn nghe nói cô khen Minh vì luôn sẵn sàng giúp bạn mới.', ['for running fast', 'for his helpfulness', 'for winning chess', 'for singing well'], 'The teacher praised Minh today because he was very helpful to the new student in class.', True),
         Q('grammar', 'Word Formation (1 word): “She made a wise _______.” (DECIDE)', 'decision', 'Sau tính từ wise cần danh từ decision.', None, '')
       ]),
     T(5, 'A2', 'Science & Social Reading (Đọc hiểu kiểu Trần Đại Nghĩa)',
@@ -446,7 +446,7 @@ ENGLISH_CATALOG = [
       '“Plants use sunlight, water, and carbon dioxide to make food.”',
       'Plants use sunlight, water, and carbon dioxide to make food.', 'science',
       [
-        Q('reading', '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] Among the foods below, which one contains plant-based protein?', 'Tofu', 'Đậu hũ (Tofu) làm từ đậu nành, chứa protein thực vật.', ['Tofu', 'Eggs', 'Cheese', 'Fish'], ''),
+        Q('reading', '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] Which of these foods provides plant-based protein?', 'Tofu', 'Đậu hũ (Tofu) làm từ đậu nành, chứa protein thực vật.', ['Tofu', 'Eggs', 'Cheese', 'Fish'], ''),
         Q('reading', '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] Which of the following is the main function of the human skeleton?', 'Support', 'Hệ xương nâng đỡ cơ thể (Support).', ['Digestion', 'Support', 'Respiration', 'Circulation'], ''),
         Q('listening', 'Listen to the science clip: Which gas do trees release into the air during photosynthesis?', 'oxygen', 'Đoạn nghe nói cây xanh thải khí oxygen vào không khí.', ['carbon dioxide', 'oxygen', 'nitrogen', 'smoke'], 'During photosynthesis, green plants absorb carbon dioxide from the air and release oxygen that humans and animals breathe.', True),
         Q('reading', '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] What kind of energy does the sun provide?', 'Solar energy', 'Mặt trời cung cấp năng lượng mặt trời (Solar energy).', ['Wind energy', 'Solar energy', 'Tidal energy', 'Nuclear energy'], ''),
@@ -465,7 +465,7 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen to the clues: Who wears red?', 'Nam', 'Hoa mặc vàng, Mia không mặc đỏ → Mia xanh dương, Nam mặc đỏ.', ['Mia', 'Nam', 'Hoa', 'not stated'], 'Mia, Nam, and Hoa each wear a different colour: red, blue, or yellow. Mia is not in red. Hoa is in yellow.', True),
         Q('reading', 'Three bags have labels “Books”, “Toys”, and “Mixed”, but ALL labels are wrong! You pick one item from the bag labelled “Mixed” and it is a book. What is inside the bag labelled “Toys”?', 'Books and toys', 'Túi nhãn Mixed là Books; túi nhãn Toys không thể là Toys nên phải là Mixed (Books and toys).', ['Only books', 'Only toys', 'Books and toys'], ''),
         Q('reading', 'Four friends sit at a round table: An, Binh, Chi, and Dung. An sits opposite Chi. Binh is to the left of An. Who sits to the right of Chi?', 'Binh', 'Nhìn từ phía đối diện (Chi), bên trái của An chính là bên phải của Chi → Binh.', ['An', 'Binh', 'Dung'], ''),
-        Q('listening', 'Listen: Who finishes THIRD in the race?', 'Ken', 'Thứ tự: Max → Tom → Ken → Lisa → Ken thứ ba.', ['Tom', 'Ken', 'Lisa', 'Max'], 'In a race, Tom finishes before Ken. Lisa finishes after Ken. Max finishes before Tom.', True),
+        Q('listening', 'Listen.\nWho finishes THIRD in the race?', 'Ken', 'Thứ tự: Max → Tom → Ken → Lisa → Ken thứ ba.', ['Tom', 'Ken', 'Lisa', 'Max'], 'In a race, Tom finishes before Ken. Lisa finishes after Ken. Max finishes before Tom.', True),
         Q('reading', 'Three boxes hold a coin, a key, or a ring. The coin is not in Box 1. Box 2 does not hold the ring or the coin. Which box holds the coin? (Type 1, 2, or 3)', '3', 'Box 2 chứa key; coin không ở 1 và 2 nên coin ở Box 3.', None, '')
       ]),
     T(5, 'A2', 'Schedule & Case Checking (Xét đủ lịch trình & trường hợp)',
@@ -476,7 +476,7 @@ ENGLISH_CATALOG = [
       '“3 chairs in a row, An cannot sit in the middle: 2 choices for An × 2 for others = 4 orders.”',
       'Three chairs in a row and An cannot sit in the middle gives four orders.', 'schedule',
       [
-        Q('reading', 'A shop is open from 8:00 to 11:30 in the morning and 14:00 to 17:00 in the afternoon. How many hours in total is it open each day?', '6.5', '3,5 + 3 = 6,5 giờ (6 hours 30 minutes).', ['6', '6.5', '7', '7.5'], ''),
+        Q('reading', 'A shop opens from 8:00 to 11:30 and again from 14:00 to 17:00. How many hours is it open each day?', '6.5', '3,5 + 3 = 6,5 giờ (6 hours 30 minutes).', ['6', '6.5', '7', '7.5'], ''),
         Q('listening', 'Listen to the club schedule: On which day can you join BOTH Music and Art clubs?', 'Wednesday', 'Nhạc: Thứ Hai & Thứ Tư; Mỹ thuật: Thứ Tư & Thứ Sáu → chung Thứ Tư.', ['Monday', 'Wednesday', 'Friday', 'none'], 'Music club meets on Monday and Wednesday. Art club meets on Wednesday and Friday.', True),
         Q('cases', 'Linh must choose 2 different days from {Mon, Tue, Wed, Thu} for swimming, but she cannot swim on two days in a row. How many valid pairs of days are there?', '3', '3 cặp hợp lệ: Mon–Wed, Mon–Thu, Tue–Thu.', None, ''),
         Q('cases', 'Three students (An, Binh, Chi) sit on 3 chairs in a row. An refuses to sit in the middle chair. How many different seating orders are possible?', '4', 'An có 2 chỗ (trái/phải), 2 bạn kia đổi chỗ 2 cách → 4 cách.', None, ''),
@@ -493,10 +493,10 @@ ENGLISH_CATALOG = [
       '“Two days ago, we visited the lab; right now we are writing the report.”',
       'Two days ago, we visited the lab; right now we are writing the report.', 'schedule',
       [
-        Q('grammar', 'Complete: “Three years ago, my family _______ to this neighbourhood.”', 'moved', 'Three years ago là quá khứ đơn → moved.', ['move', 'moved', 'moves', 'is moving'], ''),
-        Q('listening', 'Listen: What is the science class doing THIS week?', 'testing water samples', 'Tuần trước học về cây, tuần này đang kiểm tra mẫu nước.', ['planting trees', 'testing water samples', 'visiting a farm', 'writing a poem'], 'Last week, Class 6A planted herbs in the school garden. This week, they are testing water samples in the lab.', True),
+        Q('grammar', 'Complete the sentence.\n“Three years ago, my family _______ to this neighbourhood.”', 'moved', 'Three years ago là quá khứ đơn → moved.', ['move', 'moved', 'moves', 'is moving'], ''),
+        Q('listening', 'Listen.\nWhat is the science class doing THIS week?', 'testing water samples', 'Tuần trước học về cây, tuần này đang kiểm tra mẫu nước.', ['planting trees', 'testing water samples', 'visiting a farm', 'writing a poem'], 'Last week, Class 6A planted herbs in the school garden. This week, they are testing water samples in the lab.', True),
         Q('grammar', 'Type the correct form of “not / go”: “He _______ to the cinema last night.”', "didn't go|did not go", 'Quá khứ đơn phủ định: didn’t go.', None, ''),
-        Q('listening', 'Listen: When will the photography exhibition open?', 'next Monday', 'Đoạn nghe nói triển lãm mở vào Thứ Hai tuần tới.', ['this Friday', 'this Saturday', 'next Monday', 'next month'], 'Students must hand in their photos by Friday. The exhibition will officially open next Monday morning.', True),
+        Q('listening', 'Listen.\nWhen will the photography exhibition open?', 'next Monday', 'Đoạn nghe nói triển lãm mở vào Thứ Hai tuần tới.', ['this Friday', 'this Saturday', 'next Monday', 'next month'], 'Students must hand in their photos by Friday. The exhibition will officially open next Monday morning.', True),
         Q('grammar', 'Choose: “Look at those dark clouds! It _______ soon.”', 'is going to rain', 'Có dấu hiệu rõ ràng trước mắt (mây đen) → be going to.', ['rains', 'rained', 'is going to rain', 'was raining'], ''),
         Q('grammar', 'Type 1 word: “While I was reading, my phone _______.” (ring — quá khứ)', 'rang', 'Quá khứ của ring là rang.', None, '')
       ]),
@@ -508,7 +508,7 @@ ENGLISH_CATALOG = [
       '“Return books within 7 days. Late fee: 2,000 VND/day.” → Trả ngày 10 (mượn ngày 1) trễ 2 ngày = 4,000 VND.',
       'Return books within seven days. Late fee is two thousand dong per extra day.', 'boxes',
       [
-        Q('reading', 'Notice: “HALF-PRICE TICKETS FOR STUDENTS UNDER 16 WITH VALID ID.” Who can buy a half-price ticket?', 'A 15-year-old student with a student card', 'Dưới 16 tuổi và có thẻ học sinh hợp lệ.', ['Any student', 'A 15-year-old student with a student card', 'A 17-year-old student', 'An adult with a child'], ''),
+        Q('reading', 'Read the notice.\n“Students under 16 pay half price if they show valid ID.”\nWho qualifies for a half-price ticket?', 'A 15-year-old student with a student card', 'Dưới 16 tuổi và có thẻ học sinh hợp lệ.', ['Any student', 'A 15-year-old student with a student card', 'A 17-year-old student', 'An adult with a child'], ''),
         Q('listening', 'Listen to the library message: How much is Nam’s late fee?', '4,000 VND', 'Mượn ngày 1, hạn ngày 8, trả ngày 10 → trễ 2 ngày × 2,000 = 4,000 VND.', ['2,000 VND', '4,000 VND', '6,000 VND', '10,000 VND'], 'Library rule: return books within seven days, or pay two thousand dong per extra day. Nam borrowed a book on June first and returned it on June tenth.', True),
         Q('reading', 'Message: “Hi Linh, football practice is moved from 4:00 to 4:30 today because Coach is in a meeting. Bring extra water!” Why did the sender write this message?', 'To tell Linh about a time change', 'Mục đích chính là báo đổi giờ tập từ 4:00 sang 4:30.', ['To cancel practice', 'To tell Linh about a time change', 'To ask for a football', 'To invite Coach'], ''),
         Q('listening', 'Listen to the museum notice: Which floor is closed today?', 'the second floor', 'Tầng 1 và tầng 3 mở; tầng 2 đóng cửa sửa chữa.', ['the first floor', 'the second floor', 'the third floor', 'all floors'], 'Welcome to the History Museum. The first and third floors are open as usual, while the second floor is closed for repairs today.', True),
@@ -523,10 +523,10 @@ ENGLISH_CATALOG = [
       '“Although it was cold, we enjoyed the hike.”',
       'Although it was cold, we enjoyed the hike.', 'logic',
       [
-        Q('grammar', 'Choose the correct sentence:', 'Although it rained, they played well.', 'Không dùng đồng thời Although và but.', ['Although it rained, but they played well.', 'Although it rained, they played well.', 'Because it rained, so they stayed home.', 'Despite it rained, they played well.'], ''),
-        Q('listening', 'Listen: Why was the school concert moved indoors?', 'because of strong winds', 'Đoạn nghe nói gió mạnh làm đổ sân khấu ngoài trời.', ['because it snowed', 'because of strong winds', 'because the singer was sick', 'because of a power cut'], 'The sky was clear, yet strong winds made the outdoor stage unsafe, so the school concert moved into the main hall.', True),
-        Q('grammar', 'Complete: “She studied hard; _______, she won first prize.”', 'therefore', 'Chỉ kết quả đứng sau dấu chấm phẩy → therefore.', ['however', 'therefore', 'although', 'unless'], ''),
-        Q('listening', 'Listen: Did the team finish the robot on time despite the broken motor?', 'yes', 'Đoạn nghe nói dù hỏng motor tối hôm trước, nhóm vẫn kịp hoàn thành trước hạn.', ['yes', 'no', 'not stated'], 'Even though a motor broke the night before the contest, Team B replaced it and finished their robot on time.', True),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'Although it rained, they played well.', 'Không dùng đồng thời Although và but.', ['Although it rained, but they played well.', 'Although it rained, they played well.', 'Because it rained, so they stayed home.', 'Despite it rained, they played well.'], ''),
+        Q('listening', 'Listen.\nWhy was the school concert moved indoors?', 'because of strong winds', 'Đoạn nghe nói gió mạnh làm đổ sân khấu ngoài trời.', ['because it snowed', 'because of strong winds', 'because the singer was sick', 'because of a power cut'], 'The sky was clear, yet strong winds made the outdoor stage unsafe, so the school concert moved into the main hall.', True),
+        Q('grammar', 'Complete the sentence.\n“She studied hard; _______, she won first prize.”', 'therefore', 'Chỉ kết quả đứng sau dấu chấm phẩy → therefore.', ['however', 'therefore', 'although', 'unless'], ''),
+        Q('listening', 'Listen.\nDid the team finish the robot on time despite the broken motor?', 'yes', 'Đoạn nghe nói dù hỏng motor tối hôm trước, nhóm vẫn kịp hoàn thành trước hạn.', ['yes', 'no', 'not stated'], 'Even though a motor broke the night before the contest, Team B replaced it and finished their robot on time.', True),
         Q('grammar', 'Type 1 word (“because” or “although”): “_______ the box was light, it held a valuable medal.”', 'Although', 'Hai vế tương phản (nhẹ vs quý giá) → Although.', None, ''),
         Q('grammar', 'Type 1 word: “He missed the train, _______ he took a taxi instead.”', 'so', 'Chỉ kết quả sau dấu phẩy → so.', None, '')
       ]),
@@ -538,7 +538,7 @@ ENGLISH_CATALOG = [
       '“None of the blue folders hold exams.” → Tìm thấy đề thi trong 1 bìa ⇒ bìa đó chắc chắn không phải màu xanh dương.',
       'None of the blue folders hold exam papers.', 'logic',
       [
-        Q('reading', '“None of the blue folders contain exam papers.” You find an exam paper in a folder. What is certain?', 'The folder is not blue', 'Không có bìa xanh dương nào chứa đề → bìa này không phải xanh dương.', ['The folder is red', 'The folder is not blue', 'The folder is green', 'All folders are red'], ''),
+        Q('reading', 'There are no exam papers in any of the blue folders. You find an exam paper in a folder. What do you know for certain about that folder?', 'The folder is not blue', 'Không có bìa xanh dương nào chứa đề → bìa này không phải xanh dương.', ['The folder is red', 'The folder is not blue', 'The folder is green', 'All folders are red'], ''),
         Q('listening', 'Listen to the coach’s rule: Can An play in Saturday’s match?', 'no', 'Điều kiện bắt buộc là dự tập Thứ Ba; An vắng mặt → không thể thi đấu.', ['yes', 'no', 'not stated'], 'Coach announced that only players who attend Tuesday practice can play on Saturday. An missed Tuesday practice.', True),
         Q('reading', '“If it rains tomorrow, the picnic will move indoors.” Tomorrow it is sunny. What can we be 100% sure about?', 'Not enough information', 'Trời nắng không nằm trong điều kiện đã nêu → chưa đủ thông tin khẳng định chắc chắn.', ['The picnic moves indoors', 'The picnic stays outdoors', 'Not enough information'], ''),
         Q('reading', 'Every student in Class 6A plays chess or badminton (or both). 18 play chess, 17 play badminton, and 5 play both. How many students are in Class 6A?', '30', '18 + 17 − 5 = 30 học sinh.', None, ''),
@@ -553,11 +553,11 @@ ENGLISH_CATALOG = [
       '“This bridge was built in 1998.” → Cây cầu này được xây năm 1998.',
       'This bridge was built in nineteen ninety eight.', 'science',
       [
-        Q('grammar', 'Complete: “Paper _______ from wood.”', 'is made', 'Sự thật hiện tại, bị động số ít → is made.', ['makes', 'is made', 'was make', 'are made'], ''),
-        Q('listening', 'Listen: In which year was the town library built?', '1985', 'Đoạn nghe nói “was built in 1985 and renovated in 2010”.', ['1980', '1985', '1995', '2010'], 'The old town library was built in nineteen eighty five and renovated in twenty ten.', True),
-        Q('grammar', 'Complete: “The windows _______ cleaned by the students yesterday.”', 'were', 'The windows (số nhiều) + yesterday (quá khứ) → were.', ['is', 'was', 'were', 'are'], ''),
+        Q('grammar', 'Complete the sentence.\n“Paper _______ from wood.”', 'is made', 'Sự thật hiện tại, bị động số ít → is made.', ['makes', 'is made', 'was make', 'are made'], ''),
+        Q('listening', 'Listen.\nIn which year was the town library built?', '1985', 'Đoạn nghe nói “was built in 1985 and renovated in 2010”.', ['1980', '1985', '1995', '2010'], 'The old town library was built in nineteen eighty five and renovated in twenty ten.', True),
+        Q('grammar', 'Complete the sentence.\n“The windows _______ cleaned by the students yesterday.”', 'were', 'The windows (số nhiều) + yesterday (quá khứ) → were.', ['is', 'was', 'were', 'are'], ''),
         Q('grammar', 'Sentence Transformation (2 words): “Millions of people speak English.” → English _______ by millions of people.', 'is spoken', 'Bị động hiện tại đơn của speak → is spoken.', None, ''),
-        Q('listening', 'Listen: Who painted the mural in the school hall?', 'Grade 6 students', 'Đoạn nghe nói bức tranh tường được vẽ bởi học sinh lớp 6.', ['the art teacher', 'Grade 6 students', 'local artists', 'parents'], 'The colourful mural in the main hall was designed and painted by Grade six students last spring.', True),
+        Q('listening', 'Listen.\nWho painted the mural in the school hall?', 'Grade 6 students', 'Đoạn nghe nói bức tranh tường được vẽ bởi học sinh lớp 6.', ['the art teacher', 'Grade 6 students', 'local artists', 'parents'], 'The colourful mural in the main hall was designed and painted by Grade six students last spring.', True),
         Q('grammar', 'Type the past participle (V3) of “write”: “This book was _______ by a Vietnamese author.”', 'written', 'write → wrote → written.', None, '')
       ]),
     T(6, 'A2+', 'Conditions & Case Counting (Đếm trường hợp bằng tiếng Anh)',
@@ -572,7 +572,7 @@ ENGLISH_CATALOG = [
         Q('cases', 'Four teams play each other once in a tournament. How many matches are played in total?', '6', '3 + 2 + 1 = 6 trận.', None, ''),
         Q('listening', 'Listen to the subject rule: How many valid pairs of subjects can you choose?', '5', 'Tổng 6 cặp, loại 1 cặp (Art, Music) → 5 cặp.', ['4', '5', '6', '3'], 'You must choose two subjects from Physics, History, Art, and Music, but you cannot choose both Art and Music.', True),
         Q('cases', 'A password has 1 vowel from {A, E} followed by 1 EVEN digit from {1, 2, 3, 4}. How many passwords are possible?', '4', '2 nguyên âm × 2 chữ số chẵn (2, 4) = 4 mật khẩu.', None, ''),
-        Q('listening', 'Listen: At which times between 1 and 12 seconds do BOTH lights flash together?', '6s and 12s', 'Bội chung của 2 và 3 trong 1..12 là 6s và 12s.', ['6s only', '6s and 12s', '4s, 8s, 12s', '3s, 6s, 9s'], 'A red light flashes every two seconds and a blue light flashes every three seconds, starting together at zero seconds.', True),
+        Q('listening', 'Listen.\nAt which times between 1 and 12 seconds do BOTH lights flash together?', '6s and 12s', 'Bội chung của 2 và 3 trong 1..12 là 6s và 12s.', ['6s only', '6s and 12s', '4s, 8s, 12s', '3s, 6s, 9s'], 'A red light flashes every two seconds and a blue light flashes every three seconds, starting together at zero seconds.', True),
         Q('cases', 'Five runners A, B, C, D, E finish a race. A is neither first nor last. How many finishing positions can A take?', '3', 'Hạng 2, 3 hoặc 4 → 3 vị trí.', None, '')
       ]),
 
@@ -585,11 +585,11 @@ ENGLISH_CATALOG = [
       '“This is the museum where we saw the dinosaur skeleton.”',
       'This is the museum where we saw the dinosaur skeleton.', 'classroom',
       [
-        Q('grammar', 'Complete: “The boy _______ won the robotics contest is in Class 7B.”', 'who', 'Thay cho danh từ chỉ người (the boy) làm chủ ngữ → who.', ['which', 'who', 'where', 'whose'], ''),
-        Q('listening', 'Listen: Which room is the speaker describing?', 'the chemistry lab', 'Đoạn nghe nói căn phòng nơi học sinh làm thí nghiệm với kính bảo hộ.', ['the art studio', 'the chemistry lab', 'the music room', 'the canteen'], 'This is the room where students wear safety goggles and test different liquids in glass tubes.', True),
-        Q('grammar', 'Choose the correct sentence:', 'The laptop which I bought works fast.', 'Không lặp lại “it” sau bought.', ['The laptop which I bought it works fast.', 'The laptop who I bought works fast.', 'The laptop which I bought works fast.', 'The laptop where I bought works fast.'], ''),
+        Q('grammar', 'Complete the sentence.\n“The boy _______ won the robotics contest is in Class 7B.”', 'who', 'Thay cho danh từ chỉ người (the boy) làm chủ ngữ → who.', ['which', 'who', 'where', 'whose'], ''),
+        Q('listening', 'Listen.\nWhich room is the speaker describing?', 'the chemistry lab', 'Đoạn nghe nói căn phòng nơi học sinh làm thí nghiệm với kính bảo hộ.', ['the art studio', 'the chemistry lab', 'the music room', 'the canteen'], 'This is the room where students wear safety goggles and test different liquids in glass tubes.', True),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'The laptop which I bought works fast.', 'Không lặp lại “it” sau bought.', ['The laptop which I bought it works fast.', 'The laptop who I bought works fast.', 'The laptop which I bought works fast.', 'The laptop where I bought works fast.'], ''),
         Q('grammar', 'Complete (1 word): “That is the girl _______ brother plays for the city team.”', 'whose', 'Chỉ sở hữu (anh trai của cô gái đó) → whose.', None, ''),
-        Q('listening', 'Listen: Who gave Nam the astronomy book?', 'his uncle', 'Đoạn nghe nói chú của Nam (người làm việc ở đài thiên văn) đã tặng.', ['his dad', 'his teacher', 'his uncle', 'his friend'], 'Nam loves the astronomy book which was given to him by his uncle, who works at an observatory.', True),
+        Q('listening', 'Listen.\nWho gave Nam the astronomy book?', 'his uncle', 'Đoạn nghe nói chú của Nam (người làm việc ở đài thiên văn) đã tặng.', ['his dad', 'his teacher', 'his uncle', 'his friend'], 'Nam loves the astronomy book which was given to him by his uncle, who works at an observatory.', True),
         Q('grammar', 'Type “who”, “which”, or “where”: “Hoi An is a town _______ lanterns light up every evening.”', 'where', 'Chỉ nơi chốn (in which) → where.', None, '')
       ]),
     T(7, 'A2+', 'Past Continuous vs Past Simple (Hành động đang diễn ra & xen vào)',
@@ -600,10 +600,10 @@ ENGLISH_CATALOG = [
       '“I was walking to school when it started to rain.”',
       'I was walking to school when it started to rain.', 'weather',
       [
-        Q('grammar', 'Complete: “While Lan _______ dinner, the phone rang.”', 'was cooking', 'Hành động đang diễn ra trong quá khứ → was cooking.', ['cooked', 'was cooking', 'cooks', 'is cooking'], ''),
-        Q('listening', 'Listen: What was Ben doing when the fire alarm rang?', 'borrowing a book', 'Đoạn nghe nói Ben đang mượn sách ở quầy thư viện.', ['eating lunch', 'playing basketball', 'borrowing a book', 'taking a test'], 'When the fire alarm suddenly rang at ten fifteen, Ben was borrowing a book at the library desk.', True),
-        Q('grammar', 'Complete: “We were cycling home when a dog _______ across the road.”', 'ran', 'Hành động ngắn cắt ngang → quá khứ đơn ran.', ['runs', 'was running', 'ran', 'running'], ''),
-        Q('listening', 'Listen: Why didn’t Mia answer her phone at 7 PM?', 'she was practising piano', 'Cô ấy đang tập đàn piano nên không nghe thấy chuông.', ['she was sleeping', 'she was practising piano', 'her battery was dead', 'she left it at school'], 'Sorry I missed your call at seven. I was practising the piano and did not hear it ring.', True),
+        Q('grammar', 'Complete the sentence.\n“While Lan _______ dinner, the phone rang.”', 'was cooking', 'Hành động đang diễn ra trong quá khứ → was cooking.', ['cooked', 'was cooking', 'cooks', 'is cooking'], ''),
+        Q('listening', 'Listen.\nWhat was Ben doing when the fire alarm rang?', 'borrowing a book', 'Đoạn nghe nói Ben đang mượn sách ở quầy thư viện.', ['eating lunch', 'playing basketball', 'borrowing a book', 'taking a test'], 'When the fire alarm suddenly rang at ten fifteen, Ben was borrowing a book at the library desk.', True),
+        Q('grammar', 'Complete the sentence.\n“We were cycling home when a dog _______ across the road.”', 'ran', 'Hành động ngắn cắt ngang → quá khứ đơn ran.', ['runs', 'was running', 'ran', 'running'], ''),
+        Q('listening', 'Listen.\nWhy didn’t Mia answer her phone at 7 PM?', 'she was practising piano', 'Cô ấy đang tập đàn piano nên không nghe thấy chuông.', ['she was sleeping', 'she was practising piano', 'her battery was dead', 'she left it at school'], 'Sorry I missed your call at seven. I was practising the piano and did not hear it ring.', True),
         Q('grammar', 'Type 1 word: “_______ they were hiking, they spotted a rare bird.” (While / During)', 'While', 'Trước mệnh đề có chủ ngữ + động từ dùng While.', None, ''),
         Q('grammar', 'Type the past tense of “fall”: “He was climbing the ladder when he _______.”', 'fell', 'fall → fell.', None, '')
       ]),
@@ -616,9 +616,9 @@ ENGLISH_CATALOG = [
       'You may borrow up to three books at a time.', 'logic',
       [
         Q('reading', '“Unless it stops raining, the match will be cancelled.” It is still raining. What happens?', 'The match is cancelled', 'Trời không tạnh → trận đấu bị hủy.', ['The match is played', 'The match is cancelled', 'Not stated'], ''),
-        Q('listening', 'Listen: Who moved on to the second round?', 'Nam', 'Cả Linh và Hoa đều không qua; chỉ có Nam qua.', ['Linh', 'Hoa', 'Nam', 'all three'], 'Neither Linh nor Hoa passed the first round of the spelling bee, but Nam did.', True),
+        Q('listening', 'Listen.\nWho moved on to the second round?', 'Nam', 'Cả Linh và Hoa đều không qua; chỉ có Nam qua.', ['Linh', 'Hoa', 'Nam', 'all three'], 'Neither Linh nor Hoa passed the first round of the spelling bee, but Nam did.', True),
         Q('reading', '“You may borrow up to 3 books at a time.” Lan already has 2 books at home. How many MORE books can she borrow now?', '1', 'Tối đa 3 cuốn, đã có 2 → chỉ được mượn thêm 1.', None, ''),
-        Q('listening', 'Listen: How much does a student pay for the train ticket?', '90,000 VND', '120,000 giảm 25% còn 90,000 VND.', ['80,000 VND', '90,000 VND', '95,000 VND', '100,000 VND'], 'A standard train ticket costs one hundred twenty thousand dong. Students receive a twenty five percent discount.', True),
+        Q('listening', 'Listen.\nHow much does a student pay for the train ticket?', '90,000 VND', '120,000 giảm 25% còn 90,000 VND.', ['80,000 VND', '90,000 VND', '95,000 VND', '100,000 VND'], 'A standard train ticket costs one hundred twenty thousand dong. Students receive a twenty five percent discount.', True),
         Q('reading', '“All mammals are warm-blooded. Whales are mammals.” Which MUST be true?', 'Whales are warm-blooded', 'Cá voi thuộc nhóm động vật có vú → cá voi máu nóng.', ['All warm-blooded animals are whales', 'Whales are warm-blooded', 'Fish are warm-blooded'], ''),
         Q('reading', 'Four students finished a quiz. A scored higher than B. C scored lower than D. B scored higher than D. Who had the lowest score?', 'C', 'A > B > D > C → thấp nhất là C.', ['A', 'B', 'C', 'D'], '')
       ]),
@@ -630,11 +630,11 @@ ENGLISH_CATALOG = [
       '“Lan told me that she would arrive at six.”',
       'Lan told me that she would arrive at six.', 'classroom',
       [
-        Q('grammar', 'Choose the correct sentence:', 'She told me she was busy.', 'told + tân ngữ (me), không có to.', ['She told to me she was busy.', 'She said me she was busy.', 'She told me she was busy.', 'She tell me she was busy.'], ''),
-        Q('listening', 'Listen: What did the doctor advise Minh to do?', 'rest for two days', 'Đoạn nghe nói bác sĩ khuyên Minh nghỉ ngơi 2 ngày và uống nhiều nước.', ['run every morning', 'rest for two days', 'skip breakfast', 'go swimming'], 'Minh went to the clinic. The doctor told him that he should rest for two days and drink plenty of warm water.', True),
-        Q('grammar', 'Complete: “Tom said that he _______ swim when he was five.” (can → lùi thì)', 'could', 'Lùi thì của can là could.', ['can', 'could', 'will', 'may'], ''),
+        Q('grammar', 'Choose the grammatically correct sentence.', 'She told me she was busy.', 'told + tân ngữ (me), không có to.', ['She told to me she was busy.', 'She said me she was busy.', 'She told me she was busy.', 'She tell me she was busy.'], ''),
+        Q('listening', 'Listen.\nWhat did the doctor advise Minh to do?', 'rest for two days', 'Đoạn nghe nói bác sĩ khuyên Minh nghỉ ngơi 2 ngày và uống nhiều nước.', ['run every morning', 'rest for two days', 'skip breakfast', 'go swimming'], 'Minh went to the clinic. The doctor told him that he should rest for two days and drink plenty of warm water.', True),
+        Q('grammar', 'Complete the sentence.\n“Tom said that he _______ swim when he was five.” (can → lùi thì)', 'could', 'Lùi thì của can là could.', ['can', 'could', 'will', 'may'], ''),
         Q('grammar', 'Sentence Transformation (1 word): “I will call you,” Hoa said. → Hoa said she _______ call me.', 'would', 'Lùi thì của will là would.', None, ''),
-        Q('listening', 'Listen: Why did Coach cancel Friday’s training?', 'the field is flooded', 'Sân tập bị ngập nước sau cơn mưa lớn.', ['Coach is travelling', 'the field is flooded', 'it is a holiday', 'the lights broke'], 'Coach sent a message saying that Friday training was cancelled because the football field was flooded.', True),
+        Q('listening', 'Listen.\nWhy did Coach cancel Friday’s training?', 'the field is flooded', 'Sân tập bị ngập nước sau cơn mưa lớn.', ['Coach is travelling', 'the field is flooded', 'it is a holiday', 'the lights broke'], 'Coach sent a message saying that Friday training was cancelled because the football field was flooded.', True),
         Q('grammar', 'Type “said” or “told”: “My teacher _______ us to check our spelling carefully.”', 'told', 'Có tân ngữ “us” ngay sau → dùng told.', None, '')
       ]),
     T(7, 'A2+', 'Open Cloze & Prepositions (Điền từ đoạn ngắn kiểu KET/PET)',
@@ -647,9 +647,9 @@ ENGLISH_CATALOG = [
       [
         Q('grammar', 'Complete (1 word): “My cousin is very interested _______ astronomy.”', 'in', 'Cụm cố định: interested in.', None, ''),
         Q('grammar', 'Complete (1 word): “Da Lat is famous _______ its cool climate and flowers.”', 'for', 'Cụm cố định: famous for.', None, ''),
-        Q('listening', 'Listen: What is Lucy especially good at?', 'designing posters', 'Đoạn nghe nói Lucy rất giỏi thiết kế áp phích.', ['playing drums', 'designing posters', 'baking bread', 'fixing bikes'], 'In our school club, Nam writes the articles, while Lucy is really good at designing posters.', True),
-        Q('grammar', 'Complete: “We are looking forward to _______ you next week.”', 'seeing', 'Sau look forward to dùng V-ing → seeing.', ['see', 'seeing', 'saw', 'seen'], ''),
-        Q('listening', 'Listen: What are the parents proud of?', 'the team’s teamwork', 'Đoạn nghe nói phụ huynh tự hào về tinh thần đồng đội của cả nhóm.', ['the trophy only', 'the team’s teamwork', 'the new uniforms', 'the bus driver'], 'Even though our team came second, our parents said they were proud of our teamwork.', True),
+        Q('listening', 'Listen.\nWhat is Lucy especially good at?', 'designing posters', 'Đoạn nghe nói Lucy rất giỏi thiết kế áp phích.', ['playing drums', 'designing posters', 'baking bread', 'fixing bikes'], 'In our school club, Nam writes the articles, while Lucy is really good at designing posters.', True),
+        Q('grammar', 'Complete the sentence.\n“We are looking forward to _______ you next week.”', 'seeing', 'Sau look forward to dùng V-ing → seeing.', ['see', 'seeing', 'saw', 'seen'], ''),
+        Q('listening', 'Listen.\nWhat are the parents proud of?', 'the team’s teamwork', 'Đoạn nghe nói phụ huynh tự hào về tinh thần đồng đội của cả nhóm.', ['the trophy only', 'the team’s teamwork', 'the new uniforms', 'the bus driver'], 'Even though our team came second, our parents said they were proud of our teamwork.', True),
         Q('grammar', 'Complete (1 word): “Please take care _______ your little brother.”', 'of', 'Cụm cố định: take care of.', None, '')
       ]),
     T(7, 'A2+', 'Route & Constraint Cases (Xét đủ trường hợp lịch & mã)',
@@ -663,8 +663,8 @@ ENGLISH_CATALOG = [
         Q('reading', 'A meeting can be on Mon, Tue, Wed, or Thu. Mr. Binh is busy on Mon and Wed. Ms. Lan cannot meet on Thu. Which day works for BOTH?', 'Tuesday', 'Loại Mon, Wed, Thu chỉ còn Tuesday.', ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], ''),
         Q('cases', 'A café offers 3 sizes (S, M, L) and 2 temperatures (hot, iced). Iced is not available in size S. How many drink options exist?', '5', 'Hot có 3 cỡ, Iced có 2 cỡ → 5 lựa chọn.', None, ''),
         Q('listening', 'Listen to the PIN rule: How many valid 3-digit PINs have 1 next to 2?', '4', 'Gộp (1,2) có 2 thứ tự (12, 21), xếp với 3 có 2 vị trí → 4 PIN.', ['2', '3', '4', '6'], 'Make a three-digit PIN using one, two, and three with no repeated digits, such that one is next to two.', True),
-        Q('cases', 'You flip two coins. How many outcomes have AT LEAST ONE head?', '3', 'HH, HT, TH → 3 kết quả.', None, ''),
-        Q('listening', 'Listen: How many 3-letter codes from {X, Y, Z} (repeats allowed) start with X and end with Z?', '3', 'Ký tự giữa có 3 lựa chọn (X, Y, Z) → 3 mã.', ['1', '3', '6', '9'], 'Form three-letter codes using X, Y, and Z where letters may repeat, starting with X and ending with Z.', True),
+        Q('cases', 'You flip two coins. How many outcomes have at least one head?', '3', 'HH, HT, TH → 3 kết quả.', None, ''),
+        Q('listening', 'Listen.\nHow many 3-letter codes from {X, Y, Z} (repeats allowed) start with X and end with Z?', '3', 'Ký tự giữa có 3 lựa chọn (X, Y, Z) → 3 mã.', ['1', '3', '6', '9'], 'Form three-letter codes using X, Y, and Z where letters may repeat, starting with X and ending with Z.', True),
         Q('cases', 'From {A, B, C, D}, choose 2 letters where order does NOT matter. How many pairs exist?', '6', 'AB, AC, AD, BC, BD, CD → 6 cặp.', None, '')
       ]),
 
@@ -677,11 +677,11 @@ ENGLISH_CATALOG = [
       '“If our town had more bike lanes, more students would cycle to school.”',
       'If our town had more bike lanes, more students would cycle to school.', 'grid',
       [
-        Q('grammar', 'Complete: “If I _______ you, I would start revising early.”', 'were', 'Câu điều kiện loại 2 dùng were cho lời khuyên “If I were you”.', ['am', 'was', 'were', 'will be'], ''),
-        Q('listening', 'Listen: What would Minh build if he won the science grant?', 'a solar water filter', 'Đoạn nghe nói Minh muốn chế tạo máy lọc nước chạy bằng năng lượng mặt trời.', ['a flying car', 'a solar water filter', 'a robot dog', 'a new gym'], 'If Minh won the youth science grant, he would build a low-cost solar water filter for rural villages.', True),
-        Q('grammar', 'Complete: “She would travel to Japan if she _______ enough money.”', 'had', 'Mệnh đề If loại 2 chia quá khứ đơn → had.', ['has', 'had', 'will have', 'would have'], ''),
+        Q('grammar', 'Complete the sentence.\n“If I _______ you, I would start revising early.”', 'were', 'Câu điều kiện loại 2 dùng were cho lời khuyên “If I were you”.', ['am', 'was', 'were', 'will be'], ''),
+        Q('listening', 'Listen.\nWhat would Minh build if he won the science grant?', 'a solar water filter', 'Đoạn nghe nói Minh muốn chế tạo máy lọc nước chạy bằng năng lượng mặt trời.', ['a flying car', 'a solar water filter', 'a robot dog', 'a new gym'], 'If Minh won the youth science grant, he would build a low-cost solar water filter for rural villages.', True),
+        Q('grammar', 'Complete the sentence.\n“She would travel to Japan if she _______ enough money.”', 'had', 'Mệnh đề If loại 2 chia quá khứ đơn → had.', ['has', 'had', 'will have', 'would have'], ''),
         Q('grammar', 'Sentence Transformation (2 words): “I don’t have a map, so I can’t find the trail.” → If I had a map, I _______ the trail.', 'could find|would find', 'Điều kiện loại 2: could find / would find.', None, ''),
-        Q('listening', 'Listen: Why doesn’t Lan join the evening art class?', 'she lives too far away', 'Cô ấy nói nếu sống gần hơn thì đã tham gia.', ['it is too expensive', 'she lives too far away', 'she dislikes painting', 'it is full'], 'Lan says she would definitely join the evening art class if she did not live so far from the centre.', True),
+        Q('listening', 'Listen.\nWhy doesn’t Lan join the evening art class?', 'she lives too far away', 'Cô ấy nói nếu sống gần hơn thì đã tham gia.', ['it is too expensive', 'she lives too far away', 'she dislikes painting', 'it is full'], 'Lan says she would definitely join the evening art class if she did not live so far from the centre.', True),
         Q('grammar', 'Type 1 word: “If he _______ harder, he would pass the exam.” (study)', 'studied', 'Quá khứ đơn của study là studied.', None, '')
       ]),
     T(8, 'B1', 'Contrast & Concession (Although / Despite / In spite of)',
@@ -692,11 +692,11 @@ ENGLISH_CATALOG = [
       '“Despite having the lowest budget, Team B built the fastest robot.”',
       'Despite having the lowest budget, Team B built the fastest robot.', 'logic',
       [
-        Q('grammar', 'Complete: “_______ the heavy traffic, we reached the airport on time.”', 'Despite', 'Trước cụm danh từ (the heavy traffic) dùng Despite.', ['Although', 'Despite', 'Despite of', 'Even though'], ''),
-        Q('listening', 'Listen: Did Nam arrive before the school bell?', 'yes', 'Dù xe buýt trễ 15 phút, Nam vẫn đến trước giờ chuông reo.', ['yes', 'no', 'not stated'], 'Although the bus was fifteen minutes late this morning, Nam still arrived five minutes before the bell.', True),
+        Q('grammar', 'Complete the sentence.\n“_______ the heavy traffic, we reached the airport on time.”', 'Despite', 'Trước cụm danh từ (the heavy traffic) dùng Despite.', ['Although', 'Despite', 'Despite of', 'Even though'], ''),
+        Q('listening', 'Listen.\nDid Nam arrive before the school bell?', 'yes', 'Dù xe buýt trễ 15 phút, Nam vẫn đến trước giờ chuông reo.', ['yes', 'no', 'not stated'], 'Although the bus was fifteen minutes late this morning, Nam still arrived five minutes before the bell.', True),
         Q('grammar', 'Sentence Transformation (1 word): “Although it was noisy, she concentrated well.” → _______ the noise, she concentrated well.', 'Despite', 'Chuyển mệnh đề sang cụm danh từ dùng Despite.', None, ''),
         Q('reading', '“Despite having the lowest budget, Team B built the fastest robot.” Which statement is TRUE?', 'Team B’s robot was the fastest', 'Đội B có robot nhanh nhất dù ngân sách thấp nhất.', ['Team B had the most money', 'Team B’s robot was the fastest', 'Team B lost the contest'], ''),
-        Q('listening', 'Listen: What is the main drawback of the new café?', 'limited seating', 'Đồ uống ngon và rẻ nhưng ít chỗ ngồi.', ['high prices', 'rude staff', 'limited seating', 'poor lighting'], 'Even though the new café serves great tea at low prices, it has very limited seating during lunch hours.', True),
+        Q('listening', 'Listen.\nWhat is the main drawback of the new café?', 'limited seating', 'Đồ uống ngon và rẻ nhưng ít chỗ ngồi.', ['high prices', 'rude staff', 'limited seating', 'poor lighting'], 'Even though the new café serves great tea at low prices, it has very limited seating during lunch hours.', True),
         Q('grammar', 'Type 2 words: “In _______ _______ his injury, he finished the race.”', 'spite of', 'Cụm cố định: In spite of.', None, '')
       ]),
     T(8, 'B1', 'Gerunds vs Infinitives (V-ing và To-V)',
@@ -707,11 +707,11 @@ ENGLISH_CATALOG = [
       '“We avoided driving through the centre during rush hour.”',
       'We avoided driving through the centre during rush hour.', 'classroom',
       [
-        Q('grammar', 'Complete: “The doctor suggested _______ more vegetables every day.”', 'eating', 'Sau suggest dùng V-ing → eating.', ['eat', 'to eat', 'eating', 'ate'], ''),
-        Q('grammar', 'Complete: “They managed _______ the broken bridge before dark.”', 'to repair', 'Sau manage dùng to-V → to repair.', ['repair', 'repairing', 'to repair', 'repaired'], ''),
-        Q('listening', 'Listen: What did Hoa refuse to do?', 'share her password', 'Cô ấy từ chối chia sẻ mật khẩu tài khoản.', ['lend a pen', 'share her password', 'join the club', 'open the door'], 'When a stranger asked for her account details online, Hoa wisely refused to share her password.', True),
+        Q('grammar', 'Complete the sentence.\n“The doctor suggested _______ more vegetables every day.”', 'eating', 'Sau suggest dùng V-ing → eating.', ['eat', 'to eat', 'eating', 'ate'], ''),
+        Q('grammar', 'Complete the sentence.\n“They managed _______ the broken bridge before dark.”', 'to repair', 'Sau manage dùng to-V → to repair.', ['repair', 'repairing', 'to repair', 'repaired'], ''),
+        Q('listening', 'Listen.\nWhat did Hoa refuse to do?', 'share her password', 'Cô ấy từ chối chia sẻ mật khẩu tài khoản.', ['lend a pen', 'share her password', 'join the club', 'open the door'], 'When a stranger asked for her account details online, Hoa wisely refused to share her password.', True),
         Q('grammar', 'Choose the right meaning: “He stopped to buy some water.”', 'He paused his walk in order to buy water.', 'stop + to-V = dừng việc đang làm để làm việc khác.', ['He never buys water anymore.', 'He paused his walk in order to buy water.', 'He forgot to buy water.'], ''),
-        Q('listening', 'Listen: What does the librarian remind students to avoid?', 'folding page corners', 'Thủ thư nhắc học sinh tránh gấp góc trang sách.', ['borrowing comics', 'folding page corners', 'using bookmarks', 'reading quietly'], 'Please use a bookmark and avoid folding the corners of library books.', True),
+        Q('listening', 'Listen.\nWhat does the librarian remind students to avoid?', 'folding page corners', 'Thủ thư nhắc học sinh tránh gấp góc trang sách.', ['borrowing comics', 'folding page corners', 'using bookmarks', 'reading quietly'], 'Please use a bookmark and avoid folding the corners of library books.', True),
         Q('grammar', 'Type the correct form of “wait”: “Do you mind _______ for five minutes?”', 'waiting', 'Sau mind dùng V-ing → waiting.', None, '')
       ]),
     T(8, 'B1', 'Phrasal Verbs in Context (Cụm động từ thường gặp)',
@@ -723,9 +723,9 @@ ENGLISH_CATALOG = [
       'We had to call off the outdoor concert because of the storm.', 'boxes',
       [
         Q('vocab', '“We had to _______ the outdoor concert because of the storm.” (hủy bỏ)', 'call off', 'call off = hủy bỏ (cancel).', ['call off', 'look up', 'turn on', 'put up with'], ''),
-        Q('listening', 'Listen: Why did the bakery close early today?', 'it ran out of flour', 'Tiệm bánh hết sạch bột mì từ 3 giờ chiều.', ['the oven broke', 'it ran out of flour', 'the staff went on holiday', 'the street flooded'], 'Sorry everyone, we have to close early at three PM because we completely ran out of flour.', True),
+        Q('listening', 'Listen.\nWhy did the bakery close early today?', 'it ran out of flour', 'Tiệm bánh hết sạch bột mì từ 3 giờ chiều.', ['the oven broke', 'it ran out of flour', 'the staff went on holiday', 'the street flooded'], 'Sorry everyone, we have to close early at three PM because we completely ran out of flour.', True),
         Q('vocab', '“He _______ the job offer because the office was too far away.” (từ chối)', 'turned down', 'turn down = từ chối (refuse).', ['turned up', 'turned down', 'put off', 'set up'], ''),
-        Q('listening', 'Listen: Was the science fair cancelled or postponed?', 'postponed', 'Đoạn nghe dùng “put off until next Friday” = hoãn lại.', ['cancelled', 'postponed', 'moved online', 'not stated'], 'Good news: the science fair has not been cancelled, just put off until next Friday.', True),
+        Q('listening', 'Listen.\nWas the science fair cancelled or postponed?', 'postponed', 'Đoạn nghe dùng “put off until next Friday” = hoãn lại.', ['cancelled', 'postponed', 'moved online', 'not stated'], 'Good news: the science fair has not been cancelled, just put off until next Friday.', True),
         Q('vocab', 'Complete (2 words): “If you don’t know a word, _______ it _______ in a dictionary.” (tra cứu)', 'look up', 'look up = tra cứu.', ['look up', 'give up', 'take off', 'put out'], ''),
         Q('grammar', 'Type the 2-word phrasal verb meaning “hoãn lại” (put ___):', 'put off', 'put off = postpone (hoãn lại).', None, '')
       ]),
@@ -738,9 +738,9 @@ ENGLISH_CATALOG = [
       'Only green-pass members can enter Lab two.', 'logic',
       [
         Q('reading', '“If a number is divisible by 6, it is divisible by 3.” Number N is divisible by 3. Must N be divisible by 6?', 'No (e.g., 9)', 'Phản ví dụ: 9 chia hết cho 3 nhưng không chia hết cho 6.', ['Yes, always', 'No (e.g., 9)', 'Only if N is odd'], ''),
-        Q('listening', 'Listen: How many students did NOT choose Science?', '80', '60% của 200 là 120 chọn Science → 80 học sinh không chọn.', ['60', '80', '120', '140'], 'In a survey of two hundred students, sixty percent chose Science as their favourite subject.', True),
+        Q('listening', 'Listen.\nHow many students did NOT choose Science?', '80', '60% của 200 là 120 chọn Science → 80 học sinh không chọn.', ['60', '80', '120', '140'], 'In a survey of two hundred students, sixty percent chose Science as their favourite subject.', True),
         Q('reading', 'Which sentence is a verifiable FACT rather than an OPINION?', 'Water boils at 100°C at sea level.', 'Nhiệt độ sôi của nước ở mực nước biển là sự thật khoa học đo được.', ['Winter is the best season.', 'Water boils at 100°C at sea level.', 'Math is more fun than History.', 'Blue is prettier than green.'], ''),
-        Q('listening', 'Listen: Can Mai enter Lab 2 today?', 'no', 'Chỉ thành viên thẻ xanh lá mới được vào; Mai có thẻ xanh dương.', ['yes', 'no', 'only with a friend'], 'Only members with a green pass can enter Lab two. Mai has a blue pass.', True),
+        Q('listening', 'Listen.\nCan Mai enter Lab 2 today?', 'no', 'Chỉ thành viên thẻ xanh lá mới được vào; Mai có thẻ xanh dương.', ['yes', 'no', 'only with a friend'], 'Only members with a green pass can enter Lab two. Mai has a blue pass.', True),
         Q('reading', 'Three facts: (1) The laptop is on the desk. (2) The desk is in Room B. (3) Room A is locked. Where is the laptop?', 'Room B', 'Laptop trên bàn, bàn ở Room B → Laptop ở Room B.', ['Room A', 'Room B', 'Not stated'], ''),
         Q('reading', 'Find the smallest positive integer that is divisible by 3 but NOT divisible by 6:', '3', '3 chia hết cho 3 nhưng không chia hết cho 6.', None, '')
       ]),
@@ -756,7 +756,7 @@ ENGLISH_CATALOG = [
         Q('cases', 'From 3 girls and 2 boys, choose a team of 2 with AT LEAST 1 boy. How many teams are possible?', '7', 'Tổng C(5,2) = 10 trừ C(3,2) = 3 đội toàn nữ → 7 đội.', None, ''),
         Q('listening', 'Listen to the class language data: How many students take BOTH French and Spanish?', '5', 'Số bạn học ít nhất 1 ngôn ngữ: 25 − 4 = 21 → học cả hai: 14 + 12 − 21 = 5.', None, 'In a class of twenty five students, fourteen take French, twelve take Spanish, and four take neither language.', True),
         Q('cases', 'You roll two 6-sided dice. How many outcomes give a sum of 7?', '6', '(1,6), (2,5), (3,4), (4,3), (5,2), (6,1) → 6 kết quả.', None, ''),
-        Q('listening', 'Listen: How many valid project orders exist for steps P, Q, R, S?', '2', 'P đầu, S cuối → Q và R đổi chỗ ở giữa có 2 cách.', ['2', '4', '6', '12'], 'A four-step project has steps P, Q, R, and S. Step P must be first and step S must be last.', True),
+        Q('listening', 'Listen.\nHow many valid project orders exist for steps P, Q, R, S?', '2', 'P đầu, S cuối → Q và R đổi chỗ ở giữa có 2 cách.', ['2', '4', '6', '12'], 'A four-step project has steps P, Q, R, and S. Step P must be first and step S must be last.', True),
         Q('cases', 'A committee of 3 is chosen from {A, B, C, D, E}. If A MUST be included, how many committees are possible?', '6', 'Chọn 2 từ 4 người còn lại: C(4,2) = 6.', None, '')
       ]),
 
@@ -769,12 +769,12 @@ ENGLISH_CATALOG = [
       '“Not only did he win the race, but he also broke the record.”',
       'Not only did he win the race, but he also broke the record.', 'classroom',
       [
-        Q('grammar', 'Complete: “Hardly _______ the room when the alarm went off.”', 'had she entered', 'Cấu trúc đảo ngữ quá khứ hoàn thành: Hardly + had + S + V3.', ['she had entered', 'had she entered', 'did she entered', 'has she entered'], ''),
-        Q('grammar', 'Complete: “No sooner had we arrived _______ it started pouring.”', 'than', 'No sooner luôn đi với than.', ['when', 'than', 'that', 'then'], ''),
+        Q('grammar', 'Complete the sentence.\n“Hardly _______ the room when the alarm went off.”', 'had she entered', 'Cấu trúc đảo ngữ quá khứ hoàn thành: Hardly + had + S + V3.', ['she had entered', 'had she entered', 'did she entered', 'has she entered'], ''),
+        Q('grammar', 'Complete the sentence.\n“No sooner had we arrived _______ it started pouring.”', 'than', 'No sooner luôn đi với than.', ['when', 'than', 'that', 'then'], ''),
         Q('listening', 'Listen to the news report: What happened right after the bridge opened?', 'traffic jams dropped sharply', 'Ngay sau khi cầu mở, ùn tắc giao thông giảm mạnh.', ['a storm hit the river', 'traffic jams dropped sharply', 'tolls doubled', 'buses stopped'], 'No sooner had the new riverside bridge opened than morning traffic jams dropped by nearly forty percent.', True),
         Q('grammar', 'Sentence Transformation (3 words): “I have never seen such a clear night sky.” → Never _______ such a clear night sky.', 'have I seen', 'Đảo ngữ hiện tại hoàn thành: Never + have + I + seen.', None, ''),
         Q('grammar', 'Sentence Transformation (2 words): “He only realized his mistake after he got home.” → Only after getting home _______ realize his mistake.', 'did he', 'Đảo ngữ ở mệnh đề chính: did he.', None, ''),
-        Q('listening', 'Listen: Which two achievements did Linh earn?', 'top score and best essay', 'Đoạn nghe dùng “Not only... but also...” nêu cả điểm cao nhất lẫn bài luận xuất sắc nhất.', ['top score and best essay', 'gold medal and scholarship', 'first prize and a laptop', 'best speaker and captain'], 'Not only did Linh achieve the top score in Math, but she also won the award for the best English essay.', True)
+        Q('listening', 'Listen.\nWhich two achievements did Linh earn?', 'top score and best essay', 'Đoạn nghe dùng “Not only... but also...” nêu cả điểm cao nhất lẫn bài luận xuất sắc nhất.', ['top score and best essay', 'gold medal and scholarship', 'first prize and a laptop', 'best speaker and captain'], 'Not only did Linh achieve the top score in Math, but she also won the award for the best English essay.', True)
       ]),
     T(9, 'B1+', 'Advanced Word Formation (Cấu tạo từ trình độ B2/Chuyên Anh)',
       'Biến đổi từ có tiền tố phủ định (un-, in-, ir-, dis-) và hậu tố học thuật (-tion, -ity, -able, -ive).',
@@ -786,10 +786,10 @@ ENGLISH_CATALOG = [
       [
         Q('grammar', 'Word Formation (1 word): “Public transport here is remarkably _______; trains almost never run late.” (RELY)', 'reliable', 'Cần tính từ nghĩa tích cực → reliable.', None, ''),
         Q('grammar', 'Word Formation (1 word): “Leaving a campfire unattended is completely _______.” (RESPONSIBLE)', 'irresponsible', 'Nghĩa tiêu cực + tính từ bắt đầu bằng r → tiền tố ir- → irresponsible.', None, ''),
-        Q('listening', 'Listen: Why was the first draft rejected?', 'it contained inaccurate figures', 'Bản nháp đầu có số liệu thiếu chính xác (inaccurate figures).', ['it was too short', 'it contained inaccurate figures', 'it arrived late', 'it had no title'], 'The editor rejected the first draft because several tables contained inaccurate figures that needed verification.', True),
+        Q('listening', 'Listen.\nWhy was the first draft rejected?', 'it contained inaccurate figures', 'Bản nháp đầu có số liệu thiếu chính xác (inaccurate figures).', ['it was too short', 'it contained inaccurate figures', 'it arrived late', 'it had no title'], 'The editor rejected the first draft because several tables contained inaccurate figures that needed verification.', True),
         Q('grammar', 'Word Formation (1 word): “Solar and wind power are _______ energy sources.” (SUSTAIN)', 'sustainable', 'Tính từ mang nghĩa bền vững → sustainable.', None, ''),
         Q('grammar', 'Word Formation (1 word): “The magician’s sudden _______ amazed the audience.” (APPEAR — nghĩa biến mất)', 'disappearance', 'Danh từ mang nghĩa sự biến mất → disappearance.', None, ''),
-        Q('listening', 'Listen: What quality does the manager value most in new hires?', 'adaptability', 'Đoạn nghe nhấn mạnh khả năng thích nghi (adaptability).', ['speed', 'adaptability', 'experience only', 'height'], 'Skills can be taught quickly, so what I value most in new team members is their adaptability.', True)
+        Q('listening', 'Listen.\nWhat quality does the manager value most in new hires?', 'adaptability', 'Đoạn nghe nhấn mạnh khả năng thích nghi (adaptability).', ['speed', 'adaptability', 'experience only', 'height'], 'Skills can be taught quickly, so what I value most in new team members is their adaptability.', True)
       ]),
     T(9, 'B1+', 'Wish, Regret & Third Conditional (Điều kiện loại 3 & Câu ước)',
       'Diễn đạt điều trái với quá khứ bằng “If + had V3, would have V3” và “wish + had V3”.',
@@ -799,11 +799,11 @@ ENGLISH_CATALOG = [
       '“I wish I had brought my umbrella yesterday.”',
       'I wish I had brought my umbrella yesterday.', 'weather',
       [
-        Q('grammar', 'Complete: “If she _______ earlier, she wouldn’t have missed the flight.”', 'had left', 'Điều kiện loại 3: If + had + V3 → had left.', ['left', 'had left', 'would leave', 'has left'], ''),
-        Q('listening', 'Listen: What does Tom regret about the exam?', 'not checking his final answers', 'Tom ước mình đã kiểm tra lại đáp án cuối cùng.', ['sleeping too late', 'not checking his final answers', 'forgetting his pen', 'skipping breakfast'], 'Tom said he wished he had spent five extra minutes checking his final answers instead of rushing out.', True),
+        Q('grammar', 'Complete the sentence.\n“If she _______ earlier, she wouldn’t have missed the flight.”', 'had left', 'Điều kiện loại 3: If + had + V3 → had left.', ['left', 'had left', 'would leave', 'has left'], ''),
+        Q('listening', 'Listen.\nWhat does Tom regret about the exam?', 'not checking his final answers', 'Tom ước mình đã kiểm tra lại đáp án cuối cùng.', ['sleeping too late', 'not checking his final answers', 'forgetting his pen', 'skipping breakfast'], 'Tom said he wished he had spent five extra minutes checking his final answers instead of rushing out.', True),
         Q('grammar', 'Sentence Transformation (2 words): “I didn’t save the file, so I lost my work.” → If I _______ the file, I wouldn’t have lost my work.', 'had saved', 'Chuyển thành điều kiện loại 3: had saved.', None, ''),
-        Q('grammar', 'Complete: “I wish I _______ spoken so harshly to him yesterday.”', 'hadn’t', 'Ước trái quá khứ (đã nói gay gắt → ước đã không nói) → hadn’t.', ['didn’t', 'hadn’t', 'wouldn’t', 'haven’t'], ''),
-        Q('listening', 'Listen: Why did the experiment fail?', 'they heated the liquid too fast', 'Nếu họ đun chậm hơn thì thí nghiệm đã thành công.', ['the glass cracked', 'they heated the liquid too fast', 'they forgot the salt', 'the timer broke'], 'If the students had heated the solution more slowly, the crystals would have formed properly.', True),
+        Q('grammar', 'Complete the sentence.\n“I wish I _______ spoken so harshly to him yesterday.”', 'hadn’t', 'Ước trái quá khứ (đã nói gay gắt → ước đã không nói) → hadn’t.', ['didn’t', 'hadn’t', 'wouldn’t', 'haven’t'], ''),
+        Q('listening', 'Listen.\nWhy did the experiment fail?', 'they heated the liquid too fast', 'Nếu họ đun chậm hơn thì thí nghiệm đã thành công.', ['the glass cracked', 'they heated the liquid too fast', 'they forgot the salt', 'the timer broke'], 'If the students had heated the solution more slowly, the crystals would have formed properly.', True),
         Q('grammar', 'Type 2 words: “If they had trained harder, they _______ _______ won the final.”', 'would have', 'Vế chính điều kiện loại 3: would have + V3.', None, '')
       ]),
     T(9, 'B1+', 'Critical Reading & Contrapositives (Đọc suy luận logic)',
@@ -814,7 +814,7 @@ ENGLISH_CATALOG = [
       '“Only B2 holders may skip the test. Lan skipped it → Lan has a B2 certificate.”',
       'Only B2 holders may skip the placement test.', 'logic',
       [
-        Q('reading', '“Every applicant who scored above 85 was invited to an interview. Minh was not invited.” What MUST be true?', 'Minh scored 85 or below', 'Phản đảo: không được mời ⇒ không đạt trên 85 (tức ≤ 85).', ['Minh scored 85 or below', 'Minh missed the deadline', 'Minh scored above 85'], ''),
+        Q('reading', '“Every applicant who scored above 85 was invited to an interview. Minh was not invited.” What must be true?', 'Minh scored 85 or below', 'Phản đảo: không được mời ⇒ không đạt trên 85 (tức ≤ 85).', ['Minh scored 85 or below', 'Minh missed the deadline', 'Minh scored above 85'], ''),
         Q('reading', '“If the battery is dead, the phone will not turn on.” The phone does not turn on. Is the battery definitely dead?', 'No, there could be another cause', 'Không thể khẳng định ngược — có thể do hỏng nút nguồn hoặc phần cứng.', ['Yes, definitely', 'No, there could be another cause', 'Only on Mondays'], ''),
         Q('listening', 'Listen to the energy report: Which statement is supported?', 'Solar energy grew faster than coal', 'Mặt trời tăng 30%, than đi ngang → mặt trời tăng nhanh hơn.', ['Coal use dropped by 30%', 'Solar energy grew faster than coal', 'Coal is no longer used', 'Solar is cheaper than water'], 'According to last year’s energy report, solar power usage rose by thirty percent, while coal consumption remained flat.', True),
         Q('reading', '“Only students with a B2 certificate may skip the placement test.” Lan skipped the placement test. What is certain?', 'Lan has a B2 certificate', 'Điều kiện cần để được miễn là có B2.', ['Lan has a B2 certificate', 'Lan failed the test', 'Lan is in grade 10'], ''),
@@ -831,9 +831,9 @@ ENGLISH_CATALOG = [
       [
         Q('grammar', 'Sentence Transformation (2 words): “She is much faster than her brother.” → Her brother is nowhere _______ fast as she is.', 'near as', 'Cụm cố định: nowhere near as + adj + as.', None, ''),
         Q('grammar', 'Sentence Transformation (2 words): “People think the cave is 2,000 years old.” → The cave is _______ be 2,000 years old.', 'thought to', 'Bị động tường thuật: is thought to + V.', None, ''),
-        Q('listening', 'Listen: What does the idiom “once in a blue moon” mean in Nam’s sentence?', 'very rarely', '“once in a blue moon” = rất hiếm khi.', ['every night', 'very rarely', 'during a storm', 'very loudly'], 'Nam lives abroad now, so he only visits his hometown once in a blue moon.', True),
-        Q('grammar', 'Complete: “The new bridge is _______ near as wide as the old one.”', 'nowhere', 'nowhere near as... as.', ['nothing', 'nowhere', 'never', 'none'], ''),
-        Q('listening', 'Listen: Did the team give up when it started raining?', 'no', '“come rain or shine” = dù mưa hay nắng vẫn tổ chức.', ['yes', 'no', 'not stated'], 'The organizers promised that the charity run would take place on Sunday, come rain or shine.', True),
+        Q('listening', 'Listen.\nWhat does the idiom “once in a blue moon” mean in Nam’s sentence?', 'very rarely', '“once in a blue moon” = rất hiếm khi.', ['every night', 'very rarely', 'during a storm', 'very loudly'], 'Nam lives abroad now, so he only visits his hometown once in a blue moon.', True),
+        Q('grammar', 'Complete the sentence.\n“The new bridge is _______ near as wide as the old one.”', 'nowhere', 'nowhere near as... as.', ['nothing', 'nowhere', 'never', 'none'], ''),
+        Q('listening', 'Listen.\nDid the team give up when it started raining?', 'no', '“come rain or shine” = dù mưa hay nắng vẫn tổ chức.', ['yes', 'no', 'not stated'], 'The organizers promised that the charity run would take place on Sunday, come rain or shine.', True),
         Q('grammar', 'Sentence Transformation (1 word): “He found it hard to solve the last problem.” → He had difficulty _______ the last problem.', 'solving', 'have difficulty + V-ing → solving.', None, '')
       ]),
     T(9, 'B1+', 'Exam Logic & Case Exhaustion (Xét đủ trường hợp ôn vào 10)',
@@ -847,7 +847,7 @@ ENGLISH_CATALOG = [
         Q('cases', 'Four speakers (A, B, C, D) speak in order. A cannot be first, and D must speak right after B. How many valid orders exist?', '4', 'Gộp (B,D) thành khối X; 6 hoán vị của {X, A, C} trừ 2 hoán vị A đầu → 4 cách.', ['3', '4', '6', '8'], ''),
         Q('cases', 'Three students sit in a row of 5 chairs. How many ways can they sit if NO two students sit next to each other?', '6', 'Chỉ có 1 bộ ba ghế không kề nhau là {1, 3, 5} → 3! = 6 cách.', None, ''),
         Q('listening', 'Listen to the club election rule: How many (president, secretary) pairs are possible?', '12', '4 cách chọn chủ tịch × 3 cách chọn thư ký = 12 cặp.', None, 'A debate club chooses one president and one secretary from four different candidates.', True),
-        Q('cases', 'How many subsets of {A, B, C} contain AT LEAST ONE element?', '7', '2³ − 1 = 7 tập con khác rỗng.', None, ''),
+        Q('cases', 'How many subsets of {A, B, C} contain at least one element?', '7', '2³ − 1 = 7 tập con khác rỗng.', None, ''),
         Q('listening', 'Listen to the exam slot rule: How many pairs of NON-CONSECUTIVE slots work?', '3', '(8,10), (8,11), (9,11) → 3 cặp.', ['2', '3', '4', '6'], 'You have one-hour slots at eight, nine, ten, and eleven o clock, and need two non-consecutive slots.', True),
         Q('cases', 'A 2-digit lock uses DIFFERENT digits from {0, 1, 2, 3} (leading 0 allowed) with sum equal to 3. How many codes work?', '4', '03, 30, 12, 21 → 4 mã.', None, '')
       ]),
@@ -861,11 +861,11 @@ ENGLISH_CATALOG = [
       '“Marie Curie was the first woman to win a Nobel Prize.”',
       'Marie Curie was the first woman to win a Nobel Prize.', 'classroom',
       [
-        Q('grammar', 'Complete: “The bridge _______ in 1902 is now a historic landmark.”', 'built', 'Cây cầu ĐƯỢC xây (bị động) → rút gọn V3: built.', ['building', 'built', 'builds', 'was built'], ''),
-        Q('grammar', 'Complete: “Who is the girl _______ next to the principal?”', 'standing', 'Cô gái TỰ đứng (chủ động) → standing.', ['stand', 'stood', 'standing', 'is standing'], ''),
-        Q('listening', 'Listen: Who was the first person to reach the summit in the story?', 'a local guide', 'Đoạn nghe nói người đầu tiên lên đỉnh là một hướng dẫn viên địa phương.', ['a journalist', 'a local guide', 'a student', 'a pilot'], 'Among the six climbers, the first person to reach the misty summit was a local guide named Phong.', True),
+        Q('grammar', 'Complete the sentence.\n“The bridge _______ in 1902 is now a historic landmark.”', 'built', 'Cây cầu ĐƯỢC xây (bị động) → rút gọn V3: built.', ['building', 'built', 'builds', 'was built'], ''),
+        Q('grammar', 'Complete the sentence.\n“Who is the girl _______ next to the principal?”', 'standing', 'Cô gái TỰ đứng (chủ động) → standing.', ['stand', 'stood', 'standing', 'is standing'], ''),
+        Q('listening', 'Listen.\nWho was the first person to reach the summit in the story?', 'a local guide', 'Đoạn nghe nói người đầu tiên lên đỉnh là một hướng dẫn viên địa phương.', ['a journalist', 'a local guide', 'a student', 'a pilot'], 'Among the six climbers, the first person to reach the misty summit was a local guide named Phong.', True),
         Q('grammar', 'Sentence Transformation (2 words): “She was the only student who solved the puzzle.” → She was the only student _______ the puzzle.', 'to solve', 'Sau the only dùng to-V → to solve.', None, ''),
-        Q('listening', 'Listen: Which book is the reviewer recommending?', 'the one published last month', 'Cuốn sách được xuất bản tháng trước.', ['the one written in 1990', 'the one published last month', 'the shortest one', 'the red hardcover'], 'Of the three history books on display, the one published last month offers the clearest maps.', True),
+        Q('listening', 'Listen.\nWhich book is the reviewer recommending?', 'the one published last month', 'Cuốn sách được xuất bản tháng trước.', ['the one written in 1990', 'the one published last month', 'the shortest one', 'the red hardcover'], 'Of the three history books on display, the one published last month offers the clearest maps.', True),
         Q('grammar', 'Type 1 word: “Passengers _______ for Gate 12 should proceed to the east wing.” (wait)', 'waiting', 'Chủ động rút gọn → waiting.', None, '')
       ]),
     T(10, 'B1+', 'Argument, Bias & Evidence (Phân tích lập luận & Lệch mẫu)',
@@ -880,7 +880,7 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen to the survey method: Why is the 95% result biased?', 'Gym visitors already tend to exercise', 'Chỉ hỏi người đang trong phòng gym → lệch mẫu.', ['95% is too high', 'Gym visitors already tend to exercise', 'The survey was too short', 'It was done in winter'], 'A magazine asked one hundred visitors inside a fitness gym whether they exercised weekly, and ninety five percent said yes.', True),
         Q('reading', 'Class A uses flashcards and averages 82%; Class B does not and averages 74%. What weakens the claim that flashcards caused the gap?', 'Class A started with higher baseline scores', 'Nếu lớp A vốn giỏi hơn từ đầu thì chưa thể quy kết hoàn toàn cho flashcard.', ['Class A started with higher baseline scores', 'Both classes had 30 students', 'The flashcards were blue'], ''),
         Q('reading', '“Either we cut waste by 20% or we pay a fine.” We did not pay a fine. What must be true?', 'We cut waste by at least 20%', 'Một trong hai vế xảy ra; không nộp phạt ⇒ đã cắt giảm ít nhất 20%.', ['We cut waste by at least 20%', 'We paid half the fine', 'Waste increased'], ''),
-        Q('listening', 'Listen: Did Tuan submit his assignment on time?', 'yes', 'Không ai nộp muộn được điểm tối đa; Tuấn đạt điểm tối đa ⇒ nộp đúng hạn.', ['yes', 'no', 'not stated'], 'No student who submitted late received full marks. Tuan received full marks on the essay.', True),
+        Q('listening', 'Listen.\nDid Tuan submit his assignment on time?', 'yes', 'Không ai nộp muộn được điểm tối đa; Tuấn đạt điểm tối đa ⇒ nộp đúng hạn.', ['yes', 'no', 'not stated'], 'No student who submitted late received full marks. Tuan received full marks on the essay.', True),
         Q('reading', '“If a policy is fair, it applies equally to all.” Policy X gives random exemptions to one group. What follows?', 'Policy X is not fair under this rule', 'Vi phạm điều kiện áp dụng bình đẳng → không công bằng theo quy tắc đã nêu.', ['Policy X is fair', 'Policy X is not fair under this rule', 'All policies are unfair'], '')
       ]),
     T(10, 'B1+', 'TOEIC Office & Notice Reading (Đọc thông báo & email công sở)',
@@ -891,7 +891,7 @@ ENGLISH_CATALOG = [
       '“All staff are required to attend the safety briefing before Friday.”',
       'All staff are required to attend the safety briefing before Friday.', 'schedule',
       [
-        Q('grammar', '“All staff members are required _______ the safety briefing before Friday.”', 'to attend', 'be required + to-V → to attend.', ['attend', 'attending', 'to attend', 'attended'], ''),
+        Q('grammar', 'Complete the sentence.\n“All staff members are required _______ the safety briefing before Friday.”', 'to attend', 'be required + to-V → to attend.', ['attend', 'attending', 'to attend', 'attended'], ''),
         Q('grammar', '“The new software update runs _______ than the previous version.”', 'more smoothly', 'Bổ nghĩa động từ runs + có than → trạng từ so sánh hơn more smoothly.', ['smooth', 'smoothly', 'more smoothly', 'most smoothly'], ''),
         Q('listening', 'Listen to the phone call: Why does the woman call Apex Logistics?', 'To check a delivery time', 'Cô ấy gọi hỏi khi nào lô 20 màn hình sẽ giao tới.', ['To cancel an order', 'To check a delivery time', 'To change the colour', 'To apply for a job'], 'Man: Good morning, Apex Logistics. Woman: Hi, this is Linh from GreenTech. I am calling to ask when our shipment of twenty monitors will arrive. Man: It is scheduled for two PM tomorrow.', True),
         Q('reading', 'Notice: “The main elevator will be closed for maintenance on May 12 from 9:00 to 13:00. Please use the east stairs.” Who can use the main elevator at 11:00 on May 12?', 'Nobody (it is closed)', 'Đóng bảo trì từ 9:00 đến 13:00 nên 11:00 không ai dùng được.', ['Only visitors', 'Nobody (it is closed)', 'Only managers'], ''),
@@ -906,11 +906,11 @@ ENGLISH_CATALOG = [
       '“He can’t have stolen the key—he was in Da Nang all week.”',
       'He cannot have stolen the key because he was in Da Nang all week.', 'logic',
       [
-        Q('grammar', 'Complete: “The streets are completely wet. It _______ heavily last night.”', 'must have rained', 'Suy đoán gần như chắc chắn về quá khứ → must have rained.', ['must rain', 'must have rained', 'can’t have rained', 'should rain'], ''),
-        Q('grammar', 'Complete: “She _______ forgotten the meeting; I reminded her ten minutes ago!”', 'can’t have', 'Phủ định chắc chắn về quá khứ dùng can’t have.', ['mustn’t have', 'can’t have', 'should have', 'will have'], ''),
-        Q('listening', 'Listen: What does the speaker conclude about the missing package?', 'a neighbour might have signed for it', 'Người nói phỏng đoán hàng xóm có thể đã ký nhận hộ.', ['it was stolen', 'a neighbour might have signed for it', 'it is still at the shop', 'it was cancelled'], 'The tracking app says the parcel was delivered at two PM, so our next-door neighbour might have signed for it while we were out.', True),
-        Q('grammar', 'Complete: “You _______ told me earlier; now it is too late to change the booking.”', 'should have', 'Trách móc/tiếc nuối việc lẽ ra nên làm trong quá khứ → should have.', ['must have', 'should have', 'can’t have', 'might'], ''),
-        Q('listening', 'Listen: Why is it impossible that Minh broke the vase?', 'he was at football practice', 'Minh đang ở sân tập bóng lúc đó.', ['he was asleep', 'he was at football practice', 'he was in Hanoi', 'he dislikes vases'], 'Minh cannot have broken the vase at four o clock because he was at football practice until five thirty.', True),
+        Q('grammar', 'Complete the sentence.\n“The streets are completely wet. It _______ heavily last night.”', 'must have rained', 'Suy đoán gần như chắc chắn về quá khứ → must have rained.', ['must rain', 'must have rained', 'can’t have rained', 'should rain'], ''),
+        Q('grammar', 'Complete the sentence.\n“She _______ forgotten the meeting; I reminded her ten minutes ago!”', 'can’t have', 'Phủ định chắc chắn về quá khứ dùng can’t have.', ['mustn’t have', 'can’t have', 'should have', 'will have'], ''),
+        Q('listening', 'Listen.\nWhat does the speaker conclude about the missing package?', 'a neighbour might have signed for it', 'Người nói phỏng đoán hàng xóm có thể đã ký nhận hộ.', ['it was stolen', 'a neighbour might have signed for it', 'it is still at the shop', 'it was cancelled'], 'The tracking app says the parcel was delivered at two PM, so our next-door neighbour might have signed for it while we were out.', True),
+        Q('grammar', 'Complete the sentence.\n“You _______ told me earlier; now it is too late to change the booking.”', 'should have', 'Trách móc/tiếc nuối việc lẽ ra nên làm trong quá khứ → should have.', ['must have', 'should have', 'can’t have', 'might'], ''),
+        Q('listening', 'Listen.\nWhy is it impossible that Minh broke the vase?', 'he was at football practice', 'Minh đang ở sân tập bóng lúc đó.', ['he was asleep', 'he was at football practice', 'he was in Hanoi', 'he dislikes vases'], 'Minh cannot have broken the vase at four o clock because he was at football practice until five thirty.', True),
         Q('grammar', 'Type 2 words: “The lights are off. Everyone _______ _______ gone home.” (chắc hẳn đã)', 'must have', 'Suy đoán chắc chắn về quá khứ: must have.', None, '')
       ]),
     T(10, 'B1+', 'IELTS Listening Note Completion (Nghe điền từ giới hạn)',
@@ -921,12 +921,12 @@ ENGLISH_CATALOG = [
       '“Limit each session to 12 people, although 20 chairs are in the room.” → Đáp án là 12 (20 là bẫy).',
       'We limit each session to twelve people, although twenty chairs are in the room.', 'classroom',
       [
-        Q('listening', 'Note Completion (1 word): Listen and complete:\n“Library Tour — Meeting point: Main _______”', 'entrance', 'Lời thoại: “meet your guide at the main entrance”.', None, 'Welcome to the City Library orientation. Our guided tour starts at ten fifteen, and please meet your guide at the main entrance, right next to the information desk.', True),
+        Q('listening', 'Listen and fill the gap with one word.\n“Library Tour — Meeting point: Main _______”', 'entrance', 'Lời thoại: “meet your guide at the main entrance”.', None, 'Welcome to the City Library orientation. Our guided tour starts at ten fifteen, and please meet your guide at the main entrance, right next to the information desk.', True),
         Q('listening', 'Note Completion (1 number): Listen and write the maximum group size:\n“Maximum group size: _______ people”', '12', 'Tối đa 12 người (20 là số ghế, bẫy nhiễu).', None, 'To keep the workshop interactive, we limit each session to a maximum of twelve people, although twenty chairs are in the room.', True),
-        Q('listening', 'Note Completion (1 word): Listen and complete:\n“Workshop fee includes a notebook and _______.”', 'lunch', 'Đoạn nghe nói phí bao gồm sổ tay và bữa trưa (lunch).', None, 'The workshop fee is two hundred thousand dong, which includes a printed notebook and lunch. Please bring your own water bottle.', True),
+        Q('listening', 'Listen and fill the gap with one word.\n“Workshop fee includes a notebook and _______.”', 'lunch', 'Đoạn nghe nói phí bao gồm sổ tay và bữa trưa (lunch).', None, 'The workshop fee is two hundred thousand dong, which includes a printed notebook and lunch. Please bring your own water bottle.', True),
         Q('listening', 'Note Completion (1 word): Listen and write the corrected day:\n“New exam date: _______”', 'Thursday', 'Ban đầu định Thứ Ba, nhưng đã đổi sang Thứ Năm (Thursday).', None, 'We initially planned to hold the speaking test on Tuesday, but because of the holiday, it will now be on Thursday.', True),
         Q('listening', 'Note Completion (1 number): Listen and write the room number:\n“Computer Lab: Room _______”', '304', 'Phòng 204 đang sửa, chuyển lên phòng 304.', None, 'Please do not go to Room two zero four as it is being painted. Today’s coding class is in Room three zero four.', True),
-        Q('listening', 'Note Completion (1 word): Listen and complete:\n“Contact person: Ms. _______”', 'Nguyen', 'Đoạn nghe đánh vần tên liên hệ: Ms. Nguyen.', None, 'For any registration questions, please email our coordinator, Ms. Nguyen, spelled N G U Y E N.', True)
+        Q('listening', 'Listen and fill the gap with one word.\n“Contact person: Ms. _______”', 'Nguyen', 'Đoạn nghe đánh vần tên liên hệ: Ms. Nguyen.', None, 'For any registration questions, please email our coordinator, Ms. Nguyen, spelled N G U Y E N.', True)
       ]),
     T(10, 'B1+', 'Multi-Constraint Cases (Tổ hợp & Biến cố đối bằng tiếng Anh)',
       'Đọc bài toán tổ hợp nhiều ràng buộc bằng tiếng Anh và dùng biến cố đối để đếm gọn.',
@@ -938,7 +938,7 @@ ENGLISH_CATALOG = [
       [
         Q('cases', 'From 3 teachers and 3 students, form a panel of 3 with AT LEAST 1 teacher and AT LEAST 1 student. How many panels?', '18', 'C(6,3) − 1 − 1 = 20 − 2 = 18.', ['16', '18', '19', '20'], ''),
         Q('cases', 'How many 3-bit strings (using 0 and 1) contain AT LEAST TWO 1s?', '4', '110, 101, 011, 111 → 4 xâu.', None, ''),
-        Q('listening', 'Listen: How many arrangements of 4 books (A, B, C, D) keep A and B together?', '12', 'Coi (A,B) là 1 khối (2 cách đổi chỗ) × 3! = 12 cách.', None, 'Four different books A, B, C, and D are placed on a shelf, and A and B must stay next to each other.', True),
+        Q('listening', 'Listen.\nHow many arrangements of 4 books (A, B, C, D) keep A and B together?', '12', 'Coi (A,B) là 1 khối (2 cách đổi chỗ) × 3! = 12 cách.', None, 'Four different books A, B, C, and D are placed on a shelf, and A and B must stay next to each other.', True),
         Q('cases', 'A test has 4 True/False questions. How many answer keys have an EVEN number of True answers?', '8', '0 True (1) + 2 True (6) + 4 True (1) = 8 đáp án.', None, ''),
         Q('cases', 'In how many ways can 2 people sit in a row of 4 seats if they must NOT sit next to each other?', '6', 'P(4,2) = 12 trừ 6 cách ngồi kề nhau = 6 cách.', None, ''),
         Q('cases', 'A menu has 2 starters, 3 mains, and 2 desserts. A meal has 1 main and EITHER 1 starter OR 1 dessert (not both). How many meals?', '12', '3×2 + 3×2 = 12 bữa ăn.', None, '')
@@ -953,12 +953,12 @@ ENGLISH_CATALOG = [
       '“Honeybees navigate even when clouds partially cover the sky” vs “cannot navigate if any clouds” → FALSE.',
       'Honeybees navigate using the sun even when clouds partially cover the sky.', 'science',
       [
-        Q('reading', 'Passage: “Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\nStatement: “Honeybees cannot navigate if there are any clouds in the sky.”', 'FALSE', 'Bài nói ong vẫn định hướng được ngay cả khi có mây che một phần → mâu thuẫn → FALSE.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
-        Q('reading', 'Same passage: “Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\nStatement: “Polarized light navigation is faster than landmark navigation.”', 'NOT GIVEN', 'Bài không hề so sánh tốc độ hai cách định hướng → NOT GIVEN.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
+        Q('reading', 'Read the passage.\n“Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\n\nIs this statement true, false or not given in the passage?\n“Honeybees cannot navigate if there are any clouds in the sky.”', 'FALSE', 'Bài nói ong vẫn định hướng được ngay cả khi có mây che một phần → mâu thuẫn → FALSE.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
+        Q('reading', 'Read the passage.\n“Honeybees navigate using the sun’s position, even when clouds partially cover the sky, by detecting polarized light.”\n\nIs this statement true, false or not given in the passage?\n“Polarized light navigation is faster than landmark navigation.”', 'NOT GIVEN', 'Bài không hề so sánh tốc độ hai cách định hướng → NOT GIVEN.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
         Q('listening', 'Listen to the marine biology clip: Is the statement “All jellyfish are immortal” TRUE, FALSE, or NOT GIVEN?', 'FALSE', 'Đoạn nghe chỉ nói MỘT loài sứa (Turritopsis dohrnii) có khả năng đó, không phải mọi loài.', ['TRUE', 'FALSE', 'NOT GIVEN'], 'While most jellyfish live only a few months, one rare species called Turritopsis dohrnii can revert its cells to an earlier stage.', True),
-        Q('reading', 'Passage: “In 1928, Alexander Fleming noticed that mould on a petri dish killed nearby bacteria, leading to the discovery of penicillin.”\nStatement: “Fleming was intentionally trying to invent penicillin in 1928.”', 'NOT GIVEN', 'Đoạn chỉ nói ông nhận thấy nấm mốc diệt vi khuẩn, không nêu ông có chủ đích tạo penicillin trước đó hay không.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
-        Q('reading', 'Passage: “Urban wetlands act like giant sponges, absorbing excess rainwater during storms.”\nSummary Completion (ONE WORD ONLY from passage): “Urban wetlands help store extra _______ during storms.”', 'rainwater', 'Lấy đúng 1 từ nguyên văn trong bài: rainwater.', None, ''),
-        Q('listening', 'Listen: What percentage did the pill reduce headache duration by?', '50%', 'Giảm từ 4 giờ xuống 2 giờ → giảm 50%.', ['25%', '50%', '75%'], 'In a clinical trial, patients taking the new pill saw their average headache duration drop from four hours to two hours.', True)
+        Q('reading', 'Read the passage.\n“In 1928, Alexander Fleming noticed that mould on a petri dish killed nearby bacteria, leading to the discovery of penicillin.”\n\nIs this statement true, false or not given in the passage?\n“Fleming was intentionally trying to invent penicillin in 1928.”', 'NOT GIVEN', 'Đoạn chỉ nói ông nhận thấy nấm mốc diệt vi khuẩn, không nêu ông có chủ đích tạo penicillin trước đó hay không.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
+        Q('reading', 'Read the passage.\n“Urban wetlands act like giant sponges, absorbing excess rainwater during storms.”\nComplete the summary with one word from the passage. “Urban wetlands help store extra _______ during storms.”', 'rainwater', 'Lấy đúng 1 từ nguyên văn trong bài: rainwater.', None, ''),
+        Q('listening', 'Listen.\nWhat percentage did the pill reduce headache duration by?', '50%', 'Giảm từ 4 giờ xuống 2 giờ → giảm 50%.', ['25%', '50%', '75%'], 'In a clinical trial, patients taking the new pill saw their average headache duration drop from four hours to two hours.', True)
       ]),
     T(11, 'B2', 'Necessary vs Sufficient Conditions (Only if / Most / Some)',
       'Đọc chính xác logic của “only if”, “some”, “most” trong bài đọc học thuật và đề thi chuẩn hóa.',
@@ -971,9 +971,9 @@ ENGLISH_CATALOG = [
         Q('reading', '“You will pass ONLY IF you score at least 50%.” Minh scored 60%. Did Minh definitely pass?', 'No, 50% is necessary but might not be sufficient', '“Only if” là điều kiện cần; có thể còn yêu cầu khác như chuyên cần.', ['Yes, definitely', 'No, 50% is necessary but might not be sufficient', 'Never'], ''),
         Q('reading', '“Some scientists are musicians. All musicians read rhythm.” Which MUST be true?', 'Some scientists read rhythm', 'Những nhà khoa học là nhạc công chắc chắn đọc được nhịp.', ['All scientists read rhythm', 'Some scientists read rhythm', 'No scientist reads rhythm'], ''),
         Q('reading', '“Most of the 40 participants preferred Option A.” At least how many chose Option A?', '21', '“Most” (> 50%) trong 40 người là ít nhất 21 người.', None, ''),
-        Q('listening', 'Listen: What can we conclude when the alarm did NOT sound?', 'Nothing certain about evacuation', 'Mọi người vẫn có thể sơ tán vì lý do khác (ví dụ diễn tập).', ['Nobody evacuated', 'Everyone stayed inside', 'Nothing certain about evacuation'], 'Safety manual: If the fire alarm sounds, everyone evacuates immediately. Today, the fire alarm did not sound.', True),
+        Q('listening', 'Listen.\nWhat can we conclude when the alarm did NOT sound?', 'Nothing certain about evacuation', 'Mọi người vẫn có thể sơ tán vì lý do khác (ví dụ diễn tập).', ['Nobody evacuated', 'Everyone stayed inside', 'Nothing certain about evacuation'], 'Safety manual: If the fire alarm sounds, everyone evacuates immediately. Today, the fire alarm did not sound.', True),
         Q('reading', '“No member without a badge may enter.” An entered the room. What is certain?', 'An has a badge', 'Không có thẻ thì không được vào; An đã vào ⇒ An có thẻ.', ['An has a badge', 'An is the leader', 'Everyone entered'], ''),
-        Q('listening', 'Listen: What is the probability that BOTH independent events A and B occur?', '0.2', 'Độc lập: 0,5 × 0,4 = 0,2.', None, 'Two independent events A and B occur with probabilities zero point five and zero point four respectively.', True)
+        Q('listening', 'Listen.\nWhat is the probability that BOTH independent events A and B occur?', '0.2', 'Độc lập: 0,5 × 0,4 = 0,2.', None, 'Two independent events A and B occur with probabilities zero point five and zero point four respectively.', True)
       ]),
     T(11, 'B2', 'Participle Clauses & Cleft Sentences (Mệnh đề phân từ & Câu chẻ)',
       'Dùng mệnh đề phân từ (Having finished..., Exhausted by...) và câu chẻ (It was... that...) để viết câu học thuật gọn sắc.',
@@ -984,11 +984,11 @@ ENGLISH_CATALOG = [
       'Having checked all the data, the researcher published the paper.', 'classroom',
       [
         Q('grammar', 'Choose the grammatically CORRECT sentence:', 'Walking through the park, Lan noticed a rare owl.', 'Chủ ngữ hai vế phải khớp (Lan đang đi bộ).', ['Walking through the park, a rare owl was seen.', 'Walking through the park, Lan noticed a rare owl.', 'Walked through the park, Lan saw an owl.'], ''),
-        Q('grammar', 'Complete: “_______ all the instructions carefully, he began assembling the kit.”', 'Having read', 'Hành động xảy ra trước (đã đọc xong rồi mới lắp) → Having read.', ['Read', 'Having read', 'To reading', 'Reads'], ''),
-        Q('listening', 'Listen: Why did the speaker emphasize “It was the software update that fixed the bug”?', 'To clarify the true cause of the fix', 'Câu chẻ nhấn mạnh chính bản cập nhật phần mềm (chứ không phải thay phần cứng) đã sửa lỗi.', ['To blame the hardware', 'To clarify the true cause of the fix', 'To ask for a refund', 'To delay the launch'], 'Many users thought replacing the battery solved the crash, but it was the software update that actually fixed the bug.', True),
+        Q('grammar', 'Complete the sentence.\n“_______ all the instructions carefully, he began assembling the kit.”', 'Having read', 'Hành động xảy ra trước (đã đọc xong rồi mới lắp) → Having read.', ['Read', 'Having read', 'To reading', 'Reads'], ''),
+        Q('listening', 'Listen.\nWhy did the speaker emphasize “It was the software update that fixed the bug”?', 'To clarify the true cause of the fix', 'Câu chẻ nhấn mạnh chính bản cập nhật phần mềm (chứ không phải thay phần cứng) đã sửa lỗi.', ['To blame the hardware', 'To clarify the true cause of the fix', 'To ask for a refund', 'To delay the launch'], 'Many users thought replacing the battery solved the crash, but it was the software update that actually fixed the bug.', True),
         Q('grammar', 'Sentence Transformation (2 words): “Lan won the scholarship, not Mai.” → It _______ _______ who won the scholarship.', 'was Lan', 'Câu chẻ quá khứ: It was Lan who...', None, ''),
         Q('grammar', 'Complete (1 word): “_______ by the long climb, the hikers stopped to rest.” (EXHAUST)', 'Exhausted', 'Bị động rút gọn: Exhausted by...', None, ''),
-        Q('listening', 'Listen: What did the committee do AFTER reviewing every proposal?', 'selected three finalists', 'Sau khi rà soát toàn bộ đề xuất, hội đồng chọn 3 đội vào chung kết.', ['cancelled the contest', 'selected three finalists', 'extended the deadline', 'asked for more funding'], 'Having reviewed every single proposal thoroughly, the committee selected three finalists for the national round.', True)
+        Q('listening', 'Listen.\nWhat did the committee do AFTER reviewing every proposal?', 'selected three finalists', 'Sau khi rà soát toàn bộ đề xuất, hội đồng chọn 3 đội vào chung kết.', ['cancelled the contest', 'selected three finalists', 'extended the deadline', 'asked for more funding'], 'Having reviewed every single proposal thoroughly, the committee selected three finalists for the national round.', True)
       ]),
     T(11, 'B2', 'Academic Vocabulary & Collocations (Từ vựng học thuật B2)',
       'Nắm vững các cụm từ học thuật thường gặp trong IELTS/THPT (play a vital role, pose a threat, address an issue).',
@@ -1000,9 +1000,9 @@ ENGLISH_CATALOG = [
       [
         Q('vocab', '“Plastic waste _______ a serious threat to marine ecosystems.”', 'poses', 'Cụm cố định: pose a threat.', ['makes', 'poses', 'does', 'gives'], ''),
         Q('vocab', '“Scientists are _______ research into cleaner battery materials.”', 'conducting', 'Cụm cố định: conduct research.', ['making', 'conducting', 'building', 'inventing'], ''),
-        Q('listening', 'Listen: What does the speaker mean by a “feasible” plan?', 'a plan that can realistically be carried out', 'feasible = khả thi (có thể thực hiện được trên thực tế).', ['a plan that is free', 'a plan that can realistically be carried out', 'a plan from the past', 'a secret plan'], 'The committee rejected the first proposal as too expensive and asked for a more feasible plan within our budget.', True),
+        Q('listening', 'Listen.\nWhat does the speaker mean by a “feasible” plan?', 'a plan that can realistically be carried out', 'feasible = khả thi (có thể thực hiện được trên thực tế).', ['a plan that is free', 'a plan that can realistically be carried out', 'a plan from the past', 'a secret plan'], 'The committee rejected the first proposal as too expensive and asked for a more feasible plan within our budget.', True),
         Q('vocab', 'Complete (1 word): “Education plays a vital _______ in reducing inequality.”', 'role', 'Cụm cố định: play a vital role.', None, ''),
-        Q('listening', 'Listen: What is the main goal of the city’s new campaign?', 'to raise public awareness', 'Chiến dịch nhằm nâng cao nhận thức cộng đồng về tiết kiệm nước.', ['to sell water bottles', 'to raise public awareness', 'to close public parks', 'to raise taxes'], 'The city has launched a month-long campaign to raise public awareness about conserving clean water during the dry season.', True),
+        Q('listening', 'Listen.\nWhat is the main goal of the city’s new campaign?', 'to raise public awareness', 'Chiến dịch nhằm nâng cao nhận thức cộng đồng về tiết kiệm nước.', ['to sell water bottles', 'to raise public awareness', 'to close public parks', 'to raise taxes'], 'The city has launched a month-long campaign to raise public awareness about conserving clean water during the dry season.', True),
         Q('vocab', 'Complete (1 word): “We must _______ this issue immediately before it worsens.” (address / make / do)', 'address', 'Cụm cố định: address an issue.', None, '')
       ]),
     T(11, 'B2', 'Listening — Academic Lectures & Paraphrasing',
@@ -1014,10 +1014,10 @@ ENGLISH_CATALOG = [
       'Solar panel costs fell sharply over the past decade.', 'science',
       [
         Q('listening', 'Listen to the mini-lecture: What is the PRIMARY reason solar adoption increased?', 'falling manufacturing costs', 'Audio nói “manufacturing costs dropped by over 80%” → chi phí sản xuất giảm.', ['longer summers', 'falling manufacturing costs', 'heavier panels', 'less wind'], 'Over the past decade, solar electricity expanded rapidly, primarily because panel manufacturing costs dropped by more than eighty percent.', True),
-        Q('listening', 'Listen: What is one DRAWBACK of wind turbines mentioned by the lecturer?', 'unpredictable wind speeds', 'Audio nói tốc độ gió thay đổi bất thường (fluctuate unpredictably).', ['high water use', 'unpredictable wind speeds', 'short lifespan of towers', 'toxic smoke'], 'Wind energy produces no direct emissions; however, a key limitation is that wind speeds fluctuate unpredictably, requiring backup storage.', True),
-        Q('listening', 'Listen: Why did ancient builders use curved arches?', 'to distribute weight evenly', 'Vòm cong giúp phân bổ trọng lượng đều xuống hai trụ.', ['to save paint', 'to distribute weight evenly', 'to block sunlight', 'to echo sound'], 'Roman engineers favoured stone arches because their curved shape distributes heavy weight evenly down into the supporting pillars.', True),
+        Q('listening', 'Listen.\nWhat is one DRAWBACK of wind turbines mentioned by the lecturer?', 'unpredictable wind speeds', 'Audio nói tốc độ gió thay đổi bất thường (fluctuate unpredictably).', ['high water use', 'unpredictable wind speeds', 'short lifespan of towers', 'toxic smoke'], 'Wind energy produces no direct emissions; however, a key limitation is that wind speeds fluctuate unpredictably, requiring backup storage.', True),
+        Q('listening', 'Listen.\nWhy did ancient builders use curved arches?', 'to distribute weight evenly', 'Vòm cong giúp phân bổ trọng lượng đều xuống hai trụ.', ['to save paint', 'to distribute weight evenly', 'to block sunlight', 'to echo sound'], 'Roman engineers favoured stone arches because their curved shape distributes heavy weight evenly down into the supporting pillars.', True),
         Q('listening', 'Listen (1 word): Complete the lecture note: “Sleep helps the brain consolidate _______.”', 'memories', 'Audio nói “consolidate new memories”.', None, 'Neuroscience studies show that deep sleep plays an essential role in helping the brain consolidate new memories.', True),
-        Q('listening', 'Listen: What does the speaker imply about multitasking?', 'It often reduces accuracy', 'Audio nói chuyển việc liên tục làm tăng lỗi sai và mất thời gian.', ['It doubles speed', 'It often reduces accuracy', 'It improves memory', 'It works best with music'], 'Although many people take pride in multitasking, lab studies consistently show that rapid task-switching slows completion and increases errors.', True),
+        Q('listening', 'Listen.\nWhat does the speaker imply about multitasking?', 'It often reduces accuracy', 'Audio nói chuyển việc liên tục làm tăng lỗi sai và mất thời gian.', ['It doubles speed', 'It often reduces accuracy', 'It improves memory', 'It works best with music'], 'Although many people take pride in multitasking, lab studies consistently show that rapid task-switching slows completion and increases errors.', True),
         Q('listening', 'Listen (1 number): How many hours of sleep do teenagers need on average according to the talk?', '9', 'Audio nói từ 8 đến 10 giờ, trung bình khoảng 9 giờ.', None, 'Sleep researchers recommend that teenagers get between eight and ten hours of sleep each night, with an average of nine hours.', True)
       ]),
     T(11, 'B2', 'Probability & Case Analysis in English',
@@ -1030,10 +1030,10 @@ ENGLISH_CATALOG = [
       [
         Q('cases', 'Two fair coins are tossed. What is the probability of getting EXACTLY ONE head? (fraction)', '1/2', 'HT và TH trong 4 kết quả → 2/4 = 1/2.', ['1/4', '1/2', '3/4'], ''),
         Q('cases', 'A bag has 3 red and 2 blue balls. You draw 1 ball. What is the probability it is NOT red? (fraction)', '2/5', '2 xanh trên 5 bi → 2/5.', None, ''),
-        Q('listening', 'Listen: How many valid task assignments exist for the 3 workers?', '4', '3! = 6 trừ 2 cách Worker 1 làm Task A → 4 cách.', None, 'Three tasks A, B, and C are assigned to three workers, one task each, and Worker one cannot do Task A.', True),
+        Q('listening', 'Listen.\nHow many valid task assignments exist for the 3 workers?', '4', '3! = 6 trừ 2 cách Worker 1 làm Task A → 4 cách.', None, 'Three tasks A, B, and C are assigned to three workers, one task each, and Worker one cannot do Task A.', True),
         Q('cases', 'A 4-digit code uses {1, 2, 3, 4} without repeats. How many codes are GREATER than 2000?', '18', 'Chữ số đầu là 2, 3 hoặc 4 (3 cách) × 3! = 18 mã.', None, ''),
         Q('cases', 'From {1, 2, 3, 4, 5}, choose 2 numbers whose sum is EVEN (order ignored). How many pairs?', '4', '{2,4} (1 cặp) + 3 cặp lẻ từ {1,3,5} = 4 cặp.', None, ''),
-        Q('listening', 'Listen: What is the probability the sensor detects the fault AT LEAST ONCE in two checks?', '0.99', '1 − 0,1 × 0,1 = 0,99.', ['0.81', '0.90', '0.99'], 'A sensor detects a fault independently with probability zero point nine on each check, and it is checked twice.', True)
+        Q('listening', 'Listen.\nWhat is the probability the sensor detects the fault AT LEAST ONCE in two checks?', '0.99', '1 − 0,1 × 0,1 = 0,99.', ['0.81', '0.90', '0.99'], 'A sensor detects a fault independently with probability zero point nine on each check, and it is checked twice.', True)
       ]),
 
     # ==================== GRADE 12 (B2 -> C1 / IELTS / THPT) ====================
@@ -1049,7 +1049,7 @@ ENGLISH_CATALOG = [
         Q('vocab', 'In “The data, albeit preliminary, suggests a promising trend”, what does “albeit” mean?', 'although', 'albeit = mặc dù (although).', ['although', 'because', 'therefore', 'unless'], ''),
         Q('reading', '“Urban tree canopies lower street temperatures by up to 4°C, yet planting alone cannot offset high vehicle emissions.” Which claim is supported?', 'Trees help cool streets but are not a complete solution', 'Cây giúp làm mát nhưng không thay thế được việc giảm khí thải.', ['Trees replace emission cuts', 'Trees help cool streets but are not a complete solution', 'Temperatures drop 4°C everywhere'], ''),
         Q('reading', '“Early bilinguals switch tasks more smoothly in lab tests, though real-world advantages vary.” Why does the author add “though real-world advantages vary”?', 'To qualify the lab finding and avoid overgeneralization', 'Nhằm giới hạn phạm vi kết luận, tránh khái quát quá đà.', ['To qualify the lab finding and avoid overgeneralization', 'To reject all lab tests', 'To prove bilingualism is harmful'], ''),
-        Q('listening', 'Listen: Did the clinic close despite the budget cuts?', 'no', '“Neither... nor... prevented the clinic from staying open” → vẫn mở cửa.', ['yes', 'no', 'not stated'], 'Neither the budget cuts nor the temporary staff shortage prevented the community clinic from staying open.', True),
+        Q('listening', 'Listen.\nDid the clinic close despite the budget cuts?', 'no', '“Neither... nor... prevented the clinic from staying open” → vẫn mở cửa.', ['yes', 'no', 'not stated'], 'Neither the budget cuts nor the temporary staff shortage prevented the community clinic from staying open.', True),
         Q('reading', '“Although electric buses reduce tailpipe emissions to zero, their overall environmental benefit depends heavily on how the electricity grid is powered.” What is the writer’s view?', 'The power source matters for total impact', 'Lợi ích tổng thể phụ thuộc vào nguồn điện lưới.', ['Electric buses never pollute', 'The power source matters for total impact', 'Diesel buses are cleaner'], '')
       ]),
     T(12, 'B2', 'Academic Cloze & Discourse Markers (Điền từ đoạn văn THPT/IELTS)',
@@ -1062,7 +1062,7 @@ ENGLISH_CATALOG = [
       [
         Q('grammar', '“The first prototype was expensive; _______, it proved the concept worked.”', 'nevertheless', 'Quan hệ tương phản sau dấu chấm phẩy → nevertheless.', ['consequently', 'nevertheless', 'furthermore', 'similarly'], ''),
         Q('grammar', '“Demand rose sharply while supply fell; _______, prices climbed by 20%.”', 'consequently', 'Quan hệ nhân quả → consequently.', ['however', 'consequently', 'in contrast', 'meanwhile'], ''),
-        Q('listening', 'Listen: What is the speaker’s attitude toward the new rail line?', 'cautiously optimistic', 'Ủng hộ lợi ích nhưng lưu ý cần quản lý chi phí chặt chẽ.', ['completely opposed', 'cautiously optimistic', 'indifferent', 'angry'], 'The new high-speed rail line could transform regional trade, though strict cost oversight will be essential to make it succeed.', True),
+        Q('listening', 'Listen.\nWhat is the speaker’s attitude toward the new rail line?', 'cautiously optimistic', 'Ủng hộ lợi ích nhưng lưu ý cần quản lý chi phí chặt chẽ.', ['completely opposed', 'cautiously optimistic', 'indifferent', 'angry'], 'The new high-speed rail line could transform regional trade, though strict cost oversight will be essential to make it succeed.', True),
         Q('grammar', 'Word Formation (1 word): “The findings are of great _______ to climate policy.” (SIGNIFICANT)', 'significance', 'Sau tính từ great cần danh từ significance.', None, ''),
         Q('grammar', 'Word Formation (1 word): “Her argument was _______ supported by ten years of field data.” (CONVINCE)', 'convincingly', 'Bổ nghĩa phân từ supported → trạng từ convincingly.', None, ''),
         Q('listening', 'Listen (1 word): Complete the summary: “The study recommends investing in battery _______.”', 'recycling', 'Đoạn nghe khuyên đầu tư vào tái chế pin (recycling).', None, 'Rather than mining ever more raw lithium, the study strongly recommends investing in large-scale battery recycling.', True)
@@ -1075,12 +1075,12 @@ ENGLISH_CATALOG = [
       '“Should you require assistance, please contact the front desk.”',
       'Should you require assistance, please contact the front desk.', 'classroom',
       [
-        Q('grammar', 'Complete: “The board recommended that every applicant _______ a portfolio.”', 'submit', 'Thức giả định sau recommend that → động từ nguyên mẫu submit.', ['submits', 'submit', 'submitted', 'submitting'], ''),
-        Q('grammar', 'Complete: “_______ I known about the traffic jam, I would have left earlier.”', 'Had', 'Đảo ngữ điều kiện loại 3: Had + S + V3.', ['If', 'Were', 'Had', 'Should'], ''),
-        Q('grammar', 'Complete: “_______ you have any questions, feel free to email us.”', 'Should', 'Đảo ngữ điều kiện loại 1 trang trọng: Should + S + V.', ['Should', 'Had', 'Were', 'Did'], ''),
-        Q('listening', 'Listen: What did the safety inspector insist on?', 'installing smoke detectors', 'Thanh tra yêu cầu lắp đặt đầu báo khói trước khi mở cửa.', ['painting the walls', 'installing smoke detectors', 'hiring more cooks', 'buying new chairs'], 'Before granting the permit, the safety inspector insisted that the restaurant install smoke detectors in every storage room.', True),
+        Q('grammar', 'Complete the sentence.\n“The board recommended that every applicant _______ a portfolio.”', 'submit', 'Thức giả định sau recommend that → động từ nguyên mẫu submit.', ['submits', 'submit', 'submitted', 'submitting'], ''),
+        Q('grammar', 'Complete the sentence.\n“_______ I known about the traffic jam, I would have left earlier.”', 'Had', 'Đảo ngữ điều kiện loại 3: Had + S + V3.', ['If', 'Were', 'Had', 'Should'], ''),
+        Q('grammar', 'Complete the sentence.\n“_______ you have any questions, feel free to email us.”', 'Should', 'Đảo ngữ điều kiện loại 1 trang trọng: Should + S + V.', ['Should', 'Had', 'Were', 'Did'], ''),
+        Q('listening', 'Listen.\nWhat did the safety inspector insist on?', 'installing smoke detectors', 'Thanh tra yêu cầu lắp đặt đầu báo khói trước khi mở cửa.', ['painting the walls', 'installing smoke detectors', 'hiring more cooks', 'buying new chairs'], 'Before granting the permit, the safety inspector insisted that the restaurant install smoke detectors in every storage room.', True),
         Q('grammar', 'Sentence Transformation (2 words): “If I were in his position, I would apologize.” → _______ _______ in his position, I would apologize.', 'Were I', 'Đảo ngữ điều kiện loại 2: Were I...', None, ''),
-        Q('listening', 'Listen: Did the launch proceed?', 'yes', '“Only if every check passes will the launch proceed. It proceeded.” ⇒ mọi kiểm tra đã đạt.', ['yes', 'no', 'not stated'], 'Only if every safety check passes will the rocket launch proceed. Yesterday afternoon, the launch proceeded smoothly.', True)
+        Q('listening', 'Listen.\nDid the launch proceed?', 'yes', '“Only if every check passes will the launch proceed. It proceeded.” ⇒ mọi kiểm tra đã đạt.', ['yes', 'no', 'not stated'], 'Only if every safety check passes will the rocket launch proceed. Yesterday afternoon, the launch proceeded smoothly.', True)
       ]),
     T(12, 'B2', 'IELTS Listening — Multiple Choice & Map Labelling',
       'Nghe hội thoại học thuật (IELTS Section 3) và xác định ý kiến đồng thuận, bất đồng và vị trí bản đồ.',
@@ -1091,10 +1091,10 @@ ENGLISH_CATALOG = [
       'Both students agree to conduct short interviews instead of a large survey.', 'grid',
       [
         Q('listening', 'Listen to two students planning a project: Which research method do they FINALLY agree on?', 'short interviews', 'Ban đầu định khảo sát rộng, nhưng cuối cùng cả hai chốt phỏng vấn ngắn.', ['a 500-person survey', 'short interviews', 'a lab test', 'watching videos'], 'Student A: Shall we run a survey of five hundred people? Student B: That will take too long. How about ten short interviews instead? Student A: Good point, let us do short interviews.', True),
-        Q('listening', 'Listen: What part of the presentation will Nam handle?', 'the data charts', 'Lan làm phần mở đầu, Nam phụ trách biểu đồ số liệu.', ['the introduction', 'the data charts', 'the conclusion', 'the handouts'], 'Lan: I can introduce the topic and summarize at the end. Nam: Great, then I will prepare and explain the data charts.', True),
-        Q('listening', 'Listen: Where is the quiet study zone located on the campus map?', 'behind the science block', 'Khu tự học yên tĩnh nằm phía sau tòa nhà Khoa học.', ['next to the gym', 'behind the science block', 'opposite the main gate', 'inside the cafeteria'], 'If you walk past the cafeteria and go behind the science block, you will find the new quiet study zone.', True),
+        Q('listening', 'Listen.\nWhat part of the presentation will Nam handle?', 'the data charts', 'Lan làm phần mở đầu, Nam phụ trách biểu đồ số liệu.', ['the introduction', 'the data charts', 'the conclusion', 'the handouts'], 'Lan: I can introduce the topic and summarize at the end. Nam: Great, then I will prepare and explain the data charts.', True),
+        Q('listening', 'Listen.\nWhere is the quiet study zone located on the campus map?', 'behind the science block', 'Khu tự học yên tĩnh nằm phía sau tòa nhà Khoa học.', ['next to the gym', 'behind the science block', 'opposite the main gate', 'inside the cafeteria'], 'If you walk past the cafeteria and go behind the science block, you will find the new quiet study zone.', True),
         Q('listening', 'Listen (1 word): What did the tutor advise them to shorten?', 'introduction', 'Giảng viên khuyên rút ngắn phần mở đầu (introduction).', None, 'Your analysis is strong, but the tutor suggested shortening the introduction so you have more time for discussion.', True),
-        Q('listening', 'Listen: Why was the field trip rescheduled?', 'heavy rainfall forecast', 'Dự báo mưa lớn vào Thứ Bảy.', ['bus strike', 'heavy rainfall forecast', 'museum closed', 'exam clash'], 'Because forecasters expect heavy rainfall on Saturday morning, the geology field trip has been moved to next Sunday.', True),
+        Q('listening', 'Listen.\nWhy was the field trip rescheduled?', 'heavy rainfall forecast', 'Dự báo mưa lớn vào Thứ Bảy.', ['bus strike', 'heavy rainfall forecast', 'museum closed', 'exam clash'], 'Because forecasters expect heavy rainfall on Saturday morning, the geology field trip has been moved to next Sunday.', True),
         Q('listening', 'Listen (1 word): Which section needs more citations?', 'methodology', 'Đoạn nghe nêu rõ phần methodology cần bổ sung trích dẫn.', None, 'Your literature review looks complete, but the methodology section still needs two more academic citations.', True)
       ]),
     T(12, 'B2', 'TOEIC Double-Context & Business Listening',
@@ -1105,7 +1105,7 @@ ENGLISH_CATALOG = [
       '“Warranty covers hardware defects for 12 months, excluding accidental water damage.”',
       'The warranty covers hardware defects for twelve months.', 'schedule',
       [
-        Q('listening', 'Listen to the voicemail: What does the caller ask Ms. Lan to do?', 'confirm the new meeting time', 'Người gọi nhờ chị Lan xác nhận giờ họp mới lúc 2 giờ chiều Thứ Năm.', ['cancel the contract', 'confirm the new meeting time', 'send a new laptop', 'book a flight'], 'Hello Ms. Lan, this is David from Horizon Design. Could we move our Tuesday meeting to Thursday at two PM? Please call back to confirm if that works for you.', True),
+        Q('listening', 'Listen to the voicemail.\nWhat does the caller ask Ms. Lan to do?', 'confirm the new meeting time', 'Người gọi nhờ chị Lan xác nhận giờ họp mới lúc 2 giờ chiều Thứ Năm.', ['cancel the contract', 'confirm the new meeting time', 'send a new laptop', 'book a flight'], 'Hello Ms. Lan, this is David from Horizon Design. Could we move our Tuesday meeting to Thursday at two PM? Please call back to confirm if that works for you.', True),
         Q('reading', 'Policy: “Unused items may be returned within 14 days of purchase with the original receipt for a full refund.” Minh bought a jacket 10 days ago, wore it once, and kept the receipt. Does he qualify for a full refund?', 'no', 'Chính sách chỉ áp dụng cho đồ chưa sử dụng (“Unused items”); Minh đã mặc 1 lần.', ['yes', 'no', 'not stated'], ''),
         Q('listening', 'Listen to the store announcement: Which department is offering a 30% discount today?', 'kitchenware', 'Gian đồ bếp giảm 30% đến 5 giờ chiều.', ['electronics', 'kitchenware', 'footwear', 'stationery'], 'Attention shoppers! Until five PM today, all items in our kitchenware department on the second floor are thirty percent off.', True),
         Q('grammar', '“The proposal must be approved by the director _______ it can be implemented.”', 'before', 'Phải được duyệt TRƯỚC KHI triển khai → before.', ['before', 'during', 'despite', 'since'], ''),
@@ -1125,6 +1125,6 @@ ENGLISH_CATALOG = [
         Q('cases', 'A test has 3 multiple-choice questions, each with 4 options (1 correct). How many ways can a student answer ALL 3 INCORRECTLY?', '27', '3 × 3 × 3 = 27 cách.', None, ''),
         Q('listening', 'Listen to the coin-box puzzle: Given the drawn coin is gold, what is P(it came from Box A)?', '2/3', 'P(A & gold) = 1/3, P(B & gold) = 1/6 → (1/3)/(1/2) = 2/3.', ['1/2', '2/3', '3/4'], 'Box A has two gold and one silver coin. Box B has one gold and two silver coins. A box is chosen at random and one coin drawn is gold.', True),
         Q('cases', 'From 5 candidates, choose a president, vice-president, and treasurer (all different). Candidate X refuses to be treasurer. How many valid slates?', '48', 'Thủ quỹ 4 cách (trừ X), chủ tịch 4 cách, phó 3 cách → 4×4×3 = 48.', None, ''),
-        Q('listening', 'Listen: What is the overall probability that the system passes BOTH tests?', '0.6', '0,8 × 0,75 = 0,60.', None, 'A system passes Test one with probability zero point eight, and if it passes, it passes Test two with probability zero point seven five.', True)
+        Q('listening', 'Listen.\nWhat is the overall probability that the system passes BOTH tests?', '0.6', '0,8 × 0,75 = 0,60.', None, 'A system passes Test one with probability zero point eight, and if it passes, it passes Test two with probability zero point seven five.', True)
       ])
 ]

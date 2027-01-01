@@ -10,7 +10,7 @@ export const ADVENTURE_STORY = {
       "G05T01"
     ],
     "speaker": "Bình",
-    "dialogue": "Một bánh chia thành 8 phần bằng nhau. Cậu giúp tớ lấy 3/4 bánh cho buổi thử món nhé.",
+    "dialogue": "Mình mang bánh cho các bạn nếm thử. Cậu giúp tớ chia sao cho vừa đủ nhé!",
     "hints": [
       "So lượng bánh, đừng chỉ so số lát.",
       "Một phần tư tương ứng mấy phần tám?"
@@ -27,9 +27,9 @@ export const ADVENTURE_STORY = {
       "G05T04"
     ],
     "speaker": "An",
-    "dialogue": "Đoạn cầu mô hình còn thiếu 2,40 m theo thước tỉ lệ. Chọn hai thanh vừa đủ để mình đánh dấu đường đi.",
+    "dialogue": "Cầu trên sa bàn còn một khoảng trống. Chọn giúp tớ hai thanh ghép vừa khít nhé.",
     "hints": [
-      "Đặt dấu phẩy cùng cột.",
+      "Đổi các độ dài về cùng đơn vị trước khi cộng.",
       "Thử lấy 2,40 trừ chiều dài một thanh rồi tìm thanh còn lại."
     ],
     "solution": "1,15 + 1,25 = 2,40 m. Với bộ thanh hiện có chỉ có một cặp đạt; không cho dùng lại cùng một thanh. Bước kiểm ngắn: thiếu 1,25 m sau khi đặt 1,15 m."
@@ -44,7 +44,7 @@ export const ADVENTURE_STORY = {
       "G05T10"
     ],
     "speaker": "Bình",
-    "dialogue": "Cô Mai cần một tấm phủ có diện tích 15 m². Mình kiểm tra từng mẫu bằng cách ghép hình nhé.",
+    "dialogue": "Cô Mai muốn che luống cây trước cơn mưa. Mẫu nào vừa với luống nhỉ?",
     "hints": [
       "Chiều cao vuông góc với hai đáy.",
       "Ghép hai hình thang bằng nhau rồi chia đôi diện tích."
@@ -61,7 +61,7 @@ export const ADVENTURE_STORY = {
       "G05T13"
     ],
     "speaker": "An",
-    "dialogue": "Trên sa bàn, mình xuất phát lúc 16:45 và còn 2,4 km. Cậu chọn vận tốc đều rồi xem có tới trước 17:00 không nhé.",
+    "dialogue": "Mây đen kéo tới rồi! Mình thử chạy xe trên sa bàn để xem có về kịp trước mưa không nhé.",
     "hints": [
       "Kiểm tra đơn vị giờ và phút.",
       "t = s : v; đổi số giờ sang phút bằng nhân 60."
@@ -78,7 +78,7 @@ export const ADVENTURE_STORY = {
       "G05T08"
     ],
     "speaker": "Bình",
-    "dialogue": "Đơn hàng hội chợ vừa giao tới mái hiên rồi! Giá 150.000 đồng được giảm 20%, mình kiểm tiền giúp cô Mai nhé.",
+    "dialogue": "Người giao hàng vừa tới mái hiên. Mình kiểm tra số tiền được giảm trước khi trả tiền giúp cô Mai nhé.",
     "hints": [
       "20% là phần bớt đi.",
       "Tìm số tiền giảm rồi trừ khỏi giá gốc."
@@ -95,7 +95,7 @@ export const ADVENTURE_STORY = {
       "G05T02"
     ],
     "speaker": "An",
-    "dialogue": "Cân báo 2.350 g bột. Mình cần nhãn theo kilôgam để cô Mai chia mẻ bánh.",
+    "dialogue": "Nhãn túi bột bay mất rồi. Cân ghi gam, còn công thức của cô Mai lại dùng ki-lô-gam.",
     "hints": [
       "Một kilôgam có bao nhiêu gam?",
       "Chia số gam cho 1.000; so từng hàng của phần thập phân."
@@ -112,7 +112,7 @@ export const ADVENTURE_STORY = {
       "G05T03"
     ],
     "speaker": "Bình",
-    "dialogue": "Ba túi bột đang lẫn thứ tự. Xếp từ nhẹ đến nặng rồi làm tròn nhãn túi được đánh dấu giúp tớ nhé.",
+    "dialogue": "Để tớ giữ mấy túi bột cho khỏi lẫn. Cậu xếp chúng lên kệ rồi ghi lại nhãn nhé.",
     "hints": [
       "Thêm chữ số 0 để so cùng số hàng.",
       "2,305 nằm giữa 2,30 và 2,31; chữ số ngay sau phần trăm quyết định."
@@ -129,9 +129,9 @@ export const ADVENTURE_STORY = {
       "G05T05"
     ],
     "speaker": "An",
-    "dialogue": "Có 3,6 lít nước quả, mỗi chai chứa 0,3 lít. Mình chia thành các chai đủ dung tích cho quầy nhé.",
+    "dialogue": "Khách sắp đến rồi. Mình rót nước quả sao cho chai nào cũng đầy như nhau nhé.",
     "hints": [
-      "Mỗi lần rót lấy đi đúng 0,3 lít.",
+      "Mỗi chai đầy chứa 0,3 lít.",
       "Đổi 3,6 : 0,3 thành 36 : 3; kiểm bằng số chai × 0,3."
     ],
     "solution": "3,6 : 0,3 = 12; 12 × 0,3 = 3,6. Tùy chọn máy ngược x × 0,3 = 3,6, x = 12; dùng số nguyên mililít để kiểm trạng thái rót."
@@ -146,7 +146,7 @@ export const ADVENTURE_STORY = {
       "G05T07"
     ],
     "speaker": "Bình",
-    "dialogue": "Hai quầy chia 40 chiếc bánh theo tỉ số 2 : 3. Cậu xếp các phần bằng nhau để quầy nào cũng nhận đúng nhé.",
+    "dialogue": "Quầy của Bình đông khách hơn. Mình chia bánh theo số phần đã hẹn với mỗi quầy nhé.",
     "hints": [
       "Hai số trong tỉ số đếm số phần của mỗi quầy.",
       "Tổng dùng 2 + 3 phần; hiệu dùng 3 − 2 phần."
@@ -163,7 +163,7 @@ export const ADVENTURE_STORY = {
       "G05T14"
     ],
     "speaker": "An",
-    "dialogue": "40 bạn vừa bình chọn mỗi bạn một món. Mình dựng biểu đồ để chọn thực đơn cho lần hội chợ sau nhé.",
+    "dialogue": "Mỗi bạn chỉ bình chọn một món. Cùng xem lần sau mình nên chuẩn bị thêm món gì nhé!",
     "hints": [
       "Xem tổng phiếu và chú giải trước.",
       "Tỉ lệ = số phần đang xét : tổng số; lượt quay là dữ liệu đã quan sát."
@@ -180,7 +180,7 @@ export const ADVENTURE_STORY = {
       "G05T06"
     ],
     "speaker": "An",
-    "dialogue": "Phiếu đất dùng héc-ta, còn bình tưới dùng lít. Mình chọn đúng thước đo cho từng việc nhé.",
+    "dialogue": "Phiếu đất ghi héc-ta, còn bản vẽ dùng mét vuông. May mà mình vẫn còn bảng đổi đơn vị!",
     "hints": [
       "Đất phủ mặt phẳng; nước chiếm không gian.",
       "1 ha = 10.000 m²; 1 m³ = 1.000 dm³; 1 dm³ = 1 lít."
@@ -197,7 +197,7 @@ export const ADVENTURE_STORY = {
       "G05T09"
     ],
     "speaker": "Bình",
-    "dialogue": "Mái che bị nghiêng nên chiều cao nằm ngoài đáy. Cậu giúp tớ đặt thước vuông góc thay vì đo cạnh xiên nhé.",
+    "dialogue": "Mái che nghiêng hẳn sang một bên. Nếu chân đường cao nằm ngoài đáy thì mình đặt thước ở đâu nhỉ?",
     "hints": [
       "Chiều cao tới đường chứa đáy, không bắt buộc tới bên trong đoạn đáy.",
       "S = đáy × cao : 2; cùng chiều cao thì so độ dài hai đáy."
@@ -214,7 +214,7 @@ export const ADVENTURE_STORY = {
       "G05T11"
     ],
     "speaker": "An",
-    "dialogue": "Bánh xe đo đường kính 1 m sẽ lăn được bao xa sau một vòng? Xong rồi mình đo bồn hoa tròn nhé.",
+    "dialogue": "Tớ sẽ lăn bánh xe một vòng để đo đường. Sau đó mình thử tính xem cần bao nhiêu dây viền bồn hoa nhé.",
     "hints": [
       "Lăn một vòng là trải chu vi.",
       "C = d × 3,14; S = r × r × 3,14."
@@ -231,7 +231,7 @@ export const ADVENTURE_STORY = {
       "G05T12"
     ],
     "speaker": "Bình",
-    "dialogue": "Hộp mô hình dài 4 dm, rộng 3 dm, cao 2 dm. Mở từng mặt rồi xếp khối để biết cần bao nhiêu tấm và bao nhiêu chỗ chứa nhé.",
+    "dialogue": "Cô Mai muốn biết cần bao nhiêu bìa làm hộp và hộp chứa được bao nhiêu khối. Mở hộp ra xem nào!",
     "hints": [
       "Diện tích đếm mặt; thể tích đếm khối.",
       "Sxq = 2(d + r)h; Stp = Sxq + 2dr; V = drh."
@@ -251,7 +251,7 @@ export const ADVENTURE_STORY = {
       "G05T12"
     ],
     "speaker": "An",
-    "dialogue": "Mái che, bồn tròn và bể mô hình đều đã có bản vẽ. Mình kiểm tra lần cuối trước khi bàn giao cho cô Mai nhé!",
+    "dialogue": "Trước khi giao bản vẽ, mình kiểm lại phần vải phủ mái, dây viền bồn và nước trong bể nhé!",
     "hints": [
       "Chọn đúng loại thước cho từng bộ phận.",
       "Mái dùng diện tích; dây dùng chu vi; nước dùng thể tích."
@@ -268,7 +268,7 @@ export const ADVENTURE_STORY = {
       "G06T06"
     ],
     "speaker": "Bình",
-    "dialogue": "Buồng mô phỏng ở tầng −3. Mình lên 7 tầng lấy chìa ở +4, rồi xuống 9 tầng tới kho bản đồ nhé.",
+    "dialogue": "Chìa khóa nằm ở tầng trên, còn kho bản đồ ở dưới. Mình phải ghé lấy chìa trước đấy!",
     "hints": [
       "Lên là tăng, xuống là giảm.",
       "−3 + 7, rồi lấy kết quả trừ 9; ba lần −2 là 3 × (−2)."
@@ -285,7 +285,7 @@ export const ADVENTURE_STORY = {
       "G06T04"
     ],
     "speaker": "An",
-    "dialogue": "Hai vòng máy có chu kỳ 8 và 12 nhịp. Tìm lần đầu cả hai cùng về vạch xuất phát, rồi chia vật tư cho các đội nhé.",
+    "dialogue": "Tớ thấy hai vạch sơn trên vòng máy. Khi chúng cùng về chỗ cũ, ngăn vật tư sẽ mở.",
     "hints": [
       "Tìm nhịp cùng lặp đầu tiên lớn hơn 0; còn chia túi thì tìm số chia chung.",
       "Chu kỳ dùng BCNN; số túi lớn nhất dùng ƯCLN."
@@ -302,7 +302,7 @@ export const ADVENTURE_STORY = {
       "G06T07"
     ],
     "speaker": "Bình",
-    "dialogue": "Cân giúp mình gộp hai lượng pha lê. Thanh bên cạnh ghi phần năng lượng tăng hoặc giảm, nên có cả phân số âm nữa.",
+    "dialogue": "Tớ đặt hai viên pha lê lên cân rồi. Cậu giúp tớ chọn quả cân và xem mức năng lượng thay đổi thế nào nhé.",
     "hints": [
       "Chia thanh theo cùng đơn vị phần tư.",
       "1/2 = 2/4; cộng số có dấu sau khi quy đồng."
@@ -319,7 +319,7 @@ export const ADVENTURE_STORY = {
       "G06T12"
     ],
     "speaker": "An",
-    "dialogue": "Tấm bản đồ chỉ hiện dưới tia sáng của mô hình. Đặt tâm thước đúng chỗ rồi chỉnh góc kề bù với 50° nhé.",
+    "dialogue": "Tấm bản đồ chỉ hiện ra khi tia sáng chiếu đúng góc. Mình căn thước trước nhé.",
     "hints": [
       "Hai cạnh ngoài phải là hai tia đối nhau.",
       "Góc bẹt bằng 180°; phần còn lại là 180° − 50°."
@@ -336,7 +336,7 @@ export const ADVENTURE_STORY = {
       "G06T03"
     ],
     "speaker": "Bình",
-    "dialogue": "Mã ngăn là số lớn nhất có ba chữ số khác nhau, bắt đầu bằng 4, chia hết cho 5 và 9. Mở xong mình còn phải tìm các thẻ số nguyên tố nữa.",
+    "dialogue": "Trên ổ khóa có một dòng chữ nhỏ. Mở được ngăn này, mình sẽ tìm thấy bộ thẻ số của cô thủ thư.",
     "hints": [
       "Chữ số tận cùng và tổng chữ số cho hai điều kiện khác nhau.",
       "Chia hết 5: cuối 0 hoặc 5; chia hết 9: tổng chữ số chia hết 9. Nguyên tố có đúng hai ước dương."
@@ -353,7 +353,7 @@ export const ADVENTURE_STORY = {
       "G06T01"
     ],
     "speaker": "Bình",
-    "dialogue": "Đội đo nước có An, Bình, Chi; đội vẽ bản đồ có Bình, Dũng. Mỗi bạn chỉ có một thẻ, cậu xếp giúp vào hai vòng nhé.",
+    "dialogue": "Bình có tên trong cả hai đội nhưng chỉ có một thẻ. Cậu tìm chỗ đặt thẻ cho từng bạn nhé.",
     "hints": [
       "Bạn thuộc cả hai đội nằm ở đâu?",
       "Phần giao chỉ đếm một lần trong hợp."
@@ -370,7 +370,7 @@ export const ADVENTURE_STORY = {
       "G06T02"
     ],
     "speaker": "An",
-    "dialogue": "Mỗi nhịp máy nhân đôi số ô sáng. Mình chạy ba nhịp rồi mở các lớp ngoặc theo đúng thứ tự nhé.",
+    "dialogue": "Các ô sáng cứ tăng gấp đôi sau mỗi nhịp. Mình thử chạy máy rồi đọc lệnh trong các dấu ngoặc nhé.",
     "hints": [
       "Số mũ đếm số thừa số bằng nhau.",
       "Tính ngoặc trong, lũy thừa rồi thực hiện nhân chia trước cộng trừ trong từng nhóm."
@@ -387,7 +387,7 @@ export const ADVENTURE_STORY = {
       "G06T05"
     ],
     "speaker": "Bình",
-    "dialogue": "Mặt nước là mốc 0; điểm dưới nước mang số âm. Đặt tín hiệu đối của −4 rồi so hai vị trí −12 và −4 nhé.",
+    "dialogue": "Rêu vừa thả đầu đo xuống nước. Mình lấy mặt nước làm mốc để đọc vị trí của nó nhé.",
     "hints": [
       "Số đối ở hai phía của 0, cách 0 bằng nhau.",
       "Bên phải lớn hơn; khoảng cách đến 0 không âm."
@@ -404,7 +404,7 @@ export const ADVENTURE_STORY = {
       "G06T08"
     ],
     "speaker": "An",
-    "dialogue": "Phiếu cảm biến giá 200.000 đồng, giảm 10% rồi cộng 10% phí trên giá đã giảm. Mình kiểm tra thứ tự để không vượt quỹ nhé.",
+    "dialogue": "Cửa hàng giảm giá rồi mới tính phí. Liệu số tiền trong quỹ có đủ mua cảm biến không?",
     "hints": [
       "Mỗi phần trăm đang tính trên số tiền nào?",
       "Giảm còn 90%; sau đó nhân 110% của số tiền còn lại."
@@ -421,7 +421,7 @@ export const ADVENTURE_STORY = {
       "G06T14"
     ],
     "speaker": "Bình",
-    "dialogue": "Máy mô phỏng rút một thẻ rồi bỏ lại hộp trước lượt sau. Mình ghi số lượt xanh đã quan sát, đừng đoán chắc màu lượt tới nhé.",
+    "dialogue": "Tớ trả thẻ vào hộp sau mỗi lần rút. Mình ghi đúng những gì quan sát được nhé.",
     "hints": [
       "Mẫu số là tổng số lần thử.",
       "Cộng số lần xanh và tổng số lượt trước khi tính tỉ số mới."
@@ -438,7 +438,7 @@ export const ADVENTURE_STORY = {
       "G06T09"
     ],
     "speaker": "Bình",
-    "dialogue": "Sân 8 × 6 m khuyết một góc 3 × 2 m. Cậu lát phần còn lại rồi đo riêng đường bao nhé.",
+    "dialogue": "Sân có một góc bị khuyết. Tớ cần mua gạch lát sân và dây viền, mỗi thứ phải đo một cách đấy!",
     "hints": [
       "Tách phần phủ và đường bao thành hai việc.",
       "Diện tích lấy hình lớn trừ phần khuyết; chu vi cộng các đoạn biên."
@@ -455,9 +455,9 @@ export const ADVENTURE_STORY = {
       "G06T10"
     ],
     "speaker": "An",
-    "dialogue": "Cổng có một mẫu gấp theo trục và một mẫu quay nửa vòng quanh tâm. Mình thử riêng hai cách nhé.",
+    "dialogue": "Cổng có hai mẫu hoa văn. Một mẫu giống như soi gương, mẫu kia phải quay nửa vòng mới khớp.",
     "hints": [
-      "Gấp gương khác quay nửa vòng.",
+      "Hãy hình dung gấp giấy theo trục rồi thử quay tờ giấy quanh tâm.",
       "Qua trục dọc giữ hàng, đổi phía cùng khoảng cách; qua tâm đổi cả phía ngang và dọc."
     ],
     "solution": "Ảnh qua trục {(2;1), (1;2), (2;−1)}; ảnh qua tâm {(-1;−1), (-2;−1), (-1;−2)}. Hình có trục không tự động có tâm; không chấp nhận chỉ phản chiếu ngang cho bài tâm."
@@ -472,10 +472,10 @@ export const ADVENTURE_STORY = {
       "G06T11"
     ],
     "speaker": "Bình",
-    "dialogue": "Trên đường thẳng, A ở mốc 2 km và B ở mốc 10 km. Đặt trạm M nằm giữa và cách đều hai đầu nhé.",
+    "dialogue": "Mình đặt trạm nước sao cho hai đội ở A và B đi bộ đến trạm quãng đường bằng nhau nhé.",
     "hints": [
       "Khoảng đường từ 2 tới 10 dài bao nhiêu?",
-      "Chia AB làm hai phần bằng nhau, rồi tính vị trí tính từ A."
+      "Chia đôi độ dài AB rồi cộng kết quả với số chỉ mốc A."
     ],
     "solution": "AB = 8 km; AM = MB = 4 km; M ở mốc 6 km. Tia AB bắt đầu A, qua B và tiếp tục sau B; đoạn AB không kéo dài qua hai đầu."
   },
@@ -489,7 +489,7 @@ export const ADVENTURE_STORY = {
       "G06T13"
     ],
     "speaker": "An",
-    "dialogue": "Ba đội ghi số cây trong hai ngày. Mình xem đội nào tăng nhiều nhất để bố trí người hỗ trợ nhé.",
+    "dialogue": "Nhìn cột cao nhất chưa đủ đâu. Tớ muốn biết đội nào trồng thêm được nhiều cây nhất so với hôm trước.",
     "hints": [
       "Đọc chú giải ngày trước khi so.",
       "Độ tăng = ngày 2 − ngày 1; biểu tượng có giá trị theo chú giải."
@@ -509,7 +509,7 @@ export const ADVENTURE_STORY = {
       "G06T13"
     ],
     "speaker": "Bình",
-    "dialogue": "Bản vẽ cuối có sân, trạm nước và các phần cây giống. Cậu kiểm từng mục để mình bàn giao cả mô hình cùng số liệu nhé!",
+    "dialogue": "Đây là bản vẽ cuối cùng. Mình kiểm sân, vị trí trạm nước và số cây trước khi giao cho cô thủ thư nhé!",
     "hints": [
       "Dùng lại bốn công cụ đã quen.",
       "Trừ phần khuyết; chia đôi đoạn; chia đều theo ƯCLN; đọc lại tổng trong bảng."

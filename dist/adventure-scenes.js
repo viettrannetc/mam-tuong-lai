@@ -95,6 +95,7 @@ export function renderAdventureScene(t,v) {
    const p=`M260 150 L${260+110*Math.cos(a)} ${150+110*Math.sin(a)} A110 110 0 0 1 ${260+110*Math.cos(b)} ${150+110*Math.sin(b)}Z`;
    s+=toggle(i,`Lát bánh ${i+1}`,`<path d="${p}" fill="${selected(v,i)?'#f3be52':'#f8ebcf'}" stroke="#8e6831" stroke-width="3"/>`,selected(v,i));
   }
+  summary=`Đã chọn ${v.selected.length}/8 chiếc bánh. Bấm lại vào một lát để bỏ chọn.`;
   s+=text(260,285,`${v.selected.length}/8 bánh trong hộp`,'text-anchor="middle"');
   extra=Array.from({length:8},(_,i)=>advButton(`Lát ${i+1}`,'select',i,selected(v,i))).join('');
  } else if(k==='strip'||k==='percent'||k==='frequency'||k==='journal'){

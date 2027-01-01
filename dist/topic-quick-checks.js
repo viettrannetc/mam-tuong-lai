@@ -64,7 +64,7 @@ function makeG06T02Items(setNo) {
   level: 'Cơ bản',
   method: 'group',
   topicQuickCheck: true,
-  prompt: `Tính giá trị biểu thức: ${a1}${SUP(e1)} ${op1} ${b1}${SUP(f1)}.`,
+  prompt: `Tính giá trị của biểu thức ${a1}${SUP(e1)} ${op1} ${b1}${SUP(f1)}.`,
   labels: ['Kết quả'],
   answers: [String(ans1)],
   hints: [
@@ -106,7 +106,7 @@ function makeG06T02Items(setNo) {
   level: 'Cơ bản',
   method: 'group',
   topicQuickCheck: true,
-  prompt: `Rút gọn về một lũy thừa cùng cơ số rồi tính giá trị: ${b2}${SUP(m2)} × ${b2}${SUP(k2)} : ${b2}${SUP(p2)}.`,
+  prompt: `Viết ${b2}${SUP(m2)} × ${b2}${SUP(k2)} : ${b2}${SUP(p2)} thành một lũy thừa cơ số ${b2} rồi tính giá trị.`,
   labels: ['Giá trị'],
   answers: [String(ans2)],
   hints: [
@@ -150,7 +150,7 @@ function makeG06T02Items(setNo) {
   level: 'Cơ bản',
   method: 'group',
   topicQuickCheck: true,
-  prompt: `Tính giá trị biểu thức: ${c3} ${op3} ${k3} × ${b3}${SUP(e3)}.`,
+  prompt: `Tính giá trị của biểu thức ${c3} ${op3} ${k3} × ${b3}${SUP(e3)}.`,
   labels: ['Kết quả'],
   answers: [String(ans3)],
   hints: [
@@ -197,7 +197,7 @@ function makeG06T02Items(setNo) {
   level: 'Vận dụng',
   method: 'group',
   topicQuickCheck: true,
-  prompt: `Tính giá trị biểu thức: ${A4} − [${B4} − (${x4} − ${y4})${SUP(e4)} × ${m4}].`,
+  prompt: `Tính giá trị của biểu thức ${A4} − [${B4} − (${x4} − ${y4})${SUP(e4)} × ${m4}].`,
   labels: ['Kết quả'],
   answers: [String(ans4)],
   hints: [
@@ -377,7 +377,7 @@ function makeG06T02Items(setNo) {
    level: 'Nâng cao',
    method: 'group',
    topicQuickCheck: true,
-   prompt: `Ứng dụng thực tế: Một bể nước hình lập phương có cạnh bên trong dài ${s6.side} dm. Biết thể tích hình lập phương là V = a³ (dm³) và 1 dm³ = 1 lít, hỏi bể chứa được tối đa bao nhiêu lít nước?`,
+   prompt: `Lòng bể là một hình lập phương cạnh ${s6.side} dm. Biết 1 dm³ bằng 1 lít và thể tích hình lập phương cạnh a là a³. Bể chứa được tối đa bao nhiêu lít nước?`,
    labels: ['Số lít nước'],
    answers: [String(s6.ans)],
    hints: [
@@ -403,7 +403,7 @@ function makeG06T02Items(setNo) {
    level: 'Nâng cao',
    method: 'pattern',
    topicQuickCheck: true,
-   prompt: `Ứng dụng thực tế: Trong tin học, dung lượng bộ nhớ thường tăng theo lũy thừa của 2. Một thẻ nhớ có dung lượng 2${SUP(s6.exp)} GB. Hỏi thẻ nhớ đó có bao nhiêu GB?`,
+   prompt: `Trên thẻ nhớ ghi dung lượng 2${SUP(s6.exp)} GB. Tính dung lượng thẻ theo GB bằng cách viết lũy thừa thành số tự nhiên.`,
    labels: ['Dung lượng (GB)'],
    answers: [String(s6.ans)],
    hints: [

@@ -64,7 +64,7 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.1 Chia bánh mang về — G05T01 — `g5-pizza`
 
-- **Thoại:** Bình: “Một bánh chia thành 8 phần bằng nhau. Cậu giúp tớ lấy 3/4 bánh cho buổi thử món nhé.”
+- **Thoại:** Bình: “Mình mang bánh cho các bạn nếm thử. Cậu giúp tớ chia sao cho vừa đủ nhé!”
 - **Thao tác:** Bấm từng lát bánh, vùng đã chọn sáng lên và hiện n/8; có thể gỡ từng lát. Bước nối tiếp đặt cùng lượng trên thanh chia 4 phần để thấy hai cách chia biểu diễn cùng lượng.
 - **Phản hồi:** Chưa đủ thì hộp còn vùng nét đứt; thừa thì phần vượt mức có viền và nhãn “thừa”, không bật đáp án. Đúng thì hộp bánh đóng lại, vào giỏ đồ.
 - **G1/G2:** “So lượng bánh, đừng chỉ so số lát.” / “Một phần tư tương ứng mấy phần tám?”
@@ -72,15 +72,15 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.2 Ghép cầu trên sa bàn — G05T04 — `g5-bridge`
 
-- **Thoại:** An: “Đoạn cầu mô hình còn thiếu 2,40 m theo thước tỉ lệ. Chọn hai thanh vừa đủ để mình đánh dấu đường đi.”
+- **Thoại:** An: “Cầu trên sa bàn còn một khoảng trống. Chọn giúp tớ hai thanh ghép vừa khít nhé.”
 - **Thao tác:** Ghép đúng 2 thanh trong bộ 0,75; 1,15; 1,25; 0,90; 1,45 m. Đầu thanh nối với vạch đo, khoảng hụt/dư thay đổi theo tổng. Ghi rõ kích thước là số đo quy đổi trên sa bàn.
 - **Phản hồi:** Tổng dưới 2,40 thì thấy khoảng hở; trên 2,40 thì đầu thanh vượt vạch. Đúng thì tuyến đi sáng lên; cô Mai xác nhận đường thật đã an toàn.
-- **G1/G2:** “Đặt dấu phẩy cùng cột.” / “Thử lấy 2,40 trừ chiều dài một thanh rồi tìm thanh còn lại.”
+- **G1/G2:** “Đổi các độ dài về cùng đơn vị trước khi cộng.” / “Thử lấy 2,40 trừ chiều dài một thanh rồi tìm thanh còn lại.”
 - **Đối chiếu:** 1,15 + 1,25 = 2,40 m. Với bộ thanh hiện có chỉ có một cặp đạt; không cho dùng lại cùng một thanh. Bước kiểm ngắn: thiếu 1,25 m sau khi đặt 1,15 m.
 
 #### 5.1.3 Tấm phủ cho luống cây — G05T10 — `g5-garden`
 
-- **Thoại:** Bình: “Cô Mai cần một tấm phủ có diện tích 15 m². Mình kiểm tra từng mẫu bằng cách ghép hình nhé.”
+- **Thoại:** Bình: “Cô Mai muốn che luống cây trước cơn mưa. Mẫu nào vừa với luống nhỉ?”
 - **Thao tác:** Giữ ba mẫu: chữ nhật 5 × 4; thang đáy 4 và 6, cao 3; tam giác đáy 6, cao 4 (m). Bấm mẫu rồi bấm “ghép hai bản sao”; mẫu thang tạo hình bình hành đáy 10, cao 3, cho thấy mỗi bản sao bằng nửa.
 - **Phản hồi:** Hiện diện tích mẫu đang chọn so với 15 m² bằng hai thanh lượng; không nói cùng diện tích là vừa khít đường biên. Đúng thì đóng gói mẫu phủ; không mô tả trẻ tự sửa cầu thật.
 - **G1/G2:** “Chiều cao vuông góc với hai đáy.” / “Ghép hai hình thang bằng nhau rồi chia đôi diện tích.”
@@ -88,7 +88,7 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.4 Thử chuyến xe về nhà — G05T13 — `g5-bike`
 
-- **Thoại:** An: “Trên sa bàn, mình xuất phát lúc 16:45 và còn 2,4 km. Cậu chọn vận tốc đều rồi xem có tới trước 17:00 không nhé.”
+- **Thoại:** An: “Mây đen kéo tới rồi! Mình thử chạy xe trên sa bàn để xem có về kịp trước mưa không nhé.”
 - **Thao tác:** Chọn 6, 8 hoặc 12 km/giờ; đặt thẻ phút 24, 18 hoặc 12 ứng với chính vận tốc đó, rồi chạy mô phỏng đồng hồ. Không hiển thị thời gian kết quả trước khi nộp.
 - **Phản hồi:** Đúng phép tính thì xe và kim phút chạy cùng nhau; sau đó mới xét trước mưa. 6 và 8 vẫn được ghi nhận tính đúng nhưng cần đổi phương án để hoàn thành mục tiêu. Không khuyến khích trẻ tăng tốc ngoài đời; có mái trú và người lớn đi cùng trong truyện.
 - **G1/G2:** “Kiểm tra đơn vị giờ và phút.” / “t = s : v; đổi số giờ sang phút bằng nhân 60.”
@@ -96,7 +96,7 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.5 Đón giỏ đồ dưới mái hiên — G05T08 — `g5-gate`
 
-- **Thoại:** Bình: “Đơn hàng hội chợ vừa giao tới mái hiên rồi! Giá 150.000 đồng được giảm 20%, mình kiểm tiền giúp cô Mai nhé.”
+- **Thoại:** Bình: “Người giao hàng vừa tới mái hiên. Mình kiểm tra số tiền được giảm trước khi trả tiền giúp cô Mai nhé.”
 - **Thao tác:** Tô phần giảm trên dải 100 ô, rồi đặt các tờ tiền của bộ hiện có vào khay. Dải giảm và phần còn trả cùng cập nhật; nút kết thúc là “Nhận giỏ đồ”.
 - **Phản hồi:** Giữ nguyên giá trước giảm trên hóa đơn; tiền thiếu/dư hiện bằng độ lệch. Đúng thì nhận hàng và cất ở nhà, mưa rơi ngoài hiên. Cổng nhà luôn mở độc lập với thao tác tiền.
 - **G1/G2:** “20% là phần bớt đi.” / “Tìm số tiền giảm rồi trừ khỏi giá gốc.”
@@ -110,7 +110,7 @@ Nhiệm vụ đề xuất `ADV-G5-FAIR`. Bản đồ: Kho bếp → Bàn cân �
 
 #### 5.2.1 Những chữ số trên cân — G05T02 — `g5-fair-place`
 
-- **Thoại:** An: “Cân báo 2.350 g bột. Mình cần nhãn theo kilôgam để cô Mai chia mẻ bánh.”
+- **Thoại:** An: “Nhãn túi bột bay mất rồi. Cân ghi gam, còn công thức của cô Mai lại dùng ki-lô-gam.”
 - **Thao tác:** Chuyển 2 khối 1 kg, 3 túi 0,1 kg, 5 túi 0,01 kg vào bàn cân; đặt thẻ 2, 3, 5, 0 vào bảng đơn vị–phần mười–phần trăm–phần nghìn. Nhãn kg thay theo thẻ.
 - **Phản hồi:** Túi bột và cân chỉ cùng một lượng khi nhãn đúng; đặt 2,035 làm nhãn lệch với khối lượng và tô hàng bị nhầm. Đúng thì dán nhãn vào túi nguyên liệu.
 - **G1/G2:** “Một kilôgam có bao nhiêu gam?” / “Chia số gam cho 1.000; so từng hàng của phần thập phân.”
@@ -118,7 +118,7 @@ Nhiệm vụ đề xuất `ADV-G5-FAIR`. Bản đồ: Kho bếp → Bàn cân �
 
 #### 5.2.2 Xếp túi và in nhãn — G05T03 — `g5-fair-round`
 
-- **Thoại:** Bình: “Ba túi bột đang lẫn thứ tự. Xếp từ nhẹ đến nặng rồi làm tròn nhãn túi được đánh dấu giúp tớ nhé.”
+- **Thoại:** Bình: “Để tớ giữ mấy túi bột cho khỏi lẫn. Cậu xếp chúng lên kệ rồi ghi lại nhãn nhé.”
 - **Thao tác:** Đặt túi 2,305; 2,35; 2,5 kg lên ba vị trí tăng dần. Phóng to tia số từ 2,30 đến 2,31 cho túi 2,305, chọn nhãn làm tròn đến hàng phần trăm.
 - **Phản hồi:** Túi sai vị trí có đường dóng tới vị trí số thật. Làm tròn chọn sai thì hiện khoảng cách tới hai mốc, không tự nhảy tới đáp án.
 - **G1/G2:** “Thêm chữ số 0 để so cùng số hàng.” / “2,305 nằm giữa 2,30 và 2,31; chữ số ngay sau phần trăm quyết định.”
@@ -126,15 +126,15 @@ Nhiệm vụ đề xuất `ADV-G5-FAIR`. Bản đồ: Kho bếp → Bàn cân �
 
 #### 5.2.3 Chiếc bình chia đều — G05T05 — `g5-fair-pour`
 
-- **Thoại:** An: “Có 3,6 lít nước quả, mỗi chai chứa 0,3 lít. Mình chia thành các chai đủ dung tích cho quầy nhé.”
+- **Thoại:** An: “Khách sắp đến rồi. Mình rót nước quả sao cho chai nào cũng đầy như nhau nhé.”
 - **Thao tác:** Bấm rót từng 0,3 lít từ bình vào chai; chọn chạy nhanh theo từng nhóm chai. Sau lượt chia, máy kiểm ngược yêu cầu chọn số chai để nhân dung tích ra 3,6 lít; thấy tổng thể tích thực chứ không chỉ con số.
 - **Phản hồi:** Chai thứ 13 làm đồng hồ chỉ thiếu nước; dừng trước 12 còn nước trong bình. Đúng khi 12 chai đủ, bình hết và phép nhân kiểm ngược khớp.
-- **G1/G2:** “Mỗi lần rót lấy đi đúng 0,3 lít.” / “Đổi 3,6 : 0,3 thành 36 : 3; kiểm bằng số chai × 0,3.”
+- **G1/G2:** “Mỗi chai đầy chứa 0,3 lít.” / “Đổi 3,6 : 0,3 thành 36 : 3; kiểm bằng số chai × 0,3.”
 - **Đối chiếu:** 3,6 : 0,3 = 12; 12 × 0,3 = 3,6. Tùy chọn máy ngược x × 0,3 = 3,6, x = 12; dùng số nguyên mililít để kiểm trạng thái rót.
 
 #### 5.2.4 Hai quầy cùng chia bánh — G05T07 — `g5-fair-ratio`
 
-- **Thoại:** Bình: “Hai quầy chia 40 chiếc bánh theo tỉ số 2 : 3. Cậu xếp các phần bằng nhau để quầy nào cũng nhận đúng nhé.”
+- **Thoại:** Bình: “Quầy của Bình đông khách hơn. Mình chia bánh theo số phần đã hẹn với mỗi quầy nhé.”
 - **Thao tác:** Chia thanh tổng 40 thành 5 phần bằng nhau; phân 2 phần cho quầy An, 3 phần cho quầy Bình. Bước sau đổi phiếu: vẫn tỉ số 2 : 3 nhưng chỉ cho biết quầy Bình nhiều hơn 8 chiếc; chỉnh giá trị một phần trên cùng sơ đồ.
 - **Phản hồi:** Vẽ rõ tổng là 5 phần, hiệu là 1 phần. Chia 40 thành 3 phần khiến tổng các quầy vượt số bánh, hiện phần vượt. Khi đúng, chuyển bánh lên quầy.
 - **G1/G2:** “Hai số trong tỉ số đếm số phần của mỗi quầy.” / “Tổng dùng 2 + 3 phần; hiệu dùng 3 − 2 phần.”
@@ -142,7 +142,7 @@ Nhiệm vụ đề xuất `ADV-G5-FAIR`. Bản đồ: Kho bếp → Bàn cân �
 
 #### 5.2.5 Bảng bình chọn món yêu thích — G05T14 — `g5-fair-data`
 
-- **Thoại:** An: “40 bạn vừa bình chọn mỗi bạn một món. Mình dựng biểu đồ để chọn thực đơn cho lần hội chợ sau nhé.”
+- **Thoại:** An: “Mỗi bạn chỉ bình chọn một món. Cùng xem lần sau mình nên chuẩn bị thêm món gì nhé!”
 - **Thao tác:** Bảng phiếu bánh 20, nước quả 12, trái cây 8. Nâng ba cột đúng số, ghép các mảnh quạt ghi 50%, 30%, 20% vào cùng loại. Sau đó xem nhật ký 10 lượt quay thử vòng quay: 6 xanh, 3 vàng, 1 đỏ; tô phần xanh của thanh 10 lượt.
 - **Phản hồi:** Cột và quạt phải cùng dữ liệu; thiếu phiếu hiện tổng chưa đủ 40. Nhật ký quay nằm ở bảng riêng, không nhập vào bảng bình chọn. Đúng thì cả lớp chọn bánh làm món chính, vẫn giữ các lựa chọn khác.
 - **G1/G2:** “Xem tổng phiếu và chú giải trước.” / “Tỉ lệ = số phần đang xét : tổng số; lượt quay là dữ liệu đã quan sát.”
@@ -156,7 +156,7 @@ Nhiệm vụ đề xuất `ADV-G5-GARDEN`. Các số đo là thiết kế mô h�
 
 #### 5.3.1 Hai thước đo khác nhau — G05T06 — `g5-garden-units`
 
-- **Thoại:** An: “Phiếu đất dùng héc-ta, còn bình tưới dùng lít. Mình chọn đúng thước đo cho từng việc nhé.”
+- **Thoại:** An: “Phiếu đất ghi héc-ta, còn bản vẽ dùng mét vuông. May mà mình vẫn còn bảng đổi đơn vị!”
 - **Thao tác:** Hai ngăn cảnh liên tiếp: tô vùng 0,025 ha thành 250 ô, mỗi ô 1 m²; sau đó ghép 12 khối nước 1 dm³ thành 12 lít và đổi nhãn sang m³. Thước diện tích và khối thể tích luôn tách nhau.
 - **Phản hồi:** Đổi sai hệ số thì vùng tô hoặc nước trong bể chênh lệch với vạch mục tiêu; báo “đang đổi diện tích/thể tích” kèm đơn vị. Nước chỉ là mô hình không có cá sống.
 - **G1/G2:** “Đất phủ mặt phẳng; nước chiếm không gian.” / “1 ha = 10.000 m²; 1 m³ = 1.000 dm³; 1 dm³ = 1 lít.”
@@ -164,7 +164,7 @@ Nhiệm vụ đề xuất `ADV-G5-GARDEN`. Các số đo là thiết kế mô h�
 
 #### 5.3.2 Mái che tam giác nghiêng — G05T09 — `g5-garden-triangle`
 
-- **Thoại:** Bình: “Mái che bị nghiêng nên chiều cao nằm ngoài đáy. Cậu giúp tớ đặt thước vuông góc thay vì đo cạnh xiên nhé.”
+- **Thoại:** Bình: “Mái che nghiêng hẳn sang một bên. Nếu chân đường cao nằm ngoài đáy thì mình đặt thước ở đâu nhỉ?”
 - **Thao tác:** Hình tam giác trên lưới có A(0;0), B(6;0), C(−2;4), mỗi ô 1 m. Kéo chân đường cao tới đường chứa AB, có thể kéo dài đáy sang trái. Bấm ghép bản sao để thấy diện tích; bước sau đặt M ở giữa AB và so hai mảnh ACM, BCM.
 - **Phản hồi:** Thước đặt theo cạnh xiên không có dấu góc vuông. Chân đúng là H(−2;0); hai tam giác con được tô theo diện tích khi M chia đáy đúng.
 - **G1/G2:** “Chiều cao tới đường chứa đáy, không bắt buộc tới bên trong đoạn đáy.” / “S = đáy × cao : 2; cùng chiều cao thì so độ dài hai đáy.”
@@ -172,7 +172,7 @@ Nhiệm vụ đề xuất `ADV-G5-GARDEN`. Các số đo là thiết kế mô h�
 
 #### 5.3.3 Bánh xe và bồn hoa tròn — G05T11 — `g5-garden-circle`
 
-- **Thoại:** An: “Bánh xe đo đường kính 1 m sẽ lăn được bao xa sau một vòng? Xong rồi mình đo bồn hoa tròn nhé.”
+- **Thoại:** An: “Tớ sẽ lăn bánh xe một vòng để đo đường. Sau đó mình thử tính xem cần bao nhiêu dây viền bồn hoa nhé.”
 - **Thao tác:** Lăn bánh đúng một vòng không trượt, dải viền tròn trải ra đường thẳng; chọn mốc chiều dài. Chuyển sang bồn r = 2 m, trải các quạt tròn xen kẽ để thấy diện tích khác với độ dài viền. Ghi π = 3,14 trong cảnh.
 - **Phản hồi:** Nhầm bán kính với đường kính làm vạch lăn lệch gấp đôi. Nhầm m với m² thì khu vực cần phủ vẫn chưa được tô; chỉ ra đơn vị đang đo.
 - **G1/G2:** “Lăn một vòng là trải chu vi.” / “C = d × 3,14; S = r × r × 3,14.”
@@ -180,7 +180,7 @@ Nhiệm vụ đề xuất `ADV-G5-GARDEN`. Các số đo là thiết kế mô h�
 
 #### 5.3.4 Chiếc hộp có thể mở phẳng — G05T12 — `g5-garden-box`
 
-- **Thoại:** Bình: “Hộp mô hình dài 4 dm, rộng 3 dm, cao 2 dm. Mở từng mặt rồi xếp khối để biết cần bao nhiêu tấm và bao nhiêu chỗ chứa nhé.”
+- **Thoại:** Bình: “Cô Mai muốn biết cần bao nhiêu bìa làm hộp và hộp chứa được bao nhiêu khối. Mở hộp ra xem nào!”
 - **Thao tác:** Thanh gấp/mở chuyển hộp phối cảnh sang một lưới khai triển hợp lệ, vẫn giữ nhãn và cặp mặt đối diện. Bấm bốn mặt bên, rồi thêm đáy và nắp; xếp khối 1 dm³ theo lớp 12 khối, 2 lớp. Không chỉ đổi giữa hai ảnh tĩnh không tương ứng mặt.
 - **Phản hồi:** Mặt đã tính có dấu kiểm và không được đếm lại; bỏ nắp thì báo đây là hộp mở. Xếp thiếu lớp thì ô trống hiện rõ; đúng thì hộp thành bể mô hình.
 - **G1/G2:** “Diện tích đếm mặt; thể tích đếm khối.” / “Sxq = 2(d + r)h; Stp = Sxq + 2dr; V = drh.”
@@ -188,7 +188,7 @@ Nhiệm vụ đề xuất `ADV-G5-GARDEN`. Các số đo là thiết kế mô h�
 
 #### 5.3.5 Ghép góc vườn hoàn chỉnh — G05T06, G05T09, G05T11, G05T12 — `g5-garden-finale`
 
-- **Thoại:** An: “Mái che, bồn tròn và bể mô hình đều đã có bản vẽ. Mình kiểm tra lần cuối trước khi bàn giao cho cô Mai nhé!”
+- **Thoại:** An: “Trước khi giao bản vẽ, mình kiểm lại phần vải phủ mái, dây viền bồn và nước trong bể nhé!”
 - **Thao tác:** Ba trạm nhỏ trên một sa bàn: phủ mái tam giác đáy 4 m, cao 3 m; quấn dây quanh bồn r = 1 m với π = 3,14; rót nước mô phỏng vào bể 4 × 3 dm đến cao 1 dm. Mỗi trạm dùng lại thao tác đã học, không mở cơ chế lạ ở cuối.
 - **Phản hồi:** Mái thiếu/thừa tấm phủ, dây hụt/dư, mực nước vượt/chưa tới vạch hiện riêng; chỉ trạm sai cần làm lại. Không bắt tính tổng ba đại lượng khác đơn vị.
 - **G1/G2:** “Chọn đúng loại thước cho từng bộ phận.” / “Mái dùng diện tích; dây dùng chu vi; nước dùng thể tích.”
@@ -206,7 +206,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.1 Thang máy tìm chìa — G06T06 — `g6-elevator`
 
-- **Thoại:** Bình: “Buồng mô phỏng ở tầng −3. Mình lên 7 tầng lấy chìa ở +4, rồi xuống 9 tầng tới kho bản đồ nhé.”
+- **Thoại:** Bình: “Chìa khóa nằm ở tầng trên, còn kho bản đồ ở dưới. Mình phải ghé lấy chìa trước đấy!”
 - **Thao tác:** Giữ mô hình thang máy và nút lên/xuống; vẽ mũi tên phép tính theo mỗi lượt. Sau hai điểm đến, sắp 3 gói pin, mỗi gói ghi biến thiên −2 đơn vị năng lượng, vào máy để thấy phép nhân số nguyên.
 - **Phản hồi:** Chưa lấy chìa thì cửa kho chưa nhận; sai tầng thì hiện hướng và số tầng lệch. Gói pin giảm được vẽ trên trục năng lượng, không gọi khối lượng âm.
 - **G1/G2:** “Lên là tăng, xuống là giảm.” / “−3 + 7, rồi lấy kết quả trừ 9; ba lần −2 là 3 × (−2).”
@@ -214,7 +214,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.2 Hai vòng máy đồng bộ — G06T04 — `g6-gears`
 
-- **Thoại:** An: “Hai vòng máy có chu kỳ 8 và 12 nhịp. Tìm lần đầu cả hai cùng về vạch xuất phát, rồi chia vật tư cho các đội nhé.”
+- **Thoại:** An: “Tớ thấy hai vạch sơn trên vòng máy. Khi chúng cùng về chỗ cũ, ngăn vật tư sẽ mở.”
 - **Thao tác:** Mỗi nhịp đẩy cả hai vòng một nấc; một vòng đủ 8 nấc, vòng kia đủ 12. Hai dấu xuất phát cố định, bộ đếm nhịp chung tăng từ 0. Sau khi đồng bộ, chia 8 bút và 12 thẻ thành số túi giống nhau nhiều nhất, không dư.
 - **Phản hồi:** Về vạch ở nhịp 0 chưa tính là một lần trở lại. Ở 8 hoặc 12 chỉ một vòng về vạch, hình chỉ rõ; túi chia sai còn vật tư lẻ. Tránh diễn giải hai mũi tên trên bánh răng ăn khớp phải “chụm vào nhau”.
 - **G1/G2:** “Tìm nhịp cùng lặp đầu tiên lớn hơn 0; còn chia túi thì tìm số chia chung.” / “Chu kỳ dùng BCNN; số túi lớn nhất dùng ƯCLN.”
@@ -222,7 +222,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.3 Cân cổ và thanh hiệu chỉnh — G06T07 — `g6-scale`
 
-- **Thoại:** Bình: “Cân giúp mình gộp hai lượng pha lê. Thanh bên cạnh ghi phần năng lượng tăng hoặc giảm, nên có cả phân số âm nữa.”
+- **Thoại:** Bình: “Tớ đặt hai viên pha lê lên cân rồi. Cậu giúp tớ chọn quả cân và xem mức năng lượng thay đổi thế nào nhé.”
 - **Thao tác:** Cân thật dùng khối lượng dương 3/4 và 1/2 kg; đặt quả cân để cân bằng. Sau đó chuyển sang thanh năng lượng có mốc 0, ghép biến thiên −3/4 và +1/2, đọc điểm kết thúc bằng cách đặt thẻ phân số.
 - **Phản hồi:** Cân nghiêng theo khối lượng thật; thanh năng lượng đi trái khi giảm, phải khi tăng. Không đặt “quả cân âm” vào cân cơ học. Mẫu số bằng 0 bị chặn với lời giải thích ngắn.
 - **G1/G2:** “Chia thanh theo cùng đơn vị phần tư.” / “1/2 = 2/4; cộng số có dấu sau khi quy đồng.”
@@ -230,7 +230,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.4 Tia sáng và thước góc — G06T12 — `g6-laser`
 
-- **Thoại:** An: “Tấm bản đồ chỉ hiện dưới tia sáng của mô hình. Đặt tâm thước đúng chỗ rồi chỉnh góc kề bù với 50° nhé.”
+- **Thoại:** An: “Tấm bản đồ chỉ hiện ra khi tia sáng chiếu đúng góc. Mình căn thước trước nhé.”
 - **Thao tác:** Đặt tâm thước tại đỉnh O, cạnh chuẩn trùng tia OA; OB tạo 50° và OC đối OA trên cùng đường thẳng. Xoay tia OD vào vị trí OB để đọc góc COD theo thang bắt đầu từ OC. Dùng đèn mô phỏng, không mô tả trẻ dùng pháo laser thật.
 - **Phản hồi:** Sai tâm/vạch 0 thì thước không khóa vào khung; sai góc thì tia lệch khỏi cảm biến. Đúng hiện hai miền kề nhau phủ góc bẹt; không chỉ có hai số cộng thành 180 mà thiếu cấu hình kề bù.
 - **G1/G2:** “Hai cạnh ngoài phải là hai tia đối nhau.” / “Góc bẹt bằng 180°; phần còn lại là 180° − 50°.”
@@ -238,7 +238,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.5 Ngăn bản đồ số học — G06T03 — `g6-vault`
 
-- **Thoại:** Bình: “Mã ngăn là số lớn nhất có ba chữ số khác nhau, bắt đầu bằng 4, chia hết cho 5 và 9. Mở xong mình còn phải tìm các thẻ số nguyên tố nữa.”
+- **Thoại:** Bình: “Trên ổ khóa có một dòng chữ nhỏ. Mở được ngăn này, mình sẽ tìm thấy bộ thẻ số của cô thủ thư.”
 - **Thao tác:** Giữ ba vòng số; tô hàng kiểm điều kiện theo số đang chọn. Sau khi mở, sàng bảng từ 1 đến 20: gạch 1 và các hợp số, giữ các nguyên tố để đọc đường viền bản đồ.
 - **Phản hồi:** Báo đúng điều kiện bị vi phạm, không đưa luôn mã. Giữ nhầm 1 thì nhắc số lượng ước; bỏ nhầm 2 thì cho xem hai ước dương. Không cho kết thúc chỉ bằng xoay số mà bỏ qua bước nguyên tố.
 - **G1/G2:** “Chữ số tận cùng và tổng chữ số cho hai điều kiện khác nhau.” / “Chia hết 5: cuối 0 hoặc 5; chia hết 9: tổng chữ số chia hết 9. Nguyên tố có đúng hai ước dương.”
@@ -252,7 +252,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 
 #### 6.2.1 Thẻ thành viên hai đội — G06T01 — `g6-station-sets`
 
-- **Thoại:** Bình: “Đội đo nước có An, Bình, Chi; đội vẽ bản đồ có Bình, Dũng. Mỗi bạn chỉ có một thẻ, cậu xếp giúp vào hai vòng nhé.”
+- **Thoại:** Bình: “Bình có tên trong cả hai đội nhưng chỉ có một thẻ. Cậu tìm chỗ đặt thẻ cho từng bạn nhé.”
 - **Thao tác:** Hai vòng Ven giao nhau trong khung tập những người tham gia gồm An, Bình, Chi, Dũng, Hà. Đặt 5 thẻ vào vùng chỉ A, chỉ B, giao, hoặc ngoài cả hai. Bấm vùng giao/hợp để đếm người không lặp; đặt ký hiệu ∈/∉ cho Bình và Hà với A.
 - **Phản hồi:** Bình đặt hai lần tạo thẻ bóng “đã có ở vùng giao”, không tăng tổng. Hà ở ngoài hai vòng nhưng vẫn trong khung. Đúng thì in phiếu phân đội.
 - **G1/G2:** “Bạn thuộc cả hai đội nằm ở đâu?” / “Phần giao chỉ đếm một lần trong hợp.”
@@ -260,7 +260,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 
 #### 6.2.2 Máy nhân đôi năng lượng — G06T02 — `g6-station-powers`
 
-- **Thoại:** An: “Mỗi nhịp máy nhân đôi số ô sáng. Mình chạy ba nhịp rồi mở các lớp ngoặc theo đúng thứ tự nhé.”
+- **Thoại:** An: “Các ô sáng cứ tăng gấp đôi sau mỗi nhịp. Mình thử chạy máy rồi đọc lệnh trong các dấu ngoặc nhé.”
 - **Thao tác:** Từ một ô ban đầu, 3 nhịp cho 2 → 4 → 8 ô; mỗi nhịp gắn thêm một thừa số 2. Bảng điều khiển hiện `2 × {3 + [2³ − (5 − 3)]}`; người chơi bấm nhóm được tính tiếp, máy chỉ thay nhóm đã chọn bằng giá trị khi thứ tự hợp lệ.
 - **Phản hồi:** Chọn 2 × 3 trước khiến dây tín hiệu vẫn bị chặn bởi khung ngoặc; chọn 2³ = 6 thì 6 ô không khớp 8 ô máy tạo ra. Đúng làm máy cấp điện cho buồng mô phỏng.
 - **G1/G2:** “Số mũ đếm số thừa số bằng nhau.” / “Tính ngoặc trong, lũy thừa rồi thực hiện nhân chia trước cộng trừ trong từng nhóm.”
@@ -268,7 +268,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 
 #### 6.2.3 Cặp tín hiệu qua mực nước — G06T05 — `g6-station-depth`
 
-- **Thoại:** Bình: “Mặt nước là mốc 0; điểm dưới nước mang số âm. Đặt tín hiệu đối của −4 rồi so hai vị trí −12 và −4 nhé.”
+- **Thoại:** Bình: “Rêu vừa thả đầu đo xuống nước. Mình lấy mặt nước làm mốc để đọc vị trí của nó nhé.”
 - **Thao tác:** Thước thẳng đứng từ −12 đến +12 m; chọn điểm +4 đối xứng với −4 qua mốc nước. Đưa hai thẻ −12, −4 lên trục ngang tăng sang phải để so thứ tự; đo khoảng cách từ −12 tới 0.
 - **Phản hồi:** Đặt +12 cho số đối của −4 làm hai dây đến 0 dài khác nhau. Nhầm −12 lớn hơn −4 thì đường dóng cho thấy −12 nằm trái. Có nhãn số và dấu, không chỉ tô màu nước.
 - **G1/G2:** “Số đối ở hai phía của 0, cách 0 bằng nhau.” / “Bên phải lớn hơn; khoảng cách đến 0 không âm.”
@@ -276,7 +276,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 
 #### 6.2.4 Phiếu mua cảm biến — G06T08 — `g6-station-budget`
 
-- **Thoại:** An: “Phiếu cảm biến giá 200.000 đồng, giảm 10% rồi cộng 10% phí trên giá đã giảm. Mình kiểm tra thứ tự để không vượt quỹ nhé.”
+- **Thoại:** An: “Cửa hàng giảm giá rồi mới tính phí. Liệu số tiền trong quỹ có đủ mua cảm biến không?”
 - **Thao tác:** Hai dải 100 phần xuất hiện liên tiếp: dải đầu trên 200.000, dải sau trên giá còn lại. Đặt phiếu giảm/phí đúng vị trí, rồi dịch số dư của quỹ 190.000 trên trục tiền tới sau khi mua. Đây là phí giả định của trò chơi, không viện dẫn quy định thuế thật.
 - **Phản hồi:** Dùng 200.000 làm gốc tính phí lần hai làm dải phí dài hơn phần tương ứng; triệt tiêu hai tỉ lệ ±10% khiến hóa đơn không khớp. Số dư âm hiện dưới dạng thiếu tiền trong kế hoạch, không tự đặt hàng.
 - **G1/G2:** “Mỗi phần trăm đang tính trên số tiền nào?” / “Giảm còn 90%; sau đó nhân 110% của số tiền còn lại.”
@@ -284,7 +284,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 
 #### 6.2.5 Nhật ký rút thẻ tín hiệu — G06T14 — `g6-station-chance`
 
-- **Thoại:** Bình: “Máy mô phỏng rút một thẻ rồi bỏ lại hộp trước lượt sau. Mình ghi số lượt xanh đã quan sát, đừng đoán chắc màu lượt tới nhé.”
+- **Thoại:** Bình: “Tớ trả thẻ vào hộp sau mỗi lần rút. Mình ghi đúng những gì quan sát được nhé.”
 - **Thao tác:** Có nút “Chạy lượt mới” và bảng ghi tự tăng mẫu số từng lượt; hộp giả định gồm 1 thẻ xanh và 1 thẻ vàng được trộn lại sau mỗi lượt. Mở riêng “Nhật ký mẫu”: 10 lượt gồm 6 xanh, 4 vàng; thêm 10 lượt có 5 xanh, 5 vàng. Ghép phần xanh trên thanh tổng và so hai tần số. Nhật ký mẫu gắn nhãn dữ liệu dựng sẵn.
 - **Phản hồi:** Đếm xanh đúng nhưng chia cho số vàng thì thanh phần vượt sai mẫu số. Khi thêm lượt, đồ thị đổi theo số liệu thật; không sửa kết quả để ép hội tụ, không cần đợi xuất hiện đủ một màu để qua chặng.
 - **G1/G2:** “Mẫu số là tổng số lần thử.” / “Cộng số lần xanh và tổng số lượt trước khi tính tỉ số mới.”
@@ -298,7 +298,7 @@ Nhiệm vụ đề xuất `ADV-G6-CITY`. Bản đồ: Bàn quy hoạch → Sân 
 
 #### 6.3.1 Sân chữ L và đường viền — G06T09 — `g6-city-tiles`
 
-- **Thoại:** Bình: “Sân 8 × 6 m khuyết một góc 3 × 2 m. Cậu lát phần còn lại rồi đo riêng đường bao nhé.”
+- **Thoại:** Bình: “Sân có một góc bị khuyết. Tớ cần mua gạch lát sân và dây viền, mỗi thứ phải đo một cách đấy!”
 - **Thao tác:** Lưới 8 × 6, bỏ 3 cột × 2 hàng ở góc trên phải; đặt gạch đơn vị phủ phần còn lại hoặc cắt thành hai chữ nhật không chồng. Sau đó đi dọc mọi cạnh đường biên để thả thẻ chiều dài.
 - **Phản hồi:** Gạch vào góc khuyết bị đánh dấu ngoài sân; gạch đè nhau không tăng diện tích. Đo chu vi bằng số ô trong hình bị nhắc “đang đo mặt thay vì đường bao”.
 - **G1/G2:** “Tách phần phủ và đường bao thành hai việc.” / “Diện tích lấy hình lớn trừ phần khuyết; chu vi cộng các đoạn biên.”
@@ -306,23 +306,23 @@ Nhiệm vụ đề xuất `ADV-G6-CITY`. Bản đồ: Bàn quy hoạch → Sân 
 
 #### 6.3.2 Hai kiểu gương của cổng — G06T10 — `g6-city-symmetry`
 
-- **Thoại:** An: “Cổng có một mẫu gấp theo trục và một mẫu quay nửa vòng quanh tâm. Mình thử riêng hai cách nhé.”
+- **Thoại:** An: “Cổng có hai mẫu hoa văn. Một mẫu giống như soi gương, mẫu kia phải quay nửa vòng mới khớp.”
 - **Thao tác:** Lưới dùng các ô có tâm tọa độ nguyên từ −3 đến 3; bài thứ nhất phản chiếu mẫu {(-2;1), (-1;2), (-2;−1)} qua đường dọc x=0 bằng cách bật ba ô phía đối diện. Bài thứ hai xóa mẫu cũ và đối xứng tâm O cho {(1;1), (2;1), (1;2)}. Trẻ dùng số ô cách trục/tâm; cặp tọa độ chỉ phục vụ đặc tả vẽ.
 - **Phản hồi:** Gấp ảo chồng cặp ô để lộ phần lệch; quay 180° chồng hình cho bài tâm. Ô thiếu/thừa có viền và nhãn, không tự vẽ hộ đáp án. Hai bài dùng nhãn rõ “gấp theo trục” và “quay quanh tâm”.
-- **G1/G2:** “Gấp gương khác quay nửa vòng.” / “Qua trục dọc giữ hàng, đổi phía cùng khoảng cách; qua tâm đổi cả phía ngang và dọc.”
+- **G1/G2:** “Hãy hình dung gấp giấy theo trục rồi thử quay tờ giấy quanh tâm.” / “Qua trục dọc giữ hàng, đổi phía cùng khoảng cách; qua tâm đổi cả phía ngang và dọc.”
 - **Đối chiếu:** Ảnh qua trục {(2;1), (1;2), (2;−1)}; ảnh qua tâm {(-1;−1), (-2;−1), (-1;−2)}. Hình có trục không tự động có tâm; không chấp nhận chỉ phản chiếu ngang cho bài tâm.
 
 #### 6.3.3 Trạm nằm giữa hai đầu đường — G06T11 — `g6-city-midpoint`
 
-- **Thoại:** Bình: “Trên đường thẳng, A ở mốc 2 km và B ở mốc 10 km. Đặt trạm M nằm giữa và cách đều hai đầu nhé.”
+- **Thoại:** Bình: “Mình đặt trạm nước sao cho hai đội ở A và B đi bộ đến trạm quãng đường bằng nhau nhé.”
 - **Thao tác:** Chọn hai điểm để tô đoạn AB có hai đầu; kéo dài từ A qua B để tô tia AB, còn đường thẳng kéo dài hai phía. Quay về đoạn AB và đặt M; hai thước AM, MB thay theo vị trí. Chỉ dùng một trục số, không yêu cầu công thức tọa độ phẳng.
 - **Phản hồi:** M ngoài AB bị nhắc điều kiện “nằm giữa”; M ở mốc 4 làm hai thước 2 và 6 km hiện lệch. Không suy trung điểm chỉ từ hình trông ở giữa.
-- **G1/G2:** “Khoảng đường từ 2 tới 10 dài bao nhiêu?” / “Chia AB làm hai phần bằng nhau, rồi tính vị trí tính từ A.”
+- **G1/G2:** “Khoảng đường từ 2 tới 10 dài bao nhiêu?” / “Chia đôi độ dài AB rồi cộng kết quả với số chỉ mốc A.”
 - **Đối chiếu:** AB = 8 km; AM = MB = 4 km; M ở mốc 6 km. Tia AB bắt đầu A, qua B và tiếp tục sau B; đoạn AB không kéo dài qua hai đầu.
 
 #### 6.3.4 Biểu đồ vật liệu hai ngày — G06T13 — `g6-city-chart`
 
-- **Thoại:** An: “Ba đội ghi số cây trong hai ngày. Mình xem đội nào tăng nhiều nhất để bố trí người hỗ trợ nhé.”
+- **Thoại:** An: “Nhìn cột cao nhất chưa đủ đâu. Tớ muốn biết đội nào trồng thêm được nhiều cây nhất so với hôm trước.”
 - **Thao tác:** Ngày 1: A=12, B=18, C=9 cây; ngày 2: A=18, B=21, C=18. Dựng cột kép có nhãn ngày và đơn vị cây; ghép thêm biểu đồ tranh ngày 2, mỗi biểu tượng = 3 cây. Kéo thanh nối hai cột để đo độ tăng, rồi gắn cờ đội cần tìm.
 - **Phản hồi:** Nhầm cột ngày 2 cao nhất với mức tăng lớn nhất thì hai thanh chênh lệch hiện khác; đọc mỗi biểu tượng là một cây làm tổng bảng tranh không khớp cột. Ô dữ liệu thiếu ghi “chưa ghi”, không coi là 0.
 - **G1/G2:** “Đọc chú giải ngày trước khi so.” / “Độ tăng = ngày 2 − ngày 1; biểu tượng có giá trị theo chú giải.”
@@ -330,7 +330,7 @@ Nhiệm vụ đề xuất `ADV-G6-CITY`. Bản đồ: Bàn quy hoạch → Sân 
 
 #### 6.3.5 Bàn giao quảng trường Mầm — G06T04, G06T09, G06T11, G06T13 — `g6-city-finale`
 
-- **Thoại:** Bình: “Bản vẽ cuối có sân, trạm nước và các phần cây giống. Cậu kiểm từng mục để mình bàn giao cả mô hình cùng số liệu nhé!”
+- **Thoại:** Bình: “Đây là bản vẽ cuối cùng. Mình kiểm sân, vị trí trạm nước và số cây trước khi giao cho cô thủ thư nhé!”
 - **Thao tác:** Bốn hạng mục trên cùng bảng: lát sân 6×4 m khuyết góc 2×1 m; đặt trạm ở trung điểm hai mốc 2 và 8; chia 18 cây hoa và 24 cây lá thành nhiều khay giống nhau nhất; đối chiếu biểu đồ hai loại cây với số khay. Các hạng mục độc lập để lỗi này không làm đáp án hạng mục khác vô nghiệm.
 - **Phản hồi:** Hiện ô chưa lát, hai đoạn không bằng nhau hoặc cây còn dư theo từng mục; sửa đúng mục sai. Bảng bàn giao hiện cả cách kiểm bằng hình, không chỉ một mã khóa cuối.
 - **G1/G2:** “Dùng lại bốn công cụ đã quen.” / “Trừ phần khuyết; chia đôi đoạn; chia đều theo ƯCLN; đọc lại tổng trong bảng.”

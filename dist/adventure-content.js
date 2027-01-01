@@ -10,124 +10,124 @@ const line = (prompt, min, max, answer, config={}) => task('line', prompt, [n('p
 const water = (prompt, answer, max=24, config={}) => q('water',prompt,'litres','Mực nước (lít)',max,answer,config);
 const tasks = {
  'g5-pizza': [
-  task('pizza','Bấm lấy 3/4 chiếc bánh, mỗi lát bằng 1/8.',[],{selected:[0,1,2,3,4,5]},{selection:'count',count:6,total:8}),
-  q('strip','Trên thanh chia 4 phần, tô cùng lượng bánh vừa lấy.','parts','Phần tư đã tô',4,3,{total:4}),
+  task('pizza','Chiếc bánh được chia thành 8 lát bằng nhau. Chọn các lát để lấy đúng 3/4 chiếc bánh.',[],{selected:[0,1,2,3,4,5]},{selection:'count',count:6,total:8}),
+  q('strip','Thanh bên dưới có 4 phần bằng nhau. Tô phần tương ứng với lượng bánh em vừa lấy.','parts','Phần tư đã tô',4,3,{total:4}),
  ],
- 'g5-bridge': [task('bridge','Ghép hai thanh đủ 2,40 m trên sa bàn.',[],{selected:[1,2]},{selection:'sum',items:[75,115,125,90,145],target:240,count:2,unit:'cm'})],
- 'g5-garden': [task('decks','Chọn tấm phủ có diện tích 15 m², rồi ghép hai bản sao để kiểm tra.',[n('copy','Số bản sao đang ghép',1,2)],{picked:1,copy:2},{pickCount:3})],
- 'g5-bike': [task('bike','Chọn vận tốc, ghép thời gian đúng và tới trước 17:00.',[
+ 'g5-bridge': [task('bridge','Chọn đúng hai thanh gỗ để nối kín khoảng trống dài 2,40 m trên cầu mô hình. Các thanh được ghi độ dài theo cm.',[],{selected:[1,2]},{selection:'sum',items:[75,115,125,90,145],target:240,count:2,unit:'cm'})],
+ 'g5-garden': [task('decks','Chọn tấm phủ hình thang có diện tích 15 m². Ghép hai hình như thế để kiểm tra.',[n('copy','Số bản sao đang ghép',1,2)],{picked:1,copy:2},{pickCount:3})],
+ 'g5-bike': [task('bike','Xe đi đều 2,4 km từ 16 giờ 45 phút. Chọn vận tốc để xe đến trước 17 giờ và nhập thời gian đi theo phút.',[
   {...n('speed','Vận tốc (km/giờ)',6,12),choices:[6,8,12],initial:6},n('minutes','Thời gian dự đoán (phút)',0,30)
  ],{speed:12,minutes:12})],
  'g5-gate': [
-  q('percent','Tô phần được giảm trên 100 ô.','parts','Phần trăm giảm',100,20,{total:100}),
-  task('money','Giá gốc 150.000 đồng, giảm 20%. Đặt tiền cần trả vào khay.',[],{selected:[0,1,2]}, {selection:'sum',items:[50000,50000,20000,20000,10000],target:120000,unit:'đồng'}),
+  q('percent','Cửa hàng giảm giá 20%. Trên bảng 100 ô, tô số ô biểu thị phần được giảm.','parts','Phần trăm giảm',100,20,{total:100}),
+  task('money','Giỏ hàng giá 150.000 đồng, được giảm 20%. Chọn các tờ tiền vừa đủ trả sau khi giảm giá.',[],{selected:[0,1,2]}, {selection:'sum',items:[50000,50000,20000,20000,10000],target:120000,unit:'đồng'}),
  ],
- 'g5-fair-place': [task('place','Đặt chữ số theo hàng để đổi 2.350 g sang kg.',[
+ 'g5-fair-place': [task('place','Túi bột nặng 2.350 g. Đổi sang ki-lô-gam rồi điền từng chữ số vào đúng hàng trên nhãn cân.',[
   n('ones','Đơn vị',0,9),n('tenths','Phần mười',0,9),n('hundredths','Phần trăm',0,9),n('thousandths','Phần nghìn',0,9)
  ],{ones:2,tenths:3,hundredths:5,thousandths:0})],
  'g5-fair-round': [
-  task('order','Bấm ba túi theo thứ tự từ nhẹ đến nặng.',[],{selected:[0,1,2]},{selection:'order',items:[2305,2350,2500],labels:['2,305 kg','2,350 kg','2,500 kg'],displayOrder:[2,0,1]}),
-  task('round','Đặt nhãn 2,305 kg làm tròn đến hàng phần trăm.',[{...n('hundredths','Nhãn làm tròn',230,231),initial:230,labels:{230:'2,30 kg',231:'2,31 kg'}}],{hundredths:231}),
+  task('order','Chọn lần lượt ba túi bột, bắt đầu từ túi nhẹ nhất và kết thúc ở túi nặng nhất.',[],{selected:[0,1,2]},{selection:'order',items:[2305,2350,2500],labels:['2,305 kg','2,350 kg','2,500 kg'],displayOrder:[2,0,1]}),
+  task('round','Túi được đánh dấu nặng 2,305 kg. Chọn nhãn ghi khối lượng đã làm tròn đến hàng phần trăm.',[{...n('hundredths','Nhãn làm tròn',230,231),initial:230,labels:{230:'2,30 kg',231:'2,31 kg'}}],{hundredths:231}),
  ],
  'g5-fair-pour': [
-  q('pour','Mỗi chai 0,3 lít. Rót hết 3,6 lít nước quả.','bottles','Số chai đã rót',13,12),
-  q('pour','Kiểm ngược: x chai × 0,3 lít = 3,6 lít. Chỉnh máy về x chai.','bottles','Số chai trên máy',15,12),
+  q('pour','Chia hết 3,6 lít nước quả vào các chai, mỗi chai chứa 0,3 lít. Em rót đầy được mấy chai?','bottles','Số chai đã rót',13,12),
+  q('pour','Kiểm tra lại bằng phép nhân. Chọn số chai x sao cho x × 0,3 = 3,6.','bottles','Số chai trên máy',15,12),
  ],
  'g5-fair-ratio': [
-  task('ratio','Chia tổng 40 bánh theo tỉ số 2 : 3. Mỗi phần có bao nhiêu bánh?', [n('part','Bánh trong một phần',0,15)],{part:8},{mode:'total'}),
-  task('ratio','Đổi phiếu: Bình nhiều hơn An 8 bánh, tỉ số vẫn là 2 : 3. Chỉnh một phần.',[n('part','Bánh trong một phần',0,15)],{part:8},{mode:'difference'}),
+  task('ratio','Chia 40 chiếc bánh cho An và Bình theo tỉ số 2 : 3. Một phần bằng nhau gồm mấy chiếc bánh?', [n('part','Bánh trong một phần',0,15)],{part:8},{mode:'total'}),
+  task('ratio','Lần này chỉ biết Bình hơn An 8 chiếc bánh. An được 2 phần, Bình được 3 phần bằng nhau. Mỗi phần có mấy chiếc bánh?',[n('part','Bánh trong một phần',0,15)],{part:8},{mode:'difference'}),
  ],
  'g5-fair-data': [
-  task('chart','40 phiếu: bánh 20, nước quả 12, trái cây 8. Dựng ba cột.',[n('a','Bánh',0,40),n('b','Nước quả',0,40),n('c','Trái cây',0,40)],{a:20,b:12,c:8},{labels:['Bánh','Nước','Trái cây'],source:[20,12,8],max:40}),
-  task('pie','Chia hình quạt theo cùng bảng: 20, 12, 8 trong tổng 40 phiếu.',[n('a','Bánh (%)',0,100,10),n('b','Nước quả (%)',0,100,10),n('c','Trái cây (%)',0,100,10)],{a:50,b:30,c:20}),
-  q('journal','Nhật ký mẫu có 6 xanh, 3 vàng, 1 đỏ trong 10 lượt. Tô phần xanh.','parts','Lượt xanh đã tô',10,6,{total:10,counts:[6,3,1]}),
+  task('chart','Trong 40 phiếu, có 20 phiếu chọn bánh, 12 chọn nước quả và 8 chọn trái cây. Chỉnh chiều cao ba cột theo số phiếu.',[n('a','Bánh',0,40),n('b','Nước quả',0,40),n('c','Trái cây',0,40)],{a:20,b:12,c:8},{labels:['Bánh','Nước','Trái cây'],source:[20,12,8],max:40}),
+  task('pie','Trong 40 phiếu, bánh được 20 phiếu, nước quả 12 và trái cây 8. Mỗi món chiếm bao nhiêu phần trăm hình tròn?',[n('a','Bánh (%)',0,100,10),n('b','Nước quả (%)',0,100,10),n('c','Trái cây (%)',0,100,10)],{a:50,b:30,c:20}),
+  q('journal','Sau 10 lượt quay, có 6 lượt vào ô xanh, 3 vào ô vàng và 1 vào ô đỏ. Tô phần biểu diễn số lượt vào ô xanh.','parts','Lượt xanh đã tô',10,6,{total:10,counts:[6,3,1]}),
  ],
  'g5-garden-units': [
-  q('area','Phiếu đất 0,025 ha. Tô số ô 1 m² tương ứng.','area','Diện tích (m²)',500,250,{step:10}),
-  water('Ghép các khối 1 dm³ để được 12 lít nước.',12),
-  q('conversion','12 lít bằng bao nhiêu phần nghìn m³?','thousandths','Số phần nghìn m³',24,12),
+  q('area','Khu đất rộng 0,025 ha. Mỗi ô trên hình ứng với 1 m². Tô số ô vừa đủ biểu diễn khu đất.','area','Diện tích (m²)',500,250,{step:10}),
+  water('Mỗi khối có thể tích 1 dm³. Ghép đủ số khối để biểu diễn thể tích 12 lít nước.',12),
+  q('conversion','Viết 12 lít theo đơn vị mét khối. Em cần bao nhiêu phần nghìn của 1 m³?','thousandths','Số phần nghìn m³',24,12),
  ],
  'g5-garden-triangle': [
-  task('triangle','Đặt chân đường cao từ C xuống đường chứa đáy AB.',[n('foot','Vị trí chân H (ô tính từ A)',-3,6)],{foot:-2}),
-  task('triangleArea','Đáy AB = 6 m, chiều cao 4 m. Ghép hai bản sao rồi đặt diện tích một mái.',[n('copies','Số bản sao ghép',1,2),n('area','Diện tích một mái (m²)',0,30)],{copies:2,area:12}),
-  q('triangleSplit','Đặt M để AM = MB. Hai mảnh có chung chiều cao.','mid','AM (m)',6,3),
+  task('triangle','Từ đỉnh C, hạ đường vuông góc xuống đường thẳng AB. Đặt chân đường cao H, kể cả khi H nằm ngoài đoạn AB.',[n('foot','Vị trí chân H (ô tính từ A)',-3,6)],{foot:-2}),
+  task('triangleArea','Mái tam giác có đáy AB dài 6 m và chiều cao 4 m. Ghép hai mái giống nhau rồi nhập diện tích của một mái theo m².',[n('copies','Số bản sao ghép',1,2),n('area','Diện tích một mái (m²)',0,30)],{copies:2,area:12}),
+  q('triangleSplit','Trên cạnh AB dài 6 m, đặt M sao cho AM = MB. Nhập độ dài AM theo mét.','mid','AM (m)',6,3),
  ],
  'g5-garden-circle': [
-  task('roll','Lăn bánh d = 1 m đúng một vòng, rồi đặt vạch chiều dài.',[n('turn','Góc lăn (độ)',0,360,90),n('cm','Vạch chiều dài (cm)',0,400)],{turn:360,cm:314}),
-  task('circle','Bồn hoa r = 2 m, π = 3,14. Trải các quạt tròn để quan sát rồi đặt dây và diện tích phủ.',[n('unfold','Trải quạt tròn (%)',0,100,25),n('circ','Dây (cm)',0,2000),n('area','Diện tích phủ (dm²)',0,2000)],{unfold:100,circ:1256,area:1256}),
+  task('roll','Bánh xe có đường kính 1 m. Lăn bánh đúng một vòng rồi đánh dấu quãng đường đi được theo cm. Lấy π = 3,14.',[n('turn','Góc lăn (độ)',0,360,90),n('cm','Vạch chiều dài (cm)',0,400)],{turn:360,cm:314}),
+  task('circle','Bồn hoa tròn có bán kính 2 m. Trải hết các hình quạt rồi tính chiều dài dây viền theo cm và diện tích phủ theo dm². Lấy π = 3,14.',[n('unfold','Trải quạt tròn (%)',0,100,25),n('circ','Dây (cm)',0,2000),n('area','Diện tích phủ (dm²)',0,2000)],{unfold:100,circ:1256,area:1256}),
  ],
  'g5-garden-box': [
-  task('box','Hộp 4 × 3 × 2 dm. Mở phẳng, bấm chọn đúng bốn mặt bên.',[n('fold','Mở hộp (%)',0,100,25)],{fold:100,selected:[0,1,2,3]},{selection:'exact',items:[8,6,8,6,12,12],faceMode:'sides'}),
-  task('box','Thêm đáy và nắp để tính toàn phần của hộp kín.',[n('fold','Mở hộp (%)',0,100,25)],{fold:100,selected:[0,1,2,3,4,5]},{selection:'exact',items:[8,6,8,6,12,12],faceMode:'all'}),
-  q('cubes','Xếp từng lớp 12 khối 1 dm³, đủ hai lớp để lấp hộp.','cubes','Khối 1 dm³',24,24),
+  task('box','Hộp dài 4 dm, rộng 3 dm và cao 2 dm. Mở phẳng hộp rồi chọn đúng bốn mặt bên.',[n('fold','Mở hộp (%)',0,100,25)],{fold:100,selected:[0,1,2,3]},{selection:'exact',items:[8,6,8,6,12,12],faceMode:'sides'}),
+  task('box','Mở phẳng hộp kín. Chọn tất cả các mặt tạo nên diện tích toàn phần, kể cả đáy và nắp.',[n('fold','Mở hộp (%)',0,100,25)],{fold:100,selected:[0,1,2,3,4,5]},{selection:'exact',items:[8,6,8,6,12,12],faceMode:'all'}),
+  q('cubes','Mỗi lớp xếp được 12 khối lập phương có thể tích 1 dm³. Xếp đủ hai lớp để lấp đầy hộp.','cubes','Khối 1 dm³',24,24),
  ],
  'g5-garden-finale': [
-  q('roof','Phủ mái tam giác đáy 4 m, cao 3 m.','area','Diện tích phủ (m²)',20,6),
-  q('smallCircle','Quấn dây quanh bồn r = 1 m; π = 3,14.','cm','Dây (cm)',1000,628),
-  water('Bể đáy 4 × 3 dm: rót đến cao 1 dm, bằng nửa bể.',12),
+  q('roof','Mái che hình tam giác có đáy dài 4 m và chiều cao 3 m. Cần bao nhiêu mét vuông vải để phủ mái?','area','Diện tích phủ (m²)',20,6),
+  q('smallCircle','Bồn hoa tròn có bán kính 1 m. Cần bao nhiêu xăng-ti-mét dây để quấn một vòng quanh bồn? Lấy π = 3,14.','cm','Dây (cm)',1000,628),
+  water('Đáy bể hình chữ nhật dài 4 dm và rộng 3 dm. Rót bao nhiêu lít nước để mực nước cao 1 dm?',12),
  ],
  'g6-elevator': [
-  task('elevator','Từ −3, ghé +4 lấy chìa, rồi xuống tầng −5.',[n('floor','Tầng',-6,6)],{floor:-5,key:true},{initial:{floor:-3}}),
-  q('signed','Ba gói pin, mỗi gói biến thiên −2 đơn vị. Đặt điểm kết thúc.','point','Biến thiên tổng',6,-6,{min:-8,max:6,pack:true}),
+  task('elevator','Thang máy đang ở tầng −3. Lên tầng +4 lấy chìa khóa rồi xuống kho bản đồ ở tầng −5.',[n('floor','Tầng',-6,6)],{floor:-5,key:true},{initial:{floor:-3}}),
+  q('signed','Mức pin ban đầu là 0. Mỗi lần dùng một gói pin, mức pin thay đổi −2 đơn vị. Đánh dấu mức pin sau 3 gói.','point','Biến thiên tổng',6,-6,{min:-8,max:6,pack:true}),
  ],
  'g6-gears': [
-  q('gears','Quay hai vòng chu kỳ 8 và 12. Tìm lần đầu cùng trở về vạch sau lúc bắt đầu.','ticks','Nhịp chung',48,24,{step:4}),
-  q('bags','Chia 8 bút, 12 thẻ vào nhiều túi giống nhau nhất, không dư.','bags','Số túi',12,4,{items:[8,12]}),
+  q('gears','Hai vòng máy quay hết một vòng sau 8 nhịp và 12 nhịp. Từ lúc cùng xuất phát, sau ít nhất bao nhiêu nhịp cả hai cùng về vạch?','ticks','Nhịp chung',48,24,{step:4}),
+  q('bags','Chia hết 8 chiếc bút và 12 tấm thẻ vào các túi sao cho túi nào cũng có số bút như nhau và số thẻ như nhau. Dùng được nhiều nhất mấy túi?','bags','Số túi',12,4,{items:[8,12]}),
  ],
  'g6-scale': [
-  task('scale','Cân trái: 3/4 + 1/2 kg. Đặt quả cân bên phải cho thăng bằng.',[],{selected:[0,3]},{selection:'sum',items:[8,6,4,2,1],target:10,labels:['1 kg','3/4 kg','1/2 kg','1/4 kg','1/8 kg'],unit:'phần tám kg'}),
-  line('Thanh năng lượng: bắt đầu 0, giảm 3/4 rồi tăng 1/2. Đặt điểm cuối (đơn vị 1/4).',-6,6,-1,{quarter:true,energy:true}),
+  task('scale','Đĩa trái có hai vật nặng 3/4 kg và 1/2 kg. Chọn các quả cân đặt lên đĩa phải để cân thăng bằng.',[],{selected:[0,3]},{selection:'sum',items:[8,6,4,2,1],target:10,labels:['1 kg','3/4 kg','1/2 kg','1/4 kg','1/8 kg'],unit:'phần tám kg'}),
+  line('Từ 0, mức năng lượng giảm 3/4 đơn vị rồi tăng 1/2 đơn vị. Đánh dấu điểm cuối trên trục, mỗi vạch ứng với 1/4 đơn vị.',-6,6,-1,{quarter:true,energy:true}),
  ],
  'g6-laser': [
-  task('protractor','Đặt tâm thước và cạnh chuẩn OA đúng trước khi đo.',[{...n('center','Tâm thước',0,1),labels:{0:'Đang lệch O',1:'Đặt trùng O'}},{...n('baseline','Cạnh chuẩn',0,1),labels:{0:'Đang lệch OA',1:'Căn theo OA'}}],{center:1,baseline:1}),
-  task('angle','OA và OC đối nhau; OB tạo 50° với OA. Đặt góc COB theo vạch 0 từ OC.',[n('angle','Góc COB (độ)',5,175,5)],{angle:130}),
+  task('protractor','Đặt tâm thước trùng với O và căn vạch 0° theo tia OA trước khi đo góc.',[{...n('center','Tâm thước',0,1),labels:{0:'Đang lệch O',1:'Đặt trùng O'}},{...n('baseline','Cạnh chuẩn',0,1),labels:{0:'Đang lệch OA',1:'Căn theo OA'}}],{center:1,baseline:1}),
+  task('angle','Hai tia OA và OC đối nhau. Góc AOB bằng 50°. Tính góc COB rồi chỉnh tia theo thang đo bắt đầu từ OC.',[n('angle','Góc COB (độ)',5,175,5)],{angle:130}),
  ],
  'g6-vault': [
-  task('vault','Số lớn nhất bắt đầu 4, ba chữ số khác nhau, chia hết 5 và 9.',[n('d1','Trăm',0,9),n('d2','Chục',0,9),n('d3','Đơn vị',0,9)],{d1:4,d2:9,d3:5}),
-  task('primes','Giữ lại các số nguyên tố từ 1 đến 20. Bấm thẻ để giữ hoặc gỡ.',[],{selected:[2,3,5,7,11,13,17,19]},{selection:'exact',items:Array.from({length:20},(_,i)=>i+1),useValues:true}),
+  task('vault','Tìm số lớn nhất có ba chữ số khác nhau, bắt đầu bằng 4 và chia hết cho cả 5 lẫn 9. Nhập từng chữ số vào ổ khóa.',[n('d1','Trăm',0,9),n('d2','Chục',0,9),n('d3','Đơn vị',0,9)],{d1:4,d2:9,d3:5}),
+  task('primes','Trong các thẻ từ 1 đến 20, chọn tất cả các số nguyên tố. Bấm lại một thẻ nếu muốn bỏ chọn.',[],{selected:[2,3,5,7,11,13,17,19]},{selection:'exact',items:Array.from({length:20},(_,i)=>i+1),useValues:true}),
  ],
  'g6-station-sets': [
-  task('venn','A: An, Bình, Chi. B: Bình, Dũng. Chọn thẻ rồi đặt vào một vùng.',[],{regions:[1,3,1,2,0]},{cards:['An','Bình','Chi','Dũng','Hà']}),
-  task('vennCount','Đếm người trong hợp, rồi đặt ký hiệu thuộc/không thuộc tập A.',[n('people','Người thuộc A hoặc B',0,5),{...n('binh','Bình với A',0,1),labels:{0:'Bình ∉ A',1:'Bình ∈ A'}},{...n('ha','Hà với A',0,1),labels:{0:'Hà ∉ A',1:'Hà ∈ A'}}],{people:4,binh:1,ha:0}),
+  task('venn','Đội A có An, Bình, Chi. Đội B có Bình, Dũng. Chọn từng thẻ tên rồi đặt vào vùng phù hợp. Thẻ của người không thuộc đội nào nằm ngoài cả hai vòng.',[],{regions:[1,3,1,2,0]},{cards:['An','Bình','Chi','Dũng','Hà']}),
+  task('vennCount','Có bao nhiêu bạn thuộc ít nhất một trong hai đội? Chọn kí hiệu ∈ hoặc ∉ cho từng bạn Bình và Hà đối với tập A.',[n('people','Người thuộc A hoặc B',0,5),{...n('binh','Bình với A',0,1),labels:{0:'Bình ∉ A',1:'Bình ∈ A'}},{...n('ha','Hà với A',0,1),labels:{0:'Hà ∉ A',1:'Hà ∈ A'}}],{people:4,binh:1,ha:0}),
  ],
  'g6-station-powers': [
-  q('power','Bắt đầu 1 ô, mỗi nhịp nhân đôi. Chạy đúng 3 nhịp.','beat','Nhịp nhân đôi',5,3),
-  task('expression','Bấm nhóm có thể tính tiếp trong biểu thức. Các nhánh độc lập có thể làm theo hai thứ tự.',[],{nodes:['power','inner','bracket','brace','multiply']},{selection:'expression'}),
+  q('power','Ban đầu có 1 ô sáng. Mỗi nhịp, số ô sáng tăng gấp đôi. Cho máy chạy đúng 3 nhịp.','beat','Nhịp nhân đôi',5,3),
+  task('expression','Chọn từng phép tính có thể thực hiện tiếp theo cho đến khi tính xong biểu thức. Nếu hai phần độc lập, em có thể chọn phần nào trước cũng được.',[],{nodes:['power','inner','bracket','brace','multiply']},{selection:'expression'}),
  ],
  'g6-station-depth': [
-  line('Mặt nước là 0. Đặt tín hiệu đối của điểm −4 m.',-12,12,4,{depth:true}),
-  task('depthCompare','So −12 với −4 và đo khoảng cách từ −12 tới 0.',[{...n('relation','Dấu giữa −12 và −4',-1,1),labels:{'-1':'<',0:'=',1:'>'}},n('distance','Khoảng cách đến 0 (m)',0,15)],{relation:-1,distance:12}),
+  line('Lấy mặt nước làm mốc 0. Đánh dấu vị trí đối xứng với điểm −4 m qua mốc 0 trên trục số.',-12,12,4,{depth:true}),
+  task('depthCompare','Chọn dấu so sánh giữa −12 và −4. Sau đó tính khoảng cách từ điểm −12 m đến mặt nước ở mốc 0.',[{...n('relation','Dấu giữa −12 và −4',-1,1),labels:{'-1':'<',0:'=',1:'>'}},n('distance','Khoảng cách đến 0 (m)',0,15)],{relation:-1,distance:12}),
  ],
  'g6-station-budget': [
-  q('discount','Giá gốc 200.000 đồng, giảm 10%. Chỉnh giá sau giảm.','money','Giá sau giảm (nghìn đồng)',250,180),
-  q('fee','Cộng phí giả định 10% trên giá đã giảm 180.000 đồng.','money','Tổng sau phí (nghìn đồng)',250,198),
-  task('budget','Quỹ 190.000 đồng, tổng chi 198.000 đồng. Đặt số dư kế hoạch.',[n('point','Số dư (nghìn đồng)',-30,30)],{point:-8}),
+  q('discount','Cảm biến giá 200.000 đồng, được giảm 10%. Sau khi giảm, giá cảm biến là bao nhiêu nghìn đồng?','money','Giá sau giảm (nghìn đồng)',250,180),
+  q('fee','Giá sau khi giảm là 180.000 đồng. Phí mua hàng bằng 10% giá này. Tính tổng tiền phải trả, kể cả phí, theo nghìn đồng.','money','Tổng sau phí (nghìn đồng)',250,198),
+  task('budget','Quỹ có 190.000 đồng, chi phí là 198.000 đồng. Lấy số tiền trong quỹ trừ chi phí. Nếu thiếu, ghi số âm theo đơn vị nghìn đồng.',[n('point','Số dư (nghìn đồng)',-30,30)],{point:-8}),
  ],
  'g6-station-chance': [
-  task('experiment','Chạy ít nhất một lượt, mỗi lần bỏ thẻ lại hộp; ghi số xanh và tổng lượt đã quan sát.',[n('green','Số xanh em đếm',0,100),n('total','Tổng lượt em đếm',0,100)],{}, {empirical:true}),
-  q('frequency','Nhật ký mẫu: 6 xanh/10 lượt; thêm 5 xanh/10 lượt. Tô tỉ lệ xanh mới trên 100 phần.','parts','Tỉ lệ xanh (%)',100,55,{total:100,counts:[11,9]}),
+  task('experiment','Rút thẻ ít nhất một lần. Sau mỗi lần rút, thẻ được trả lại hộp. Ghi số lượt rút được thẻ xanh và tổng số lượt em đã thử.',[n('green','Số xanh em đếm',0,100),n('total','Tổng lượt em đếm',0,100)],{}, {empirical:true}),
+  q('frequency','Trong 10 lượt đầu có 6 thẻ xanh. Trong 10 lượt tiếp theo có 5 thẻ xanh. Tô tỉ lệ phần trăm lượt rút được thẻ xanh của cả hai đợt.','parts','Tỉ lệ xanh (%)',100,55,{total:100,counts:[11,9]}),
  ],
  'g6-city-tiles': [
-  task('lshape','Sân 8 × 6 m khuyết góc trên phải 3 × 2 m. Bấm lát mọi ô còn lại.',[],{selected:Array.from({length:48},(_,i)=>i).filter(i=>!(i%8>=5 && Math.floor(i/8)<2))},{selection:'exact',grid:[8,6],cut:[3,2]}),
-  task('boundary','Bấm lần theo đủ sáu đoạn đường bao sân chữ L, rồi đặt tổng chiều dài.',[n('perimeter','Chu vi (m)',0,60)],{selected:[0,1,2,3,4,5],perimeter:28},{selection:'exact',items:[8,4,3,2,5,6]}),
+  task('lshape','Sân hình chữ nhật dài 8 m, rộng 6 m bị khuyết một góc 3 m × 2 m ở phía trên bên phải. Chọn tất cả các ô cần lát.',[],{selected:Array.from({length:48},(_,i)=>i).filter(i=>!(i%8>=5 && Math.floor(i/8)<2))},{selection:'exact',grid:[8,6],cut:[3,2]}),
+  task('boundary','Chọn đủ sáu đoạn bao quanh sân chữ L, kể cả hai đoạn ở góc khuyết. Tính chu vi sân theo mét.',[n('perimeter','Chu vi (m)',0,60)],{selected:[0,1,2,3,4,5],perimeter:28},{selection:'exact',items:[8,4,3,2,5,6]}),
  ],
  'g6-city-symmetry': [
-  task('symmetry','Hoàn thiện ảnh qua trục dọc: giữ hàng, đổi phía cách trục bằng nhau.',[],{selected:['2,1','1,2','2,-1']},{selection:'exact',axis:true,source:[[-2,1],[-1,2],[-2,-1]]}),
-  task('symmetry','Đổi sang quay nửa vòng quanh O: bật ảnh của ba ô đã cho.',[],{selected:['-1,-1','-2,-1','-1,-2']},{selection:'exact',axis:false,source:[[1,1],[2,1],[1,2]]}),
+  task('symmetry','Chọn các ô đối xứng với những ô đã cho qua trục dọc. Hai ô đối xứng nằm cùng hàng và cách trục bằng nhau.',[],{selected:['2,1','1,2','2,-1']},{selection:'exact',axis:true,source:[[-2,1],[-1,2],[-2,-1]]}),
+  task('symmetry','Quay ba ô đã cho nửa vòng quanh tâm O. Chọn ba ô ở vị trí mới.',[],{selected:['-1,-1','-2,-1','-1,-2']},{selection:'exact',axis:false,source:[[1,1],[2,1],[1,2]]}),
  ],
  'g6-city-midpoint': [
-  task('segment','A ở 2, B ở 10. Bấm lần lượt để xem đoạn AB, tia AB và đường thẳng AB.',[{...n('mode','Cách vẽ qua A, B',0,2),labels:{0:'Đoạn AB',1:'Tia AB',2:'Đường thẳng AB'}}],{mode:2,seen:[0,1,2]}),
-  line('Đặt M nằm giữa A=2 và B=10, sao cho AM=MB.',0,12,6,{ends:[2,10]}),
+  task('segment','A và B ở mốc 2 km và 10 km. Lần lượt xem cả ba hình, từ đoạn AB đến tia AB rồi đường thẳng AB.',[{...n('mode','Cách vẽ qua A, B',0,2),labels:{0:'Đoạn AB',1:'Tia AB',2:'Đường thẳng AB'}}],{mode:2,seen:[0,1,2]}),
+  line('Trên đoạn đường từ mốc A ở km 2 đến mốc B ở km 10, trạm M cách đều hai đầu. Đặt trạm vào đúng mốc.',0,12,6,{ends:[2,10]}),
  ],
  'g6-city-chart': [
-  task('doubleChart','Ngày 1: 12,18,9; ngày 2: 18,21,18. Chọn đội tăng nhiều nhất.',[{...n('team','Đội tăng nhiều nhất',0,2),labels:{0:'Đội A',1:'Đội B',2:'Đội C'}}],{team:2}),
-  task('pictogram','Ngày 2, mỗi hình cây = 3 cây. Đặt số hình cho từng đội.',[n('a','Hình đội A',0,10),n('b','Hình đội B',0,10),n('c','Hình đội C',0,10)],{a:6,b:7,c:6}),
+  task('doubleChart','Ba đội A, B, C trồng lần lượt 12, 18, 9 cây ngày đầu và 18, 21, 18 cây ngày sau. Đội nào tăng số cây trồng nhiều nhất?',[{...n('team','Đội tăng nhiều nhất',0,2),labels:{0:'Đội A',1:'Đội B',2:'Đội C'}}],{team:2}),
+  task('pictogram','Ngày thứ hai, các đội A, B, C trồng lần lượt 18, 21, 18 cây. Mỗi hình cây biểu diễn 3 cây thật. Cần mấy hình cho mỗi đội?',[n('a','Hình đội A',0,10),n('b','Hình đội B',0,10),n('c','Hình đội C',0,10)],{a:6,b:7,c:6}),
  ],
  'g6-city-finale': [
-  q('smallL','Sân 6 × 4 m khuyết góc 2 × 1 m. Chỉnh diện tích cần lát.','area','Diện tích (m²)',30,22),
-  line('Đặt trạm M giữa hai mốc 2 và 8, cách đều hai đầu.',0,10,5,{ends:[2,8]}),
-  q('bags','Chia 18 cây hoa và 24 cây lá vào số khay giống nhau nhiều nhất, không dư.','bags','Số khay',24,6,{items:[18,24]}),
-  task('finalChart','Kiểm số cây mỗi khay và tổng cây, dùng 6 khay.',[n('a','Hoa mỗi khay',0,10),n('b','Lá mỗi khay',0,10),n('total','Tổng cây',0,60)],{a:3,b:4,total:42}),
+  q('smallL','Sân dài 6 m, rộng 4 m, khuyết một góc hình chữ nhật 2 m × 1 m. Diện tích cần lát còn lại là bao nhiêu mét vuông?','area','Diện tích (m²)',30,22),
+  line('Hai đầu đường nằm ở mốc 2 và mốc 8. Đặt trạm M ở giữa sao cho quãng đường đến hai đầu bằng nhau.',0,10,5,{ends:[2,8]}),
+  q('bags','Chia hết 18 cây hoa và 24 cây lá vào các khay, mỗi khay có cùng số cây từng loại. Chia được nhiều nhất bao nhiêu khay?','bags','Số khay',24,6,{items:[18,24]}),
+  task('finalChart','Chia đều 18 cây hoa và 24 cây lá vào 6 khay. Mỗi khay có bao nhiêu cây mỗi loại? Cả 6 khay có tất cả bao nhiêu cây?',[n('a','Hoa mỗi khay',0,10),n('b','Lá mỗi khay',0,10),n('total','Tổng cây',0,60)],{a:3,b:4,total:42}),
  ],
 };
 
@@ -150,12 +150,12 @@ const chapters = {
  ],
 };
 const openings={
- 'ADV-G5-RAIN':'Chiều trước hội chợ, cô Mai nhờ An và Bình mang giỏ đồ về. Robot xe kéo Nếp chạy tới, reo “Tớ nhớ đường!” rồi chìa ra một bản sa bàn còn thiếu cầu và tấm phủ. Cả nhóm quyết định kiểm tra bản đồ ngay tại nhà văn hóa.',
- 'ADV-G5-FAIR':'Sáng hôm sau, Nếp hớn hở chở nguyên liệu tới quầy bánh. Một cơn gió thổi tung các nhãn cân! An chụp được túi bột, Bình giữ bình nước, còn Nếp ngượng nghịu: “Cứu tớ dán lại nhãn trước khi mở quầy với!”',
- 'ADV-G5-GARDEN':'Quầy bánh vừa dọn xong thì Nếp phát hiện chậu cây nằm lọt thỏm trong chiếc hộp. Cô Mai cười: “Hay mình thiết kế hẳn một góc vườn?” Nhưng phiếu đất, bản vẽ mái và nhãn bể lại dùng ba loại đơn vị khác nhau. Xưởng kiến trúc nhí bắt đầu mở cửa!',
- 'ADV-G6-LIBRARY':'Cô thủ thư đang chuẩn bị triển lãm Thành phố biết quan sát. Robot khảo sát Rêu tìm thấy một ngăn bản đồ cũ: “Tớ nhớ có vườn cây ở đây, nhưng các nhãn bị mờ rồi!” Cô mời cả nhóm thử năm mô hình để đọc lại bản đồ; lối ra luôn mở.',
- 'ADV-G6-STATION':'Theo bản đồ, cả nhóm tới buồng tàu ngầm mô phỏng. Rêu vừa bật bảng điều khiển thì màn hình báo “Thẻ đội lẫn nhau — mốc nước chưa kiểm — nhật ký còn thiếu!” Bình bật cười: “Vậy chuyến đi của mình thành ca trực quan sát rồi!”',
- 'ADV-G6-CITY':'Rêu đem nhật ký tới xưởng quy hoạch nhưng mở nhầm bản vẽ cũ: sân có góc khuyết, cổng chỉ có nửa hoa văn, trạm nước lệch khỏi giữa đường. An trải tờ giấy lớn: “Không sao, mình sửa từng chỗ bằng số liệu vừa mang về!”',
+ 'ADV-G5-RAIN':'Chiều trước hội chợ, cô Mai nhờ An và Bình mang giỏ đồ về. “Tớ nhớ đường!” Nếp reo lên. Nhưng trên sa bàn của chú robot, cây cầu còn thiếu hai thanh gỗ. Cả nhóm ghé nhà văn hóa để sửa cầu trước khi mưa tới.',
+ 'ADV-G5-FAIR':'Sáng hôm sau, Nếp hớn hở chở nguyên liệu tới quầy bánh. Một cơn gió thổi tung các nhãn cân! An chụp được túi bột, Bình giữ bình nước, còn Nếp ngượng nghịu: “Giúp tớ dán lại nhãn trước khi mở quầy với!”',
+ 'ADV-G5-GARDEN':'Quầy bánh vừa dọn xong thì Nếp phát hiện chậu cây nằm lọt thỏm trong chiếc hộp. Cô Mai cười: “Hay mình thiết kế hẳn một góc vườn?” Cả nhóm mở bản vẽ mái che và bể nước. Mỗi tờ lại dùng một đơn vị đo khác nhau.',
+ 'ADV-G6-LIBRARY':'Cô thủ thư đang chuẩn bị triển lãm Thành phố biết quan sát. Robot khảo sát Rêu tìm thấy một ngăn bản đồ cũ: “Tớ nhớ có vườn cây ở đây, nhưng các nhãn bị mờ rồi!” Cô chỉ vào năm mô hình bên cửa sổ. Mỗi mô hình sẽ giúp các bạn đọc lại một phần bản đồ.',
+ 'ADV-G6-STATION':'Theo bản đồ, cả nhóm tới buồng tàu ngầm mô phỏng. Rêu vừa bật bảng điều khiển thì màn hình báo “Thẻ các đội bị lẫn. Hãy kiểm tra mốc nước và bổ sung nhật ký!” Bình bật cười: “Vậy chuyến đi của mình thành ca trực quan sát rồi!”',
+ 'ADV-G6-CITY':'Rêu đem nhật ký tới xưởng quy hoạch nhưng mở nhầm bản vẽ cũ: sân có góc khuyết, cổng chỉ có nửa hoa văn, trạm nước lệch khỏi giữa đường. An trải tờ giấy lớn: “Mình sửa từ cái sân trước nhé. Tớ có đủ số đo rồi!”',
 };
 const events={
  'g5-pizza':'Nếp ôm hộp bánh đã chia đều: “Lần này tớ không đếm nhầm lát nữa!” Cả nhóm quay sang khoảng cầu còn trống trên sa bàn.',

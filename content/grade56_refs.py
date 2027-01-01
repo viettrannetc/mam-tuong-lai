@@ -103,6 +103,8 @@ def _pick_refs(q):
         return None
     p = q.get('prompt', '').lower()
     tier = q.get('tier', 'C')
+    # Prefer the exercise family when the same skill has several wordings.
+    family = q.get('family', '').rsplit('-', 1)[0]
     refs = []
 
     # ===== GRADE 5 =====
@@ -161,7 +163,7 @@ def _pick_refs(q):
     elif uid == 'G05T07':
         if 'hiệu' in p:
             refs = [_ref('G05T07', 1)]
-        elif 'thêm' in p or 'nhỏ hơn' in p or 'sao' in p or 'lượt' in p:
+        elif 'thêm' in p or 'nhỏ hơn' in p or 'sao' in p or 'lượt' in p or 'trận' in p:
             refs = [_ref('G05T07', 2), _ref('G05T07', 0)]
         else:
             refs = [_ref('G05T07', 0)]
@@ -177,7 +179,7 @@ def _pick_refs(q):
             refs = [_ref('G05T09', 0)]
         elif 'gấp đôi' in p or 'hai tam giác' in p:
             refs = [_ref('G05T09', 2), _ref('G05T09', 0)]
-        elif 'chiều cao?' in p:
+        elif family == 'triangle-N' or 'chiều cao?' in p:
             refs = [_ref('G05T09', 1), _ref('G05T09', 0)]
         else:
             refs = [_ref('G05T09', 0)]
@@ -198,7 +200,7 @@ def _pick_refs(q):
         else:
             refs = [_ref('G05T11', 0)]
     elif uid == 'G05T12':
-        if 'không nắp' in p or 'toàn phần' in p:
+        if family == 'box-T' or 'không nắp' in p or 'toàn phần' in p:
             refs = [_ref('G05T12', 0)]
         elif 'xếp' in p or 'sơn' in p or 'mực nước' in p:
             refs = [_ref('G05T12', 2), _ref('G05T12', 0)]
@@ -220,7 +222,7 @@ def _pick_refs(q):
         else:
             refs = [_ref('G06T01', 0), _ref('G06T01', 1)]
     elif uid == 'G06T02':
-        if 'tìm n' in p or 'có bao nhiêu n' in p:
+        if family == 'powers-N' or 'tìm n' in p or 'có bao nhiêu n' in p:
             refs = [_ref('G06T02', 2), _ref('G06T02', 0)]
         elif '+' in p or '×' in p:
             refs = [_ref('G06T02', 1), _ref('G06T02', 0)]
@@ -273,7 +275,7 @@ def _pick_refs(q):
         else:
             refs = [_ref('G06T08', 1)]
     elif uid == 'G06T09':
-        if 'khuyết' in p:
+        if family == 'rectangle-V' or 'khuyết' in p:
             refs = [_ref('G06T09', 1), _ref('G06T09', 0)]
         elif 'chu vi' in p or 'lớn nhất' in p:
             refs = [_ref('G06T09', 2), _ref('G06T09', 0)]

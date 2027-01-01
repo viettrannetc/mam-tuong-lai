@@ -312,3 +312,10 @@
 .essay-rate-btn[data-rate="review"].is-selected{background:#7d3228;border-color:#7d3228}
 .g6-bridge-banner{border-left:4px solid #2a6e4c;background:linear-gradient(180deg,#f5fbf1,#fff)}
 @media(max-width:900px){.country-tabs-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Source, problem and response format are distinct when scanning long papers. */
+.question-source{display:block;color:#46675c;font-size:.88rem;font-weight:650;line-height:1.5;margin-top:.45rem;overflow-wrap:anywhere}
+.question-source + .course-prompt{margin-top:.45rem}
+.course-prompt{max-width:72ch;overflow-wrap:anywhere;text-wrap:pretty}
+.question-instruction{font-size:.95rem;color:#305949;line-height:1.55;margin:1rem 0 .65rem}
+.course-answer-options .button{white-space:normal;overflow-wrap:anywhere;max-width:100%}

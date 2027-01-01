@@ -9,10 +9,39 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'dist';ASSETS=OUT/'assets/math
 units={};bank={};mods=[];reviews=[];grades={}
 levels={'C':'Cơ bản','V':'Vận dụng','N':'Nâng cao','T':'Thử thách'}
 methods={
- 'algebra':dict(title='Đặt điều kiện, biến đổi tương đương',signal='Có biểu thức chứa ẩn,phương trình,bất phương trình hoặc rút gọn.',steps=['Ghi miền xác định và điều kiện thực tế trước.','Biến đổi tương đương;chia cho biểu thức cần kiểm khác0,bất phương trình chia số âm phải đổi chiều.','Thay nghiệm vào biểu thức ban đầu,loại nghiệm không hợp điều kiện.'],example='(x²−9)/(x−3)=6,điều kiệnx≠3. Rút gọn x+3=6cho x=3nhưng bị loại,nên vô nghiệm.',limit='Rút gọn không xóa điều kiện cũ;bình phương hai vế có thể thêm nghiệm ngoại lai.'),
- 'calculus':dict(title='Miền xác định → đạo hàm/giới hạn → kiểm biên',signal='Có biến thiên,cực trị,tối ưu,tiệm cận hoặc tích phân.',steps=['Xác định miền và đại lượng thực sự cần tìm.','Chọn đạo hàm,giới hạn hoặc nguyên hàm phù hợp;chia khoảng khi dấu thay đổi.','Kiểm điểm biên,điểm loại và ý nghĩa dấu/đơn vị của kết quả.'],example='f=(x−2)²trên[3;5]. Điểm dừng2không thuộc đoạn;so đầu mút cho min1tại3,max9tại5.',limit='f′=0chưa đủ kết luận cực trị;tích phân âm không phải diện tích âm.'),
- 'sample':dict(title='Xác định mẫu và điều kiện trước khi đếm',signal='Có bảng tần số,xác suất,độc lập,không hoàn lại hoặc điều kiện đã biết.',steps=['Ghi rõ tập kết quả,mỗi kết quả có đồng khả năng không.','Chọn đếm trực tiếp,biến cố đối,quy tắc nhân hoặc xác suất có điều kiện.','Kiểm mẫu số,khả năng đếm lặp và kết quả nằm[0;1].'],example='Rút2biđỏ không hoàn lại từ3đỏ,2xanh:P=3/5×2/4=3/10. Lượt hai không còn mẫu5.',limit='Độc lập khác xung khắc;P(A|B)không tự bằngP(B|A).'),
- 'coordinate':dict(title='Đưa quan hệ hình học về tọa độ',signal='Có điểm,vectơ,đường,mặt phẳng hoặc khoảng cách.',steps=['Chọn đúng hệ trục,đơn vị,vectơ chỉ phương hoặc pháp tuyến.','Viết quan hệ bằng tích vô hướng,khoảng cách hay phương trình.','Thay điểm kiểm lại;phân biệt quan hệ hướng với quan hệ vị trí.'],example='Đường qua(1;2),chỉ phương(2;1):M=(1+2t;2+t). Pháp tuyến(1;−2)vuông góc hướng.',limit='Hình phối cảnh không chứng minh được góc thật;hai đường không cắt trong không gian có thể chéo nhau.')}
+ 'algebra':dict(
+  title='Tìm điều kiện và biến đổi tương đương',
+  signal='Dùng khi rút gọn biểu thức, giải phương trình hoặc bất phương trình.',
+  steps=['Ghi điều kiện xác định của biểu thức và các điều kiện thực tế trong đề.',
+         'Trước khi chia, kiểm tra số chia khác 0. Khi chia hai vế của bất phương trình cho một số âm, nhớ đổi chiều bất đẳng thức.',
+         'Thay từng nghiệm vào đề ban đầu và loại những nghiệm không thỏa mãn.'],
+  example='Xét phương trình (x² − 9)/(x − 3) = 6. Mẫu số khác 0 nên x phải khác 3. Rút gọn được x + 3 = 6, suy ra x = 3. Giá trị này bị loại nên phương trình vô nghiệm.',
+  limit='Sau khi rút gọn, vẫn phải giữ điều kiện ban đầu. Nếu đã bình phương hai vế, hãy thử lại từng nghiệm.'),
+ 'calculus':dict(
+  title='Xác định miền cần xét và kiểm tra các điểm biên',
+  signal='Dùng khi xét sự biến thiên, tìm cực trị, tìm tiệm cận hoặc tính tích phân.',
+  steps=['Xác định đại lượng cần tìm và miền mà đề bài cho phép.',
+         'Chọn phép tính phù hợp với yêu cầu. Nếu cần xét dấu, hãy chia miền thành các khoảng rồi xét từng khoảng.',
+         'Kiểm tra các đầu mút, các điểm bị loại và đơn vị của kết quả.'],
+  example='Xét f(x) = (x − 2)² trên đoạn [3; 5]. Điểm x = 2 nằm ngoài đoạn. Hàm số tăng trên cả đoạn nên giá trị nhỏ nhất là f(3) = 1 và giá trị lớn nhất là f(5) = 9.',
+  limit='Điều kiện f′(x) = 0 chưa đủ để kết luận có cực trị. Khi tính diện tích, cần chú ý những khoảng mà hàm số đổi dấu.'),
+ 'sample':dict(
+  title='Xác định các kết quả có thể xảy ra trước khi tính xác suất',
+  signal='Dùng khi chọn ngẫu nhiên, rút nhiều lần hoặc tính xác suất khi đã biết một điều kiện.',
+  steps=['Liệt kê các kết quả có thể xảy ra và kiểm tra xem chúng có cùng xác suất hay không.',
+         'Chọn cách tính phù hợp. Khi đã biết một điều kiện, chỉ xét các trường hợp thỏa mãn điều kiện đó.',
+         'Kiểm tra xem có đếm trùng hay bỏ sót trường hợp nào không. Xác suất phải nằm trong đoạn [0; 1].'],
+  example='Hộp có 3 viên bi đỏ và 2 viên bi xanh. Rút ngẫu nhiên hai viên lần lượt, không bỏ lại. Nếu viên đầu màu đỏ, trong hộp còn 2 viên đỏ trên tổng số 4 viên. Xác suất cả hai viên đều đỏ là 3/5 × 2/4 = 3/10.',
+  limit='Phân biệt hai biến cố độc lập với hai biến cố xung khắc. Khi đổi thứ tự điều kiện, P(A|B) và P(B|A) có thể khác nhau.'),
+ 'coordinate':dict(
+  title='Dùng tọa độ để giải bài toán hình học',
+  signal='Đề bài cho tọa độ của điểm, vectơ hoặc phương trình đường thẳng, mặt phẳng.',
+  steps=['Xác định hệ trục và đơn vị đo. Nếu cần, hãy tìm vectơ chỉ phương hoặc vectơ pháp tuyến.',
+         'Viết điều kiện hình học dưới dạng phương trình, tích vô hướng hoặc công thức khoảng cách.',
+         'Thay tọa độ vào để kiểm tra cả phương và vị trí của đối tượng.'],
+  example='Đường thẳng đi qua A(1; 2) và có vectơ chỉ phương (2; 1). Mỗi điểm trên đường thẳng có dạng M(1 + 2t; 2 + t). Vectơ (1; −2) là một vectơ pháp tuyến vì 1 × 2 + (−2) × 1 = 0.',
+  limit='Hình vẽ phối cảnh có thể làm sai lệch góc. Trong không gian, hai đường thẳng không cắt nhau vẫn có thể chéo nhau.')
+}
 def clean(s):
  s=re.sub(r'(\d)([A-Za-zÀ-ỹ]{2,})', r'\1 \2', str(s))
  s=re.sub(r'([A-Za-zÀ-ỹ]{2,})(\d)', r'\1 \2', s)
@@ -20,6 +49,8 @@ def clean(s):
  s=re.sub(r'(\d+)\s*(cm|mm|dm|km|m|kg|g|lít|ml)\s*×\s*(\d+)', r'\1 \2 × \3', s)
  terms={'biđỏ':'bi đỏ','bixanh':'bi xanh','vởmỗi':'vở mỗi','nhómA':'nhóm A','nhómB':'nhóm B','Achiếm':'A chiếm','Agiá':'A giá','Mx':'M x','Mlà':'M là','Olà':'O là','mđể':'m để','xnguyên':'x nguyên','ynguyên':'y nguyên','xthỏa':'x thỏa','xtăng':'x tăng','xgiảm':'x giảm','xnhỏ':'x nhỏ','xhợp':'x hợp','xđo':'x đo','vày':'và y','chof':'cho f','đểf':'để f','fvà':'f và','vếphải':'vế phải','phươngx':'phương x','pháp tuyến0':'pháp tuyến 0','Mẫu{':'Mẫu {','dvuông':'d vuông','Asau':'A sau','Acó':'A có','Bcó':'B có','Ađược':'A được','Bcòn':'B còn'}
  for a,b in terms.items():s=s.replace(a,b)
+ # Preserve adjacent variables in monomials such as 3xy.
+ s=re.sub(r'(\d) xy\b', r'\1xy', s)
  return re.sub(r' {2,}', ' ', s)
 
 def svg(row):
@@ -132,22 +163,22 @@ for i in range(4):
   if not truth:
    try:candidate[0]=str(F(candidate[0])+1)
    except ValueError:candidate[0]='không' if candidate[0]=='có' else 'có'
-  statements.append(chr(97+j)+') '+raw['prompt']+' Khẳng định: kết quả theo thứ tự là '+ '; '.join(candidate)+'.')
+  statements.append(chr(97+j)+') '+raw['prompt']+' Kết quả đề xuất là '+ '; '.join(candidate)+'.')
   answers.append('đúng' if truth else 'sai');solutions.append(chr(97+j)+') '+raw['solution']+' Đáp án đúng: '+'; '.join(raw['answers']))
- qid=f'EXIT12-TF-{i+1}';bank[qid]=dict(id=qid,unit=uids[i],grade=12,prompt='Xét độc lập bốn khẳng định sau. Nhập Đúng/Sai cho từng ý.\n\n'+'\n\n'.join(statements),answers=answers,labels=['Ý a','Ý b','Ý c','Ý d'],solution=' | '.join(solutions),method='table',tier='V',level='Đúng / Sai · 4 ý',why='Chọn đúng/sai từng mệnh đề;phản ví dụ bác bỏ khẳng định sai.',hints=[]);exam.append(qid)
+ qid=f'EXIT12-TF-{i+1}';bank[qid]=dict(id=qid,unit=uids[i],grade=12,prompt='Xét riêng từng ý. Kết quả được nêu sau mỗi bài toán có đúng không?\n\n'+'\n\n'.join(statements),answers=answers,labels=['Ý a','Ý b','Ý c','Ý d'],solution=' | '.join(solutions),method='table',tier='V',level='Đúng / Sai · 4 ý',why='Chọn đúng/sai từng mệnh đề;phản ví dụ bác bỏ khẳng định sai.',hints=[]);exam.append(qid)
 for j,index in enumerate([0,1,4,5,7,8]):
  raw=make(rows[index],'C',j%3);qid=f'EXIT12-SA-{j+1}';bank[qid]=dict(raw,id=qid,unit=uids[index],grade=12,tier='V',level='Trả lời ngắn',why='Nhập kết quả,không yêu cầu viết lập luận.',hints=[]);exam.append(qid)
-transitions['12']['thpt']=dict(ids=exam,minutes=90,title='Mầm · Làm quen định dạng Toán THPT',note='22 câu gồm12trắc nghiệm,4câu đúng/sai mỗi câu4ý,6trả lời ngắn. Tự biên soạn,không phải đề Bộ hay dự báo độ khó;chưa quy đổi điểm chính thức.')
+transitions['12']['thpt']=dict(ids=exam,minutes=90,title='Mầm · Làm quen định dạng Toán THPT',note='Đề luyện tập của Mầm có 22 câu, gồm 12 câu trắc nghiệm, 4 câu đúng hoặc sai (mỗi câu 4 ý) và 6 câu trả lời ngắn. Điểm luyện tập không quy đổi sang điểm thi chính thức.')
 quant=[]
 for qi,(gr,index) in enumerate([(10,0),(10,1),(10,9),(10,10),(10,11),(10,12),(11,2),(11,3),(11,12),(12,3),(12,10),(12,11)]):
  row=catalog[gr][index];uid=grades[str(gr)]['units'][index];quant.append(register(row,uid,'V' if qi%2==0 else 'N',3+qi%3,f'EXIT12-QUANT-{qi+1}'))
-transitions['12']['quant']=dict(ids=quant,minutes=60,title='Mầm · Toán định lượng và đọc dữ liệu',note='12câu luyện nền toán/định lượng lớp10–12. Không phải đề mô phỏng trọn ĐGNL hoặc ĐGTD;không quy đổi sang thang điểm của các kỳ thi đó.')
-transitions['5']['note']='Phần luyện Toán cho vào lớp 6, không đại diện toàn bộ khảo sát đa năng lực/tiếng Anh. Trần Đại Nghĩa là ví dụ tuyến vào 6; Lê Hồng Phong và Phổ thông Năng khiếu đặt ở tuyến vào 10.'
-transitions['9']['note']='Tách nền vào 10 với luyện chuyên. Bài Mầm chỉ chấm kết quả tự nhập, chưa thay đánh giá bài chứng minh/tự luận của kỳ thi thật.'
-transitions['12']['note']='Toán tốt nghiệp THPT là một tuyến; ĐGNL/ĐGTD có cấu trúc và thành phần khác. Bộ dưới không đại diện trọn bài thi đa năng lực.'
+transitions['12']['quant']=dict(ids=quant,minutes=60,title='Mầm · Toán định lượng và đọc dữ liệu',note='Luyện tư duy định lượng và đọc dữ liệu qua 12 câu Toán lớp 10–12. Bộ câu hỏi chỉ bao quát một phần nội dung thi đánh giá năng lực và đánh giá tư duy.')
+transitions['5']['note']='Các bộ đề này giúp em ôn Toán để thi vào lớp 6. Nếu trường có phần thi tiếng Anh hoặc khảo sát năng lực, em cần ôn thêm các phần đó.'
+transitions['9']['note']='Chọn mức cơ bản để ôn thi vào lớp 10 hoặc thử các bài nâng cao để luyện thi chuyên. Mầm chấm đáp số. Với bài chứng minh, em hãy viết đủ các bước ra giấy.'
+transitions['12']['note']='Các bộ dưới đây giúp em ôn Toán cuối cấp. Muốn luyện theo cấu trúc thi tốt nghiệp THPT, em hãy chọn đề 22 câu.'
 transitions['5']['sources']=[{'title':'THCS–THPT Trần Đại Nghĩa: tuyển sinh lớp 6 năm 2026–2027','url':'https://thcsthpttrandainghia.edu.vn/thong-bao-ve-ket-qua-khao-sat-tuyen-sinh-lop-6-nam-hoc-2026-2027'}]
-transitions['9']['sources']=[{'title':'THPT chuyên Lê Hồng Phong:tuyển sinh lớp10năm2026–2027','url':'https://www.thpt-lehongphong-tphcm.edu.vn/vi/node/2011'},{'title':'Phổ thông Năng khiếu:đề thi chính thức vào10năm2026','url':'https://ptnk.edu.vn/de-thi-chinh-thuc-ky-thi-tuyen-sinh-vao-lop-10-nam-2026-cua-truong-ptnk/'}]
-transitions['12']['sources']=[{'title':'Bộ GDĐT:định dạng tốt nghiệp THPT từ2025','url':'https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html'},{'title':'ĐHQG-HCM:đề minh họa ĐGNL','url':'https://www.cetqa.vnuhcm.edu.vn/bao-dam-chat-luong/de-thi-minh-hoa-danh-gia-nang-luc-dhqghcm-p-319.html'},{'title':'ĐHBK Hà Nội:giới thiệu đánh giá tư duy','url':'https://ts.hust.edu.vn/vi/tin-tuc/gioi-thieu-ve-ky-thi-danh-gia-tu-duy-tsa'}]
+transitions['9']['sources']=[{'title':'THPT chuyên Lê Hồng Phong · Tuyển sinh lớp 10 năm học 2026–2027','url':'https://www.thpt-lehongphong-tphcm.edu.vn/vi/node/2011'},{'title':'Phổ thông Năng khiếu · Đề thi vào lớp 10 năm 2026','url':'https://ptnk.edu.vn/de-thi-chinh-thuc-ky-thi-tuyen-sinh-vao-lop-10-nam-2026-cua-truong-ptnk/'}]
+transitions['12']['sources']=[{'title':'Bộ GDĐT · Cấu trúc đề thi tốt nghiệp THPT từ năm 2025','url':'https://vqa.moet.gov.vn/vi/news/thong-bao/cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-74.html'},{'title':'ĐHQG TP.HCM · Đề minh họa đánh giá năng lực','url':'https://www.cetqa.vnuhcm.edu.vn/bao-dam-chat-luong/de-thi-minh-hoa-danh-gia-nang-luc-dhqghcm-p-319.html'},{'title':'Đại học Bách khoa Hà Nội · Giới thiệu kỳ thi đánh giá tư duy','url':'https://ts.hust.edu.vn/vi/tin-tuc/gioi-thieu-ve-ky-thi-danh-gia-tu-duy-tsa'}]
 from skill_repairs import repair_tiers, add_workshops, diversify_sets
 from deep_math_123 import apply_deep_grade123
 from deep_math_456 import apply_deep_grade56
@@ -172,5 +203,5 @@ for item in bank.values():
  item['prompt']=clean(item['prompt']);item['solution']=clean(item['solution'])
 result=dict(grades=grades,units=units,questions=bank,modules=mods,reviews=reviews,methods=methods,transitions=transitions)
 (OUT/'all-grades-data.js').write_text('export const allGrades='+json.dumps(result,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
-(ROOT/'content/all-grades-manifest.json').write_text(json.dumps(dict(grades={g:len(v['units']) for g,v in grades.items()},units=len(units),lessons=3*len(units),questions=len(bank),retainedGrade4Topics=22,totalMathTopics=len(units)+22,totalMathSmallLessons=3*len(units)+66,totalMathQuestionRecords=len(bank)+1242,proofAssessment='Final answers and choices only;proof writing not automatically evaluated.',note='Grade4 is retained separately. Authored families with variants,not distinct calibrated question types.'),ensure_ascii=False,indent=2),encoding='utf-8')
+(ROOT/'content/all-grades-manifest.json').write_text(json.dumps(dict(grades={g:len(v['units']) for g,v in grades.items()},units=len(units),lessons=3*len(units),questions=len(bank),retainedGrade4Topics=22,totalMathTopics=len(units)+22,totalMathSmallLessons=3*len(units)+66,totalMathQuestionRecords=len(bank)+json.loads((ROOT/'content/course-manifest.json').read_text(encoding='utf-8'))['total'],proofAssessment='Final answers and choices only;proof writing not automatically evaluated.',note='Grade4 is retained separately. Authored families with variants,not distinct calibrated question types.'),ensure_ascii=False,indent=2),encoding='utf-8')
 print(len(units),'new topics;',len(bank),'question records')

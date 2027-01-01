@@ -400,7 +400,7 @@ function inferMathBankRefs(grade, prompt, solution) {
   };
   if (grade === 5) {
     if (/hình tròn|bán kính|đường kính|3,14|π/.test(txt)) {
-      add(/chu vi/.test(txt) ? 'learn/G05T11/0' : /vành khăn|góc nằm ngoài|bán nguyệt/.test(txt) ? 'learn/G05T11/2' : 'learn/G05T11/1', 'Chu vi, diện tích hình tròn và phần hình ghép');
+      add(/chu vi/.test(txt) ? 'learn/G05T11/0' : /vành khăn|góc nằm ngoài|góc hình vuông nằm ngoài|bán nguyệt/.test(txt) ? 'learn/G05T11/2' : 'learn/G05T11/1', 'Chu vi, diện tích hình tròn và phần hình ghép');
     }
     if (/hình thang/.test(txt)) add(/tăng|kéo dài|đáy bé/.test(txt) ? 'learn/G05T10/2' : 'learn/G05T10/0', 'Diện tích hình thang và tìm đáy/chiều cao');
     if (/tam giác|dmn|bmnc/.test(txt)) add('learn/G05T09/2', 'Diện tích tam giác, tỉ số diện tích và trừ hình bao quanh');
@@ -513,7 +513,7 @@ const G4_BASIC = [
     const d1 = rng.pick([2, 3, 4, 5]), k = rng.int(2, 4), d2 = d1 * k;
     const a = rng.int(1, d1 - 1), b = rng.int(1, d2 - 1);
     const num = a * k + b;
-    return qItem(id, 4, 'basic', `Tính tổng hai phân số (nhập phân số tối giản): ${a}/${d1} + ${b}/${d2}`, fracStr(num, d2), `Quy đồng mẫu chung ${d2}: ${a * k}/${d2} + ${b}/${d2} = ${num}/${d2} = ${fracStr(num, d2)}.`);
+    return qItem(id, 4, 'basic', `Tính ${a}/${d1} + ${b}/${d2}. Viết kết quả dưới dạng phân số tối giản.`, fracStr(num, d2), `Quy đồng mẫu chung ${d2}: ${a * k}/${d2} + ${b}/${d2} = ${num}/${d2} = ${fracStr(num, d2)}.`);
   },
   (rng, id) => {
     const w = rng.int(6, 18), l = w + rng.int(4, 15);
@@ -534,11 +534,11 @@ const G4_BASIC = [
   },
   (rng, id) => {
     const h = rng.int(2, 6), m = rng.int(10, 50);
-    return qItem(id, 4, 'basic', `Đổi sang phút: ${h} giờ ${m} phút = ? phút.`, h * 60 + m, `1 giờ = 60 phút ⇒ ${h} × 60 + ${m} = ${h * 60 + m} phút.`, 'Số phút');
+    return qItem(id, 4, 'basic', `${h} giờ ${m} phút bằng bao nhiêu phút?`, h * 60 + m, `1 giờ = 60 phút ⇒ ${h} × 60 + ${m} = ${h * 60 + m} phút.`, 'Số phút');
   },
   (rng, id) => {
     const t = rng.int(2, 8), kg = rng.int(15, 95);
-    return qItem(id, 4, 'basic', `Đổi sang ki-lô-gam: ${t} tạ ${kg} kg = ? kg.`, t * 100 + kg, `1 tạ = 100 kg ⇒ ${t} × 100 + ${kg} = ${t * 100 + kg} kg.`, 'Số kg');
+    return qItem(id, 4, 'basic', `${t} tạ ${kg} kg bằng bao nhiêu ki-lô-gam?`, t * 100 + kg, `1 tạ = 100 kg ⇒ ${t} × 100 + ${kg} = ${t * 100 + kg} kg.`, 'Số kg');
   }
 ];
 
@@ -647,7 +647,7 @@ const G4_CHG = [
   (rng, id) => {
     // Handshakes
     const n = rng.int(5, 12);
-    return qItem(id, 4, 'challenge', `Trong một buổi gặp mặt có ${n} bạn. Mỗi bạn bắt tay đúng một lần với tất cả các bạn còn lại. Hỏi có tất cả bao nhiêu cái bắt tay?`, (n * (n - 1)) / 2, `Mỗi bạn bắt tay với ${n - 1} bạn khác; chia 2 vì mỗi cặp tính hai lần: ${n} × ${n - 1} : 2 = ${(n * (n - 1)) / 2}.`);
+    return qItem(id, 4, 'challenge', `Trong một buổi gặp mặt có ${n} bạn. Mỗi cặp bạn bắt tay nhau đúng một lần. Hỏi có tất cả bao nhiêu cái bắt tay?`, (n * (n - 1)) / 2, `Mỗi bạn bắt tay với ${n - 1} bạn khác; chia 2 vì mỗi cặp tính hai lần: ${n} × ${n - 1} : 2 = ${(n * (n - 1)) / 2}.`);
   },
   (rng, id) => {
     // Fencing with gate
@@ -804,7 +804,7 @@ const G5_ADV = [
     }
     if (mode === 2) {
       const atLeast2 = 12 * (n - 2) + 8;
-      return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài khối lập phương lớn cạnh ${n}. Hỏi có tất cả bao nhiêu khối nhỏ được sơn ÍT NHẤT 2 mặt (tức 2 mặt hoặc 3 mặt)?`, atLeast2, `Có 8 khối góc sơn 3 mặt và 12 × (${n} − 2) khối cạnh sơn 2 mặt ⇒ tổng ${atLeast2} khối.`, 'Số khối nhỏ', 'Cộng số khối ở 8 góc (sơn 3 mặt) với số khối dọc 12 cạnh (sơn 2 mặt).', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+      return qItem(id, 5, 'advanced', `Ghép các khối lập phương đơn vị thành một khối lập phương cạnh ${n} rồi sơn cả 6 mặt ngoài. Có bao nhiêu khối nhỏ được sơn ít nhất 2 mặt?`, atLeast2, `Có 8 khối góc sơn 3 mặt và 12 × (${n} − 2) khối cạnh sơn 2 mặt ⇒ tổng ${atLeast2} khối.`, 'Số khối nhỏ', 'Cộng số khối ở 8 góc (sơn 3 mặt) với số khối dọc 12 cạnh (sơn 2 mặt).', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
     }
     const oneFace = 6 * (n - 2) * (n - 2);
     return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài khối lập phương lớn cạnh ${n}. Có bao nhiêu khối nhỏ được sơn đúng 1 mặt?`, oneFace, `Mỗi mặt có (${n} − 2)² khối ở giữa ⇒ 6 mặt có ${oneFace} khối.`, 'Số khối nhỏ', 'Khối sơn 1 mặt nằm ở giữa 6 mặt, không chạm cạnh ngoài.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
@@ -1011,7 +1011,7 @@ const G5_CHG = [
         }
       }
     }
-    return qItem(id, 5, 'challenge', `Tìm số tự nhiên LỚN NHẤT có 6 chữ số dạng a${mid}b sao cho số đó chia hết cho 45.`, best, `Số chia hết cho 45 phải chia hết đồng thời cho 5 và 9 ⇒ chữ số tận cùng b ∈ {0; 5}. Xét hai trường hợp b = 0 và b = 5 để tổng chữ số (a + ${midSum} + b) chia hết cho 9, chọn chữ số a lớn nhất được số ${best}.`, 'Số lớn nhất');
+    return qItem(id, 5, 'challenge', `Trong các số có 6 chữ số dạng a${mid}b chia hết cho 45, số lớn nhất là số nào?`, best, `Số chia hết cho 45 phải chia hết đồng thời cho 5 và 9 ⇒ chữ số tận cùng b ∈ {0; 5}. Xét hai trường hợp b = 0 và b = 5 để tổng chữ số (a + ${midSum} + b) chia hết cho 9, chọn chữ số a lớn nhất được số ${best}.`, 'Số lớn nhất');
   },
   (rng, id) => {
     // 5. Rectangle perimeter shrink area loss without knowing L, W (Ams style)
@@ -1055,7 +1055,7 @@ const G6_BASIC = [
   (rng, id) => {
     const a = rng.int(2, 5), p = rng.int(2, 3), b = rng.int(3, 12), c = rng.int(2, 8);
     const ans = Math.pow(a, p) + b * c;
-    return qItem(id, 6, 'basic', `Tính giá trị biểu thức: ${a}^${p} + ${b} × ${c}`, ans, `Tính lũy thừa và nhân trước: ${Math.pow(a, p)} + ${b * c} = ${ans}.`);
+    return qItem(id, 6, 'basic', `Tính giá trị của biểu thức ${a}^${p} + ${b} × ${c}.`, ans, `Tính lũy thừa và nhân trước: ${Math.pow(a, p)} + ${b * c} = ${ans}.`);
   },
   (rng, id) => {
     const a = rng.int(6, 25), b = rng.int(6, 25);
@@ -1086,7 +1086,7 @@ const G6_BASIC = [
     const d1 = rng.pick([2, 3, 4, 5]), d2 = rng.pick([3, 4, 5, 6]);
     const n1 = rng.int(1, d1 - 1), n2 = rng.int(1, d2 - 1);
     const ans = fracStr(n1 * d2 - n2 * d1, d1 * d2);
-    return qItem(id, 6, 'basic', `Tính (nhập phân số tối giản): ${n1}/${d1} − ${n2}/${d2}`, ans, `Quy đồng mẫu: (${n1 * d2} − ${n2 * d1})/${d1 * d2} = ${ans}.`);
+    return qItem(id, 6, 'basic', `Tính ${n1}/${d1} − ${n2}/${d2}. Viết kết quả dưới dạng phân số tối giản.`, ans, `Quy đồng mẫu: (${n1 * d2} − ${n2 * d1})/${d1 * d2} = ${ans}.`);
   },
   (rng, id) => {
     const ab = rng.int(4, 15) * 2;
@@ -1094,7 +1094,7 @@ const G6_BASIC = [
   },
   (rng, id) => {
     const ang = rng.int(25, 145);
-    return qItem(id, 6, 'basic', `Hai góc kề bù có tổng bằng 180°. Biết một góc bằng ${ang}°, tính số đo góc còn lại (độ).`, 180 - ang, `Góc còn lại = 180° − ${ang}° = ${180 - ang}°.`, 'Số đo (độ)', 'Lấy 180° trừ đi góc đã biết.', svgSuppAngles(ang), `Hai góc kề bù với một góc ${ang} độ`);
+    return qItem(id, 6, 'basic', `Hai góc kề bù có tổng bằng 180°. Một góc bằng ${ang}°. Góc còn lại bằng bao nhiêu độ?`, 180 - ang, `Góc còn lại = 180° − ${ang}° = ${180 - ang}°.`, 'Số đo (độ)', 'Lấy 180° trừ đi góc đã biết.', svgSuppAngles(ang), `Hai góc kề bù với một góc ${ang} độ`);
   },
   (rng, id) => {
     const n = rng.int(10, 40), a = rng.int(2, 8);
@@ -1139,7 +1139,7 @@ const G6_ADV = [
     const d1 = rng.pick([2, 3, 4]), d2 = rng.pick([3, 5, 6]), n1 = rng.int(1, d1 - 1), n2 = rng.int(1, d2 - 1);
     // x + n1/d1 = n2/d2
     const ans = fracStr(n2 * d1 - n1 * d2, d1 * d2);
-    return qItem(id, 6, 'advanced', `Tìm x (nhập phân số tối giản): x + ${n1}/${d1} = ${n2}/${d2}`, ans, `x = ${n2}/${d2} − ${n1}/${d1} = ${ans}.`, 'Giá trị x');
+    return qItem(id, 6, 'advanced', `Tìm x biết x + ${n1}/${d1} = ${n2}/${d2}. Viết kết quả dưới dạng phân số tối giản.`, ans, `x = ${n2}/${d2} − ${n1}/${d1} = ${ans}.`, 'Giá trị x');
   },
   (rng, id) => {
     const n = rng.int(5, 14);
@@ -1441,7 +1441,7 @@ const G5_BRK = [
     // Ensure (after1 + add1) divisible by 3
     const fixAdd1 = add1 + ((3 - ((after1 + add1) % 3)) % 3);
     const init = ((after1 + fixAdd1) / 3) * 4;
-    return qItem(id, 5, 'breakthrough', `Một bể nước lần đầu rút 25% lượng nước và thêm ${fixAdd1} lít nữa. Lần hai rút tiếp 50% lượng nước còn lại và thêm ${add2} lít nữa thì còn ${left} lít. Lúc đầu bể có bao nhiêu lít nước?`, init, `Trước lần hai có (${left} + ${add2}) × 2 = ${after1} lít. Trước lần đầu có (${after1} + ${fixAdd1}) : 3 × 4 = ${init} lít.`, 'Số lít');
+    return qItem(id, 5, 'breakthrough', `Lần đầu, người ta rút 25% lượng nước trong bể rồi rút thêm ${fixAdd1} lít. Lần thứ hai, người ta rút một nửa lượng nước còn lại rồi rút thêm ${add2} lít. Sau hai lần, bể còn ${left} lít. Lúc đầu bể có bao nhiêu lít nước?`, init, `Trước lần hai có (${left} + ${add2}) × 2 = ${after1} lít. Trước lần đầu có (${after1} + ${fixAdd1}) : 3 × 4 = ${init} lít.`, 'Số lít');
   },
   (rng, id) => {
     // Game invariant: 2 players take 1..4 coins
@@ -1715,7 +1715,7 @@ const G5_EXTRA_ADV = [
       return qItem(id, 5, 'advanced', `Một bình chứa ${total} g nước đường nồng độ ${pct}%. Hỏi trong bình có bao nhiêu gam đường?`, (total * pct) / 100, `Lượng đường = ${total} × ${pct}% = ${(total * pct) / 100} g.`, 'Số gam đường');
     }
     const total = rng.int(2, 8) * 100;
-    return qItem(id, 5, 'advanced', `Có ${total} g nước muối nồng độ 10%. Cần đổ thêm bao nhiêu gam nước lọc để thu được dung dịch nước muối nồng độ 5%?`, total, `Lượng muối không đổi là ${total / 10} g. Để ${total / 10} g chiếm 5% thì tổng dung dịch mới là ${2 * total} g ⇒ cần đổ thêm ${total} g nước lọc.`, 'Số gam nước lọc');
+    return qItem(id, 5, 'advanced', `Có ${total} g nước muối với nồng độ 10%. Cần thêm bao nhiêu gam nước lọc để nồng độ muối giảm còn 5%?`, total, `Lượng muối không đổi là ${total / 10} g. Để ${total / 10} g chiếm 5% thì tổng dung dịch mới là ${2 * total} g ⇒ cần đổ thêm ${total} g nước lọc.`, 'Số gam nước lọc');
   },
   (rng, id) => {
     const workers1 = rng.pick([4, 6, 8]), days1 = rng.pick([6, 9, 12]), workers2 = workers1 * 3 / 2;
@@ -1738,13 +1738,13 @@ const G5_EXTRA_ADV = [
     const squareArea = 4 * r * r;
     const circleArea = Number((3.14 * r * r).toFixed(2));
     const diff = Number((squareArea - circleArea).toFixed(2));
-    return qItem(id, 5, 'advanced', `Một hình tròn bán kính ${r} cm nằm vừa khít bên trong một hình vuông cạnh ${2 * r} cm. Tính diện tích phần góc nằm ngoài hình tròn nhưng bên trong hình vuông (cm², lấy π = 3,14).`, diff, `Diện tích hình vuông = ${2 * r} × ${2 * r} = ${squareArea} cm², diện tích hình tròn = ${r} × ${r} × 3,14 = ${String(circleArea).replace('.', ',')} cm² ⇒ Diện tích 4 góc còn lại = ${squareArea} − ${String(circleArea).replace('.', ',')} = ${String(diff).replace('.', ',')} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ đi diện tích hình tròn.', svgCircleInSquare(r), `Hình tròn bán kính ${r} cm nội tiếp hình vuông cạnh ${2 * r} cm`);
+    return qItem(id, 5, 'advanced', `Một hình tròn bán kính ${r} cm nằm vừa khít bên trong một hình vuông cạnh ${2 * r} cm. Tính tổng diện tích bốn phần ở các góc hình vuông nằm ngoài hình tròn (cm², lấy π = 3,14).`, diff, `Diện tích hình vuông = ${2 * r} × ${2 * r} = ${squareArea} cm², diện tích hình tròn = ${r} × ${r} × 3,14 = ${String(circleArea).replace('.', ',')} cm² ⇒ Diện tích 4 góc còn lại = ${squareArea} − ${String(circleArea).replace('.', ',')} = ${String(diff).replace('.', ',')} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ đi diện tích hình tròn.', svgCircleInSquare(r), `Hình tròn bán kính ${r} cm nội tiếp hình vuông cạnh ${2 * r} cm`);
   },
   (rng, id) => {
     const t1 = rng.int(7, 9), m1 = rng.pick([15, 30, 45]), dur = rng.pick([75, 90, 105, 135]);
     const totalM = t1 * 60 + m1 + dur, h2 = Math.floor(totalM / 60), m2 = totalM % 60;
     const rest = rng.pick([15, 20, 25]);
-    return qItem(id, 5, 'advanced', `Xe rời bến lúc ${t1} giờ ${m1} phút và đến nơi lúc ${h2} giờ ${String(m2).padStart(2, '0')} phút. Dọc đường xe nghỉ ${rest} phút. Hỏi xe chạy thực tế hết bao nhiêu phút?`, dur - rest, `Tổng thời gian giữa hai mốc là ${dur} phút. Bỏ ${rest} phút nghỉ còn ${dur - rest} phút.`, 'Số phút');
+    return qItem(id, 5, 'advanced', `Xe rời bến lúc ${t1} giờ ${m1} phút và đến nơi lúc ${h2} giờ ${String(m2).padStart(2, '0')} phút. Dọc đường xe nghỉ ${rest} phút. Nếu trừ thời gian nghỉ, xe đã chạy bao nhiêu phút?`, dur - rest, `Tổng thời gian giữa hai mốc là ${dur} phút. Bỏ ${rest} phút nghỉ còn ${dur - rest} phút.`, 'Số phút');
   }
 ];
 

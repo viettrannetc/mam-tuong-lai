@@ -1,0 +1,93 @@
+// Keep the source wording and order intact. Editorial notes on a handful of
+// archived essays belong with the worked solution, never in the timed task.
+export function promptParts(q) {
+  let text = q.prompt.trim();
+  const heading = text.match(/^\[([^\]\n]+)\]\s+/u);
+  const source = heading && (q.schoolExam || /^(?:Đề |Khảo sát )/.test(heading[1])) ? heading[1] : '';
+  if (source) text = text.slice(heading[0].length);
+  let note = '';
+  if (q.schoolExam && q.selfCheck) {
+    const end = text.match(/\n\(((?:Gợi ý|Mẹo kinh điển)[^\n]+|(?:Tự |Em hãy |Trình bày đủ bước )[^\n]+Rubric[^\n]*)\)$/u);
+    if (end) {
+      note = end[1];
+      text = text.slice(0, end.index);
+    }
+  }
+  // Split at a sentence boundary only. Decimal points, abbreviations, quoted
+  // passages, formulae and original multi-part line breaks stay in place.
+  if (text.length > 88 && !text.includes('\n')) {
+    const parts = text.split(/(?<=\.) +(?=(?:Hỏi|Tính|Tìm|Hãy|Chứng minh|Giải phương trình|Xác định|Viết|Cần|Có bao nhiêu|Sau bao lâu|What|Which|Find|How|Calculate|Determine) )/u);
+    if (parts.length > 1) {
+      const request = parts.pop();
+      text = parts.join(' ') + '\n' + request;
+    }
+  }
+  return {source, text, note};
+}
+
+// A few papers mix Vietnamese and English problems. Use the response format
+// required by each field, including clock times, regardless of the paper language.
+function fieldKind(value) {
+  const first = String(value).split('|')[0];
+  if (/^\d{1,2}(?::| giờ )\d{1,2}/.test(first)) return 'time';
+  if (/^[−-]?\d+(?:[.,/]\d+)?$/.test(first)) return 'number';
+  return 'text';
+}
+
+export function answerPlaceholder(q, index) {
+  const kind = fieldKind(q.answers[index]);
+  if (kind === 'time') return 'Giờ và phút';
+  if (kind === 'number') return 'Nhập số';
+  return 'Nhập câu trả lời';
+}
+
+export function paperBreakdown(paper) {
+  const total = paper.items.length;
+  const essays = paper.items.filter(item => item.selfCheck).length;
+  if (!essays) return `${total} câu · Chấm tự động`;
+  if (essays === total) return `${total} câu tự luận · Tự đối chiếu`;
+  return `${total} câu · ${total - essays} câu chấm tự động, ${essays} câu tự luận`;
+}
+
+export function answerInstruction(q) {
+  if (q.selfCheck) return 'Làm bài trên giấy. Em có thể ghi lại ý chính vào ô bên dưới.';
+  if (q.id.startsWith('EXIT12-TF-')) return 'Với mỗi ý từ a đến d, hãy chọn Đúng hoặc Sai.';
+  if (q.options) {
+    if (q.options.every(v => /^[ĐS](?:\s*-\s*[ĐS]){3}$/.test(v))) return 'Xét từng ý a, b, c, d rồi chọn dãy tương ứng. Đ là đúng, S là sai.';
+    return q.listeningOnly ? 'Bấm nghe rồi chọn một đáp án.' : 'Chọn một đáp án.';
+  }
+  if (q.answers.length === 1 && ['<', '>', '='].includes(q.answers[0])) return 'Chọn dấu thích hợp.';
+  if (q.listeningOnly) return 'Bấm nghe rồi nhập câu trả lời theo yêu cầu.';
+  if (q.answers.length > 1) return 'Mỗi ô ứng với một kết quả. Điền theo thứ tự ghi trên các ô.';
+  const kind = fieldKind(q.answers[0]);
+  if (kind === 'time') return 'Nhập giờ và phút theo đồng hồ 24 giờ, chẳng hạn 14:30.';
+  if (kind === 'number') {
+    if (q.grade <= 2) return 'Điền số vào ô trả lời.';
+    if (/phân số tối giản/iu.test(q.prompt)) return 'Viết phân số tối giản theo dạng a/b.';
+    if (/thập phân|làm tròn/iu.test(q.prompt)) return 'Khi nhập số thập phân, em có thể dùng dấu phẩy hoặc dấu chấm.';
+    return 'Nhập kết quả bằng số. Nếu cần viết phân số, dùng dạng a/b.';
+  }
+  if (q.subject === 'english' || q.englishCourse) return 'Nhập câu trả lời bằng tiếng Anh theo yêu cầu.';
+  if (/^(có|không)$/iu.test(q.answers[0])) return 'Nhập “có” hoặc “không”.';
+  return 'Nhập câu trả lời theo yêu cầu của đề.';
+}
+
+// Keep method hints with the worked answer. The old notes also mention controls
+// that have since been renamed. The current form provides those instructions.
+const essayMethods = {
+  'KA07-4A': 'Tìm hoành độ hai giao điểm trước khi lập tích phân tính diện tích. Sau đó dùng phương pháp tích phân từng phần.',
+  'KA08-4A': 'Đặt J là tích phân có cùng hai cận và cùng mẫu với I, nhưng thay tử số bằng cos x. Tính I + J và J − I.',
+  'THPT15-1': 'Lập bảng biến thiên rồi dùng các điểm đặc biệt để phác họa đồ thị.',
+  'THPT15-4': 'Viết rõ cách chọn u và dv, rồi áp dụng công thức tích phân từng phần.',
+  'PTNK25-3': 'Tô xen kẽ hai màu trên bảng 2 × 9 như bàn cờ. Sau mỗi lần di chuyển, tàu ngầm đổi màu ô.',
+  'HN10-25-2A': 'Xét các số dư có thể có khi chia cho 4.',
+  'HSGS24-1': 'Viết mỗi tam thức bậc hai dưới dấu căn thành tổng của một bình phương và một hằng số.',
+  'G6AMS-HK1-5': 'Nhóm các hạng tử để đưa phương trình về dạng tích bằng 65, rồi xét từng cặp ước của 65.',
+  'G6CG-HK1-TL5A': 'Viết biểu thức của 9A rồi cộng với A. Tìm các số hạng triệt tiêu nhau.',
+  'G6AMS-HK2-5': 'Để chứng minh 0 < A < 1, hãy so sánh 1/k² với 1/[(k − 1)k] khi k ≥ 2.',
+  'G6TDN-HK2-5B': 'Nhân hai vế với 2 rồi tách từng phân số thành một hiệu. Xem các số hạng nào triệt tiêu nhau.'
+};
+
+export function essayMethod(q) {
+  return q.schoolExam && q.selfCheck ? essayMethods[q.id] || '' : '';
+}

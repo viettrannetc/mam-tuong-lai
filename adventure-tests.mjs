@@ -26,6 +26,20 @@ function play(s,stage){
  }
 }
 
+test('adventure: each stage has its own dialogue and each step has a readable instruction',()=>{
+ const seen=new Set();
+ for(const stage of Object.values(ADVENTURE_STAGES)){
+  const line=stage.dialogue.trim().replace(/\s+/g,' ');
+  assert.ok(line && !seen.has(line),stage.id);
+  seen.add(line);
+  for(const task of stage.tasks){
+   assert.ok(task.prompt.trim(),stage.id);
+   assert.doesNotMatch(task.prompt,/undefined|NaN|Chỉnh lượng tổng/,stage.id);
+  }
+ }
+ assert.equal(seen.size,175);
+});
+
 test('adventure: all twelve grades cover exactly 173 real topics, with 39 chapters and 175 working SVG stages',()=>{
  const ids=new Set();
  for(let g=1;g<=12;g++){

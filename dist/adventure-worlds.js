@@ -10,9 +10,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Nếp",
-      "intro": "Mèo Mướp chui vào xe hạt giống làm rơi giỏ và xoay mất biển chỉ đường. An cùng robot Nếp đi nhặt hạt, dựng lại biển rồi hẹn các bạn tưới vườn. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Khu vườn của những hạt giống · Cùng An & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Giỏ đã đủ hạt để đem tới luống.",
+      "intro": "Mướp nhảy lên xe làm giỏ hạt lăn xuống cỏ. An và Nếp phải nhặt đủ hạt trước khi đem ra luống.",
+      "heroLine": "Khu vườn của những hạt giống · Đồng hành cùng An & Nếp.",
+      "ending": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
       "rewardBadge": "Người hoàn thành hành trình Khu vườn của những hạt giống",
       "badge": "LỚP 1 · CHƯƠNG 1 · 4 CHẶNG",
       "stops": [
@@ -33,17 +33,17 @@ export const WORLD_CHAPTERS = {
             "G01T01"
           ],
           "speaker": "An",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Mướp ơi, đừng lấy chân khều hạt nữa!",
           "hints": [
             "Hạt đã nhặt có dấu kiểm; đừng đếm lại.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nhìn lại cả chiếc giỏ và bãi cỏ. Nếu trên cỏ còn hạt, hãy nhặt nốt nhé."
           ],
           "solution": "Đếm mỗi hạt đúng một lần: có 7 hạt. Số cuối cùng khi đếm cho biết tổng số hạt.",
-          "after": "Bảy hạt giống thất lạc đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hai luống hoa”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An đem giỏ hạt đến chỗ hai luống hoa.",
           "tasks": [
             {
               "kind": "world-count",
-              "prompt": "Nếp làm rơi 7 hạt giống. Bấm từng hạt một lần để nhặt đủ vào giỏ.",
+              "prompt": "Có 7 hạt trên cỏ. Em bấm vào từng hạt để nhặt hết vào giỏ nhé.",
               "fields": [],
               "expected": {
                 "selected": [
@@ -86,17 +86,17 @@ export const WORLD_CHAPTERS = {
             "G01T02"
           ],
           "speaker": "Nếp",
-          "dialogue": "Tớ giữ giỏ, cậu giúp tớ chỉnh phần này nhé!",
+          "dialogue": "Tớ muốn tặng mỗi bạn một đôi hoa, mỗi luống hái một bông.",
           "hints": [
             "Ghép một bông bên này với một bông bên kia.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Bên nào còn thừa hoa sau khi ghép đôi?"
           ],
           "solution": "Ghép 5 cặp, luống An còn thừa 2 bông nên 7 > 5.",
-          "after": "Hai luống hoa đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Đón thêm ong nhỏ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Vừa lúc ấy, mấy chú ong bay tới tìm hoa.",
           "tasks": [
             {
               "kind": "world-compare",
-              "prompt": "Luống An có 7 bông, luống Bình có 5 bông. Ghép từng cặp rồi chọn dấu giữa 7 và 5.",
+              "prompt": "Luống của An có 7 bông. Luống của Bình có 5 bông. Em chọn dấu <, > hoặc = giữa 7 và 5.",
               "fields": [
                 {
                   "key": "n",
@@ -141,17 +141,17 @@ export const WORLD_CHAPTERS = {
             "G01T03"
           ],
           "speaker": "An",
-          "dialogue": "Sắp tới luống cây rồi. Mình nhìn kỹ để khỏi đặt nhầm nhé.",
+          "dialogue": "Mỗi chú ong cần một chỗ đậu riêng đấy!",
           "hints": [
             "Giữ số 6 rồi đếm thêm 3.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm thêm một lần cho mỗi chú ong mới đến."
           ],
           "solution": "6 + 3 = 9. Đếm tiếp từ 6: 7, 8, 9.",
-          "after": "Đón thêm ong nhỏ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Giỏ táo mang về”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đàn ong đậu yên. An trông thấy một giỏ táo dưới gốc cây.",
           "tasks": [
             {
               "kind": "world-objects",
-              "prompt": "Có 6 chú ong, thêm 3 chú bay tới. Chỉnh số chỗ đậu cho cả đàn.",
+              "prompt": "Đã có 6 chú ong. Thêm 3 chú bay đến. Cả đàn cần mấy chỗ đậu?",
               "fields": [
                 {
                   "key": "n",
@@ -192,17 +192,17 @@ export const WORLD_CHAPTERS = {
             "G01T04"
           ],
           "speaker": "Nếp",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Tớ mang ít táo sang luống bên kia cho các bạn nhé.",
           "hints": [
             "Che 4 quả rồi đếm phần chưa che.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm cả số táo còn lại và số táo Nếp đã lấy. Có đủ 9 quả không?"
           ],
           "solution": "9 − 4 = 5; kiểm 5 + 4 = 9.",
-          "after": "Giỏ đã đủ hạt để đem tới luống.",
+          "after": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
           "tasks": [
             {
               "kind": "world-objects",
-              "prompt": "Giỏ có 9 quả, Nếp mang đi 4 quả. Đặt số quả còn lại.",
+              "prompt": "Giỏ có 9 quả táo. Nếp lấy đi 4 quả. Trong giỏ còn mấy quả?",
               "fields": [
                 {
                   "key": "n",
@@ -244,9 +244,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Nếp",
-      "intro": "Mèo Mướp chui vào xe hạt giống làm rơi giỏ và xoay mất biển chỉ đường. An cùng robot Nếp đi nhặt hạt, dựng lại biển rồi hẹn các bạn tưới vườn. Giỏ đã đủ hạt để đem tới luống.",
-      "heroLine": "Khu vườn của những hạt giống · Cùng An & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Biển chỉ đường đã dựng lại, Nếp không còn chạy nhầm.",
+      "intro": "Gió xoay tấm biển ở cổng vườn. An nhặt được mấy que tre để dựng biển. Nếp chạy đi tìm sỏi chèn chân biển.",
+      "heroLine": "Khu vườn của những hạt giống · Đồng hành cùng An & Nếp.",
+      "ending": "Biển đã đứng vững. Hai bạn chia nhau mang táo về nhà.",
       "rewardBadge": "Người hoàn thành hành trình Khu vườn của những hạt giống",
       "badge": "LỚP 1 · CHƯƠNG 2 · 4 CHẶNG",
       "stops": [
@@ -267,17 +267,17 @@ export const WORLD_CHAPTERS = {
             "G01T05"
           ],
           "speaker": "An",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Gió xoay nghiêng cả mấy tấm biển rồi!",
           "hints": [
             "Đếm cạnh và nhìn góc, đừng chỉ nhìn hướng đặt.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm hình có 4 cạnh bằng nhau và 4 góc vuông."
           ],
           "solution": "Hình vuông có 4 cạnh bằng nhau và 4 góc vuông; xoay hình không đổi các đặc điểm ấy.",
-          "after": "Tấm biển bị xoay đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Bó que của Nếp”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Tìm thấy biển rồi! Giờ cần bó que để dựng biển.",
           "tasks": [
             {
               "kind": "world-shapes",
-              "prompt": "Chọn tấm biển hình vuông để gắn ở cửa vườn. Hình bị xoay vẫn giữ tên cũ.",
+              "prompt": "Cổng vườn cần một tấm biển hình vuông. Em chọn giúp An nhé.",
               "fields": [
                 {
                   "key": "n",
@@ -326,17 +326,17 @@ export const WORLD_CHAPTERS = {
             "G01T06"
           ],
           "speaker": "Nếp",
-          "dialogue": "Tớ giữ giỏ, cậu giúp tớ chỉnh phần này nhé!",
+          "dialogue": "Tớ sẽ buộc dây quanh từng bó. Cậu đếm giúp tớ nhé!",
           "hints": [
             "Cứ đủ 10 que thì bó lại.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm số que chưa đủ để buộc thêm một bó."
           ],
           "solution": "14 = 1 chục + 4 đơn vị.",
-          "after": "Bó que của Nếp đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Bắc qua bến mười”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An cầm bó que, còn Nếp đi tìm sỏi.",
           "tasks": [
             {
               "kind": "world-place",
-              "prompt": "Ghép 14 que thành bó chục và que lẻ.",
+              "prompt": "An có 14 que. Cứ 10 que thì bó lại. Được mấy bó và còn mấy que lẻ?",
               "fields": [
                 {
                   "key": "a",
@@ -379,22 +379,22 @@ export const WORLD_CHAPTERS = {
           "grade": 1,
           "chapter": 2,
           "number": 3,
-          "title": "Bắc qua bến mười",
+          "title": "Sỏi chèn chân biển",
           "topics": [
             "G01T07"
           ],
           "speaker": "An",
-          "dialogue": "Sắp tới luống cây rồi. Mình nhìn kỹ để khỏi đặt nhầm nhé.",
+          "dialogue": "Chân biển còn lung lay. Mình chèn thêm sỏi nhé!",
           "hints": [
             "8 còn thiếu 2 để thành 10.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy vài viên trong 5 viên để đủ 10 rồi đếm tiếp."
           ],
           "solution": "Tách 5 = 2 + 3; 8 + 2 = 10, thêm 3 được 13.",
-          "after": "Bắc qua bến mười đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Đường về qua mốc mười”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Biển hết lung lay. Nếp mở túi táo mời các bạn.",
           "tasks": [
             {
               "kind": "world-objects",
-              "prompt": "Có 8 viên, thêm 5 viên. Chỉnh lượng tổng sau khi bù cho đủ 10.",
+              "prompt": "An nhặt được 8 viên sỏi. Nếp mang thêm 5 viên. Cả hai có mấy viên sỏi?",
               "fields": [
                 {
                   "key": "n",
@@ -435,17 +435,17 @@ export const WORLD_CHAPTERS = {
             "G01T08"
           ],
           "speaker": "Nếp",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Mướp cứ nhìn theo túi táo của tớ kìa!",
           "hints": [
             "Tách 5 thành 3 và 2.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Bớt 3 quả trước cho còn 10. Em còn phải bớt mấy quả nữa?"
           ],
           "solution": "13 − 3 = 10, còn bớt 2 nên 13 − 5 = 8.",
-          "after": "Biển chỉ đường đã dựng lại, Nếp không còn chạy nhầm.",
+          "after": "Biển đã đứng vững. Hai bạn chia nhau mang táo về nhà.",
           "tasks": [
             {
               "kind": "world-objects",
-              "prompt": "Có 13 quả, cho đi 5 quả. Đặt số còn sau hai lần bớt qua mốc 10.",
+              "prompt": "Nếp có 13 quả táo. Nếp tặng các bạn 5 quả. Nếp còn mấy quả?",
               "fields": [
                 {
                   "key": "n",
@@ -487,9 +487,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Nếp",
-      "intro": "Mèo Mướp chui vào xe hạt giống làm rơi giỏ và xoay mất biển chỉ đường. An cùng robot Nếp đi nhặt hạt, dựng lại biển rồi hẹn các bạn tưới vườn. Biển chỉ đường đã dựng lại, Nếp không còn chạy nhầm.",
-      "heroLine": "Khu vườn của những hạt giống · Cùng An & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Đồng hồ đã đặt đúng, mọi người tới tưới cây cùng nhau.",
+      "intro": "Tấm biển mới còn thiếu số nhà. Phải ghi đúng địa chỉ và giờ hẹn thì các bạn mới tìm được vườn cây.",
+      "heroLine": "Khu vườn của những hạt giống · Đồng hành cùng An & Nếp.",
+      "ending": "Đúng giờ hẹn, các bạn mang bình tưới tới. Bên tấm biển mới, một mầm xanh vừa nhú lên.",
       "rewardBadge": "Người hoàn thành hành trình Khu vườn của những hạt giống",
       "badge": "LỚP 1 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -510,17 +510,17 @@ export const WORLD_CHAPTERS = {
             "G01T09"
           ],
           "speaker": "An",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Khách đến tưới cây sẽ nhìn số trên cổng để tìm vườn.",
           "hints": [
             "Đọc chục trước, đơn vị sau.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trong số 47, chữ số nào đứng ở hàng chục?"
           ],
           "solution": "47 = 4 chục + 7 đơn vị.",
-          "after": "Địa chỉ vườn 47 đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Gộp hai thùng lá”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An gắn số lên biển. Nếp đẩy hai thùng lá tới.",
           "tasks": [
             {
               "kind": "world-place",
-              "prompt": "Dựng biển số 47 bằng chục và đơn vị, đừng đảo thành 74.",
+              "prompt": "Vườn ở nhà số 47. Số 47 có mấy chục và mấy đơn vị?",
               "fields": [
                 {
                   "key": "a",
@@ -568,17 +568,17 @@ export const WORLD_CHAPTERS = {
             "G01T10"
           ],
           "speaker": "Nếp",
-          "dialogue": "Tớ giữ giỏ, cậu giúp tớ chỉnh phần này nhé!",
+          "dialogue": "Mình gom lá khô để phủ gốc cây nhé!",
           "hints": [
             "Cộng các chục với nhau, các đơn vị với nhau.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm riêng số lá lẻ rồi đếm số bó chục."
           ],
           "solution": "4 + 5 = 9 đơn vị, 3 + 2 = 5 chục: tổng 59.",
-          "after": "Gộp hai thùng lá đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Sợi dây cho cờ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Lá đã phủ kín gốc. An tìm dây buộc lá cờ lên cổng.",
           "tasks": [
             {
               "kind": "world-place",
-              "prompt": "Thùng đầu có 34 lá, thùng sau có 25 lá. Chỉnh máy đếm tổng.",
+              "prompt": "Thùng thứ nhất có 34 chiếc lá. Thùng thứ hai có 25 chiếc lá. Cả hai thùng có bao nhiêu chiếc lá?",
               "fields": [
                 {
                   "key": "a",
@@ -627,17 +627,17 @@ export const WORLD_CHAPTERS = {
             "G01T11"
           ],
           "speaker": "An",
-          "dialogue": "Sắp tới luống cây rồi. Mình nhìn kỹ để khỏi đặt nhầm nhé.",
+          "dialogue": "Đầu dây vừa chạm vạch đầu của thước rồi.",
           "hints": [
             "Đọc số ở đầu dây khi đầu kia trùng vạch 0.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi khoảng giữa hai vạch liên tiếp dài 1 cm."
           ],
           "solution": "Điểm đầu ở 0, điểm cuối ở 7: dây dài 7 cm.",
-          "after": "Sợi dây cho cờ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hẹn nhau tưới cây”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Lá cờ đã bay trên cổng. Chỉ còn hẹn giờ tưới cây nữa thôi.",
           "tasks": [
             {
               "kind": "world-ruler",
-              "prompt": "Sợi dây bắt đầu ở vạch 0 và kết thúc ở vạch 7 cm. Đặt vạch đo đúng đầu dây.",
+              "prompt": "Sợi dây nằm từ vạch 0 đến vạch 7 cm. Dây dài mấy xăng-ti-mét? Em kéo vạch đo đến cuối dây.",
               "fields": [
                 {
                   "key": "n",
@@ -676,17 +676,17 @@ export const WORLD_CHAPTERS = {
             "G01T12"
           ],
           "speaker": "Nếp",
-          "dialogue": "Mướp lại đẩy giỏ đi rồi! Mình nhặt và xếp lại nhé.",
+          "dialogue": "Để tớ đặt chuông gọi cả nhóm!",
           "hints": [
             "Kim phút của giờ đúng luôn chỉ 12.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Cho kim giờ đi thêm 2 vạch số. Kim phút vẫn ở chỗ cũ."
           ],
           "solution": "7 giờ thêm 2 giờ là 9 giờ. Kim phút ở số 12, kim giờ ở số 9.",
-          "after": "Đồng hồ đã đặt đúng, mọi người tới tưới cây cùng nhau.",
+          "after": "Đúng giờ hẹn, các bạn mang bình tưới tới. Bên tấm biển mới, một mầm xanh vừa nhú lên.",
           "tasks": [
             {
               "kind": "world-clock",
-              "prompt": "An bắt đầu lúc 7 giờ, hẹn sau 2 giờ. Đặt đồng hồ giờ đúng của cuộc hẹn.",
+              "prompt": "Bây giờ là 7 giờ sáng. Sau 2 giờ nữa, các bạn sẽ tưới cây. Em chỉnh đồng hồ đến giờ hẹn nhé.",
               "fields": [
                 {
                   "key": "hour",
@@ -736,9 +736,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Chuyến tàu mô hình mang quà tới ngày hội. Nếp làm rơi sổ toa vào vũng nước khiến số hàng và lịch tàu bị nhòe. Bình nhận nhiệm vụ phục hồi từng tờ trước khi tàu rời ga. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Chuyến tàu quà tặng · Cùng Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các toa đã có nhãn và tổng hàng rõ ràng.",
+      "intro": "Sổ ghi hàng bị rơi xuống vũng nước. Trước khi tàu quà tặng rời ga, Bình và Nếp cần điền lại số toa và số hàng.",
+      "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
+      "ending": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
       "badge": "LỚP 2 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -760,17 +760,17 @@ export const WORLD_CHAPTERS = {
             "G02T01"
           ],
           "speaker": "Bình",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Nước làm nhòe mất một chữ số trên biển toa rồi!",
           "hints": [
             "Đừng bỏ số 0 giữa.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Số này có 3 trăm, không có chục nào và còn 6 đơn vị."
           ],
           "solution": "306 = 300 + 0 + 6. Hàng chục bằng 0 vẫn cần ghi.",
-          "after": "Mã toa 306 đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hai toa hàng gặp nhau”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nếp tìm đúng toa khi xe hàng vừa tới.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Biển toa bị mất số. Dựng số 306 bằng trăm, chục và đơn vị.",
+              "prompt": "Toa của Bình mang số 306. Em điền chữ số hàng trăm, hàng chục và hàng đơn vị.",
               "fields": [
                 {
                   "key": "a",
@@ -825,17 +825,17 @@ export const WORLD_CHAPTERS = {
             "G02T02"
           ],
           "speaker": "Nếp",
-          "dialogue": "Nếp đẩy khay tới cửa ga rồi. Cậu giúp kiểm phần của các đội để không ai nhận thiếu nhé.",
+          "dialogue": "Đếm cả số thùng trên xe vừa đến nữa nhé.",
           "hints": [
             "Nhớ cộng chục vừa đổi.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Khi cộng các đơn vị, em có đủ 10 để đổi lấy một chục không?"
           ],
           "solution": "7 + 8 = 15: ghi 5 đơn vị, nhớ 1 chục; 4 + 2 + 1 = 7 chục. Tổng 75.",
-          "after": "Hai toa hàng gặp nhau đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Dỡ hàng ở bến nhỏ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Tàu đến bến nhỏ. Một nhóm bạn đã đợi sẵn để nhận quà.",
           "tasks": [
             {
               "kind": "world-place",
-              "prompt": "Có 47 thùng, thêm 28 thùng. Đặt tổng sau khi đổi 10 đơn vị thành 1 chục.",
+              "prompt": "Trên tàu có 47 thùng quà. Bình chuyển thêm 28 thùng lên tàu. Bây giờ tàu có bao nhiêu thùng?",
               "fields": [
                 {
                   "key": "a",
@@ -884,17 +884,17 @@ export const WORLD_CHAPTERS = {
             "G02T03"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô trưởng ga để lại phiếu này. Mình kiểm đúng số và đơn vị rồi dán lại lên toa.",
+          "dialogue": "Tớ sẽ cập nhật sổ ngay khi dỡ hàng xong.",
           "hints": [
-            "Hàng cho đổi phải giảm một.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hàng đơn vị có 2, chưa đủ để bớt 7.",
+            "Khi đổi 1 chục thành 10 đơn vị, hàng chục còn lại mấy chục?"
           ],
           "solution": "Đổi 1 chục thành 10 đơn vị: 12 − 7 = 5, còn 4 chục trừ 2 chục được 2. Còn 25.",
-          "after": "Dỡ hàng ở bến nhỏ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Ghế đôi trên tàu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Chỗ trống vừa đủ để kê ghế cho khách.",
           "tasks": [
             {
               "kind": "world-place",
-              "prompt": "Toa có 52 thùng, dỡ 27 thùng. Chỉnh máy đếm lượng còn lại.",
+              "prompt": "Một toa có 52 thùng. Các bạn dỡ xuống 27 thùng. Trên toa còn bao nhiêu thùng?",
               "fields": [
                 {
                   "key": "a",
@@ -943,17 +943,17 @@ export const WORLD_CHAPTERS = {
             "G02T04"
           ],
           "speaker": "Nếp",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Tớ muốn ngồi cạnh cửa sổ để ngắm cảnh!",
           "hints": [
             "Đếm mỗi toa là một nhóm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Cộng 2 cho mỗi toa, đủ 6 toa thì dừng."
           ],
           "solution": "6 nhóm, mỗi nhóm 2: 6 × 2 = 12 ghế.",
-          "after": "Ghế đôi trên tàu đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Năm đèn trên một toa”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Khách đã có chỗ ngồi. Trời tối dần, Nếp đi bật đèn.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "6 toa nhỏ, mỗi toa 2 ghế. Điều chỉnh số ghế cần chuẩn bị.",
+              "prompt": "Có 6 toa nhỏ. Mỗi toa cần 2 ghế. Bình phải chuẩn bị tất cả bao nhiêu ghế?",
               "fields": [
                 {
                   "key": "n",
@@ -993,17 +993,17 @@ export const WORLD_CHAPTERS = {
             "G02T05"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp đẩy khay tới cửa ga rồi. Cậu giúp kiểm phần của các đội để không ai nhận thiếu nhé.",
+          "dialogue": "Bật đèn lên để mọi người nhìn thấy đoàn tàu nào!",
           "hints": [
             "Đếm cách 5 theo số toa.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hai toa có 10 đèn. Có mấy cặp toa như thế?"
           ],
           "solution": "8 × 5 = 40 đèn; hai nhóm 5 có thể ghép thành 10.",
-          "after": "Các toa đã có nhãn và tổng hàng rõ ràng.",
+          "after": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "8 toa, mỗi toa cần 5 đèn. Đặt tổng số đèn.",
+              "prompt": "Mỗi toa có 5 đèn. Cả 8 toa có bao nhiêu đèn?",
               "fields": [
                 {
                   "key": "n",
@@ -1044,9 +1044,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Chuyến tàu mô hình mang quà tới ngày hội. Nếp làm rơi sổ toa vào vũng nước khiến số hàng và lịch tàu bị nhòe. Bình nhận nhiệm vụ phục hồi từng tờ trước khi tàu rời ga. Các toa đã có nhãn và tổng hàng rõ ràng.",
-      "heroLine": "Chuyến tàu quà tặng · Cùng Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Hàng chia đúng nhóm, không để rơi phần của ai.",
+      "intro": "Tàu dừng ở bến nhỏ. Hai đội chờ nhận bánh, còn Bình phải kiểm vé và đo đoạn đường ray vừa nối.",
+      "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
+      "ending": "Hai đội đã nhận đủ bánh. Nếp cất can nước lên tàu để dùng dọc đường.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
       "badge": "LỚP 2 · CHƯƠNG 2 · 5 CHẶNG",
       "stops": [
@@ -1068,17 +1068,17 @@ export const WORLD_CHAPTERS = {
             "G02T06"
           ],
           "speaker": "Nếp",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Hai đội cùng phụ bốc hàng. Mình mời các bạn ăn bánh nhé.",
           "hints": [
             "Hai đội phải nhận bằng nhau.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nếu gộp phần của hai đội lại, em phải có đúng 12 chiếc bánh."
           ],
           "solution": "12 : 2 = 6 bánh mỗi đội. Kiểm 2 × 6 = 12.",
-          "after": "Chia bánh cho hai đội đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hộp năm viên”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Ăn bánh xong, hai đội giúp Nếp đóng hộp quà.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "12 bánh chia đều 2 đội. Đặt số bánh mỗi đội nhận.",
+              "prompt": "Bình chia đều 12 chiếc bánh cho 2 đội. Mỗi đội được mấy chiếc bánh?",
               "fields": [
                 {
                   "key": "n",
@@ -1114,22 +1114,22 @@ export const WORLD_CHAPTERS = {
           "grade": 2,
           "chapter": 2,
           "number": 2,
-          "title": "Hộp năm viên",
+          "title": "Hộp bi năm viên",
           "topics": [
             "G02T07"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp đẩy khay tới cửa ga rồi. Cậu giúp kiểm phần của các đội để không ai nhận thiếu nhé.",
+          "dialogue": "Mỗi hộp chỉ vừa một hàng bi thôi.",
           "hints": [
             "Tìm số nhóm 5 trong 35.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy số hộp em chọn nhân với 5. Có đủ 35 viên không?"
           ],
           "solution": "35 : 5 = 7 hộp. Kiểm 7 × 5 = 35.",
-          "after": "Hộp năm viên đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Vé còn thiếu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình cất các hộp bi rồi mở sổ kiểm vé.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "35 viên xếp thành các hộp, mỗi hộp 5 viên. Đặt số hộp.",
+              "prompt": "Nếp xếp 35 viên bi vào các hộp. Mỗi hộp có 5 viên. Nếp dùng hết mấy hộp?",
               "fields": [
                 {
                   "key": "n",
@@ -1170,17 +1170,17 @@ export const WORLD_CHAPTERS = {
             "G02T08"
           ],
           "speaker": "Nếp",
-          "dialogue": "Cô trưởng ga để lại phiếu này. Mình kiểm đúng số và đơn vị rồi dán lại lên toa.",
+          "dialogue": "Ô bị nhòe là số vé bán buổi sáng.",
           "hints": [
             "Dùng phép tính ngược.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Điền số còn thiếu vào phép cộng □ + 17 = 42."
           ],
           "solution": "Số hạng thiếu bằng tổng trừ số đã biết: 42 − 17 = 25.",
-          "after": "Vé còn thiếu đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Đường ray qua hai khúc”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đủ vé rồi! Bình ra xem đoạn ray mới.",
           "tasks": [
             {
               "kind": "world-balance",
-              "prompt": "Máy có ô trống + 17 = 42. Chỉnh ô trống để hai bên cân bằng.",
+              "prompt": "Buổi chiều bán được 17 vé. Cả ngày bán được 42 vé. Buổi sáng bán được bao nhiêu vé?",
               "fields": [
                 {
                   "key": "x",
@@ -1216,22 +1216,22 @@ export const WORLD_CHAPTERS = {
           "grade": 2,
           "chapter": 2,
           "number": 4,
-          "title": "Đường ray qua hai khúc",
+          "title": "Nối hai đoạn ray",
           "topics": [
             "G02T09"
           ],
           "speaker": "Bình",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Hai đoạn ray nối liền nhau, không chồng lên nhau.",
           "hints": [
             "Đổi cùng đơn vị rồi cộng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi mét bằng 100 cm. Đổi đoạn dài hơn ra xăng-ti-mét trước."
           ],
           "solution": "2 m = 200 cm; tổng 200 + 30 = 230 cm.",
-          "after": "Đường ray qua hai khúc đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Can nước ở ga”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đường ray đã nối xong. Nếp mang nước tới cho cả đội.",
           "tasks": [
             {
               "kind": "world-ruler",
-              "prompt": "Đường gồm 2 m và 30 cm. Đặt tổng theo cm.",
+              "prompt": "Một đoạn ray dài 2 m. Đoạn kia dài 30 cm. Nối lại, đường ray dài bao nhiêu xăng-ti-mét?",
               "fields": [
                 {
                   "key": "n",
@@ -1272,17 +1272,17 @@ export const WORLD_CHAPTERS = {
             "G02T10"
           ],
           "speaker": "Nếp",
-          "dialogue": "Nếp đẩy khay tới cửa ga rồi. Cậu giúp kiểm phần của các đội để không ai nhận thiếu nhé.",
+          "dialogue": "Tớ muốn biết trong can còn đủ nước cho chặng sau không.",
           "hints": [
             "Đây là dung tích, cùng đơn vị lít.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Số lít đã dùng cộng với số lít còn lại phải bằng 5."
           ],
           "solution": "5 − 2 = 3 lít. Không cộng số lít với số kg của các kiện hàng.",
-          "after": "Hàng chia đúng nhóm, không để rơi phần của ai.",
+          "after": "Hai đội đã nhận đủ bánh. Nếp cất can nước lên tàu để dùng dọc đường.",
           "tasks": [
             {
               "kind": "world-tank",
-              "prompt": "Can có 5 lít, dùng 2 lít. Đặt lượng còn lại.",
+              "prompt": "Can có 5 lít nước. Các bạn đã dùng 2 lít. Trong can còn mấy lít nước?",
               "fields": [
                 {
                   "key": "n",
@@ -1323,9 +1323,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Chuyến tàu mô hình mang quà tới ngày hội. Nếp làm rơi sổ toa vào vũng nước khiến số hàng và lịch tàu bị nhòe. Bình nhận nhiệm vụ phục hồi từng tờ trước khi tàu rời ga. Hàng chia đúng nhóm, không để rơi phần của ai.",
-      "heroLine": "Chuyến tàu quà tặng · Cùng Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Lịch và vé đã sẵn sàng, tàu mô hình mang quà tới ngày hội.",
+      "intro": "Tàu sắp chạy chuyến cuối. Nếp lo giờ khởi hành, còn Bình chuẩn bị biển chỉ đường và trò bốc thẻ ở ngày hội.",
+      "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
+      "ending": "Còi tàu vang lên. Các bạn ở ngày hội ùa ra đón những toa quà sáng đèn.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
       "badge": "LỚP 2 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -1346,17 +1346,17 @@ export const WORLD_CHAPTERS = {
             "G02T11"
           ],
           "speaker": "Bình",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Mình chỉnh đồng hồ để khách biết lúc nào lên tàu nhé.",
           "hints": [
             "Một giờ có 60 phút.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Sau nửa giờ, kim phút đi được nửa vòng."
           ],
           "solution": "8 giờ 15 phút + 30 phút = 8 giờ 45 phút.",
-          "after": "Chuyến tàu sau nửa giờ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Tấm biển bốn cạnh”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nếp treo đồng hồ cạnh chỗ gắn biển chỉ đường.",
           "tasks": [
             {
               "kind": "world-clock",
-              "prompt": "Tàu báo 8:15, chờ thêm 30 phút. Đặt thời điểm khởi hành.",
+              "prompt": "Bây giờ là 8 giờ 15 phút. Sau 30 phút nữa tàu chạy. Em chỉnh đồng hồ đến giờ tàu chạy.",
               "fields": [
                 {
                   "key": "hour",
@@ -1403,17 +1403,17 @@ export const WORLD_CHAPTERS = {
             "G02T12"
           ],
           "speaker": "Nếp",
-          "dialogue": "Nếp đẩy khay tới cửa ga rồi. Cậu giúp kiểm phần của các đội để không ai nhận thiếu nhé.",
+          "dialogue": "Biển đón khách có bốn cạnh thẳng. Nó nằm ở đâu nhỉ?",
           "hints": [
             "Đếm các cạnh đi quanh ngoài.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đi một vòng quanh mỗi hình và đếm các cạnh."
           ],
           "solution": "Chữ nhật là tứ giác có 4 cạnh; đường chéo không là cạnh đường bao.",
-          "after": "Tấm biển bốn cạnh đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Bảng táo trong toa”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Mũi tên trên biển dẫn tới toa chở táo.",
           "tasks": [
             {
               "kind": "world-shapes",
-              "prompt": "Gắn biển có 4 cạnh thẳng: chọn hình chữ nhật, không chọn khối hộp.",
+              "prompt": "Trong các tấm biển, em chọn tấm có 4 cạnh thẳng nhé.",
               "fields": [
                 {
                   "key": "n",
@@ -1462,17 +1462,17 @@ export const WORLD_CHAPTERS = {
             "G02T13"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô trưởng ga để lại phiếu này. Mình kiểm đúng số và đơn vị rồi dán lại lên toa.",
+          "dialogue": "Một hình trên bảng thay cho cả đôi táo đấy!",
           "hints": [
             "Đọc chú giải trước khi đếm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm thêm 2 mỗi lần em chỉ vào một hình."
           ],
           "solution": "4 hình × 2 quả/hình = 8 quả.",
-          "after": "Bảng táo trong toa đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hộp thẻ một màu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình đặt giỏ táo cạnh hộp thẻ trò chơi.",
           "tasks": [
             {
               "kind": "world-pictograph",
-              "prompt": "Mỗi hình táo biểu diễn 2 quả. Có 4 hình: đặt số quả thật.",
+              "prompt": "Trên bảng có 4 hình quả táo. Mỗi hình chỉ 2 quả táo thật. Toa tàu chở mấy quả táo?",
               "fields": [
                 {
                   "key": "n",
@@ -1512,17 +1512,17 @@ export const WORLD_CHAPTERS = {
             "G02T14"
           ],
           "speaker": "Nếp",
-          "dialogue": "Toa hàng vừa tới nhưng một dòng trong sổ đã nhòe. Mình khôi phục lại trước khi xếp hàng nhé.",
+          "dialogue": "Bạn nào rút được thẻ xanh sẽ được đi trước.",
           "hints": [
             "Xem màu nào thật sự có trong hộp.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Muốn rút được thẻ xanh thì trong hộp phải có gì?"
           ],
           "solution": "Không có thẻ xanh trong hộp nên rút xanh là không thể.",
-          "after": "Lịch và vé đã sẵn sàng, tàu mô hình mang quà tới ngày hội.",
+          "after": "Còi tàu vang lên. Các bạn ở ngày hội ùa ra đón những toa quà sáng đèn.",
           "tasks": [
             {
               "kind": "world-chance",
-              "prompt": "Hộp chỉ có 5 thẻ đỏ. Chọn khả năng rút được một thẻ xanh.",
+              "prompt": "Hộp chỉ có 5 thẻ đỏ. Nếu rút một thẻ, việc rút được thẻ xanh là không thể, có thể hay chắc chắn?",
               "fields": [
                 {
                   "key": "n",
@@ -1572,9 +1572,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Chú đưa thư nhờ An và Bình chuyển bản đồ cho trại nghiên cứu. Qua ba bến, các bạn phát hiện kiện hàng, đồng hồ và sổ mua đồ đều cần kiểm lại trước khi dựng trại mô hình. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Bưu điện bên rừng · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các kiện thư được chia đủ xe, không bỏ quên kiện lẻ.",
+      "intro": "Chú đưa thư nhờ An và Bình chuyển bản đồ đến trại bên rừng. Đầu tiên, hai bạn phải chọn đúng đường và xếp đủ xe cho đoàn.",
+      "heroLine": "Bưu điện bên rừng · Đồng hành cùng An & Bình.",
+      "ending": "Cả người và hàng đều đã có xe. Từng đội nhận phần việc của mình.",
       "rewardBadge": "Người hoàn thành hành trình Bưu điện bên rừng",
       "badge": "LỚP 3 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -1596,17 +1596,17 @@ export const WORLD_CHAPTERS = {
             "G03T01"
           ],
           "speaker": "An",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Biển chỉ đường chỉ đủ chỗ ghi số nghìn thôi.",
           "hints": [
             "Xem hàng trăm, không làm tròn từng chữ số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn."
           ],
           "solution": "34.567 làm tròn đến nghìn là 35.000 vì hàng trăm là 5.",
-          "after": "Cột mốc 34.567 đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Bảy xe tám kiện”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Làm tròn số 34.567 đến hàng nghìn để in biển đường.",
+              "prompt": "Làm tròn 34.567 đến hàng nghìn. Em nhập số nghìn của kết quả để in lên biển.",
               "fields": [
                 {
                   "key": "n",
@@ -1647,17 +1647,17 @@ export const WORLD_CHAPTERS = {
             "G03T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai đội đang chờ đồ để dựng trại. Mình thử phương án trên mô hình trước.",
+          "dialogue": "Tớ sẽ đánh dấu mỗi xe sau khi đếm xong.",
           "hints": [
             "Chia phép nhân thành phần quen thuộc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Có thể tính số kiện trên 5 xe rồi cộng số kiện trên 2 xe nữa."
           ],
           "solution": "7 × 8 = 56; có thể tách 7 × (5 + 3) = 35 + 21.",
-          "after": "Bảy xe tám kiện đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Tem theo từng trăm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Các kiện đã vào kho. Bình lấy tem để gửi thư báo tin.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "7 xe, mỗi xe 8 kiện. Đặt tổng hàng cho trạm bưu điện.",
+              "prompt": "Có 7 xe chở hàng. Mỗi xe chở 8 kiện. Cả đoàn chở bao nhiêu kiện hàng?",
               "fields": [
                 {
                   "key": "n",
@@ -1697,17 +1697,17 @@ export const WORLD_CHAPTERS = {
             "G03T03"
           ],
           "speaker": "An",
-          "dialogue": "An vừa giữ được tờ lịch khỏi bay mất. Còn thông tin này cần kiểm lại rồi mới ghi vào nhật ký.",
+          "dialogue": "Chú đưa thư bảo đếm tem theo tập sẽ nhanh hơn.",
           "hints": [
             "Tách theo hàng rồi cộng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính riêng 4 lần 100, 4 lần 20 và 4 lần 3 rồi cộng lại."
           ],
           "solution": "123 × 4 = 100 × 4 + 20 × 4 + 3 × 4 = 492.",
-          "after": "Tem theo từng trăm đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Xe cho tất cả các bạn”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Tem đã đủ. Giờ đến lượt các bạn lên xe.",
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Mỗi tập có 123 tem, cần 4 tập. Chỉnh máy đếm tổng tem.",
+              "prompt": "Bưu điện có 4 tập tem. Mỗi tập có 123 con tem. Bốn tập có tất cả bao nhiêu con tem?",
               "fields": [
                 {
                   "key": "n",
@@ -1751,17 +1751,17 @@ export const WORLD_CHAPTERS = {
             "G03T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Đừng để bạn cuối hàng phải đứng lại ở bến nhé!",
           "hints": [
-            "Bài hỏi chứa hết, không chỉ thương nguyên.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mọi bạn đều phải có chỗ ngồi.",
+            "Nếu còn bạn chưa có chỗ thì phải thêm một xe, dù xe đó chưa đầy."
           ],
           "solution": "29 : 4 = 7 dư 1; cần thêm 1 xe cho bạn còn lại, tổng 8 xe.",
-          "after": "Xe cho tất cả các bạn đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Cổng có ngoặc”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Chiếc xe cuối đã đón đủ người. Các đội tập trung nhận hàng.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "29 bạn, mỗi xe mô hình 4 chỗ. Đặt số xe ít nhất để không ai bị bỏ lại.",
+              "prompt": "Có 29 bạn đi trại. Mỗi xe chở được nhiều nhất 4 bạn. Cần ít nhất bao nhiêu xe để chở hết các bạn?",
               "fields": [
                 {
                   "key": "n",
@@ -1802,17 +1802,17 @@ export const WORLD_CHAPTERS = {
             "G03T05"
           ],
           "speaker": "An",
-          "dialogue": "Hai đội đang chờ đồ để dựng trại. Mình thử phương án trên mô hình trước.",
+          "dialogue": "Hai đội ở bến và bốn đội ở trại đều nhận phần như nhau.",
           "hints": [
             "Ngoặc đổi cách nhóm phép tính.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trong phép tính 24 : (2 + 4), số trong ngoặc cho biết điều gì?"
           ],
           "solution": "Tính ngoặc 2 + 4 = 6 trước, rồi 24 : 6 = 4.",
-          "after": "Các kiện thư được chia đủ xe, không bỏ quên kiện lẻ.",
+          "after": "Cả người và hàng đều đã có xe. Từng đội nhận phần việc của mình.",
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Máy chia 24 kiện cho (2 + 4) đội. Đặt số kiện mỗi đội.",
+              "prompt": "Chia đều 24 kiện cho 2 đội ở bến và 4 đội ở trại. Mỗi đội nhận bao nhiêu kiện?",
               "fields": [
                 {
                   "key": "n",
@@ -1856,9 +1856,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Chú đưa thư nhờ An và Bình chuyển bản đồ cho trại nghiên cứu. Qua ba bến, các bạn phát hiện kiện hàng, đồng hồ và sổ mua đồ đều cần kiểm lại trước khi dựng trại mô hình. Các kiện thư được chia đủ xe, không bỏ quên kiện lẻ.",
-      "heroLine": "Bưu điện bên rừng · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Khung trại và tấm trải đã có số đo đúng.",
+      "intro": "Đến bìa rừng, An lấy sổ ghi vật tư. Bình mở bản đồ, tìm chỗ dựng hàng rào và trải thảm trong lều.",
+      "heroLine": "Bưu điện bên rừng · Đồng hành cùng An & Bình.",
+      "ending": "Thảm đã trải kín sàn lều, kiện hàng cuối cũng đã có nhãn mới.",
       "rewardBadge": "Người hoàn thành hành trình Bưu điện bên rừng",
       "badge": "LỚP 3 · CHƯƠNG 2 · 5 CHẶNG",
       "stops": [
@@ -1880,17 +1880,17 @@ export const WORLD_CHAPTERS = {
             "G03T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Mỗi đội muốn có một quyển sổ để ghi đường đi.",
           "hints": [
             "Tìm giá một sổ trước.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia số tiền cho 3 rồi nhân giá một quyển với 5."
           ],
           "solution": "Một sổ 21 : 3 = 7 nghìn; 5 sổ 7 × 5 = 35 nghìn.",
-          "after": "Mua sổ cho trạm đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Quà cho một phần tư đội”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An tìm thấy trong túi sổ một gói huy hiệu dành cho các đội.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "3 sổ giá 21 nghìn đồng. Cùng đơn giá, 5 sổ giá bao nhiêu nghìn?",
+              "prompt": "Mua 3 quyển sổ hết 21 nghìn đồng. Với cùng giá bán, mua 5 quyển hết bao nhiêu nghìn đồng?",
               "fields": [
                 {
                   "key": "n",
@@ -1931,17 +1931,17 @@ export const WORLD_CHAPTERS = {
             "G03T07"
           ],
           "speaker": "An",
-          "dialogue": "Hai đội đang chờ đồ để dựng trại. Mình thử phương án trên mô hình trước.",
+          "dialogue": "Mình dành một phần huy hiệu cho đội mang bản đồ.",
           "hints": [
             "Mẫu số nói số phần bằng nhau.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia đều 20 huy hiệu thành 4 nhóm rồi lấy một nhóm."
           ],
           "solution": "Chia 20 thành 4 phần bằng nhau, mỗi phần 5 huy hiệu.",
-          "after": "Quà cho một phần tư đội đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Hàng rào trại”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đội đeo huy hiệu dẫn mọi người đến khu cắm trại.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Có 20 huy hiệu, lấy 1/4 số đó. Đặt số huy hiệu cần lấy.",
+              "prompt": "Có 20 huy hiệu. Đội mang bản đồ nhận 1/4 số huy hiệu đó. Đội nhận bao nhiêu huy hiệu?",
               "fields": [
                 {
                   "key": "n",
@@ -1982,17 +1982,17 @@ export const WORLD_CHAPTERS = {
             "G03T08"
           ],
           "speaker": "Bình",
-          "dialogue": "An vừa giữ được tờ lịch khỏi bay mất. Còn thông tin này cần kiểm lại rồi mới ghi vào nhật ký.",
+          "dialogue": "Mình căng dây kín một vòng quanh trại nhé.",
           "hints": [
             "Đi quanh đủ bốn cạnh.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Có hai cạnh dài 6 m và hai cạnh dài 4 m."
           ],
           "solution": "Chu vi = (6 + 4) × 2 = 20 m.",
-          "after": "Hàng rào trại đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Thảm trải lều”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hàng rào đã xong. Bình xách những tấm thảm vào lều.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Trại hình chữ nhật 6 m × 4 m. Chỉnh chiều dài hàng rào bao quanh.",
+              "prompt": "Khu trại hình chữ nhật dài 6 m, rộng 4 m. Cần bao nhiêu mét dây để rào kín khu trại?",
               "fields": [
                 {
                   "key": "n",
@@ -2033,17 +2033,17 @@ export const WORLD_CHAPTERS = {
             "G03T09"
           ],
           "speaker": "An",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Các tấm thảm phải nằm sát nhau, không chồng lên nhau.",
           "hints": [
             "Đếm hàng nhân số ô mỗi hàng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Xếp 3 hàng, mỗi hàng có số tấm bằng chiều dài tính theo mét."
           ],
           "solution": "8 hàng theo chiều dài, 3 theo chiều rộng: 8 × 3 = 24 m².",
-          "after": "Thảm trải lều đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Cân hàng đổi nhãn”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Lều đã sẵn sàng. An cân kiện hàng còn lại ở cửa lều.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Lều hình chữ nhật 8 m × 3 m. Đặt số ô thảm 1 m² cần phủ.",
+              "prompt": "Sàn lều hình chữ nhật dài 8 m, rộng 3 m. Cần bao nhiêu tấm thảm, mỗi tấm rộng 1 m², để phủ kín sàn?",
               "fields": [
                 {
                   "key": "n",
@@ -2084,17 +2084,17 @@ export const WORLD_CHAPTERS = {
             "G03T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai đội đang chờ đồ để dựng trại. Mình thử phương án trên mô hình trước.",
+          "dialogue": "Máy in nhãn chỉ nhận số gam thôi.",
           "hints": [
             "Không đổi 50 g thành 500 g.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đổi 2 kg ra gam rồi cộng thêm 50 g."
           ],
           "solution": "2 kg = 2.000 g; thêm 50 g thành 2.050 g.",
-          "after": "Khung trại và tấm trải đã có số đo đúng.",
+          "after": "Thảm đã trải kín sàn lều, kiện hàng cuối cũng đã có nhãn mới.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Kiện hàng 2 kg 50 g cần ghi nhãn g. Đặt số gam.",
+              "prompt": "Kiện hàng nặng 2 kg 50 g. Em ghi bao nhiêu gam lên nhãn?",
               "fields": [
                 {
                   "key": "n",
@@ -2135,9 +2135,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Chú đưa thư nhờ An và Bình chuyển bản đồ cho trại nghiên cứu. Qua ba bến, các bạn phát hiện kiện hàng, đồng hồ và sổ mua đồ đều cần kiểm lại trước khi dựng trại mô hình. Khung trại và tấm trải đã có số đo đúng.",
-      "heroLine": "Bưu điện bên rừng · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Thư tới nơi, cả nhóm gửi lại nhật ký để trại sau dùng tiếp.",
+      "intro": "Trước khi trao bản đồ cho trại, hai bạn cần ghi lại giờ đến, tiền ăn cùng kết quả thu gom chai.",
+      "heroLine": "Bưu điện bên rừng · Đồng hành cùng An & Bình.",
+      "ending": "Chú đưa thư nhận được tin báo. Bản đồ đã tới trại, kèm một trang nhật ký cho đoàn sau.",
       "rewardBadge": "Người hoàn thành hành trình Bưu điện bên rừng",
       "badge": "LỚP 3 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -2158,17 +2158,17 @@ export const WORLD_CHAPTERS = {
             "G03T11"
           ],
           "speaker": "An",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Tớ quên ghi giờ đến trạm vào nhật ký rồi!",
           "hints": [
             "Đổi qua giờ tròn khi phút đủ 60.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Từ 8 giờ 45 phút đến 9 giờ là bao lâu? Sau đó còn đi mấy phút nữa?"
           ],
           "solution": "15 phút tới 9 giờ, thêm 15 phút thành 9:15.",
-          "after": "Bưu điện qua giờ tròn đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Ngân sách bữa trưa”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đúng lúc cả đoàn dừng xe ăn trưa, Bình mở túi tiền.",
           "tasks": [
             {
               "kind": "world-clock",
-              "prompt": "Xuất phát 8:45, đi 30 phút. Đặt giờ tới trạm.",
+              "prompt": "Xe rời bến lúc 8 giờ 45 phút và đi hết 30 phút. Em chỉnh đồng hồ đến giờ xe tới trạm.",
               "fields": [
                 {
                   "key": "hour",
@@ -2215,17 +2215,17 @@ export const WORLD_CHAPTERS = {
             "G03T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai đội đang chờ đồ để dựng trại. Mình thử phương án trên mô hình trước.",
+          "dialogue": "Mình phải để dành tiền mua vé về nữa.",
           "hints": [
             "Tính tiền mua trước rồi trừ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trừ giá của cả 3 suất khỏi số tiền ban đầu."
           ],
           "solution": "Mua hết 3 × 8 = 24 nghìn, còn 50 − 24 = 26 nghìn.",
-          "after": "Ngân sách bữa trưa đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Êke ở bàn bản vẽ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Gấp sổ chi tiêu lại, An giúp Bình kiểm tra bản vẽ lều.",
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Có 50 nghìn, mua 3 suất giá 8 nghìn mỗi suất. Đặt tiền còn lại theo nghìn.",
+              "prompt": "An có 50 nghìn đồng. An mua 3 suất ăn, mỗi suất 8 nghìn đồng. An còn bao nhiêu nghìn đồng?",
               "fields": [
                 {
                   "key": "n",
@@ -2263,22 +2263,22 @@ export const WORLD_CHAPTERS = {
           "grade": 3,
           "chapter": 3,
           "number": 3,
-          "title": "Êke ở bàn bản vẽ",
+          "title": "Ê ke trên bàn vẽ",
           "topics": [
             "G03T13"
           ],
           "speaker": "An",
-          "dialogue": "An vừa giữ được tờ lịch khỏi bay mất. Còn thông tin này cần kiểm lại rồi mới ghi vào nhật ký.",
+          "dialogue": "Góc lều phải vừa khít góc vuông trên ê ke.",
           "hints": [
             "Góc vuông bằng một phần tư vòng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Một vòng tròn có 360°. Chia đều một vòng thành 4 góc."
           ],
           "solution": "Góc vuông có số đo 90°. Đặt đỉnh và một cạnh êke trùng hai cạnh cần kiểm.",
-          "after": "Êke ở bàn bản vẽ đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Ba nhóm thu gom”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bản vẽ đã khớp. Ngoài sân, ba nhóm mang chai về điểm tập kết.",
           "tasks": [
             {
               "kind": "world-angle",
-              "prompt": "Căn êke để tạo góc vuông cho góc lều. Đặt số độ góc vuông.",
+              "prompt": "Em chỉnh hai cạnh trên hình để tạo một góc vuông. Góc ấy có số đo bao nhiêu độ?",
               "fields": [
                 {
                   "key": "n",
@@ -2317,17 +2317,17 @@ export const WORLD_CHAPTERS = {
             "G03T14"
           ],
           "speaker": "Bình",
-          "dialogue": "Bưu kiện có thêm một phiếu cần kiểm trước khi chuyển bến. Cậu cùng tớ đối chiếu nhé.",
+          "dialogue": "Mình ghi cả số chai thu được và mức chênh lệch nhé.",
           "hints": [
             "Đọc số trên từng cột.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Cộng số chai của ba nhóm. Sau đó lấy số chai nhóm cuối trừ số chai nhóm đầu."
           ],
           "solution": "Tổng 8 + 10 + 12 = 30; nhóm cuối hơn nhóm đầu 12 − 8 = 4.",
-          "after": "Thư tới nơi, cả nhóm gửi lại nhật ký để trại sau dùng tiếp.",
+          "after": "Chú đưa thư nhận được tin báo. Bản đồ đã tới trại, kèm một trang nhật ký cho đoàn sau.",
           "tasks": [
             {
               "kind": "world-chart",
-              "prompt": "Ba nhóm thu được 8, 10 và 12 chai. Đặt tổng và độ chênh nhóm cuối với đầu.",
+              "prompt": "Ba nhóm lần lượt thu được 8, 10 và 12 chai. Cả ba nhóm thu được bao nhiêu chai? Nhóm cuối nhiều hơn nhóm đầu mấy chai?",
               "fields": [
                 {
                   "key": "n",
@@ -2381,9 +2381,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Trong triển lãm hàng hải, Nếp mở một bản đồ sao bị chia thành các mảnh. Cô hướng dẫn nhờ cả nhóm kiểm vật tư, sửa khung buồm và ghép các mảnh bằng cùng một tỉ lệ trước khi bật mô hình hải đăng. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Hải trình bản đồ sao · Cùng An, Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Kho bến đã ghi đúng từng đơn vị.",
+      "intro": "Một cơn gió thổi tung bản đồ sao ở triển lãm. An và Bình cùng Nếp thu dọn vật tư, chuẩn bị căng lại buồm cho con tàu mô hình.",
+      "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
+      "ending": "Góc buồm đã mở, kiện hàng đầu tiên cũng vừa lên tàu.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
       "badge": "LỚP 4 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -2405,17 +2405,17 @@ export const WORLD_CHAPTERS = {
             "M01"
           ],
           "speaker": "An",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Tớ muốn biết còn món nào chưa đủ một thùng.",
           "hints": [
             "Số dư không được lớn hơn hoặc bằng số chia.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư."
           ],
           "solution": "58 = 7 × 8 + 2, số dư 2 nhỏ hơn số chia 7.",
-          "after": "Đóng thùng có dư đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Mã kho một triệu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nếp đánh dấu thùng cuối rồi đọc mã kho.",
           "tasks": [
             {
               "kind": "world-division",
-              "prompt": "58 vật chia thùng 7 vật. Đặt thương và số dư để kiểm máy đóng gói.",
+              "prompt": "Có 58 món đồ. Mỗi thùng đầy chứa 7 món. Xếp được bao nhiêu thùng đầy và còn dư mấy món?",
               "fields": [
                 {
                   "key": "q",
@@ -2463,17 +2463,17 @@ export const WORLD_CHAPTERS = {
             "M02"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Mã kho có nhiều chữ số. Mình cần đọc đúng giá trị ghi ở từng hàng.",
           "hints": [
             "Đếm hàng từ phải sang trái.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm từ hàng đơn vị đến vị trí của chữ số 3 rồi nhân 3 với giá trị một đơn vị của hàng đó."
           ],
           "solution": "Chữ số 3 ở hàng chục nghìn, có giá trị 30.000.",
-          "after": "Mã kho một triệu đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Máy nâng có ngoặc”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Cửa kho mở ra, để lộ bảng điều khiển máy nâng.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Trong số 1.234.567, chữ số 3 ở hàng nào có giá trị bao nhiêu? Đặt giá trị chữ số 3.",
+              "prompt": "Trong mã kho 1.234.567, chữ số 3 có giá trị bao nhiêu?",
               "fields": [
                 {
                   "key": "n",
@@ -2513,17 +2513,17 @@ export const WORLD_CHAPTERS = {
             "M03"
           ],
           "speaker": "An",
-          "dialogue": "Bình giữ khung mô hình, còn mình kiểm phiếu này trước khi gắn vào hải đồ.",
+          "dialogue": "Máy nâng chỉ chạy khi mình tính đúng lệnh trên màn hình.",
           "hints": [
             "Ngoặc trước, nhân chia từ trái sang phải.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Sau khi tính trong ngoặc, thực hiện phép chia trước rồi mới nhân với 2."
           ],
           "solution": "36 + 24 = 60; 60 : 6 = 10; 10 × 2 = 20. Nhân chia cùng mức làm từ trái sang phải.",
-          "after": "Máy nâng có ngoặc đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Góc mở cánh buồm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy nâng đưa cánh buồm lên ngang tầm mắt.",
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Điều khiển máy tính (36 + 24) : 6 × 2. Đặt kết quả.",
+              "prompt": "Tính giá trị của biểu thức (36 + 24) : 6 × 2 rồi nhập kết quả vào máy.",
               "fields": [
                 {
                   "key": "n",
@@ -2567,17 +2567,17 @@ export const WORLD_CHAPTERS = {
             "M04"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Mình cần mở buồm đúng như trên bản vẽ.",
           "hints": [
             "Góc tù nằm giữa góc vuông và góc bẹt.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Quay quá một góc vuông thêm 30°."
           ],
           "solution": "120° lớn hơn 90° và nhỏ hơn 180°, là góc tù.",
-          "after": "Góc mở cánh buồm đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hàng nặng ở bến”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Buồm đã mở. Kiện hàng đầu tiên đang chờ lên cân.",
           "tasks": [
             {
               "kind": "world-angle",
-              "prompt": "Cánh buồm cần góc tù 120°. Đặt góc mở theo yêu cầu.",
+              "prompt": "Bản vẽ ghi góc mở của buồm là 120°. Em chỉnh góc trên mô hình cho khớp.",
               "fields": [
                 {
                   "key": "n",
@@ -2616,17 +2616,17 @@ export const WORLD_CHAPTERS = {
             "M05"
           ],
           "speaker": "An",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Cân ở bến chỉ hiện ki-lô-gam.",
           "hints": [
             "Giữ nguyên 35 kg sau khi đổi tấn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đổi mỗi tấn thành 1.000 kg rồi cộng thêm 35 kg."
           ],
           "solution": "1 tấn = 1.000 kg; 2 tấn 35 kg = 2.035 kg.",
-          "after": "Kho bến đã ghi đúng từng đơn vị.",
+          "after": "Góc buồm đã mở, kiện hàng đầu tiên cũng vừa lên tàu.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Kiện hàng 2 tấn 35 kg. Đặt khối lượng theo kg.",
+              "prompt": "Kiện hàng nặng 2 tấn 35 kg. Trên cân sẽ hiện bao nhiêu ki-lô-gam?",
               "fields": [
                 {
                   "key": "n",
@@ -2667,9 +2667,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Trong triển lãm hàng hải, Nếp mở một bản đồ sao bị chia thành các mảnh. Cô hướng dẫn nhờ cả nhóm kiểm vật tư, sửa khung buồm và ghép các mảnh bằng cùng một tỉ lệ trước khi bật mô hình hải đăng. Kho bến đã ghi đúng từng đơn vị.",
-      "heroLine": "Hải trình bản đồ sao · Cùng An, Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Máy nâng nhận được kế hoạch đã kiểm lại.",
+      "intro": "Máy nâng báo sai số thùng. Nếp nhờ hai bạn kiểm lại sổ kho, chia hàng và tính tiền mua các hộp đựng linh kiện.",
+      "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
+      "ending": "Những hộp linh kiện cuối cùng đã được xếp gọn bên cạnh máy nâng.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
       "badge": "LỚP 4 · CHƯƠNG 2 · 5 CHẶNG",
       "stops": [
@@ -2691,17 +2691,17 @@ export const WORLD_CHAPTERS = {
             "M06"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Đếm lại kho sau chuyến chuyển hàng sáng nay nhé.",
           "hints": [
             "Khi đổi qua hàng có số 0, theo dõi từng hàng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy số thùng còn lại cộng số đã chuyển đi để kiểm tra."
           ],
           "solution": "10.002 − 3.578 = 6.424. Có thể kiểm bằng 6.424 + 3.578 = 10.002.",
-          "after": "Máy đếm qua số không đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Nhân lô vật tư”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình ghi số thùng còn lại, An kiểm đếm đợt hàng mới.",
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Kho có 10.002 thùng, xuất 3.578 thùng. Đặt số còn lại.",
+              "prompt": "Kho có 10.002 thùng hàng. Sau khi chuyển đi 3.578 thùng, kho còn bao nhiêu thùng?",
               "fields": [
                 {
                   "key": "n",
@@ -2744,17 +2744,17 @@ export const WORLD_CHAPTERS = {
             "M07"
           ],
           "speaker": "An",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Tớ đếm kiện, cậu tính số món ở bên trong nhé!",
           "hints": [
             "Tách 36 thành 30 và 6.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính số món trong 30 kiện và 6 kiện rồi cộng lại."
           ],
           "solution": "24 × 36 = 24 × 30 + 24 × 6 = 720 + 144 = 864.",
-          "after": "Nhân lô vật tư đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Chia hàng hai chữ số”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An lấy các thùng rỗng ra để chia hàng.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Mỗi kiện có 24 món, nhận 36 kiện. Đặt tổng số món.",
+              "prompt": "Bến tàu nhận 36 kiện hàng. Mỗi kiện có 24 món. Có tất cả bao nhiêu món?",
               "fields": [
                 {
                   "key": "n",
@@ -2795,17 +2795,17 @@ export const WORLD_CHAPTERS = {
             "M08"
           ],
           "speaker": "Bình",
-          "dialogue": "Bình giữ khung mô hình, còn mình kiểm phiếu này trước khi gắn vào hải đồ.",
+          "dialogue": "Mỗi thùng phải có cùng số món để dễ kiểm hàng.",
           "hints": [
             "Ước lượng 864 gần 24 × 36.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nhân số món trong mỗi thùng với 24 rồi so với 864. Nếu chia hết, ghi số dư là 0."
           ],
           "solution": "864 : 24 = 36, dư 0; kiểm 24 × 36 = 864.",
-          "after": "Chia hàng hai chữ số đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “San đều ba giỏ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy đóng thùng chạy xong, Nếp mang ba giỏ quả tới.",
           "tasks": [
             {
               "kind": "world-division",
-              "prompt": "864 món chia đều 24 thùng. Đặt số món mỗi thùng.",
+              "prompt": "Chia đều 864 món đồ vào 24 thùng. Mỗi thùng được bao nhiêu món? Còn dư mấy món?",
               "fields": [
                 {
                   "key": "q",
@@ -2853,17 +2853,17 @@ export const WORLD_CHAPTERS = {
             "M09"
           ],
           "speaker": "An",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Chia lại để ba đội có phần trái cây bằng nhau nhé.",
           "hints": [
             "Tổng chia số giỏ, không lấy trung bình hai đầu nếu chưa kiểm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tổng số quả giữ nguyên dù ta chuyển quả giữa các giỏ."
           ],
           "solution": "Tổng 36 quả; chia đều 3 giỏ thì mỗi giỏ 12 quả.",
-          "after": "San đều ba giỏ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Phiếu mua bảy hộp”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Mỗi đội nhận một giỏ rồi cùng ghé quầy bán hộp.",
           "tasks": [
             {
               "kind": "world-chart",
-              "prompt": "Ba giỏ có 8, 12, 16 quả. Điều chỉnh mức san đều cho mỗi giỏ.",
+              "prompt": "Ba giỏ có lần lượt 8, 12 và 16 quả. Nếu chia đều lại, mỗi giỏ có mấy quả?",
               "fields": [
                 {
                   "key": "n",
@@ -2907,17 +2907,17 @@ export const WORLD_CHAPTERS = {
             "M10"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Mình cần thêm hộp để cất linh kiện cho buồm.",
           "hints": [
             "Rút về một hộp trước.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính giá một hộp trước, sau đó nhân với số hộp cần mua."
           ],
           "solution": "Một hộp 28 : 4 = 7 nghìn; 7 hộp giá 49 nghìn.",
-          "after": "Máy nâng nhận được kế hoạch đã kiểm lại.",
+          "after": "Những hộp linh kiện cuối cùng đã được xếp gọn bên cạnh máy nâng.",
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "4 hộp giá 28 nghìn. Cùng đơn giá, 7 hộp giá bao nhiêu nghìn?",
+              "prompt": "Mua 4 hộp hết 28 nghìn đồng. Nếu giá mỗi hộp không đổi, mua 7 hộp hết bao nhiêu nghìn đồng?",
               "fields": [
                 {
                   "key": "n",
@@ -2959,9 +2959,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Trong triển lãm hàng hải, Nếp mở một bản đồ sao bị chia thành các mảnh. Cô hướng dẫn nhờ cả nhóm kiểm vật tư, sửa khung buồm và ghép các mảnh bằng cùng một tỉ lệ trước khi bật mô hình hải đăng. Máy nâng nhận được kế hoạch đã kiểm lại.",
-      "heroLine": "Hải trình bản đồ sao · Cùng An, Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Khung buồm có góc, cạnh và diện tích phù hợp.",
+      "intro": "Khi căng buồm, An phát hiện tấm vải bị thiếu một góc. Cả nhóm cần đo lại vải, kiểm tra khung và gọi hàng từ ba bến.",
+      "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
+      "ending": "Mảnh vải hình thoi vừa khít khung. Từ ba bến, các kiện hàng cũng đã về đủ.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
       "badge": "LỚP 4 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -2982,17 +2982,17 @@ export const WORLD_CHAPTERS = {
             "M11"
           ],
           "speaker": "An",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Trên cuộn vải, diện tích được ghi bằng đề-xi-mét vuông.",
           "hints": [
             "Đổi diện tích dùng hệ số 100 mỗi bậc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Một hình vuông cạnh 1 m gồm 10 hàng, mỗi hàng 10 ô vuông cạnh 1 dm."
           ],
           "solution": "1 m² = 100 dm² nên 3 m² = 300 dm².",
-          "after": "Tấm nhãn diện tích đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Giao nhau trên hải đồ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nếp trải vải dọc theo hai thanh của khung.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Tấm phủ 3 m² cần ghi theo dm². Đặt số dm².",
+              "prompt": "Tấm vải phủ buồm có diện tích 3 m². Diện tích đó bằng bao nhiêu dm²?",
               "fields": [
                 {
                   "key": "n",
@@ -3034,17 +3034,17 @@ export const WORLD_CHAPTERS = {
             "M12"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Nhìn chỗ giao nhau của hai đường trên bản vẽ này!",
           "hints": [
             "Kiểm góc ở giao điểm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Góc vuông bằng một phần tư vòng tròn. Hai đường tạo góc ấy có tên gọi gì?"
           ],
           "solution": "Hai đường cắt nhau tạo góc 90° thì vuông góc; hai đường song song không có điểm chung trong mặt phẳng.",
-          "after": "Giao nhau trên hải đồ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Mảnh buồm hình thoi”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai đường dẫn giúp An đặt đúng tâm của mảnh vải hình thoi.",
           "tasks": [
             {
               "kind": "world-angle",
-              "prompt": "Hai tuyến cắt nhau thành góc vuông. Đặt góc và chọn quan hệ đúng.",
+              "prompt": "Hai đường thẳng cắt nhau tạo thành một góc vuông. Nhập số đo góc đó và chọn quan hệ giữa hai đường thẳng.",
               "fields": [
                 {
                   "key": "n",
@@ -3095,17 +3095,17 @@ export const WORLD_CHAPTERS = {
             "M13"
           ],
           "speaker": "An",
-          "dialogue": "Bình giữ khung mô hình, còn mình kiểm phiếu này trước khi gắn vào hải đồ.",
+          "dialogue": "Đo đường chéo sẽ dễ hơn đo chiều cao của mảnh vải này.",
           "hints": [
             "Hai đường chéo khác với hai cạnh.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hình thoi chiếm một nửa hình chữ nhật có hai kích thước bằng hai đường chéo ấy."
           ],
           "solution": "Diện tích hình thoi = 6 × 8 : 2 = 24 m².",
-          "after": "Mảnh buồm hình thoi đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Nhật ký bến cảng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Vải đã cắt xong. Ba bến lần lượt báo số kiện gửi đến.",
           "tasks": [
             {
               "kind": "world-diamond",
-              "prompt": "Hình thoi có hai đường chéo 6 m và 8 m. Đặt diện tích để cắt vải.",
+              "prompt": "Mảnh vải hình thoi có hai đường chéo dài 6 m và 8 m. Diện tích mảnh vải là bao nhiêu mét vuông?",
               "fields": [
                 {
                   "key": "n",
@@ -3145,17 +3145,17 @@ export const WORLD_CHAPTERS = {
             "M14"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Tớ muốn biết bến nào cần thêm người dỡ hàng.",
           "hints": [
             "Đọc đơn vị kiện ở các cột.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Để tìm chênh lệch, lấy số lớn nhất trừ số nhỏ nhất trong ba số đã cho."
           ],
           "solution": "Tổng 45; lớn nhất 18, nhỏ nhất 12, chênh 6.",
-          "after": "Khung buồm có góc, cạnh và diện tích phù hợp.",
+          "after": "Mảnh vải hình thoi vừa khít khung. Từ ba bến, các kiện hàng cũng đã về đủ.",
           "tasks": [
             {
               "kind": "world-chart",
-              "prompt": "Ba bến nhận 12, 18, 15 kiện. Đặt tổng và lượng bến nhiều nhất hơn ít nhất.",
+              "prompt": "Ba bến lần lượt nhận 12, 18 và 15 kiện. Tính tổng số kiện và chênh lệch giữa bến nhận nhiều nhất với bến nhận ít nhất.",
               "fields": [
                 {
                   "key": "n",
@@ -3207,9 +3207,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Trong triển lãm hàng hải, Nếp mở một bản đồ sao bị chia thành các mảnh. Cô hướng dẫn nhờ cả nhóm kiểm vật tư, sửa khung buồm và ghép các mảnh bằng cùng một tỉ lệ trước khi bật mô hình hải đăng. Khung buồm có góc, cạnh và diện tích phù hợp.",
-      "heroLine": "Hải trình bản đồ sao · Cùng An, Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các phần bản đồ đã thống nhất cách chia.",
+      "intro": "Bình tìm được những mảnh bản đồ sao trong hộp vải. Muốn ghép được đường đi, hai bạn phải đọc các phần trên cùng một thang chia.",
+      "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
+      "ending": "Các vạch trên bản đồ nối liền nhau. Đường đến hải đăng đã hiện ra.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
       "badge": "LỚP 4 · CHƯƠNG 4 · 4 CHẶNG",
       "stops": [
@@ -3230,17 +3230,17 @@ export const WORLD_CHAPTERS = {
             "M15"
           ],
           "speaker": "An",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Những ô tô màu trên dải giấy đánh dấu đoạn đường đã đi.",
           "hints": [
             "Mẫu đếm toàn bộ số phần; tử đếm số phần lấy.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mẫu số đếm tất cả các phần bằng nhau. Tử số đếm các phần được tô."
           ],
           "solution": "Có 8 phần bằng nhau, lấy 3 phần: phân số 3/8.",
-          "after": "Ba phần trong tám đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Cùng lượng hai cách chia”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình ghép dải giấy với một dải có vạch chia khác.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Chia thanh thành 8 phần bằng nhau và tô 3 phần. Đặt tử và mẫu cho phần đã tô.",
+              "prompt": "Dải giấy được chia thành 8 phần bằng nhau, trong đó 3 phần được tô màu. Viết phân số chỉ phần đã tô.",
               "fields": [
                 {
                   "key": "n",
@@ -3288,17 +3288,17 @@ export const WORLD_CHAPTERS = {
             "M16"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Hai bản đồ cùng một tuyến nhưng chia vạch khác nhau.",
           "hints": [
             "Một phần tư bằng hai phần tám.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Từ 4 phần thành 8 phần, mỗi phần cũ được tách thành mấy phần mới?"
           ],
           "solution": "Nhân cả tử và mẫu của 3/4 với 2 được 6/8.",
-          "after": "Cùng lượng hai cách chia đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “So hai bình chia phần”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Các vạch đã trùng nhau. An quay sang xem hai bình nước.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Giữ lượng 3/4 trên thanh chia 8 phần. Đặt tử số mới.",
+              "prompt": "Một đoạn đường chiếm 3/4 dải giấy. Nếu chia dải giấy thành 8 phần bằng nhau, đoạn đường đó chiếm mấy phần?",
               "fields": [
                 {
                   "key": "n",
@@ -3338,17 +3338,17 @@ export const WORLD_CHAPTERS = {
             "M17"
           ],
           "speaker": "An",
-          "dialogue": "Bình giữ khung mô hình, còn mình kiểm phiếu này trước khi gắn vào hải đồ.",
+          "dialogue": "Mình lấy bình nhiều nước hơn cho chuyến đi nhé.",
           "hints": [
             "Các phần đang cùng kích thước.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi phần tám lớn như nhau. Chỉ cần so số phần ở hai bình."
           ],
           "solution": "Cùng mẫu 8, tử 3 < 5 nên 3/8 < 5/8.",
-          "after": "So hai bình chia phần đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Gộp nước cùng vạch”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Nếp đặt bình đã chọn cạnh hai phần nước dự trữ.",
           "tasks": [
             {
               "kind": "world-fractionCompare",
-              "prompt": "So 3/8 và 5/8 để chọn bình còn nhiều nước hơn. Đặt dấu giữa hai phân số.",
+              "prompt": "Hai bình có cùng dung tích, lần lượt chứa 3/8 và 5/8 bình nước. Chọn dấu <, > hoặc = giữa hai phân số theo thứ tự trên.",
               "fields": [
                 {
                   "key": "n",
@@ -3394,17 +3394,17 @@ export const WORLD_CHAPTERS = {
             "M18"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Mình gộp hai phần nước dự trữ vào một bình.",
           "hints": [
             "Không cộng hai mẫu.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi phần vẫn bằng 1/7 bình. Hãy cộng số phần đã có và số phần mới rót."
           ],
           "solution": "Cộng tử, giữ mẫu: 2/7 + 3/7 = 5/7.",
-          "after": "Các phần bản đồ đã thống nhất cách chia.",
+          "after": "Các vạch trên bản đồ nối liền nhau. Đường đến hải đăng đã hiện ra.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Gộp 2/7 bình và 3/7 bình. Đặt tử số của tổng trên mẫu 7.",
+              "prompt": "Lượng nước trong bình bằng 2/7 dung tích bình. Rót thêm lượng nước bằng 3/7 dung tích bình. Bây giờ nước chiếm mấy phần bảy bình?",
               "fields": [
                 {
                   "key": "n",
@@ -3445,9 +3445,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Trong triển lãm hàng hải, Nếp mở một bản đồ sao bị chia thành các mảnh. Cô hướng dẫn nhờ cả nhóm kiểm vật tư, sửa khung buồm và ghép các mảnh bằng cùng một tỉ lệ trước khi bật mô hình hải đăng. Các phần bản đồ đã thống nhất cách chia.",
-      "heroLine": "Hải trình bản đồ sao · Cùng An, Bình & Nếp khôi phục mô hình bằng dữ kiện.",
-      "ending": "Hải đăng sáng trên sa bàn, bản đồ mới có cả nhật ký thử tín hiệu.",
+      "intro": "Hải đăng ở cuối bản đồ vẫn chưa sáng. Nhóm cần đọc phần bản đồ còn lại, kiểm nước và thử tín hiệu ở đỉnh tháp.",
+      "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
+      "ending": "Đèn xanh lóe lên trên sa bàn. Nếp đặt bản đồ đã ghép bên cạnh nhật ký thử đèn.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
       "badge": "LỚP 4 · CHƯƠNG 5 · 4 CHẶNG",
       "stops": [
@@ -3468,17 +3468,17 @@ export const WORLD_CHAPTERS = {
             "M19"
           ],
           "speaker": "An",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Hải đăng nằm trong vùng được khoanh trên bản đồ.",
           "hints": [
             "Nhân tử với tử, mẫu với mẫu rồi rút gọn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia phần 2/3 thành 4 phần bằng nhau rồi lấy 3 phần."
           ],
           "solution": "3/4 × 2/3 = 6/12 = 1/2.",
-          "after": "Phần của tấm bản đồ đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Chia phần cho đội”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đã thấy vị trí hải đăng. Cả nhóm chuẩn bị nước cho hành trình.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Lấy 3/4 của phần rộng 2/3 tấm bản đồ. Viết kết quả tối giản.",
+              "prompt": "Vùng biển chiếm 2/3 tấm bản đồ. Khu vực cần xem chiếm 3/4 vùng biển. Khu vực đó chiếm bao nhiêu phần tấm bản đồ? Viết phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -3526,17 +3526,17 @@ export const WORLD_CHAPTERS = {
             "M20"
           ],
           "speaker": "Bình",
-          "dialogue": "Cô hướng dẫn đặt mẫu lên bàn rồi. Mình thử ghép theo dữ kiện, không đoán từ nét vẽ.",
+          "dialogue": "Một bình nước có thể rót được mấy ca, kể cả phần ca chưa đầy?",
           "hints": [
             "Chia phân số bằng nhân nghịch đảo số chia khác 0.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia lượng nước đang có cho dung tích một ca, cùng tính theo bình."
           ],
           "solution": "3/4 : 1/2 = 3/4 × 2/1 = 3/2. Thương có thể lớn hơn 1.",
-          "after": "Chia phần cho đội đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Hai lần dùng nước”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An cất ca vào túi. Nếp kiểm tra bể nước trên tàu.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Có 3/4 bình, chia mỗi phần 1/2 bình. Đặt thương dưới dạng phân số tối giản.",
+              "prompt": "Bình còn 3/4 lượng nước khi đầy. Một ca đầy chứa được 1/2 bình nước. Lượng nước còn lại bằng bao nhiêu ca? Viết phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -3583,17 +3583,17 @@ export const WORLD_CHAPTERS = {
             "M21"
           ],
           "speaker": "An",
-          "dialogue": "Bình giữ khung mô hình, còn mình kiểm phiếu này trước khi gắn vào hải đồ.",
+          "dialogue": "Lần dùng nước thứ hai chỉ tính trên lượng còn lại đấy!",
           "hints": [
             "Lần hai lấy một phần tư của lượng còn lại, không phải ban đầu.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Sau lần đầu, trừ lượng đã dùng khỏi 24 lít rồi mới tính một phần tư."
           ],
           "solution": "Lần đầu dùng 8, còn 16. Lần hai dùng 16 : 4 = 4, còn 12 lít.",
-          "after": "Hai lần dùng nước đã được kiểm xong. Nếp mang phiếu kết quả tới nhiệm vụ “Bảng thử thẻ tín hiệu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Tàu đã tới chân tháp. Bình bật máy thử đèn.",
           "tasks": [
             {
               "kind": "world-tank",
-              "prompt": "Bể có 24 lít. Lần đầu dùng 1/3 lượng ban đầu, lần sau dùng 1/4 lượng còn lại. Đặt số lít cuối.",
+              "prompt": "Bể có 24 lít nước. Lần đầu dùng 1/3 số nước trong bể. Lần sau dùng 1/4 số nước còn lại. Cuối cùng bể còn bao nhiêu lít?",
               "fields": [
                 {
                   "key": "n",
@@ -3633,17 +3633,17 @@ export const WORLD_CHAPTERS = {
             "M22"
           ],
           "speaker": "Bình",
-          "dialogue": "Nếp tìm được thêm một mảnh bản đồ trong thùng vật tư. Mình kiểm thông tin trên đó nhé.",
+          "dialogue": "Tớ sẽ ghi lại số lần đèn xanh sáng để lần sau so sánh.",
           "hints": [
             "Mẫu là tổng lượt, không phải số lượt màu khác.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy số lần thấy đèn xanh làm tử số, tổng số lần thử làm mẫu số. Rút gọn cả hai cùng một số."
           ],
           "solution": "12/20 = 3/5 số lượt đã quan sát. Không thể từ đây khẳng định màu lượt tới.",
-          "after": "Hải đăng sáng trên sa bàn, bản đồ mới có cả nhật ký thử tín hiệu.",
+          "after": "Đèn xanh lóe lên trên sa bàn. Nếp đặt bản đồ đã ghép bên cạnh nhật ký thử đèn.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "Nhật ký 20 lượt ghi 12 xanh. Đặt tử và mẫu của tỉ số xanh tối giản.",
+              "prompt": "Trong 20 lần thử đèn, có 12 lần đèn sáng màu xanh. Viết tỉ số giữa số lần đèn sáng xanh và tổng số lần thử dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -3697,9 +3697,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đội khảo sát đang dựng sa bàn thung lũng thì Rêu phát hiện pin lệch dấu, vật tư chia chưa đều và khung trạm chưa khớp. Nhóm lần theo các phiếu để khôi phục trạm quan sát. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Đoàn khảo sát thung lũng · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Năng lượng và lịch phân công đã được đối chiếu.",
+      "intro": "Trạm quan sát trong thung lũng vừa tắt đèn. Rêu phát hiện đồng hồ pin ghi cả số âm. An và Bình phải tính lại mức pin và chia việc để kịp dựng trạm.",
+      "heroLine": "Đoàn khảo sát thung lũng · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Đèn báo pin đã sáng. Mỗi đội nhận đủ mẫu và biết mình có bao nhiêu ngày làm việc.",
       "rewardBadge": "Người hoàn thành hành trình Đoàn khảo sát thung lũng",
       "badge": "LỚP 7 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -3721,17 +3721,17 @@ export const WORLD_CHAPTERS = {
             "G07T01"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Pin vừa mất bớt điện rồi lại được sạc. Mình tính thay đổi chung nhé.",
           "hints": [
             "Đưa về cùng mẫu trước khi cộng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả."
           ],
           "solution": "−2/3 + 1/6 = −4/6 + 1/6 = −3/6 = −1/2.",
-          "after": "Pin có lượng hữu tỉ đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Thước căn bậc hai”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Pin đủ để bật đèn soi ô vuông trên bàn thiết kế.",
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Máy cần gộp −2/3 và 1/6 đơn vị năng lượng. Đặt kết quả tối giản.",
+              "prompt": "Mức pin thay đổi lần lượt −2/3 và +1/6 đơn vị. Tính tổng hai thay đổi dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -3779,17 +3779,17 @@ export const WORLD_CHAPTERS = {
             "G07T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai đội đã chuẩn bị xong phần của mình. Còn thông số này cần thống nhất trước khi lắp trạm.",
+          "dialogue": "Tớ cần một cạnh của ô vuông để đặt thước cho đúng.",
           "hints": [
             "Tìm số không âm có bình phương bằng 49.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm số dương mà khi nhân với chính nó em được 49."
           ],
           "solution": "Cạnh không âm bằng √49 = 7 cm. Căn bậc hai số học không là ±7.",
-          "after": "Thước căn bậc hai đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Khoảng cách tới trạm gốc”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Thước đã đặt đúng. Trên thước xuất hiện một tín hiệu bên trái số 0.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Bàn thiết kế có ô vuông diện tích 49 cm². Đặt cạnh dương của ô.",
+              "prompt": "Một ô vuông trên bản vẽ có diện tích 49 cm². Cạnh của ô dài bao nhiêu xăng-ti-mét?",
               "fields": [
                 {
                   "key": "n",
@@ -3830,17 +3830,17 @@ export const WORLD_CHAPTERS = {
             "G07T03"
           ],
           "speaker": "An",
-          "dialogue": "Gió quạt thử vừa làm lệch một nhãn. Mình kiểm quan hệ thật rồi gắn lại, không đoán theo hình.",
+          "dialogue": "Máy ghi vị trí có dấu, còn tớ cần biết cách mốc bao xa.",
           "hints": [
             "Khoảng cách không mang dấu hướng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Khoảng cách giữa hai điểm được tính bằng giá trị tuyệt đối của hiệu hai tọa độ."
           ],
           "solution": "Khoảng cách bằng |−7| = 7, luôn không âm.",
-          "after": "Khoảng cách tới trạm gốc đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hai đội cùng tỉ lệ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đội khảo sát tìm thấy túi mẫu ngay tại điểm phát tín hiệu.",
           "tasks": [
             {
               "kind": "world-numberline",
-              "prompt": "Tín hiệu ở −7 trên trục số. Đặt khoảng cách tới 0.",
+              "prompt": "Tín hiệu nằm ở điểm −7 trên trục số. Điểm đó cách gốc 0 bao nhiêu đơn vị?",
               "fields": [
                 {
                   "key": "n",
@@ -3880,17 +3880,17 @@ export const WORLD_CHAPTERS = {
             "G07T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Đội B có nhiều người hơn nên sẽ nhận phần lớn hơn.",
           "hints": [
             "Tỉ số hai đội khác tỉ số một đội với tổng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính số mẫu trong một phần bằng cách chia 40 cho tổng 2 + 3."
           ],
           "solution": "Tổng 5 phần, mỗi phần 8. Hai đội có 16 và 24 mẫu.",
-          "after": "Hai đội cùng tỉ lệ đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Chuyến xe thay số đội”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai đội đã nhận mẫu. Bình xem lại lịch trực vì có người xin nghỉ.",
           "tasks": [
             {
               "kind": "world-ratio",
-              "prompt": "Chia 40 mẫu cho hai đội theo tỉ số 2 : 3. Đặt lượng mỗi đội.",
+              "prompt": "Chia 40 mẫu cho hai đội A và B sao cho tỉ số số mẫu của A và B là 2 : 3. Mỗi đội nhận bao nhiêu mẫu?",
               "fields": [
                 {
                   "key": "a",
@@ -3941,17 +3941,17 @@ export const WORLD_CHAPTERS = {
             "G07T05"
           ],
           "speaker": "An",
-          "dialogue": "Hai đội đã chuẩn bị xong phần của mình. Còn thông số này cần thống nhất trước khi lắp trạm.",
+          "dialogue": "Nếu ít người hơn, mình phải dành thêm thời gian cho công việc này.",
           "hints": [
             "Số người và thời gian tỉ lệ nghịch nếu công việc và năng suất giữ nguyên.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tổng số ngày công không đổi. Hãy chia 12 × 6 cho số người hiện có."
           ],
           "solution": "Khối lượng cố định: 12 × 6 = 72 người-ngày. 8 người cần 72 : 8 = 9 ngày.",
-          "after": "Năng lượng và lịch phân công đã được đối chiếu.",
+          "after": "Đèn báo pin đã sáng. Mỗi đội nhận đủ mẫu và biết mình có bao nhiêu ngày làm việc.",
           "tasks": [
             {
               "kind": "world-inverse",
-              "prompt": "12 người hoàn thành một việc trong 6 ngày. Cùng năng suất, 8 người cần mấy ngày?",
+              "prompt": "12 người làm xong công việc trong 6 ngày. Nếu chỉ có 8 người với cùng năng suất mỗi người, họ cần bao nhiêu ngày để làm xong?",
               "fields": [
                 {
                   "key": "n",
@@ -3993,9 +3993,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đội khảo sát đang dựng sa bàn thung lũng thì Rêu phát hiện pin lệch dấu, vật tư chia chưa đều và khung trạm chưa khớp. Nhóm lần theo các phiếu để khôi phục trạm quan sát. Năng lượng và lịch phân công đã được đối chiếu.",
-      "heroLine": "Đoàn khảo sát thung lũng · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Khung trạm có các quan hệ hình học được kiểm bằng dữ kiện.",
+      "intro": "Đội khảo sát đã tới chân dốc. Muốn lắp khung trạm, cả nhóm cần đọc thông số của máy và ráp đúng hai giá đỡ hình tam giác.",
+      "heroLine": "Đoàn khảo sát thung lũng · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Hai giá đỡ khớp nhau. Rêu đặt máy đo lên khung, hướng về phía kho.",
       "rewardBadge": "Người hoàn thành hành trình Đoàn khảo sát thung lũng",
       "badge": "LỚP 7 · CHƯƠNG 2 · 4 CHẶNG",
       "stops": [
@@ -4016,17 +4016,17 @@ export const WORLD_CHAPTERS = {
             "G07T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Máy cần một thông số trước khi cắt thanh đầu tiên.",
           "hints": [
             "Thay cùng một giá trị x vào mọi chỗ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay cả hai chữ x bằng 3 rồi thực hiện phép bình phương trước."
           ],
           "solution": "P(3) = 18 − 9 + 1 = 10.",
-          "after": "Máy tính đa thức đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hai đường ray song song”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Thanh đầu tiên ra khỏi máy. Rêu căn nó song song với thanh thứ hai.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Bộ điều khiển nhận P(x)=2x²−3x+1. Đặt giá trị tại x=3.",
+              "prompt": "Bộ điều khiển dùng đa thức P(x) = 2x² − 3x + 1. Tính P(3).",
               "fields": [
                 {
                   "key": "n",
@@ -4073,17 +4073,17 @@ export const WORLD_CHAPTERS = {
             "G07T07"
           ],
           "speaker": "An",
-          "dialogue": "Hai đội đã chuẩn bị xong phần của mình. Còn thông số này cần thống nhất trước khi lắp trạm.",
+          "dialogue": "Thanh ngang cắt cả hai thanh ray song song.",
           "hints": [
             "Điều kiện song song là cần thiết.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm hai góc ở cùng vị trí tại hai giao điểm. Số đo của chúng có quan hệ gì?"
           ],
           "solution": "Hai góc đồng vị bằng nhau khi hai đường thẳng song song: 65°.",
-          "after": "Hai đường ray song song đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hai khung sườn bằng nhau”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai thanh ray đã thẳng hàng. An đưa lên hai khung tam giác.",
           "tasks": [
             {
               "kind": "world-angle",
-              "prompt": "Hai đường song song bị cắt bởi một đường. Góc đồng vị với góc 65° bằng bao nhiêu?",
+              "prompt": "Một đường thẳng cắt hai đường thẳng song song. Một góc tạo thành có số đo 65°. Góc đồng vị với nó có số đo bao nhiêu độ?",
               "fields": [
                 {
                   "key": "n",
@@ -4123,17 +4123,17 @@ export const WORLD_CHAPTERS = {
             "G07T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Gió quạt thử vừa làm lệch một nhãn. Mình kiểm quan hệ thật rồi gắn lại, không đoán theo hình.",
+          "dialogue": "Tớ chỉ đo được các cạnh, chưa đo được góc nào.",
           "hints": [
             "Đối chiếu đủ ba cặp cạnh.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Em đã biết độ dài của cả ba cặp cạnh tương ứng."
           ],
           "solution": "Ba cặp cạnh tương ứng bằng nhau bảo đảm hai tam giác bằng nhau theo c.c.c. Một cạnh hay một góc riêng lẻ chưa đủ.",
-          "after": "Hai khung sườn bằng nhau đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Dây neo của tam giác cân”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai khung đã khớp. Còn phải chỉnh góc ở chân mái.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Hai khung có ba cạnh tương ứng 3, 4, 5. Chọn tiêu chuẩn bảo đảm hai tam giác bằng nhau.",
+              "prompt": "Cả hai khung tam giác đều có ba cạnh dài 3, 4 và 5 đơn vị. Dùng trường hợp nào để kết luận hai tam giác bằng nhau từ các số đo này?",
               "fields": [
                 {
                   "key": "n",
@@ -4183,17 +4183,17 @@ export const WORLD_CHAPTERS = {
             "G07T09"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Mái phải cân để máy đo nằm ngay giữa hai chân trạm.",
           "hints": [
             "Dùng tổng ba góc và hai góc đáy bằng nhau.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trừ góc ở đỉnh khỏi 180° rồi chia đều phần còn lại cho hai góc đáy."
           ],
           "solution": "Hai góc đáy bằng nhau, tổng 180 − 40 = 140°, mỗi góc 70°.",
-          "after": "Khung trạm có các quan hệ hình học được kiểm bằng dữ kiện.",
+          "after": "Hai giá đỡ khớp nhau. Rêu đặt máy đo lên khung, hướng về phía kho.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Khung cân tại A, góc đỉnh 40°. Đặt mỗi góc ở đáy.",
+              "prompt": "Tam giác ABC cân tại A và có góc A bằng 40°. Mỗi góc ở đáy bằng bao nhiêu độ?",
               "fields": [
                 {
                   "key": "n",
@@ -4234,9 +4234,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đội khảo sát đang dựng sa bàn thung lũng thì Rêu phát hiện pin lệch dấu, vật tư chia chưa đều và khung trạm chưa khớp. Nhóm lần theo các phiếu để khôi phục trạm quan sát. Khung trạm có các quan hệ hình học được kiểm bằng dữ kiện.",
-      "heroLine": "Đoàn khảo sát thung lũng · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Sa bàn thung lũng đã có kho và nhật ký xác suất đúng luật.",
+      "intro": "Còn một thanh giằng chưa lắp và một kho mẫu chưa đo. Trước khi rời thung lũng, cả nhóm cần ghi rõ cách chọn mẫu cho ca sau.",
+      "heroLine": "Đoàn khảo sát thung lũng · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Trạm đã hoạt động. Rêu cất thẻ rút mẫu cùng bản ghi số liệu vào ngăn kéo cho ca sau.",
       "rewardBadge": "Người hoàn thành hành trình Đoàn khảo sát thung lũng",
       "badge": "LỚP 7 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -4257,17 +4257,17 @@ export const WORLD_CHAPTERS = {
             "G07T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Thanh cuối phải đủ ngắn để ba thanh ghép được thành tam giác.",
           "hints": [
             "Bất đẳng thức là nghiêm; 8 tạo hình suy biến.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nếu cạnh thứ ba bằng tổng hai cạnh kia thì cả ba cùng nằm trên một đường thẳng."
           ],
           "solution": "Bất đẳng thức tam giác: 2 < cạnh thứ ba < 8. Số nguyên lớn nhất là 7.",
-          "after": "Chọn thanh thứ ba đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Thể tích kho di động”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Khung đã chắc. Bình đưa thước vào đo kho vật tư.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Hai cạnh dài 3 và 5. Cạnh thứ ba là số nguyên lớn nhất nào để dựng được tam giác?",
+              "prompt": "Hai thanh dài 3 và 5 đơn vị. Độ dài nguyên lớn nhất của thanh thứ ba là bao nhiêu để ba thanh tạo thành một tam giác?",
               "fields": [
                 {
                   "key": "n",
@@ -4310,17 +4310,17 @@ export const WORLD_CHAPTERS = {
             "G07T11"
           ],
           "speaker": "An",
-          "dialogue": "Hai đội đã chuẩn bị xong phần của mình. Còn thông số này cần thống nhất trước khi lắp trạm.",
+          "dialogue": "Tớ cần biết trong kho còn bao nhiêu chỗ để xếp mẫu.",
           "hints": [
             "Đổi cùng đơn vị trước khi nhân.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính diện tích sàn kho rồi nhân với chiều cao."
           ],
           "solution": "Thể tích hộp = dài × rộng × cao = 60 m³.",
-          "after": "Thể tích kho di động đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Bảng mẫu tại ba trạm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Rêu mở sổ nhận mẫu từ ba trạm.",
           "tasks": [
             {
               "kind": "world-solid",
-              "prompt": "Kho hình hộp 3 × 4 × 5 m. Đặt thể tích để xếp vật tư.",
+              "prompt": "Kho có dạng hình hộp chữ nhật dài 5 m, rộng 4 m và cao 3 m. Tính thể tích của kho theo mét khối.",
               "fields": [
                 {
                   "key": "n",
@@ -4364,17 +4364,17 @@ export const WORLD_CHAPTERS = {
             "G07T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Gió quạt thử vừa làm lệch một nhãn. Mình kiểm quan hệ thật rồi gắn lại, không đoán theo hình.",
+          "dialogue": "Trạm thứ hai vừa gửi thêm một túi. Kiểm lại số mẫu giúp tớ nhé.",
           "hints": [
             "Phân biệt số liệu thiếu với số 0.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tổng dùng số liệu cả ba trạm. Độ chênh chỉ dùng số liệu hai trạm đầu."
           ],
           "solution": "Tổng 45, chênh 18 − 12 = 6 mẫu.",
-          "after": "Bảng mẫu tại ba trạm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hộp thẻ số công bằng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Các túi mẫu đã vào kho. An lấy thẻ ra để chọn lượt kiểm tra.",
           "tasks": [
             {
               "kind": "world-chart",
-              "prompt": "Số mẫu ở ba trạm là 12, 18, 15. Đặt tổng và lượng trạm thứ hai nhiều hơn thứ nhất.",
+              "prompt": "Ba trạm lần lượt gửi 12, 18 và 15 mẫu. Tính tổng số mẫu và cho biết trạm thứ hai gửi nhiều hơn trạm thứ nhất bao nhiêu mẫu.",
               "fields": [
                 {
                   "key": "n",
@@ -4425,17 +4425,17 @@ export const WORLD_CHAPTERS = {
             "G07T13"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mang phiếu mới từ trạm quan sát về. Mình dùng dữ kiện để kiểm mô hình nhé.",
+          "dialogue": "Mỗi thẻ ứng với một lượt kiểm tra. Mình thử rút ngẫu nhiên nhé.",
           "hints": [
             "Đếm kết quả thuận lợi và toàn bộ kết quả.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm các số chia hết cho 2 rồi chia cho tổng số thẻ."
           ],
           "solution": "Ba thẻ chẵn 2,4,6 trong sáu thẻ đồng khả năng: 3/6 = 1/2.",
-          "after": "Sa bàn thung lũng đã có kho và nhật ký xác suất đúng luật.",
+          "after": "Trạm đã hoạt động. Rêu cất thẻ rút mẫu cùng bản ghi số liệu vào ngăn kéo cho ca sau.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "Rút đều một thẻ trong các số 1–6. Đặt xác suất rút số chẵn, dạng tối giản.",
+              "prompt": "Có 6 thẻ giống nhau, đánh số từ 1 đến 6. Rút ngẫu nhiên một thẻ. Viết xác suất rút được số chẵn dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -4489,9 +4489,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Triển lãm cần một cây cầu và bến thuyền mô hình. Gió từ quạt thử làm bung nhãn đa thức và dây neo. Rêu giữ bản vẽ, còn nhóm sửa từng kết cấu trên sa bàn trước khi thử lại. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Xưởng cầu và cánh buồm · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các nhãn biểu thức đã gọn, vẫn giữ điều kiện xác định.",
+      "intro": "Quạt thử gió thổi bay nhãn linh kiện của mô hình cầu. Rêu nhặt được bản vẽ. An và Bình dựa vào các biểu thức còn lại để ghép nhãn về đúng chỗ.",
+      "heroLine": "Xưởng cầu và cánh buồm · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Từng linh kiện đã có nhãn. Chiếc cân báo hai bên vừa bằng nhau.",
       "rewardBadge": "Người hoàn thành hành trình Xưởng cầu và cánh buồm",
       "badge": "LỚP 8 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -4513,17 +4513,17 @@ export const WORLD_CHAPTERS = {
             "G08T01"
           ],
           "speaker": "An",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Hai lô ốc vít có cùng mã trên bản vẽ.",
           "hints": [
             "Cùng phần biến mới gộp hệ số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hai đơn thức có cùng phần biến nên em chỉ cộng các hệ số."
           ],
           "solution": "Hai đơn thức đồng dạng: cộng hệ số 2 + 3 = 5, giữ x²y.",
-          "after": "Gộp các ô cùng loại đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Tấm nền bình phương”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Rêu ghép hai nhãn thành một rồi mở bản vẽ tấm nền vuông.",
           "tasks": [
             {
               "kind": "world-algebraTiles",
-              "prompt": "Gộp 2x²y + 3x²y. Đặt hệ số của x²y sau khi gộp.",
+              "prompt": "Thu gọn 2x²y + 3x²y. Hệ số của x²y trong kết quả là bao nhiêu?",
               "fields": [
                 {
                   "key": "n",
@@ -4566,17 +4566,17 @@ export const WORLD_CHAPTERS = {
             "G08T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu vừa đối chiếu hai cách ghi nhưng chúng chưa khớp. Cậu thử mô hình để tìm chỗ lệch.",
+          "dialogue": "Tớ chia tấm vuông thành các mảnh để kiểm tra diện tích.",
           "hints": [
             "Có hai hình chữ nhật 3x, không chỉ một.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hai hình chữ nhật kích thước x và 3 tạo thành hạng tử chứa x."
           ],
           "solution": "(x + 3)² = x² + 2 × 3 × x + 3² = x² + 6x + 9.",
-          "after": "Tấm nền bình phương đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Cắt gọn tấm ván”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Tấm nền đã đủ diện tích. An lấy khuôn cắt hai thanh nẹp.",
           "tasks": [
             {
               "kind": "world-algebraTiles",
-              "prompt": "Mở (x + 3)² theo diện tích. Đặt hệ số x và hằng số trong x² + bx + c.",
+              "prompt": "Khai triển (x + 3)² thành x² + bx + c. Tìm b và c.",
               "fields": [
                 {
                   "key": "b",
@@ -4624,17 +4624,17 @@ export const WORLD_CHAPTERS = {
             "G08T03"
           ],
           "speaker": "An",
-          "dialogue": "Bến thuyền đang đợi bộ phận này. Mình kiểm cả điều kiện trước khi bàn giao.",
+          "dialogue": "Hai thanh nẹp lệch nhau cùng một đoạn so với chiều dài x.",
           "hints": [
             "Nhận hiệu hai bình phương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trong hiệu hai bình phương, a² bằng số bị trừ khỏi x²."
           ],
           "solution": "x² − 9 = x² − 3² = (x − 3)(x + 3).",
-          "after": "Cắt gọn tấm ván đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Cổng phân thức”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình gắn nhãn lên thanh nẹp rồi tra bảng tỉ lệ.",
           "tasks": [
             {
               "kind": "world-algebraTiles",
-              "prompt": "Phân tích x² − 9 thành (x − a)(x + a), với a dương. Đặt a.",
+              "prompt": "Viết x² − 9 dưới dạng (x − a)(x + a), với a > 0. Tìm a.",
               "fields": [
                 {
                   "key": "n",
@@ -4674,17 +4674,17 @@ export const WORLD_CHAPTERS = {
             "G08T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Có một giá trị làm mẫu số trên nhãn bằng 0. Nhớ ghi lại nhé.",
           "hints": [
             "Kiểm mẫu trước khi rút gọn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm nghiệm của x − 1 = 0 trước khi khử nhân tử chung."
           ],
           "solution": "x²−1=(x−1)(x+1); với x≠1, rút gọn được x+1. Rút gọn không xóa điều kiện gốc.",
-          "after": "Cổng phân thức đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hiệu chỉnh cân hàng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bảng tỉ lệ đã rõ. Đến lượt kiểm tra cân linh kiện.",
           "tasks": [
             {
               "kind": "world-balance",
-              "prompt": "Rút gọn (x²−1)/(x−1) thành x+k, đồng thời giữ điều kiện loại.",
+              "prompt": "Rút gọn (x² − 1)/(x − 1) thành x + k. Tìm k và giá trị x bị loại trong biểu thức ban đầu.",
               "fields": [
                 {
                   "key": "x",
@@ -4734,17 +4734,17 @@ export const WORLD_CHAPTERS = {
             "G08T05"
           ],
           "speaker": "An",
-          "dialogue": "Rêu vừa đối chiếu hai cách ghi nhưng chúng chưa khớp. Cậu thử mô hình để tìm chỗ lệch.",
+          "dialogue": "Hai đĩa cân chỉ ngang nhau khi chọn đúng khối lượng x.",
           "hints": [
             "Bớt 5 ở hai vế rồi chia 3.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Bớt 5 ở hai vế rồi chia cả hai vế cho 3."
           ],
           "solution": "3x = 12 nên x = 4; kiểm 3×4+5=17.",
-          "after": "Các nhãn biểu thức đã gọn, vẫn giữ điều kiện xác định.",
+          "after": "Từng linh kiện đã có nhãn. Chiếc cân báo hai bên vừa bằng nhau.",
           "tasks": [
             {
               "kind": "world-balance",
-              "prompt": "Cân ghi 3x + 5 = 17. Đặt x để cân bằng.",
+              "prompt": "Cân thăng bằng khi 3x + 5 = 17. Tìm x.",
               "fields": [
                 {
                   "key": "x",
@@ -4786,9 +4786,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Triển lãm cần một cây cầu và bến thuyền mô hình. Gió từ quạt thử làm bung nhãn đa thức và dây neo. Rêu giữ bản vẽ, còn nhóm sửa từng kết cấu trên sa bàn trước khi thử lại. Các nhãn biểu thức đã gọn, vẫn giữ điều kiện xác định.",
-      "heroLine": "Xưởng cầu và cánh buồm · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Tuyến cầu và các tấm nền đã có thông số để kiểm.",
+      "intro": "Khách bắt đầu tới bến. Bình nhận quầy vé, An đánh dấu tuyến cầu, còn Rêu đo những tấm nền phải lắp trước giờ mở cửa.",
+      "heroLine": "Xưởng cầu và cánh buồm · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Tuyến cầu đã nối hai bờ. Tấm nền cuối cùng vừa khít khoảng trống.",
       "rewardBadge": "Người hoàn thành hành trình Xưởng cầu và cánh buồm",
       "badge": "LỚP 8 · CHƯƠNG 2 · 5 CHẶNG",
       "stops": [
@@ -4810,17 +4810,17 @@ export const WORLD_CHAPTERS = {
             "G08T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Cả nhóm chỉ phải trả phí đặt vé một lần.",
           "hints": [
             "Tách phí chung khỏi tiền vé.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Trừ phí chung khỏi tổng tiền trước khi chia cho giá một vé."
           ],
           "solution": "12x+5=53, x=4. Số vé nguyên và không âm, hợp bối cảnh.",
-          "after": "Vé qua bến đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Tuyến đường trên tọa độ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Khách lên cầu. An đánh dấu hai điểm đầu tuyến trên bản đồ.",
           "tasks": [
             {
               "kind": "world-balance",
-              "prompt": "Một vé 12 nghìn, phí chung 5 nghìn, tổng 53 nghìn. Đặt số vé nguyên.",
+              "prompt": "Mỗi vé giá 12 nghìn đồng. Cả nhóm trả 53 nghìn đồng, trong đó có 5 nghìn đồng phí chung. Nhóm đã mua bao nhiêu vé?",
               "fields": [
                 {
                   "key": "x",
@@ -4861,17 +4861,17 @@ export const WORLD_CHAPTERS = {
             "G08T07"
           ],
           "speaker": "An",
-          "dialogue": "Rêu vừa đối chiếu hai cách ghi nhưng chúng chưa khớp. Cậu thử mô hình để tìm chỗ lệch.",
+          "dialogue": "Tuyến cầu phải đi qua cả hai mốc vừa đánh dấu.",
           "hints": [
             "Đọc tung độ gốc, rồi lấy độ tăng y chia độ tăng x.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay x = 0 để tìm b. Dùng điểm còn lại để tìm m."
           ],
           "solution": "Tại x=0 có b=1. Từ hai điểm, m=(5−1)/(2−0)=2. Đường là y=2x+1.",
-          "after": "Tuyến đường trên tọa độ đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Khung bình hành”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đường tim cầu đã khớp. Rêu mang dây tới viền tấm nền.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Đường qua (0;1) và (2;5). Chỉnh m,b để y=mx+b khớp hai điểm.",
+              "prompt": "Đường thẳng y = mx + b đi qua (0; 1) và (2; 5). Tìm hệ số góc m và tung độ gốc b.",
               "fields": [
                 {
                   "key": "m",
@@ -4924,17 +4924,17 @@ export const WORLD_CHAPTERS = {
             "G08T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Bến thuyền đang đợi bộ phận này. Mình kiểm cả điều kiện trước khi bàn giao.",
+          "dialogue": "Tớ cần đủ dây để đi đúng một vòng quanh tấm nền.",
           "hints": [
             "Đi theo đường bao, không theo đường chéo.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi cạnh đều có một cạnh đối diện dài bằng nó."
           ],
           "solution": "Hai cặp cạnh đối bằng nhau: chu vi 2×(6+4)=20 m.",
-          "after": "Khung bình hành đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Tấm bảng chữ nhật”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Dây viền đã cắt xong. Bên cạnh còn một tấm biển cần sơn.",
           "tasks": [
             {
               "kind": "world-parallelogram",
-              "prompt": "Hình bình hành có cạnh 6 m và 4 m. Đặt chu vi, không cộng đường chéo.",
+              "prompt": "Tấm nền hình bình hành có hai cạnh kề dài 6 m và 4 m. Chu vi tấm nền bằng bao nhiêu mét?",
               "fields": [
                 {
                   "key": "n",
@@ -4975,17 +4975,17 @@ export const WORLD_CHAPTERS = {
             "G08T09"
           ],
           "speaker": "An",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Phần sơn và dải viền trên biển cần hai số đo khác nhau.",
           "hints": [
             "Không nhầm đại lượng đo mặt với đường bao.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nhân hai kích thước để tính diện tích. Cộng độ dài bốn cạnh để tính chu vi."
           ],
           "solution": "Diện tích 8×3=24 m²; chu vi 2×(8+3)=22 m.",
-          "after": "Tấm bảng chữ nhật đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Dây chéo thang”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Biển được treo ở lối lên cầu. Bình đo nốt thanh chống xiên.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Tấm bảng dài 8 m, rộng 3 m. Đặt diện tích và chu vi.",
+              "prompt": "Biển hình chữ nhật dài 8 m, rộng 3 m. Tính diện tích cần sơn theo m² và chiều dài dây viền quanh biển theo mét.",
               "fields": [
                 {
                   "key": "n",
@@ -5034,17 +5034,17 @@ export const WORLD_CHAPTERS = {
             "G08T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu vừa đối chiếu hai cách ghi nhưng chúng chưa khớp. Cậu thử mô hình để tìm chỗ lệch.",
+          "dialogue": "Thanh chống nằm đối diện góc vuông của khung.",
           "hints": [
             "Chỉ dùng Pythagore khi đã có góc vuông.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Cộng bình phương hai cạnh góc vuông rồi lấy căn bậc hai của tổng."
           ],
           "solution": "Theo Pythagore, cạnh huyền²=9+16=25, cạnh huyền=5 m.",
-          "after": "Tuyến cầu và các tấm nền đã có thông số để kiểm.",
+          "after": "Tuyến cầu đã nối hai bờ. Tấm nền cuối cùng vừa khít khoảng trống.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Tam giác vuông có hai cạnh góc vuông 3 và 4 m. Đặt cạnh huyền.",
+              "prompt": "Khung tam giác vuông có hai cạnh góc vuông dài 3 m và 4 m. Cạnh huyền dài bao nhiêu mét?",
               "fields": [
                 {
                   "key": "n",
@@ -5089,9 +5089,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Triển lãm cần một cây cầu và bến thuyền mô hình. Gió từ quạt thử làm bung nhãn đa thức và dây neo. Rêu giữ bản vẽ, còn nhóm sửa từng kết cấu trên sa bàn trước khi thử lại. Tuyến cầu và các tấm nền đã có thông số để kiểm.",
-      "heroLine": "Xưởng cầu và cánh buồm · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Mô hình được bàn giao cùng bản vẽ và nhật ký thử, không đoán độ bền từ hình phối cảnh.",
+      "intro": "Gió thử lại nổi lên. Cả nhóm cần lắp thanh giằng cho buồm, dựng mái trạm và xem cảm biến đã ghi được bao nhiêu lần thử thành công.",
+      "heroLine": "Xưởng cầu và cánh buồm · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Mái trạm đứng vững trên sa bàn. Rêu gửi kèm số lần thử thành công để đội sau đối chiếu.",
       "rewardBadge": "Người hoàn thành hành trình Xưởng cầu và cánh buồm",
       "badge": "LỚP 8 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -5112,17 +5112,17 @@ export const WORLD_CHAPTERS = {
             "G08T11"
           ],
           "speaker": "An",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Thanh giằng nối đúng giữa hai mép buồm.",
           "hints": [
             "Cả hai đầu thanh phải là trung điểm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đường trung bình của tam giác bằng một nửa cạnh song song với nó."
           ],
           "solution": "Đường trung bình song song đáy và bằng nửa đáy: 5 m.",
-          "after": "Thanh nối trung điểm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Phóng lớn bản vẽ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Giằng đã lắp xong. An đặt bản vẽ nhỏ cạnh cánh buồm thật.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Tam giác có đáy 10 m. Thanh nối trung điểm hai cạnh còn lại dài bao nhiêu?",
+              "prompt": "Buồm hình tam giác có đáy dài 10 m. Đoạn nối trung điểm hai cạnh còn lại dài bao nhiêu mét?",
               "fields": [
                 {
                   "key": "n",
@@ -5162,17 +5162,17 @@ export const WORLD_CHAPTERS = {
             "G08T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu vừa đối chiếu hai cách ghi nhưng chúng chưa khớp. Cậu thử mô hình để tìm chỗ lệch.",
+          "dialogue": "Tớ muốn phóng to cánh buồm mà vẫn giữ nguyên hình dạng.",
           "hints": [
             "Dùng cùng một tỉ số cho các cạnh tương ứng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Dùng cùng tỉ số phóng to 6 : 3 cho cả hai cặp cạnh."
           ],
           "solution": "Tỉ số phóng lớn 6/3=2; cạnh tương ứng 4×2=8.",
-          "after": "Phóng lớn bản vẽ đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Mái chóp của trạm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Cánh buồm đã căng. Rêu nâng mái trạm lên khỏi mặt bàn.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Hai tam giác đồng dạng. Cạnh tương ứng 3 thành 6; cạnh khác 4 thành bao nhiêu?",
+              "prompt": "Hai tam giác đồng dạng. Cạnh dài 3 ở hình nhỏ ứng với cạnh dài 6 ở hình lớn. Cạnh dài 4 ở hình nhỏ ứng với cạnh dài bao nhiêu ở hình lớn?",
               "fields": [
                 {
                   "key": "n",
@@ -5217,17 +5217,17 @@ export const WORLD_CHAPTERS = {
             "G08T13"
           ],
           "speaker": "An",
-          "dialogue": "Bến thuyền đang đợi bộ phận này. Mình kiểm cả điều kiện trước khi bàn giao.",
+          "dialogue": "Chiều cao phải đo vuông góc với mặt đáy nhé.",
           "hints": [
             "Đáy vuông có diện tích 6².",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thể tích hình chóp bằng một phần ba tích của diện tích đáy và chiều cao."
           ],
           "solution": "V = diện tích đáy × cao : 3 = 36×4:3=48 m³. Chiều cao khác đường sinh.",
-          "after": "Mái chóp của trạm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Thử cảm biến có nhật ký”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Mái đã vào vị trí. Bình bật quạt để thử cảm biến.",
           "tasks": [
             {
               "kind": "world-solid",
-              "prompt": "Mái chóp đáy vuông cạnh 6 m, cao vuông góc 4 m. Đặt thể tích.",
+              "prompt": "Mái trạm có dạng hình chóp đáy vuông cạnh 6 m, chiều cao 4 m. Tính thể tích của mái theo mét khối.",
               "fields": [
                 {
                   "key": "n",
@@ -5271,17 +5271,17 @@ export const WORLD_CHAPTERS = {
             "G08T14"
           ],
           "speaker": "Bình",
-          "dialogue": "Quạt thử đã tắt, Nếp giữ các mảnh không cho bay nữa. Mình chỉnh thông số trên bản vẽ nhé.",
+          "dialogue": "Mình ghi kết quả từng lần bật quạt để lần sau còn so sánh.",
           "hints": [
             "Mẫu là toàn bộ số lượt.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia số lần thành công cho tổng số lần thử rồi rút gọn."
           ],
           "solution": "18/30 = 3/5; mô tả 30 lượt đã ghi, không bảo đảm mọi lượt sau.",
-          "after": "Mô hình được bàn giao cùng bản vẽ và nhật ký thử, không đoán độ bền từ hình phối cảnh.",
+          "after": "Mái trạm đứng vững trên sa bàn. Rêu gửi kèm số lần thử thành công để đội sau đối chiếu.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "Cảm biến ghi 18 lần thành công trong 30 lượt. Viết tỉ số thực nghiệm tối giản.",
+              "prompt": "Trong 30 lần thử, cảm biến hoạt động đúng 18 lần. Viết tỉ lệ số lần thành công dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -5335,9 +5335,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Bộ điều khiển bến cảng mô hình mất bộ nhớ sau buổi triển lãm. Hai bạn khôi phục phương trình, đường bay và góc nhìn của cảm biến để dựng lại hành lang tín hiệu trên sa bàn. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Bến cảng tín hiệu · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Bộ điều khiển đã có nghiệm và miền hợp lệ.",
+      "intro": "Bộ điều khiển cảng mô hình vừa mất bộ nhớ. An và Bình mở bản ghi dự phòng để tìm lại mức tải và vị trí của tín hiệu đầu tiên.",
+      "heroLine": "Bến cảng tín hiệu · Đồng hành cùng An & Bình.",
+      "ending": "Đèn báo tải chuyển sang màu xanh. Màn hình vẽ lại được đoạn đầu của đường bay.",
       "rewardBadge": "Người hoàn thành hành trình Bến cảng tín hiệu",
       "badge": "LỚP 9 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -5359,17 +5359,17 @@ export const WORLD_CHAPTERS = {
             "G09T01"
           ],
           "speaker": "An",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Tớ cần biết mỗi máy đang gánh bao nhiêu phần tải.",
           "hints": [
             "Giao điểm phải thuộc cả hai đường.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Cộng hai phương trình để khử y rồi thay x vào một trong hai phương trình."
           ],
           "solution": "Cộng hai phương trình: 2x=6 → x=3; y=5−3=2. Kiểm cả hai phương trình.",
-          "after": "Hai máy chia tải đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Giới hạn van áp suất”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai máy đã chia tải. Tiếp theo là van giới hạn áp suất.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Hai số tải x,y thỏa x+y=5 và x−y=1. Đặt giao điểm của hai đường.",
+              "prompt": "Tìm tọa độ giao điểm của hai đường thẳng x + y = 5 và x − y = 1. Nhập x trước, y sau.",
               "fields": [
                 {
                   "key": "x",
@@ -5417,17 +5417,17 @@ export const WORLD_CHAPTERS = {
             "G09T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Bình đánh dấu dữ kiện đã chắc chắn trên bản vẽ. Cậu thử chỉnh phần còn lại để nó khớp cả hai điều kiện.",
+          "dialogue": "Trên thước có một vạch giới hạn mà van không được chạm tới.",
           "hints": [
             "Chia số âm làm đổi chiều bất đẳng thức.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Khi chia hai vế cho số âm, em phải đổi chiều bất phương trình."
           ],
           "solution": "Chia hai vế cho −2 phải đổi chiều: x>−3. Mốc −3 không thuộc nghiệm.",
-          "after": "Giới hạn van áp suất đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Rút gọn thước căn”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Van mở. Một số đo trên thước vẫn còn ở dạng căn.",
           "tasks": [
             {
               "kind": "world-interval",
-              "prompt": "Giải −2x < 6. Đặt mốc biên và chọn phía nghiệm; không lấy mốc biên.",
+              "prompt": "Giải bất phương trình −2x < 6. Xác định mốc biên và chọn phía chứa các nghiệm, không lấy điểm biên.",
               "fields": [
                 {
                   "key": "bound",
@@ -5481,17 +5481,17 @@ export const WORLD_CHAPTERS = {
             "G09T03"
           ],
           "speaker": "An",
-          "dialogue": "Trạm tín hiệu gửi tới phép kiểm này. Mình kiểm cả kết quả lẫn ý nghĩa trong mô hình nhé.",
+          "dialogue": "Thước của tớ chia vạch theo từng bội của √2.",
           "hints": [
             "Tách một thừa số là số chính phương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tách 72 thành tích của 2 và một số chính phương."
           ],
           "solution": "72=36×2 nên √72=6√2.",
-          "after": "Rút gọn thước căn đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Khối lập phương có dấu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An đánh dấu vạch vừa tìm được. Bình nhận tọa độ tiếp theo.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Viết √72 = a√2 với a không âm. Đặt a.",
+              "prompt": "Viết √72 dưới dạng a√2, với a không âm. Tìm a.",
               "fields": [
                 {
                   "key": "n",
@@ -5532,17 +5532,17 @@ export const WORLD_CHAPTERS = {
             "G09T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Tín hiệu nằm phía nào của gốc tọa độ nhỉ?",
           "hints": [
             "Phân biệt với căn bậc hai số học.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lập phương của một số âm vẫn là số âm."
           ],
           "solution": "Vì (−3)³=−27 nên ∛(−27)=−3. Căn bậc ba giữ dấu của số âm.",
-          "after": "Khối lập phương có dấu đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Quỹ đạo đối xứng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy đã nhận tọa độ. Trên màn hình xuất hiện một parabol.",
           "tasks": [
             {
               "kind": "world-numberline",
-              "prompt": "Tìm căn bậc ba của −27 để đọc tọa độ tín hiệu.",
+              "prompt": "Tọa độ cần tìm là số có lập phương bằng −27. Tính căn bậc ba của −27.",
               "fields": [
                 {
                   "key": "n",
@@ -5583,17 +5583,17 @@ export const WORLD_CHAPTERS = {
             "G09T05"
           ],
           "speaker": "An",
-          "dialogue": "Bình đánh dấu dữ kiện đã chắc chắn trên bản vẽ. Cậu thử chỉnh phần còn lại để nó khớp cả hai điều kiện.",
+          "dialogue": "Máy đã nhận hoành độ, chỉ còn thiếu độ cao trên đồ thị.",
           "hints": [
             "Bình phương số âm trước khi nhân 2.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay x bằng (−2), bình phương cả số trong ngoặc rồi nhân với 2."
           ],
           "solution": "y=2×(−2)²=8. Hai điểm tại x=−2 và x=2 có cùng tung độ.",
-          "after": "Bộ điều khiển đã có nghiệm và miền hợp lệ.",
+          "after": "Đèn báo tải chuyển sang màu xanh. Màn hình vẽ lại được đoạn đầu của đường bay.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Đồ thị y=2x². Tại x=−2, đặt tung độ của tín hiệu.",
+              "prompt": "Tín hiệu nằm trên đồ thị y = 2x² và có hoành độ x = −2. Tung độ của tín hiệu bằng bao nhiêu?",
               "fields": [
                 {
                   "key": "n",
@@ -5641,9 +5641,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Bộ điều khiển bến cảng mô hình mất bộ nhớ sau buổi triển lãm. Hai bạn khôi phục phương trình, đường bay và góc nhìn của cảm biến để dựng lại hành lang tín hiệu trên sa bàn. Bộ điều khiển đã có nghiệm và miền hợp lệ.",
-      "heroLine": "Bến cảng tín hiệu · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các tuyến bay, vé và dây neo khớp điều kiện.",
+      "intro": "Hai đèn chỉ đường vẫn tắt. Để đưa khách ra bến, hai bạn phải xác định nơi đặt đèn, kiểm vé và đo lại dây neo.",
+      "heroLine": "Bến cảng tín hiệu · Đồng hành cùng An & Bình.",
+      "ending": "Hai đèn đã vào vị trí. Dây neo căng vừa đủ để giữ tàu ở bến.",
       "rewardBadge": "Người hoàn thành hành trình Bến cảng tín hiệu",
       "badge": "LỚP 9 · CHƯƠNG 2 · 4 CHẶNG",
       "stops": [
@@ -5664,17 +5664,17 @@ export const WORLD_CHAPTERS = {
             "G09T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Hai đèn chỉ đường nằm ở những điểm đường bay cắt trục hoành.",
           "hints": [
             "Tìm hai số có tổng 5, tích 6 rồi kiểm lại.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm hai số có tổng bằng 5 và tích bằng 6."
           ],
           "solution": "x²−5x+6=(x−2)(x−3). Nghiệm 2,3 có tổng 5 và tích 6.",
-          "after": "Hai khóa nghiệm đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Hai loại vé triển lãm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Cả hai đèn đều sáng. Quầy vé có thể mở cửa rồi.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Tìm hai nghiệm tăng dần của x²−5x+6=0. Đặt hai điểm trên đồ thị.",
+              "prompt": "Giải phương trình x² − 5x + 6 = 0. Nhập hai nghiệm theo thứ tự từ nhỏ đến lớn.",
               "fields": [
                 {
                   "key": "a",
@@ -5728,17 +5728,17 @@ export const WORLD_CHAPTERS = {
             "G09T07"
           ],
           "speaker": "An",
-          "dialogue": "Bình đánh dấu dữ kiện đã chắc chắn trên bản vẽ. Cậu thử chỉnh phần còn lại để nó khớp cả hai điều kiện.",
+          "dialogue": "Cuống vé bị trộn lẫn, may mà mình còn tổng tiền.",
           "hints": [
             "Kiểm cả số lượng lẫn tiền.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Gọi số vé mỗi loại là x và y. Lập một phương trình theo số vé và một phương trình theo số tiền."
           ],
           "solution": "x+y=10,20x+30y=240. Trừ 20(x+y)=200 được 10y=40, y=4,x=6.",
-          "after": "Hai loại vé triển lãm đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Độ nghiêng dây neo”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Khách đã xuống bến. Bình kiểm tra độ nghiêng của dây neo.",
           "tasks": [
             {
               "kind": "world-ratio",
-              "prompt": "Có 10 vé, loại 20 và 30 nghìn, tổng 240 nghìn. Đặt số vé mỗi loại.",
+              "prompt": "Quầy bán 10 vé, gồm loại 20 nghìn đồng và loại 30 nghìn đồng, thu được 240 nghìn đồng. Mỗi loại bán được bao nhiêu vé?",
               "fields": [
                 {
                   "key": "a",
@@ -5790,17 +5790,17 @@ export const WORLD_CHAPTERS = {
             "G09T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Trạm tín hiệu gửi tới phép kiểm này. Mình kiểm cả kết quả lẫn ý nghĩa trong mô hình nhé.",
+          "dialogue": "Dây neo là cạnh dài nhất của tam giác trên bản vẽ.",
           "hints": [
             "Cạnh huyền dài nhất, đối diện góc vuông.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy độ dài cạnh đối diện góc α chia cho độ dài cạnh huyền."
           ],
           "solution": "sin α = đối/huyền = 3/5. Chọn góc trước khi gọi đối và kề.",
-          "after": "Độ nghiêng dây neo đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Dây cung qua trạm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình đã biết độ nghiêng. An đo dây căng ngang vành tròn của bến.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Tam giác vuông 3–4–5, cạnh đối góc α là 3. Viết sin α tối giản.",
+              "prompt": "Một tam giác vuông có ba cạnh dài 3, 4 và 5 đơn vị. Cạnh đối diện góc α dài 3 đơn vị. Viết sin α dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -5853,17 +5853,17 @@ export const WORLD_CHAPTERS = {
             "G09T09"
           ],
           "speaker": "An",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Thước mới đo tới giữa dây. Tớ cần chiều dài cả sợi.",
           "hints": [
             "Tính nửa dây bằng Pythagore rồi nhân 2.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đường vuông góc từ tâm chia đôi dây. Dùng định lí Pythagore để tìm nửa dây rồi nhân đôi."
           ],
           "solution": "Đường vuông góc từ tâm chia đôi dây. Nửa dây=√(25−9)=4, cả dây=8 m.",
-          "after": "Các tuyến bay, vé và dây neo khớp điều kiện.",
+          "after": "Hai đèn đã vào vị trí. Dây neo căng vừa đủ để giữ tàu ở bến.",
           "tasks": [
             {
               "kind": "world-circle",
-              "prompt": "Đường tròn r=5 m, khoảng cách từ tâm tới dây 3 m. Đặt độ dài cả dây.",
+              "prompt": "Đường tròn bán kính 5 m có một dây cung cách tâm 3 m. Dây cung đó dài bao nhiêu mét?",
               "fields": [
                 {
                   "key": "n",
@@ -5905,9 +5905,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Bình",
-      "intro": "Bộ điều khiển bến cảng mô hình mất bộ nhớ sau buổi triển lãm. Hai bạn khôi phục phương trình, đường bay và góc nhìn của cảm biến để dựng lại hành lang tín hiệu trên sa bàn. Các tuyến bay, vé và dây neo khớp điều kiện.",
-      "heroLine": "Bến cảng tín hiệu · Cùng An & Bình khôi phục mô hình bằng dữ kiện.",
-      "ending": "Vòng cảm biến khôi phục, nhật ký ghi rõ tần số khác với xác suất dự đoán.",
+      "intro": "Từ mép hồ, An thấy đèn phản chiếu trên mặt nước. Bình cần căn góc nhìn, đo bồn chứa và kiểm lại bản ghi tín hiệu trước khi mở cảng.",
+      "heroLine": "Bến cảng tín hiệu · Đồng hành cùng An & Bình.",
+      "ending": "Dải đèn quanh cảng đã sáng trở lại. Trong sổ, Bình ghi riêng số lần đèn đỏ và tỉ lệ của chúng.",
       "rewardBadge": "Người hoàn thành hành trình Bến cảng tín hiệu",
       "badge": "LỚP 9 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -5928,17 +5928,17 @@ export const WORLD_CHAPTERS = {
             "G09T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Từ chỗ tớ đứng, hai đèn A và B tạo thành một góc.",
           "hints": [
             "Kiểm hai góc cùng chắn đúng một cung.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Góc nội tiếp và góc ở tâm cùng chắn cung nhỏ AB. So sánh số đo của chúng."
           ],
           "solution": "Góc nội tiếp ACB chắn cùng cung nhỏ AB nên bằng nửa góc ở tâm: 50°.",
-          "after": "Góc nhìn từ mép hồ đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Bánh xe lục giác”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai đèn đã lọt vào tầm nhìn. An quay bánh xe gắn đèn kế tiếp.",
           "tasks": [
             {
               "kind": "world-circle",
-              "prompt": "Góc ở tâm chắn cung nhỏ AB là 100°. C ở cung lớn AB: đặt góc nội tiếp ACB.",
+              "prompt": "Trên một đường tròn, cung nhỏ AB có góc ở tâm bằng 100°. Điểm C nằm trên cung lớn AB. Tính số đo góc nội tiếp ACB.",
               "fields": [
                 {
                   "key": "n",
@@ -5979,17 +5979,17 @@ export const WORLD_CHAPTERS = {
             "G09T11"
           ],
           "speaker": "An",
-          "dialogue": "Bình đánh dấu dữ kiện đã chắc chắn trên bản vẽ. Cậu thử chỉnh phần còn lại để nó khớp cả hai điều kiện.",
+          "dialogue": "Mỗi đỉnh của bánh xe mang một bóng đèn.",
           "hints": [
             "Góc ở tâm khác góc trong đa giác.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Một vòng quay 360° được chia thành 6 góc bằng nhau."
           ],
           "solution": "Sáu khoảng đỉnh bằng nhau quanh tâm: 360°:6=60°.",
-          "after": "Bánh xe lục giác đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Bồn hình trụ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Vành đèn đã khớp nhau. Bình mở bản vẽ bồn chứa ở cầu cảng.",
           "tasks": [
             {
               "kind": "world-polygon",
-              "prompt": "Bánh trang trí là lục giác đều. Đặt góc quay nhỏ nhất đưa đỉnh tới đỉnh kế.",
+              "prompt": "Bánh xe có dạng lục giác đều. Góc quay dương nhỏ nhất quanh tâm để một đỉnh đến vị trí đỉnh kế tiếp là bao nhiêu độ?",
               "fields": [
                 {
                   "key": "n",
@@ -6028,17 +6028,17 @@ export const WORLD_CHAPTERS = {
             "G09T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Trạm tín hiệu gửi tới phép kiểm này. Mình kiểm cả kết quả lẫn ý nghĩa trong mô hình nhé.",
+          "dialogue": "Bản vẽ yêu cầu giữ nguyên π để tránh làm tròn sớm.",
           "hints": [
             "Bán kính phải bình phương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nhân diện tích đáy tròn với chiều cao rồi lấy hệ số của π."
           ],
           "solution": "V = πr²h = π×9×5 =45π m³. Không thay π nếu đề yêu cầu hệ số của π.",
-          "after": "Bồn hình trụ đã được kiểm xong. Bình mang phiếu kết quả tới nhiệm vụ “Tần số trên đường đi”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An ghi thể tích lên bồn rồi mở nhật ký chạy thử.",
           "tasks": [
             {
               "kind": "world-solid",
-              "prompt": "Bồn trụ r=3 m, cao 5 m. Viết thể tích dưới dạng kπ m³.",
+              "prompt": "Bồn hình trụ có bán kính đáy 3 m và chiều cao 5 m. Thể tích của bồn bằng kπ m³. Tìm k.",
               "fields": [
                 {
                   "key": "n",
@@ -6082,17 +6082,17 @@ export const WORLD_CHAPTERS = {
             "G09T13"
           ],
           "speaker": "An",
-          "dialogue": "Bộ nhớ bến cảng vừa khôi phục thêm một phiếu. Mình xác định lại thông số còn thiếu nhé.",
+          "dialogue": "Sổ trực cần cả số lần đèn đỏ lẫn tỉ lệ đèn đỏ.",
           "hints": [
             "Tần số là số lần, tần số tương đối là tỉ lệ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tần số là số lượt đèn đỏ. Chia số đó cho 40 rồi nhân với 100 để tìm phần trăm."
           ],
           "solution": "Tần số 14; tần số tương đối 14/40=0,35=35%.",
-          "after": "Vòng cảm biến khôi phục, nhật ký ghi rõ tần số khác với xác suất dự đoán.",
+          "after": "Dải đèn quanh cảng đã sáng trở lại. Trong sổ, Bình ghi riêng số lần đèn đỏ và tỉ lệ của chúng.",
           "tasks": [
             {
               "kind": "world-chart",
-              "prompt": "40 lượt ghi 14 tín hiệu đỏ. Đặt tần số và phần trăm thực nghiệm.",
+              "prompt": "Trong 40 lượt quan sát, có 14 lượt đèn đỏ. Tìm tần số và tần số tương đối tính theo phần trăm của tín hiệu đỏ.",
               "fields": [
                 {
                   "key": "n",
@@ -6149,9 +6149,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Rêu nhận bản đồ giao thông từ hai nguồn nhưng các lớp vùng, tuyến và quỹ đạo chưa khớp. Nhóm mở trung tâm mô phỏng, chỉnh ràng buộc và tọa độ rồi kiểm các phương án đếm trước khi xuất bản đồ. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Trung tâm bản đồ quỹ đạo · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các miền và đường bay đã có biên cùng điều kiện rõ ràng.",
+      "intro": "Hai bản đồ bay đánh dấu vùng hẹn khác nhau. Rêu nhờ An và Bình tìm phần chung rồi thử xem đường bay nào nằm trong vùng cho phép.",
+      "heroLine": "Trung tâm bản đồ quỹ đạo · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Hai bản đồ đã khớp vùng hẹn. Khoảng cách giữa các trạm cũng được ghi lên bản vẽ.",
       "rewardBadge": "Người hoàn thành hành trình Trung tâm bản đồ quỹ đạo",
       "badge": "LỚP 10 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -6173,17 +6173,17 @@ export const WORLD_CHAPTERS = {
             "G10T01"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Cả hai đội phải gặp nhau ở một điểm mà hai bản đồ đều cho phép.",
           "hints": [
             "Giao là thỏa đồng thời cả hai điều kiện.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đầu mút trái phải thuộc cả hai đoạn. Chọn số lớn hơn trong hai đầu trái rồi xét hai đầu phải."
           ],
           "solution": "Điểm thuộc cả hai đoạn phải ≥3 và ≤5. Giao là [3;5], có lấy hai đầu.",
-          "after": "Hai vùng hẹn gặp đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Giới hạn khu bay”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai đội đã thống nhất điểm hẹn. Bình mở bản đồ vùng bay.",
           "tasks": [
             {
               "kind": "world-interval",
-              "prompt": "Giao [1;5] và [3;7] là đoạn nào? Đặt hai đầu của phần chung.",
+              "prompt": "Tìm giao của hai đoạn [1; 5] và [3; 7]. Nhập đầu mút trái rồi đến đầu mút phải của đoạn chung.",
               "fields": [
                 {
                   "key": "low",
@@ -6240,17 +6240,17 @@ export const WORLD_CHAPTERS = {
             "G10T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Máy bay đã cố định hoành độ. Tớ muốn đưa nó lên cao nhất có thể.",
           "hints": [
             "Đường biên được lấy; cố định x trước.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay 2 vào x, trừ 2 ở cả hai vế và kiểm tra xem dấu bằng có được phép không."
           ],
           "solution": "Thay x=2: y≤3. Giá trị lớn nhất là 3 và được lấy vì dấu ≤.",
-          "after": "Giới hạn khu bay đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Đỉnh đường bay”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy bay chạm biên vùng cho phép rồi đổi hướng theo một parabol.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Drone có x=2. Đặt y lớn nhất vẫn thuộc miền x+y≤5.",
+              "prompt": "Máy bay ở điểm (x; y) với x = 2 và phải thỏa mãn x + y ≤ 5. Giá trị lớn nhất có thể của y là bao nhiêu?",
               "fields": [
                 {
                   "key": "y",
@@ -6291,17 +6291,17 @@ export const WORLD_CHAPTERS = {
             "G10T03"
           ],
           "speaker": "An",
-          "dialogue": "Trung tâm cần một phương án có thể kiểm lại. Mình ghi rõ điều kiện, rồi chọn thông số cho mô hình.",
+          "dialogue": "Điểm thấp nhất của đường bay nằm ở đâu trên bản đồ?",
           "hints": [
             "Có thể hoàn thành bình phương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Viết biểu thức dưới dạng bình phương của một hiệu cộng với một hằng số."
           ],
           "solution": "y=(x−2)²−1 nên đỉnh (2;−1), trục x=2, mở lên.",
-          "after": "Đỉnh đường bay đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Khoảng chạy an toàn”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An đánh dấu đỉnh parabol và bật lớp bản đồ an toàn.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Đường bay y=x²−4x+3. Đặt tọa độ đỉnh.",
+              "prompt": "Đường bay có phương trình y = x² − 4x + 3. Tìm tọa độ đỉnh của parabol này.",
               "fields": [
                 {
                   "key": "x",
@@ -6355,17 +6355,17 @@ export const WORLD_CHAPTERS = {
             "G10T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Hai mốc vừa hiện lên là giới hạn của đoạn bay thử.",
           "hints": [
             "Lập dấu ở ba khoảng trước khi chọn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tích âm khi hai thừa số trái dấu. Xét dấu ở hai phía của mỗi nghiệm."
           ],
           "solution": "Tam thức hệ số đầu dương: âm giữa hai nghiệm, nên 2<x<5. Không lấy 2,5 vì dấu <.",
-          "after": "Khoảng chạy an toàn đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Khoảng cách giữa hai trạm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Vùng bay đã rõ. Bình nối hai trạm để đo khoảng cách.",
           "tasks": [
             {
               "kind": "world-interval",
-              "prompt": "Giải (x−2)(x−5)<0. Đặt khoảng nghiệm, không lấy hai đầu.",
+              "prompt": "Giải (x − 2)(x − 5) < 0. Nhập hai đầu mút của khoảng nghiệm theo thứ tự tăng dần. Không lấy hai đầu mút.",
               "fields": [
                 {
                   "key": "low",
@@ -6414,17 +6414,17 @@ export const WORLD_CHAPTERS = {
             "G10T05"
           ],
           "speaker": "An",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Cả hai trạm đều nhìn thấy cột mốc O.",
           "hints": [
             "Góc không vuông nên không tự dùng Pythagore.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Dùng định lí côsin cho cạnh đối diện góc 60°. Đề hỏi AB² nên không cần lấy căn."
           ],
           "solution": "Định lí cos: c²=9+25−2×3×5×1/2=19. Cạnh c=√19 km.",
-          "after": "Các miền và đường bay đã có biên cùng điều kiện rõ ràng.",
+          "after": "Hai bản đồ đã khớp vùng hẹn. Khoảng cách giữa các trạm cũng được ghi lên bản vẽ.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Hai cạnh từ trạm gốc dài 3 và 5 km, góc giữa 60°. Đặt bình phương cạnh còn lại.",
+              "prompt": "Hai trạm A và B cách O lần lượt 3 km và 5 km. Góc AOB bằng 60°. Tính bình phương khoảng cách AB theo km².",
               "fields": [
                 {
                   "key": "n",
@@ -6468,9 +6468,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Rêu nhận bản đồ giao thông từ hai nguồn nhưng các lớp vùng, tuyến và quỹ đạo chưa khớp. Nhóm mở trung tâm mô phỏng, chỉnh ràng buộc và tọa độ rồi kiểm các phương án đếm trước khi xuất bản đồ. Các miền và đường bay đã có biên cùng điều kiện rõ ràng.",
-      "heroLine": "Trung tâm bản đồ quỹ đạo · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Vectơ, đường thẳng và các quỹ đạo đã được căn tọa độ.",
+      "intro": "Một máy bay thử nghiệm vừa mất tín hiệu. Muốn tìm lại nó, cả nhóm phải đưa tuyến phố, vùng phủ sóng và quỹ đạo lên cùng hệ tọa độ.",
+      "heroLine": "Trung tâm bản đồ quỹ đạo · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Máy bay đã trở lại vùng phủ sóng. Đội điều hướng cũng đã có danh sách phân công.",
       "rewardBadge": "Người hoàn thành hành trình Trung tâm bản đồ quỹ đạo",
       "badge": "LỚP 10 · CHƯƠNG 2 · 5 CHẶNG",
       "stops": [
@@ -6492,17 +6492,17 @@ export const WORLD_CHAPTERS = {
             "G10T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Bộ điều hướng cần so sánh hai hướng di chuyển.",
           "hints": [
             "Nhân tọa độ tương ứng rồi cộng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Nhân các hoành độ với nhau, nhân các tung độ với nhau rồi cộng hai tích."
           ],
           "solution": "u·v=2×4+3×(−1)=5. Đây là một số, không phải vectơ.",
-          "after": "Hai vectơ điều hướng đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Pháp tuyến tuyến phố”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Rêu đưa hai hướng lên bản đồ rồi đánh dấu một tuyến phố.",
           "tasks": [
             {
               "kind": "world-vector",
-              "prompt": "u=(2;3), v=(4;−1). Đặt u·v.",
+              "prompt": "Cho hai vectơ u = (2; 3) và v = (4; −1). Tính tích vô hướng u · v.",
               "fields": [
                 {
                   "key": "n",
@@ -6548,17 +6548,17 @@ export const WORLD_CHAPTERS = {
             "G10T07"
           ],
           "speaker": "An",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Tớ muốn kiểm tra xem trạm ở điểm này có nằm trên tuyến phố không.",
           "hints": [
             "Pháp tuyến khác vectơ chỉ phương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hai hệ số của x và y cho một vectơ pháp tuyến. Điểm thuộc đường thẳng khi vế trái bằng 0."
           ],
           "solution": "Pháp tuyến (2;1) lấy từ hệ số x,y. Thế (1;3) được 0 nên điểm thuộc đường.",
-          "after": "Pháp tuyến tuyến phố đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Vòng phủ sóng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Điểm đặt trạm đã được xác nhận. An mở vòng phủ sóng.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Tuyến phố 2x+y−5=0. Đặt một pháp tuyến đúng dạng (2;k), rồi kiểm điểm (1;3).",
+              "prompt": "Tuyến phố có phương trình 2x + y − 5 = 0. Tìm k để (2; k) là vectơ pháp tuyến. Sau đó tính vế trái tại (1; 3).",
               "fields": [
                 {
                   "key": "n",
@@ -6611,17 +6611,17 @@ export const WORLD_CHAPTERS = {
             "G10T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Trung tâm cần một phương án có thể kiểm lại. Mình ghi rõ điều kiện, rồi chọn thông số cho mô hình.",
+          "dialogue": "Mình cần đặt trạm ở chính giữa vùng phủ sóng.",
           "hints": [
             "Đọc dấu trong các ngoặc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "So với (x − a)² + (y − b)² = R². Chú ý dấu của tung độ tâm."
           ],
           "solution": "Tâm (2;−3), bán kính √25=5. Số 25 là bình phương bán kính.",
-          "after": "Vòng phủ sóng đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Quỹ đạo elip”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy thu bắt được tín hiệu từ một quỹ đạo hình elip.",
           "tasks": [
             {
               "kind": "world-coordinateCircle",
-              "prompt": "Vòng phủ sóng (x−2)²+(y+3)²=25. Đặt tâm và bán kính.",
+              "prompt": "Đường tròn giới hạn vùng phủ sóng có phương trình (x − 2)² + (y + 3)² = 25. Tìm tọa độ tâm và bán kính.",
               "fields": [
                 {
                   "key": "x",
@@ -6680,17 +6680,17 @@ export const WORLD_CHAPTERS = {
             "G10T09"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Hai tiêu điểm sẽ giúp đội bay vẽ lại quỹ đạo.",
           "hints": [
             "Elip dùng hiệu hai bình phương bán trục.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy bình phương bán trục lớn trừ bình phương bán trục nhỏ để tìm c²."
           ],
           "solution": "c²=a²−b²=25−9=16, c=4. Hai tiêu điểm (−4;0),(4;0).",
-          "after": "Quỹ đạo elip đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Chọn đội và phân vai”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đường bay đã rõ. Giờ cần cử hai bạn trực máy.",
           "tasks": [
             {
               "kind": "world-conic",
-              "prompt": "Elip x²/25+y²/9=1. Đặt c dương để xác định hai tiêu điểm (±c;0).",
+              "prompt": "Elip x²/25 + y²/9 = 1 có hai tiêu điểm (−c; 0) và (c; 0), với c > 0. Tìm c.",
               "fields": [
                 {
                   "key": "n",
@@ -6730,17 +6730,17 @@ export const WORLD_CHAPTERS = {
             "G10T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Một danh sách chỉ ghi tên, còn danh sách trực phải ghi rõ vai trò.",
           "hints": [
             "Đổi vai có tạo phương án mới không?",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đổi vai hai người trong một cặp tạo ra cách phân công mới nhưng không tạo ra cặp mới."
           ],
           "solution": "Không phân vai: C(5,2)=10. Phân vai khác nhau: 5×4=20.",
-          "after": "Vectơ, đường thẳng và các quỹ đạo đã được căn tọa độ.",
+          "after": "Máy bay đã trở lại vùng phủ sóng. Đội điều hướng cũng đã có danh sách phân công.",
           "tasks": [
             {
               "kind": "world-combinations",
-              "prompt": "Từ 5 bạn: chọn 2 người không phân vai, rồi chọn trưởng/phó. Đặt hai số cách.",
+              "prompt": "Từ 5 bạn, có bao nhiêu cách chọn một cặp? Cũng từ 5 bạn ấy, có bao nhiêu cách chọn một trưởng nhóm và một phó nhóm khác nhau?",
               "fields": [
                 {
                   "key": "a",
@@ -6789,9 +6789,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Rêu nhận bản đồ giao thông từ hai nguồn nhưng các lớp vùng, tuyến và quỹ đạo chưa khớp. Nhóm mở trung tâm mô phỏng, chỉnh ràng buộc và tọa độ rồi kiểm các phương án đếm trước khi xuất bản đồ. Vectơ, đường thẳng và các quỹ đạo đã được căn tọa độ.",
-      "heroLine": "Trung tâm bản đồ quỹ đạo · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Bản đồ xuất kèm phương án đếm, thống kê và miền xác định để người sau kiểm lại.",
+      "intro": "Máy bay mang về một loạt số đo mới. Trước khi in bản đồ, An kiểm tra mã, độ phân tán của số liệu và vùng cảm biến có thể hoạt động.",
+      "heroLine": "Trung tâm bản đồ quỹ đạo · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Rêu in bản đồ có đủ vị trí ăng ten, giới hạn cảm biến và chú thích cho từng phép đo.",
       "rewardBadge": "Người hoàn thành hành trình Trung tâm bản đồ quỹ đạo",
       "badge": "LỚP 10 · CHƯƠNG 3 · 5 CHẶNG",
       "stops": [
@@ -6813,17 +6813,17 @@ export const WORLD_CHAPTERS = {
             "G10T11"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Mã của bản ghi nằm ở hạng tử bậc hai.",
           "hints": [
             "Số mũ x cho biết số thừa số chọn x.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Đếm số cách chọn x từ đúng hai trong bốn thừa số."
           ],
           "solution": "Chọn 2 trong 4 thừa số để lấy x: C(4,2)=6. Hạng là 6x².",
-          "after": "Mở mã nhị thức đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Độ phân tán phép đo”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Mã đúng. Ba số đo đầu tiên xuất hiện trên màn hình.",
           "tasks": [
             {
               "kind": "world-algebraTiles",
-              "prompt": "Trong (1+x)^4, đặt hệ số của x².",
+              "prompt": "Tìm hệ số của x² trong khai triển (1 + x)⁴.",
               "fields": [
                 {
                   "key": "n",
@@ -6870,17 +6870,17 @@ export const WORLD_CHAPTERS = {
             "G10T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Ba lần đo có cùng khoảng cách giữa hai giá trị liên tiếp.",
           "hints": [
             "Ở đây chia n=3, không chia n−1.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính từng độ lệch so với trung bình, bình phương rồi lấy trung bình ba bình phương đó."
           ],
           "solution": "Trung bình 4. Phương sai=[(2−4)²+(4−4)²+(6−4)²]/3=8/3.",
-          "after": "Độ phân tán phép đo đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hai đồng xu công bằng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Rêu lưu kết quả đo rồi mở chương trình thử ngẫu nhiên.",
           "tasks": [
             {
               "kind": "world-statistics",
-              "prompt": "Dữ liệu 2,4,6. Đặt trung bình và phương sai chia n dưới dạng tử/mẫu tối giản.",
+              "prompt": "Với mẫu số liệu 2, 4, 6, tính trung bình và phương sai bằng cách chia tổng bình phương độ lệch cho số quan sát. Viết phương sai dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "mean",
@@ -6939,17 +6939,17 @@ export const WORLD_CHAPTERS = {
             "G10T13"
           ],
           "speaker": "An",
-          "dialogue": "Trung tâm cần một phương án có thể kiểm lại. Mình ghi rõ điều kiện, rồi chọn thông số cho mô hình.",
+          "dialogue": "Đổi thứ tự hai đồng xu thì kết quả ghi trong sổ cũng đổi.",
           "hints": [
             "Đếm cặp có thứ tự, không coi số mặt ngửa 0,1,2 là đồng khả năng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Liệt kê bốn cặp mặt theo thứ tự đồng thứ nhất và đồng thứ hai."
           ],
           "solution": "Không gian mẫu NN,NS,SN,SS đồng khả năng. NS,SN thuận lợi: 2/4=1/2.",
-          "after": "Hai đồng xu công bằng đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Miền chạy của cảm biến”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Chương trình thử đã chạy xong. An kiểm tra hai cảm biến.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "Hai xu cân đối độc lập. Đặt xác suất có đúng một ngửa, dạng tối giản.",
+              "prompt": "Tung độc lập hai đồng xu cân đối. Tính xác suất có đúng một đồng xu ngửa. Viết kết quả dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -7000,17 +7000,17 @@ export const WORLD_CHAPTERS = {
             "G10T14"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở lớp dữ liệu tiếp theo của bản đồ. Mình căn mô hình trước khi ghép nó với các lớp khác.",
+          "dialogue": "Hai cảm biến ngừng hoạt động trong những trường hợp khác nhau.",
           "hints": [
             "Điều kiện mẫu và căn được kiểm từ biểu thức gốc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mẫu của f phải khác 0. Biểu thức trong căn của g phải lớn hơn hoặc bằng 0."
           ],
           "solution": "f cần x≠2. g cần x−3≥0 nên x≥3, có lấy 3.",
-          "after": "Miền chạy của cảm biến đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Gương parabol”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Cảm biến hoạt động trở lại. Chỉ còn chỉnh gương thu tín hiệu.",
           "tasks": [
             {
               "kind": "world-interval",
-              "prompt": "f(x)=1/(x−2), g(x)=√(x−3). Đặt giá trị loại của f và biên nhỏ nhất của g.",
+              "prompt": "Cho f(x) = 1/(x − 2) và g(x) = √(x − 3). Tìm giá trị x làm f không xác định và giá trị x nhỏ nhất để g xác định trên tập số thực.",
               "fields": [
                 {
                   "key": "excluded",
@@ -7058,17 +7058,17 @@ export const WORLD_CHAPTERS = {
             "G10T15"
           ],
           "speaker": "An",
-          "dialogue": "Hai nguồn dữ liệu đang diễn tả cùng một tuyến theo hai cách. Cậu thử điều chỉnh để đối chiếu nhé.",
+          "dialogue": "Tấm gương parabol sẽ gom các tia tới vào một điểm.",
           "hints": [
             "Phân biệt 2p, p và p/2.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "So với dạng y² = 4fx. Tiêu điểm có hoành độ f, đường chuẩn có phương trình x = −f."
           ],
           "solution": "2p=8 nên p=4. F(p/2;0)=(2;0), đường chuẩn x=−2.",
-          "after": "Bản đồ xuất kèm phương án đếm, thống kê và miền xác định để người sau kiểm lại.",
+          "after": "Rêu in bản đồ có đủ vị trí ăng ten, giới hạn cảm biến và chú thích cho từng phép đo.",
           "tasks": [
             {
               "kind": "world-conic",
-              "prompt": "Parabol y²=8x có dạng y²=2px. Đặt hoành độ tiêu điểm và đường chuẩn.",
+              "prompt": "Gương có dạng parabol y² = 8x. Tìm hoành độ tiêu điểm và số a trong phương trình đường chuẩn x = a.",
               "fields": [
                 {
                   "key": "focus",
@@ -7119,9 +7119,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đồng hồ đài quan sát mô phỏng bị lệch nhịp. Rêu thấy vòng quay, dãy đèn và đường truyền báo những quy luật khác nhau. Nhóm phải phân biệt từng quy luật, sửa tiếp tuyến và kiểm dữ liệu trước khi đồng bộ đài. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Đài quan sát thời gian · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các chu kỳ và dãy tăng trưởng được ghi bằng đúng quy luật.",
+      "intro": "Khi đồng hồ đài quan sát chạy sai nhịp, các dãy đèn trên tháp bật tắt lộn xộn. Cả nhóm bắt đầu từ vòng quay điều khiển đèn.",
+      "heroLine": "Đài quan sát thời gian · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Vòng quay và hai dãy đèn đã cùng khởi động đúng nhịp.",
       "rewardBadge": "Người hoàn thành hành trình Đài quan sát thời gian",
       "badge": "LỚP 11 · CHƯƠNG 1 · 4 CHẶNG",
       "stops": [
@@ -7142,17 +7142,17 @@ export const WORLD_CHAPTERS = {
             "G11T01"
           ],
           "speaker": "An",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Vòng quay ghi độ, còn máy điều khiển nhận rađian.",
           "hints": [
             "180° tương ứng π radian.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°."
           ],
           "solution": "30° × π/180° = π/6 radian. sin(π/6)=1/2.",
-          "after": "Vòng quay đổi đơn vị đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Những lần tín hiệu về 0”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình xoay vòng đến vạch mới. Máy bắt đầu đếm những lần tín hiệu bằng 0.",
           "tasks": [
             {
               "kind": "world-trig",
-              "prompt": "Góc 30° trên vòng tròn đơn vị bằng nπ/d radian. Viết n/d tối giản.",
+              "prompt": "Đổi góc 30° sang rađian dưới dạng nπ/d, trong đó n/d là phân số tối giản. Tìm n và d.",
               "fields": [
                 {
                   "key": "n",
@@ -7199,17 +7199,17 @@ export const WORLD_CHAPTERS = {
             "G11T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu giữ nguyên dữ kiện gốc, chỉ cho mình chỉnh phương án thử. Cậu đối chiếu đồ thị và phép tính nhé.",
+          "dialogue": "Đừng bỏ sót tín hiệu ở thời điểm bắt đầu hay kết thúc nhé.",
           "hints": [
             "Đừng bỏ hai đầu đoạn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Các nghiệm là bội nguyên của π. Đếm các bội nằm trong đoạn đã cho."
           ],
           "solution": "Nghiệm x=kπ. Trong đoạn kín có 0,π,2π: ba nghiệm, gồm cả hai đầu.",
-          "after": "Những lần tín hiệu về 0 đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Các tầng đèn tăng đều”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Các mốc thời gian hiện rõ. Dãy đèn thứ nhất nhấp nháy.",
           "tasks": [
             {
               "kind": "world-trig",
-              "prompt": "Giải sin x=0 trên [0;2π]. Đặt số nghiệm trong đoạn kín.",
+              "prompt": "Phương trình sin x = 0 có bao nhiêu nghiệm trên đoạn [0; 2π], tính cả hai đầu mút?",
               "fields": [
                 {
                   "key": "n",
@@ -7249,17 +7249,17 @@ export const WORLD_CHAPTERS = {
             "G11T03"
           ],
           "speaker": "An",
-          "dialogue": "Nhật ký vừa ghi xong đoạn tín hiệu mới. Mình phân biệt giá trị quan sát với quy luật cần suy ra.",
+          "dialogue": "Cứ lên một tầng, số bóng đèn lại tăng thêm cùng một lượng.",
           "hints": [
             "Từ số đầu tới số thứ năm có 4 khoảng.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Từ tầng 1 đến tầng 5 có bốn lần tăng. Dùng số đầu và số cuối để tính tổng."
           ],
           "solution": "u₅=3+4×4=19; S₅=5×(3+19)/2=55.",
-          "after": "Các tầng đèn tăng đều đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Nhánh robot nhân ba”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Dãy đèn đầu đã sáng. Rêu bật dãy đèn phân nhánh.",
           "tasks": [
             {
               "kind": "world-sequence",
-              "prompt": "Dãy u₁=3,d=4. Đặt u₅ và tổng 5 tầng đầu.",
+              "prompt": "Số bóng đèn ở mỗi tầng tạo thành cấp số cộng có u₁ = 3, công sai d = 4. Tính số bóng ở tầng 5 và tổng số bóng của 5 tầng đầu.",
               "fields": [
                 {
                   "key": "n",
@@ -7308,17 +7308,17 @@ export const WORLD_CHAPTERS = {
             "G11T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Dãy đèn này tách nhánh sau mỗi nhịp.",
           "hints": [
             "Mỗi bước nhân cùng hệ số, không cộng 3.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Từ nhịp đầu tới nhịp thứ tư, cần nhân với công bội mấy lần?"
           ],
           "solution": "u₄=2×3^(4−1)=54.",
-          "after": "Các chu kỳ và dãy tăng trưởng được ghi bằng đúng quy luật.",
+          "after": "Vòng quay và hai dãy đèn đã cùng khởi động đúng nhịp.",
           "tasks": [
             {
               "kind": "world-sequence",
-              "prompt": "Dãy u₁=2,q=3. Đặt u₄ của mô hình phân nhánh.",
+              "prompt": "Số đèn sáng qua từng nhịp tạo thành cấp số nhân với u₁ = 2 và công bội q = 3. Tính số đèn sáng ở nhịp thứ 4.",
               "fields": [
                 {
                   "key": "n",
@@ -7360,9 +7360,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đồng hồ đài quan sát mô phỏng bị lệch nhịp. Rêu thấy vòng quay, dãy đèn và đường truyền báo những quy luật khác nhau. Nhóm phải phân biệt từng quy luật, sửa tiếp tuyến và kiểm dữ liệu trước khi đồng bộ đài. Các chu kỳ và dãy tăng trưởng được ghi bằng đúng quy luật.",
-      "heroLine": "Đài quan sát thời gian · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Tín hiệu được hiệu chỉnh cả giới hạn và điều kiện xác định.",
+      "intro": "Một điểm trên đường truyền vẫn bị mất tín hiệu. Bình muốn biết tín hiệu tiến tới đâu trước khi chỉnh lại hai bộ khuếch đại.",
+      "heroLine": "Đài quan sát thời gian · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Điểm bị khuyết đã được nối lại. Màn hình đài quan sát hiện rõ đường chuyển động.",
       "rewardBadge": "Người hoàn thành hành trình Đài quan sát thời gian",
       "badge": "LỚP 11 · CHƯƠNG 2 · 4 CHẶNG",
       "stops": [
@@ -7383,17 +7383,17 @@ export const WORLD_CHAPTERS = {
             "G11T05"
           ],
           "speaker": "An",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Máy đo dao động lúc đầu rồi dần ổn định.",
           "hints": [
             "So bậc cao nhất, không thay vô cực như một số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Chia cả tử và mẫu cho n rồi xét các số hạng chứa 1/n."
           ],
           "solution": "Chia tử mẫu cho n: (3+1/n)/(2+5/n) → 3/2. Không cần dãy đạt đúng giới hạn.",
-          "after": "Tín hiệu tiến gần đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Điểm khuyết của đường truyền”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Màn hình ổn định nhưng đồ thị vẫn thiếu một điểm.",
           "tasks": [
             {
               "kind": "world-limit",
-              "prompt": "uₙ=(3n+1)/(2n+5). Đặt giới hạn dưới dạng tối giản.",
+              "prompt": "Cho uₙ = (3n + 1)/(2n + 5). Tính giới hạn của uₙ khi n tiến tới dương vô cùng. Viết kết quả dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -7447,17 +7447,17 @@ export const WORLD_CHAPTERS = {
             "G11T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu giữ nguyên dữ kiện gốc, chỉ cho mình chỉnh phương án thử. Cậu đối chiếu đồ thị và phép tính nhé.",
+          "dialogue": "Đường tín hiệu bị ngắt đúng ở vị trí x = 2.",
           "hints": [
             "Giới hạn xét lân cận, khác thay thẳng vào biểu thức 0/0.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Phân tích tử số thành tích. Khi x ≠ 2, có thể khử nhân tử chung trước khi lấy giới hạn."
           ],
           "solution": "Với x≠2, biểu thức bằng x+2, giới hạn là 4. Biểu thức gốc chưa xác định tại 2; định nghĩa thêm f(2)=4 mới lấp điểm khuyết.",
-          "after": "Điểm khuyết của đường truyền đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Máy khuếch đại hai lần”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Khoảng trống trên đường tín hiệu đã biến mất. Bình bật bộ khuếch đại.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Tính giới hạn (x²−4)/(x−2) khi x→2. Đặt giá trị có thể bổ sung để liên tục.",
+              "prompt": "Với x ≠ 2, cho f(x) = (x² − 4)/(x − 2). Tính giới hạn khi x tiến tới 2 để chọn giá trị f(2) sao cho hàm số liên tục.",
               "fields": [
                 {
                   "key": "n",
@@ -7505,17 +7505,17 @@ export const WORLD_CHAPTERS = {
             "G11T07"
           ],
           "speaker": "An",
-          "dialogue": "Nhật ký vừa ghi xong đoạn tín hiệu mới. Mình phân biệt giá trị quan sát với quy luật cần suy ra.",
+          "dialogue": "Mỗi nấc tăng của máy làm tín hiệu mạnh gấp đôi.",
           "hints": [
             "Đưa về cùng cơ số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Viết 16 thành một lũy thừa của 2 rồi so sánh các số mũ."
           ],
           "solution": "16=2⁴ nên x+1=4, x=3.",
-          "after": "Máy khuếch đại hai lần đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Cổng logarit”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy đã đạt mức yêu cầu. An đọc lệnh trên cổng logarit.",
           "tasks": [
             {
               "kind": "world-exponential",
-              "prompt": "Điều chỉnh x để 2^(x+1)=16.",
+              "prompt": "Tìm x để bộ khuếch đại đạt mức 2^(x + 1) = 16.",
               "fields": [
                 {
                   "key": "x",
@@ -7556,17 +7556,17 @@ export const WORLD_CHAPTERS = {
             "G11T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Cổng chỉ chấp nhận giá trị làm biểu thức trong logarit dương.",
           "hints": [
             "Logarit yêu cầu đối số dương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Viết x − 1 dưới dạng lũy thừa cơ số 2 rồi kiểm tra điều kiện của x."
           ],
           "solution": "x−1=2³=8 nên x=9; kiểm 9>1 hợp miền.",
-          "after": "Tín hiệu được hiệu chỉnh cả giới hạn và điều kiện xác định.",
+          "after": "Điểm bị khuyết đã được nối lại. Màn hình đài quan sát hiện rõ đường chuyển động.",
           "tasks": [
             {
               "kind": "world-exponential",
-              "prompt": "Giải log₂(x−1)=3. Đặt x thỏa cả phương trình và miền x>1.",
+              "prompt": "Giải phương trình log₂(x − 1) = 3 với điều kiện x > 1.",
               "fields": [
                 {
                   "key": "x",
@@ -7609,9 +7609,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đồng hồ đài quan sát mô phỏng bị lệch nhịp. Rêu thấy vòng quay, dãy đèn và đường truyền báo những quy luật khác nhau. Nhóm phải phân biệt từng quy luật, sửa tiếp tuyến và kiểm dữ liệu trước khi đồng bộ đài. Tín hiệu được hiệu chỉnh cả giới hạn và điều kiện xác định.",
-      "heroLine": "Đài quan sát thời gian · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Độ dốc chuyển động và khung không gian đã được kiểm bằng dữ kiện.",
+      "intro": "Bây giờ đài đã nhận được vị trí của xe quan sát. An cần tìm hướng chuyển động, còn Bình đo khung đỡ máy thu trên nóc kho.",
+      "heroLine": "Đài quan sát thời gian · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Hướng xe và kích thước khung đã khớp với bản vẽ. Máy thu bắt đầu gửi về số liệu.",
       "rewardBadge": "Người hoàn thành hành trình Đài quan sát thời gian",
       "badge": "LỚP 11 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -7632,17 +7632,17 @@ export const WORLD_CHAPTERS = {
             "G11T09"
           ],
           "speaker": "An",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Tớ muốn biết đường đi hướng về đâu ngay tại điểm này.",
           "hints": [
             "Tiếp tuyến phải có đúng độ dốc và đi qua điểm tiếp xúc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Hệ số góc là f′(3). Thay tọa độ tiếp điểm vào phương trình tiếp tuyến để tìm b."
           ],
           "solution": "f′(3)=6, điểm tiếp xúc (3;9); y=6(x−3)+9=6x−9.",
-          "after": "Tiếp tuyến của đường bay đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Vận tốc và tốc độ”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Trên đồ thị xuất hiện một tiếp tuyến. Bình chuyển sang xem chuyển động của xe.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "f(x)=x² tại x₀=3. Chỉnh tiếp tuyến y=mx+b.",
+              "prompt": "Viết phương trình tiếp tuyến của đồ thị y = x² tại điểm có hoành độ 3 dưới dạng y = mx + b. Tìm m và b.",
               "fields": [
                 {
                   "key": "m",
@@ -7697,17 +7697,17 @@ export const WORLD_CHAPTERS = {
             "G11T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu giữ nguyên dữ kiện gốc, chỉ cho mình chỉnh phương án thử. Cậu đối chiếu đồ thị và phép tính nhé.",
+          "dialogue": "Xe chạy ngược chiều dương. Đồng hồ tốc độ sẽ báo gì nhỉ?",
           "hints": [
             "Vận tốc âm chỉ hướng, tốc độ không âm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Vận tốc là đạo hàm của s theo t. Tốc độ là giá trị tuyệt đối của vận tốc."
           ],
           "solution": "v=s′=2t−4 nên v(1)=−2. Tốc độ=|v|=2.",
-          "after": "Vận tốc và tốc độ đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Hai thanh trên khung hộp”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Xe dừng ở kho. Rêu kéo bản vẽ khung máy xuống.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "s(t)=t²−4t. Ở t=1, đặt vận tốc có dấu và tốc độ.",
+              "prompt": "Vị trí của xe trên trục số là s(t) = t² − 4t. Tại t = 1, tính vận tốc có dấu và tốc độ của xe.",
               "fields": [
                 {
                   "key": "velocity",
@@ -7762,17 +7762,17 @@ export const WORLD_CHAPTERS = {
             "G11T11"
           ],
           "speaker": "An",
-          "dialogue": "Nhật ký vừa ghi xong đoạn tín hiệu mới. Mình phân biệt giá trị quan sát với quy luật cần suy ra.",
+          "dialogue": "Nhìn từ phía này hai thanh như cắt nhau. Mình xem lại trong không gian nhé.",
           "hints": [
             "Xem cả quan hệ mặt phẳng, không chỉ nét vẽ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Xét xem hai đường có cùng nằm trong một mặt phẳng hay không."
           ],
           "solution": "AB và C′C không song song, không cắt, không đồng phẳng nên chéo nhau. Hình phối cảnh không tự cho phép kết luận góc thật.",
-          "after": "Hai thanh trên khung hộp đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Đường chéo kho không gian”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình đánh dấu hai thanh lên bản vẽ rồi đo đường chéo của kho.",
           "tasks": [
             {
               "kind": "world-space",
-              "prompt": "Trong hộp ABCD.A′B′C′D′, chọn quan hệ giữa AB và C′C.",
+              "prompt": "Cho hình hộp ABCD.A′B′C′D′. Chọn quan hệ vị trí giữa hai đường thẳng AB và C′C.",
               "fields": [
                 {
                   "key": "n",
@@ -7816,17 +7816,17 @@ export const WORLD_CHAPTERS = {
             "G11T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Dây tín hiệu phải đi từ một đỉnh kho đến đỉnh đối diện.",
           "hints": [
             "Dùng Pythagore hai lần hoặc cộng bình phương ba cạnh vuông góc.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm đường chéo đáy rồi dùng định lí Pythagore với chiều cao của kho."
           ],
           "solution": "Đường chéo=√(9+16+144)=√169=13 m.",
-          "after": "Độ dốc chuyển động và khung không gian đã được kiểm bằng dữ kiện.",
+          "after": "Hướng xe và kích thước khung đã khớp với bản vẽ. Máy thu bắt đầu gửi về số liệu.",
           "tasks": [
             {
               "kind": "world-solid",
-              "prompt": "Hộp có ba cạnh 3,4,12 m. Đặt đường chéo không gian.",
+              "prompt": "Kho hình hộp chữ nhật có ba kích thước 3 m, 4 m và 12 m. Đường chéo không gian của kho dài bao nhiêu mét?",
               "fields": [
                 {
                   "key": "n",
@@ -7872,9 +7872,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Đồng hồ đài quan sát mô phỏng bị lệch nhịp. Rêu thấy vòng quay, dãy đèn và đường truyền báo những quy luật khác nhau. Nhóm phải phân biệt từng quy luật, sửa tiếp tuyến và kiểm dữ liệu trước khi đồng bộ đài. Độ dốc chuyển động và khung không gian đã được kiểm bằng dữ kiện.",
-      "heroLine": "Đài quan sát thời gian · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Đài đồng bộ, giữ cả dữ liệu nhóm và điều kiện để không suy quá điều quan sát được.",
+      "intro": "Ca trực cuối phải kiểm tra hai kênh nhận tín hiệu và chọn mức khuếch đại. Rêu lưu lại cả những số liệu chỉ có thể ước lượng.",
+      "heroLine": "Đài quan sát thời gian · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Kim đồng hồ trở về đúng nhịp. Trên tháp, hai dãy đèn sáng lên theo hiệu lệnh của đài.",
       "rewardBadge": "Người hoàn thành hành trình Đài quan sát thời gian",
       "badge": "LỚP 11 · CHƯƠNG 4 · 4 CHẶNG",
       "stops": [
@@ -7895,17 +7895,17 @@ export const WORLD_CHAPTERS = {
             "G11T13"
           ],
           "speaker": "An",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Mỗi đồng xu đại diện cho một kênh tín hiệu.",
           "hints": [
             "Nhân xác suất khi đã biết độc lập.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Vì hai lần tung độc lập, hãy nhân xác suất ngửa của từng đồng xu."
           ],
           "solution": "Độc lập nên P(NN)=1/2×1/2=1/4. Độc lập không đồng nghĩa xung khắc.",
-          "after": "Hai phép thử độc lập đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Trung bình theo nhóm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Hai kênh đều phản hồi. An mở bảng số liệu phân nhóm.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "Hai xu cân đối tung độc lập. Viết xác suất cả hai ngửa, dạng tối giản.",
+              "prompt": "Tung độc lập hai đồng xu cân đối. Viết xác suất cả hai đồng xu đều ngửa dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",
@@ -7956,17 +7956,17 @@ export const WORLD_CHAPTERS = {
             "G11T14"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu giữ nguyên dữ kiện gốc, chỉ cho mình chỉnh phương án thử. Cậu đối chiếu đồ thị và phép tính nhé.",
+          "dialogue": "Tớ chỉ có bảng ghép nhóm, không còn từng số đo ban đầu.",
           "hints": [
             "Trung điểm phải có trọng số là tần số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Mỗi trung điểm được tính số lần bằng tần số của nhóm. Chia tổng có trọng số cho tổng tần số."
           ],
           "solution": "Trung bình xấp xỉ (5×2+15×3)/5=11. Dùng trung điểm nên là ước lượng.",
-          "after": "Trung bình theo nhóm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Độ dốc bộ khuếch đại”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Rêu ghi chú đây là giá trị ước lượng rồi mở đồ thị khuếch đại.",
           "tasks": [
             {
               "kind": "world-statistics",
-              "prompt": "Hai nhóm có trung điểm 5 và 15, tần số 2 và 3. Đặt trung bình ước lượng.",
+              "prompt": "Hai nhóm số liệu có trung điểm lần lượt là 5 và 15, với tần số tương ứng là 2 và 3. Dùng trung điểm để ước lượng số trung bình của mẫu.",
               "fields": [
                 {
                   "key": "n",
@@ -8012,17 +8012,17 @@ export const WORLD_CHAPTERS = {
             "G11T15"
           ],
           "speaker": "An",
-          "dialogue": "Nhật ký vừa ghi xong đoạn tín hiệu mới. Mình phân biệt giá trị quan sát với quy luật cần suy ra.",
+          "dialogue": "Tớ cần biết đầu ra thay đổi nhanh thế nào khi đầu vào ở mức 1.",
           "hints": [
             "Đừng quên đạo hàm bên trong bằng 3.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy đạo hàm của bình phương rồi nhân với đạo hàm của biểu thức trong ngoặc."
           ],
           "solution": "Đạo hàm hàm hợp f′(x)=2(3x+1)×3. Tại 1 được 24.",
-          "after": "Độ dốc bộ khuếch đại đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Cơ số nhỏ hơn một”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Đồ thị đã có độ dốc đúng. Bình chuyển máy sang chế độ giảm tín hiệu.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "f(x)=(3x+1)². Đặt f′(1).",
+              "prompt": "Cho f(x) = (3x + 1)². Tính đạo hàm của hàm số tại x = 1.",
               "fields": [
                 {
                   "key": "n",
@@ -8069,17 +8069,17 @@ export const WORLD_CHAPTERS = {
             "G11T16"
           ],
           "speaker": "Bình",
-          "dialogue": "Đài vừa báo thêm một nhịp chưa đồng bộ. Mình xem quy luật của tín hiệu này trước nhé.",
+          "dialogue": "Nút cuối cùng dùng cơ số nằm giữa 0 và 1.",
           "hints": [
             "Hàm mũ cơ số nhỏ hơn 1 giảm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Viết 1 thành lũy thừa có cùng cơ số và dùng tính nghịch biến của hàm mũ."
           ],
           "solution": "Cơ số 1/2 nằm giữa 0 và 1 nên hàm giảm. (1/2)^0=1, vì vậy nghiệm x<0.",
-          "after": "Đài đồng bộ, giữ cả dữ liệu nhóm và điều kiện để không suy quá điều quan sát được.",
+          "after": "Kim đồng hồ trở về đúng nhịp. Trên tháp, hai dãy đèn sáng lên theo hiệu lệnh của đài.",
           "tasks": [
             {
               "kind": "world-interval",
-              "prompt": "Giải (1/2)^x>1. Đặt mốc biên và phía nghiệm, không lấy biên.",
+              "prompt": "Giải bất phương trình (1/2)^x > 1. Nhập điểm biên rồi chọn phía chứa nghiệm. Không lấy điểm biên.",
               "fields": [
                 {
                   "key": "bound",
@@ -8136,9 +8136,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Mô hình thành phố cần một mạng lưới liên lạc và kế hoạch dùng vật tư. Rêu mang tới đường truyền có điểm khuyết, bản vẽ Oxyz và biểu đồ tích lũy. Nhóm lần lượt chọn phương án, định vị trạm và kiểm dữ liệu để bàn giao thiết kế. Mình bắt đầu từ phiếu đầu tiên nhé!",
-      "heroLine": "Mạng lưới thành phố tương lai · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Các phương án đã xét cả miền, điểm dừng và đầu mút.",
+      "intro": "Thành phố mô hình sắp được thắp sáng. An và Bình cần chọn vị trí vận hành ổn định cho trạm phát và dành đủ đất cho vườn cây.",
+      "heroLine": "Mạng lưới thành phố tương lai · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Vùng đặt trạm và khu vườn đã được đánh dấu trên bản đồ. Đội khảo sát bắt đầu định vị trong không gian.",
       "rewardBadge": "Người hoàn thành hành trình Mạng lưới thành phố tương lai",
       "badge": "LỚP 12 · CHƯƠNG 1 · 4 CHẶNG",
       "stops": [
@@ -8159,17 +8159,17 @@ export const WORLD_CHAPTERS = {
             "G12T01"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Mình cần tìm các mốc chia khoảng trên bảng biến thiên.",
           "hints": [
             "Nghiệm đạo hàm chỉ là mốc; phải xét dấu hai bên.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính đạo hàm rồi đặt nhân tử chung để đưa phương trình về hiệu hai bình phương."
           ],
           "solution": "f′=3x²−3=3(x−1)(x+1). Tăng trên (−∞;−1),(1;+∞), giảm trên (−1;1).",
-          "after": "Bảng điều khiển biến thiên đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “So cả hai đầu đường”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bảng điều khiển đã có các mốc. An chuyển sang xem giới hạn vận hành.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "f=x³−3x. Đặt hai nghiệm tăng dần của f′ để chia các khoảng biến thiên.",
+              "prompt": "Cho f(x) = x³ − 3x. Giải phương trình f′(x) = 0 và nhập hai nghiệm theo thứ tự tăng dần.",
               "fields": [
                 {
                   "key": "a",
@@ -8224,17 +8224,17 @@ export const WORLD_CHAPTERS = {
             "G12T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Thành phố mô phỏng đang chờ phần này để ghép vào kế hoạch chung. Cậu thử phương án rồi đối chiếu dữ kiện.",
+          "dialogue": "Bộ điều khiển chỉ hoạt động trên đoạn được đánh dấu.",
           "hints": [
             "Đừng quên hai đầu đoạn.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "So sánh giá trị hàm số tại điểm dừng trong đoạn và tại cả hai đầu mút."
           ],
           "solution": "Điểm dừng x=2 cho 1; hai đầu cho f(0)=5, f(5)=10. Min 1, max 10.",
-          "after": "So cả hai đầu đường đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Đường truyền có tiệm cận”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Phạm vi hoạt động đã rõ. Rêu phát hiện một chỗ đứt trên đồ thị tín hiệu.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "f=(x−2)²+1 trên [0;5]. Đặt giá trị nhỏ nhất và lớn nhất.",
+              "prompt": "Tìm giá trị nhỏ nhất và giá trị lớn nhất của f(x) = (x − 2)² + 1 trên đoạn [0; 5].",
               "fields": [
                 {
                   "key": "min",
@@ -8292,17 +8292,17 @@ export const WORLD_CHAPTERS = {
             "G12T03"
           ],
           "speaker": "An",
-          "dialogue": "Nhóm thiết kế cần kết quả có thể kiểm lại. Mình dùng cả hình và phép tính, không suy quá điều dữ kiện cho biết.",
+          "dialogue": "Tín hiệu thay đổi rất nhanh khi tới gần một giá trị của x.",
           "hints": [
             "Kiểm nhân tử có bị khử không.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Xét nghiệm của mẫu số và giới hạn của hàm khi x tiến tới vô cực."
           ],
           "solution": "Mẫu bằng 0 tại 3, tử tại đó bằng 7 khác 0 nên x=3 là tiệm cận đứng. Tỉ số hệ số bậc nhất là 2 nên y=2 là tiệm cận ngang.",
-          "after": "Đường truyền có tiệm cận đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Vườn lớn nhất với dây cố định”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình khoanh vùng cần tránh rồi mang bản vẽ vườn ra sân.",
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "f=(2x+1)/(x−3). Đặt tiệm cận đứng x=a và ngang y=b.",
+              "prompt": "Đồ thị hàm số y = (2x + 1)/(x − 3) có tiệm cận đứng x = a và tiệm cận ngang y = b. Tìm a và b.",
               "fields": [
                 {
                   "key": "a",
@@ -8350,17 +8350,17 @@ export const WORLD_CHAPTERS = {
             "G12T04"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Mình muốn dùng hết cuộn dây để rào được khu vườn rộng nhất.",
           "hints": [
             "Cực đại phải thuộc miền kích thước dương.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Từ nửa chu vi, biểu diễn cạnh kia theo x rồi tìm đỉnh của parabol diện tích."
           ],
           "solution": "Cạnh kia 20−x; S=x(20−x), 0<x<20. S′=20−2x=0 tại 10, cho cực đại 100 m².",
-          "after": "Các phương án đã xét cả miền, điểm dừng và đầu mút.",
+          "after": "Vùng đặt trạm và khu vườn đã được đánh dấu trên bản đồ. Đội khảo sát bắt đầu định vị trong không gian.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Hàng rào dài 40 m tạo hình chữ nhật. Đặt cạnh x để diện tích lớn nhất và diện tích ấy.",
+              "prompt": "Dùng 40 m dây rào kín một khu vườn hình chữ nhật. Một cạnh dài x mét. Tìm x để diện tích lớn nhất và tính diện tích đó.",
               "fields": [
                 {
                   "key": "x",
@@ -8410,9 +8410,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Mô hình thành phố cần một mạng lưới liên lạc và kế hoạch dùng vật tư. Rêu mang tới đường truyền có điểm khuyết, bản vẽ Oxyz và biểu đồ tích lũy. Nhóm lần lượt chọn phương án, định vị trạm và kiểm dữ liệu để bàn giao thiết kế. Các phương án đã xét cả miền, điểm dừng và đầu mút.",
-      "heroLine": "Mạng lưới thành phố tương lai · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Tọa độ trạm và điều kiện ban đầu đã được xác định.",
+      "intro": "Rêu gửi về tọa độ của máy bay và bản vẽ mặt phẳng giới hạn. Cả nhóm phải kiểm đường bay trước khi khôi phục bản ghi đầu tiên của trạm.",
+      "heroLine": "Mạng lưới thành phố tương lai · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Máy bay đã tới trạm. Từ số đo ban đầu, Bình khôi phục được công thức lưu dữ liệu.",
       "rewardBadge": "Người hoàn thành hành trình Mạng lưới thành phố tương lai",
       "badge": "LỚP 12 · CHƯƠNG 2 · 4 CHẶNG",
       "stops": [
@@ -8433,17 +8433,17 @@ export const WORLD_CHAPTERS = {
             "G12T05"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Đường từ kho đến trạm có cả độ cao, đừng bỏ qua tọa độ thứ ba nhé.",
           "hints": [
             "Bình phương đủ ba tọa độ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Lấy căn bậc hai của tổng bình phương ba tọa độ."
           ],
           "solution": "|u|=√(4+9+36)=7.",
-          "after": "Vectơ trong kho Oxyz đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Khoảng cách tới mặt phẳng”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "An vẽ đường nối kho với trạm. Một mặt phẳng giới hạn hiện trên màn hình.",
           "tasks": [
             {
               "kind": "world-vector",
-              "prompt": "Vectơ u=(2;3;6). Đặt độ dài.",
+              "prompt": "Trong hệ tọa độ Oxyz, vectơ dịch chuyển là u = (2; 3; 6). Tính độ dài của u.",
               "fields": [
                 {
                   "key": "n",
@@ -8487,17 +8487,17 @@ export const WORLD_CHAPTERS = {
             "G12T06"
           ],
           "speaker": "Bình",
-          "dialogue": "Thành phố mô phỏng đang chờ phần này để ghép vào kế hoạch chung. Cậu thử phương án rồi đối chiếu dữ kiện.",
+          "dialogue": "Máy bay xuất phát ở O. Mình cần biết khoảng cách ngắn nhất tới mặt phẳng này.",
           "hints": [
             "Chia trị tuyệt đối biểu thức cho độ dài pháp tuyến.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay tọa độ O vào vế trái, lấy giá trị tuyệt đối rồi chia cho độ dài vectơ pháp tuyến."
           ],
           "solution": "d=|−9|/√(1+4+4)=9/3=3. Pháp tuyến (1;2;2) khác vectơ 0.",
-          "after": "Khoảng cách tới mặt phẳng đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Drone theo tham số”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bình ghi khoảng cách an toàn rồi cho máy bay chạy thử.",
           "tasks": [
             {
               "kind": "world-space",
-              "prompt": "Mặt phẳng x+2y+2z−9=0. Đặt khoảng cách từ O.",
+              "prompt": "Trong hệ tọa độ Oxyz, tính khoảng cách từ gốc O đến mặt phẳng x + 2y + 2z − 9 = 0.",
               "fields": [
                 {
                   "key": "n",
@@ -8541,17 +8541,17 @@ export const WORLD_CHAPTERS = {
             "G12T07"
           ],
           "speaker": "An",
-          "dialogue": "Nhóm thiết kế cần kết quả có thể kiểm lại. Mình dùng cả hình và phép tính, không suy quá điều dữ kiện cho biết.",
+          "dialogue": "Tớ sẽ đánh dấu vị trí máy bay sau hai đơn vị thời gian.",
           "hints": [
             "Dùng cùng tham số t=2 cho cả ba tọa độ.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính từng tọa độ của 2u rồi cộng với tọa độ tương ứng của A."
           ],
           "solution": "M=(1+4;2+0;3−2)=(5;2;1).",
-          "after": "Drone theo tham số đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Lắp nguyên hàm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Máy bay chuyển về bản ghi đầu tiên. An tìm hằng số còn thiếu.",
           "tasks": [
             {
               "kind": "world-space",
-              "prompt": "A=(1;2;3), u=(2;0;−1). Tại t=2, đặt M=A+tu.",
+              "prompt": "Máy bay xuất phát từ A = (1; 2; 3) và chuyển động theo vectơ u = (2; 0; −1). Tìm tọa độ M = A + tu khi t = 2.",
               "fields": [
                 {
                   "key": "x",
@@ -8616,17 +8616,17 @@ export const WORLD_CHAPTERS = {
             "G12T08"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Mình chỉ còn tốc độ thay đổi và một giá trị đo được của tín hiệu.",
           "hints": [
             "Hằng số cần điều kiện ban đầu để xác định.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Thay x = 1 vào công thức của F rồi dùng số đo đã biết."
           ],
           "solution": "Nguyên hàm F=x²+C. Thế 1: 1+C=3 nên C=2.",
-          "after": "Tọa độ trạm và điều kiện ban đầu đã được xác định.",
+          "after": "Máy bay đã tới trạm. Từ số đo ban đầu, Bình khôi phục được công thức lưu dữ liệu.",
           "tasks": [
             {
               "kind": "world-integral",
-              "prompt": "F′(x)=2x, F(1)=3. Với F=x²+C, đặt C.",
+              "prompt": "Biết F′(x) = 2x và F(1) = 3. Viết F(x) = x² + C. Tìm hằng số C.",
               "fields": [
                 {
                   "key": "c",
@@ -8668,9 +8668,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Mô hình thành phố cần một mạng lưới liên lạc và kế hoạch dùng vật tư. Rêu mang tới đường truyền có điểm khuyết, bản vẽ Oxyz và biểu đồ tích lũy. Nhóm lần lượt chọn phương án, định vị trạm và kiểm dữ liệu để bàn giao thiết kế. Tọa độ trạm và điều kiện ban đầu đã được xác định.",
-      "heroLine": "Mạng lưới thành phố tương lai · Cùng An, Bình & Rêu khôi phục mô hình bằng dữ kiện.",
-      "ending": "Thành phố mô hình sáng lên cùng bản kiểm diện tích, tích lũy và xác suất có điều kiện.",
+      "intro": "Trước giờ bật đèn, Bình tổng hợp lượng điện đã dùng. An đo bộ phận quay của trạm và kiểm tra lô linh kiện có dấu hiệu bị lỗi.",
+      "heroLine": "Mạng lưới thành phố tương lai · Đồng hành cùng An, Bình & Rêu.",
+      "ending": "Đèn sáng dọc các tuyến phố. Rêu gửi đội bảo trì kết quả kiểm tra cùng thông tin về lô linh kiện cần xem lại.",
       "rewardBadge": "Người hoàn thành hành trình Mạng lưới thành phố tương lai",
       "badge": "LỚP 12 · CHƯƠNG 3 · 4 CHẶNG",
       "stops": [
@@ -8691,17 +8691,17 @@ export const WORLD_CHAPTERS = {
             "G12T09"
           ],
           "speaker": "An",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Các dải trên hình chỉ giúp ước lượng. Sổ điện cần kết quả chính xác.",
           "hints": [
             "Lấy giá trị nguyên hàm cận trên trừ cận dưới.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới."
           ],
           "solution": "Một nguyên hàm là x³; kết quả [x³]₀²=8. Các cột xấp xỉ không thay lời giải chính xác.",
-          "after": "Tổng tích lũy qua trạm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Diện tích và dấu”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Sổ điện đã ghi đủ. Rêu mang tới bản vẽ bộ phận quay của trạm.",
           "tasks": [
             {
               "kind": "world-integral",
-              "prompt": "Tính ∫ từ 0 đến 2 của 3x² dx. Điều chỉnh độ chia để xem mô hình rồi đặt kết quả chính xác.",
+              "prompt": "Công suất tại thời điểm x là 3x². Tính tích phân của 3x² từ 0 đến 2. Em có thể thay đổi số dải để quan sát hình.",
               "fields": [
                 {
                   "key": "n",
@@ -8753,17 +8753,17 @@ export const WORLD_CHAPTERS = {
             "G12T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Thành phố mô phỏng đang chờ phần này để ghép vào kế hoạch chung. Cậu thử phương án rồi đối chiếu dữ kiện.",
+          "dialogue": "Cùng một miền phẳng, khi quay quanh trục sẽ tạo ra một khối.",
           "hints": [
             "Thể tích tròn xoay bình phương hàm bán kính.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Diện tích dùng tích phân của x. Khi quay, mỗi lát cắt là hình tròn bán kính x nên cần tích phân của x² để tìm k."
           ],
           "solution": "S=∫₀² x dx=2. V=π∫₀² x² dx=8π/3. Diện tích không được âm.",
-          "after": "Diện tích và dấu đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Phương sai phép đo ghép nhóm”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Bộ phận quay đã khớp. Bình nhận số đo thử từ hai nhóm linh kiện.",
           "tasks": [
             {
               "kind": "world-integral",
-              "prompt": "Dưới đường y=x trên [0;2], đặt diện tích hình học và hệ số k khi quay miền quanh Ox được V=kπ.",
+              "prompt": "Tính diện tích miền giữa y = x và trục Ox trên [0; 2]. Quay miền đó quanh Ox được khối có thể tích V = kπ. Viết k dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "area",
@@ -8822,17 +8822,17 @@ export const WORLD_CHAPTERS = {
             "G12T11"
           ],
           "speaker": "An",
-          "dialogue": "Nhóm thiết kế cần kết quả có thể kiểm lại. Mình dùng cả hình và phép tính, không suy quá điều dữ kiện cho biết.",
+          "dialogue": "Mình cần so sánh độ phân tán của các số đo từ xưởng.",
           "hints": [
             "Tần số phải có trong cả tổng và mẫu số.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính trung bình có trọng số trước. Sau đó lấy trung bình có trọng số của các bình phương độ lệch."
           ],
           "solution": "Trung bình 10. Phương sai=(25×2+25×2)/4=25; độ lệch chuẩn 5. Dùng trung điểm nên là ước lượng.",
-          "after": "Phương sai phép đo ghép nhóm đã được kiểm xong. Rêu mang phiếu kết quả tới nhiệm vụ “Truy dấu lô lỗi”, vì mô hình vẫn còn một phần chưa khớp.",
+          "after": "Độ phân tán đã được ghi lại. Một linh kiện lỗi cần được truy về đúng xưởng.",
           "tasks": [
             {
               "kind": "world-statistics",
-              "prompt": "Trung điểm 5,15, mỗi nhóm tần số 2. Đặt trung bình và phương sai ước lượng (chia tổng tần số).",
+              "prompt": "Hai nhóm có trung điểm 5 và 15, mỗi nhóm có tần số 2. Dùng trung điểm để ước lượng trung bình và phương sai, với mẫu số là tổng tần số.",
               "fields": [
                 {
                   "key": "mean",
@@ -8886,17 +8886,17 @@ export const WORLD_CHAPTERS = {
             "G12T12"
           ],
           "speaker": "Bình",
-          "dialogue": "Rêu mở bản thiết kế tiếp theo của mạng lưới. Mình kiểm cả miền hợp lệ và thông số trên mô hình nhé.",
+          "dialogue": "Khi đã biết linh kiện bị lỗi, mình cần xét riêng những linh kiện lỗi.",
           "hints": [
             "Đảo điều kiện phải chia cho xác suất lỗi của cả hai nhóm.",
-            "Xem đơn vị và đối chiếu kết quả trên mô hình; em có thể đặt lại bước để thử một cách khác."
+            "Tính xác suất vừa thuộc A vừa lỗi rồi chia cho xác suất bị lỗi từ cả hai xưởng."
           ],
           "solution": "P(lỗi)=0,6×0,02+0,4×0,05=0,032. P(A|lỗi)=0,012/0,032=3/8. Với mô hình 1.000 sản phẩm: A lỗi 12, B lỗi 20, tổng lỗi 32.",
-          "after": "Thành phố mô hình sáng lên cùng bản kiểm diện tích, tích lũy và xác suất có điều kiện.",
+          "after": "Đèn sáng dọc các tuyến phố. Rêu gửi đội bảo trì kết quả kiểm tra cùng thông tin về lô linh kiện cần xem lại.",
           "tasks": [
             {
               "kind": "world-probability",
-              "prompt": "A chiếm 60% sản phẩm, lỗi 2%; B chiếm 40%, lỗi 5%. Biết sản phẩm lỗi, viết P(A|lỗi) tối giản.",
+              "prompt": "Xưởng A sản xuất 60% số linh kiện, xưởng B sản xuất 40%. Tỉ lệ lỗi tương ứng là 2% và 5%. Chọn ngẫu nhiên một linh kiện và thấy nó bị lỗi. Tính xác suất linh kiện đó do A sản xuất, dưới dạng phân số tối giản.",
               "fields": [
                 {
                   "key": "n",

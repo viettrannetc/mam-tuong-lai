@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
 import {allGrades} from './dist/all-grades-data.js';
 import {course} from './dist/course-data.js';
 import {answerCorrect,newState,makeDraft,submitDraft,validCourseState,unitEvidence} from './dist/course-core.js';
@@ -725,6 +726,89 @@ test('all 12 grades (1..12) meet full flagship standard: 245 overviews, 2450 qui
   }
  }
  assert.equal(totalSkills, 38);
+});
+
+test('reading: archive attribution and editorial hints stay separate from the timed problem', () => {
+ const archive={};
+ for (const install of [installSchoolExams,installSchoolExams910,installG6TermExams,installUniExams,installOlympiaPacks]) install(archive,{});
+ const papers=[...OFFICIAL_PAPERS_56,...OFFICIAL_PAPERS_910,...G6_TERM_PAPERS,...OFFICIAL_PAPERS_UNI,...OLYMPIA_PACKS];
+ const normalize=s=>s.replace(/\s+/g,' ').trim();
+ assert.ok(papers.length>=100);
+ assert.ok(Object.keys(archive).length>=858);
+ for (const paper of papers) {
+  const summary=paperBreakdown(paper);
+  const essays=paper.items.filter(q=>q.selfCheck).length;
+  assert.ok(summary.startsWith(`${paper.items.length} câu`),paper.id);
+  if (essays) assert.ok(summary.includes(`${essays} câu tự luận`),paper.id);
+  if (essays && essays<paper.items.length) assert.ok(summary.includes(`${paper.items.length-essays} câu chấm tự động`),paper.id);
+  for (const item of paper.items) {
+   const q=archive[item.id];
+   const {source,text,note}=promptParts(q);
+   assert.ok(source && text.trim() && answerInstruction(q), q.id);
+   assert.equal(normalize(`[${source}] ${text} ${note?`(${note})`:''}`),normalize(item.prompt),q.id);
+   if (note) {
+    assert.ok(q.selfCheck && !text.includes(note),q.id);
+    assert.ok(essayMethod(q) || /^(Tự giải|Em hãy tự trình bày|Em hãy vẽ hình)/.test(note),q.id);
+   }
+  }
+ }
+ assert.match(essayMethod(archive['KA08-4A']),/I \+ J/);
+ assert.doesNotMatch(promptParts(archive['KA08-4A']).text,/I \+ J/);
+ assert.match(promptParts(archive['PTNK25-3']).text,/b\) Với k = 2/);
+ assert.match(promptParts(archive['KA05-3']).text,/phân số tối giản/);
+ assert.match(answerInstruction(archive['THPT25-13']),/dãy/);
+ assert.match(answerPlaceholder(archive['UKSPGS-1B1'],0),/phút/);
+ assert.doesNotMatch(answerInstruction(archive['TDN24-TL1A']),/tiếng Anh/);
+});
+
+test('reading: formatting preserves mathematical notation and response instructions follow the actual control', () => {
+ const interval={id:'interval',prompt:'[0; 1] là một đoạn. Với mọi x thuộc đoạn này, ta có 0 ≤ x ≤ 1.',answers:['1']};
+ assert.equal(promptParts(interval).text,interval.prompt);
+ const extra={...interval,schoolExam:true,selfCheck:true,prompt:'[Trường A] Cho x < 2.\n(Em hãy chứng minh cả hai ý.)'};
+ assert.equal(promptParts(extra).text,'Cho x < 2.\n(Em hãy chứng minh cả hai ý.)');
+ for (const q of [...Object.values(bank),...Object.values(englishCourse.questions)]) {
+  const {text,source}=promptParts(q);
+  assert.ok(text.trim() && answerInstruction(q),q.id);
+  assert.doesNotMatch(text,/xycó|hệ sốxy|undefined|\bNaN\b/,q.id);
+  if (!source) assert.equal(text.replace(/\s+/g,' '),q.prompt.trim().replace(/\s+/g,' '),q.id);
+  if (q.listeningOnly) assert.match(answerInstruction(q),/nghe/i,q.id);
+ }
+ assert.match(answerInstruction(bank['G01T02-C1']),/dấu/);
+ assert.match(answerInstruction(bank['G01T02-V1']),/từng ô|Mỗi ô/);
+ assert.match(answerInstruction(bank['EXIT12-TF-1-v2']),/từ a đến d/);
+});
+
+test('reading: rewording keeps lesson links for grade 5 and 6 exercise families', () => {
+ const all=Object.values(allGrades.questions);
+ for (const [unit,family,expected,minimum] of [
+  ['G05T09','triangle-N-',1,9],['G05T12','box-T-',0,4],
+  ['G06T02','powers-N-',2,9],['G06T09','rectangle-V-',1,13]
+ ]) {
+  const examples=all.filter(q=>q.unit===unit && q.family?.startsWith(family));
+  assert.ok(examples.length>=minimum,family);
+  for (const q of examples) assert.equal(q.refs[0].route,`learn/${unit}/${expected}`,q.id);
+ }
+ assert.equal(bank['EXIT5-v2-challenge-7'].refs[0].route,'learn/G05T07/2');
+});
+
+test('reading: reversed bounds remain distinct and the smallest number of portions handles exact division', () => {
+ const all=Object.values(allGrades.questions);
+ const reversed=all.filter(q=>q.unit==='G12T09' && q.family?.startsWith('integral-V-'));
+ assert.ok(reversed.length>=13);
+ for (const q of reversed) {
+  const bounds=q.prompt.match(/cận dưới là (\d+) và cận trên là (\d+)/);
+  assert.ok(bounds && Number(bounds[1])>Number(bounds[2]),q.id);
+  assert.equal(Number(q.answers[0]),Number(bounds[2])**2-Number(bounds[1])**2,q.id);
+ }
+ const portions=all.filter(q=>q.prompt.includes('mỗi phần tối đa'));
+ const remainders=new Set();
+ for (const q of portions) {
+  const [amount,capacity]=q.prompt.match(/\d+/g).map(Number);
+  remainders.add(amount%capacity===0);
+  assert.equal(Number(q.answers[0]),Math.ceil(amount/capacity),q.id);
+  if (amount%capacity===0) assert.match(q.solution,/không cần thêm phần/i,q.id);
+ }
+ assert.equal(remainders.size,2);
 });
 
 // Complete adventure tests are part of the required all-grades suite.

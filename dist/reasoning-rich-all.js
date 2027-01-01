@@ -512,7 +512,7 @@ export const REASONING_RICH_OTHER = {
    {place: 'road', q: 'Nhìn một mặt tiền tòa nhà chung cư có 5 tầng, mỗi tầng 4 cửa sổ, riêng tầng 1 có 1 cửa lớn thay cho 2 cửa sổ: đếm tổng số cửa sổ nhỏ.'},
    {place: 'road', q: 'Một bảng đèn LED hình chữ nhật 6×4 bóng nhưng bị hỏng 3 bóng ở góc: còn mấy bóng đang sáng?'},
    {place: 'school', q: 'Nếu xếp bàn học quanh 4 mép phòng (không xếp giữa phòng) theo khung 4×4 bàn thì cần bao nhiêu bàn?'},
-   {place: 'school', q: 'Nhìn tủ đồ 3 hàng × 8 ngăn ở hành lang, có 4 ngăn đang mở cửa: có bao nhiêu ngăn đang đóng?'},
+   {place: 'school', q: 'Nhìn tủ đồ 3 hàng × 8 ngăn ở hành lang, có 4 ngăn đang mở cửa. Có bao nhiêu ngăn đang đóng?'},
   ],
  },
 
@@ -607,7 +607,7 @@ export const REASONING_RICH_OTHER = {
   ],
   lifeQuestions: [
    {place: 'home', q: 'Em có các đồng xu 1 nghìn và 2 nghìn: muốn trả đúng 5 nghìn bằng 3 đồng xu thì phải lấy mấy đồng 2 nghìn?'},
-   {place: 'home', q: 'Chọn 2 loại quả khác nhau từ {táo, cam, chuối, nho} để làm sinh tố: có bao nhiêu cách chọn cặp quả?'},
+   {place: 'home', q: 'Chọn 2 loại quả khác nhau từ {táo, cam, chuối, nho} để làm sinh tố. Có bao nhiêu cách chọn cặp quả?'},
    {place: 'road', q: 'Tung một con xúc xắc 6 mặt: có mấy mặt mang số vừa lẻ vừa lớn hơn 1?'},
    {place: 'road', q: 'Trên đồng hồ kim, từ 1 giờ đến 12 giờ có mấy số vừa là số chẵn vừa nằm ở nửa bên phải mặt đồng hồ (1 đến 6)?'},
    {place: 'school', q: 'Trong 4 bạn An, Bình, Chi, Dũng chọn 2 bạn đi trực nhật: có mấy cặp bạn khác nhau?'},
@@ -909,7 +909,7 @@ export const REASONING_RICH_OTHER = {
   lifeQuestions: [
    {place: 'home', q: 'Xếp 6 chiếc ghế băng sát thành 1 hàng (2 đầu ghế nối chung 1 chân cột): cần bao nhiêu chân cột tất cả?'},
    {place: 'home', q: 'Bố xếp hàng gạch bậc thang trước cửa: bậc 1 có 1 viên, bậc 2 có 2 viên, bậc 3 có 3 viên, bậc 4 có 4 viên. Tổng cộng bao nhiêu viên?'},
-   {place: 'road', q: 'Nhìn lan can cầu hình tam giác nối tiếp nhau: nếu có 10 tam giác liền cạnh thì mặt bên lan can gồm bao nhiêu thanh thép?'},
+   {place: 'road', q: 'Nhìn lan can cầu hình tam giác nối tiếp nhau. Nếu có 10 tam giác liền cạnh thì mặt bên lan can gồm bao nhiêu thanh thép?'},
    {place: 'road', q: 'Hàng rào có 1 nhịp cần 2 cột, mỗi nhịp nối tiếp chỉ cần thêm 1 cột: 12 nhịp hàng rào cần bao nhiêu cột?'},
    {place: 'school', q: 'Nếu dùng que tính xếp 8 hình vuông nối liền 1 hàng trong giờ Thủ công, em cần chuẩn bị bao nhiêu que?'},
    {place: 'school', q: 'Ghép 5 bàn đơn thành 1 dãy dài để họp nhóm: mỗi đầu bàn ngồi 1 bạn, mỗi cạnh dọc ngồi 1 bạn/bàn — cả dãy ngồi được bao nhiêu bạn?'},
@@ -1006,7 +1006,7 @@ export const REASONING_RICH_OTHER = {
   ],
   lifeQuestions: [
    {place: 'home', q: 'Từ 3 thẻ số 1, 3, 5, em lập được bao nhiêu số có 2 chữ số khác nhau?'},
-   {place: 'home', q: 'Có 4 quyển truyện khác nhau, em chọn 2 quyển mang về quê chơi: có bao nhiêu cách chọn cặp truyện?'},
+   {place: 'home', q: 'Có 4 quyển truyện khác nhau, em chọn 2 quyển mang về quê chơi. Có bao nhiêu cách chọn cặp truyện?'},
    {place: 'road', q: 'Khóa vali 2 vòng số chỉ dùng các số 2, 4, 6 (cho phép lặp số): có mấy mật mã có thể thử?'},
    {place: 'road', q: 'Quán trà sữa có 3 loại trà và 2 loại topping: chọn 1 trà + 1 topping có bao nhiêu lựa chọn?'},
    {place: 'school', q: 'Trong 4 bạn cùng bàn, cô chọn 1 bạn làm tổ trưởng và 1 bạn làm tổ phó: vì sao số cách là 4 × 3 = 12 (không chia 2)?'},
@@ -1309,10 +1309,10 @@ export const REASONING_RICH_OTHER = {
    },
   ],
   lifeQuestions: [
-   {place: 'home', q: 'Em cần trả đúng 15 nghìn bằng các tờ 2 nghìn và 5 nghìn (có thể chỉ dùng 1 loại): có bao nhiêu cách trả?'},
+   {place: 'home', q: 'Em cần trả đúng 15 nghìn bằng các tờ 2 nghìn và 5 nghìn (có thể chỉ dùng 1 loại). Có bao nhiêu cách trả?'},
    {place: 'home', q: 'Đóng 14 quả cam vào các túi 2 quả và túi 3 quả sao cho không thừa quả nào: có mấy cách chọn số túi?'},
    {place: 'road', q: 'Từ các thẻ số 0, 1, 4, 5 lập được bao nhiêu số chẵn có 2 chữ số khác nhau?'},
-   {place: 'road', q: 'Một bảng mã 2 chữ số có tổng hai chữ số bằng 5 (chữ số đầu khác 0): có bao nhiêu mã hợp lệ?'},
+   {place: 'road', q: 'Một bảng mã 2 chữ số có tổng hai chữ số bằng 5 (chữ số đầu khác 0). Có bao nhiêu mã hợp lệ?'},
    {place: 'school', q: 'Cô chia 18 bạn vào các bàn 4 chỗ và bàn 2 chỗ sao cho không thừa chỗ nào: có mấy cách chọn số bàn 4 chỗ?'},
    {place: 'school', q: 'Từ 0, 2, 5, 9 lập được bao nhiêu số 2 chữ số khác nhau chia hết cho 5?'},
   ],
@@ -1819,9 +1819,9 @@ export const REASONING_RICH_OTHER = {
   lifeQuestions: [
    {place: 'home', q: 'Bố mua 12 chai nước gồm loại 10k và loại 15k hết tổng 155k: lập hệ tìm số chai mỗi loại.'},
    {place: 'home', q: 'Hai anh em có tổng tuổi là 24 và hiệu tuổi là 4: tính nhanh tuổi mỗi người bằng cách cộng–trừ hai điều kiện.'},
-   {place: 'road', q: 'Một bãi xe có 25 chiếc gồm xe máy (2 bánh) và ô tô (4 bánh), tổng cộng 70 bánh xe: có bao nhiêu ô tô?'},
+   {place: 'road', q: 'Một bãi xe có 25 chiếc gồm xe máy (2 bánh) và ô tô (4 bánh), tổng cộng 70 bánh xe. Có bao nhiêu ô tô?'},
    {place: 'road', q: 'Đi xuôi dòng 1 giờ được 24 km (v_thuyền + v_nước = 24), đi ngược dòng 1 giờ được 18 km (v_thuyền − v_nước = 18): tìm vận tốc dòng nước.'},
-   {place: 'school', q: 'Một bài thi trắc nghiệm có 20 câu: trả lời đúng +5 điểm, sai −2 điểm. Em làm hết cả 20 câu và được 72 điểm — em đã làm đúng mấy câu?'},
+   {place: 'school', q: 'Một bài thi trắc nghiệm có 20 câu: trả lời đúng +5 điểm, sai −2 điểm. Em làm hết cả 20 câu và được 72 điểm. Em đã làm đúng mấy câu?'},
    {place: 'school', q: 'Lớp mua 30 quyển vở gồm loại 8k và loại 12k hết đúng 300k: có bao nhiêu quyển loại 12k?'},
   ],
  },
@@ -1918,9 +1918,9 @@ export const REASONING_RICH_OTHER = {
    },
   ],
   lifeQuestions: [
-   {place: 'home', q: 'Tính cạnh một thảm vuông có diện tích 16 m² từ phương trình a² = 16: vì sao ta chỉ nhận a = 4 m và loại a = −4 m?'},
+   {place: 'home', q: 'Tính cạnh một thảm vuông có diện tích 16 m² từ phương trình a² = 16. Vì sao ta chỉ nhận a = 4 m và loại a = −4 m?'},
    {place: 'home', q: 'Một bảng tính Excel báo lỗi #DIV/0! hoặc #NUM! khi lấy căn số âm: hai lỗi đó ứng với 2 điều kiện xác định nào trong Toán lớp 9?'},
-   {place: 'road', q: 'Một vật rơi tự do chạm đất khi 5t² = 20 ⇒ t = ±2 giây: vì sao thực tế chỉ lấy t = 2 giây?'},
+   {place: 'road', q: 'Một vật rơi tự do chạm đất khi 5t² = 20 ⇒ t = ±2 giây. Vì sao thực tế chỉ lấy t = 2 giây?'},
    {place: 'road', q: 'Nếu công thức tính khoảng cách tầm nhìn là d = 3,5√h (h là độ cao so với mặt đất), giá trị h phải thỏa điều kiện gì để công thức có nghĩa?'},
    {place: 'school', q: 'Khi giải phương trình x(x − 3) = 0, vì sao KHÔNG ĐƯỢC chia hai vế cho x rồi kết luận chỉ có 1 nghiệm x = 3?'},
    {place: 'school', q: 'Kiểm tra nhanh không cần giải: x = −2 có thể là nghiệm của phương trình √(3x + 10) = x không? Tại sao biết ngay trong 1 giây?'},
@@ -2025,7 +2025,7 @@ export const REASONING_RICH_OTHER = {
    {place: 'road', q: 'Tung một đồng xu 4 lần liên tiếp: có bao nhiêu kết quả xuất hiện ít nhất một mặt Ngửa?'},
    {place: 'road', q: 'Tung 2 con xúc xắc: có bao nhiêu kết quả để tổng hai mặt KHÔNG bằng 12?'},
    {place: 'school', q: 'Trong 5 bạn nam và 4 bạn nữ, chọn đội văn nghệ 3 người có đủ cả nam lẫn nữ: dùng biến cố đối (bỏ toàn nam và toàn nữ) tính ra bao nhiêu đội?'},
-   {place: 'school', q: 'Một đề trắc nghiệm Đúng/Sai gồm 4 ý: có bao nhiêu cách điền sao cho không bị điền toàn bộ giống nhau (tức loại toàn Đúng và toàn Sai)?'},
+   {place: 'school', q: 'Một đề trắc nghiệm Đúng/Sai gồm 4 ý. Có bao nhiêu cách điền sao cho không bị điền toàn bộ giống nhau (tức loại toàn Đúng và toàn Sai)?'},
   ],
  },
 
