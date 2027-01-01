@@ -1,0 +1,2130 @@
+[
+  {
+    "key": "AI-11-0",
+    "kind": "ai",
+    "title": "Thử nghiệm có đối chứng",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f5ded3b09e003dacd2f57a4addf04175d02e4392d0d66cf6b01d8ab773580d2e",
+      "round": 1,
+      "retelling": "Để làm thử nghiệm đối chứng, mình chia ra 3 bước: Một là chọn 2 đoạn văn giống nhau, một cái để tự viết, một cái có gợi ý. Hai là đo thời gian và độ đúng của từng cái. Ba là xem yếu tố nào làm ảnh hưởng kết quả như làm lại lần hai.",
+      "application": "Ví dụ: Viết 'Apple is a fruit'. Cách 1: Tự viết (5s). Cách 2: Có từ khóa 'red' (3s). Kết quả: Có gợi ý nhanh hơn nhưng mẫu quá nhỏ nên chưa khẳng định AI luôn tốt hơn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cac53e886c478f6ec3c1780e2672e2a0d96f144941dc808ccd37cfb3c0a2ded8",
+      "round": 2,
+      "retelling": "Ý chính: Thử nghiệm đối chứng để đánh giá hiệu quả AI. Cách làm: So sánh hai phương pháp (tự viết vs có hỗ trợ) trên cùng nội dung, đo thời gian và độ chính xác. Vì sao: Để loại bỏ yếu tố chủ quan và xác định thực chất sự cải thiện.",
+      "application": "Em thử tóm tắt đoạn văn về 'Biến đổi khí hậu'. Lần 1 tự viết (3 phút), lần 2 dùng AI gợi ý (1 phút). Em sửa lỗi thiếu kiểm tra bằng cách đối chiếu từng ý với văn bản gốc. Nhờ bạn soát lại xem ý nào bị AI 'thêm thắt' sai lệch.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-11-1",
+    "kind": "ai",
+    "title": "Chi phí ngoài giá tiền",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "bc9aeb027067a021352cf8ab9c6e0fd8998da2b8b3a1e5e0312caed006bc1183",
+      "round": 7,
+      "retelling": "Chi phí ngoài giá tiền là thời gian và công sức bỏ ra dù công cụ miễn phí. Chúng ta cần đo lường kỹ các bước để biết phương án nào thực sự hiệu quả nhất.",
+      "application": "Khi tính toán chi phí, mình không chỉ nhìn vào số tiền 0 đồng của phần mềm mà phải cộng cả thời gian nhập liệu, sửa lỗi và xuất file. Ví dụ, dùng công cụ miễn phí mất 35 phút (5 phút nhập, 20 phút sửa, 10 phút xuất), trong khi làm trực tiếp trên bảng tính chỉ mất 25 phút. Như vậy, dù miễn phí nhưng cách thứ hai vẫn giúp tiết kiệm 10 phút. Với phương án dùng mẫu có sẵn, vì chưa đo lường nên mình chưa thể xếp hạng hiệu quả. Để so sánh chính xác, mình cần giữ nguyên dữ liệu, định dạng và người kiểm tra cho cả ba cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a56272ce3374b7f344a07a40242e941f800e60161d8a58e05c82262a015186bd",
+      "round": 7,
+      "retelling": "Miễn phí không có nghĩa là không tốn chi phí, vì mình vẫn phải bỏ ra thời gian và công sức để xử lý dữ liệu.",
+      "application": "Câu hỏi trước của mình là miễn phí có nghĩa là không có chi phí khác? Câu trả lời là không, mình vẫn mất thời gian nhập, sửa và xuất bảng. Ví dụ: Cách 1 dùng công cụ miễn phí mất 5 phút nhập, 20 phút sửa, 10 phút xuất (tổng 35 phút). Cách 2 làm trực tiếp bằng bảng tính mất 25 phút. Vậy bảng tính giúp tiết kiệm 10 phút dù không rõ phí phần mềm. Cách thứ ba dùng mẫu có sẵn hiện chưa đo được thời gian nên chưa xếp hạng được. Để chính xác, mình cần thử với cùng dữ liệu, định dạng và người kiểm tra để ghi lại tiền, số phút và số lỗi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-11-2",
+    "kind": "ai",
+    "title": "Bảo vệ ý tưởng, lắng nghe phản biện",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "113b4d65cf43c0e87aef95bdc82c6373cd06baee04ad05c68db3fb32b9514336",
+      "round": 1,
+      "retelling": "Để bảo vệ ý tưởng tốt, mình không nên nói 'ý tưởng vô ích' mà phải chỉ rõ lỗi như 'nguồn này không đúng nhóm'. Khi dùng AI, mình chia nhỏ: nêu lợi ích, lo ngại rồi chốt điều kiện thử. Đổi ý khi có bằng chứng mới là điều chỉnh thông minh chứ không phải thất bại.",
+      "application": "Ví dụ: Dùng AI viết email. Lợi ích: nhanh, chuẩn ngữ pháp. Lo ngại: sai ý, lộ dữ liệu. Kiểm tra: dùng thử với 5 mail mẫu. Nếu AI viết sai ý, mình sẽ sửa lại prompt ngay.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "42efc72b43c893e56d0a2a401569f2d3542d0df86d5704c19bf8b977dde83042",
+      "round": 2,
+      "retelling": "Ý chính là bảo vệ ý tưởng bằng cách lắng nghe phản biện và điều chỉnh có trách nhiệm. Cách làm: Viết đề xuất dùng AI, liệt kê lợi ích/lo ngại của cả hai bên, rồi chốt tiêu chí dừng và ngày xem lại. Vì giúp quy trình minh bạch và dễ kiểm soát.",
+      "application": "Ví dụ: Em đề xuất dùng AI tóm tắt nội dung họp. Bạn phản biện 'AI có thể sai số liệu'. Em sửa bằng cách thêm bước: 'Kiểm tra lại 3 số liệu chính trước khi gửi'. Em nhờ bạn xem hộ xem tiêu chí dừng 'sai quá 1 số liệu' đã đủ chặt chẽ chưa.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-11-3",
+    "kind": "project",
+    "title": "Nguyên mẫu giải quyết vấn đề",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "aca271604e2404e4f1604c12a9bed92938e01b0a9ddf1a390f9c1afbc1e5e345",
+      "round": 2,
+      "retelling": "Ý chính là quy trình tạo nguyên mẫu (prototype) để giải quyết vấn đề nhanh chóng. Cách làm: Dùng dữ liệu giả, so sánh với cách đơn giản, ghi lại thời gian/lỗi và nhờ người kiểm tra. Vì sao: Giúp xác định hiệu quả trước khi đầu tư lớn.",
+      "application": "Ví dụ: Em làm app nhắc lịch học. Nguyên mẫu (giấy) chạy nhanh nhưng lỗi không báo chuông đúng giờ (lỗi nghiêm trọng). Em chọn cách đơn giản là dùng đồng hồ báo thức để đảm bảo việc học, sau đó sửa lại code báo thức rồi thử lại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ea7cca4ab82f4902e8a493980b305f3b24c9269bf2a6ae604148b47f8c68d2ac",
+      "round": 4,
+      "retelling": "Cách làm: So sánh hiệu quả giữa nguyên mẫu và cách đơn giản qua số lỗi và thời gian. Vì nếu lỗi vượt ngưỡng, phải dừng để chọn phương án an toàn nhằm đảm bảo độ tin cậy.",
+      "application": "Với tình huống nguyên mẫu nhanh hơn nhưng mắc lỗi nghiêm trọng, em chọn cách đơn giản để dùng tiếp vì nó đảm bảo an toàn. Em đã tự kiểm tra: nếu nguyên mẫu chỉ dùng công thức cộng chia đơn giản thì không phải là nguyên mẫu giải quyết vấn đề thực sự.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T01-0",
+    "kind": "math",
+    "title": "Góc lượng giác, đơn vị Radian & Đường tròn lượng giác",
+    "route": "topic/G11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "34e153bbeac2d9c4515964700ca0ab0152eeb505dec11dfe0562a4b15482910f",
+      "round": 2,
+      "retelling": "Ý chính là cách đổi đơn vị độ sang radian và xác định dấu của các giá trị lượng giác trên đường tròn. Cách làm là lấy số độ nhân với π rồi chia cho 180. Vì góc nằm ở phần tư nào thì sẽ có quy tắc dấu riêng biệt.",
+      "application": "Ví dụ: Đổi 60° sang radian: 60 * π / 180 = π/3 rad. Góc 60° thuộc phần tư I nên sin, cos, tan đều dương. Kiểm tra lại: π/3 * 180/π = 60°. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bccd8da8c6990aa32c6d289bc050cad3f0f371619fda03b59348d2b6e5dc9b89",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhớ 180 độ bằng pi radian để đổi qua lại. Khi tính sin, cos, tan phải nhìn xem nó nằm ở góc phần tư nào để biết dấu âm hay dương. Vì nếu sai dấu là sai cả kết quả.",
+      "application": "Đổi 60° sang rad: 60 * pi / 180 = pi/3. Góc này ở phần tư I nên sin(pi/3) = sqrt(3)/2 > 0. Lỗi hay gặp là dùng 60 độ tính cung l = R*alpha, phải đổi sang pi/3 mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T01-1",
+    "kind": "math",
+    "title": "Các công thức lượng giác cốt lõi (Cộng, Nhân đôi, Biến đổi)",
+    "route": "topic/G11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9cab9ef2d8a69286c724652d4fed5915df4f15200ec82ef87eb8a1be0856b60b",
+      "round": 1,
+      "retelling": "Để giải bài này, mình chia làm 3 bước nhỏ cho dễ nhớ nè. Đầu tiên là tìm cos bằng công thức cơ bản. Thứ hai là nhìn xem góc nằm ở đâu để chọn dấu cộng hay trừ cho đúng. Cuối cùng mới dùng công thức nhân đôi để tính kết quả.",
+      "application": "Ví dụ: Cho sin x = 1/2, x thuộc góc phần tư thứ nhất. Bước 1: cos²x = 1 - (1/2)² = 3/4. Bước 2: Vì ở phần tư I nên cos x dương, suy ra cos x = √3/2. Bước 3: sin 2x = 2 * (1/2) * (√3/2) = √3/2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "048ffdcb8e07712ea4462244b81355afc9f5bf220fdcf12f94ef0bc534d3b28e",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhớ công thức nhân đôi và biết nhìn góc để chọn dấu cho đúng. Nếu sai dấu là đi tong cả bài.",
+      "application": "Nếu sin α = 3/5 ở góc phần tư thứ I, cos α sẽ là 4/5 (dương) thay vì -4/5. Khi đó sin 2α = 2*(3/5)*(4/5) = 24/25.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T01-2",
+    "kind": "math",
+    "title": "Bốn hàm số lượng giác: Tập xác định, Tập giá trị, Tính chẵn lẻ & Tuần hoàn",
+    "route": "topic/G11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ab5e0b2c6c910a051a91a591864b833a77c3889a29b84ba4c714a5add995d73f",
+      "round": 1,
+      "retelling": "Để tìm cực trị, mình phải nhớ sin và cos luôn nằm giữa -1 và 1. Vì sao? Vì đó là giới hạn của nó. Mình sẽ làm từng bước: đầu tiên giữ nguyên đoạn [-1, 1], sau đó nhân hệ số bên ngoài vào, rồi mới cộng trừ số tự do để không bị rối.",
+      "application": "Ví dụ: y = 2cos(x) + 5. Vì -1 ≤ cos x ≤ 1, nên nhân 2 ta được -2 ≤ 2cos x ≤ 2. Cộng 5 vào là 3 ≤ y ≤ 7. Vậy GTNN là 3, GTLN là 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "975107086cfd37a605271f3a7662d6dacecdb7f3659d8ab5e1e2489bef43e9dd",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là nắm chắc miền giá trị của sin và cos luôn nằm từ -1 đến 1. Vì nếu không biết cái này thì không thể tính ra GTLN, GTNN được. Mình cứ lấy mốc đó rồi nhân, cộng trừ theo đúng thứ tự của hàm số.",
+      "application": "Ví dụ: y = -2 sin(x) + 5. Lỗi hay mắc là quên đổi chiều khi nhân số âm. Sửa lại: -1 ≤ sin x ≤ 1 $\\Rightarrow$ 2 ≥ -2 sin x $\\ge$ -2 $\\Rightarrow$ 7 $\\ge$ -2 sin x + 5 $\\ge$ 3. Kết quả: GTLN = 7, GTNN = 3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-1",
+    "kind": "skill",
+    "title": "Một vòng quay và bốn đồ thị",
+    "route": "topic/G11T01/practice/skill-11-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8aa72d1642b7d38d60dc8fd09d104bf44ecaeab89112fdac5d9f05ebf25a7804",
+      "round": 6,
+      "retelling": "Bài này yêu cầu chuyển đổi đơn vị từ độ sang radian rồi phân tích tính chất cơ bản của các hàm lượng giác. Sau đó, mình phải dùng công thức cộng và nhân đôi để tính toán giá trị cụ thể.",
+      "application": "Đầu tiên, mình đổi 150° sang radian bằng cách lấy 150 * π / 180, ra được 5π/6. Về tính chất: cos là hàm chẵn, còn sin, tan, cot là hàm lẻ. Chu kỳ của sin và cos là 2π, còn tan và cot là π. Tan không xác định tại π/2 + kπ, cot không xác định tại kπ. Hàm sin đồng biến trên khoảng (-π/2 + k2π; π/2 + k2π). Tiếp theo, tính sin 75° bằng công thức cộng: sin(45° + 30°) = sin 45°cos 30° + cos 45°sin 30° = (√6 + √2)/4. Cuối cùng, kiểm chứng sin 150° bằng công thức nhân đôi: 2 sin 75° cos 75° = 2 * [(√6 + √2)/4] * [(√6 - √2)/4] = 2 * (6 - 2)/16 = 1/2. Kết quả này khớp với giá trị của sin(5π/6).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9a22dc67bd70525f73fadbfee3b93caa92fbcb8d28a98c459f34fe043ae81437",
+      "round": 6,
+      "retelling": "Bài này yêu cầu đổi đơn vị, nắm vững tính chất cơ bản của hàm lượng giác và sử dụng công thức cộng, nhân đôi để tính giá trị chính xác.",
+      "application": "Đầu tiên, mình đổi 150° sang radian bằng cách lấy 150 * (pi/180) = 5pi/6. Về tính chất, cos là hàm chẵn, còn sin, tan, cot là hàm lẻ. Chu kỳ của sin, cos là 2pi, còn tan, cot là pi. Lưu ý tan không xác định tại pi/2 + kpi và cot không xác định tại kpi. Để tính sin 75°, mình dùng công thức cộng: sin(45°+30°) = sin45°cos30° + cos45°sin30° = (sqrt(6)+sqrt(2))/4. Cuối cùng, kiểm tra sin 150° bằng công thức nhân đôi: sin 150° = 2sin75°cos75° = 2 * (sqrt(6)+sqrt(2))/4 * (sqrt(6)-sqrt(2))/4 = 2 * (6-2)/16 = 1/2. Kết quả khớp với sin(5pi/6) nên mình yên tâm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-5",
+    "kind": "skill",
+    "title": "Chuyển giữa tích và tổng lượng giác",
+    "route": "topic/G11T01/practice/skill-11-5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8b97ded040c7d69d053a722dfa4eb29d2f767af44b039493df4920ced76bac8d",
+      "round": 2,
+      "retelling": "Ý chính là biến đổi tích thành tổng và ngược lại bằng cách dùng công thức cộng. Cách làm là viết $\\cos(u-v)$ và $\\cos(u+v)$, sau đó cộng hoặc trừ để cô lập $2\\cos u \\cos v$ hoặc $2\\sin u \\sin v$. Vì khi cộng, số hạng $\\sin$ sẽ triệt tiêu.",
+      "application": "Để biến đổi $\\cos 5t + \\cos t$, mình dùng công thức: $\\cos A + \\cos B = 2\\cos\\frac{A+B}{2}\\cos\\frac{A-B}{2}$. Vậy $\\cos 5t + \\cos t = 2\\cos 3t \\cos 2t$. Thử với $t=0$: $\\cos 0 + \\cos 0 = 1 + 1 = 2$; vế phải là $2\\cos 0 \\cos 0 = 2(1)(1) = 2$. Kết quả khớp nhau.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9511c157eed0e7d1271ab6f00965bffebb5bd5dd485d003ec15d62c971d3ec54",
+      "round": 2,
+      "retelling": "Ý chính là biến đổi tích thành tổng và ngược lại bằng công thức biến đổi tích thành tổng. Cách làm là sử dụng $\\cos(u-v)$ và $\\cos(u+v)$ để cô lập các tích. Vì nếu nhầm dấu cộng/trừ ở $\\cos(u-v)$ sẽ dẫn đến kết quả sai hoàn toàn.",
+      "application": "Công thức đúng là $2\\cos u \\cos v = \\cos(u-v) + \\cos(u+v)$. Với ví dụ $\\cos 5t + \\cos t$, ta coi đây là tổng nên biến thành tích: $2\\cos(3t)\\cos(2t)$. Thử với $t=0$: $2\\cos(0)\\cos(0) = 2(1)(1) = 2$. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T02-0",
+    "kind": "math",
+    "title": "Phương trình lượng giác cơ bản (sin, cos, tan, cot)",
+    "route": "topic/G11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c4b325f7ac6bebd4cea00702e05e6c0d35a7eb1a166dc51955831e8e0bb0007c",
+      "round": 1,
+      "retelling": "Để giải phương trình lượng giác, mình phải đưa về dạng sin x = sin α trước. Vì mình hay quên nên mình chia nhỏ ra: đầu tiên là cô lập sin, sau đó mới tìm nghiệm. Với tan và cot thì bước nhảy là kπ, còn sin, cos là k2π.",
+      "application": "Ví dụ: 2cos(x - π/4) = 1. Chia 2 được cos(x - π/4) = 1/2 = cos(π/3). Nghiệm là x - π/4 = ±π/3 + k2π. Vậy x = π/12 + k2π hoặc x = 7π/12 + k2π.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "faa2f53f34f13e9b3305d382cf40ab205c8c298f516893bef7148cc2dead1efa",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải đưa về dạng sin(A) = sin(B) rồi mới dùng công thức nghiệm được. Vì nếu không biến đổi xong mà giải luôn là sai bét. Phải nhớ đồng nhất đơn vị radian hoặc độ.",
+      "application": "Giải 2sin(x - π/6) = √3. Lỗi hay mắc là viết x = 90° + k2π (lẫn đơn vị). Sửa lại: x = π/2 + k2π. Kết quả đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T02-1",
+    "kind": "math",
+    "title": "Tìm nghiệm phương trình lượng giác trên khoảng/đoạn cho trước",
+    "route": "topic/G11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dbf802953cd2414b74daa3dbec6a4417c3bc56681fb954e61bd66d4ef3dc50fb",
+      "round": 1,
+      "retelling": "Đầu tiên mình tìm họ nghiệm tổng quát trước. Sau đó mới lấy cái khoảng đề bài cho để chặn lại xem k bằng bao nhiêu. Cuối cùng là thay k vào tính ra x cụ thể thôi. Phải chia đều cả đuôi kπ thì mới không bị sót.",
+      "application": "Ví dụ: sin x = 1/2 trên [0; π]. Họ nghiệm: x = π/6 + kπ và x = 5π/6 + kπ. Với x = π/6 + kπ ∈ [0; π] thì k=0, x=π/6. Với x = 5π/6 + kπ ∈ [0; π] thì k=0, x=5π/6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "646e8925ac99ffec70fda7dd77e7e229e24e2d31251960d1a180a4b3b9a83246",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải giải ra họ nghiệm tổng quát trước, rồi mới lấy cái $k$ để lọc nghiệm trong đoạn cho trước. Nếu không chia đều cả phần $k2π$ cho 2 thì sẽ bị thiếu nghiệm.",
+      "application": "Giải $\\cos 2x = 1/2$ trên $[0; π]$. Lỗi hay gặp là viết $x = \\pm\\pi/6 + k2π$. Sửa lại: $x = \\pm\\pi/6 + kπ$. Thay $k=1$ vào họ $-\\pi/6 + kπ$ được $5π/6$ (thỏa mãn). Kết quả: $\\pi/6, 5π/6$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T02-2",
+    "kind": "math",
+    "title": "Phương trình bậc hai theo một hàm lượng giác & Phương trình đưa về tích",
+    "route": "topic/G11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "be5741a83f07f6cac2028cc1086d5bb43a230ca5bcad94248839ee5c57ac9c6e",
+      "round": 1,
+      "retelling": "Để giải bài này, mình sẽ chia làm 3 bước nhỏ cho dễ nhớ nè. Đầu tiên là đưa hết về cùng một loại hàm lượng giác thôi. Sau đó mới đặt ẩn phụ để biến nó thành phương trình bậc hai bình thường. Cuối cùng là tìm x và đừng quên kiểm tra xem nghiệm có nằm trong khoảng từ -1 đến 1 không nhé.",
+      "application": "Ví dụ: sin²x - 3sin x + 2 = 0. Đặt t = sin x (-1 ≤ t ≤ 1). Ta có t² - 3t + 2 = 0. Nghiệm là t = 1 (nhận) và t = 2 (loại vì > 1). Vậy sin x = 1 => x = π/2 + k2π.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "df0d41e2e464b2715f45136daa5443f86b9f71da447e77a644f7b4e16e39ed37",
+      "round": 2,
+      "retelling": "Ý chính là đưa phương trình lượng giác về dạng bậc hai bằng cách đặt ẩn phụ $t$. Cách làm: Đặt $t = \\text{hàm lượng giác}$, giải phương trình bậc hai rồi đối chiếu điều kiện $|t| ≤ 1$. Vì nếu không đối chiếu, ta sẽ lấy nhầm nghiệm không tồn tại.",
+      "application": "Để kiểm tra, mình đổi đề thành $2\\text{cos}^2x - 5\\text{cos}x + 2 = 0$. Đặt $t = \\text{cos}x$, ta có $2t^2 - 5t + 2 = 0 → t = 2$ hoặc $t = 1/2$. Vì $t = 2$ không thỏa điều kiện $|t| ≤ 1$ nên loại. Vậy chỉ còn $\\text{cos}x = 1/2 → x = ±½π + k2π$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-14",
+    "kind": "skill",
+    "title": "Chọn nghiệm trong khoảng thời gian",
+    "route": "topic/G11T02/practice/skill-11-14",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6aaa6997056307b07886bb70f519c8885bf7aab8cef1910332112955fd7a1331",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải đưa cái độ cao về dạng sin đơn giản thôi. Lấy 4 trừ 3 rồi chia cho 2 để ra số 1/2. Sau đó mình tìm góc tương ứng, rồi mới tính ra thời gian t. Phải lấy hết các họ nghiệm rồi mới lọc trong khoảng cho đúng.",
+      "application": "Ví dụ: h(t) = 1 + sin(πt/2) bằng 2m. Ta có sin(πt/2) = 1. Vậy πt/2 = π/2 + k2π => t = 1 + 4k. Trong [0; 4] thì t = 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c47b4d327cdbe8c9fe961af6f67f7ad98a60df5659b394959e830ed1d87d9121",
+      "round": 1,
+      "retelling": "Quan trọng là phải đưa về dạng sin u = m rồi mới tìm góc. Vì nếu không đưa về dạng cơ bản sẽ không biết lấy họ nghiệm nào. Ví dụ: h(t) = 4 nên sin(πt/6) = 1/2.",
+      "application": "Lỗi hay quên điều kiện t ∈ [0; 12]. Nếu tính t = 5 + 12k với k=1 thì t=17 (loại). Kết quả đúng là t=1 và t=5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T03-0",
+    "kind": "math",
+    "title": "Định nghĩa Cấp số cộng & Công thức số hạng tổng quát",
+    "route": "topic/G11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "22653e30bd76d341cc4819aff0e4c9a690f0c73a2c9f42f4d1cec2fb7e19e076",
+      "round": 2,
+      "retelling": "Cấp số cộng là dãy số có khoảng cách giữa hai số liên tiếp luôn không đổi (gọi là công sai d). Công thức quan trọng nhất là uₙ = u₁ + (n-1)d. Vì từ số thứ 1 đến số thứ n chỉ có (n-1) bước nhảy nên ta phải trừ đi 1.",
+      "application": "Ví dụ: Dãy số bắt đầu bằng 2, mỗi bước cộng thêm 3. Tìm số hạng thứ 4. Ta có u₁=2, d=3. Số hạng thứ 4 là: u₄ = 2 + (4-1)x3 = 2 + 9 = 11. Thử lại: 2 -> 5 -> 8 -> 11 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "74a4cd02540622630447d363a7921904e5138f398c60b94598edb3d5fa67dab2",
+      "round": 4,
+      "retelling": "Để tìm số hạng thứ n, ta lấy số hạng đầu cộng với (n-1) lần công sai vì từ số hạng 1 đến n chỉ có (n-1) khoảng cách. Để tìm vị trí của một số, ta lập phương trình tìm n.",
+      "application": "Với u1 = 5 và d = 3, để tính u20, mình lấy 5 cộng với 19 lần 3 bằng 62. Để tìm vị trí của 92, mình lấy 92 trừ 5 rồi chia cho 3 được 29. Cộng thêm 1 là ra số hạng thứ 30. Mình đã thử lại: 5 + (30-1)*3 = 5 + 87 = 92, hoàn toàn khớp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T03-1",
+    "kind": "math",
+    "title": "Tổng n số hạng đầu của Cấp số cộng (Sₙ)",
+    "route": "topic/G11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fb42082bdcebd31a79f5392ce61aa5be96e24bf35a5a696b02fa776ee84d9d77",
+      "round": 1,
+      "retelling": "Để tính tổng cấp số cộng, nếu biết số đầu và số cuối thì lấy trung bình cộng rồi nhân số lượng. Còn nếu chỉ biết số đầu và khoảng cách giữa các số, mình dùng công thức có cái (n-1) nhân với khoảng cách đó rồi mới tính tổng. Phải chia nhỏ ra để không quên số đầu.",
+      "application": "Ví dụ: Mình có 3 cái bút, mỗi cái dài hơn cái trước 2cm. Cái đầu là 5cm. Tổng độ dài là: S3 = 3[2*5 + (3-1)*2]/2 = 3[10+4]/2 = 21cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "38ccab4abbc8884fb66188679e1c37ec85f366a40d8cd64212d064de8f042622",
+      "round": 1,
+      "retelling": "Tính tổng cấp số cộng là lấy số hạng đầu cộng số cuối rồi nhân với nửa số lượng hạng. Em dùng công thức Dạng 2 vì đề cho số đầu, công sai và số hàng luôn tiện hơn.",
+      "application": "Nếu nhầm n=15 thành n=14, kết quả sẽ sai. Em phải kiểm tra lại: S₁₅ = 15*(2*18 + 14*2)/2 = 480 ghế. Đã chốt số lượng hàng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T03-2",
+    "kind": "math",
+    "title": "Chứng minh dãy số là CSC & Giải hệ điều kiện cấp số cộng",
+    "route": "topic/G11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "348e941c5d815148d1651cbf3125ef6ba4dc750698c94770c68b0a17d5624e70",
+      "round": 1,
+      "retelling": "Để biết là CSC, mình phải lấy số sau trừ số trước rồi xem nó có ra một con số cố định không. Nếu công thức có dạng $an+b$ thì chắc chắn là CSC vì $a$ chính là công sai. Khi giải hệ, mình đưa hết về $u_1$ và $d$ cho dễ tính.",
+      "application": "Ví dụ: Có 3 cái bút giá (x-d), x, (x+d) tổng là 60k. Ta có $3x = 60 → x = 20$. Nếu d=2 thì giá là 18, 20, 22. Kết quả: $u_1=18, d=2$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e3644360496a03a8beb907031a3a3c3e6bd47335f02697d3d826cfe1dce76ece",
+      "round": 1,
+      "retelling": "Để là CSC, hiệu giữa hai số liên tiếp phải là một hằng số d cố định, không đổi theo n. Khi giải hệ, mình phải đưa hết về u1 và d để triệt tiêu ẩn. Mẹo đặt x-d, x, x+d giúp tính nhanh tổng.",
+      "application": "Đổi u4 - u1 = 12. Ta có 3d = 12 => d = 4. Thay vào 2u1 + 5d = 24 => 2u1 + 20 = 24 => u1 = 2. Kết quả: u1=2, d=4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-18",
+    "kind": "skill",
+    "title": "Hàng ghế được thêm đều",
+    "route": "topic/G11T03/practice/skill-11-18",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cbdfec1758363595b715861f6a267159c15f9269702dd6f0a4f2d25b63831cd3",
+      "round": 3,
+      "retelling": "Để tìm số ghế, mình xác định hàng đầu là 8 và mỗi hàng sau cộng thêm 3. Công thức truy hồi là lấy hàng trước cộng 3. Công thức tổng quát là lấy hàng đầu cộng với số ghế tăng thêm của các hàng sau.",
+      "application": "Ví dụ khác: Rạp có 3 hàng, hàng đầu 2 ghế, mỗi hàng sau thêm 1 ghế. Hàng 1 là 2, hàng 2 là 3, hàng 3 là 4. Công thức là u_n = 2 + (n-1)*1. Số ghế hàng 3 là 4. Tổng là (2+4)*3/2 = 9. Vì mỗi hàng đều tăng nên nếu kéo dài mãi thì số ghế sẽ lớn vô hạn, không bị chặn trên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "98da54735cde4d5386a6b7b5d554f0db574f9cad45ef19c192dc5ac2430694e2",
+      "round": 4,
+      "retelling": "Xác định số ghế hàng đầu u₁ = 8 và công sai d = 3. Công thức truy hồi là uₙ₊₁ = uₙ + 3. Công thức tổng quát là uₙ = 8 + (n - 1) × 3, rút gọn thành 3n + 5.",
+      "application": "Tính hàng thứ 12: u₁₂ = 3 × 12 + 5 = 41 ghế. Tổng số ghế: S₁₂ = (8 + 41) × 12 / 2 = 49 × 6 = 294 ghế. Kiểm tra lại với số nhỏ: nếu rạp có 2 hàng, u₂ = 3 × 2 + 5 = 11. Tổng S₂ = (8 + 11) × 2 / 2 = 19 ghế.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T04-0",
+    "kind": "math",
+    "title": "Định nghĩa Cấp số nhân & Công thức số hạng tổng quát",
+    "route": "topic/G11T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "70df169ca6f4a86fb15312333371b0c7af4d3157ef51348ad3d6a1da88917400",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia nhỏ ra: Đầu tiên là nhớ quy luật, mỗi số sau bằng số trước nhân với một số cố định gọi là q. Công thức tính số thứ n là lấy số đầu nhân với q lũy thừa (n-1). Lý do là vì từ số 1 đến số n cần nhảy n-1 bước.",
+      "application": "Ví dụ: Dãy có u1 = 2, q = 3. Tính u3. Ta có u3 = 2 * 3^(3-1) = 2 * 3^2 = 18. (Dùng 2 cái bút làm mẫu: bút 1 là 2cm, bút 2 gấp 3 lần là 6cm, bút 3 gấp tiếp là 18cm).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "99cbf91f904af6e1567097ec40c753ae545e7e546586c60df6e20167590ff80f",
+      "round": 1,
+      "retelling": "Cấp số nhân là dãy số mà mỗi số sau bằng số trước nhân với một số cố định gọi là công bội. Công thức quan trọng nhất là uₙ = u₁ * qⁿ⁻¹. Em phải nhớ là số mũ là n-1 vì từ số thứ 1 đến số thứ n chỉ nhảy qua n-1 bước thôi.",
+      "application": "Ví dụ: u₁=3, q=-2, tính u₆. Em hay quên trừ 1 ở số mũ nên dễ tính nhầm thành 3*(-2)⁶. Cách sửa là kiểm tra: u₂=3*(-2)=-6, u₃=12... cứ nhân đến u₆ là -96. Kết quả đúng là -96.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T04-1",
+    "kind": "math",
+    "title": "Tổng n số hạng đầu của Cấp số nhân (Sₙ)",
+    "route": "topic/G11T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3c4edc08252d9e21ad0b20b19f0bbcdd7bcd2d05268bfea1fd593ec44bb2c5ba",
+      "round": 1,
+      "retelling": "Để tính tổng cấp số nhân, mình chia làm 2 bước: đầu tiên xem q bằng 1 hay khác 1. Nếu khác 1, mình lấy số đầu nhân với (q mũ n trừ 1) rồi chia cho (q trừ 1). Mình chọn công thức có số dương cho dễ tính.",
+      "application": "Ví dụ: u1=3, q=2, tính S3. Vì 2>1 nên dùng (2^3-1)/(2-1). Kết quả: 3*(8-1)/1 = 21.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "544e6c077c13200011e43a8a0c42133f3dfe84a5a49fdb6bff01d48e4b817bf8",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhìn kỹ công bội q để chọn công thức cho dễ tính, tránh bị âm. Nếu q lớn hơn 1 thì lấy (q^n - 1) cho nó dương hết.",
+      "application": "Tính S_5 với u1=3, q=2. Công thức: S5 = 3*(2^5 - 1)/(2-1) = 3*31 = 93. Nhầm q^n-1 thành q^(n-1) là sai bét.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T04-2",
+    "kind": "math",
+    "title": "Tổng cấp số nhân lùi vô hạn & Ứng dụng tăng trưởng/quãng đường",
+    "route": "topic/G11T04/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "f2a730abd64d09470ec1826ee7e60b21aee0a9b6f92a83bc8e3a750df69df2ab",
+      "round": 6,
+      "retelling": "Tổng cấp số nhân lùi vô hạn dùng để tính tổng các giá trị giảm dần về 0. Bài toán quả bóng nảy là ứng dụng điển hình vì mỗi lần nảy đều thấp hơn lần trước.",
+      "application": "Với độ cao rơi đầu là 4m, mình chia làm hai phần: quãng đường rơi đầu tiên và tổng các lần nảy sau đó. Trường hợp nảy 1/2: Lần nảy đầu tiên bóng lên 2m và xuống 2m, nên quãng đường lượt lên xuống đầu là 4m. Các lần nảy tiếp theo tạo thành cấp số nhân có u1 = 4 và q = 1/2. Tổng các lần nảy sau là 4 / (1 - 1/2) = 8m. Tổng tất cả là 4 + 8 = 12m. Trường hợp nảy 1/3: Lần nảy đầu tiên bóng lên 4/3m và xuống 4/3m, nên quãng đường lượt lên xuống đầu là 8/3m. Các lần nảy tiếp theo có u1 = 8/3 và q = 1/3. Tổng các lần nảy sau là (8/3) / (1 - 1/3) = 4m. Tổng tất cả là 4 + 4 = 8m.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5364d91fcd40e3e79aa358c48a533bfcee1910c65f0a79ad09bca6c0849eef94",
+      "round": 6,
+      "retelling": "Tổng quãng đường là tổng của lần rơi đầu và các lần nảy lên - xuống sau đó. Cần tách riêng lần rơi đầu vì nó chỉ đi xuống một chiều.",
+      "application": "Trường hợp 1 (nảy 1/2): Lần nảy đầu tiên bóng lên 2m và xuống 2m, quãng đường là 4m. Tổng các lần nảy sau lần rơi đầu là S = 4 / (1 - 1/2) = 8m. Tổng tất cả là 4 + 8 = 12m. Trường hợp 2 (nảy 1/3): Lần nảy đầu tiên bóng lên 4/3m và xuống 4/3m, quãng đường là 8/3m. Tổng các lần nảy sau lần rơi đầu là S = (8/3) / (1 - 1/3) = 4m. Tổng tất cả là 4 + 4 = 8m.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-25",
+    "kind": "skill",
+    "title": "Cộng quãng đường giảm dần",
+    "route": "topic/G11T04/practice/skill-11-25",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8575f6e6b63e3be8e47b0a7e6d84707d156d93b67465fb3d800f975490b60a1d",
+      "round": 1,
+      "retelling": "Để tính tổng quãng đường, mình chia nhỏ ra: đầu tiên tìm công thức mỗi bước rồi mới tính tổng. Vì mỗi bước giảm một nửa nên đây là cấp số nhân. Với giới hạn phân thức, mình chia cả tử và mẫu cho n để triệt tiêu biến số lớn nhất.",
+      "application": "Ví dụ: Robot đi 10m, sau đó là 5m, 2.5m... u_n = 10*(1/2)^{n-1}. Tổng S_n = 20*(1-(1/2)^n). Khi n tiến tới vô cùng, tổng là 20m. Với lim (4n+1)/(2n-3), chia cho n được (4+1/n)/(2-3/n) tiến tới 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8cb2c61e5d10e6ad96fb4265d2200ca5fba5ae7e71b8b2a2147b5efe5fc166a8",
+      "round": 1,
+      "retelling": "Cái quan trọng là công bội q phải nhỏ hơn 1 thì tổng mới hội tụ được. Vì mỗi bước robot đi ngắn lại một nửa nên nó sẽ không bao giờ vượt quá 16m.",
+      "application": "Nếu nhầm u_n = 8*(1/2)^n thì S_1 sẽ bằng 4 thay vì 8. Phải nhớ số mũ là n-1. Kiểm tra: n=1 thì u_1 = 8*(1/2)^0 = 8 (Đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T05-0",
+    "kind": "math",
+    "title": "Giới hạn cơ bản của dãy số & Quy tắc chia cho lũy thừa bậc cao nhất",
+    "route": "topic/G11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0ef5bd2d4805d8faa9aee30e59e6a2f2be8b584cbcf5af4297a9b2163f7d018d",
+      "round": 1,
+      "retelling": "Để tính giới hạn khi n tiến tới vô cùng, mình chia cả tử và mẫu cho lũy thừa lớn nhất của mẫu để triệt tiêu biến số. Vì khi n rất lớn thì các phân số có mẫu là n đều tiến về 0, chỉ còn lại hệ số đầu.",
+      "application": "Ví dụ: Tính lim (4n + 1)/(2n). Chia cả tử và mẫu cho n, ta được (4 + 1/n)/(2). Khi n lớn, 1/n bằng 0, kết quả là 4/2 = 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c3de9409fb9aff4a51e63e14ff2024b89ef9b43d9b54bcbbdf8b967a86e2bf01",
+      "round": 3,
+      "retelling": "Để tính giới hạn phân thức khi n tiến tới vô cùng, ta phải chia cả tử và mẫu cho lũy thừa cao nhất của n. Cách này giúp triệt tiêu các biến số phức tạp, chỉ giữ lại hệ số của bậc cao nhất vì các phần tử khác sẽ tiến về 0.",
+      "application": "Ví dụ: Tính giới hạn của (4n + 2) / (2n + 1). Vì bậc cao nhất là n, ta chia cả tử và mẫu cho n, được (4 + 2/n) / (2 + 1/n). Khi n rất lớn, 2/n và 1/n gần bằng 0, nên kết quả là 4/2 = 2. Thử với n=100: (402)/(201) ≈ 2,0049, rất gần với 2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T05-1",
+    "kind": "math",
+    "title": "Giới hạn dãy chứa căn thức & Kỹ thuật nhân liên hợp",
+    "route": "topic/G11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "24e3170035589c0f1b22747c3e1144043db3da7a007c9ab59149494fb5cea973",
+      "round": 1,
+      "retelling": "Để tính giới hạn có căn, nếu là trừ nhau vô tận thì phải nhân liên hợp để khử bậc cao nhất, không được tách riêng. Em chia nhỏ ra: đầu tiên nhân lượng liên hợp để làm gọn tử số, sau đó mới chia cả tử và mẫu cho n.",
+      "application": "Ví dụ: $\\sqrt{n^2+6n}-n$. Nhân liên hợp: $(n^2+6n-n^2)/(\\sqrt{n^2+6n}+n) = 6n/(\\sqrt{n^2+6n}+n)$. Chia cho n: $6/(\\sqrt{1+6/n}+1) \\to 6/2 = 3$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "02f735dd2a9c4357c3ecfbc6d447388a5f575b6bfbf6b03cc0e957f0100cd9a7",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là khi gặp dạng vô định $\\infty - \\infty$ có căn thức, mình không được tính riêng từng cái vì sẽ ra kết quả sai. Phải dùng nhân liên hợp để biến nó thành phân số, rồi mới chia cho $n$ để triệt tiêu bậc cao nhất.",
+      "application": "Tính $\\lim_{n \\to \\infty} (\\sqrt{n^2+6n}-n)$. Nếu quên nhân liên hợp và lấy $\\infty-\\infty$ sẽ sai. Nhân liên hợp: $\\frac{6n}{\\sqrt{n^2+6n}+n} \\to \\frac{6}{1+1}=3$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T05-2",
+    "kind": "math",
+    "title": "Giới hạn dãy chứa lũy thừa aⁿ & Giới hạn vô cực",
+    "route": "topic/G11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0dd06f4bc923b89de19a33c905c93288ed7cd36f04632da757c874805f469273",
+      "round": 3,
+      "retelling": "Để tính giới hạn phân thức có lũy thừa, mình chia cả tử và mẫu cho cơ số lớn nhất mũ n. Vì các phân số nhỏ hơn 1 khi nâng lên lũy thừa vô hạn sẽ biến mất (bằng 0), giúp ta giữ lại phần số thực đơn giản.",
+      "application": "Xét dãy (3*2^n + 1) / (4*2^n + 5). Cơ số lớn nhất là 2. Chia cả tử và mẫu cho 2^n, ta được (3 + 1/2^n) / (4 + 5/2^n). Khi n tiến tới vô cực, 1/2^n và 5/2^n đều bằng 0. Vậy giới hạn là 3/4. Mình đã thử lại với n=10 để thấy kết quả rất gần 0.75.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "52ac09cfea4b400883b5fa8ffbb4172c3e4ce2d14d14523fa8c10f347825dd0a",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải tìm ra cái 'trùm' (cơ số lớn nhất) rồi chia hết cho nó để triệt tiêu lũy thừa. Vì khi n cực lớn, mấy cái nhỏ hơn sẽ biến mất về 0.",
+      "application": "Tính $\\lim_{n \\to \\infty} \\frac{3^n + 2^n}{4^n + 1}$. Chia cho $4^n$: $\\frac{(3/4)^n + (2/4)^n}{1 + (1/4)^n} \\to \\frac{0+0}{1+0} = 0$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T06-0",
+    "kind": "math",
+    "title": "Giới hạn hàm số tại một điểm & Khử dạng vô định 0/0",
+    "route": "topic/G11T06/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "c98bb81c32b5fa8c8e78f25efaef161f99fd8dbc6d86c555f8427c60c9d7c502",
+      "round": 3,
+      "retelling": "Để giải dạng 0/0, mình phải làm biến mất cái phần làm mẫu số bằng 0. Cách là phân tích đa thức thành nhân tử hoặc dùng nhân liên hợp để rút gọn hết phần chung đó rồi mới thay số vào.",
+      "application": "Mình thử ví dụ: tính giới hạn của (x^2 - 1) / (x - 1) khi x tiến tới 1. Thay trực tiếp vào ra 0/0. Mình tách tử thành (x-1)(x+1). Rút gọn cho (x-1) ở cả trên và dưới, còn lại x+1. Thay x=1 vào là được kết quả bằng 2. Thử lại với x=1,01 thì (1,01^2 - 1)/(1,01 - 1) = 0,0201 / 0,01 = 2,01, rất gần bằng 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "04ee2cdf6320275085a985c01eef388bb8975b0895065c36b4d1b54eb462ef23",
+      "round": 4,
+      "retelling": "Để khử dạng 0/0, ta phải tìm cách triệt tiêu nhân tử chung gây ra số 0 ở mẫu. Với đa thức, dùng phân tích thành nhân tử; với căn thức, dùng phương pháp nhân liên hợp để làm xuất hiện nhân tử chung rồi rút gọn.",
+      "application": "Với giới hạn (x² - 4) / (x - 2), khi x tiến tới 2, tử và mẫu đều bằng 0. Em phân tích tử thành (x - 2)(x + 2), rút gọn cho (x - 2) còn (x + 2). Thay x = 2 vào được kết quả là 4. Với giới hạn (√(x + 3) - 2) / (x - 1), em nhân cả tử và mẫu với liên hợp √(x + 3) + 2, tử trở thành (x + 3) - 4 = x - 1. Rút gọn cho (x - 1) còn 1 / (√(x + 3) + 2). Thay x = 1 vào được 1/4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T06-1",
+    "kind": "math",
+    "title": "Giới hạn một bên (x → x₀⁺, x → x₀⁻) & Giới hạn tại vô cực",
+    "route": "topic/G11T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "12292ba9f2a2b2e9cb63e38133cc95f610a6d73e9733b81d12b26ea51524497e",
+      "round": 1,
+      "retelling": "Để giới hạn tồn tại thì bên trái và bên phải phải bằng nhau. Khi x tiến về âm vô cực, mình phải nhớ x là số âm nên căn bậc hai của x bình phương phải thêm dấu trừ vào trước x để không bị sai kết quả.",
+      "application": "Ví dụ: lim(x -> -∞) √(x²+1)/x. Vì x âm nên tử là -x√(1+1/x²). Chia cho x ta được -√1 = -1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "40319c7d243d751b2c11ff31e650c10543ee3cdfd42bcecb5c6f0db157e803dc",
+      "round": 1,
+      "retelling": "Giới hạn tồn tại khi hai bên bằng nhau. Khi x tiến về âm vô cùng, phải nhớ căn bậc hai của x bình phương là trị tuyệt đối, nên phải thêm dấu trừ trước x để đưa nó ra khỏi căn.",
+      "application": "Tính lim(x→-∞) √(4x²+x)/(x-1). Nếu quên dấu âm sẽ ra +2, nhưng vì x < 0 nên kết quả đúng là -2. Kiểm tra bằng cách thử x = -1000.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T06-2",
+    "kind": "math",
+    "title": "Hàm số liên tục tại một điểm & Ứng dụng chứng minh có nghiệm",
+    "route": "topic/G11T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8afacf1bccf14a7ee66c8f1b5bf9c539b98f4b97e4b3f5f40890ccdd0ab507bc",
+      "round": 5,
+      "application": "Để hàm số liên tục tại x = 3, mình phải kiểm tra đủ 3 điều kiện. Đầu tiên, giá trị tại điểm đó là f(3) = m. Thứ hai, mình tính giới hạn khi x tiến dần đến 3: (x^2 - 9)/(x - 3) rút gọn thành x + 3, nên giới hạn bằng 3 + 3 = 6. Cuối cùng, để liên tục thì giới hạn phải bằng giá trị tại điểm đó, tức là m = 6. Vậy với m = 6, hàm số sẽ liên tục tại x = 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a7862b114a8fe6bc661e97ce68203cc6bb80e6762bf2f79665c127a373c428ad",
+      "round": 4,
+      "retelling": "Để hàm số liên tục tại x = 3, giới hạn của hàm số khi x tiến tới 3 phải bằng giá trị của hàm số tại điểm đó. Cách làm là rút gọn biểu thức rồi tính giới hạn.",
+      "application": "Với đề bài cho, khi x khác 3, ta có f(x) = (x - 3)(x + 3) / (x - 3) = x + 3. Giới hạn của x + 3 khi x tiến tới 3 là 3 + 3 = 6. Vì đề bài cho f(3) = m, nên để liên tục thì m phải bằng 6. Em thử lại với số nhỏ: nếu x = 2.99 thì f(x) ≈ 5.99, tiến sát về 6.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-33",
+    "kind": "skill",
+    "title": "Một giá trị bị khuyết trên đồ thị",
+    "route": "topic/G11T06/practice/skill-11-33",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "60c53b40901280c4ee6412bca8e1ef58482032a4de6bc0d9d9f24a79262c8b29",
+      "round": 1,
+      "retelling": "Để hàm liên tục, mình phải lấp chỗ trống bằng giá trị giới hạn. Đầu tiên, mình rút gọn biểu thức để mất mẫu số rồi mới tính giới hạn. Với nồng độ, mình chỉ cần xem cái phần phân số biến mất khi thời gian rất lớn.",
+      "application": "Ví dụ: h(x) = (x-1)/(x-1). Khi x tiến tới 1, h(x)=1. Vậy gán h(1)=1 để liên tục. Với nồng độ C(t) = 3 + 1/t, khi t lớn, C(t) tiến tới 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f98545f99caa9f88997ee2cc3a7846310a0245f4ca5060d02c5f9491ec5ca7ac",
+      "round": 1,
+      "retelling": "Để hàm liên tục, mình phải lấp đầy cái lỗ trên đồ thị bằng cách cho giá trị tại điểm đó bằng giới hạn của nó. Vì nếu không bằng nhau, đồ thị sẽ bị đứt đoạn.",
+      "application": "Ví dụ $f(x) = (x^2-9)/(x-3)$. Giới hạn là $3+3=6$. Lỗi hay mắc là quên rút gọn mà thay $x=3$ vào ngay, ra $0/0$. Sửa bằng cách phân tích $(x-3)(x+3)$ rồi triệt tiêu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T07-0",
+    "kind": "math",
+    "title": "Lũy thừa với số mũ thực & Điều kiện cơ số",
+    "route": "topic/G11T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "93581c19e7b3f37a8de8155bd17df080b5c1bb6018742776d5b6a73e9b4b7eb9",
+      "round": 4,
+      "retelling": "Để giải bài này, mình cần đưa tất cả các căn thức về dạng lũy thừa với cùng cơ số a. Sau đó, mình áp dụng quy tắc cộng và trừ số mũ để rút gọn biểu thức.",
+      "application": "Với P = a^(1/3) * √a / ⁶√(a⁵), mình đổi √a thành a^(1/2) và ⁶√(a⁵) thành a^(5/6). Tính số mũ là: 1/3 + 1/2 - 5/6. Quy đồng mẫu số là 6, ta có: 2/6 + 3/6 - 5/6 = 0. Vậy P = a⁰ = 1. Mình đã thử lại bằng cách lấy 1/3 + 1/2 = 5/6, rồi 5/6 - 5/6 = 0, kết quả vẫn là 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f006aed0bb1659415faaa09c6f86e03df70ac1f4d71e141a3e92991957589412",
+      "round": 4,
+      "retelling": "Chuyển hết các căn thức về dạng lũy thừa với cơ số a để dễ tính toán. Quy tắc là nhân thì cộng số mũ, chia thì trừ số mũ. Vì số mũ không nguyên nên bắt buộc a > 0.",
+      "application": "Để rút gọn P, mình đưa √a thành a^(1/2) và căn bậc 6 của a^5 thành a^(5/6). Tính số mũ là: 1/3 + 1/2 - 5/6. Quy đồng mẫu số là 6, ta có 2/6 + 3/6 - 5/6 = 0. Vậy P = a^0 = 1. Mình thử lại với a = 8: 8^(1/3) * √8 / ⁶√(8^5) = 2 * 2√2 / (8^5)^(1/6) = 4√2 / 8^(5/6) = 4√2 / (2^3)^(5/6) = 4√2 / 2^(15/6) = 4√2 / 2^(5/2) = 4√2 / (4√2) = 1. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T07-1",
+    "kind": "math",
+    "title": "Hàm số mũ y = aˣ (a > 0, a ≠ 1): Đồ thị & Tính đơn điệu",
+    "route": "topic/G11T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ebc2dd3d307c529988f73ad125aef815ddb6dd9c77806b520f4590559b36ff17",
+      "round": 2,
+      "retelling": "Ý chính là nắm vững tính đơn điệu của hàm số mũ dựa vào cơ số $a$. Cách làm: So sánh cơ số với 1 trước, sau đó mới so sánh số mũ. Vì nếu $a > 1$ thì giữ nguyên chiều, còn $0 < a < 1$ thì phải đảo ngược chiều bất đẳng thức.",
+      "application": "Ví dụ: So sánh $0,4^2$ và $0,4^3$. Vì cơ số $0,4 < 1$ nên hàm số nghịch biến. Do $2 < 3$ nên $0,4^2 > 0,4^3$. Thử lại: $0,16 > 0,064$ (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4808689ba5cd1a519668e87bceff26d10a48918b06a1bb8656bde56844803694",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhìn xem cơ số lớn hơn hay nhỏ hơn 1. Nếu cơ số nhỏ hơn 1 thì hàm số đi xuống (nghịch biến), nên số mũ càng lớn thì giá trị càng nhỏ, phải đổi chiều bất đẳng thức.",
+      "application": "Ví dụ: So sánh 0,5^3 và 0,5^2,5. Vì 0,5 < 1 và 3 > 2,5 nên 0,5^3 < 0,5^2,5. Lỗi hay mắc là quên đổi chiều, kết quả sai sẽ là 0,5^3 > 0,5^2,5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T07-2",
+    "kind": "math",
+    "title": "Mô hình tăng trưởng mũ & Lãi suất kép thực tế",
+    "route": "topic/G11T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1a686832e76d0f34f7b5943cbab10b7e7c66f1304742b3a6816e32753b0d3246",
+      "round": 2,
+      "retelling": "Ý chính là tiền lãi mỗi kỳ sẽ được cộng dồn vào vốn để tính lãi cho kỳ sau. Cách làm là xác định đúng số vốn ban đầu, tỉ lệ tăng trưởng và số kỳ, sau đó dùng lũy thừa. Vì nếu không cộng dồn (lãi đơn) thì số tiền nhận được sẽ ít hơn.",
+      "application": "Mình tự lấy ví dụ nhỏ: Gửi 2 đồng, lãi kép 100% mỗi kỳ (tức là gấp đôi), sau 3 kỳ. Công thức: A = 2 * (1 + 1)^3 = 2 * 2^3 = 16 đồng. Mình kiểm tra lại: Kỳ 1 có 4 đồng, kỳ 2 có 8 đồng, kỳ 3 có 16 đồng. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c3cc00e9596c6989e5c93762b329c0a0dd7ed99f43d5b0e86b29ae0629993374",
+      "round": 1,
+      "retelling": "Cái quan trọng là lãi kép nó 'lãi mẹ đẻ lãi con', mỗi kỳ tiền lãi lại cộng vào vốn để tính tiếp. Phải nhớ đổi % ra số thập phân và đơn vị thời gian phải khớp nhau thì mới đúng.",
+      "application": "Nếu lỡ lấy r = 6 thay vì 0,06 thì kết quả sẽ bị vọt lên cực lớn. Em phải kiểm tra lại: 100 * (1,06)^5 ≈ 133,82 triệu. Nếu là lãi đơn chỉ được 130 triệu thôi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T08-0",
+    "kind": "math",
+    "title": "Định nghĩa Logarit & Các quy tắc biến đổi logarit",
+    "route": "topic/G11T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3128723c03d10fd6f42762a431b34e767e442d5205fb5dec5f2334eb6ea0b4d7",
+      "round": 2,
+      "retelling": "Logarit là tìm số mũ. Quy tắc chính là: tích thành tổng, thương thành hiệu, và đưa số mũ ra ngoài. Cần lưu ý không được tách tổng thành tổng logarit.",
+      "application": "Ví dụ: Tính $P = \\log_2(4) - \\log_2(2) + \\log_3(9)$. Bước 1: $\\log_2(4/2) = \\log_2(2) = 1$. Bước 2: $\\log_3(3^2) = 2$. Vậy $P = 1 + 2 = 3$. Mình thử lại: $2^1=2$ và $3^2=9$, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e2c127b837790c44fbdc59cb2be1e5a8f27832fee580af9c1de867f7ea936997",
+      "round": 1,
+      "retelling": "Logarit thực chất là tìm số mũ. Cái quan trọng nhất là quy tắc biến đổi: tích thành tổng, thương thành hiệu và cách đổi cơ số để đưa về cùng một loại. Phải nhớ kỹ là chỉ có tích mới tách được, không được tách phép cộng.",
+      "application": "Tính P = log2(10) - log2(5) + log3(27). Bước 1: log2(10/5) = log2(2) = 1. Bước 2: log3(3^3) = 3. Kết quả P = 4. Lỗi hay mắc là tách log2(10+5) thành log2(10)+log2(5), mình phải giữ nguyên vì đây là phép cộng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T08-1",
+    "kind": "math",
+    "title": "Hàm số logarit y = log_a(x) & Tìm tập xác định",
+    "route": "topic/G11T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e903564ccde79205c6fc130ba3b84c7b266733c18ecee36b77a92e848e661e3a",
+      "round": 2,
+      "retelling": "Ý chính là biểu thức trong logarit phải luôn dương (> 0). Cách làm là đặt điều kiện cho biểu thức đó và giải bất phương trình. Vì số 0 không có logarit nên ta không được lấy dấu bằng.",
+      "application": "Ví dụ khác: Tìm tập xác định của y = log₃(x - 2). Ta cho x - 2 > 0, suy ra x > 2. Vậy D = (2; +∞). Thử lại với x = 3: log₃(3-2) = log₃(1) = 0 (thỏa mãn). Nếu x = 2 thì log₃(0) không xác định.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ed663f030a7492171e897e6f22c60ded2f6778ece7336e5e0c1969b082fa3dfc",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là cái nằm trong logarit phải lớn hơn 0, không được bằng 0 hay âm vì nó không tồn tại. Vì vậy mình phải giải bất phương trình để tìm khoảng đúng.",
+      "application": "Ví dụ $y = \\log_2(x-5)$. Lỗi là lấy $x-5 \\ge 0$. Sửa lại: $x-5 > 0 \\Rightarrow x > 5$. Kết quả $D = (5; +\\infty)$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T08-2",
+    "kind": "math",
+    "title": "Giải phương trình mũ & phương trình logarit cơ bản",
+    "route": "topic/G11T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "51a2c6f482d3c95f8c94a4263475c9aeafd952eec2cd82f692f704338e1195cf",
+      "round": 3,
+      "retelling": "Để giải phương trình mũ, mình đưa về cùng cơ số rồi cho hai số mũ bằng nhau. Với logarit, quan trọng nhất là phải đặt điều kiện cho biểu thức trong log luôn dương trước khi tính toán để tránh lấy nhầm nghiệm lạ.",
+      "application": "Mình thử giải: 3^(x-1) = 9. Vì 9 = 3^2 nên x-1 = 2, suy ra x = 3. Với logarit: log_2(x) = 3. Điều kiện là x > 0. Ta có x = 2^3 = 8 (thỏa mãn). Mình nhớ phải kiểm tra điều kiện ngay từ đầu.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c7506f5b70ac3ccbb55989d37dfa5657097902b631941305d62469972effd9ba",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phải đặt điều kiện cho biểu thức trong logarit phải dương. Vì nếu không, mình sẽ tính ra nghiệm 'ảo' không hợp lệ. Với phương trình mũ, cứ đưa về cùng cơ số rồi cho hai số mũ bằng nhau là xong.",
+      "application": "Giải $\\log_2(x-1) + \\log_2(x+1) = 3$. Lỗi hay mắc là quên điều kiện $x>1$, dễ chọn nhầm $x=-3$. Kiểm tra lại: $\\log_2(-3-1)$ không tồn tại nên loại. Kết quả đúng là $x=3$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-41",
+    "kind": "skill",
+    "title": "Dùng logarit tìm số chu kỳ",
+    "route": "topic/G11T08/practice/skill-11-41",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8efe34b20e4b69dc639b0e6a8705e17468ec7987f607cffee857cc96fc75fd12",
+      "round": 4,
+      "retelling": "Để tìm thời điểm chất giảm xuống dưới 10 mg, mình lập hàm M(t) = 80 * (1/2)^(t/3). Vì mỗi 3 giờ khối lượng giảm một nửa nên tại t=9, khối lượng đúng bằng 10 mg. Để nhỏ hơn 10, thời gian phải lớn hơn 9 giờ. Với câu tìm 30 mg, mình dùng logarit để giải phương trình (1/2)^(t/3) = 3/8.",
+      "application": "Mình tính lại: tại t=9, M(9) = 80 * (1/2)^3 = 80 * 1/8 = 10 mg. Vậy t > 9 là đúng. Với câu 3, mình đổi 16^(-3/4) thành 1 / (căn bậc 4 của 16) mũ 3. Căn bậc 4 của 16 là 2, nên kết quả là 1 / 2^3 = 1/8.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0575f264a4031c7d3f567d67b19e26a4ebc32bd9ee3ef819ac21890a1530e47a",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải hiểu hàm giảm dần theo kiểu mỗi 3 giờ giảm một nửa nên số mũ là t/3. Vì cơ số nhỏ hơn 1 nên khi giải bất phương trình phải cẩn thận đổi chiều dấu.",
+      "application": "Lỗi hay gặp là quên đổi chiều khi lấy log cơ số < 1. Ví dụ: (1/2)^(t/3) < (1/2)^3 thì t/3 > 3, suy ra t > 9. Nếu không đổi sẽ ra kết quả sai là t < 9.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T09-0",
+    "kind": "math",
+    "title": "Định nghĩa đạo hàm & Bảng đạo hàm các hàm sơ cấp cơ bản",
+    "route": "topic/G11T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f7d3fde2a72dd5ba09ad41bb0f78a249601b36b2d671e68b37473480931180a0",
+      "round": 4,
+      "retelling": "Đạo hàm là tốc độ thay đổi tức thời. Cách làm là lấy đạo hàm từng số hạng của đa thức và căn thức, sau đó cộng lại. Vì hằng số không thay đổi nên đạo hàm bằng 0.",
+      "application": "Với y = 3x⁴ - 2x² + 5x - 7 + √x, mình tính: (3x⁴)' là 12x³, (-2x²)' là -4x, (5x)' là 5, (-7)' là 0 và (√x)' là 1/(2√x). Kết quả cuối cùng là y' = 12x³ - 4x + 5 + 1/(2√x). Mình đã kiểm tra lại dấu trừ của x² và số 0 của hằng số.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ad8726d91dc4df9f096b1dcbb0de0ce55d04814ca7d236b7052f4d451dba2afd",
+      "round": 4,
+      "retelling": "Đạo hàm là tốc độ thay đổi tức thời. Cách làm là lấy đạo hàm từng số hạng rồi cộng lại. Cần lưu ý hằng số bằng 0 và dấu âm của cos x.",
+      "application": "Mình tính lại y = 3x⁴ - 2x² + 5x - 7 + √x. Đạo hàm là: 3 lần 4x³ trừ 2 lần 2x cộng 5 cộng 1 trên 2 căn x. Kết quả là y' = 12x³ - 4x + 5 + 1/(2√x). Thử với x = 1: y(1) = 3-2+5-7+1 = 0. y'(1) = 12-4+5+0.5 = 13.5. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T09-1",
+    "kind": "math",
+    "title": "Ý nghĩa hình học của đạo hàm & Phương trình tiếp tuyến",
+    "route": "topic/G11T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8aa01f3167f4e01e71a517dde3ed08d7de382a2e9ba30e21684f70019b8fd549",
+      "round": 1,
+      "retelling": "Đạo hàm là độ dốc của đường tiếp tuyến. Muốn viết phương trình, mình cần tìm tọa độ điểm M và hệ số k. Mình chia làm 3 bước: tính y₀, tính k rồi lắp vào công thức. Vì mình hay quên nên phải nhớ kỹ k là số cụ thể chứ không phải là cái biểu thức đạo hàm.",
+      "application": "Ví dụ: Cho y = x² tại x₀ = 1. Tung độ y₀ = 1² = 1. Đạo hàm y' = 2x, hệ số k = 2(1) = 2. Phương trình là y = 2(x - 1) + 1 => y = 2x - 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e9cc6399c4cf99af6d7ec30e76b6caf7078685272a9f71e86d0bbdcf5414c723",
+      "round": 1,
+      "retelling": "Đạo hàm chính là độ dốc của đường tiếp tuyến tại một điểm. Muốn viết phương trình tiếp tuyến, mình cần tìm tọa độ điểm đó và tính hệ số góc bằng cách thay x vào đạo hàm.",
+      "application": "Tính tiếp tuyến y = x^2 + 1 tại x=1. Tính y(1)=2, y'=2x, k=y'(1)=2. PT: y=2(x-1)+2 => y=2x. Lỗi hay quên tính y0, mình phải nhớ thay x vào hàm gốc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T09-2",
+    "kind": "math",
+    "title": "Đạo hàm cấp hai & Ý nghĩa trong nhận diện độ cong",
+    "route": "topic/G11T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f1a34861b5570f2a5f3547de71782bf619e0bdff77f0b64f27ee92cc730a85d6",
+      "round": 1,
+      "retelling": "Đạo hàm cấp hai là đạo hàm của đạo hàm một. Đầu tiên mình tính y' trước, rút gọn lại rồi mới tính tiếp y''. Nó giúp biết độ dốc thay đổi thế nào. Ví dụ: y = x² + 5x. Đạo hàm lần một là 2x + 5, lần hai là 2.",
+      "application": "Ví dụ khác: y = 3x³ + 2x. Bước 1: y' = 9x² + 2. Bước 2: y'' = 18x. Kết quả là 18x.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "43a907c70f0f3a770fcf3a1314d20932bff571045564716107a5553574fb0832",
+      "round": 1,
+      "retelling": "Đạo hàm cấp hai là lấy đạo hàm của đạo hàm cấp một. Nó quan trọng vì giúp mình biết độ dốc thay đổi nhanh hay chậm, dùng để tìm cực trị.",
+      "application": "Tính y = sin(2x) + x³. Lần đầu y' = 2cos(2x) + 3x². Lần hai y'' = -4sin(2x) + 6x. Nếu quên nhân số 2 ở cos(2x) sẽ sai kết quả.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-57",
+    "kind": "skill",
+    "title": "Từ vận tốc trung bình tới gia tốc",
+    "route": "topic/G11T09/practice/skill-11-57",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f2a169e3c7849dc4af9aca696e6c54518ba62bbc3d9a574742bf4c22c08bd1cf",
+      "round": 2,
+      "retelling": "Ý chính là tìm vận tốc và gia tốc từ quãng đường bằng cách lấy đạo hàm. Cách làm là dùng công thức giới hạn để tìm đạo hàm bậc nhất (vận tốc), rồi đạo hàm bậc hai (gia tốc). Vì đạo hàm cho biết sự thay đổi tức thời của đại lượng.",
+      "application": "Ví dụ: Với s(t) = t², vận tốc v(t) = 2t, gia tốc a(t) = 2. Tại t = 2, s(2) = 4 và v(2) = 4. Phương trình tiếp tuyến là y = 4 + 4(t - 2) = 4t - 4. Mình đã thử lại với s(t) = t³ tại t = 1 để chắc chắn cách làm đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "57b2f43f766904b348056329036688e26794b67005c0d25a0e297a648eef8fb8",
+      "round": 1,
+      "retelling": "Để tìm vận tốc tức thời, mình lấy hiệu quãng đường chia cho biến thiên thời gian rồi cho h tiến về 0. Vận tốc là đạo hàm của quãng đường, còn gia tốc là đạo hàm của vận tốc. Với hàm $s(t)=t^2$, đạo hàm lần lượt là $2t$ và $2$.",
+      "application": "Tính tiếp tuyến tại $t=2$: $s(2)=4, v(2)=4 → y = 4 + 4(x-2)$. Lỗi hay gặp là quên trừ $t^2$, phải khai triển $(t+h)^2 = t^2+2th+h^2$ rồi mới triệt tiêu được $t^2$. Kết quả vẫn là $v(t)=2t$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T09-workshop",
+    "kind": "workshop",
+    "title": "Đạo hàm cho hệ số góc tiếp tuyến",
+    "route": "topic/G11T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "10b18f9da945d9e51ec9f96b0bb90337729da606f504d497fabaaf78d75264d7",
+      "round": 1,
+      "retelling": "Để tìm độ dốc, mình phải lấy đạo hàm trước vì đạo hàm chính là hệ số góc. Sau đó mới thay x vào để ra con số cụ thể. Vì mình hay quên nên cứ nhớ: Đạo hàm -> Thay số -> Ra độ dốc.",
+      "application": "Ví dụ y = x². Muốn tìm độ dốc tại x = 1? Đạo hàm là y' = 2x. Thay x = 1 vào, độ dốc là 2. Giống như cái cầu trượt, càng dốc thì đạo hàm càng lớn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e494d6fb595010faa627478a5059b3a07bbc7c81011a85d7b5ccce48360c001f",
+      "round": 1,
+      "retelling": "Để tìm độ dốc của đường tiếp tuyến, mình phải lấy đạo hàm của hàm số rồi thay giá trị x vào. Cái quan trọng nhất là đạo hàm cho biết độ dốc (hệ số góc), còn muốn viết phương trình thì phải có cả tọa độ điểm đó nữa.",
+      "application": "Ví dụ y = x², tại x = 3, đạo hàm y' = 2x nên hệ số góc là 6. Lỗi hay mắc là quên không tính tung độ y=9 mà lấy luôn x=3. Sửa lại: Điểm là (3,9), phương trình là y - 9 = 6(x - 3).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T10-0",
+    "kind": "math",
+    "title": "Vận tốc trung bình và vận tốc tại một thời điểm",
+    "route": "topic/G11T10/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "08a4c16b1a27d1a5b8d8921596c4e602b71616fdbe2de8a18e928eef7b457a9d",
+      "round": 3,
+      "retelling": "Vận tốc tức thời là đạo hàm của tọa độ, còn dừng lại là khi vận tốc bằng 0. Mình phải lấy đạo hàm trước rồi mới giải phương trình để tránh nhầm với việc tìm vị trí gốc.",
+      "application": "Xét s(t) = t^2 - 4t. Vận tốc là v(t) = 2t - 4. Tại t = 3s, vận tốc là v(3) = 2(3) - 4 = 2 m/s. Vật dừng khi 2t - 4 = 0, tức là tại t = 2s. Thử lại: tại t=2, đạo hàm bằng 0 nên vật đứng yên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "46e36118616a1ed1b12590169b9fdc4ca9a7558290a5a878327ee91d7eb17bd2",
+      "round": 3,
+      "retelling": "Vận tốc tức thời là đạo hàm của tọa độ s(t). Để tìm thời điểm dừng lại, ta phải cho vận tốc v(t) bằng 0 chứ không phải tọa độ bằng 0.",
+      "application": "Xét vật có s(t) = t^2 - 4t. Vận tốc là v(t) = 2t - 4. Tại t = 1s, vận tốc là v(1) = 2(1) - 4 = -2 m/s (vật đang lùi). Vật dừng lại khi 2t - 4 = 0, tức là tại t = 2s. Thử lại: tại t=2, đạo hàm của t^2-4t chính là 0.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T10-1",
+    "kind": "math",
+    "title": "Gia tốc tức thời a(t) = v′(t) = s″(t) & Đọc chuyển động",
+    "route": "topic/G11T10/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "3b6c316487aed60e924128acb342b9817adbb303562415d7b42b545d75464286",
+      "round": 5,
+      "application": "Để giải bài này, mình làm từng bước như sau nhé: Đầu tiên, mình tìm vận tốc bằng cách lấy đạo hàm của quãng đường s(t) = 20t - 2t². Ta được v(t) = 20 - 4t (m/s). Để biết khi nào xe dừng hẳn, mình cho vận tốc bằng 0: 20 - 4t = 0. Giải ra ta được t = 5 giây. Tiếp theo, mình tính gia tốc bằng cách lấy đạo hàm của vận tốc v(t). Ta có a(t) = -4 (m/s²). Kết quả là: Xe dừng hẳn sau 5 giây và gia tốc lúc phanh là -4 m/s².",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3136a8500481e1869fcdef142a4345a36eea3a9a2860a04ce880d7198f4df055",
+      "round": 5,
+      "application": "Để biết khi nào xe dừng hẳn, mình lấy đạo hàm quãng đường s(t) = 20t - 2t^2 để tìm vận tốc v(t). Ta có v(t) = 20 - 4t. Xe dừng khi vận tốc bằng 0, nên 20 - 4t = 0, suy ra t = 5 giây. Tiếp theo, mình lấy đạo hàm của vận tốc để tìm gia tốc: a(t) = (20 - 4t)' = -4 m/s^2. Vậy xe dừng hẳn sau 5 giây và gia tốc lúc phanh là -4 m/s^2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T10-2",
+    "kind": "math",
+    "title": "Tốc độ biến thiên trong vật lý, kinh tế & sinh học",
+    "route": "topic/G11T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "040b9748db1baddc8f6d5f7151bd309bf991026d7fc89b26f6fc2bbf34cb1a73",
+      "round": 4,
+      "retelling": "Đạo hàm là tốc độ thay đổi tức thời. Để tìm tốc độ tăng trưởng, phải tính đạo hàm của hàm số trước rồi mới thay giá trị thời gian vào.",
+      "application": "Để tính tốc độ tăng trưởng vi khuẩn tại thời điểm t = 10 giờ, mình không thay trực tiếp vào hàm N(t). Đầu tiên, mình tính đạo hàm để tìm hàm tốc độ: N'(t) = 100t - 3t². Sau đó, mình mới thay t = 10 vào biểu thức này: 100 nhân 10 trừ đi 3 nhân 100, kết quả là 700 vi khuẩn mỗi giờ. Việc tính đạo hàm trước giúp mình biết được tốc độ tại đúng thời điểm đó chứ không phải tổng số lượng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9eb6188a1c628694d4f292b3d17624d8e97543d0d9c5d0947ed077bdc42e3fe6",
+      "round": 1,
+      "retelling": "Tốc độ biến thiên là việc xem một cái gì đó thay đổi nhanh hay chậm tại đúng một thời điểm. Nó giống như nhìn vào đồng hồ tốc độ xe máy vậy. Quan trọng là phải lấy đạo hàm trước rồi mới thay số vào, chứ không phải lấy số lượng tổng rồi chia cho thời gian.",
+      "application": "Ví dụ: N(t) = 1000 + 50t² - t³. Nếu tính lúc t=10, mình dễ nhầm lấy N(10) = 1000 + 50(100) - 1000 = 5000. Nhưng phải tính đạo hàm N'(t) = 100t - 3t² rồi mới thay vào: 100(10) - 3(100) = 700.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T11-0",
+    "kind": "math",
+    "title": "Đường thẳng và mặt phẳng trong không gian — Giao tuyến & Giao điểm",
+    "route": "topic/G11T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dda8fef1aa6987eba1f2a2eb9a2c2bc73b870d6e38b1bbd15baa86930398f882",
+      "round": 2,
+      "retelling": "Để tìm giao tuyến của hai mặt phẳng, mình cần tìm 2 điểm chung. Cách làm là xác định điểm chung đầu tiên (thường là đỉnh), sau đó tìm điểm chung thứ hai bằng cách kéo dài các đường thẳng nằm trong cùng một mặt phẳng cho đến khi chúng cắt nhau.",
+      "application": "Ví dụ: Cho hình chóp S.ABCD, đáy ABCD có AB cắt CD tại E. Giao tuyến của (SAB) và (SCD) là SE vì S là điểm chung đầu tiên, còn E là điểm chung thứ hai do E thuộc cả AB và CD.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "61e6c77565bb64c95780429164c112d37b935be8cc3e8e46d3fe8e8abea34605",
+      "round": 1,
+      "retelling": "Muốn tìm giao tuyến của hai mặt phẳng, mình phải tìm ít nhất 2 điểm chung. Vì một đường thẳng được xác định bởi 2 điểm. Ví dụ: (SAB) và (SCD) có chung đỉnh S, rồi kéo dài AB và CD cắt nhau tại E thì SE là giao tuyến.",
+      "application": "Lỗi hay gặp là tưởng hai đường thẳng chéo nhau sẽ cắt nhau. Mình phải kiểm tra xem chúng có cùng nằm trên một mặt phẳng không. Ví dụ: Nếu AB và CD không cùng nằm trên đáy ABCD thì không thể lấy điểm E.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T11-1",
+    "kind": "math",
+    "title": "Quan hệ song song trong không gian (đường // đường, đường // mặt, mặt // mặt)",
+    "route": "topic/G11T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0b06d23ed9f5a10d79fe5d3808369132ef77a2633c48f87afab33e3dabdbe2d5",
+      "round": 4,
+      "retelling": "Để chứng minh đường thẳng song song với mặt phẳng, mình cần tìm một đường thẳng nằm trên mặt phẳng đó mà đường thẳng đang xét song song với nó. Vì đường thẳng đó không nằm trong mặt phẳng nên nó sẽ song song với cả mặt phẳng.",
+      "application": "Xét tam giác SAB, vì M và N là trung điểm nên MN là đường trung bình, suy ra MN // AB. Do đáy ABCD là hình bình hành nên AB // CD. Vì CD nằm trong mặt phẳng (SCD) và MN // CD, đồng thời MN không nằm trong (SCD) nên MN // (SCD). Mình đã kiểm tra lại: MN song song với CD là chìa khóa để kết nối với mặt phẳng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1be5014d56068c9dc61fa18cca0e254c8465c4f5399d10c40b1ea7e1fa0d4e41",
+      "round": 3,
+      "retelling": "Để chứng minh đường thẳng song song với mặt phẳng, mình cần tìm một đường thẳng nằm trong mặt phẳng đó mà đường thẳng đang xét song song với nó. Cách làm là: Tìm quan hệ song song giữa các cạnh của đáy và các đoạn trung bình.",
+      "application": "Xét hình chóp S.ABCD đáy là hình bình hành, M, N là trung điểm SA, SB. Trong tam giác SAB, MN là đường trung bình nên MN // AB. Vì ABCD là hình bình hành nên AB // CD. Mà CD nằm trong mặt phẳng (SCD), nên MN // CD. Vì MN không nằm trong (SCD) và song song với CD nên MN // (SCD).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T11-2",
+    "kind": "math",
+    "title": "Phép chiếu song song & Hình biểu diễn hình không gian",
+    "route": "topic/G11T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d21ff4dbc508c6280809cb78a872ca9a6d3f656db8ef65001da2a4d9903d2609",
+      "round": 1,
+      "retelling": "Để vẽ hình, mình phải nhớ là phép chiếu giữ nguyên tính song song và thứ tự điểm, nhưng làm méo góc và độ dài. Lý do là vì mình đang ép một vật 3D lên mặt phẳng 2D nên nó bị biến dạng.",
+      "application": "Ví dụ: Vẽ cái hộp bút hình chữ nhật. Mình vẽ đáy là hình bình hành vì góc vuông bị lệch khi nhìn nghiêng. Kết quả: Hình biểu diễn là hình bình hành.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c48a8555e1862a0aa4982002824b06531fedaa1a79b2ad4a6cc0cc9c59772612",
+      "round": 2,
+      "retelling": "Ý chính là phép chiếu song song bảo toàn tính song song nhưng không bảo toàn góc vuông. Cách làm là xác định các cặp cạnh đối song song trước khi vẽ. Vì trên mặt phẳng, góc 90 độ thường bị biến dạng thành góc nhọn hoặc tù.",
+      "application": "Ví dụ: Hình vuông ABCD có AB // CD. Khi chiếu lên mặt phẳng, vì AB và CD vẫn song song nên đáy ABCD phải là hình bình hành. Nếu vẽ đáy là hình chữ nhật thì sai vì góc vuông bị biến dạng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-68",
+    "kind": "skill",
+    "title": "Dùng mô hình hộp để lập luận về song song",
+    "route": "topic/G11T11/practice/skill-11-68",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7c0dc72c017ea6af524406d8d1a807524a9c5d7c571d746e1d89ed57a2ae2d0c",
+      "round": 4,
+      "retelling": "Để tìm giao tuyến, mình tìm hai điểm chung của hai mặt phẳng. Vì AB nằm trên cả hai mặt nên giao tuyến là chính nó. Để chứng minh song song, mình dùng quy tắc: nếu một đường thẳng nằm trong mặt này và song song với đường thẳng khác trong mặt kia thì nó song song với cả mặt đó. Với tỉ lệ 1/3, vì ba mặt phẳng song song cắt các cạnh đứng nên theo định lí Ta-lét, các đoạn thẳng trên cạnh đứng phải tỉ lệ với nhau.",
+      "application": "Mình kiểm tra lại: Giao tuyến của (ABB') và (ABCD) là AB. Vì AB song song với A'B' (nằm trong mặt trên) nên AB song song với mặt trên (A'B'C'D'). Với chiều cao chia làm 3 phần bằng nhau, các cạnh đứng AA', BB', CC', DD' đều bị cắt bởi các mặt phẳng song song tại các điểm cách đáy một khoảng bằng 1/3 tổng chiều cao. Mình thử lại với số: nếu chiều cao là 3cm, các điểm cắt sẽ ở vị trí 1cm từ đáy.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d610ef4613493305eacbf89039b23e72f76c68510d48478f29e0cd8fdd430b01",
+      "round": 1,
+      "retelling": "Để tìm giao tuyến, mình phải tìm 2 điểm chung của 2 mặt. Quan trọng là phải xem đường thẳng có nằm trong mặt đó không để biết nó song song hay chéo nhau. Ví dụ: AB // A'B' nên AB // mặt trên.",
+      "application": "Lỗi hay mắc là bảo AB cắt CC' vì nhìn giống nhau. Sửa: Kiểm tra đồng phẳng, AB và CC' không cùng nằm trên 1 mặt nên chúng chéo nhau.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-87",
+    "kind": "skill",
+    "title": "Đọc ba hình chiếu của một chiếc hộp",
+    "route": "topic/G11T11/practice/skill-11-87",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "67948493b1357f23f2a9435ad241f7aa4a52eda373bc7171b2ee6056e7b90b94",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải chia nhỏ ra: đầu tiên là chọn đúng cặp số cho 3 mặt (dài x rộng, dài x cao, rộng x cao). Sau đó nhớ quy tắc chiếu thẳng xuống thì hình dáng vẫn giữ nguyên nhưng vị trí thay đổi. Cuối cùng là đường tròn nghiêng sẽ biến thành hình elip.",
+      "application": "Ví dụ cái hộp bút: dài 10cm, rộng 5cm, cao 2cm. Hình chiếu trên là 10x5, trước là 10x2, bên là 5x2. Đường tròn nghiêng trên nắp sẽ thành elip khi nhìn từ trước.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8d41420796c1b849073818418f8ddee1b1f60a2f44a0dc2dda29b80f035ea755",
+      "round": 1,
+      "retelling": "Cái chính là phải chọn đúng cặp số cho từng hướng nhìn. Vì mỗi hướng chỉ thấy 2 chiều (dài-rộng, dài-cao, rộng-cao). Ví dụ hộp 6x4x3 thì nhìn từ trên là 6x4.",
+      "application": "Lỗi hay sai là nhầm chiều cao với chiều rộng. Nếu tính trước là 6x3 mà ghi 6x4 là sai. Kiểm tra lại bằng cách cộng các cạnh xem có khớp không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-128",
+    "kind": "skill",
+    "title": "Chuyên đề · Biến hình một biểu tượng",
+    "route": "topic/G11T11/practice/skill-11-128",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f025636f9852223fca83012fd8428849ccfeef4c4750a639e5105bbc2cd24eb4",
+      "round": 2,
+      "retelling": "Ý chính là biến đổi tọa độ điểm và hình học qua các phép dời hình, vị tự. Cách làm là áp dụng công thức: đối xứng Oy (x thành -x), đối xứng O (đổi dấu cả x, y), tịnh tiến (cộng vectơ), quay 90 độ (x,y thành -y,x) và vị tự (nhân k). Vì mỗi phép biến hình đều có quy luật tọa độ riêng.",
+      "application": "Ví dụ: A(1; 0) qua đối xứng Oy là (-1; 0). Qua tịnh tiến $\\vec{v}(1; 2)$ là (2; 2). Qua quay 90 độ là (0; 1). Với vị tự $k=2$, tâm A(1; 0) thành A'(2; 0), bán kính R=1 thành R'=2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4471d67942e4ac4a4ba0b83c9216c0b35240070c9086b75d086624751a0ffebe",
+      "round": 1,
+      "retelling": "Quan trọng là nắm vững quy tắc biến đổi tọa độ của từng phép dời hình và phép vị tự. Vì nếu sai công thức thì toàn bộ tọa độ ảnh đều lệch hết. Phép vị tự thì phải nhớ diện tích tăng theo bình phương tỉ số k.",
+      "application": "Lỗi hay gặp là quên bình phương k khi tính diện tích. Ví dụ: k=2 thì diện tích tăng 4 lần chứ không phải 2. Kiểm tra bằng cách tính trực tiếp diện tích $\\Delta A'B'C'$ sẽ thấy đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-140",
+    "kind": "skill",
+    "title": "Chuyên đề · Tìm tuyến đi trong mạng đường",
+    "route": "topic/G11T11/practice/skill-11-140",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "0a3803bd41dbf4d97e1ba89cd4006bb7a94d4927dc51b8540cb56e61ae930c55",
+      "round": 6,
+      "retelling": "Để tìm đường ngắn nhất, mình phải liệt kê hết các cách đi từ A đến D rồi cộng trọng số lại. Đường ngắn nhất là A-C-D vì nó chỉ có độ dài là 5, nhỏ hơn các đường khác.",
+      "application": "Đầu tiên, mình tính tổng trọng số các tuyến: A-C-D là 3+2=5; A-B-C-D là 2+2+2=6; và A-D là 8. Vậy đường ngắn nhất là A-C-D với độ dài 5. Thứ hai, vì đỉnh A và C có bậc lẻ (bằng 3), nên đường đi Euler là A-B-C-D-A-C (đi qua mọi cạnh). Chu trình Hamilton là A-B-C-D-A (thăm mỗi đỉnh một lần rồi quay về). Cuối cùng, đường Euler tập trung vào việc đi hết các cạnh, còn chu trình Hamilton tập trung vào việc ghé thăm đủ các đỉnh.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "adbbe1d65ea2bad5afd8965d691e4dff4ff1e3e84c8e241be10adec3c0104979",
+      "round": 6,
+      "retelling": "Đường ngắn nhất là A-C-D vì tổng trọng số nhỏ nhất. Đường Euler phải đi qua mọi cạnh, còn chu trình Hamilton chỉ cần ghé qua mọi đỉnh.",
+      "application": "Để tìm đường ngắn nhất từ A đến D, mình thử liệt kê các tuyến: A-C-D có độ dài 3+2=5; A-B-C-D là 2+2+2=6; và trực tiếp A-D là 8. Vậy A-C-D là ngắn nhất với độ dài 5. Với đường Euler, vì A và C có bậc lẻ (bằng 3), mình chọn đường đi qua mọi cạnh là A-B-C-D-A-C. Còn chu trình Hamilton thì chỉ cần ghé mỗi đỉnh một lần rồi quay về, mình chọn A-B-C-D-A. Chỗ dễ sai là nhầm giữa việc đi qua mọi cạnh (Euler) và chỉ cần ghé mọi đỉnh (Hamilton) đấy.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T12-0",
+    "kind": "math",
+    "title": "Đường thẳng vuông góc với mặt phẳng & Hai mặt phẳng vuông góc",
+    "route": "topic/G11T12/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "e9bd686f11e7deeea6055c9c25b00171886028908bd14467eb186f6af5d08df3",
+      "round": 4,
+      "retelling": "Để chứng minh đường thẳng vuông góc với mặt phẳng, mình phải tìm được hai đường thẳng cắt nhau nằm trong mặt phẳng đó và cùng vuông góc với đường thẳng cần xét. Vì nếu chỉ có một đường vuông góc thì chưa đủ để kết luận.",
+      "application": "Xét hình chóp S.ABC có SA ⊥ (ABC). Vì ΔABC vuông tại B nên BC ⊥ AB. Do SA ⊥ (ABC) nên SA ⊥ BC. Ta thấy AB và SA cùng nằm trong mặt phẳng (SAB) và cắt nhau tại A. Vì BC vuông góc với cả AB và SA nên BC ⊥ (SAB).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d55ad403246bbca215c9c9b32f150a3a7bb3f7366030b6d3a2b6c2a0136f99b1",
+      "round": 3,
+      "retelling": "Để chứng minh đường thẳng vuông góc với mặt phẳng, mình phải tìm được hai đường thẳng cắt nhau nằm trong mặt phẳng đó và cùng vuông góc với đường thẳng đã cho. Ở bài này, mình cần chứng minh BC vuông góc với cả AB và SA.",
+      "application": "Xét hình chóp S.ABC có SA vuông góc với đáy (ABC). Vì tam giác ABC vuông tại B nên BC vuông góc với AB. Mặt khác, vì SA vuông góc với mặt đáy (ABC) nên SA cũng vuông góc với BC. Ta thấy AB và SA cùng nằm trong mặt phẳng (SAB) và cắt nhau tại A. Vì BC vuông góc với cả AB và SA nên BC vuông góc với mặt phẳng (SAB).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T12-1",
+    "kind": "math",
+    "title": "Góc giữa đường thẳng và mặt phẳng & Góc nhị diện",
+    "route": "topic/G11T12/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "86a0c6360d15fe4565674d12a432861e9e41eab9032d8c494e945f8db980205f",
+      "round": 3,
+      "retelling": "Để tìm góc giữa đường thẳng và mặt phẳng, mình phải xác định đúng hình chiếu của đường thẳng đó lên mặt phẳng. Cách làm là: tìm giao điểm, hạ đường vuông góc từ đỉnh để xác định chân đường vuông góc, rồi tính góc giữa đường thẳng và hình chiếu của nó. Vì nếu chọn sai hình chiếu hoặc sai đỉnh thì góc sẽ bị sai hoàn toàn.",
+      "application": "Mình tự lấy ví dụ: Cho tam giác ABC vuông tại A, đường cao AH. Tính góc giữa AC và mặt phẳng (ABC). Thực ra AC nằm trên mặt phẳng nên góc là 0 độ. Thử ví dụ khác: Cho hình chóp S.ABC có SA vuông góc với đáy (ABC) tại A. Tính góc giữa SB và (ABC). Hình chiếu của SB lên đáy là AB. Trong tam giác SAB vuông tại A, gọi SA = 3, AB = 4. Ta có tan góc SBA = SA/AB = 3/4. Góc này chính là góc giữa SB và mặt phẳng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ad7be78be9bc8fa2c78aadeb61f08da2fb9099fe9e3a4326d87a5e65fd665877",
+      "round": 3,
+      "retelling": "Để tính góc giữa đường thẳng và mặt phẳng, mình phải tìm hình chiếu của đường thẳng đó lên mặt phẳng rồi mới tính góc với hình chiếu. Với SB và (ABC), vì SA vuông với đáy nên hình chiếu của SB chính là AB. Góc cần tìm là góc tại đỉnh B.",
+      "application": "Giả sử SA = 3, AB = 2. Vì SA vuông với đáy nên hình chiếu của SB lên (ABC) là AB. Xét tam giác SAB vuông tại A, ta có tan(góc SBA) = SA/AB = 3/2. Suy ra góc giữa SB và (ABC) là góc SBA. Mình tự kiểm tra lại: nếu chọn góc ASB thì sai vì đó không phải góc với hình chiếu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T12-2",
+    "kind": "math",
+    "title": "Khoảng cách trong không gian & Thể tích khối chóp, lăng trụ, chóp cụt",
+    "route": "topic/G11T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f40152a50551367b4c4f80bed69ac67855f89096b7b04dffbb69b97946029bf5",
+      "round": 1,
+      "retelling": "Để tính thể tích chóp cụt, mình chia nhỏ ra: đầu tiên tính diện tích hai đáy B và B', sau đó lấy căn bậc hai của tích hai diện tích này. Cuối cùng mới lắp vào công thức có hệ số 1/3 để không bị nhầm với lăng trụ.",
+      "application": "Ví dụ: Chóp cụt đáy vuông cạnh 4cm và 2cm, cao 3cm. B=16, B'=4, √BB'=8. V = (3/3)*(16+4+8) = 28 cm³.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d57033a04d79fbd802ae11deb7bcf1c6c7e2c3a9a39a13fbbc9e333337dab312",
+      "round": 2,
+      "retelling": "Ý chính là tính thể tích chóp cụt bằng công thức (h/3)(B + B' + √BB'). Cách làm là tính diện tích hai đáy hình vuông, rồi tính căn bậc hai tích của chúng trước khi cộng tổng. Vì đây là công thức chuẩn cho chóp cụt, không phải trung bình cộng đơn thuần của hai đáy.",
+      "application": "Ví dụ: Đáy lớn cạnh 2dm, đáy nhỏ cạnh 1dm, cao h = 3dm. Diện tích B = 4, B' = 1. Căn bậc hai tích là √4*1 = 2. Thể tích V = (3/3) * (4 + 1 + 2) = 7 dm³. Kiểm tra lại: Nếu coi là trung bình cộng thì V = 3 * (4+1)/2 = 7.5, sai lệch rõ rệt.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-91",
+    "kind": "skill",
+    "title": "Dựng chân vuông góc trong hình hộp",
+    "route": "topic/G11T12/practice/skill-11-91",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "306f14d6f9c43bda7195a7fdfd9c1c96709834511c852acfe5e6c8226a1efb2a",
+      "round": 2,
+      "retelling": "Ý chính là xác định các yếu tố hình học trong hình hộp chữ nhật. Cách làm là dùng tính chất đường thẳng vuông góc với mặt, định lý Pitago để tìm độ dài và công thức thể tích. Vì AA' vuông với hai cạnh đáy nên nó vuông với cả mặt đáy.",
+      "application": "Ví dụ: Hình hộp có AB=3, AD=4, AA'=12. Ta có AC = $\\sqrt{3^2+4^2}=5$. Góc giữa A'C và đáy là $\\alpha$ có $\\tan\\alpha = 12/5$. Thể tích hộp là $3\\times4\\times12=144$, thể tích chóp là $144/3=48$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a0010fbc2538ebd15e75f55d74301a2e4c58dce25156ad04be0ce82d51d3d7f0",
+      "round": 1,
+      "retelling": "Để chứng minh AA' vuông góc với mặt đáy, mình phải chỉ ra nó vuông góc với hai cạnh AB và AD của đáy. Cái quan trọng là phải tìm đúng hình chiếu AC để tính góc bằng công thức tan. Vì nếu tính sai độ dài AC là toàn bộ góc sẽ sai hết.",
+      "application": "Lỗi hay gặp là lấy nhầm AC = 3+4=7. Sửa lại: AC là cạnh huyền nên AC = √(3² + 4²) = 5. Khi đó tan(A'CA) = 12/5, góc xấp xỉ 67.4°.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-117",
+    "kind": "skill",
+    "title": "Một chậu cây dạng chóp cụt đều",
+    "route": "topic/G11T12/practice/skill-11-117",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "83727b5acc07513209fe03a044a08c108bb25ee4c1441bec7c5ebd91954fb5f6",
+      "round": 1,
+      "retelling": "Để tính thể tích chậu cây này, mình phải tính diện tích hai đáy trước là 100 và 36. Sau đó lấy căn bậc hai của tích hai diện tích này để ra số trung bình nhân. Cuối cùng nhân với chiều cao chia 3. Dùng trung bình cộng đơn thuần là sai vì diện tích nó thu nhỏ dần theo quy luật đặc biệt.",
+      "application": "Ví dụ cái hộp quà hình chóp cụt, đáy trên cạnh 2cm, đáy dưới cạnh 4cm, cao 3cm. Diện tích đáy là 4 và 16. Căn bậc hai của tích là $\\sqrt{4 \\times 16} = 8$. Thể tích là $(3/3) \\times (4 + 8 + 16) = 28 cm^3$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9998b0e69f82842f543ed8b2b510e0324a5c15dcd25a2ec96bb90adb66299a99",
+      "round": 1,
+      "retelling": "Để tính thể tích chậu cây chóp cụt, mình phải lấy tổng diện tích hai đáy cộng với căn bậc hai của tích hai đáy đó rồi nhân với chiều cao chia 3. Cái quan trọng là phải có cái căn $\\sqrt{B \\cdot B'}$ vì diện tích nó thay đổi theo quy luật đặc biệt chứ không phải cứ cộng trung bình là xong.",
+      "application": "Ví dụ chậu cạnh 6dm và 10dm, cao 3dm. Mình dễ nhầm lấy $(36+100)/2 \\times 3 = 204$. Sửa lại: $V = (3/3) \\times (36 + 100 + \\sqrt{36 \\times 100}) = 196$ dm³. Kết quả đúng là 196.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-97",
+    "kind": "skill",
+    "title": "Ba đường vuông góc trong một mặt cắt",
+    "route": "topic/G11T12/practice/skill-11-97",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "41f5abedf0930f607321cbaca523a61a0b3a90d20106422051f2f9a8431d5b49",
+      "round": 6,
+      "retelling": "BD vuông góc với mặt phẳng (AHB) vì nó vuông góc với hai đường thẳng cắt nhau là HB và AH. Từ đó ta suy ra BD vuông góc với AB.",
+      "application": "Để chứng minh BD vuông góc với AB, đầu tiên mình thấy HB nằm trên trục Ox và BD vuông góc với HB tại B. Vì AH vuông góc với mặt sàn nên nó cũng vuông góc với BD. Do BD vuông góc với cả HB và AH (hai đường cắt nhau trong mặt phẳng AHB) nên BD vuông góc với mặt phẳng (AHB), dẫn đến BD vuông góc với AB. Khoảng cách từ A đến BD chính là độ dài AB, tính bằng căn bậc hai của 3 bình phương cộng 4 bình phương, bằng 5. Khi chiếu tam giác ABD xuống sàn, điểm A biến thành H, nên hình chiếu là tam giác HBD.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c1934209df3b3a029dc1c3fa7548f2621e817d029a1b57fd012466d4df268135",
+      "round": 6,
+      "retelling": "BD vuông góc với mặt phẳng (AHB) vì nó vuông góc với cả HB và AH. Từ đó suy ra BD vuông góc AB và khoảng cách từ A đến BD chính là độ dài AB.",
+      "application": "Đầu tiên, mình thấy HB nằm trên sàn và BD vuông góc với HB tại B. Vì AH vuông góc với mặt sàn nên AH cũng vuông góc với BD. Do đó, BD vuông góc với cả HB và AH, suy ra BD vuông góc với mặt phẳng (AHB). Từ đây, ta có BD vuông góc với AB. Khoảng cách từ A đến BD chính là AB = căn(3^2 + 4^2) = 5. Hình chiếu của tam giác ABD xuống sàn là tam giác HBD.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T13-0",
+    "kind": "math",
+    "title": "Biến cố hợp, giao, xung khắc & Quy tắc cộng xác suất",
+    "route": "topic/G11T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "092bf748e79e8183e48c8f2be65fcce4e18361e1661ad19a8a3f645cfe429ef6",
+      "round": 1,
+      "retelling": "Để tính xác suất 'ít nhất một', mình dùng quy tắc cộng. Nếu hai việc có thể xảy ra cùng lúc thì phải trừ phần chung đi để không bị đếm lặp lại. Nếu chúng không bao giờ xảy ra cùng nhau thì cứ cộng thẳng thôi.",
+      "application": "Ví dụ: Lấy bút chì (A) hoặc bút bi (B). Xác suất lấy bút chì là 0,5, bút bi là 0,4, cả hai là 0,2. Vậy P(A∪B) = 0,5 + 0,4 - 0,2 = 0,7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c17a8889c9e7fde14fb0ffff6029e6f729b5df788573651d1b2c08311c50cb5b",
+      "round": 1,
+      "retelling": "Cái quan trọng là khi tính 'ít nhất một' (biến cố hợp), mình phải trừ đi phần chung (biến cố giao) vì nó bị lặp lại. Nếu hai cái không thể xảy ra cùng lúc thì mới cộng thẳng.",
+      "application": "Ví dụ: P(Toán) = 0.4, P(Anh) = 0.35, P(Cả hai) = 0.15. Nếu quên trừ 0.15 thì kết quả là 0.75 (sai). Đúng phải là 0.4 + 0.35 - 0.15 = 0.6.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T13-1",
+    "kind": "math",
+    "title": "Biến cố độc lập & Quy tắc nhân xác suất",
+    "route": "topic/G11T13/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "3044da0149653e06a2b2d98a4b96a3d55dae5f51674c533eab94044458d66698",
+      "round": 4,
+      "retelling": "Để tính xác suất hai biến cố độc lập cùng xảy ra, mình lấy xác suất của từng cái nhân với nhau. Nếu chỉ một người trúng, mình phải chia làm hai trường hợp riêng biệt rồi cộng lại vì chúng không thể xảy ra cùng lúc.",
+      "application": "Với hai xạ thủ, xác suất cả hai cùng trúng là 0,8 nhân 0,7 bằng 0,56. Để có đúng một người trúng, mình tính: (A trúng, B trượt) là 0,8 nhân 0,3 bằng 0,24; (A trượt, B trúng) là 0,2 nhân 0,7 bằng 0,14. Cộng hai kết quả này lại được 0,38.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7e8859229a7e1db2c300abb97fb36e43c122ea36958675b3a3bdfa4e81329f7d",
+      "round": 4,
+      "retelling": "Để tính xác suất hai xạ thủ trúng bia, mình dùng quy tắc nhân vì hai người bắn độc lập. Câu (a) là cả hai cùng trúng nên lấy xác suất trúng của người thứ nhất nhân với người thứ hai. Câu (b) là chỉ một người trúng, tức là có hai trường hợp riêng biệt: người một trúng - người hai trượt hoặc ngược lại. Mình cộng hai kết quả này lại.",
+      "application": "Mình thử lại với số nhỏ hơn để kiểm tra: Giả sử xác suất trúng lần lượt là 0,5 và 0,4. Câu (a) cả hai cùng trúng là 0,5 x 0,4 = 0,2. Câu (b) đúng một người trúng là (0,5 x 0,6) + (0,5 x 0,4) = 0,3 + 0,2 = 0,5. Với đề bài gốc: (a) 0,8 x 0,7 = 0,56; (b) 0,8 x 0,3 + 0,2 x 0,7 = 0,24 + 0,14 = 0,38.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T13-2",
+    "kind": "math",
+    "title": "Sơ đồ cây xác suất cho chuỗi phép thử nhiều bước",
+    "route": "topic/G11T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4ad109356b28052c2b94528a050c33c01dea010d1c61bca4aabd0d598156a65c",
+      "round": 1,
+      "retelling": "Để tính xác suất nhiều bước, mình chia nhỏ ra: mỗi nút phải tổng bằng 1. Muốn tính một đường thì nhân các số dọc theo nó lại. Cuối cùng cộng các đường đúng lại là xong. Vì nếu không nhân nhánh đầu, kết quả sẽ bị sai hoàn toàn.",
+      "application": "Ví dụ: Tung đồng xu (50% Ngửa - H), rồi tung tiếp. Nếu H, lấy kẹo (80%). Nếu S, lấy kẹo (40%). Xác suất có kẹo là: (0.5 * 0.8) + (0.5 * 0.4) = 0.4 + 0.2 = 0.6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d921598d9242b64fe58705d1c639459e55861531a3e4b782a5fc55142612430d",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhân các xác suất trên cùng một đường rồi mới cộng các đường lại với nhau. Vì nếu không nhân, mình sẽ bị tính sai tỉ lệ của từng trường hợp xảy ra.",
+      "application": "Nếu trời nắng (0,7) và An đi xe buýt (0,2) thì là 0,14. Lỗi hay mắc là lấy 0,8 + 0,2 = 1. Sửa bằng cách nhân: 0,3*0,8 + 0,7*0,2 = 0,38.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-124",
+    "kind": "skill",
+    "title": "Đường đi trên cây xác suất",
+    "route": "topic/G11T13/practice/skill-11-124",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "affafd90c66c19f422ff51f46a5a850f27ba6b778ec90a56dbf5305f04d90f25",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt biến cố độc lập và lấy không hoàn lại. Cách làm: Dùng quy tắc nhân cho máy hỏng, dùng tổ hợp cho lấy sản phẩm. Vì lấy không hoàn lại nên số lượng sản phẩm lỗi giảm đi sau mỗi lần rút.",
+      "application": "Ví dụ: Lô 3 sản phẩm có 2 lỗi. Lấy 2 cái. Xác suất cả 2 lỗi là C(2,2)/C(3,2) = 1/3. Kiểm tra: Lần 1 là 2/3, lần 2 còn 1 lỗi trên 2 cái là 1/2. Nhân lại: (2/3) x (1/2) = 1/3. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c3f40ee0c43433d6f709ea3962fb703af118a518a02f5d76675d941748ebad34",
+      "round": 1,
+      "retelling": "Quan trọng là phân biệt giữa 'độc lập' và 'không hoàn lại'. Nếu độc lập thì nhân xác suất trực tiếp, còn lấy ra rồi không trả lại thì số lượng mẫu giảm đi nên xác suất lần sau phải thay đổi.",
+      "application": "Lỗi hay mắc là lấy (2/5) * (2/5) cho câu 2. Sửa lại: Lần 1 là 2/5, lần 2 còn 1 lỗi trên 4 cái là 1/4. Kết quả: 2/5 * 1/4 = 1/10.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T14-0",
+    "kind": "math",
+    "title": "Mẫu số liệu ghép nhóm & Tính số trung bình cộng",
+    "route": "topic/G11T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "31214babf8f218cb7e8a6d4d6c859ec3be02f3cb5e3d2ac6420d9be5e07ec76e",
+      "round": 2,
+      "retelling": "Ý chính là tìm trung bình cộng cho dữ liệu ghép nhóm bằng cách lấy trung điểm mỗi nhóm nhân với tần số tương ứng, sau đó chia cho tổng số mẫu. Cách làm: Tìm trung điểm $\\rightarrow$ Nhân với tần số $→$ Cộng lại $→$ Chia tổng.",
+      "application": "Ví dụ: 5 bạn có cân nặng [40; 50)kg, 3 bạn [50; 60)kg. Trung điểm là 45 và 55. Tổng là $(5 \\times 45) + (3 \\times 55) = 225 + 165 = 390$. Trung bình: $390 / 8 = 48,75$kg.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e49666a7e703d5a605ddf7c3cf1c292cbda510782783641b67c4cc76d541b792",
+      "round": 1,
+      "retelling": "Để tính trung bình mẫu ghép nhóm, mình phải lấy trung điểm mỗi nhóm nhân với số bạn rồi cộng lại, cuối cùng chia cho tổng số học sinh. Vì mình không biết chính xác từng bạn chạy bao nhiêu giây nên phải dùng trung điểm để đại diện.",
+      "application": "Nếu mình lấy nhầm 10 làm đại diện thay vì 11, kết quả sẽ sai. Sửa lại: (4*11 + 10*13 + 6*15)/20 = 13.2 giây.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T14-1",
+    "kind": "math",
+    "title": "Tìm Trung vị (M_e) & Tứ phân vị (Q₁, Q₂, Q₃) của mẫu ghép nhóm",
+    "route": "topic/G11T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e7049659c1fc489bccd7c6c716c12151918ff23365e05fa17fd132cbd5421b77",
+      "round": 1,
+      "retelling": "Để tìm Trung vị, mình chia nhỏ ra: đầu tiên tính nửa tổng số mẫu n/2. Sau đó cộng dồn tần số cho đến khi nào nó lớn hơn hoặc bằng n/2 thì dừng lại ở nhóm đó. Nhóm đó là 'nhà' của trung vị. C là số bạn ở các nhà trước, n_m là số bạn ở nhà hiện tại. Công thức là lấy giá trị đầu của nhà cộng với phần dư tính theo tỷ lệ.",
+      "application": "Ví dụ: 8 cái bút chia vào 2 hộp: [1;3) có 3 cái, [3;5) có 5 cái. n=8, n/2=4. Nhóm chứa trung vị là [3;5). u_m=3, C=3, n_m=5, độ rộng=2. M_e = 3 + [(4-3)/5]*2 = 3.4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a384988645392cfa9424c74991fd851ada43ea0501180dcf451573aa1738b920",
+      "round": 2,
+      "retelling": "Ý chính là xác định đúng nhóm chứa trung vị và tần số tích lũy của nhóm đứng trước nó. Cách làm: Tính $n/2$, tìm nhóm có tần số tích lũy đầu tiên $\\ge n/2$, sau đó dùng công thức nội suy. Vì nếu lấy nhầm tần số của chính nhóm chứa trung vị sẽ làm kết quả bị lệch hoàn toàn.",
+      "application": "Ví dụ: Với 20 học sinh, $n/2 = 10$. Nhóm $[12; 14)$ có tích lũy là 14 (lớn hơn 10), nên đây là nhóm chứa trung vị. Tần số tích lũy của nhóm trước đó là $C = 4$. Tính toán: $M_e = 12 + [(10 - 4) / 10] \\times 2 = 13,2$. Kiểm tra lại: $(10-4)/10 = 0,6$; $0,6 \\times 2 = 1,2$; $12 + 1,2 = 13,2$. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T14-2",
+    "kind": "math",
+    "title": "Tìm Mốt (M₀) của mẫu số liệu ghép nhóm",
+    "route": "topic/G11T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "80d923534d65526bd997682d2a9d9750407130cbc92b7d14b59c770a7619f1df",
+      "round": 1,
+      "retelling": "Để tìm Mốt, mình phải tìm nhóm 'đỉnh' nhất trước. Sau đó lấy số bạn ở đỉnh trừ đi nhóm trước và nhóm sau để xem nó lệch về hướng nào. Cuối cùng nhân với độ rộng của nhóm đó để ra con số chính xác.",
+      "application": "Ví dụ: 3 cái bút (nhóm [1;2)), 8 cái bút (nhóm [2;3)), 5 cái bút (nhóm [3;4)). Nhóm đỉnh là [2;3) với n=8. Hiệu trước là 8-3=5, sau là 8-5=3. M0 = 2 + (5/(5+3)) * 1 = 2,625.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e7151ff05b74c4f6af410fbdcf0aad9ba6696934d63b979ad5253e2d7155ba7e",
+      "round": 1,
+      "retelling": "Mốt là giá trị xuất hiện nhiều nhất. Quan trọng là phải xác định đúng nhóm có tần số lớn nhất rồi lấy hiệu của nó với hai nhóm bên cạnh để tính tỉ lệ lệch trong nhóm đó.",
+      "application": "Giả sử nhóm [12; 14) có 10 bạn, nhưng em quên nhân độ rộng (14-12=2). Kết quả sai là 12 + 6/10 = 12.6. Sửa lại: 12 + (6/10)*2 = 13.2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-11-120",
+    "kind": "skill",
+    "title": "Ước lượng vị trí giữa một khoảng",
+    "route": "topic/G11T14/practice/skill-11-120",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dbdf59f897e8e390ba7f9462e96c62562a8824a41e6d9f705bad0ca782719e05",
+      "round": 3,
+      "retelling": "Để tính trung bình, mình lấy điểm giữa của mỗi khoảng rồi nhân với số người ở đó, sau đó chia tổng cho 20. Với trung vị và tứ phân vị, mình dùng công thức nội suy để tìm vị trí chính xác trong nhóm chứa giá trị đó.",
+      "application": "Ví dụ khác: 4 khách có thời gian [0; 5), 6 khách [5; 10). Trung điểm là 2.5 và 7.5. Trung bình x = (4*2.5 + 6*7.5)/10 = 5. Trung vị nằm ở vị trí 10/2 = 5. Vì vị trí 5 thuộc nhóm [5; 10), nên M_e = 5 + [(5-4)/(6-4)] * 5 = 7.5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f2c808091c2079065459f9e48b5ea074556caca37be6f006772bccd31567f7a7",
+      "round": 4,
+      "retelling": "Tính trung bình bằng cách lấy trung điểm mỗi khoảng nhân với tần số rồi chia tổng cho 20. Tìm trung vị và tứ phân vị bằng công thức nội suy dựa trên tần số tích lũy của nhóm chứa vị trí tương ứng.",
+      "application": "Với đề bài, trung điểm là 5, 15, 25. Trung bình x̄ = (4*5 + 12*15 + 4*25)/20 = 15 phút. Trung vị Mₑ nằm ở nhóm [10; 20) với tần số tích lũy trước đó là 4, độ rộng 10, tần số nhóm là 12. Tính: 10 + [(10-4)/12]*10 = 15 phút. Tứ phân vị Q₁ = 10 + [(5-4)/12]*10 ≈ 10,83; Q₃ = 10 + [(15-4)/12]*10 ≈ 19,17. Mốt M₀ = 10 + [8/(8+8)]*10 = 15.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T14-workshop",
+    "kind": "workshop",
+    "title": "Ước lượng tứ phân vị từ bảng ghép nhóm",
+    "route": "topic/G11T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7eb6ef3fc65df87a93bf18342e537d79886aab6031f9d8db84e3a723c5650a3e",
+      "round": 3,
+      "retelling": "Để tìm Q1, trước hết tính vị trí là n/4. Sau đó tìm khoảng chứa bằng cách xem tần số tích lũy. Công thức nội suy đúng là lấy giá trị đầu khoảng cộng với phần dư (số lượng cần tìm trong nhóm đó chia cho tổng tần số của nhóm đó). Cách này giúp xác định chính xác giá trị nằm giữa các khoảng.",
+      "application": "Giả sử có 12 quan sát, vị trí Q1 là 12/4 = 3. Các nhóm là [0,5) tần số 2, [5,10) tần số 6. Tần số tích lũy trước nhóm hai là 2. Vậy cần tìm thêm 3 đơn vị trong nhóm có tần số 6. Giá trị Q1 = 5 + (3/6) * (10 - 5) = 7.5. Em đã kiểm tra lại, nếu lấy (3-2)/(6-1) thì sai vì mẫu số phải là tần số của chính nhóm đó.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "51bb6201d553b4d3a5c178631d7250f041e8b8f198e76874851e115a1b4fd8db",
+      "round": 3,
+      "retelling": "Để tìm Q1, ta xác định vị trí n/4. Sau đó tìm nhóm chứa vị trí này dựa vào tần số tích lũy. Công thức nội suy là: Giá trị = Đầu khoảng + (Vị trí - Tần số tích lũy trước) / Tần số của nhóm đó.",
+      "application": "Giả sử có 12 quan sát, Q1 ở vị trí 12/4 = 3. Các nhóm là [0,5) tần số 1, [5,10) tần số 6. Tần số tích lũy trước nhóm thứ hai là 1. Vị trí cần tìm là 3, vậy cần đi thêm 3 đơn vị trong nhóm có tần số 6. Q1 = 5 + (3 - 1) / 6 * 5 = 5 + 2/6 * 5 = 6.67. Mình phải lấy mẫu số là 6 chứ không phải 6-1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T15-0",
+    "kind": "math",
+    "title": "Quy tắc đạo hàm của Tích (u·v)′ và Thương (u/v)′",
+    "route": "topic/G11T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3587e5fac738918895db43f0fcba9567aa9e0c08a8cdc78dfa4d8bfe12e88860",
+      "round": 5,
+      "application": "Để tính đạo hàm của y = (2x + 1)/(x - 3), mình dùng công thức nhanh cho phân thức. Tích đường chéo chính là 2 nhân (-3) bằng -6, tích đường chéo phụ là 1 nhân 1 bằng 1. Lấy -6 trừ 1 được -7. Vậy đạo hàm là -7/(x - 3)^2. Còn với y = x^2.e^x, mình dùng quy tắc tích. Đạo hàm của x^2 là 2x, giữ nguyên e^x; rồi lấy x^2 đạo hàm thành e^x. Cộng lại ta được 2x.e^x + x^2.e^x, rút gọn thành (x^2 + 2x)e^x.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "51f692560a9b766c05391ae1970166c05e83ecfcd532967e25ec7cf0256b784c",
+      "round": 4,
+      "retelling": "Quy tắc đạo hàm của tích là lấy đạo hàm thừa số này nhân thừa số kia rồi cộng lại. Với thương, tử số là đạo hàm tử nhân mẫu trừ tử nhân đạo hàm mẫu, rồi chia cho mẫu bình phương. Công thức nhanh cho phân thức bậc nhất giúp tính nhanh tử số bằng cách nhân chéo.",
+      "application": "Với y = (2x + 1)/(x - 3), em dùng công thức nhanh: lấy 2 nhân (-3) trừ 1 nhân 1 bằng -7, mẫu là (x - 3) bình phương, ra kết quả -7/(x - 3)². Với y = x²·eˣ, em đạo hàm x² thành 2x rồi giữ nguyên eˣ, cộng với x² giữ nguyên rồi đạo hàm eˣ thành eˣ, rút gọn được (x² + 2x)eˣ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T15-1",
+    "kind": "math",
+    "title": "Đạo hàm hàm hợp — Quy tắc dây chuyền [f(u)]′ = f′(u)·u′",
+    "route": "topic/G11T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e7ee7a2131c144ddcc5eeb3511b6f190542e0c9b4298d07859467e4dc63844e2",
+      "round": 1,
+      "retelling": "Để làm bài này, mình cứ tưởng tượng như bóc hành ấy. Đầu tiên mình đạo hàm cái lớp vỏ bên ngoài trước, giữ nguyên cái lõi bên trong. Sau đó, mình phải nhớ nhân thêm đạo hàm của cái lõi đó vào nữa. Nếu không nhân là sai ngay!",
+      "application": "Ví dụ: y = sin(5x^2). Lớp ngoài là sin, lớp trong là 5x^2. Đạo hàm là cos(5x^2) rồi nhân với (5x^2)' là 10x. Kết quả là 10x.cos(5x^2).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dd347dd7bdd3a9e394e013b77a5004a50c36bb2b9724680da6a07b145a75ecad",
+      "round": 1,
+      "retelling": "Đạo hàm hàm hợp là kiểu 'bóc hành'. Mình phải lấy đạo hàm lớp ngoài trước, rồi nhân thêm đạo hàm của cái lõi bên trong vào. Vì nếu không nhân cái lõi, kết quả sẽ bị thiếu mất một phần biến số quan trọng.",
+      "application": "Tính $y = \\text{sin}(5x^2)$. Lỗi hay quên nhân $10x$. Cách sửa: Đạo hàm lớp ngoài là $\\text{cos}(5x^2)$, rồi nhân thêm $(5x^2)' = 10x$. Kết quả đúng: $10x\\text{cos}(5x^2)$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T15-2",
+    "kind": "math",
+    "title": "Đạo hàm hàm hợp nhiều lớp & Ứng dụng giải phương trình y′ = 0",
+    "route": "topic/G11T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e3f51814b49d8dc1714c1bbef2770243a2e77a547cf3bf19a4cbca83b789b980",
+      "round": 3,
+      "retelling": "Để đạo hàm hàm hợp, mình phải bóc từng lớp từ ngoài vào trong rồi nhân lại với nhau. Khi giải y' = 0, mình cần đưa về dạng tử số bằng 0 để tìm x.",
+      "application": "Mình thử tính y = (2x + 1)^2. Lớp ngoài là mũ 2, lớp trong là 2x + 1. Đạo hàm là: 2 * (2x + 1) * 2 = 4(2x + 1). Giải y' = 0 thì 2x + 1 = 0, suy ra x = -0.5. Thử lại: nếu x = -0.5 thì y = 0, đạo hàm tại đó bằng 0 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "61531962876bc4b7a8838777fbc66a1b36ea03ef29c92f7934bf3e1e3c70ca91",
+      "round": 1,
+      "retelling": "Đạo hàm hàm hợp là phải bóc từng lớp từ ngoài vào trong rồi nhân lại với nhau. Việc đưa về dạng phân thức giúp giải y' = 0 dễ hơn vì chỉ cần cho tử số bằng 0.",
+      "application": "Tính y = ln(x^2+1). Nhầm y' = 1/(x^2+1). Sửa: y' = (x^2+1)' / (x^2+1) = 2x / (x^2+1). Cho y'=0 thì x=0.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T16-0",
+    "kind": "math",
+    "title": "Bất phương trình mũ — Quy tắc giữ chiều & đổi chiều theo cơ số",
+    "route": "topic/G11T16/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1fb7a097fb6068d9d1b1f52f570e3f564122f6819c25b1c6d6f97733bc1ec868",
+      "round": 1,
+      "retelling": "Để giải bài này, mình nhớ quy tắc: nếu cơ số lớn hơn 1 thì giữ nguyên chiều, còn cơ số bé hơn 1 thì phải đảo chiều ngay. Vì cơ số nhỏ làm giá trị giảm xuống nên chiều bất đẳng thức sẽ ngược lại.",
+      "application": "Ví dụ: (0.5)^x > 0.25. Đưa về (0.5)^x > (0.5)^2. Vì 0.5 < 1 nên đảo chiều: x < 2. Kết quả là x < 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2286e214d8c6aa71034426488bda4ed5f15ca3adbefb2b46b8b94f5959925819",
+      "round": 1,
+      "retelling": "Khi cơ số nhỏ hơn 1, mình phải đảo ngược dấu bất đẳng thức vì hàm số nghịch biến. Ví dụ (1/2)^x > (1/2)^2 thì x < 2.",
+      "application": "Giải (1/3)^{x-1} > 1/9. Nhầm: x-1 > -2. Sửa: x-1 < -2 vì 1/3 < 1. Kết quả: x < -1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T16-1",
+    "kind": "math",
+    "title": "Bất phương trình logarit — Đừng bao giờ quên điều kiện xác định!",
+    "route": "topic/G11T16/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "76b6091a297f036c8e00c509cadc09ec5b61a039b59f6c1265986f044adab77e",
+      "round": 1,
+      "retelling": "Để giải logarit, mình phải nhớ: Đầu tiên là tìm điều kiện cho cái bên trong logarit phải lớn hơn 0. Sau đó mới bỏ log ra, nếu cơ số nhỏ hơn 1 thì phải đổi chiều bất phương trình. Cuối cùng là lấy phần chung của cả hai.",
+      "application": "Ví dụ: log_0.5(x-2) > -1. Điều kiện: x-2 > 0 => x > 2. Vì cơ số 0.5 < 1 nên đổi chiều: x-2 < (0.5)^-1 = 2 => x < 4. Kết quả là x thuộc (2; 4).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d137660c8837e894f402802e41b60fbdcf6b2993452a033bfb8a9c4bdc66c091",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phải đặt điều kiện cho cái trong logarit trước, vì nếu không nó vô nghĩa luôn. Sau đó nhớ kỹ cơ số nhỏ hơn 1 thì phải đảo chiều bất phương trình, không là sai hết.",
+      "application": "Giải $\\log_{1/3}(x-1) > -1$. Nhầm lẫn: Quên đổi chiều lấy $x-1 > 3 \\Rightarrow x > 4$. Sửa lại: Vì cơ số $1/3 < 1$ nên $x-1 < 3 \\Rightarrow x < 4$. Kết hợp điều kiện $x > 1$, nghiệm là $(1; 4)$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G11T16-2",
+    "kind": "math",
+    "title": "Bất phương trình mũ – logarit quy về bậc hai (đặt ẩn phụ)",
+    "route": "topic/G11T16/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3018a6a2730f66c6d564ab3b022f6f249bc4d4f302fac472e90ad86d3c9810d6",
+      "round": 3,
+      "retelling": "Để giải bài này, mình đặt ẩn phụ để đưa về dạng bậc hai cho dễ nhìn. Sau khi giải xong tìm được khoảng của ẩn phụ, mình phải nhớ kiểm tra lại điều kiện của ẩn đó rồi mới trả về biến x ban đầu.",
+      "application": "Mình thử ví dụ: 3^(2x) - 4.3^x + 3 < 0. Đặt t = 3^x (t > 0), ta có t^2 - 4t + 3 < 0. Giải ra 1 < t < 3. Vì t luôn dương nên cả hai đầu đều thỏa mãn. Trả lại x: 1 < 3^x < 3 suy ra 0 < x < 1. Mình đã kiểm tra kỹ bước loại bỏ t < 0.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "304fd0ef2e0b2f8ac98cb5a8c9ef1dab9588fbdb3da8b5df32a65e14b4e5faf5",
+      "round": 5,
+      "application": "Để giải 4^x - 3.2^x + 2 <= 0, mình sẽ đặt t = 2^x. Vì cơ số là 2 nên t luôn dương (t > 0). Thay vào ta có t^2 - 3t + 2 <= 0. Giải phương trình bậc hai này, mình tìm được 1 <= t <= 2. Bây giờ mình trả lại biến x: 1 <= 2^x <= 2. Vì cơ số 2 lớn hơn 1 nên giữ nguyên chiều bất phương trình, ta có 2^0 <= 2^x <= 2^1, suy ra 0 <= x <= 1. Kết quả cuối cùng là x thuộc đoạn [0; 1].",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-0-0",
+    "kind": "logic",
+    "title": "Bẫy chỉ số u₀ vs u₁: Đếm SỐ LẦN BIẾN ĐỔI thay vì nhớ máy móc",
+    "route": "reasoning/11/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5c396a3560819d26a41a699b4b1f374ac6cd38b9afdae9a5b21bc5b5e09a3445",
+      "round": 4,
+      "retelling": "Để tránh nhầm lẫn giữa số hạng đầu và số lần biến đổi, mình phải đếm số mũi tên chuyển bước. Thay vì nhìn thấy số 4 là lấy mũ 4, mình tính khoảng cách từ mốc bắt đầu đến mốc kết thúc.",
+      "application": "Với bài toán Ngày 1 có 5 chồi, đến Ngày 4 là bao nhiêu? Mình xác định Ngày 1 là trạng thái ban đầu (u₁). Từ Ngày 1 đến Ngày 4 có 3 bước nhảy (Ngày 1→2, 2→3, 3→4). Vậy số chồi là 5 nhân với 2 mũ 3. Tính ra: 5 x 8 = 40 chồi. Mình đã kiểm tra lại bằng cách đếm mũi tên để không bị dư một lần nhân.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d14b30719c19bc50abc18c9f016acb292d102a4101ca7c82072305180aa1965d",
+      "round": 4,
+      "retelling": "Phân biệt số bước nhảy giữa các số hạng. Thay vì lấy số thứ tự làm số mũ, phải đếm số lần biến đổi từ trạng thái đầu đến trạng thái mục tiêu.",
+      "application": "Từ u1 đến u4 có 4 - 1 = 3 lần tăng. Với u1 = 7 và mỗi bước tăng 3, ta có: 7 + 3 × 3 = 16. Kiểm tra lại: u2 = 10, u3 = 13, u4 = 16 (đúng). Nếu tính 7 + 3 × 4 = 19 là sai vì dư một bước nhảy.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-0-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu truy hồi hỗn hợp: “Vừa tăng 10%, vừa cộng thêm 10”",
+    "route": "reasoning/11/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a68ec18012663a8bf4dc59bb963e9eb983749c1637cea530fab599a765068c93",
+      "round": 1,
+      "retelling": "Để tính cái này, mình phải làm từng bước một vì nó bị lồng vào nhau. Đầu tiên là lấy số cũ nhân với tỉ lệ tăng trưởng, sau đó mới cộng số lượng thêm vào. Phải làm đúng thứ tự đề bài nói thì mới không bị sai kết quả.",
+      "application": "Ví dụ: Có 20 viên bi, mỗi ngày tăng 50% rồi tặng thêm 2 viên. Ngày 1: 20 x 1,5 + 2 = 32. Ngày 2: 32 x 1,5 + 2 = 50. Kết quả là 50 viên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "847666847ffbccdd926b55546ff211e37dd3e7203f83f5ec0f71ad276e53a131",
+      "round": 2,
+      "retelling": "Ý chính là thứ tự thực hiện phép tính trong dãy số truy hồi. Phải tính phần trăm trước rồi mới cộng số lượng cố định vì số cây mới trồng thêm ở tháng trước sẽ được tính vào tỉ lệ tăng trưởng của tháng sau. Cách làm là tính cuốn chiếu từng bước.",
+      "application": "Ví dụ: Đầu tháng có 2 cây, mỗi tháng tăng 50% rồi trồng thêm 1 cây. Tháng 1: 2 x 1,5 + 1 = 4 cây. Tháng 2: 4 x 1,5 + 1 = 7 cây. Nếu làm sai (cộng trước) thì tháng 2 chỉ có 6,5 cây.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-0-2",
+    "kind": "logic",
+    "title": "Phân biệt nhanh: Tăng thêm r% là nhân (1 + r%), giảm r% là nhân (1 − r%)",
+    "route": "reasoning/11/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "61495081398cd13cf8d6b7708ded8d31aa894e9379b6ee9e780611a1c5ad2862",
+      "round": 2,
+      "retelling": "Thay vì tính phần trăm rồi cộng trừ phức tạp, mình chuyển hết về 'hệ số nhân'. Tăng bao nhiêu thì cộng thêm vào số 1, giảm bao nhiêu thì trừ đi từ số 1. Khi lặp lại nhiều lần, chỉ cần lấy hệ số đó lũy thừa lên.",
+      "application": "Ví dụ: Một túi kẹo có 100 viên, giảm 20% rồi giảm tiếp 20%. Hệ số nhân là (1 - 0,2) = 0,8. Sau 2 lần giảm, số kẹo còn lại là: 100 x 0,8 x 0,8 = 64 viên. Mình thử lại: 100 giảm 20% còn 80, rồi 80 giảm 20% (là giảm 16) còn đúng 64.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2123ff82d9a7b6b3061a6f410033bd90c091e6d698d3ffdc971724f817d9795c",
+      "round": 1,
+      "retelling": "Thay vì cộng trừ phần trăm lằng nhằng, mình cứ đổi ra hệ số nhân cho nhanh. Ví dụ tăng 10% thì nhân 1,1; giảm 20% thì nhân 0,8. Cứ lặp lại bao nhiêu lần thì lấy hệ số đó mũ lên thôi.",
+      "application": "Giảm 50% hai lần không phải là hết sạch (0%). Ví dụ: 100g giảm 50% còn 50g, giảm tiếp 50% của 50g là còn 25g. Tính: 100 x (0,5)² = 25g.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-1-0",
+    "kind": "logic",
+    "title": "Luật vàng của Cây xác suất: “VÀ” là NHÂN, “HOẶC” là CỘNG",
+    "route": "reasoning/11/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "983949a7ded7cf581e0733654b143ffd58f9feee6b08c1243045af0c66c03c6d",
+      "round": 2,
+      "retelling": "Ý chính là quy tắc nhân và cộng trong sơ đồ cây. Đi dọc nhánh (VÀ) thì nhân, gom các lá (HOẶC) thì cộng. Tổng tất cả các lá phải bằng 1.",
+      "application": "Ví dụ: Tung 2 đồng xu. Xác suất cả hai cùng Ngửa là 1/2 (lần 1) nhân 1/2 (lần 2) bằng 1/4. Nếu tính 1 đồng Ngửa, có 2 trường hợp (N-S và S-N), mỗi cái là 1/4, cộng lại là 1/2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a77e34bd54d8288d4dc570e11f45fc96bc67a9b3907606b82ce0ab4934f4f4bb",
+      "round": 1,
+      "retelling": "Cái quan trọng là khi tính xác suất đồng thời thì phải nhân, còn khi chọn nhiều trường hợp thì cộng lại. Vì mỗi nhánh con cộng lại phải bằng 1, đi dọc đường là 'và', gom các lá là 'hoặc'.",
+      "application": "Lỗi hay mắc là lấy 1/2 + 1/2 = 1 cho cả hai đồng xu ngửa. Sửa lại: P(H1 and H2) = 1/2 * 1/2 = 1/4. Kiểm tra tổng các lá (1/4+1/4+1/4+1/4) = 1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-1-1",
+    "kind": "logic",
+    "title": "Phân biệt bốn câu hỏi về hai máy hoạt động độc lập",
+    "route": "reasoning/11/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "16e65dd53f9929a988d817ad3c957298a77b761ec31a1d3f19e1e57fa7513b40",
+      "round": 1,
+      "retelling": "Để tính xác suất, mình chia nhỏ ra: trước hết tìm tỉ lệ máy tốt rồi mới nhân lại. Nếu đề bảo 'ít nhất một', mình lấy 1 trừ đi trường hợp 'cả hai cùng hỏng' cho nhanh.",
+      "application": "Ví dụ: Bút chì (hỏng 1/2), Thước (hỏng 1/3). Xác suất cả hai hỏng là 1/2 * 1/3 = 1/6. Ít nhất một cái dùng được là 1 - 1/6 = 5/6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8e7e48bf5d723c676c8eae02278599b0a40493f30adb63352f1e523a35ddf8ca",
+      "round": 1,
+      "retelling": "Quan trọng là xác suất tổng phải bằng 1. Vì máy chạy độc lập nên mình cứ nhân xác suất lại với nhau. Nếu đề bảo 'ít nhất một', mình nên lấy 1 trừ đi trường hợp 'cả hai cùng hỏng' cho nhanh.",
+      "application": "Nếu Máy 2 hỏng 1/3, thì P(T2) = 2/3. Cả hai hỏng là 1/5 * 1/3 = 1/15. Ít nhất một máy tốt là 1 - 1/15 = 14/15.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-11-1-2",
+    "kind": "logic",
+    "title": "Đừng bao giờ quên thứ tự khi tính “Đúng 1 lần thành công”",
+    "route": "reasoning/11/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d6fb1c1ef4430bdd7e38e3629ff6feadf5255c4e9010c41c628c01abce658222",
+      "round": 1,
+      "retelling": "Để tính 'đúng 1 lần', mình phải chia làm 2 trường hợp: trúng trước - trượt sau, hoặc trượt trước - trúng sau. Vì nếu chỉ tính một cái là thiếu mất nửa kết quả đó.",
+      "application": "Ví dụ: Bắn 2 lần, tỉ lệ trúng là 1/4 và 1/5. Nhánh 1: (1/4)*(4/5) = 1/5. Nhánh 2: (3/4)*(1/5) = 3/20. Tổng là 7/20.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8c573122eb7d0fdf9692a874734e5ec4b23121cac8cf00d6bb32ce9bcb8ceff4",
+      "round": 1,
+      "retelling": "Quan trọng là phải tính đủ các trường hợp trúng vì mỗi lượt có thể trúng hoặc trượt khác nhau. Nếu chỉ tính một kiểu là thiếu mất nhánh đối xứng.",
+      "application": "Ví dụ: P(win once) = (1/3)(1-1/2) + (1-1/3)(1/2). Lỗi hay mắc là quên nhánh 'trượt rồi trúng'. Sửa bằng cách liệt kê hết các vị trí trúng. Kết quả đúng là 1/2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T01-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ca670808ec531385d80c257132727623a6127fe1f05891a28bebbe7c701196f2",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải tìm từ khóa 'navigate' và 'clouds'. Đầu tiên, mình nhìn câu gốc thấy ong vẫn đi được khi mây che một phần (partially). Sau đó mình so sánh với đề bài là 'không thể đi nếu có bất kỳ đám mây nào'. Vì 'một phần' khác với 'bất kỳ', nên ý này sai.",
+      "application": "Ví dụ: 'I can run even if it rains slightly' vs 'cannot run if it rains at all'. Kết quả: FALSE. Vì mưa nhẹ vẫn chạy được, không phải cứ mưa là dừng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f054df6d76d753d55f320af362457a5a543834905408c5bfeed0db0157e5bf5a",
+      "round": 5,
+      "application": "Câu này là FALSE vì đề nói ong không thể định hướng nếu có bất kỳ đám mây nào, nhưng bài đọc khẳng định chúng vẫn định hướng được ngay cả khi mây che một phần bầu trời. Ví dụ: Honeybees can still navigate when clouds partially cover the sky. (Ong mật vẫn có thể định hướng khi mây che một phần bầu trời). Mình hiểu là 'partially' chỉ là một phần thôi, nên việc nói 'any clouds' làm chúng mất phương hướng là sai hoàn toàn với ý của tác giả.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T01-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "89fb5cd2902061cdcd8cde300674536ca56a80f608380c38e53c2f6ebd662e2f",
+      "round": 1,
+      "retelling": "Để làm đúng, mình phải chia nhỏ ra: Đầu tiên là tìm ý chính, sau đó mới so sánh. TRUE là nghĩa giống nhau, FALSE là ngược lại hoàn toàn, còn NOT GIVEN là bài không nói gì hết. Mình hay quên ý đầu nên phải gạch chân từ khóa trước.",
+      "application": "Ví dụ: 'I have an apple.' Đề bài: 'I have a fruit.' -> TRUE vì táo là trái cây. Đề bài: 'I have a banana.' -> FALSE vì khác loại. Đề bài: 'I have a car.' -> NOT GIVEN vì không nói gì về xe.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a1a6196f7c0274b8b3f49fe56eba48a2318866f702d2d6243f77b0048e5bc9d9",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải tìm đúng câu gốc để đối chiếu. Nếu bài không nói gì thì chọn Not Given, đừng tự ý suy luận.",
+      "application": "Ví dụ: 'The museum is free.' Bài chỉ nói giờ mở/đóng, không nhắc giá vé nên là Not Given.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T01-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0a23de4d19876511546ddebc41b08868b4ec0678b2a9c3cf30ae3e8163d9f09e",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt giữa thông tin 'sai' (False) và 'không có' (Not Given). Cách làm: So sánh trực tiếp từ khóa 'giá vé' với đoạn văn. Vì bài đọc chỉ nói giờ mở cửa, không nhắc gì đến phí vào cửa nên không thể kết luận đúng hay sai.",
+      "application": "Ví dụ: Đoạn văn ghi 'The park is big.' Câu hỏi là 'The park is blue.' Đáp án là Not Given vì màu sắc không được đề cập. Nếu câu hỏi là 'The park is small', đáp án mới là False.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0a23de4d19876511546ddebc41b08868b4ec0678b2a9c3cf30ae3e8163d9f09e",
+      "round": 1,
+      "retelling": "Cái này quan trọng là đừng có tự suy diễn ý của mình vào bài. Nếu đề không nói gì về tiền thì mình phải chọn Not Given chứ không được đoán là nó miễn phí hay mất phí.",
+      "application": "Ví dụ: 'The museum opens at nine.' Nếu câu hỏi là 'Tickets cost 10 dollars', mình sẽ check xem có chữ 'cost' hay 'price' không. Vì không thấy nên chọn Not Given. Kết quả: Đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T02-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3d6cf76a270cabdac71c7dff78c46be9df49f1b70d671ce3005f2fc902bacf32",
+      "round": 1,
+      "retelling": "Để hiểu bài này, mình chia nhỏ ra nhé: Đầu tiên là 'Some' nghĩa là có một nhóm nào đó, còn 'All' là tất cả mọi người trong nhóm đó. Nếu một nhóm nhà khoa học là nhạc sĩ, mà toàn bộ nhạc sĩ đều biết đọc nhịp, thì chắc chắn nhóm nhà khoa học đó cũng biết đọc nhịp luôn.",
+      "application": "Ví dụ: Some students are artists. All artists use brushes. Vậy Some students use brushes. (Một số học sinh là họa sĩ, mọi họa sĩ dùng cọ nên một số học sinh dùng cọ). Kết quả: Đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ae71f4474008b5985fab38016678ae9c463c39455dd0de497837fdb47f1e51a6",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải hiểu 'all' bao trùm hết, còn 'some' là một phần. Vì nếu tất cả nhạc sĩ đều biết đọc tiết tấu, mà có vài nhà khoa học là nhạc sĩ, thì chắc chắn mấy người đó cũng biết.",
+      "application": "Lỗi hay mắc là tính 'Most of 40' bằng 20. Sửa lại: Most > 50%, nên ít nhất là 21. Ví dụ: Most of 10 is at least 6.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T02-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a11a3205dd0d7d1cf8029a426bf48b99d30cf5508d96ef498860257750d39326",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt điều kiện CẦN (Only if) và điều kiện ĐỦ. Cách làm là xác định 'Only if' chỉ là một yêu cầu bắt buộc, không đảm bảo kết quả cuối cùng. Vì nếu thiếu nó thì chắc chắn trượt, nhưng có nó vẫn có thể chưa đủ để thắng.",
+      "application": "Ví dụ: 'You can join the club only if you are 18.' (Bạn chỉ được vào câu lạc bộ nếu bạn trên 18 tuổi). Giải thích: Có 18 tuổi là điều kiện cần, nhưng có thể họ còn yêu cầu phải đóng phí nữa. Vậy 18 tuổi chưa chắc là ĐỦ để vào.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cee1e6c8ae8cd86d00d165628816f9eaab746cd8fb990e7ede4a68b535bbf10c",
+      "round": 3,
+      "retelling": "Cấu trúc 'Only if' dùng để chỉ điều kiện cần (necessary condition). Nghĩa là nếu không có điều kiện đó thì chắc chắn không xảy ra, nhưng có điều kiện đó chưa chắc đã xảy ra ngay. Cách làm là xác định cái gì bắt buộc phải có trước.",
+      "application": "Ví dụ: You can join the club only if you are 18. Câu này nghĩa là đủ 18 tuổi là điều kiện bắt buộc để vào câu lạc bộ, nhưng chưa chắc cứ đủ 18 tuổi là được vào (còn phải xét các tiêu chí khác). Nếu mình có 17 tuổi thì chắc chắn không được vào.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T02-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d025561bcdde905a62cacfa654718bd84d64a23e7b42fdc30be546dfba396b5d",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia nhỏ ra: Đầu tiên là luật 'ai vào đúng thì phải có thẻ'. Thứ hai là việc Jo đã vào đúng. Vì Jo đã vào đúng nên chắc chắn Jo phải có thẻ. Từ 'required' nghĩa là bắt buộc phải có đó ạ.",
+      "application": "Ví dụ khác: 'A ticket is needed to watch a movie.' (Cần vé để xem phim). Lan đã xem phim. Vậy Lan có vé không? Vì Lan đã xem được nên Lan chắc chắn có vé. Kết quả: Yes, Lan has a ticket.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d025561bcdde905a62cacfa654718bd84d64a23e7b42fdc30be546dfba396b5d",
+      "round": 3,
+      "retelling": "Đề bài nói 'phải có thẻ mới được vào', nghĩa là có thẻ là điều kiện cần để vào, chứ không khẳng định ai có thẻ cũng chắc chắn vào được. Nam dễ nhầm giữa 'điều kiện cần' và 'điều kiện đủ'. Cách làm đúng là xác định: Nếu Jo đã vào được thì chắc chắn Jo phải có thẻ.",
+      "application": "Giả sử đề cho: 'You must wear a helmet to ride a bike.' (Bạn phải đội mũ bảo hiểm để đi xe đạp). Nếu Nam đang đi xe đạp, Nam có đội mũ không? Câu trả lời là 'Yes, Nam is wearing a helmet' vì đó là quy định bắt buộc. Nếu không có mũ thì không được đi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T03-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b45ac5d5e759531a6b112007c65f5d150406ea75088b41341e3ecbc67d3e9f7c",
+      "round": 1,
+      "retelling": "Cấu trúc này dùng để nói việc gì xong rồi mới làm việc tiếp theo. 'Having + V3' là hành động làm trước, vế sau là kết quả. Phải chú ý chủ ngữ hai vế phải là một người nhé.",
+      "application": "Ví dụ: Having eaten breakfast, I went to school. (Ăn sáng xong mới đi học). Kết quả: Tôi đi học sau khi ăn xong.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "16ec783d3bdab2618744950739987c139f221686b67a27b3c19ea782ece7feb1",
+      "round": 1,
+      "retelling": "Cấu trúc Having + V3 dùng để nói việc gì xong rồi mới làm việc khác. Ví dụ: 'Having finished homework, I played games.' Ý là làm xong bài rồi mới chơi. Quan trọng là chủ ngữ hai vế phải là một người.",
+      "application": "Lỗi hay mắc là viết 'Having finished, the book was closed' (sai vì cuốn sách không tự kết thúc). Sửa thành: 'Having finished the book, I closed it.' Kết quả là câu đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T03-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "361f1c8b3886c459ef60073191279ad03a27b290e88f2accdbbb4f0295e32b5b",
+      "round": 1,
+      "retelling": "Để dùng đúng cấu trúc này, mình nhớ quy tắc: hai vế phải cùng một người làm. Nếu không, câu sẽ bị 'lạc quẻ'. Ví dụ: 'Ăn xong, bạn ấy đi ngủ' là đúng vì cả hai đều là bạn ấy.",
+      "application": "Ví dụ khác: 'Opening the door, Nam saw a cat.' (Nam mở cửa và thấy mèo). Kết quả: Đúng chủ ngữ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9fdff6baa898e91c4c9452c9d4d6be43a0ed4fe8934e86c1413a8ea1b95e9537",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là hai hành động phải do cùng một người làm. Nếu không, câu sẽ bị hiểu lầm là vật đang thực hiện hành động của người. Ví dụ: 'Having finished the cake, the plate was put away' là sai vì cái đĩa không ăn bánh.",
+      "application": "Lỗi hay gặp: 'Opening the door, the room was bright.' Sửa thành: 'Opening the door, I saw the room was bright.' Kết quả là câu đúng ngữ pháp và logic.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T03-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0edcd5135eb12993430e63e882fc658d692ba7f283465d8a74222e7e25f64367",
+      "round": 1,
+      "retelling": "Để chọn từ đúng, mình phải xem ai là người làm hành động 'khóa cửa'. Vì 'Lan' là người nên cô ấy mới khóa được cửa rồi đi khỏi. Chìa khóa là vật vô tri, nó không tự đi được nên loại ngay.",
+      "application": "Ví dụ: 'Having finished the cake, ___ sat down.' Chọn 'Mai' hay 'The fork'? Kết quả: Mai. Vì cái nĩa không ngồi xuống được.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0edcd5135eb12993430e63e882fc658d692ba7f283465d8a74222e7e25f64367",
+      "round": 2,
+      "retelling": "Cấu trúc 'Having + V3' là phân từ hoàn thành, chủ ngữ của hành động này phải đồng nhất với chủ ngữ của mệnh đề chính. Vì 'khóa cửa' là hành động của con người nên chủ ngữ phải là Lan.",
+      "application": "Ví dụ: 'Having finished the homework, Nam went to bed.' (Nam đã làm xong bài tập rồi mới đi ngủ). Ở đây, Nam vừa là người làm bài, vừa là người đi ngủ, đảm bảo tính logic.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T04-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ae83e993aa2af9a5981a55438ccbcdac144324040c19fba0db4365b5f062eddb",
+      "round": 1,
+      "retelling": "Để giải quyết vấn đề, mình không dịch từng chữ mà phải nhìn cả cụm. Ví dụ 'pose a threat' là gây ra mối đe dọa. Mình chia nhỏ ra: hành động là 'pose', nội dung là 'threat'. Phải nhớ là dùng 'do research' chứ không dùng 'make' nhé.",
+      "application": "Ví dụ khác: 'The storm poses a danger to the village.' (Cơn bão gây nguy hiểm cho ngôi làng). Kết quả: Storm = chủ thể, pose a danger = hành động gây nguy hiểm, village = đối tượng bị ảnh hưởng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "46b3a186a2d08eadc27c8c5a2c4c2e48c041d50c18c56f45025c14a1c926ab5e",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhớ 'pose a threat' đi với nhau như một cụm, đừng dịch rời rạc. Nó diễn tả việc cái gì đó gây nguy hiểm cho đối tượng nào. Phải hiểu rõ ngữ cảnh để dùng từ cho tự nhiên.",
+      "application": "Lỗi hay mắc là dùng 'make a threat'. Sửa lại thành 'pose a threat'. Ví dụ: 'Climate change poses a threat to nature' thay vì 'makes'. Kết quả là câu đúng ngữ pháp hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T04-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a07f37eadab3a5da789f381d6f8a5b6e844c3991ae8e53a7cfaee15fbeb7fa6f",
+      "round": 1,
+      "retelling": "Để dùng đúng cụm từ học thuật, mình không được dịch từng chữ. Ví dụ 'conduct' là thực hiện, 'study' là nghiên cứu, ghép lại thành 'conduct a study'. Mình phải nhớ cả cụm vì nếu nói 'make research' là sai hoàn toàn đó.",
+      "application": "Ví dụ: 'The students conduct a survey.' (Các bạn học sinh tiến hành một cuộc khảo sát). Kết quả là dùng đúng 'conduct' với 'survey'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a424c6328a097d6ad8b145832d1b026ebc5895649ae92f204ea2ddf842440b92",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhớ cụm 'conduct a study' vì nó tự nhiên hơn là dịch từ tiếng Việt sang. Dùng đúng động từ đi kèm danh từ học thuật giúp câu văn chuyên nghiệp hơn.",
+      "application": "Em dễ nhầm thành 'make a study'. Sửa lại: 'The team conducted a study on climate change.' Kết quả là câu đúng ngữ pháp và tự nhiên hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T04-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6b93e2532cef406b9233422ae1242c3dcbf411aa67d1431109660d9b8b220dee",
+      "round": 2,
+      "retelling": "Để chọn đúng giữa 'make' và 'do', ta cần nhớ cụm từ cố định (collocation). Với danh từ 'progress' (sự tiến bộ), tiếng Anh luôn đi kèm với động từ 'make'. Cách làm là học thuộc cụm 'make progress' thay vì dịch từng từ đơn lẻ.",
+      "application": "Ví dụ khác: 'She wants to make progress in English.' (Cô ấy muốn tiến bộ trong môn tiếng Anh). Mình chọn 'make' vì 'do' không đi với 'progress'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6b93e2532cef406b9233422ae1242c3dcbf411aa67d1431109660d9b8b220dee",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhớ 'make progress' đi chung với nhau như một cặp bài trùng để chỉ việc tiến bộ, không dùng 'do'. Vì tiếng Anh hay có mấy cụm cố định này, học vẹt không được mà phải nhớ cả cụm.",
+      "application": "Lỗi dễ sai là viết 'do progress'. Cách sửa: Luôn kiểm tra xem có từ 'progress' không thì chọn 'make'. Ví dụ: 'They want to make progress' (Đúng) thay vì 'do progress' (Sai).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T05-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b6f7fdd4c423cac2fff1a9f9e49a107f83c29700cfec9b9a60a9dfdf4c623229",
+      "round": 1,
+      "retelling": "Để hiểu câu này, mình chia nhỏ ra: Đầu tiên là 'Solar panel costs' (giá pin mặt trời), sau đó là 'fell' (giảm) và cuối cùng là 'sharply' (mạnh). Vì 'fell sharply' nghĩa là giảm rất mạnh, nên mình chọn 'became much more affordable' vì nó đồng nghĩa với việc rẻ hơn nhiều.",
+      "application": "Ví dụ: 'Prices rose slightly' (Giá tăng nhẹ). Mình lấy 2 cái bút chì. Nếu giá tăng nhẹ, mình chỉ nhích nhẹ giá trị của 1 cái bút lên thôi. Kết quả là 'became a bit more expensive'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "547f3d7fca71b50f9fed5a0df4327c5888dc3b692cba2312f4c74b12c63dfdc8",
+      "round": 1,
+      "retelling": "Ý chính là chi phí tấm pin mặt trời giảm mạnh, tức là rẻ hơn nhiều. Quan trọng là phải tách biệt động từ (fell) và trạng từ (sharply) để hiểu đúng mức độ thay đổi của sự việc.",
+      "application": "Dễ nhầm 'fell' là rơi vật lý. Sửa: 'Solar panel costs dropped significantly'. Kết quả: Hiểu đúng là giá giảm sâu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T05-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3c2fbc9b5c9f61aa251fdcbab4d12855454e71fd82500d16f5a84ded2d9d85f6",
+      "round": 1,
+      "retelling": "Để dùng từ mới, mình phải nghe cả cụm để xem nghĩa có đổi không. Ví dụ 'drawback' là điểm yếu, giống 'disadvantage'. Mình cần chú ý mấy từ như 'however' vì ý chính hay nằm sau đó. Phải xác định rõ nó là ưu hay nhược điểm.",
+      "application": "Ví dụ: 'The main problem is the size.' (Vấn đề là kích thước). Problem = issue. Nếu nói 'However, the size is small', thì nhỏ là nhược điểm. Kết quả: Size là drawback.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "93985574265da9b444e066c00a533c06ec996008191a21f341cde85491da85e9",
+      "round": 1,
+      "retelling": "Cái 'drawback' là điểm yếu hay cái không tốt của vấn đề đó. Mình cần nhớ nó là mặt tiêu cực, giống như 'disadvantage'. Quan trọng là phải nghe kỹ cả câu để biết họ đang chê hay khen cái gì.",
+      "application": "Câu gốc: The main drawback is the price. Mình đổi thành: A big disadvantage is the cost. Kết quả: Vẫn giữ nguyên ý là giá cao là điểm yếu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T05-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c829d970625b71a1c72a3b548adf02a55f08bcf2f23e8329e3cdc6831ab8e150",
+      "round": 1,
+      "retelling": "Để chọn đúng, mình phải tách từ thành 2 phần: hướng đi và mức độ. 'Fell' là giảm, nên phải chọn 'drop'. 'Sharply' là mạnh, nên đi với 'steep'. Nếu chọn 'rise' là sai hướng ngay.",
+      "application": "Ví dụ: 'Prices soared slightly' (Giá tăng nhẹ). Tách ra: 'soared' là tăng, 'slightly' là nhẹ. Vậy chọn 'a slight increase'. Kết quả: a slight increase.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c829d970625b71a1c72a3b548adf02a55f08bcf2f23e8329e3cdc6831ab8e150",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhìn đúng hướng (tăng hay giảm) rồi mới chọn từ chỉ mức độ. 'Fell' là giảm nên phải chọn 'drop'. Nếu chọn 'rise' là sai hoàn toàn vì nó ngược nghĩa.",
+      "application": "Ví dụ: 'Prices rose slightly' thì chọn 'a slight increase'. Lỗi hay mắc là thấy 'sharp' là chọn ngay mà quên xem nó là 'rise' hay 'fall'. Phải check hướng trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T06-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN11T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a7440f627efddfddac1a3c7292e0d7cb537eea94c1d57f269e47c20ce5a63878",
+      "round": 3,
+      "retelling": "Để tính xác suất 'ít nhất một lần', cách dễ nhất là lấy 1 trừ đi xác suất 'không lần nào'. Vì hai lần kiểm tra độc lập, ta nhân xác suất thất bại của từng lần lại rồi lấy tổng (100%) trừ đi kết quả đó.",
+      "application": "Ví dụ: Tung đồng xu 2 lần. Xác suất không có mặt ngửa nào là 0.5 x 0.5 = 0.25. Vậy xác suất có ít nhất một mặt ngửa là 1 - 0.25 = 0.75. Cách này giúp mình tránh bị nhầm với việc cộng trực tiếp các xác suất đơn lẻ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "69a33e997149ab9a67f3a97ec5bcd934b2c167586718ea992bcea0db0c1b40e9",
+      "round": 4,
+      "retelling": "Để tính xác suất phát hiện lỗi ít nhất một lần, cách nhanh nhất là lấy 1 trừ đi xác suất cả hai lần đều không phát hiện được. Vì mỗi lần kiểm tra có 90% thành công nên xác suất bỏ sót là 10% (0,1). Do hai lần độc lập, xác suất cả hai lần cùng bỏ sót là 0,1 nhân 0,1 bằng 0,01.",
+      "application": "Xác suất phát hiện lỗi ít nhất một lần là: 1 - (0,1 x 0,1) = 0,99. Em hiểu rằng 'at least one' nghĩa là chỉ cần một trong hai hoặc cả hai cùng phát hiện ra lỗi, nên ta loại bỏ trường hợp xấu nhất là cả hai đều trượt.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T06-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN11T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "baed754a599e9ceb93d755da60bf92f42d20f95edaf27b45a51a183c751201af",
+      "round": 1,
+      "retelling": "Để tính 'ít nhất 1', mình sẽ lấy 1 trừ đi 'không lần nào'. Vì tính trực tiếp khó quá, nên làm cách gián tiếp cho nhanh. Ví dụ: Tung đồng xu 2 lần, muốn ít nhất 1 lần sấp thì lấy 1 trừ đi xác suất cả 2 lần đều ngửa.",
+      "application": "Ví dụ: Tung xúc xắc 2 lần, tìm xác suất ít nhất 1 lần là mặt 6. P(không lần nào là 6) = 5/6 * 5/6 = 25/36. Vậy P(ít nhất một lần là 6) = 1 - 25/36 = 11/36.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e81e45552cc8938dacc372fa4c8194542d081afc0da55b3b380674c32796f1d9",
+      "round": 1,
+      "retelling": "Cái quan trọng là 'độc lập' nghĩa là lần này không ảnh hưởng lần sau, nên cứ nhân xác suất thôi. 'Ít nhất một' thì dùng biến cố đối cho nhanh, trừ đi trường hợp không có cái nào.",
+      "application": "Ví dụ: 'At least one head' (ít nhất 1 sấp). Lỗi hay mắc là lấy 1/2 + 1/2 = 1. Sửa lại: 1 - P(không sấp) = 1 - (1/2 * 1/2) = 3/4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN11T06-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN11T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d1be234fee9986b33e284175eff68dc643cba5160a0d07fda248de67dc4a7856",
+      "round": 2,
+      "retelling": "Ý chính là dùng biến cố đối để tính 'ít nhất một'. Cách làm: Tính xác suất cả hai lần đều sấp (1/2 x 1/2 = 1/4), sau đó lấy 1 trừ đi kết quả này. Vì 'ít nhất một ngửa' bao gồm các trường hợp: (Ngửa-Sấp), (Sấp-Ngửa) và (Ngửa-Ngửa).",
+      "application": "Ví dụ: Tung đồng xu 2 lần, xác suất có ít nhất một lần ngửa là 1 - (1/2 * 1/2) = 3/4. Em hiểu là thay vì cộng từng trường hợp lẻ, lấy tổng trừ đi trường hợp 'không có cái nào' sẽ nhanh hơn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d1be234fee9986b33e284175eff68dc643cba5160a0d07fda248de67dc4a7856",
+      "round": 1,
+      "retelling": "Cái quan trọng là dùng biến cố đối cho nhanh. Thay vì cộng từng trường hợp ngửa, mình lấy tổng 1 trừ đi xác suất 'không có lần nào ngửa' (tức là cả hai lần đều sấp). Vì mỗi lần sấp là 1/2 nên hai lần là 1/4. Lấy 1 - 1/4 = 3/4.",
+      "application": "Nếu lỡ tính nhầm là 'chỉ có đúng một lần ngửa' thì kết quả chỉ là 1/2. Cách sửa là phải nhớ 'ít nhất một' bao gồm cả hai lần đều ngửa. Kiểm tra: (Ngửa-Sấp) + (Sấp-Ngửa) + (Ngửa-Ngửa) = 1/4 + 1/4 + 1/4 = 3/4. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-11-0",
+    "kind": "method",
+    "title": "Nhìn sự thay đổi qua từng bước",
+    "route": "methods/LOG-11-0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "432166b9f01ee020f79d82efaabb242ad4c5c7a21c4dc3e26344b020dad01bb9",
+      "round": 4,
+      "retelling": "Để tìm số hạng thứ n, mình cần xác định quy luật thay đổi giữa các bước. Nếu mỗi bước cộng thêm một số cố định, đó là hiệu cố định. Nếu mỗi bước nhân với một số, đó là tỉ số cố định. Số bước nhảy luôn ít hơn số thứ tự của số hạng cuối một đơn vị.",
+      "application": "Xét dãy số từ u1 đến u4, có 3 lần thay đổi (3 mũi tên). Với ví dụ ngày 1 có 5 chồi, mỗi ngày gấp đôi, thì ngày 4 là 5 × 2³ = 40. Mình kiểm tra lại: Ngày 2 là 10, ngày 3 là 20, ngày 4 là 40. Đúng là số mũ của tỉ số phải là 3 vì có 3 bước nhảy từ u1 đến u4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ff3b6e0eb95a5365d91f5731b3debbe0c5cdc10ce6ef14169ea7af124ed6631a",
+      "round": 1,
+      "retelling": "Quan trọng là phải đếm đúng số lần nhảy từ bước này sang bước kia chứ không phải đếm số lượng bước. Vì nếu tính sai số lần thay đổi thì số mũ sẽ bị lệch, làm kết quả cuối cùng sai hết.",
+      "application": "Ví dụ: Từ u1 đến u4 có 3 lần thay đổi (u1->u2, u2->u3, u3->u4). Lỗi hay mắc là lấy 4-1=3 nhưng lại quên không kiểm tra nếu đề cho u0. Sửa bằng cách vẽ mũi tên: u1 $→$ u2 $→$ u3 $→$ u4. Kết quả: 3 mũi tên.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-11-1",
+    "kind": "method",
+    "title": "Tách các nhánh xác suất",
+    "route": "methods/LOG-11-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9a18982db603d769e7ebf6606f2e2af8204bb603070b033d529d0a0aeff82dba",
+      "round": 2,
+      "retelling": "Ý chính là dùng sơ đồ cây để tách các trường hợp. Cách làm: Vẽ nhánh theo thứ tự, nhân xác suất trên một nhánh và cộng các nhánh khác nhau lại. Vì mỗi nhánh là một khả năng riêng biệt.",
+      "application": "Ví dụ: Tung 2 đồng xu. Nhánh 1 (Ngửa-Ngửa) là 1/2 x 1/2 = 1/4. Nhánh 2 (Ngửa-Sấp) là 1/2 x 1/2 = 1/4. Nhánh 3 (Sấp-Ngửa) là 1/2 x 1/2 = 1/4. Nhánh 4 (Sấp-Sấp) là 1/2 x 1/2 = 1/4. Tổng 4 nhánh là 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5ac36599263ff61fb511358cf1041b97c1f1b1f53bc27bb4d6f3e9ea6a8d0789",
+      "round": 1,
+      "retelling": "Để tính xác suất, mình phải chia ra các trường hợp xảy ra rồi nhân xác suất từng bước lại với nhau. Vì hai đồng xu là độc lập nên kết quả của cái này không ảnh hưởng đến cái kia.",
+      "application": "Ví dụ: Two coins are tossed. P(Heads) = 1/2. Cả hai ngửa là 1/2 * 1/2 = 1/4. Lỗi dễ mắc là lấy 1/2 + 1/2 = 1. Sửa lại bằng cách nhân vì đây là sự kiện liên tiếp.",
+      "unresolved": ""
+    }
+  }
+]

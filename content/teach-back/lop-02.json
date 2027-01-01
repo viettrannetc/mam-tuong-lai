@@ -1,0 +1,2457 @@
+[
+  {
+    "key": "AI-2-0",
+    "kind": "ai",
+    "title": "Tìm mẫu trong ví dụ",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "152595328a2375cfae5cff8e837db23163d5d603e6456a1b3d3a474a38dd408f",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải tìm điểm giống nhau của đồ vật. Ví dụ cùng màu đỏ thì cho vào một nhóm, dù là quả hay rau. Mình chia nhỏ ra: trước chọn màu, sau chọn hình dáng. Vì mục đích khác nhau nên cách chia sẽ khác nhau ạ.",
+      "application": "Ví dụ: Có bút chì xanh và lá cây xanh. Nhóm theo màu là cả hai cùng một nhóm. Nhóm theo hình là bút là vật dụng, lá là cây. Kết quả: Có 2 cách chia.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "270f1e15c3ed2dda5c5a440bcae8c10e78f170610791d72e74d51377d53cb94c",
+      "round": 1,
+      "retelling": "Cái quan trọng là mình phải biết tiêu chí để chia nhóm. Ví dụ nếu chia theo màu thì táo đỏ với cà chua cùng nhóm, nhưng nếu chia theo cách ăn thì chúng khác nhau hoàn toàn.",
+      "application": "Em vẽ 6 quả: táo đỏ, lê xanh, cam vàng, nho tím, dâu đỏ, chuối vàng. Em dễ nhầm xếp táo đỏ với dâu đỏ vào nhóm 'quả ngọt' vì cùng màu đỏ. Cách sửa là kiểm tra lại tiêu chí: nếu chia theo màu thì đúng, còn chia theo vị thì phải tách ra.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-2-1",
+    "kind": "ai",
+    "title": "Máy cũng nhầm",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "eb3988a88f43b82a1e082018a44de217eddc9436e0bfe76dc76b8789c9bbec9a",
+      "round": 3,
+      "retelling": "Máy dễ nhầm vì chỉ nhìn một đặc điểm. Cách làm là phải quan sát nhiều chi tiết hơn như tai, đuôi để phân biệt chính xác.",
+      "application": "Giả sử có 2 con vật lông đen. Em sẽ nhìn thêm hình dáng tai và mõm để biết đó là mèo hay chó. Nếu vẫn không rõ, em sẽ nói 'chưa biết' thay vì đoán bừa.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b665ca648cc15cc2b2cd375c572e4b483623bfa93db6af73284b45e0ce761f0a",
+      "round": 3,
+      "retelling": "Máy dễ nhầm vì dữ kiện thiếu. Cách làm là thêm ví dụ đa dạng để máy nhận diện đặc điểm riêng (tai, đuôi) thay vì chỉ nhìn màu lông. Vì nếu chỉ dựa vào màu trắng, máy sẽ bỏ qua mèo đen.",
+      "application": "Em thử dạy máy nhận diện mèo bằng 3 con mèo trắng. Máy đoán mọi con mèo đều trắng. Em sửa bằng cách đưa thêm tranh mèo đen và chó đen. Nếu cả hai đều đen, em phải nhìn tai và mõm để phân biệt. Nếu vẫn rối, em sẽ nói 'chưa biết' và nhờ mẹ xem giúp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-2-2",
+    "kind": "ai",
+    "title": "Nói điều em muốn",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f854ec0c7be780b40ddd91eb56326dca2e59639cf56edb0012cac3a0c090c748",
+      "round": 1,
+      "retelling": "Để máy hiểu đúng, mình phải nói rõ là kể cho ai, dài bao nhiêu và có mấy nhân vật. Nếu nói chung chung, máy sẽ kể không đúng ý mình.",
+      "application": "Ví dụ: 'Kể chuyện mèo con và chó con đi học, dài 100 chữ, dạy về tình bạn'. Kết quả: Máy viết đúng độ dài và nội dung.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e6c1fb22babd9567a35a31f6f86d0fa2af96df7b9f1aa80ebf580f5e90041500",
+      "round": 1,
+      "retelling": "Em muốn nhờ cô kể chuyện về mèo. Cái quan trọng là mình phải nói rõ ý muốn, vì nếu nói chung chung cô sẽ kể chuyện dài quá hoặc không đúng ý mình.",
+      "application": "Em nói: 'Cô kể chuyện về mèo'. Cô kể chuyện mèo đi lạc rất dài. Em sửa thành: 'Cô kể chuyện ngắn về mèo biết chia sẻ cho em lớp 2'. Kết quả là cô kể đúng ý em hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-2-3",
+    "kind": "project",
+    "title": "Bộ thẻ phân loại của gia đình",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "b13dc92f7806cab041c27a009db9f82bfe5f3142cfc07375361b418436bdf254",
+      "round": 5,
+      "application": "Đầu tiên, em xếp 8 thẻ vào các nhóm theo màu sắc. Sau đó, em vẽ thêm một chiếc cốc đỏ và một chiếc cốc xanh. Khi em đổi cách chia sang loại đồ vật, hai chiếc cốc này sẽ nằm chung vào nhóm 'cốc'. Dấu hiệu là vì chúng đều là đồ dùng để uống nước, không còn quan trọng là màu gì nữa.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e7d73a7fdade8d995fd994ef7551bf9e6d4947a7e597f09f10d19dc80a4b36ac",
+      "round": 5,
+      "application": "Bạn ơi, lúc đầu mình xếp 8 thẻ theo màu, nên cái cốc đỏ nằm ở nhóm màu đỏ. Nhưng khi mình đổi cách chia theo loại đồ vật thì hai chiếc cốc (một đỏ, một xanh) sẽ nằm chung vào một nhóm là 'nhóm cốc' đấy. Dấu hiệu là mình nhìn vào hình dáng của chúng chứ không nhìn vào màu nữa. Vậy là hai chiếc cốc giờ ở cùng nhóm với nhau!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T01-0",
+    "kind": "math",
+    "title": "Hàng trăm, chục, đơn vị & Số đến 1 000",
+    "route": "topic/G02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2757d3d7fd360072da8926a2624412252ba3f2f4970410f354ce40040c68b75d",
+      "round": 1,
+      "retelling": "Để hiểu số lớn, mình chia nhỏ ra. 10 đơn vị là 1 chục, 10 chục là 1 trăm. Khi viết số, mình phải giữ chỗ cho các hàng. Nếu hàng chục là số 0, mình đọc là 'linh' nhưng vẫn phải viết số 0 vào đó để không bị nhầm thành số nhỏ hơn.",
+      "application": "Ví dụ: Mình có 2 cái hộp bánh (trăm), 0 cái túi (chục) và 4 cái kẹo (đơn vị). Số là 204. Viết là 200 + 4. Đọc là hai trăm linh bốn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4ca8d6adf24856c7ea771ec8b6614f9d0ef5afe1f047ff6403638a677973ebb5",
+      "round": 1,
+      "retelling": "Số có 3 chữ số phải chia rõ hàng trăm, chục, đơn vị để không bị nhầm. Vì nếu không chia đúng, mình sẽ đọc sai số lượng. Ví dụ: 306 là 3 trăm, 0 chục, 6 đơn vị.",
+      "application": "Em hay viết 306 thành 36 vì quên số 0 ở giữa. Cách sửa là kiểm tra lại hàng chục. Kết quả đúng phải là 300 + 6 = 306.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T01-1",
+    "kind": "math",
+    "title": "So sánh và sắp thứ tự số có ba chữ số",
+    "route": "topic/G02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e91df93a5b409346214b4a9c71fb8337c2bad6947a13ce7844cef3f26cea93a8",
+      "round": 1,
+      "retelling": "Đầu tiên mình nhìn hàng trăm trước vì nó lớn nhất. Nếu bằng nhau mới nhìn hàng chục, rồi đến hàng đơn vị. Phải nhớ là số ở hàng trăm lớn hơn thì chắc chắn thắng luôn, không cần nhìn các số sau.",
+      "application": "Lấy 3 cái bút: 2 bút xanh (hàng trăm), 5 bút đỏ (hàng chục), 1 bút vàng (đơn vị). So 251 và 280. Vì 2 bằng nhau, nên 5 bé hơn 8. Vậy 251 < 280.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "032bfe5a57b681d8cbd54f74a5c946656ddff59d77d7aa284186d2ea82834beb",
+      "round": 1,
+      "retelling": "Để biết số nào lớn hơn, mình phải nhìn hàng trăm trước. Nếu hàng trăm giống nhau thì mới nhìn đến hàng chục rồi mới đến hàng đơn vị.",
+      "application": "So 306 và 360: cùng 3 trăm, thấy 0 < 6 nên 306 < 360. Xếp 512, 498, 521 tăng dần là 498, 512, 521.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T01-2",
+    "kind": "math",
+    "title": "Số tròn trăm, tròn chục & Tia số đến 1 000",
+    "route": "topic/G02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4a709faf93913a1cd23fee2965816288f83edb6cd3b7f9263f7602a526836fab",
+      "round": 1,
+      "retelling": "Để tìm số liền trước, mình lùi lại 1 bước. Số liền sau thì tiến lên 1 bước. Vì mỗi bước chỉ là một đơn vị thôi ạ.",
+      "application": "Ví dụ: Số liền trước của 300 là 299. Số liền sau là 301. Em dùng que tính, lấy 300 que, bớt 1 que là 299.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6ac65a501e6cd5c1855621c64770c709b6eb5a9150704236ba16e2e621d93f60",
+      "round": 1,
+      "retelling": "Số liền trước là lùi lại một bước, số liền sau là tiến lên một bước. Em nhớ số 999 là lớn nhất có 3 chữ số, cộng thêm 1 là thành 1000.",
+      "application": "Em hay nhầm số liền trước của 500 là 400. Em phải lùi đúng 1 đơn vị là 499. Kiểm tra: 499 + 1 = 500.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-1",
+    "kind": "skill",
+    "title": "Đổi giữa số và cách đọc",
+    "route": "topic/G02T01/practice/skill-2-1",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "057854b8d77f047456335635746c174ccbfcf267cf9a166e9dd230ddd074e549",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt cách đọc số có chữ số 0 ở giữa và ở cuối. Cách làm là nhìn kỹ hàng chục: nếu hàng chục là 0 và hàng đơn vị khác 0 thì đọc là 'linh'. Vì số 0 ở giữa đóng vai trò là số lẻ.",
+      "application": "Ví dụ: Số 205 có hàng chục là 0, hàng đơn vị là 5 nên em đọc là 'hai trăm linh lăm'. Nếu là 250, em đọc là 'hai trăm năm mươi'. Em thử lại: 205 viết là hai trăm linh lăm, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "13407865b39d8ed5f831d82c33166d6a90d49337930349fe5b3595edc568aa6a",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt cách đọc số có chữ số 0 ở hàng chục và hàng đơn vị. Cách làm là nhìn kỹ từng hàng: nếu hàng chục là 0 thì đọc là 'linh', nếu hàng đơn vị là 0 thì không đọc. Vì nếu không để ý, mình dễ nhầm 406 thành bốn trăm sáu.",
+      "application": "Ví dụ: Số 406 có hàng chục là 0 nên đọc là bốn trăm linh sáu. Số 460 có hàng chục là 6 nên đọc là bốn trăm sáu mươi. Nếu viết 'tám trăm linh ba' thì số đó là 803.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-2",
+    "kind": "skill",
+    "title": "Tìm số tròn trăm",
+    "route": "topic/G02T01/practice/skill-2-2",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4a79c1f7dcb62ac8805cf569215e35a3b2680bde50208a6c3e73e52d51abf9e8",
+      "round": 1,
+      "retelling": "Số tròn trăm là số có hai số cuối là số 0. Em phải nhìn kỹ hàng chục và đơn vị. Nếu cả hai đều là 0 thì mới đúng.",
+      "application": "Ví dụ: 100, 350, 500. Số tròn trăm là 100 và 500. Vì 350 có số 5 ở hàng chục nên không được.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1cedbc9a9aed4d9abd834cd354010a145629b773e5c7b89e407ce30a395c7d73",
+      "round": 2,
+      "retelling": "Số tròn trăm là số có hai chữ số cuối là 00. Cách làm là nhìn vào hàng chục và hàng đơn vị. Vì 200 và 900 kết thúc bằng 00 nên chúng là số tròn trăm.",
+      "application": "Trong các số 200, 203, 230, 900, em chọn được 200 và 900. Để tìm số tiếp theo, em lấy 900 + 100 = 1000. Số tròn trăm sau 900 là một nghìn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-3",
+    "kind": "skill",
+    "title": "Bước qua một hàng trăm",
+    "route": "topic/G02T01/practice/skill-2-3",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f289fc85f0da0ac3033eb01d617cb5c19da6a292d914f1dbac2fdfcdf2bdd41a",
+      "round": 1,
+      "retelling": "Để tìm số trước 600, mình phải lùi lại một bước về bên trái. Vì mỗi số chỉ cách nhau một đơn vị thôi nên mình lấy 600 trừ đi 1 là ra.",
+      "application": "Ví dụ: Số trước 10 là mấy? Lấy 10 bớt 1 là 9. Vậy số liền trước 10 là 9.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6a117d95405c5bc132e403b93267336da5f75a4ebacc6f55798c046330ee6e32",
+      "round": 1,
+      "retelling": "Để tìm số đứng trước, mình chỉ cần lấy 600 trừ đi 1 là ra 599. Vì số nhỏ hơn nằm bên trái, số lớn hơn nằm bên phải.",
+      "application": "Nếu em lấy 600 cộng 1 thành 601 thì là số đứng sau. Phải trừ mới đúng. Kết quả: 600 - 1 = 599.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-4",
+    "kind": "skill",
+    "title": "Tách số thành tổng",
+    "route": "topic/G02T01/practice/skill-2-4",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2d1fdfd46bc25b7c9ad30542db26cd064a96a16815552eafd1a6a1dbe8346e1a",
+      "round": 1,
+      "retelling": "Để tách số, mình phải chia nhỏ ra từng hàng: trăm, chục rồi đến đơn vị. Vì nếu không chia nhỏ, mình dễ quên mất giá trị của mỗi số.",
+      "application": "Ví dụ: Số 241. Mình lấy 2 trăm là 200, thêm 4 chục là 40, cuối cùng là 1. Vậy 241 = 200 + 40 + 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dbf4c28698dc4504b7106850704ff0a596863a86909e277237db9d287a625295",
+      "round": 1,
+      "retelling": "Số là các hàng cộng lại. Ví dụ 732 là 700 cộng 30 cộng 2. Vì phải biết mỗi số đứng ở đâu mới tính đúng.",
+      "application": "Em viết 507 là 500 + 0 + 7. Lỗi hay quên số 0 ở giữa. Sửa bằng cách viết đủ 3 hàng: 500 + 0 + 7 = 507.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-5",
+    "kind": "skill",
+    "title": "Đọc bước nhảy của tia số",
+    "route": "topic/G02T01/practice/skill-2-5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5782c13a1338e95a3ceaf40018b678caa952ee9a4376b407c7a4a1be8d4733a3",
+      "round": 4,
+      "retelling": "Để tìm số còn thiếu trên tia số, em cần tính khoảng cách giữa hai số đã biết. Vì từ 340 đến 360 có hai bước nhảy bằng nhau, nên mỗi bước là (360 - 340) chia 2 bằng 10.",
+      "application": "Em điền vào ba ô trống lần lượt là 350, 370 và 380. Em kiểm tra lại: 340 + 10 = 350; 350 + 10 = 360; 360 + 10 = 370; 370 + 10 = 380. Các số đều cách nhau đúng 10 đơn vị.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ed07e7b420c4c4255069afb4bf47919ae3633e66ee9cfc1f898d45aa9b013dff",
+      "round": 3,
+      "retelling": "Để tìm số ở ô trống, mình phải tính khoảng cách giữa hai số đã cho. Nếu từ 340 đến 360 có hai bước nhảy thì mỗi bước là (360 - 340) chia 2 bằng 10. Quy luật là mỗi vạch cộng thêm 10.",
+      "application": "Ví dụ khác: Cho dãy số 10, ô trống, 30. Vì có hai bước nhảy từ 10 đến 30 nên mỗi bước là (30 - 10) chia 2 bằng 10. Số ở giữa phải là 10 + 10 = 20. Mình thử lại: 10 + 10 = 20, rồi 20 + 10 = 30. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-6",
+    "kind": "skill",
+    "title": "So số có ba chữ số",
+    "route": "topic/G02T01/practice/skill-2-6",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6719ac1ed6a1a8f509d493717cc5baade3ce9c12e0ea5b62fbc763de616190fe",
+      "round": 1,
+      "retelling": "Để so sánh, mình nhìn hàng trăm trước. Nếu bằng nhau thì mới nhìn hàng chục. Nếu hàng chục cũng bằng thì mới xem hàng đơn vị. Vì phải làm từng bước nên mình sẽ nhớ kỹ mỗi lần.",
+      "application": "Ví dụ: 250 và 230. Hàng trăm là 2 bằng nhau. Nhìn hàng chục, 5 lớn hơn 3. Vậy 250 > 230.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8314798a7cec8e675c72d708502dff6daee72af6054c7ddcde4413b3dc1a0333",
+      "round": 1,
+      "retelling": "Khi so số, mình phải nhìn từ trái qua phải. Nếu hàng trăm giống nhau thì nhìn hàng chục, nếu hàng chục cũng giống thì mới xem hàng đơn vị.",
+      "application": "Ví dụ: 452 < 471 vì hàng chục 5 nhỏ hơn 7. Lỗi hay mắc là chỉ nhìn hàng đơn vị. Sửa bằng cách so từ hàng trăm trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-7",
+    "kind": "skill",
+    "title": "Tìm hai đầu của một nhóm số",
+    "route": "topic/G02T01/practice/skill-2-7",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "e7f4ec632a7d54e910cd20c4e3cc396ad84feef45ba33c7d9f7b23b8522ab744",
+      "round": 6,
+      "retelling": "Chia các số thành hai nhóm dựa trên chữ số hàng trăm để dễ so sánh. Nhóm có 4 trăm chắc chắn sẽ nhỏ hơn nhóm có 7 trăm.",
+      "application": "Đầu tiên, mình chia bốn số thành hai nhóm: nhóm có 4 trăm là 470 và 407, nhóm có 7 trăm là 704 và 740. Vì 4 trăm bé hơn 7 trăm nên số bé nhất phải nằm trong nhóm 4 trăm. Trong nhóm này, 407 bé hơn 470 vì 0 chục bé hơn 7 chục, nên 407 là số bé nhất. Tiếp theo, số lớn nhất phải nằm trong nhóm 7 trăm. Ở đây, 740 lớn hơn 704 vì 4 chục lớn hơn 0 chục, nên 740 là số lớn nhất. Vậy hai đầu của nhóm số là 407 và 740.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "824984385efc8a741bbdd7b1beaf1e244ed8fa4c6ac949ca6826fd3c5be46979",
+      "round": 6,
+      "retelling": "Để tìm số bé nhất và lớn nhất, mình chia các số thành hai nhóm dựa vào hàng trăm để so sánh cho nhanh.",
+      "application": "Đầu tiên, mình chia 470, 407, 704, 740 thành hai nhóm: nhóm có 4 trăm và nhóm có 7 trăm. Vì 4 trăm nhỏ hơn 7 trăm nên số bé nhất chắc chắn nằm trong nhóm 4 trăm. Mình so sánh 470 và 407, thấy 407 có 0 chục nên nó là số bé nhất. Tiếp theo, số lớn nhất phải nằm ở nhóm 7 trăm. Mình so sánh 704 và 740, thấy 740 có 4 chục nên nó là số lớn nhất. Vậy hai đầu của nhóm số là 407 và 740.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-8",
+    "kind": "skill",
+    "title": "Xếp thứ tự và ước lượng theo chục",
+    "route": "topic/G02T01/practice/skill-2-8",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2836152fa75a890539a1271f5f1a7823a59eca4bcc7a066d3917b46e0b900762",
+      "round": 4,
+      "retelling": "Để ước lượng, em nhìn các nhóm mười chấm trước rồi mới đếm số lẻ. Để xếp thứ tự giảm dần, em so sánh hàng chục trước, nếu hàng chục bằng nhau thì mới so hàng đơn vị.",
+      "application": "Với số 36, em thấy có 3 cụm mười và 6 chấm lẻ nên ước lượng là 40. Khi xếp thứ tự giảm dần, em so 63 và 60 (hàng chục là 6), sau đó đến 36 và 30 (hàng chục là 3). Kết quả đúng là: 63, 60, 36, 30.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e6900610bc94150f16cefb1c9e544e8a126b6fbd4539bed0cf244963b28fb5fb",
+      "round": 5,
+      "application": "Bạn ơi, để ước lượng nhanh, mình cứ nhìn xem có mấy cụm mười chấm nhé. Ở đây có 3 cụm mười và 1 cụm 6 chấm, nên mình đoán là gần bốn chục. Nhưng khi đếm kỹ từng chấm thì mới ra đúng là 36. Còn để xếp giảm dần, mình so sánh hàng chục trước: 63 và 60 có số 6 lớn nhất nên đứng đầu, sau đó đến 36 rồi mới tới 30. Vậy thứ tự đúng là: 63, 60, 36, 30.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T02-0",
+    "kind": "math",
+    "title": "Cộng có nhớ trong phạm vi 100",
+    "route": "topic/G02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "00f5b48b9eff73c155bcf5b6e2feace1c9db8d71e3e6883fcd0e857dabcaf97c",
+      "round": 1,
+      "retelling": "Mình phải đặt số thẳng hàng nhé. Cộng hàng đơn vị trước, nếu quá mười thì viết số cuối rồi nhớ một vào hàng chục. Sau đó cộng hàng chục rồi cộng thêm số vừa nhớ.",
+      "application": "Lấy 36 cái kẹo, bạn cho thêm 15 cái. Hàng đơn vị: 6+5=11, viết 1 nhớ 1. Hàng chục: 3+1=4, thêm 1 là 5. Vậy là 51 cái.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d0468707dbd2025ed8142fd188b1bf33a7ce96224ccae7703694067887feedb7",
+      "round": 1,
+      "retelling": "Khi cộng, mình phải đặt thẳng cột và nhớ là nếu hàng đơn vị lớn hơn 10 thì phải nhớ số dư sang hàng chục. Vì nếu không nhớ là kết quả sẽ bị thiếu mất một chục đấy.",
+      "application": "Tính 36 + 25. Em hay quên nhớ nên tính ra 51. Cách sửa: Cộng 6+5=11, viết 1 nhớ 1. Hàng chục 3+2=5, thêm 1 là 6. Kết quả đúng là 61.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T02-1",
+    "kind": "math",
+    "title": "Cộng có nhớ trong phạm vi 1 000",
+    "route": "topic/G02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "42317c913c0c6ae78b91e129e103c5dc75d9832e05f2090cf5ef81bf0ae7e806",
+      "round": 2,
+      "retelling": "Ý chính là cộng từ phải sang trái và nhớ số dư qua từng hàng. Cách làm là cộng đơn vị, nếu trên 10 thì nhớ 1 sang hàng chục, rồi làm tương tự với hàng trăm. Vì nếu quên nhớ, kết quả sẽ bị sai.",
+      "application": "Em tự nghĩ ví dụ: 125 + 182. Đơn vị: 5 + 2 = 7. Chục: 2 + 8 = 10, viết 0 nhớ 1. Trăm: 1 + 1 + 1 = 3. Kết quả là 307. Em giải thích với bạn: 'Khi hàng chục đủ 10, mình phải gửi số 1 sang cho hàng trăm nhé!'",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e18084e58994171dc5c59c0e36d46666fa81a4824bb83c74d0c5162f152e7fca",
+      "round": 3,
+      "retelling": "Khi cộng số có 3 chữ số, mình phải cộng từ phải sang trái và nhớ số dư sang hàng tiếp theo. Nếu quên nhớ ở hàng trăm, kết quả sẽ bị sai hẳn.",
+      "application": "Để kiểm tra, mình thử tính 125 + 180. Hàng đơn vị: 5 + 0 = 5. Hàng chục: 2 + 8 = 10, viết 0 nhớ 1. Hàng trăm: 1 + 1 + 1 (nhớ) = 3. Kết quả là 305. Mình thử lại bằng cách lấy 305 - 180 = 125, đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T02-2",
+    "kind": "math",
+    "title": "Tính nhanh bằng cách ghép tròn chục, tròn trăm",
+    "route": "topic/G02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "333770e6c61e8b3ecb2178bef49835ad64e5516605ea1e2a68eb6f26bca812b7",
+      "round": 2,
+      "retelling": "Ý chính là nhóm các số có hàng đơn vị cộng lại bằng 10 để tạo số tròn chục. Cách làm là đổi chỗ các số, nhóm cặp 'bạn thân' rồi mới cộng số còn lại. Vì làm vậy giúp tính nhanh và ít bị nhầm hơn.",
+      "application": "Ví dụ: Tính 12 + 38 + 5. Em thấy 2 và 8 là bạn thân nên nhóm: (12 + 38) + 5 = 50 + 5 = 55. Thử lại: 12 + 38 = 50, rồi 50 + 5 = 55. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "21fdcba2c598821fcc1aa623b1d2f353e73473712c95049584ed17d9ebe4c2a3",
+      "round": 1,
+      "retelling": "Em thấy cái quan trọng là phải tìm các số có hàng đơn vị cộng lại bằng 10 để nhóm thành tròn chục cho dễ tính. Vì làm vậy sẽ nhanh hơn và ít bị nhầm hơn.",
+      "application": "Em thử tính 36 + 29 + 14. Em đổi chỗ thành 36 + 14 + 29. Em nhóm 36 + 14 = 50. Sau đó 50 + 29 = 79. Kết quả là 79.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-10",
+    "kind": "skill",
+    "title": "Tính trong phạm vi nghìn",
+    "route": "topic/G02T02/practice/skill-2-10",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1258136719e7dcc9aef543f209ad9baeb0f59ef683a056e9f0004619202cab3b",
+      "round": 2,
+      "retelling": "Ý chính là cộng và trừ có nhớ trong phạm vi nghìn. Cách làm là xếp số thẳng cột, cộng đơn vị trước rồi nhớ sang hàng chục. Vì khi tổng đơn vị lớn hơn 10, ta phải chuyển một chục sang trái.",
+      "application": "Em tự nghĩ ví dụ: 125 + 118. Em đặt 125 và 118 thẳng cột. Lấy 5 cộng 8 bằng 13, viết 3 nhớ 1 vào hàng chục. Vậy 125 + 118 = 243. Em thử lại: 243 - 118 = 125. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6c8c5d84e75614bb0d72335f0663c604b806a77e44b2ffbf0a85554d1d49e68a",
+      "round": 1,
+      "retelling": "Khi cộng, nếu hàng đơn vị lớn hơn 10 thì mình phải nhớ sang hàng chục bên trái. Khi trừ, nếu thiếu thì phải mượn từ hàng chục. Phải đặt thẳng cột cho dễ nhìn.",
+      "application": "Em tính 246 + 137. Lỗi hay mắc là quên nhớ 1 ở hàng chục. Em sửa bằng cách viết số nhỏ trên đầu. Kết quả đúng là 383.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-16",
+    "kind": "skill",
+    "title": "Nhẩm qua mốc 10",
+    "route": "topic/G02T02/practice/skill-2-16",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0b059166813abc83a357262ddad65151098c15862b73f5b0fa38dfdfa1ef1fc5",
+      "round": 1,
+      "retelling": "Để tính nhanh, mình sẽ đưa về số 10 cho dễ nhớ. Ví dụ 9 + 6, mình lấy 1 ở số 6 cho số 9 tròn 10, còn dư 5. Vậy là 10 + 5 bằng 15.",
+      "application": "Ví dụ: 8 + 5. Mình lấy 2 từ số 5 cho số 8 thành 10. Còn lại 3. Vậy 10 + 3 = 13.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3c1dcc7c97da99e6e7faadeca52eefe50b6b2a7370be9d69f6bf12911a37388a",
+      "round": 1,
+      "retelling": "Em nhớ là phải làm cho tròn số 10 trước cho dễ tính. Ví dụ như 8 + 7, em lấy 2 từ số 7 để thành 10, rồi cộng thêm 5 là ra 15. Cách này giúp em không bị nhầm.",
+      "application": "Em tính 9 + 6. Nếu em lấy 9 + 6 = 15 là đúng, nhưng nếu em quên bù cho đủ 10 mà lấy 9 + 2 rồi cộng 4 là dễ sai. Em sẽ kiểm tra lại bằng cách lấy 10 + 5 = 15.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T03-0",
+    "kind": "math",
+    "title": "Trừ có nhớ (đổi đơn vị) trong phạm vi 100",
+    "route": "topic/G02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9e3cc3ae7faf84453321464423093425797bd37848451641f26201cf2702fa28",
+      "round": 1,
+      "retelling": "Khi trừ, nếu số ở trên nhỏ hơn, mình phải mượn hàng chục bên cạnh. Vì mình hay quên nên mình sẽ nhớ: 'Mượn một thì phải bớt một'. Phải làm từng bước: đơn vị trước rồi mới đến hàng chục.",
+      "application": "Ví dụ: 43 cái kẹo, bạn lấy 18 cái. Đơn vị: 3 không trừ được 8, mượn 1 thành 13. 13 - 8 = 5. Hàng chục: 4 bớt 1 còn 3. 3 - 1 = 2. Kết quả là 25 cái.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "95bc60ceacf7f329cdd6e69563e0822d3156f77ac310cf08eea09cec61c1af73",
+      "round": 1,
+      "retelling": "Khi trừ mà số ở trên nhỏ hơn số ở dưới, mình phải mượn 1 chục của hàng trước để cộng vào. Quan trọng là phải bớt đi 1 ở hàng chục đó rồi mới trừ tiếp.",
+      "application": "Tính 43 - 18. Em dễ quên bớt 1 nên tính nhầm 4-1=3, ra 35. Sửa lại: 43 thành 3 chục và 13 đơn vị. 13-8=5, 3-1=2. Kết quả là 25.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T03-1",
+    "kind": "math",
+    "title": "Trừ có nhớ trong phạm vi 1 000",
+    "route": "topic/G02T03/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "60bd3c8d034903260ceaacd95bf6fcdf551dedf6dfb355c29f80c3ff2275f816",
+      "round": 6,
+      "retelling": "Khi số ở hàng đơn vị không đủ để trừ, mình phải mượn từ hàng chục hoặc hàng trăm. Vì hàng chục là số 0 nên mình phải đổi từ hàng trăm trước.",
+      "application": "Để tính 504 - 138, đầu tiên vì 4 đơn vị không trừ được 8 nên mình đổi 1 trăm thành 10 chục, còn lại 4 trăm. Vì hàng chục vẫn là 0 nên mình lại đổi tiếp 1 chục thành 10 đơn vị. Lúc này, số 504 gồm có 4 trăm, 9 chục và 14 đơn vị. Mình lấy 14 - 8 = 6 đơn vị; 9 - 3 = 6 chục; 4 - 1 = 3 trăm. Kết quả là 366. Để kiểm tra, mình lấy 366 + 138 thì lại ra đúng 504.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "62238c4ed4a46f84ed4f4289f2ca8dfd781fce59be349f99ff44946749c2be8d",
+      "round": 6,
+      "retelling": "Khi hàng đơn vị không đủ để trừ, mình phải mượn từ hàng chục. Nhưng vì hàng chục là số 0 nên mình phải mượn từ hàng trăm trước rồi mới đổi sang hàng chục.",
+      "application": "Để tính 504 - 138, đầu tiên mình thấy 4 đơn vị không trừ được 8 nên mình mượn 1 trăm ở hàng trăm. Lúc này 504 trở thành 4 trăm và 10 chục. Tiếp theo, mình mượn 1 chục để cho hàng đơn vị, nên 504 sẽ gồm 4 trăm, 9 chục và 14 đơn vị. Mình lấy 14 - 8 = 6, 9 - 3 = 6, và 4 - 1 = 3. Kết quả là 366. Để kiểm tra, mình lấy 366 + 138 đúng bằng 504 luôn!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T03-2",
+    "kind": "math",
+    "title": "Bài toán nhiều hơn, ít hơn & Kiểm tra bằng phép cộng",
+    "route": "topic/G02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b2a7032baf9c6351a2c25c81a99c5059041f6ff0b07ef4de0ac35b37ad626c26",
+      "round": 1,
+      "retelling": "Nếu thấy chữ 'ít hơn' thì mình phải bớt đi, nên làm phép trừ. Còn 'nhiều hơn' là cộng thêm vào ạ.",
+      "application": "Tớ có 10 cái kẹo, bạn Lan ít hơn tớ 3 cái. Vậy Lan có: 10 - 3 = 7 cái. Kiểm tra: 7 + 3 = 10. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4604f2923f7574c3998505598ddc16ff70e16e0fa463960d8469bb6a6575f1a3",
+      "round": 1,
+      "retelling": "Khi thấy chữ 'ít hơn' mình phải làm phép trừ để tìm số bé hơn. Phải kiểm tra lại bằng cách cộng hai số lại xem có ra số ban đầu không.",
+      "application": "Nếu thùng một có 50 lít, thùng hai ít hơn 10 lít thì là 50 - 10 = 40. Kiểm tra: 40 + 10 = 50 là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-17",
+    "kind": "skill",
+    "title": "Tính bằng chục hoặc trăm",
+    "route": "topic/G02T03/practice/skill-2-17",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f614e43c92340aa4bb5287f6c35f7b11cbc9e31c513f0649af434b2fa45ee183",
+      "round": 1,
+      "retelling": "Để tính nhanh, mình phải biến hết về cùng một loại nhóm giống nhau. Ví dụ như đổi hết sang 'chục' cho dễ trừ, rồi cộng các 'trăm' lại với nhau. Làm vậy để không bị rối số.",
+      "application": "Ví dụ: 150 - 20. Mình coi 150 là 15 chục, 20 là 2 chục. Lấy 15 trừ 2 đi còn 13 chục, tức là 130.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "585a306dd7720a129b020e95b4bf7f7ae7af160fb867376750f95a2468519daa",
+      "round": 1,
+      "retelling": "Mình phải đổi số về cùng nhóm chục hoặc trăm thì mới nhẩm nhanh được. Vì nếu để nguyên số khác nhau sẽ rất khó tính.",
+      "application": "Ví dụ: 160 - 40. Nếu em nhầm lấy 160 - 4 (vì quên số 0) là 156. Em phải kiểm tra lại: 16 chục bớt 4 chục là 12 chục, tức là 120.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T03-workshop",
+    "kind": "workshop",
+    "title": "Đổi một trăm khi thiếu chục",
+    "route": "topic/G02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c39268bc6b2b4f3199d8b3f4d47a400fb7f6e33092251d8586d6bc3f62db80eb",
+      "round": 4,
+      "retelling": "Khi trừ số có chữ số hàng chục nhỏ hơn số trừ, em phải mượn 1 trăm ở hàng trước để biến thành 10 chục rồi mới trừ được. Cách làm là tách số ra và thực hiện đổi đơn vị.",
+      "application": "Với phép tính 402 - 170, em thấy hàng chục của 402 là 0, không đủ trừ 7. Em đổi 4 trăm thành 3 trăm và 10 chục. Lúc này số 402 trở thành 3 trăm, 10 chục và 2 đơn vị. Em lấy 10 chục trừ 7 chục còn 3 chục, rồi lấy 3 trăm trừ 1 trăm còn 2 trăm. Kết quả là 232.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ba548c989fbe6da8d4f4bf1493197f4afe2aa587d237ece23fb0f117a51e4f03",
+      "round": 1,
+      "retelling": "Khi trừ mà hàng chục không đủ, mình phải mượn 1 trăm ở bên cạnh để biến thành 10 chục. Vì nếu không đổi, mình không trừ được số lớn hơn.",
+      "application": "Ví dụ: 402 - 170. Em hay quên giảm số trăm xuống nên tính ra 302 - 170 = 132 là sai. Em phải sửa thành 3 trăm đổi thành 10 chục, lấy 10 - 7 = 3 chục. Kết quả đúng là 232.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T04-0",
+    "kind": "math",
+    "title": "Phép nhân là tổng các số hạng bằng nhau",
+    "route": "topic/G02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dafba452b5562d2226436ab48620ab1ea38d75ef591fb04b38869808269d57c2",
+      "round": 2,
+      "retelling": "Ý chính là phép nhân dùng khi các nhóm có số lượng bằng nhau. Cách làm là đếm số nhóm và số vật mỗi nhóm rồi viết thành phép nhân. Vì nếu số vật khác nhau thì không thể viết gọn thành phép nhân được.",
+      "application": "Ví dụ: Có 3 túi kẹo, mỗi túi có 2 viên. Vì mỗi túi đều có 2 viên (bằng nhau), nên ta viết: 2 + 2 + 2 = 2 × 3 = 6. Em kiểm tra lại: 2 cộng 2 là 4, 4 cộng 2 là 6. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e9f5cdf945f59699ebfb0430466c5b8313031708d58828f30dc9ac627ab28e8d",
+      "round": 1,
+      "retelling": "Phép nhân là khi mình có nhiều nhóm mà mỗi nhóm đều giống hệt nhau. Thay vì cộng nhiều lần thì mình dùng dấu nhân cho nhanh. Ví dụ: 2 + 2 + 2 = 2 x 3 = 6. Vì nó giúp tính toán nhanh hơn.",
+      "application": "Nếu có 3 đĩa cam, mỗi đĩa 2 quả, em viết 2 x 3 = 6. Em hay nhầm 2 + 3 + 2 thành phép nhân, nhưng vì các nhóm không bằng nhau nên phải giữ nguyên phép cộng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T04-1",
+    "kind": "math",
+    "title": "Bảng nhân 2 & Mẹo đếm cách 2",
+    "route": "topic/G02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "613fd0f0f7938c830bbf5d14bf1e658e6de3d2b542bd511130c4f6765516127e",
+      "round": 1,
+      "retelling": "Bảng nhân 2 là cứ cộng thêm 2 thôi ạ. Nếu quên thì lấy số gần nhất rồi cộng thêm 2. Vì số nào cũng là số chẵn nên đuôi phải là 0, 2, 4, 6, 8 mới đúng.",
+      "application": "Em lấy 3 cái bút. 2 x 3 là 6. Nếu quên 2 x 4, em lấy 6 cộng thêm 2 là 8. Vậy 2 x 4 = 8.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "de2562286de1ca209fcb320d0cc2a64eb33a63c58eb5c39782a587c5dce4304e",
+      "round": 1,
+      "retelling": "Để tính bảng nhân 2, mình nhớ mốc 2 x 5 = 10 rồi cộng thêm các số 2 nữa. Quan trọng là kết quả phải là số chẵn vì mỗi bước đều cộng thêm 2.",
+      "application": "Lỗi của em là lấy 2 + 7 = 9. Em phải sửa thành 2 x 7 bằng cách lấy 10 cộng thêm 2 x 2 là 14. Kết quả đúng là 14.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T04-2",
+    "kind": "math",
+    "title": "Bài toán thực tế dùng bảng nhân 2",
+    "route": "topic/G02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "71a244670816db837f4917097b46968bceb7ea8340687fd7afefd01b914a2a8c",
+      "round": 1,
+      "retelling": "Để tính tổng, mình lấy số 2 nhân với số đôi. Vì mỗi đôi là 2 cái nên phải nhân lên mới ra số chiếc ạ.",
+      "application": "Em có 3 đôi dép. Mỗi đôi có 2 chiếc. Vậy là 2 x 3 = 6 (chiếc dép).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b2ea9822ff6661af3c8292ca7310181c2cea7a94c1450b4120ada8414a14e897",
+      "round": 1,
+      "retelling": "Để tính tổng số đồ vật đi theo đôi, mình lấy 2 nhân với số đôi. Vì mỗi đôi là 2 cái nên phải nhân lên mới đúng.",
+      "application": "Nếu có 5 đôi dép, mình tính 2 x 5 = 10 chiếc. Con hay nhầm nói 10 đôi, nên phải nhớ đổi từ đôi sang chiếc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-12",
+    "kind": "skill",
+    "title": "Nối phép nhân với chia",
+    "route": "topic/G02T04/practice/skill-2-12",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "47d07a6d04c197eb395a05d26351110234e6192840b66221446aca6b9bb9006d",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải chia nhỏ ra nhé. Đầu tiên là vẽ hình để biết có bao nhiêu chấm hết. Sau đó mình lấy tổng số chấm chia đều cho số hàng để tìm mỗi hàng có mấy cái. Làm vậy là để thấy phép nhân và phép chia là 'anh em' với nhau đó.",
+      "application": "Mình lấy 6 cái kẹo, xếp thành 2 hàng. Mỗi hàng có 3 cái. Vậy là 2 x 3 = 6. Nếu chia đều 6 cái cho 2 hàng thì 6 : 2 = 3. Kết quả là mỗi hàng 3 cái.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "79babba76e54b0641ea18d6dd297a067212ce8530dbdb5f6a84a2a4cd45dc793",
+      "round": 1,
+      "retelling": "Phép nhân là gom nhóm, phép chia là chia đều. Ví dụ: 2 x 4 = 8 nghĩa là có 4 nhóm, mỗi nhóm 2 chấm. Khi lấy 8 chấm chia cho 4 nhóm thì mỗi nhóm lại có 2 chấm.",
+      "application": "Em vẽ 3 hàng, mỗi hàng 5 nút. Nhân là 3 x 5 = 15. Chia là 15 : 3 = 5. Lỗi hay quên đếm đủ hàng, em sẽ đếm lại để chắc chắn là 15.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-18",
+    "kind": "skill",
+    "title": "Một bàn bánh, bốn phép tính",
+    "route": "topic/G02T04/practice/skill-2-18",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "54afdeb7f4514c47d50f1d4dc1deadfc97b7c149f468d2350137a6857f57c23a",
+      "round": 3,
+      "retelling": "Để tính tổng số bánh, em dùng phép nhân vì các đĩa bằng nhau. Sau đó cộng thêm và trừ đi để tìm số bánh còn lại, cuối cùng dùng phép chia để chia đều cho các bạn.",
+      "application": "Em thử ví dụ khác: Có 2 đĩa, mỗi đĩa 2 bánh là 2 x 2 = 4 bánh. Thêm 1 bánh là 4 + 1 = 5 bánh. Ăn mất 1 bánh còn 5 - 1 = 4 bánh. Chia đều cho 2 bạn là 4 : 2 = 2 bánh mỗi bạn. Em kiểm tra lại: 2 x 2 = 4, 4 + 1 = 5, 5 - 1 = 4, 4 : 2 = 2. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1f4fc1efbf27f652db103a19f434fef3a29963f0493518f0fbb91700c7f1d12a",
+      "round": 5,
+      "application": "Tớ vừa đọc xong, để tớ kể cho cậu nghe cách tính nhé! Đầu tiên, vì có 3 đĩa mỗi đĩa 2 cái nên mình lấy 2 nhân 3 bằng 6 cái bánh. Sau đó, mình lấy 6 cộng thêm 2 cái nữa là thành 8 cái. Rồi mình ăn mất 4 cái, còn lại là 8 trừ 4 bằng 4 cái. Cuối cùng, chia đều cho 2 bạn thì mỗi bạn nhận được 4 chia 2 bằng 2 cái bánh. Kết quả là mỗi bạn có 2 cái bánh nè!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T05-0",
+    "kind": "math",
+    "title": "Bảng nhân 5 & Đếm cách quãng 5",
+    "route": "topic/G02T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "800c40c166b4f5e6957cc044ba635539dffda62d1a55293ce08098758c37a1d3",
+      "round": 1,
+      "retelling": "Để tính bảng nhân 5, mình cứ tưởng tượng mỗi bàn tay có 5 ngón. Cứ 2 bàn tay là được 10 ngón. Vì thế, kết quả chỉ có thể kết thúc bằng số 0 hoặc số 5 thôi ạ.",
+      "application": "Ví dụ: Có 4 bàn tay (4 hands). Mình chia thành 2 cặp, mỗi cặp là 10. Vậy 4 x 10 = 40. Kết quả là 40.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cd9a7b9b23c38b8159db51b342876374bab5e080cdd6bcd53cfc03d0cb4eb410",
+      "round": 1,
+      "retelling": "Em nhớ là cứ hai số 5 đi với nhau sẽ thành một số 10. Vì thế, nếu có 8 số 5 thì mình chia thành 4 cặp số 10, cộng lại là 40. Cách này giúp em tính nhanh hơn là đếm từng cái.",
+      "application": "Em thử tính 5 x 6. Nếu em nhầm ra 35 thì sai vì 6 là số chẵn, kết quả phải tận cùng là 0. Em sửa lại: 6 nhóm 5 là 3 cặp 10, nên là 30.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T05-1",
+    "kind": "math",
+    "title": "Phân biệt số nhóm và số vật trong mỗi nhóm",
+    "route": "topic/G02T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4db7f26c465374556cfb632c647ce5c297592426d6b9ea13697aef260df3de8f",
+      "round": 2,
+      "retelling": "Ý chính là phải biết cái nào là 'nhóm' (số lượng túi, lọ...) và cái nào là 'vật' (số kẹo, hoa trong mỗi túi...). Cách làm là xác định rõ: Có bao nhiêu nhóm? Mỗi nhóm có mấy vật? Sau đó mới thực hiện phép nhân.",
+      "application": "Mai tự nghĩ ví dụ: Có 3 đĩa táo, mỗi đĩa có 2 quả. Số nhóm là 3 (đĩa), số vật là 2 (quả táo). Phép tính là 2 x 3 = 6 (quả). Mai thử lại bằng cách vẽ 3 cái đĩa và mỗi đĩa vẽ 2 quả táo rồi đếm lại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3c09013badac0e0bf84b272a99f5a581ce5a0f15169b9521a3888f2fbe40f26a",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải biết cái nào là nhóm, cái nào là vật trong nhóm. Vì nếu nhầm thì tính toán sẽ sai hết. Ví dụ: 6 lọ hoa (nhóm), mỗi lọ có 5 bông (vật). Ta lấy 5 nhân với 6.",
+      "application": "Nếu em lấy 6 + 5 = 11 là sai vì chưa nhân. Em phải vẽ 6 lọ, mỗi lọ vẽ 5 bông rồi đếm lại. Kết quả đúng là 30 bông hoa.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T05-2",
+    "kind": "math",
+    "title": "Nhân với 1, nhân với 0 & Bài toán hai phép tính đơn giản",
+    "route": "topic/G02T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f55f60072a5218d40c735ef1ed771cbdf41638bce0ee08f7daebdd7174177cfa",
+      "round": 1,
+      "retelling": "Nhân với 1 thì giữ nguyên số đó ạ. Còn nhân với 0 là mất hết, bằng 0 luôn. Nếu có cả cộng trừ, mình phải làm phép nhân trước rồi mới làm cái kia sau.",
+      "application": "Lấy 3 cái kẹo, mỗi cái có 2 viên. 3 x 2 = 6. Thêm 1 viên nữa là 7. Vậy 3 x 2 + 1 = 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "99ff36a6d62eb24021fc0a7715f2d95f95fd6917fb19527d4c15d763c3b42581",
+      "round": 1,
+      "retelling": "Em nhớ là nhân với 0 thì bằng 0, còn nhân với 1 thì giữ nguyên số đó. Khi có hai phép tính, mình phải làm phép nhân trước rồi mới cộng hoặc trừ sau.",
+      "application": "Em tính 4 x 2 + 3. Em hay quên làm nhân trước nên lấy 2+3=5 rồi mới nhân 4 thành 20 là sai. Phải làm 4x2=8, rồi 8+3=11 mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-14",
+    "kind": "skill",
+    "title": "Dùng bảng nhân trong tình huống",
+    "route": "topic/G02T05/practice/skill-2-14",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5c7d27eadc51b8e86fbf491b41806122752d5c02de3b6c3258ae71041f0ae096",
+      "round": 1,
+      "retelling": "Để biết tổng cộng, mình phải xem một nhóm có mấy cái rồi nhân với số nhóm ạ. Ví dụ: một đôi tất là 2 cái, nên 6 đôi là lấy 2 nhân 6.",
+      "application": "Ví dụ: Có 3 túi kẹo, mỗi túi 4 cái. Em lấy 4 cái x 3 túi = 12 cái kẹo.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a268f6bb921a4eac0c1f96fc3c6453d17f64150d6c770ef75d290ac88dc6d570",
+      "round": 1,
+      "retelling": "Để biết tổng cộng có bao nhiêu, mình phải nhìn xem một nhóm có mấy cái rồi nhân với số nhóm. Ví dụ: 6 đôi tất, mỗi đôi có 2 cái nên là 2 x 6 = 12. Vì nếu không biết một đơn vị có bao nhiêu thì không tính đúng được.",
+      "application": "Nếu em lấy 6 x 2 thay vì 2 x 6 thì kết quả vẫn là 12, nhưng em dễ nhầm số lượng nhóm. Em sẽ vẽ 6 cặp tất, mỗi cặp 2 chiếc để kiểm tra lại.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T06-0",
+    "kind": "math",
+    "title": "Hai ý nghĩa của phép chia: Chia đều và Chia thành nhóm",
+    "route": "topic/G02T06/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "da9c62ed1766037ccf190998e464cc3fe656e8262d04e0ff0e8831083e902919",
+      "round": 6,
+      "retelling": "Phép chia có hai cách hiểu: chia đều để tìm số lượng mỗi phần hoặc chia nhóm để tìm số phần. Việc xác định đúng yêu cầu đề bài giúp chọn cách tính phù hợp.",
+      "application": "Với 14 quả bóng, nếu chia đều vào 2 rổ thì mỗi rổ có 7 quả vì 14 : 2 = 7. Nếu mỗi rổ xếp 2 quả thì cần 7 rổ vì 14 : 2 = 7. Đáp số khác nhau vì câu hỏi đầu tìm số quả trong một rổ, câu hỏi sau tìm số lượng rổ cần dùng. Trong phép tính 14 : 2 = 7, số bị chia là 14, số chia là 2 và thương là 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "421d2dce1972843edbbe1f5802332b10441a168d021fda7ee77a8ba6068f6e72",
+      "round": 6,
+      "retelling": "Phép chia có hai cách hiểu: chia đều để tìm số lượng mỗi phần hoặc chia nhóm để tìm số phần. Cần nhìn kỹ đề bài yêu cầu tìm cái gì để không bị nhầm lẫn.",
+      "application": "Với 14 quả bóng, nếu chia đều vào 2 rổ thì mỗi rổ có 14 : 2 = 7 quả bóng. Còn nếu xếp mỗi rổ 2 quả thì cần 14 : 2 = 7 rổ. Đáp số khác nhau vì một cái là 'quả bóng', một cái là 'số rổ'. Trong phép tính 14 : 2 = 7, số 14 là số bị chia, số 2 là số chia và 7 là thương.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T06-1",
+    "kind": "math",
+    "title": "Bảng chia 2 & Quan hệ ngược với bảng nhân 2",
+    "route": "topic/G02T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a30dd887311e63d6da73ffcfababc07fc7c86be667dd4a826ce78417f23042c0",
+      "round": 1,
+      "retelling": "Chia là làm ngược lại nhân ạ. Nếu mình biết 2 nhân mấy bằng số đó thì mình sẽ biết kết quả chia. Chia cho 2 là chia đôi ra thành hai phần bằng nhau.",
+      "application": "Lấy 6 cái kẹo, chia cho 2 bạn. Em nghĩ: 2 nhân mấy bằng 6? Là 3. Vậy 6 : 2 = 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "77510b7ba73048b761a7a0d55816940d18be5ef82d0bbddb3420f10b26dfe998",
+      "round": 1,
+      "retelling": "Chia là làm ngược lại của nhân ạ. Muốn biết 18 chia 2 bằng mấy, mình tìm xem 2 nhân mấy thì ra 18. Vì 2 nhân 9 bằng 18 nên kết quả là 9.",
+      "application": "Em hay lấy 18 trừ 2 thành 16 là sai. Em phải nhớ chia là chia đôi. Kiểm tra lại: 9 nhân 2 đúng là 18 nên 18 : 2 = 9.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T06-2",
+    "kind": "math",
+    "title": "Một nửa (1/2) & Kiểm tra kết quả phép chia",
+    "route": "topic/G02T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7b952994bc4a663a1961104583903cd992472266883b63e2b83b33ab48e94447",
+      "round": 1,
+      "retelling": "Chia đôi là chia cho 2 để lấy một nửa thôi ạ. Em phải nhân ngược lại để xem có đúng số cũ không mới yên tâm.",
+      "application": "Em có 4 cái kẹo. Một nửa là 4 : 2 = 2 cái. Kiểm tra: 2 x 2 = 4. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2a1f31595fb2b24dcdc40aad1291473644c3e3f844ff112215c54aaad1a52912",
+      "round": 1,
+      "retelling": "Một nửa là chia đều thành hai phần bằng nhau. Muốn tìm một nửa, mình lấy số đó chia cho 2. Để biết làm đúng chưa, mình lấy kết quả nhân lại với 2 xem có ra số cũ không.",
+      "application": "Ví dụ: Có 10 cái kẹo, một nửa là 10 : 2 = 5. Nếu em tính nhầm 10 : 2 = 6, em kiểm tra 6 x 2 = 12 (khác 10) nên biết mình sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-13",
+    "kind": "skill",
+    "title": "Tên của các số trong phép chia và nhân",
+    "route": "topic/G02T06/practice/skill-2-13",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d45df528e70d8d775ae3224f0cf8185e868fdf032811b0bef582b92e06cbef74",
+      "round": 1,
+      "retelling": "Khi chia, số đứng trước là số bị chia, số sau là số chia, kết quả là thương. Khi nhân, hai số là thừa số, kết quả là tích. Em chia nhỏ ra để không bị quên tên.",
+      "application": "Ví dụ: 6 : 3 = 2. Số bị chia là 6, số chia là 3, thương là 2. Nhân ngược lại: 2 x 3 = 6. Thừa số là 2 và 3, tích là 6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6aadc4cf4a23b98e645f4cfb18827670238592b219f90f8599e38008fc070288",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt đúng tên gọi các thành phần trong phép chia và phép nhân. Cách làm là xác định vị trí của số trước và sau dấu chia, rồi đối chiếu với phép nhân ngược lại. Vì nếu nhầm số bị chia với thương sẽ làm sai kết quả.",
+      "application": "Ví dụ: Với 18 : 2 = 9, mình biết 18 là số bị chia, 2 là số chia và 9 là thương. Để kiểm tra, mình lấy 9 nhân với 2 thì bằng đúng 18. Vậy mình đã không bị nhầm lẫn giữa các số.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T07-0",
+    "kind": "math",
+    "title": "Bảng chia 5 từ bảng nhân 5",
+    "route": "topic/G02T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "226bb1ea509af8ba9d65e8e59f9aff30e0deee11b78730e6ef3189d14d8451c1",
+      "round": 2,
+      "retelling": "Để chia cho 5, mình lật ngược bảng nhân 5 lại. Ví dụ muốn biết 10 chia 5 bằng mấy, mình tự hỏi '5 nhân mấy bằng 10?'. Vì 5 nhân 2 bằng 10 nên 10 chia 5 bằng 2. Cách này giúp mình không bị quên số.",
+      "application": "Mình thử làm phép tính khác: 20 : 5. Mình tự hỏi '5 nhân mấy bằng 20?'. Vì 5 x 4 = 20 nên 20 : 5 = 4. Mình kiểm tra lại: 4 x 5 = 20, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bee15d40c04098db5784c204c7c72f7d130f67d4d278b3cfe748060c8c1fd387",
+      "round": 1,
+      "retelling": "Muốn chia cho 5 thì mình phải nhớ bảng nhân 5 thật kỹ. Vì nếu biết 5 nhân mấy bằng số đó thì mình sẽ tìm ra kết quả ngay.",
+      "application": "Tính 40 : 5. Em nghĩ 5 nhân 8 là 40 nên 40 : 5 = 8. Kiểm tra: 8 x 5 = 40. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T07-1",
+    "kind": "math",
+    "title": "Chia số 0 cho một số & Giải toán chia nhóm 5",
+    "route": "topic/G02T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dffad80fa5166d9744161c266887d01cabfb079be73c4e254f1b560c14fb6cd5",
+      "round": 1,
+      "retelling": "Số 0 chia cho số nào cũng bằng 0 vì không có gì để chia hết. Chia nhóm thì lấy tổng chia cho số mỗi nhóm để biết có bao nhiêu nhóm.",
+      "application": "Có 15 cái kẹo, chia mỗi túi 3 cái. Tính: 15 : 3 = 5 túi kẹo.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "36edd1e0244819a66103cf6d5b210530468aa2e68b324a6dd22722170a3864ed",
+      "round": 1,
+      "retelling": "Khi chia, mình phải lấy tổng số hoa chia cho số hoa mỗi bó để biết có bao nhiêu bó. Còn số 0 chia cho số nào cũng bằng 0 vì không có gì để chia cả.",
+      "application": "Nếu có 40 hoa, mỗi bó 5 bông thì 40 : 5 = 8 bó. Em dễ nhầm lấy 40 - 5 = 35, nên phải nhớ là chia nhóm thì dùng phép chia.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T07-2",
+    "kind": "math",
+    "title": "So sánh phép chia 2 và chia 5 trong thực tế",
+    "route": "topic/G02T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e989334ddd65a9a66118102a179727b99d069ed71e1c7748832dfb1ced05a7d0",
+      "round": 1,
+      "retelling": "Chia cho số nhỏ thì được nhiều phần, chia cho số to thì được ít phần hơn vì mỗi phần lấy đi nhiều hơn ạ.",
+      "application": "Em có 10 cái bút. Chia mỗi nhóm 2 cái là được 5 nhóm. Vì 2 x 5 = 10. Vậy kết quả là 5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ce977bc4fb1697e229b9fe8721f7aa35c2e760f2e8a0f2d7e1b46a5e6a157039",
+      "round": 1,
+      "retelling": "Chia cho số nhỏ thì được nhiều phần hơn, chia cho số lớn thì được ít phần hơn vì mỗi phần lấy đi nhiều hơn ạ.",
+      "application": "Nếu có 10 cái bánh, chia mỗi túi 2 cái là 5 túi. Nhầm thành 10:5=2 là sai, phải là 10:2=5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-15",
+    "kind": "skill",
+    "title": "Dùng bảng nhân ngược để chia",
+    "route": "topic/G02T07/practice/skill-2-15",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fd94388de4ae99f47c0c5555d99aef7ae05e3a26cbca48499d20676edd088724",
+      "round": 1,
+      "retelling": "Để chia, mình nghĩ ngược lại là nhân. Nếu muốn biết có mấy nhóm, mình tự hỏi 'số đó nhân mấy thì bằng kết quả?'. Chia nhỏ ra: trước tìm phép nhân, sau mới tính số nhóm cho dễ nhớ.",
+      "application": "Ví dụ: Có 12 cái kẹo, chia mỗi túi 3 cái. Em hỏi '3 nhân mấy bằng 12?'. Là 4. Vậy có 4 túi. 12 : 3 = 4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bd2e33dd4f451786423822f55da53779c69ed578d53de766e55c1c612e36bee9",
+      "round": 2,
+      "retelling": "Để chia, mình dùng bảng nhân ngược lại. Ví dụ muốn biết 18 chia 2 bằng bao nhiêu, mình tự hỏi '2 nhân mấy bằng 18?'. Vì 2 nhân 9 bằng 18 nên kết quả là 9.",
+      "application": "Với bài toán trên, vì 2 nhân 9 bằng 18 nên 18 : 2 = 9 cặp. Tương tự, vì 5 nhân 9 bằng 45 nên 45 : 5 = 9 nhóm. Mình đã thử lại bằng phép nhân để chắc chắn kết quả đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T08-0",
+    "kind": "math",
+    "title": "Tìm số hạng chưa biết trong phép cộng",
+    "route": "topic/G02T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "31ae3508ce16e6ad63de29ea961e761ee0d0415370e173dd6fe23782b5e13a16",
+      "round": 1,
+      "retelling": "Để tìm số chưa biết, mình lấy Tổng trừ đi số đã có. Vì Tổng là tất cả, trừ đi một phần sẽ ra phần còn lại ạ.",
+      "application": "Ví dụ: □ + 3 = 10. Lấy 10 - 3 = 7. Kiểm tra: 7 + 3 = 10. Vậy ô trống là 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0d19bf0674110de72bbc5799cc68c2ef8561ad53fa45aa4d0bb718e5244748f3",
+      "round": 1,
+      "retelling": "Muốn tìm số còn thiếu trong phép cộng, mình phải lấy Tổng trừ đi số đã biết. Vì nếu cộng lại thì nó sẽ to hơn cả Tổng nên không đúng.",
+      "application": "Ví dụ: □ + 12 = 30. Em tính 30 - 12 = 18. Kiểm tra: 18 + 12 = 30 (đúng). Lỗi hay làm là lấy 30 + 12 = 42, phải nhớ là phép trừ mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T08-1",
+    "kind": "math",
+    "title": "Tìm số bị trừ và số trừ chưa biết",
+    "route": "topic/G02T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f469046506112de3878defeebf68a66240e10e9631cecc730966e79b7946b27a",
+      "round": 2,
+      "retelling": "Để tìm số bị trừ (số đứng trước), ta lấy Hiệu cộng với Số trừ vì số bị trừ là số lớn nhất. Để tìm số trừ (số đứng sau), ta lấy Số bị trừ trừ đi Hiệu.",
+      "application": "Mai tự nghĩ ví dụ: (a) □ - 2 = 3. Vì □ là số bị trừ nên □ = 3 + 2 = 5. Kiểm tra: 5 - 2 = 3 (đúng). (b) 6 - □ = 4. Vì □ là số trừ nên □ = 6 - 4 = 2. Kiểm tra: 6 - 2 = 4 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dc3ecc3e452005e8cdcee4660fe5487fc80d08b012c780c9d2a692ecf515accf",
+      "round": 1,
+      "retelling": "Muốn tìm số đứng trước dấu trừ thì mình cộng lại, còn số đứng sau thì mình trừ đi. Vì số đứng trước luôn là số lớn nhất nên phải cộng mới đúng.",
+      "application": "Câu (a) □ - 15 = 28. Em dễ lấy 28 - 15 = 13 là sai. Em phải lấy 28 + 15 = 43. Kiểm tra: 43 - 15 = 28, đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T08-2",
+    "kind": "math",
+    "title": "Tính giá trị biểu thức đơn giản từ trái sang phải",
+    "route": "topic/G02T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1c5094240b653d3663bc86a72e5015e1b138fc9b3c21b80b014b209ab0164572",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải nhìn xem có phép nhân hay chia không. Nếu có thì làm nó trước. Còn nếu chỉ có cộng với trừ thôi thì mình cứ làm từ trái qua phải, giống như đang đi bộ vậy ạ.",
+      "application": "Ví dụ: 2 + 3 x 4. Vì có nhân nên mình làm 3 x 4 = 12 trước. Sau đó lấy 2 + 12 = 14. Kết quả là 14.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "baafe1812ac4647c4e74615ef014e546a6103efbaa3aa187b978224505a819bc",
+      "round": 1,
+      "retelling": "Mình phải làm phép nhân trước rồi mới làm phép trừ. Nếu chỉ có cộng trừ thì cứ làm từ trái qua phải thôi ạ.",
+      "application": "Tính 8 × 4 + 10. Em tính 8 × 4 = 32, rồi lấy 32 + 10 = 42. Nếu em lấy 4 + 10 trước là sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-9",
+    "kind": "skill",
+    "title": "Gọi tên từng thành phần",
+    "route": "topic/G02T08/practice/skill-2-9",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "524a8a9fc6c968f223cb9547b1b5502d99de51ea3f94ce4248a9b7a8627ce2b5",
+      "round": 1,
+      "retelling": "Để làm đúng, mình phải nhìn kỹ dấu trước. Nếu là dấu cộng (+), hai số là số hạng, kết quả là tổng. Nếu là dấu trừ (-), số đầu là số bị trừ, số sau là số trừ, kết quả là hiệu.",
+      "application": "Ví dụ: 10 - 4 = 6. Số bị trừ là 10, số trừ là 4, hiệu là 6. Phép cộng: 5 + 2 = 7. Hai số hạng là 5 và 2, tổng là 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d5c226ff434f8eef3e751200953f6d79a3e3ab2268e17287b0362c3a7a0c9a82",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt các thành phần trong phép cộng và phép trừ. Cách làm là xác định vị trí: số sau dấu bằng là tổng/hiệu, số đứng trước trong phép trừ là số bị trừ. Vì nếu nhầm lẫn sẽ dẫn đến kết quả sai.",
+      "application": "Ví dụ: Ở 10 - 3 = 7, số bị trừ là 10, số trừ là 3, hiệu là 7. Nếu đổi thành 10 - 8 = 2, số bị trừ vẫn là 10 nhưng hiệu thay đổi thành 2. Em đã kiểm tra lại và thấy đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-11",
+    "kind": "skill",
+    "title": "Tính từ trái sang phải",
+    "route": "topic/G02T08/practice/skill-2-11",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d43e0b30eba14a45a50cc73821cd081c603ce8936ba68b1109fd8887a954832c",
+      "round": 1,
+      "retelling": "Mình phải làm từ trái qua phải. Đầu tiên lấy 75 trừ 28, ra kết quả rồi mới cộng tiếp với số sau. Làm từng bước cho dễ nhớ.",
+      "application": "Ví dụ: 10 - 4 + 2. Lấy 10 bớt 4 còn 6. Rồi 6 cộng 2 là 8. Kết quả là 8.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bb73eaa7de10535824d6cec989158c6b2a7083450422df589cb05d1aac08e95f",
+      "round": 1,
+      "retelling": "Khi làm toán cộng trừ, mình phải tính từ trái sang phải. Vì nếu làm sai thứ tự là kết quả sẽ bị lệch hết luôn.",
+      "application": "Ví dụ: 75 - 28 + 13. Mình lấy 75 - 28 = 47, rồi lấy 47 + 13 = 60. Lỗi hay mắc là lấy 28 + 13 trước, phải sửa bằng cách nhìn kỹ dấu trừ trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-19",
+    "kind": "skill",
+    "title": "Phân biệt nhiều hơn và ít hơn",
+    "route": "topic/G02T08/practice/skill-2-19",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "12b2132d6f76ff060548920864a0ddcf7417ee0531913f9fac2b2fabff3b1667",
+      "round": 1,
+      "retelling": "Để biết Bình có bao nhiêu, vì Bình có 'ít hơn' nên mình phải lấy số của Lan trừ đi phần thừa ra ạ. Vì 'ít hơn' là bé hơn nên đoạn thẳng của Bình phải ngắn hơn Lan.",
+      "application": "Ví dụ: Em có 5 cái kẹo, bạn Nam có ít hơn em 2 cái. Em lấy 5 trừ 2 bằng 3. Vậy Nam có 3 cái kẹo. (Vẽ 5 cái kẹo của em và 3 cái ngắn hơn của Nam).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "81b18e84eb362e72bed7fd725cd38d1c2d3d525c76b86d2937ab8b552d40a154",
+      "round": 1,
+      "retelling": "Để biết số lượng ít hơn, mình phải lấy số lớn trừ đi phần chênh lệch. Vì 'ít hơn' nghĩa là bị bớt đi một ít.",
+      "application": "Nếu em lấy 24 + 7 = 31 là sai vì đó là nhiều hơn. Phải lấy 24 - 7 = 17 mới đúng là Bình có 17 nhãn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T09-0",
+    "kind": "math",
+    "title": "Đơn vị đề-xi-mét (dm), mét (m) và ki-lô-mét (km)",
+    "route": "topic/G02T09/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "5f2a44aaff1b8de7eeb039ce4517226358a3dba80b434039a0b73240ce167ea4",
+      "round": 2,
+      "retelling": "Ý chính là phải đổi về cùng đơn vị trước khi so sánh hoặc cộng. Cách làm là lấy số mét nhân với 100 để ra cm. Vì nếu không đổi, mình sẽ nhìn nhầm số nhỏ hơn là ngắn hơn.",
+      "application": "Ví dụ: Đổi 3 m 5 cm sang cm. Vì 1 m = 100 cm nên 3 m là 300 cm. Cộng thêm 5 cm là 305 cm. So sánh 2 km với 2500 m: Đổi 2 km = 2000 m. Vì 2000 m < 2500 m nên 2 km < 2500 m.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "12adc210acbf66ea9b5a38a5c285b105631c3fb4617957a83fbe05fe60431b42",
+      "round": 2,
+      "retelling": "Ý chính là quy tắc đổi đơn vị đo độ dài và so sánh chúng. Cách làm là phải đưa về cùng một đơn vị trước khi so sánh. Vì nếu không đổi, ta dễ bị nhầm lẫn giữa con số lớn và đơn vị nhỏ.",
+      "application": "Ví dụ: Đổi 2 m 30 cm sang cm. Vì 1 m = 100 cm nên 2 m = 200 cm. Cộng thêm 30 cm là 230 cm. So sánh 1 km với 850 m: Đổi 1 km = 1000 m. Vì 1000 m > 850 m nên 1 km > 850 m.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T09-1",
+    "kind": "math",
+    "title": "Đường gấp khúc & Cách tính độ dài đường gấp khúc",
+    "route": "topic/G02T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "67256143168f9702d1b8ec90f8c0e1f9a82530c4489a2d799b882e9a1ac6d423",
+      "round": 1,
+      "retelling": "Đường gấp khúc là mấy đoạn thẳng nối nhau. Muốn tính độ dài thì mình phải cộng hết các đoạn lại với nhau. Phải nhìn kỹ xem đơn vị có giống nhau không đã.",
+      "application": "Em lấy 3 cái bút: bút xanh 2cm, bút đỏ 3cm, bút vàng 4cm. Tổng là 2+3+4=9cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e417764dc7581c0775ae5dc37bec6cfdc85e3a3d72bb99e0fe3b6bff849d1262",
+      "round": 1,
+      "retelling": "Đường gấp khúc là mấy đoạn thẳng nối nhau. Muốn tính độ dài thì mình phải cộng tất cả các đoạn lại với nhau vì chúng tạo nên cả con đường. Phải nhớ các đoạn phải cùng đơn vị đo mới cộng được.",
+      "application": "Nếu đề cho AB=4cm, BC=6cm, CD=5cm, em sẽ lấy 4+6+5=15cm. Lỗi dễ mắc là quên cộng đoạn cuối CD. Em sẽ kiểm tra bằng cách đếm xem có đủ 3 đoạn không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T09-2",
+    "kind": "math",
+    "title": "Ước lượng độ dài thực tế quanh em",
+    "route": "topic/G02T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "005cd93fac63bcf7a1fe9a427f7eb67a9c08014da1bcc3d8360be96f440ae7bf",
+      "round": 1,
+      "retelling": "Để không bị quên, em chia ra: cái gì nhỏ dùng cm, cái gì cao dùng m, đường xa dùng km. Vì nếu chọn sai là nó sẽ to hoặc nhỏ quá mức bình thường luôn ạ.",
+      "application": "Ví dụ: Cái tẩy dài 3 cm. Vì tẩy nhỏ nên em chọn cm. Kết quả là 3 cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "adc8e2cc14927c45b8a58bd7da835fefae46ce62238984897f08629b23ec0317",
+      "round": 1,
+      "retelling": "Mình phải chọn đúng đơn vị đo dựa vào độ lớn của vật. Ví dụ: bút chì nhỏ dùng cm, cột điện cao dùng m, đường xa dùng km. Vì nếu chọn sai, con số sẽ rất vô lý.",
+      "application": "Em hay nhầm bút chì là 15m (cao như nhà tầng). Em sẽ tưởng tượng trước khi viết. Ví dụ: Bút chì dài 15cm là đúng vì nó vừa lòng bàn tay.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-23",
+    "kind": "skill",
+    "title": "Vẽ đoạn có độ dài cho trước",
+    "route": "topic/G02T09/practice/skill-2-23",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cf31fc9c8087201f503703c0d5192640eae60c433b218c5e39cffda7d13f2867",
+      "round": 1,
+      "retelling": "Để tìm vị trí B, mình lấy tổng độ dài trừ đi số vạch đã lùi lại. Vì AB dài 7cm mà mình bắt đầu từ vạch số 2 nên B phải ở vạch 9.",
+      "application": "Ví dụ: Vẽ đoạn 5cm, bắt đầu từ vạch 3. Vậy điểm cuối là 3 + 5 = 8. Em lấy thước đặt vạch 0 vào số 3, chấm điểm 5cm rồi kiểm tra lại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "547c513bee50b4d10df885619620256aa54d013da965077279d81551287711c7",
+      "round": 1,
+      "retelling": "Để vẽ đúng độ dài, mình phải biết điểm bắt đầu ở vạch mấy. Ví dụ nếu bắt đầu ở vạch 2 mà muốn dài 7cm thì phải kết thúc ở vạch 9 vì 2 cộng 7 là 9.",
+      "application": "Nếu em đặt nhầm điểm đầu ở vạch 1, điểm cuối sẽ bị lệch thành vạch 8. Em sẽ kiểm tra bằng cách lấy thước đo lại từ vạch 0 xem có đúng 7cm không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-29",
+    "kind": "skill",
+    "title": "Đổi đơn vị độ dài",
+    "route": "topic/G02T09/practice/skill-2-29",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "742faabc37580b9de21593f19eb9f62bc61e04a3ecc9b76a4eb5f6828a4366a8",
+      "round": 1,
+      "retelling": "Để đổi đơn vị, mình phải làm cho chúng giống nhau đã. Vì 1 mét là 10 đề-xi-mét nên mình lấy số mét nhân với 10 rồi mới cộng số còn lại vào.",
+      "application": "Ví dụ: 1 m 5 cm bằng bao nhiêu cm? 1 m là 100 cm, cộng 5 cm là 105 cm. Vậy 2m 3dm là 23dm. Còn 1km đi 700m là thiếu 300m.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6a0f3b8fda67dc302f8c7d29696bc9b6060ccabdb73c3f569fb1e467d6eb1a63",
+      "round": 1,
+      "retelling": "Để đổi đơn vị, mình phải đưa tất cả về cùng một loại, giống như khi đi siêu thị phải đổi hết ra tiền mặt mới dễ tính. Nếu không cùng loại thì sẽ bị sai kết quả.",
+      "application": "Lỗi hay gặp là lấy 2 m cộng thẳng với 3 dm thành 5. Mình phải đổi 2 m = 20 dm, rồi mới cộng được 23 dm. Còn 1 km - 700 m = 300 m.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-36",
+    "kind": "skill",
+    "title": "Chọn mốc để ước lượng",
+    "route": "topic/G02T09/practice/skill-2-36",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7e35d18bd5b91f736f91d2406288a8943850d0ea89631e72bc2713c821da37cb",
+      "round": 1,
+      "retelling": "Để đoán độ rộng, mình chọn cái thước làm mốc. Đầu tiên mình phải tưởng tượng xem cần bao nhiêu cái thước đặt cạnh nhau. Sau đó mới ghi số đo đoán trước, rồi mới lấy thước đo thật để xem lệch bao nhiêu.",
+      "application": "Ví dụ: Đo cái hộp bút bằng thước 20cm. Mình đoán cần 2 cái thước nên là 40cm. Đo thật được 38cm. Chênh lệch là 2cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "08d8a4a3f973ab5ea5bed98b3108504ac28553646d76faf47d82738b54c98366",
+      "round": 2,
+      "retelling": "Ý chính là cách ước lượng chiều rộng mặt bàn bằng cách dùng thước làm mốc. Cách làm là đoán số lần đặt thước, sau đó đo thực tế để so sánh chênh lệch. Vì việc ước lượng giúp mình hình dung kích thước trước khi đo chính xác.",
+      "application": "Ví dụ: Mặt bàn rộng khoảng 3 lần thước 20 cm nên em ước lượng là 60 cm. Khi đo thật được 62 cm, em thấy lệch 2 cm. Hai số đều là cm nên không bị sai đơn vị.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-37",
+    "kind": "skill",
+    "title": "Đi dọc đường gấp khúc",
+    "route": "topic/G02T09/practice/skill-2-37",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5f786856f98dc1d63ad43f8c2de1509d0276ae4c9d8275a92f959b32bd5fa83c",
+      "round": 2,
+      "retelling": "Ý chính là tính tổng độ dài đường gấp khúc. Cách làm là cộng lần lượt độ dài của ba đoạn lại với nhau vì đường gấp khúc gồm nhiều đoạn nối tiếp nhau.",
+      "application": "Ví dụ: Đường gấp khúc có 3 đoạn dài 2 cm, 3 cm và 1 cm. Độ dài cả đường là: 2 + 3 + 1 = 6 cm. Mình dùng cả ba số vì nếu thiếu một đoạn thì sẽ không đủ quãng đường từ đầu đến cuối.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9ecc7196848e1329d35d77ca6146b76501060b94a5508f20f341fe25e9814836",
+      "round": 2,
+      "retelling": "Ý chính là tính tổng độ dài đường gấp khúc. Cách làm là cộng ba đoạn lại với nhau vì đường gấp khúc gồm các phần nối tiếp nhau. Vì phải đi hết cả ba đoạn nên phải cộng cả ba số.",
+      "application": "Đường gấp khúc có 3 đoạn dài 5 cm, 7 cm và 4 cm. Mình lấy 5 + 7 + 4 = 16 cm. Nếu mình quên mất đoạn nào thì sẽ không tính đúng cả quãng đường đi được.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T10-0",
+    "kind": "math",
+    "title": "Ki-lô-gam (kg) & Cách đọc cân đo khối lượng",
+    "route": "topic/G02T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "82f384c44f0e64eb4e4575931e9c0f7b3c6f84c95317c2b96a493b086f545023",
+      "round": 2,
+      "retelling": "Khối lượng dùng đơn vị kg. Khi cộng hoặc trừ, ta chỉ cộng số rồi giữ nguyên đơn vị kg. Lưu ý: vật nặng hơn sẽ làm đĩa cân thấp xuống.",
+      "application": "Tớ tự nghĩ ví dụ: Một quả táo nặng 1 kg, một quả lê nặng 2 kg. Cả hai nặng: 1 kg + 2 kg = 3 kg. Tớ kiểm tra lại bằng cách lấy 3 trừ 1 bằng 2, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "127d7e938360faad7be1f64e5ac5d39d4d94781f63f027dcabbd5e01e70d8033",
+      "round": 1,
+      "retelling": "Để biết nặng bao nhiêu, mình phải dùng đơn vị kg và cộng các số lại với nhau. Quan trọng là phải nhìn đúng kim hoặc đĩa cân để không bị nhầm.",
+      "application": "Nếu túi gạo 5kg và đường 3kg, mình sẽ lấy 5+3=8kg. Em hay nhầm đĩa cao là nặng, nên phải nhớ đĩa thấp mới là nặng hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T10-1",
+    "kind": "math",
+    "title": "Một lít có đổi khi đổi bình?",
+    "route": "topic/G02T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b5df7b5007791f23fae897abf8d1032dcb1bb6961b99788f55be9824d2f50e82",
+      "round": 1,
+      "retelling": "Lít là đo nước ạ. Khi mình rót nước từ cái này sang cái kia thì nước vẫn thế, không mất đi đâu hết. Muốn biết còn bao nhiêu thì mình lấy số cũ trừ đi số đã rót ra.",
+      "application": "Em có 10 lít sữa. Em rót vào cốc 3 lít. Lấy 10 trừ 3 bằng 7. Còn lại 7 lít sữa ạ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "96bd28d2c02ab04dfe0558f5eea0d0a95994a4277837b83584bb3b37b8cc2a15",
+      "round": 1,
+      "retelling": "Khi rót nước, lượng nước không đổi dù bình cao hay thấp. Mình phải lấy tổng nước trừ đi số nước đã rót vào bình vì nước đã mất đi khỏi can.",
+      "application": "Can A có 10l, bình 3l. Rót đầy bình: 10 - 3 = 7l. Nếu nhầm lấy 10 + 3 = 13l là sai vì nước không tự sinh ra.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T10-2",
+    "kind": "math",
+    "title": "Phân biệt đại lượng: Không cộng lẫn kg, lít và cm",
+    "route": "topic/G02T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "54a359e2921ab91f6fa746c9936c6c493d528df9960c0d5cd56dfcde359792cc",
+      "round": 4,
+      "retelling": "Phải kiểm tra xem các số đo có cùng đơn vị không trước khi cộng. Nếu khác loại như kg và lít thì không được cộng lại với nhau.",
+      "application": "Em đã làm lại bài toán: Buổi sáng bán 15 lít, buổi chiều bán 18 lít. Vì cả hai đều là lít nên em cộng lại: 15 + 18 = 33. Em kiểm tra lại bằng cách lấy 33 trừ đi 18 thì đúng bằng 15. Vậy kết quả là 33 lít dầu.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "afdc18907755eb953daf11214e14b24e28f913d9ca4089389bc7c93419f86502",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa đọc xong nè! Để tính đúng, đầu tiên mình phải nhìn xem đơn vị có giống nhau không nhé. Ở đây cả buổi sáng và buổi chiều đều là 'lít' dầu nên mình mới được cộng lại với nhau đấy. Nếu một cái là kg, một cái là lít thì không cộng được đâu! Cụ thể là: 15 lít + 18 lít = 33 lít. Vậy cả ngày cửa hàng bán được 33 lít dầu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-26",
+    "kind": "skill",
+    "title": "Đọc cân hai đĩa",
+    "route": "topic/G02T10/practice/skill-2-26",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d6f7a4bfaebda3eac70ce4ade80da49c2515907751b929ea5724182a1eec6f58",
+      "round": 1,
+      "retelling": "Cái cân giống như cái bập bênh ấy ạ. Bên nào nặng thì nó bị kéo xuống thấp hơn. Nếu đĩa táo thấp hơn nghĩa là táo nặng hơn, nên quả lê phải nhẹ hơn.",
+      "application": "Ví dụ: Một bên có cái cặp, một bên có cái bút. Cái cặp nặng nên nó thấp hơn. Vậy cái bút nhẹ hơn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "88d37109fd79997d7e0724a950029808f4cf6b58cd92961c8abce03495a646b8",
+      "round": 1,
+      "retelling": "Cái cân nào nặng hơn thì nó sẽ nằm ở dưới thấp hơn. Vì nó nặng nên nó kéo đĩa xuống. Nếu bằng nhau thì hai bên đều cao bằng nhau.",
+      "application": "Nếu em thấy đĩa táo cao hơn, nghĩa là táo nhẹ hơn rồi. Ví dụ: Táo 10g, Lê 20g thì đĩa lê thấp hơn. Em sẽ kiểm tra xem đĩa nào thấp hơn để biết quả nào nặng nhất.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-27",
+    "kind": "skill",
+    "title": "Ghi khối lượng bằng kg",
+    "route": "topic/G02T10/practice/skill-2-27",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "65327c89cf65b64f4d57fba520d2e224b5bc5928d1bb24a599cccd04a2ff7656",
+      "round": 2,
+      "retelling": "Ý chính là chuyển từ chữ sang số và đọc số đo khối lượng. Cách làm là xác định hàng trăm, hàng chục, hàng đơn vị rồi viết số kèm đơn vị 'kg'. Vì số đo khối lượng cần độ chính xác để không bị nhầm lẫn.",
+      "application": "Ví dụ: 'Một trăm linh năm ki-lô-gam' viết là 105 kg. Em đọc là: Một trăm linh năm ki-lô-gam. Kiểm tra: 105 kg có hàng chục là số 0, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b5d564001b3b57cca513e79f964c0f9be2e2eb7745a60ee782ff43d4da0560b4",
+      "round": 1,
+      "retelling": "Khi viết khối lượng, mình phải nhớ ghi cả số và chữ 'kg' đằng sau. Quan trọng là phải đọc đúng số rồi mới đọc đơn vị để không bị lẫn. Ví dụ: 106 kg là một trăm linh sáu ki-lô-gam.",
+      "application": "Nếu em viết 106 mà quên chữ kg thì sai. Em phải sửa thành '106 kg'. Kiểm tra: 106 kg là một trăm linh sáu ki-lô-gam. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-28",
+    "kind": "skill",
+    "title": "Đọc vạch lít",
+    "route": "topic/G02T10/practice/skill-2-28",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "5e2ba9e08258a9f7ab70e42d39aa6d3d5e878af0943cda60e1544dab1591de3a",
+      "round": 6,
+      "retelling": "Bài này dạy cách đọc và viết đơn vị lít của các vật chứa khác nhau. Chúng mình cần chú ý đơn vị l để không bị nhầm lẫn khi tính toán.",
+      "application": "Bạn ơi, mình cùng làm bài này nhé! Đầu tiên, can có 15 l nên mình đọc là mười lăm lít. Tiếp theo, bể chứa hai trăm lít thì mình viết là 200 l. Cuối cùng, để tính tổng hai bình nhỏ, mình lấy 3 l cộng với 5 l sẽ được tất cả là 8 l. Vậy là can có mười lăm lít, bể có 200 l và hai bình có 8 l đấy!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5c2874e69bae2b2ee61c1d6ff4bd9696e3794e1acffc8c89f4799125bd966e2d",
+      "round": 6,
+      "retelling": "Đọc và viết đơn vị lít đúng cách để không bị nhầm lẫn giữa chữ và số.",
+      "application": "Chào bạn, mình vừa làm xong bài này nè. Đầu tiên, với cái can có 15 l, mình sẽ đọc là mười lăm lít. Tiếp theo, cái bể chứa hai trăm lít thì mình viết lại thành 200 l cho đúng yêu cầu. Cuối cùng, mình cộng dung tích của hai bình nhỏ lại: 3 l + 5 l = 8 l. Bạn nhớ để ý kỹ đơn vị 'l' ở cuối mỗi con số nhé, vì nó giúp mình biết đang nói về dung tích chất lỏng đấy!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-33",
+    "kind": "skill",
+    "title": "Thực hành với dụng cụ đo",
+    "route": "topic/G02T10/practice/skill-2-33",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8e53d1aa1a0de8b5a494e40b91c914846a487ab0f1114d5f1ec704f48869ae3a",
+      "round": 1,
+      "retelling": "Đầu tiên mình chọn đồ vật. Xong mình nhìn kỹ cái cân xem số 0 chưa. Rồi mới làm từng bước: cân, đo, đong. Mỗi lần xong phải ghi số và đơn vị luôn để không bị quên.",
+      "application": "Ví dụ: Cân cục tẩy. Cân thấy số 5, ghi '5g'. Đo độ dày cục tẩy là '2cm'. Đong nước vào cốc là '100ml'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c93dd64892870f2351e7d205a2b2ca150013604efd8e4efe84c80ff051895ddd",
+      "round": 1,
+      "retelling": "Mình phải nhớ chọn đúng dụng cụ và nhìn thẳng vào vạch nước vì nếu nhìn lệch sẽ bị sai số. Quan trọng là phải kiểm tra xem cân có về số 0 không trước khi bắt đầu.",
+      "application": "Mình định đo bình nước 200ml nhưng quên đặt bình thẳng nên đọc nhầm thành 210ml. Cách sửa là đặt bình lên bàn cho thật phẳng rồi đọc lại, kết quả đúng là 200ml.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-35",
+    "kind": "skill",
+    "title": "Cộng đúng đại lượng",
+    "route": "topic/G02T10/practice/skill-2-35",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7c2a24893af86f46c44752b7b790c0885f9faf7e7d6164b109c6b3826cef0fd5",
+      "round": 3,
+      "retelling": "Để cộng đúng, mình phải kiểm tra xem hai số có cùng đơn vị không. Nếu khác đơn vị, mình phải đổi về cùng một loại rồi mới cộng lại được.",
+      "application": "Ví dụ: Tính 2 m + 3 dm. Vì m và dm khác nhau nên mình đổi 2 m = 20 dm. Sau đó lấy 20 dm + 3 dm = 23 dm. Mình kiểm tra lại bằng cách lấy 23 dm trừ đi 3 dm là ra đúng 20 dm (tức là 2 m).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3fdff0f5d75c8ffe0366379eb42dc4a4025db21315159dcdb440965aeec685d5",
+      "round": 1,
+      "retelling": "Mình phải cộng những cái giống nhau như kg với kg, lít với lít. Nếu đơn vị khác nhau như mét và đề-xi-mét thì phải đổi về cùng một loại rồi mới cộng được.",
+      "application": "Ví dụ 1m + 4dm, mình hay quên đổi nên lấy 1 + 4 = 5dm là sai. Phải đổi 1m = 10dm, sau đó 10dm + 4dm = 14dm mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T11-0",
+    "kind": "math",
+    "title": "Đọc giờ trên đồng hồ: Giờ đúng, giờ rưỡi và hơn 15 phút",
+    "route": "topic/G02T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7d358cab7b5d785ad2f1ebd63dc1e0c49e1cd7f543658920b62941bfdb942f32",
+      "round": 1,
+      "retelling": "Đầu tiên, mình nhìn kim ngắn để biết giờ trước. Sau đó mới nhìn kim dài để xem thêm mấy phút. Vì mỗi số là 5 phút nên mình sẽ đếm nhảy 5, 10... cho dễ nhớ.",
+      "application": "Ví dụ: Kim ngắn ở số 4, kim dài ở số 9. Đếm: 5, 10, 15, 20, 25, 30, 35, 40, 45. Vậy là 4 giờ 45 phút.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "233c0687ca655b00b21028d9d87dabde098703e7300149b826a4184ebccfc628",
+      "round": 1,
+      "retelling": "Cái quan trọng là nhìn kim dài để biết phút. Kim dài ở số mấy thì lấy số đó nhân với 5. Vì mỗi số cách nhau 5 phút ạ.",
+      "application": "Nếu kim dài chỉ số 3, em hay đọc nhầm là 8 giờ 3 phút. Em phải sửa là 8 giờ 15 phút vì 3 x 5 = 15.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T11-1",
+    "kind": "math",
+    "title": "Xem lịch tháng & Số ngày của các tháng trong năm",
+    "route": "topic/G02T11/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "a33236f722437fe246f56e5af44deaee6a07d907881e5af504ad18f53ab7b2d8",
+      "round": 2,
+      "retelling": "Ý chính là mỗi tuần có 7 ngày nên cứ cộng thêm 7 vào ngày hiện tại sẽ ra cùng thứ đó. Cách làm là lấy ngày đã biết cộng với 7. Vì vậy, nếu hôm nay là thứ Hai, thì 7 ngày sau chắc chắn vẫn là thứ Hai.",
+      "application": "Ví dụ: Ngày 10 tháng 3 là Thứ Tư. Vậy Thứ Tư tuần sau là ngày mấy? Mình tính: 10 + 7 = 17. Vậy là ngày 17 tháng 3. Mình kiểm tra lại: từ 10 đến 17 là đúng 7 ngày.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9b97c11f22ff15fb25dd6701ebffe43cace52c7ee1727c3a743501d714230f37",
+      "round": 2,
+      "retelling": "Ý chính là tính ngày của cùng một thứ vào tuần sau bằng cách cộng thêm 7 ngày. Cách làm là lấy ngày hiện tại cộng với 7. Vì một tuần có đúng 7 ngày nên ngày đó sẽ lặp lại vào tuần kế tiếp.",
+      "application": "Ví dụ: Ngày 4 tháng 5 là Thứ Hai. Để tìm Thứ Hai tuần sau, mình lấy 4 + 7 = 11. Vậy Thứ Hai tuần sau là ngày 11 tháng 5. Mình thử lại bằng cách đếm từ ngày 4: ngày 5, 6, 7, 8, 9, 10, 11 là đủ 7 ngày.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T11-2",
+    "kind": "math",
+    "title": "Tiền Việt Nam & Tính tiền mua hàng, tiền thừa",
+    "route": "topic/G02T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3cebc2e4a66351755e531913e81626609042ad24084ae68b5054ebf439ea20aa",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải cộng hết giá tiền các món đồ lại để biết tổng số tiền cần trả. Sau đó, lấy số tiền mình đưa cho cô trừ đi tổng đó là ra tiền thừa. Phải cẩn thận đếm số số 0 kẻo nhầm.",
+      "application": "Em mua kẹo 5 000đ và bánh 10 000đ. Đưa tờ 20 000đ. Tổng là 15 000đ. Tiền thừa là 20 000 - 15 000 = 5 000đ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8e82cf08088d8c1431aa9a2d4d83aeff03e8a7488414b2ecae771a0d5c343234",
+      "round": 1,
+      "retelling": "Mình phải cộng hết giá tiền đồ chơi rồi mới lấy tiền mình có trừ đi để biết cô trả lại bao nhiêu. Vì nếu không cộng hết là bị tính thiếu tiền của mình.",
+      "application": "Em mua bút 5 000đ, gôm 2 000đ. Đưa tờ 10 000đ. Em hay nhầm 5 000 thành 50 000 nên tính ra âm. Sửa lại: 5 000 + 2 000 = 7 000. 10 000 - 7 000 = 3 000đ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-30",
+    "kind": "skill",
+    "title": "Một giờ và một ngày",
+    "route": "topic/G02T11/practice/skill-2-30",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e84a2b157a379933eca970283eb6df554cf52e8012cb808b8bfefe7d62aebbfa",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt đơn vị thời gian và cách đếm khoảng cách. Cách làm là lấy mốc kết thúc trừ mốc bắt đầu. Vì nếu đếm cả hai mốc sẽ bị dư một đơn vị.",
+      "application": "Ví dụ: Bạn đọc sách từ 9 giờ đến 10 giờ là 1 giờ, tương đương 60 phút. Từ 7 giờ sáng hôm nay đến 7 giờ sáng mai là 24 giờ. Em thử lại: 10 - 9 = 1; 7 giờ ngày mai - 7 giờ hôm nay = 24 giờ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "54e4a1b8097e8e843e730c8320ad8482935a559d91d85fe1f64277666698f7a7",
+      "round": 1,
+      "retelling": "Một giờ là 60 phút vì kim phút quay hết một vòng. Một ngày có 24 giờ. Khi tính thời gian, mình phải đếm khoảng cách giữa các giờ chứ không được đếm cả điểm bắt đầu và kết thúc.",
+      "application": "Ví dụ: Từ 9h đến 10h là 60 phút. Nếu mình lấy 10 - 9 rồi cộng thêm 1 là sai. Phải lấy 10 - 9 = 1 giờ = 60 phút.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-31",
+    "kind": "skill",
+    "title": "Tìm ngày trong tháng",
+    "route": "topic/G02T11/practice/skill-2-31",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a0feb465d6a7391bcf48fdefce5819fe61e43563051c2f7f89ea33a792c1c298",
+      "round": 4,
+      "retelling": "Để tìm ngày sau sinh nhật, em lấy ngày sinh nhật cộng thêm số ngày cần tìm. Vì tháng Ba có 31 ngày nên khi đếm quá ngày 31, kết quả sẽ chuyển sang tháng Tư.",
+      "application": "Sinh nhật bạn là ngày 29 tháng Ba. Em đếm: sau một ngày là ngày 30, sau hai ngày là ngày 31 tháng Ba. Ngày tiếp theo nữa là ngày 1 tháng Tư. Em đã kiểm tra lại bằng cách đếm từng bước trên lịch để chắc chắn không bị nhảy tháng sớm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a6ec67a528099bb38ee6594279db5fa0ab2cb02cfe49ac877f8f8a1d6a22b76c",
+      "round": 1,
+      "retelling": "Để tìm ngày, mình phải xem kỹ lịch vì mỗi tháng có số ngày khác nhau. Nếu không nhìn lịch, mình dễ bị nhầm là tháng nào cũng có 30 ngày.",
+      "application": "Sinh nhật là 29/3. Cộng thêm 2 ngày là 31/3. Ngày tiếp theo là 1/4. Mình hay quên tháng Ba có 31 ngày nên dễ tính nhầm thành 32/3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-32",
+    "kind": "skill",
+    "title": "Nhận biết mệnh giá",
+    "route": "topic/G02T11/practice/skill-2-32",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e88885eba5d3b844432d2d386fd119ec32566ea1fa2fd4fad7c1b1b649a81e4f",
+      "round": 2,
+      "retelling": "Để biết mệnh giá, em nhìn vào con số in trên tờ tiền và đọc kèm chữ 'đồng'. Cách làm là so sánh số đó với dòng chữ viết bằng chữ ngay bên dưới để chắc chắn không bị nhầm.",
+      "application": "Ví dụ: Em có 2 tờ tiền mệnh giá 1 000 đồng. Em nhìn số 1 000 và đọc là 'một nghìn đồng'. Hai tờ này cộng lại là 2 000 đồng. Em kiểm tra lại bằng cách lấy 1 000 + 1 000 = 2 000.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dd9df151b08f2c676ac73ddbfe721eaeeff3b3b971c0788da92844396a424dfa",
+      "round": 1,
+      "retelling": "Để biết tiền bao nhiêu, mình phải nhìn kỹ con số và đọc cả chữ 'đồng' đi kèm. Vì nếu chỉ nhìn màu sắc thì dễ bị nhầm.",
+      "application": "Ví dụ: Hai tờ 5 000 đồng là 10 000 đồng. Lỗi hay mắc là chỉ nhìn màu xanh mà đoán là 2 000 đồng, mình phải đọc số để kiểm tra lại.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-34",
+    "kind": "skill",
+    "title": "Kim phút ở 3 hoặc 6",
+    "route": "topic/G02T11/practice/skill-2-34",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1ea83341b46f9d3a74528814be2f96cfb3dd730f3f165c808e37bb80a993700c",
+      "round": 2,
+      "retelling": "Ý chính là kim ngắn luôn di chuyển khi kim dài chạy. Cách làm là đếm mỗi số cách nhau 5 phút. Vì kim dài ở số 3 (15 phút) và số 6 (30 phút), nên kim ngắn phải nằm giữa hai số giờ chứ không đứng yên.",
+      "application": "Ví dụ: Lúc 4 giờ 15 phút, kim dài chỉ vào số 3. Kim ngắn phải nằm hơi lệch qua số 4 một chút, không được nằm đúng số 4. Em thử vẽ lại và kiểm tra xem kim ngắn có nhích đi không.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "98b2baaab8d1400e933014d6de7910228ad0a3ef67d39fb88f205cdb2c75fe3b",
+      "round": 1,
+      "retelling": "Kim dài chỉ số 3 là 15 phút, số 6 là 30 phút vì mỗi số cách nhau 5 phút. Khi kim dài ở số 6, kim ngắn phải nằm ở giữa hai số vì thời gian đã trôi qua một nửa giờ.",
+      "application": "Em vẽ đồng hồ 8 giờ 30, kim dài ở số 6, kim ngắn ở giữa số 8 và 9. Nếu em vẽ kim ngắn chỉ đúng số 8 là sai, phải kéo nó lệch về phía số 9 một chút.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T11-workshop",
+    "kind": "workshop",
+    "title": "Bước qua ranh giới tháng",
+    "route": "topic/G02T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a1f89dad1a0119fc4a6d616f700296757b83e09caba5ae97f7175aa2f95159b9",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải xem tháng đó có bao nhiêu ngày. Sau đó mới đếm tiếp. Vì tháng 4 hết là ngày 30, nên ngày mai là ngày đầu của tháng mới.",
+      "application": "Ví dụ: Ngày 28/2 là thứ Sáu. Tháng 2 có 28 ngày. Vậy ngày mai là thứ Bảy, ngày 1/3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "50f1443363396c09d016e30a8b86f1580dba72aa3106d5da6ec866edfc6b9a38",
+      "round": 1,
+      "retelling": "Khi qua hết tháng, ngày sẽ quay về số 1 nhưng thứ vẫn chạy tiếp. Em phải đếm từ ngày mai và xem tháng đó có bao nhiêu ngày.",
+      "application": "Ví dụ: Ngày 29/4 là thứ Hai. Ngày 30/4 là thứ Ba. Ngày sau là 1/5 (thứ Tư). Lỗi là quên cộng ngày cuối tháng, em sẽ kiểm tra bằng cách đếm đủ số ngày của tháng đó.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T12-0",
+    "kind": "math",
+    "title": "Điểm, đoạn thẳng, đường thẳng & Ba điểm thẳng hàng",
+    "route": "topic/G02T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2a30269e02439e49c579ebd08dd9db3753f9e967c9b825d88158ce35e123cd32",
+      "round": 1,
+      "retelling": "Điểm là dấu chấm thôi. Đoạn thẳng có hai đầu nên đo được, còn đường thẳng dài mãi không dừng. Ba điểm thẳng hàng là nằm trên một cái thước.",
+      "application": "Lấy 3 cái bút chì đặt trên thước. A - B - C. Điểm B ở giữa. Vậy B nằm giữa A và C.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bf69dcd055378820cefe3744a98e656880c449510444b86c7b90b0343d21d3b7",
+      "round": 1,
+      "retelling": "Điểm là dấu chấm, đoạn thẳng có hai đầu nên đo được, còn đường thẳng thì dài mãi. Ba điểm thẳng hàng là nằm trên một đường kẻ. Điểm ở giữa là điểm nằm kẹp giữa hai điểm kia.",
+      "application": "Nếu đề cho A-C-B, em dễ nhầm C ở giữa. Em sẽ dùng thước đặt lên xem đúng thứ tự không. Ví dụ: A-C-B thì C ở giữa. Kết quả: C là đáp án.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T12-1",
+    "kind": "math",
+    "title": "Hình tam giác và Hình tứ giác",
+    "route": "topic/G02T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a2f41e1bdefbf5557f40382518ef89e90c99b431de064ca30c7003fedc453a14",
+      "round": 2,
+      "retelling": "Ý chính là nhận dạng hình dựa vào số cạnh của đường bao. Cách làm là đi dọc theo đường bao để đếm từng cạnh thẳng cho đến khi khép kín. Vì chỉ những cạnh ở ngoài cùng mới tạo nên hình.",
+      "application": "Ví dụ: Vẽ hình có 3 cạnh nối nhau là MN, NP, PM. Đếm được 3 cạnh nên đây là hình tam giác. Thử lại: 1-2-3, đúng là 3 cạnh.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "584c7d7f5414412989524ecfbebbea0fca65acfcc8f1ae93d9a0d94e9550fbe0",
+      "round": 1,
+      "retelling": "Hình tam giác có 3 cạnh, hình tứ giác có 4 cạnh. Em phải đếm đúng các cạnh bao quanh thôi vì nó tạo nên khung của hình.",
+      "application": "Nếu em nối M-N-P-Q-M rồi vẽ thêm đường chéo MP, em dễ đếm nhầm thành 5 cạnh. Em phải bỏ đường chéo, chỉ đếm đường bao là 4 cạnh nên là hình tứ giác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T12-2",
+    "kind": "math",
+    "title": "Khối trụ và Khối cầu trong đời sống",
+    "route": "topic/G02T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "42abd863a91b114d53f8486e97233137b74de364347b1864d88745e43eb47ba0",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt khối trụ (có đáy tròn, xếp chồng được) và khối cầu (tròn đều, lăn mọi hướng). Cách làm là quan sát hình dáng và thử lăn hoặc xếp chồng để kiểm tra.",
+      "application": "Em tự nghĩ ví dụ: Lon nước ngọt và quả bóng. Lon nước có hai đáy tròn nên là khối trụ, em đặt đứng được. Quả bóng tròn đều nên là khối cầu, em lăn được mọi hướng. Em thử lại: Lon nước không phải hình chữ nhật vì nó có thể lăn được.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1ed8a3eeb9354df7dfce81a9530a7be5296a14f50a1b4ddf1f7ff6ab93c34f59",
+      "round": 1,
+      "retelling": "Khối trụ là cái gì đó tròn ở hai đầu như lon sữa, đặt đứng thì chồng lên nhau được. Khối cầu là tròn xoe như quả bóng, lăn được mọi hướng. Phải nhớ kỹ vì nhìn ngang khối trụ dễ bị nhầm là hình chữ nhật.",
+      "application": "Em lấy lon nước và hộp bánh. Nếu em thấy lon nước giống hình chữ nhật khi nhìn từ bên cạnh, em sẽ lật nó lại để xem hai đáy có tròn không. Kết quả: Lon nước có đáy tròn nên là khối trụ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-20",
+    "kind": "skill",
+    "title": "Theo nét vẽ",
+    "route": "topic/G02T12/practice/skill-2-20",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "107002885cb50c3003be9db34b99debe2946609c0032c1a1bc10fdbac361ec74",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt đoạn thẳng, đường cong và đường gấp khúc. Cách làm là vẽ đường thẳng trước, chấm 3 điểm lên đó rồi mới vẽ điểm lệch để kiểm tra. Vì nếu chấm điểm trước rồi mới vẽ đường thì không thể hiện được việc kiểm tra độ thẳng hàng.",
+      "application": "Em vẽ một đường thẳng dài 5cm. Em chấm 3 điểm A, B, C nằm trên đường đó. Sau đó em chấm điểm D nằm ngoài đường. Em dùng thước đo thấy A, B, C thẳng hàng, còn D thì không. Vậy em đã làm đúng quy trình.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "487d6cda1c866038149caf02a12be3c1db265714be7f50b7ef41d74626ab091a",
+      "round": 4,
+      "retelling": "Phân biệt đoạn thẳng, đường gấp khúc và đường cong qua đặc điểm góc nối và đầu mút. Cách làm là dùng thước kiểm độ thẳng và quan sát điểm nối.",
+      "application": "Em vẽ một đoạn thẳng có hai đầu rõ rệt. Sau đó em vẽ đường gấp khúc gồm hai đoạn thẳng nối nhau tại một góc nhọn, khác với đường cong mềm mại không có góc gấp. Em kiểm tra bằng cách đặt thước lên đoạn thẳng thấy khớp, còn đường gấp khúc thì thước chỉ khớp từng đoạn một.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-21",
+    "kind": "skill",
+    "title": "Lần quanh một tứ giác",
+    "route": "topic/G02T12/practice/skill-2-21",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "75dfea651e4d348f21ecb9c75d9e956bee3c11d9eff1c3ce355098547154dfb0",
+      "round": 1,
+      "retelling": "Để làm tứ giác, mình phải nối 4 cái bút thành một vòng khép kín. Nếu mình dịch một đầu cho nó nghiêng nhưng vẫn dính nhau thì nó vẫn là tứ giác vì nó vẫn có 4 cạnh nối liền.",
+      "application": "Em lấy 4 cái thước kẻ đặt thành hình thoi. Em dịch một cái cho nó lệch đi. Nó vẫn là tứ giác vì có 4 cạnh kín.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e45f060eb278f944a09fd08c23436a3faaebcd66792cbb5a698b62cceed58fb3",
+      "round": 2,
+      "retelling": "Ý chính là tứ giác phải là hình kín gồm 4 đoạn thẳng nối nhau. Cách làm là đi dọc theo đường bao để kiểm tra xem có khe hở nào không và đếm đủ 4 cạnh. Vì nếu hình bị hở hoặc không đủ 4 cạnh thì không phải tứ giác.",
+      "application": "Ví dụ: Nếu mình vẽ 3 đoạn thẳng nối nhau nhưng chưa đóng kín thì chưa là tứ giác. Mình phải nối thêm đoạn thứ 4 để tạo thành hình kín. Khi đó, đi một vòng quanh hình sẽ thấy nó khép kín và có đúng 4 cạnh.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-22",
+    "kind": "skill",
+    "title": "Thử lăn khối trụ và khối cầu",
+    "route": "topic/G02T12/practice/skill-2-22",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "60bf0d6629422daedbdb130249ffc25d3c8ab2c7858591599fd6168c7406ccd4",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải tìm vật giống lon và bóng. Sau đó mình đặt chúng theo hai hướng khác nhau để xem cái nào đứng yên được. Vì quả bóng toàn mặt cong nên nó sẽ lăn, còn lon có đáy phẳng nên nó đứng vững được.",
+      "application": "Mình lấy hộp sữa (lon) và viên bi (bóng). Đặt hộp sữa xuống thì nó đứng yên. Đặt viên bi xuống thì nó lăn đi mất. Kết quả: Hộp sữa đứng vững.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b56ebb3636d75a64322c9d9ca053a8579270ee164808c04d234c8d3041eec01a",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt khả năng đứng vững của khối trụ và khối cầu dựa vào hình dạng đáy. Cách làm là đặt vật theo hai hướng (đứng và nằm) để kiểm tra. Vì khối trụ có mặt đáy phẳng nên đứng vững, còn khối cầu mặt cong nên dễ lăn.",
+      "application": "Ví dụ: Lấy một lon sữa và quả bóng nhựa. Đặt lon đứng lên bàn, nó đứng yên vì có đáy phẳng. Đặt lon nằm ngang, nó lăn được. Quả bóng dù đặt thế nào cũng lăn vì không có mặt phẳng nào.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-24",
+    "kind": "skill",
+    "title": "Gấp và ghép từ hình vuông",
+    "route": "topic/G02T12/practice/skill-2-24",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a5abb9986389474952e6072f46e4b450c19e7f775c35ae7cfad6c121790df229",
+      "round": 4,
+      "retelling": "Để tạo tam giác lớn từ hai hình vuông, mình phải ghép chúng theo cạnh dài nhất sao cho hai góc vuông của mỗi hình nằm ở cùng một điểm và hai mảnh nằm về hai phía của đường ghép.",
+      "application": "Mình lấy hai hình vuông nhỏ có cạnh là 2 cm. Khi ghép hai cạnh dài nhất (cạnh 2 cm) lại với nhau, hai góc vuông chạm nhau tạo thành một tam giác lớn có đáy là 4 cm và chiều cao là 2 cm. Mình đã thử ghép lại và thấy đúng là nó tạo thành một hình tam giác.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4513b5bb7fd4e855a6ea811bedf19f4a23b96070077a7501b5affd009efeb431",
+      "round": 4,
+      "retelling": "Để tạo tam giác lớn từ hai hình vuông, mình phải ghép chúng theo cạnh dài nhất và đặt hai góc vuông ở cùng một điểm. Nếu ghép sai vị trí, nó sẽ không thành hình tam giác đẹp được.",
+      "application": "Mình thử với hai hình vuông nhỏ có cạnh bằng 2 cm. Khi ghép hai cạnh 2 cm lại với nhau, hai mảnh nằm về hai phía đường ghép và hai góc vuông trùng nhau sẽ tạo thành một tam giác lớn. Mình đã kiểm tra lại: hai cạnh dài nhất khít nhau thì hình mới đúng là tam giác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-25",
+    "kind": "skill",
+    "title": "Chọn đồ vật để xếp chồng",
+    "route": "topic/G02T12/practice/skill-2-25",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a9a3545ee2290cdbfbdc02b2c4f6bc36e20df32a71afbaa78bec651afbd2eb82",
+      "round": 1,
+      "retelling": "Để xếp chồng vững, mình phải chọn cái gì rộng và phẳng ở dưới làm đế. Vì nếu cái dưới nhỏ hoặc tròn thì cái trên sẽ bị đổ ngay.",
+      "application": "Ví dụ: Mình lấy 1 quyển sách và 1 quả cam. Nếu đặt cam dưới, sách sẽ đổ. Vậy mình đặt sách dưới, rồi mới đặt cam lên trên. Kết quả: Sách đứng vững.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "023a129ef2fba1a48e06bc86b0c6809ca78dd16055b1efb22ba9087177e2ec38",
+      "round": 1,
+      "retelling": "Để chồng đồ vật đứng vững, mình phải chọn cái có mặt phẳng rộng và bằng nhau để làm đế. Vì mặt phẳng giúp giữ thăng bằng, còn mặt cong như quả bóng sẽ làm mọi thứ bị đổ.",
+      "application": "Nếu mình đặt quả bóng ở dưới, hộp sẽ lăn mất. Cách sửa là lấy một cái hộp khác thay vào. Kết quả: Chồng hộp đứng yên.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T13-0",
+    "kind": "math",
+    "title": "Thu thập, phân loại và lập bảng kiểm đếm",
+    "route": "topic/G02T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d403c4d5e6c274bdda70e59f7924191e04df8fc959c2e94a6871be93bac2e05b",
+      "round": 1,
+      "retelling": "Đầu tiên mình chia đồ vật thành từng nhóm giống nhau. Sau đó mình gạch vạch để đếm, cứ 5 vạch thì gạch chéo cho dễ nhớ. Cuối cùng là cộng hết lại xem có đủ không.",
+      "application": "Ví dụ: Mình có 3 bút chì màu đỏ và 2 bút xanh. Nhóm đỏ: ||| (3), nhóm xanh: || (2). Tổng là 3 + 2 = 5 bút.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b535f928a324a1d60f695e80ccb3dc57d129773f982509de47f6422ec8419d49",
+      "round": 1,
+      "retelling": "Để không bị sót, mình phải chia nhóm giống nhau rồi gạch vạch để đếm. Việc quan trọng là phải cộng lại tổng số để xem có đủ mọi người không.",
+      "application": "Tổ 1: Xoài (6), Cam (4), Nho (5). Tổng: 6+4+5=15. Lỗi hay quên cộng tổng, mình sẽ đếm lại vạch kiểm đếm để chắc chắn là 15 bạn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T13-1",
+    "kind": "math",
+    "title": "Đọc biểu đồ tranh có chú giải tỉ lệ",
+    "route": "topic/G02T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bb2fd40a3c860ae6438b2583fbc4936891eade7ebc77b7cc05597a63df109dc7",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải nhìn cái chú giải để biết một hình là mấy cái. Sau đó mới đếm hình rồi nhân lên. Vì nếu quên chú giải là mình sẽ tính sai số lượng thật ạ.",
+      "application": "Ví dụ: 1 hình bút chì = 3 cái. Có 2 hình bút chì. Vậy là 2 x 3 = 6 cái bút chì.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "852725757a87f5244f37c0c6bbb19032e8042681ae5eabd4fc47ab4a9d5617aa",
+      "round": 1,
+      "retelling": "Khi xem biểu đồ, mình phải nhìn kỹ cái chú giải ở dưới trước. Vì mỗi hình vẽ không phải là một quả thật mà nó đại diện cho nhiều quả hơn. Sau đó mình mới đếm số hình rồi nhân lên.",
+      "application": "Nếu đề bảo 1 hình = 5 quả, lớp 2A có 4 hình. Em dễ nhầm là 4 quả, nhưng phải tính 4 x 5 = 20 quả.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T13-2",
+    "kind": "math",
+    "title": "So sánh số liệu từ biểu đồ tranh",
+    "route": "topic/G02T13/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "52cbefb34517322bfa0e66ec41df1ceb986f79b5432829653f3b6bba33643801",
+      "round": 2,
+      "retelling": "Ý chính là đọc chú thích để biết mỗi hình tương ứng với bao nhiêu vật. Cách làm là nhân số hình với giá trị của nó rồi so sánh. Vì phải tính đúng số lượng thực tế mới so sánh được.",
+      "application": "Ví dụ: 1 bông hoa thay cho 3 viên kẹo. Nhóm 1 có 2 bông, nhóm 2 có 1 bông. Số kẹo nhóm 1 là 2 x 3 = 6. Nhóm 2 là 1 x 3 = 3. Nhóm 1 nhiều hơn nhóm 2 là 6 - 3 = 3 viên kẹo.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8f9c0a3e33ddd571f07fde2ae3a882dacf8aea12030290e21b9bf361c87e47c6",
+      "round": 2,
+      "retelling": "Ý chính là hiểu quy luật của biểu đồ tranh. Cách làm là lấy số sao nhân với giá trị tương ứng (mỗi sao là 2 quả), sau đó so sánh các kết quả.",
+      "application": "Ví dụ: Lớp 2A có 4 sao nên có 4 x 2 = 8 quả. Lớp 2B có 6 sao nên có 6 x 2 = 12 quả. Lớp 2C có 3 sao nên có 3 x 2 = 6 quả. Vậy lớp 2B nhiều nhất, nhiều hơn lớp 2C là 12 - 6 = 6 quả táo.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-2-38",
+    "kind": "skill",
+    "title": "Từ thí nghiệm đến biểu đồ tranh",
+    "route": "topic/G02T13/practice/skill-2-38",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "49c539ff3302a810014922cc38ae0659e6bbaa28bd5f10c8f72cd18948fc9db0",
+      "round": 1,
+      "retelling": "Đầu tiên mình bỏ thẻ vào túi. Mỗi lần rút xong phải trả lại để túi luôn đủ thẻ. Mình vẽ mỗi màu một hàng, mỗi lần rút được màu nào thì gạch một cái. Sau đó đếm xem hàng nào dài hơn là màu đó nhiều hơn.",
+      "application": "Ví dụ: Túi có 2 viên bi đỏ, 1 bi xanh. Rút 3 lần. Lần 1: Đỏ, Lần 2: Đỏ, Lần 3: Xanh. Kết quả: Đỏ có 2 gạch, Xanh có 1 gạch. Vậy màu đỏ nhiều hơn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5e35b0c8fd97e2004036196c355ff1b6a7e6919270751235f70ae51e57ad4537",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải vẽ đúng số lần mình rút được thẻ, không được tự ý vẽ thêm. Vì mỗi lần rút là một kết quả thật. Nếu mỗi lượt tưới 2 lít, thì 6 lượt là 12 lít.",
+      "application": "Em hay quên cộng tổng. Ví dụ: 6 lượt x 2 lít = 12 lít. Nếu em vẽ 7 chấm là sai vì chỉ có 6 lượt.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T14-0",
+    "kind": "math",
+    "title": "Phân biệt Chắc chắn – Có thể – Không thể",
+    "route": "topic/G02T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c12c23f60b0e5962b78d5db159e7e0f1172fc5e26800a983b038c23dfae50027",
+      "round": 1,
+      "retelling": "Để biết chắc chắn, mọi thứ phải giống nhau hết. Nếu có cái khác là 'có thể'. Còn không có cái đó luôn là 'không thể'. Em chia ra để dễ nhớ ạ.",
+      "application": "Lấy kẹo trong túi. Túi có 3 viên kẹo cam và 2 viên kẹo giấy. Lấy 1 viên: Có thể là kẹo cam hoặc kẹo giấy. Nếu túi chỉ toàn kẹo cam thì chắc chắn là kẹo cam.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3fef2ccf0f1186da10161c85cf926d56f0a75174ccf4cdeda89f7cd5940e0ee5",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt ba khả năng: Chắc chắn (100%), Không thể (0%) và Có thể (ít hơn 100%). Cách làm là kiểm tra xem trong hộp có vật đó hay không. Vì nếu chỉ có một loại thì chắc chắn, không có loại nào thì không thể, còn có cả hai loại thì mới là có thể.",
+      "application": "Ví dụ: Hộp có 2 viên bi đỏ và 1 viên bi xanh. Nếu lấy 1 viên, em nói 'Có thể lấy được bi đỏ' vì trong hộp có cả màu đỏ và màu xanh. Nếu lấy bi vàng thì là 'Không thể' vì không có viên nào màu vàng cả.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T14-1",
+    "kind": "math",
+    "title": "Có bóng vàng thì có chắc lấy được bóng vàng?",
+    "route": "topic/G02T14/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "ba7c9a8658412086ddfcc50b9d73bbb15a6104a6cf08fa5b78bd300b4c16f78e",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa đọc xong. Nếu gieo xúc xắc thì không thể ra số 7 vì mặt lớn nhất chỉ là 6 thôi. Mình có thể gieo được số 6, nhưng cũng có thể ra số 1, 2, 3, 4 hoặc 5 nên không chắc chắn là ra số 6 đâu. Nhưng vì số lớn nhất là 6, nên mình chắc chắn sẽ gieo được một số bé hơn 10.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ac76164c187f767927c6943aa9ffdbe59a91754d4581b0b82c39a5fcaf668b79",
+      "round": 4,
+      "retelling": "Phân biệt giữa 'có thể' và 'chắc chắn'. Nếu có bóng vàng trong túi nhưng còn bóng tím, việc lấy trúng bóng vàng chỉ là có thể vì có xác suất lấy nhầm bóng khác. Chắc chắn là khi mọi khả năng xảy ra đều thỏa mãn điều kiện.",
+      "application": "Trong túi có 1 bóng vàng và 1 bóng tím. Em lấy 1 quả: Có thể lấy được bóng vàng nhưng không chắc chắn vì có thể lấy trúng bóng tím. Tuy nhiên, em chắc chắn không lấy được bóng đen vì túi không có màu đó. Nếu nói bóng lấy ra là vàng hoặc tím thì chắc chắn đúng vì chỉ có hai màu này.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G02T14-2",
+    "kind": "math",
+    "title": "Lượt rút sau không bị ép bởi lượt rút trước",
+    "route": "topic/G02T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "aa5db8fc8c6620018e5c17fba50e8fa7e97cec37ada4d3c32fd4b22926b277b5",
+      "round": 1,
+      "retelling": "Vì mình bỏ thẻ lại vào túi nên túi vẫn đầy đủ như lúc đầu. Mỗi lần rút là một lần mới hoàn toàn, không liên quan đến lần trước.",
+      "application": "Ví dụ: Túi có 1 kẹo cam, 1 kẹo táo. Tớ lấy kẹo cam rồi bỏ lại. Lần sau tớ vẫn có thể lấy lại kẹo cam đó. Kết quả: Vẫn có thể ra kẹo cam.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8ad21d2b1372cc85f112f3d2faa059e05b1beb071877c2ad46af2e8c8f85f7e0",
+      "round": 1,
+      "retelling": "Vì mỗi lần rút xong mình đều bỏ thẻ lại vào túi nên số lượng thẻ không đổi. Vì thế, kết quả lần trước không ảnh hưởng đến lần sau. Lần nào cũng có thể ra thẻ đỏ hoặc xanh.",
+      "application": "Ví dụ: Túi có 1 Red, 1 Blue. Rút 3 lần đều Red. Lần 4 vẫn có thể là Red. Cách sửa: Kiểm tra xem có bỏ lại thẻ không. Kết quả: Xác suất vẫn là 50/50.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-0-0",
+    "kind": "logic",
+    "title": "Quy tắc chiếc gương: Đi ngược chiều phải đổi ngược dấu",
+    "route": "reasoning/2/0",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "6dd79671c236a4e5a263da0b340f13719ebb99d877f8185d061118edece82a43",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa học được quy tắc chiếc gương nè. Đề bài bảo nhận thêm 4 nhãn thì có 10 nhãn. Để tìm lúc đầu, mình làm ngược lại là trả lại 4 nhãn đó cho bạn. Mình lấy 10 trừ đi 4, còn lại 6 nhãn. Mình thử tính lại cho chắc: 6 nhãn cộng thêm 4 nhãn là đúng bằng 10 nhãn luôn. Vậy lúc đầu mình có 6 nhãn dán.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a7d9d42004148f0a3a26389ed9962ad51b39e838e8a9391da33eacf6c1ed8623",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa học được cách làm này hay lắm! Đề bài bảo nhận thêm 4 nhãn thì có 10 nhãn. Để biết lúc đầu có mấy cái, mình phải làm ngược lại giống như soi gương ấy. Vì 'nhận thêm' là cộng, nên khi đi ngược mình phải trừ đi. Mình lấy 10 nhãn trừ đi 4 nhãn vừa nhận: 10 - 4 = 6. Vậy lúc đầu mình có 6 nhãn. Để kiểm tra, mình thử tính xuôi lại: 6 + 4 = 10, đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-0-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu 2 hành động liên tiếp (nhớ làm việc cuối trước!)",
+    "route": "reasoning/2/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8ad75296bca19eb05aa69b262a41ebf3900426ad6dc0abd59c225727f9cc6796",
+      "round": 2,
+      "retelling": "Để giải bài toán có hai hành động liên tiếp, mình phải làm ngược lại từ cuối lên đầu. Giống như khi mặc đồ, mình phải cởi cái ngoài cùng ra trước. Trước hết, mình đổi các từ khó thành số cụ thể để không bị nhầm.",
+      "application": "Ví dụ: Một số cộng 2 rồi bớt 3 thì được 5. Bước 1: Đổi 'bớt 3' thành 'cộng 3'. Ta có: 5 + 3 = 8. Bước 2: Đổi 'cộng 2' thành 'trừ 2'. Ta có: 8 - 2 = 6. Kiểm tra: 6 + 2 = 8; 8 - 3 = 5. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9b7b9783a06a2c746044989f90fd226bc382b4a9393becc3c676166693abe275",
+      "round": 3,
+      "retelling": "Khi giải bài toán có hai hành động liên tiếp, mình phải làm ngược từ cuối lên đầu. Giống như khi mặc đồ, muốn cởi ra thì phải cởi cái ngoài cùng trước. Mình sẽ đổi các từ như 'một chục' thành số cụ thể để không bị nhầm.",
+      "application": "Ví dụ: Từ một số, lấy cộng 2 rồi bớt 3 thì được 5. Muốn tìm số đầu, mình làm ngược lại: lấy 5 cộng với 3 được 8, sau đó lấy 8 trừ đi 2 được 6. Thử lại: 6 cộng 2 là 8, trừ 3 là 5. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-0-2",
+    "kind": "logic",
+    "title": "Thử lại theo thứ tự câu chuyện",
+    "route": "reasoning/2/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "26da3230cc155f5f0ff5174c133453db5c3c2d83df165d5eed8947752b3c00dc",
+      "round": 1,
+      "retelling": "Nếu đề hỏi lúc đầu, mình phải làm ngược lại. Giống như đi lùi ấy ạ. Nếu cho đi thì mình phải cộng vào để tìm số cũ.",
+      "application": "Ví dụ: Em có kẹo, cho bạn 2 cái còn 4 cái. Làm ngược lại: 4 + 2 = 6. Thử lại: 6 - 2 = 4. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "44bc8028e627cb4673806f375434f23df7fd09fea4de70739fe43643577cb556",
+      "round": 1,
+      "retelling": "Khi đề hỏi số lúc đầu, mình phải làm ngược lại. Ví dụ: Cho đi 3 viên còn 8 thì phải lấy 8 cộng thêm 3 mới ra số ban đầu là 11.",
+      "application": "Nếu em lấy 5 - 3 = 2 (khác 8) là sai. Em phải tính 8 + 3 = 11. Thử lại: 11 - 3 = 8, đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-1-0",
+    "kind": "logic",
+    "title": "Đừng cộng số món — hãy đếm từng nhánh ghép!",
+    "route": "reasoning/2/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9920b2f1b4c013f2b31ac1cc8dd4210a73985ddbaf161e78d14066d0d3d832ce",
+      "round": 1,
+      "retelling": "Mình không cộng thẳng số lượng món. Mỗi cái bánh đều đi với hết các loại nước. Phải tính từng cặp rồi mới cộng lại cho đúng.",
+      "application": "Ví dụ: 2 cái bút (xanh, đỏ) và 2 cái mũ (to, nhỏ). Bút xanh đi với 2 mũ, bút đỏ đi với 2 mũ. Vậy có 2+2=4 cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "767f77fb8bd8e3a8b7c363ec842d852fef119554f2297796da838568f462f6b1",
+      "round": 1,
+      "retelling": "Mình không được cộng số món lại với nhau. Phải lấy mỗi cái bánh đi với tất cả đồ uống rồi mới đếm. Vì mỗi bánh đều có thể chọn nhiều loại nước khác nhau.",
+      "application": "Nếu có 2 bánh và 4 nước, mình hay lấy 2+4=6 là sai. Phải tính 2x4=8 cách. Mình sẽ vẽ sơ đồ nối dây để không nhầm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-1-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu khi có điều kiện bị cấm",
+    "route": "reasoning/2/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f71b5c73542862fa44fe38c535ff45562a8a18175fc3e30bd334687cef7a1cff",
+      "round": 1,
+      "retelling": "Nếu có món bị cấm, mình không nhân hết được. Mình phải chia nhỏ ra từng cái rồi cộng lại cho dễ nhớ.",
+      "application": "Ví dụ: Có 2 mũ (Xanh, Đỏ) và 2 áo. Mũ Xanh chỉ được đi với áo Đỏ. Mũ Đỏ đi với cả hai áo. Tính là: 1 + 2 = 3 cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ab0fba80963f07c5724d7f27d772f71459fadc5c287c049af3af78288272b84d",
+      "round": 1,
+      "retelling": "Khi có món bị cấm, mình không được nhân hết mọi thứ. Mình phải tách riêng món đó ra rồi cộng lại vì nó khác các món còn lại.",
+      "application": "Nếu có 2 xe (Đỏ, Xanh) và 2 cờ (Vàng, Đỏ), xe Đỏ chỉ được lấy cờ Vàng. Nếu tính 2x2=4 là sai, phải tính riêng: Xe Đỏ có 1 cách, Xe Xanh có 2 cách. Tổng là 1+2=3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-2-1-2",
+    "kind": "logic",
+    "title": "Hai cách kiểm tra để không sót, không trùng",
+    "route": "reasoning/2/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0eb4416c0ddc5cbbb998f651f48962c4326f9fff5699d13f9b617c24b1fb5a27",
+      "round": 1,
+      "retelling": "Để không bị quên hay đếm lộn, con sẽ vẽ cái bảng ra. Con cứ đọc từ trên xuống dưới, từ trái qua phải thôi. Nếu cái nào không được thì con gạch chéo X vào đó rồi đếm mấy ô còn lại là xong.",
+      "application": "Ví dụ: Có 2 mũ (Xanh, Đỏ) và 2 áo (Vàng, Trắng). Con vẽ bảng 2 hàng, 2 cột là có 4 ô. Nếu không được Mũ Xanh - Áo Vàng thì gạch X. Còn 3 ô.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "be685d7996df369434472c5ecdfa748461885262c88baedbea71f951da69c575",
+      "round": 1,
+      "retelling": "Để không bị sót hay đếm lặp, mình phải xếp thành bảng. Mỗi hàng là một xe, mỗi cột là một loại cờ. Vì sao? Vì nhìn vào bảng sẽ thấy rõ từng cặp, không bị rối.",
+      "application": "Nếu có 4 xe, mỗi xe 3 cờ, mình vẽ bảng 4x3. Tổng là 12 ô. Nếu cấm (Xe 1, Cờ 1) thì còn 11 ô. Mình kiểm tra bằng cách đọc từ trái sang phải, từ trên xuống dưới.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T01-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2f84324846a5040f0274d66fef29475b8366f142c66cc43a5dc9acfaf0e64cd6",
+      "round": 1,
+      "retelling": "Để biết ngày chơi bóng, mình phải tìm chữ 'on'. Sau 'on' là tên ngày. Vì mỗi ngày đều khác nhau nên mình phải nhìn kỹ chữ đó.",
+      "application": "Ví dụ: 'I play doll on Friday.' -> Em chơi búp bê vào Thứ Sáu. (Friday là Thứ Sáu).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fcd301bd3c9a8d1edbce02d0195a6754eb6d5b51298d7d975ee7849f826e594f",
+      "round": 1,
+      "retelling": "Cái quan trọng là tên ngày phải viết hoa và dùng 'on' ở trước. Vì nếu không viết hoa là sai quy tắc, còn dùng 'in' là sai giới từ ạ.",
+      "application": "Em hay nhầm 'in Sunday'. Em sẽ sửa thành 'on Sunday'. Ví dụ: I play football on Sunday. Kết quả là câu đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T01-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0057dea5898880faee322691ba5417cca3af267f6f2f55d907a5739dfad9c14d",
+      "round": 2,
+      "retelling": "Ý chính là dùng 'on' trước thứ trong tuần. Cách làm là viết 'on + thứ'. Vì mỗi thứ là một ngày riêng biệt nên phải dùng 'on'.",
+      "application": "Ví dụ: I play football on Friday. (Mình chơi bóng vào thứ Sáu). Mình nhớ viết hoa chữ F và luôn đặt 'on' ở phía trước.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7eedd9852c2f5d0933ec770182efc07672f6e3d9e623ae32aafbba2c7d683874",
+      "round": 3,
+      "retelling": "Dùng giới từ 'on' trước các thứ trong tuần để nói về thời gian. Cách làm là viết 'on' rồi đến tên thứ (viết hoa chữ cái đầu). Vì 'on' là quy tắc cố định cho ngày.",
+      "application": "Ví dụ: I play football on Friday. (Mình chơi bóng đá vào thứ Sáu). Mình dùng 'on' vì Friday là thứ Sáu, và mình phải viết hoa chữ F.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T01-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2b791f3c26d52353dae1c39400e4e9aab1988d5245473bb724a8a239997c8417",
+      "round": 1,
+      "retelling": "Để điền đúng, mình phải nhớ là ngày trong tuần thì dùng từ 'on' đứng trước nhé. Với lại tên ngày như Friday phải viết hoa chữ đầu tiên.",
+      "application": "Ví dụ: 'I go to school on Monday.' Mình chọn 'on' vì là thứ Hai, và viết hoa chữ M.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2b791f3c26d52353dae1c39400e4e9aab1988d5245473bb724a8a239997c8417",
+      "round": 1,
+      "retelling": "Khi nói về thứ mấy thì mình phải dùng từ 'on' đứng trước nhé. Ví dụ: 'on Monday'. Vì 'on' giúp người nghe biết rõ thời gian cụ thể.",
+      "application": "Em hay quên viết hoa chữ F nên sẽ viết là 'on friday' là sai. Em phải sửa thành 'on Friday' để đúng quy tắc tên riêng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T02-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0fcdf571b42d6d6717f0330d6b4ac28d3f651468a64f8faac31f4a5e1f94dc0f",
+      "round": 1,
+      "retelling": "Để hiểu câu này, mình chia nhỏ ra: Đầu tiên là thời tiết 'cold' (lạnh), nên mình mới cần 'warm coat' (áo ấm). Vì từ 'umbrella' bắt đầu bằng chữ 'u', nên phải dùng 'an' thay vì 'a' ạ.",
+      "application": "Ví dụ khác: 'It is rainy. Take an umbrella.' (Trời mưa. Cầm ô lên). Vì 'rainy' là mưa nên mình cần 'umbrella'. Kết quả là: It is rainy. Take an umbrella.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5164e326f3151b914450ac91829c0b8a85329dc45105e45aa9db01cabb5b7d39",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải biết từ chỉ thời tiết và quần áo để nói đúng ý mình. Ví dụ 'It is cold' là trời lạnh, nên dùng 'warm coat' là áo ấm cho đúng.",
+      "application": "Em hay quên dùng 'an'. Nếu viết 'a umbrella' là sai, phải sửa thành 'an umbrella'. Ví dụ: It is rainy. Take an umbrella.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T02-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e45600c0943f75510521388276c0e2cc158a1c70129438203010388b74f80ca8",
+      "round": 1,
+      "retelling": "Để làm câu mới, mình chia làm 2 phần: nói thời tiết trước, rồi nói đồ dùng sau. Vì có chữ 'so' hoặc dấu chấm để ngăn cách. Dùng 'an' trước từ bắt đầu bằng u, e, a, i, o.",
+      "application": "Ví dụ: It is snowy. I wear gloves. (Trời có tuyết nên mình đeo găng tay). Kết quả là câu đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2c3e394a14d27274ba0ce60b946e708098084d3fc97bb8adc87cb700aadc47cf",
+      "round": 1,
+      "retelling": "Khi trời nắng, mình phải đội mũ để không bị nóng. Sunny là nắng, hat là cái mũ. Mình nhớ dùng 'an' trước từ umbrella vì nó bắt đầu bằng chữ 'u'.",
+      "application": "Nếu mình nói 'a umbrella' là sai. Phải sửa thành 'an umbrella'. Ví dụ: It is raining, so take an umbrella.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T02-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3eaefc321bddcd07ccefedd1d4768373fab1e002be862e370a344507193d3a2b",
+      "round": 1,
+      "retelling": "Vì từ 'umbrella' bắt đầu bằng chữ 'u' là âm nguyên âm nên phải dùng 'an' đứng trước cho đúng ạ.",
+      "application": "Ví dụ: 'Take an apple'. Vì 'apple' bắt đầu bằng âm 'a' nên em chọn 'an' chứ không dùng 'a' ạ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3eaefc321bddcd07ccefedd1d4768373fab1e002be862e370a344507193d3a2b",
+      "round": 1,
+      "retelling": "Mình chọn 'an umbrella' vì chữ 'umbrella' bắt đầu bằng âm 'u', nên phải dùng 'an' chứ không dùng 'a'. Câu này nghĩa là 'Hãy mang theo một cái ô' để không bị ướt.",
+      "application": "Nếu mình chọn 'a umbrella' là sai vì 'a' không đi với nguyên âm. Sửa lại thành 'an umbrella' thì đúng. Kết quả: Take an umbrella.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T03-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "db2bad4f6bb57fad76e565783dac4323b3d8a17b8407f01def9f760d81ce8b77",
+      "round": 1,
+      "retelling": "Để nói có cái gì, mình nhìn từ ngay sau đó ạ. Nếu là một cái thì dùng 'There is', nhiều cái thì dùng 'There are'. Sau đó mới tìm tên phòng ở cuối.",
+      "application": "Ví dụ: There are two lamps in the bedroom. (Có 2 cái đèn trong phòng ngủ). Vì 'lamps' có đuôi 's' nên dùng 'are' ạ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6dc5b0db82cc0023663be7869a7541e2bd9bf82d559d0d0d7bb754fc868b0413",
+      "round": 1,
+      "retelling": "Em nhớ là phải nhìn số lượng để chọn 'There is' hay 'There are'. Ví dụ: 'There are three chairs' vì có 3 cái ghế. Nếu chỉ có 1 cái thì dùng 'is'. Cái này quan trọng để nói đúng số lượng đồ vật trong nhà.",
+      "application": "Em dễ nhầm 'There is three chairs' vì thấy từ 'chairs' ở cuối. Em phải sửa là 'There are' vì số 3 là nhiều. Kết quả: 'There are three chairs in the kitchen' là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T03-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c7a38000f3219b991a6c306779dea0c92cef04043e934123ec0cf60874313b4d",
+      "round": 1,
+      "retelling": "Để nói có cái gì, mình nhìn cái đồ vật ngay sau đó. Nếu là 1 cái thì dùng 'is', nhiều cái thì dùng 'are'. Phải phân biệt kỹ tên đồ vật với tên phòng ạ.",
+      "application": "Ví dụ: There is a pen on the table. (Có 1 cái bút trên bàn). Vì 'a pen' là số ít nên em chọn 'is'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bde9ed93aac5d6a7b2f423017f7b5bed4d9c27b1ceace681848c1a39a26defab",
+      "round": 1,
+      "retelling": "Em nhớ là nếu có một cái gì đó thì dùng 'There is', nhiều cái thì dùng 'There are'. Phải nhìn đồ vật ngay sau đó để chọn cho đúng.",
+      "application": "Em hay nhầm 'There are a chair' vì thấy chữ 'chair' giống 'chairs'. Em phải đếm xem có mấy cái. Ví dụ: 'There is a chair' (1 cái) là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T03-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "295afa134d7db4fc1b91bd491c1c3cd15c654933d086e920ac30c8ca4835fe1f",
+      "round": 1,
+      "retelling": "Vì có hai cái bàn là số nhiều nên mình dùng 'are' ạ. Nếu chỉ có một cái thì mới dùng 'is'.",
+      "application": "Ví dụ: There are three pens. (Có 3 cái bút). Vì số 3 là nhiều nên dùng 'are' ạ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "295afa134d7db4fc1b91bd491c1c3cd15c654933d086e920ac30c8ca4835fe1f",
+      "round": 1,
+      "retelling": "Vì có hai cái bàn là số nhiều nên mình phải dùng 'are' thay vì 'is'. Ví dụ: 'There are two chairs' cũng vậy.",
+      "application": "Nếu em viết 'There is two tables' là sai vì 'two' là nhiều. Em phải sửa thành 'are' để đúng với số lượng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T04-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "16452f250412cbe707d7e0eb63f46c2dc107ba1536d2b42bab78c81e788c1291",
+      "round": 1,
+      "retelling": "Để so sánh, mình phải thêm 'er' vào sau từ. Nếu từ ngắn như 'big', mình phải viết gấp đôi chữ 'g' thành 'bigger' rồi mới thêm 'er' ạ.",
+      "application": "Ví dụ: A cat is small. Con mèo nhỏ. So sánh: A cat is smaller than a dog. Con mèo nhỏ hơn con chó.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1e1862709139debe1e890913368e521158b2d9ebd4c716f4316c0f64318f3943",
+      "round": 1,
+      "retelling": "Cái quan trọng là từ 'bigger' nghĩa là to hơn. Vì mình phải biết so sánh cái nào lớn hơn cái nào. Ví dụ: 'A car is bigger than a bike' là xe hơi to hơn xe đạp.",
+      "application": "Em dễ viết nhầm thành 'biger'. Cách sửa là kiểm tra xem có 1 nguyên âm rồi 1 phụ âm không, nếu có thì phải gấp đôi chữ g thành 'bigger'. Kết quả: A car is bigger than a bike.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T04-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4b02f13737ffb201117e44dd64f5ded31f0ea538e15df8f79a36019e480609f2",
+      "round": 1,
+      "retelling": "Để nói cái gì đó hơn, mình thêm 'er' rồi thêm 'than' vào sau. Ví dụ như hươu cao cổ cao hơn sư tử. Nếu từ ngắn có một nguyên âm và một phụ âm ở cuối thì phải viết gấp đôi chữ cuối lại cho đúng.",
+      "application": "I have a small ball and a big ball. The big ball is bigger than the small ball. (Quả bóng to lớn hơn quả bóng nhỏ). Kết quả là: bigger.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9b9be16e4e4af256ec5ae1782eaef49ca0bf03eb0109571a3cf1babf86466314",
+      "round": 1,
+      "retelling": "Để nói cái gì đó cao hơn, mình thêm 'er' rồi thêm 'than'. Ví dụ: A giraffe is taller than a lion. Vì nó giúp mình so sánh đúng chiều cao.",
+      "application": "Em hay quên gấp đôi chữ. Ví dụ viết 'biger' là sai. Phải sửa thành 'bigger'. Check: A big dog is bigger than a cat.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T04-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f31b293a2389100d308eadbc3dfac1b7bb1f1f2d33d951148f18f046c9b922c1",
+      "round": 4,
+      "retelling": "Để so sánh hai con vật, ta dùng tính từ ngắn thêm đuôi er. Vì 'big' kết thúc bằng phụ âm, em phải gấp đôi chữ g thành 'bigger' trước khi so sánh.",
+      "application": "Em chọn 'bigger' vì voi lớn hơn thỏ. Câu hoàn chỉnh là: An elephant is bigger than a rabbit. Em đã kiểm tra lại quy tắc gấp đôi chữ g để không bị viết sai.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f31b293a2389100d308eadbc3dfac1b7bb1f1f2d33d951148f18f046c9b922c1",
+      "round": 4,
+      "retelling": "Khi so sánh hai vật, từ 'big' có một âm tiết và kết thúc bằng phụ âm 'g', nên phải gấp đôi chữ g trước khi thêm đuôi er thành 'bigger'.",
+      "application": "Câu đúng là: An elephant is bigger than a rabbit. Em đã kiểm tra lại: vì 'big' kết thúc bằng phụ âm nên phải viết thành 'bigger' mới đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T05-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "116ff90d497c0277c3926a2f68b8dbfcb5d6110c02e5b683e01cd826a335327b",
+      "round": 1,
+      "retelling": "Để nói giờ, mình dùng chữ 'at'. Ví dụ 'at' đi với số giờ. Nếu là 7 giờ rưỡi thì nói là 'half past seven'. Mình phải nhớ 'at' là cho giờ thôi nhé.",
+      "application": "Ví dụ: 'I eat lunch at twelve o'clock'. (Em ăn trưa lúc 12 giờ). Kết quả là 12 giờ đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "57bf70bfbdfc56642b486a36febdd01f18ee0d5113505c511f842e44147de119",
+      "round": 1,
+      "retelling": "Khi nói giờ mình phải dùng chữ 'at' ở phía trước. Ví dụ: 'at eight o’clock'. Vì 'at' giúp người nghe biết chính xác thời điểm bắt đầu.",
+      "application": "Em hay nhầm 'on eight o'clock'. Cách sửa là kiểm tra xem có số giờ không, nếu có thì đổi thành 'at'. Kết quả: 'at eight o'clock' là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T05-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T05/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "09b7be120e8b841fa9628792b21736fa7d4b8f0771b9c1752ea7ba51d04491f9",
+      "round": 4,
+      "retelling": "Dùng 'at' trước giờ để nói thời điểm hành động. 'Half past' là 30 phút sau giờ tròn. Với số phút lớn hơn, đọc giờ rồi đến số phút.",
+      "application": "Em thức dậy lúc 6 giờ 30 và ra khỏi nhà lúc 6 giờ 45. Câu tiếng Anh là: 'I get up at half past six and leave the house at six forty-five.' Cách đọc khác nhau là 'half past' dùng cho đúng 30 phút, còn 'six forty-five' là đọc số phút trực tiếp sau giờ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b6ff9c8a6295ec0a87a6a6755c191dd7655f3983c657ab9724260b0868205fa5",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa học xong nè! Vì 7 giờ 40 và 7 giờ 45 không phải là 30 phút nên mình không dùng 'half past' được đâu. Mình phải đọc số phút trực tiếp thôi. Câu của mình là: I eat at seven forty and finish washing my hands at seven forty-five.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T05-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "12c43309c3e730cc289c2205c7d568034b9cd6b4539d55b85be13976b8381501",
+      "round": 1,
+      "retelling": "Mọi người ơi, khi nói về giờ giấc như chín giờ hay mười giờ, mình phải dùng chữ 'at' ở phía trước nhé. Vì 'at' dùng cho thời gian cụ thể trên đồng hồ ạ.",
+      "application": "Ví dụ: I eat lunch at 12 o'clock. (Em ăn trưa lúc 12 giờ). Kết quả là dùng 'at'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "12c43309c3e730cc289c2205c7d568034b9cd6b4539d55b85be13976b8381501",
+      "round": 1,
+      "retelling": "Khi nói về giờ giấc như chín giờ, mình phải dùng 'at'. Vì 'at' đi với thời gian cụ thể trên đồng hồ.",
+      "application": "Ví dụ: 'School starts at nine o’clock'. Nếu mình nhầm dùng 'on nine o'clock' là sai vì 'on' chỉ dùng cho ngày. Sửa lại thành 'at' mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T06-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN02T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4249a94302ea355e13a754651a71fe1e3b84c1e3ac7195a7d22e3b7937adac48",
+      "round": 1,
+      "retelling": "Đầu tiên là 'first' làm việc đầu, rồi tới 'next' là việc sau. Phải nhìn kỹ số bước và hướng trái hay phải nữa ạ.",
+      "application": "Ví dụ: First, pick a pen. Next, write 'A'. Em cầm bút trước, rồi viết chữ A.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9b4454648e0c4545926bd475d12b1545a34cacbc40d06abb1fd460cfa0f22ca6",
+      "round": 1,
+      "retelling": "Em nhớ từ 'First' là việc làm đầu tiên, 'Next' là việc làm sau đó. Phải làm đúng thứ tự mới đúng.",
+      "application": "Lỗi hay quên số bước: 'Move two steps left' (Đi 2 bước trái). Nếu nhầm thành 'one step', em sẽ đứng sai chỗ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T06-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN02T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e5ad3949b8ae2ccdd883d98fcd75bd137c49d14235b0fd69039082b72ec5464b",
+      "round": 1,
+      "retelling": "Để nói yêu cầu, mình cứ dùng động từ đứng đầu thôi ạ. Dùng 'First' là việc làm trước, 'Then' là làm sau. Phải đọc kỹ số bước kẻo bị sai đường.",
+      "application": "Ví dụ: 'First, pick up the pen. Then, write one word.' Em cầm bút lên rồi viết một chữ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "970a36759a092ff6df5b955971682a306fb9c3b4c242feb842a352bf49e85ede",
+      "round": 1,
+      "retelling": "Để bảo ai làm gì, mình nói động từ trước. Dùng First là việc đầu, Then là việc sau. Ví dụ: First, sit down. Then, open your book.",
+      "application": "Em hay quên số bước. Sai: 'Move one step left'. Sửa: 'Move two steps left' để đúng yêu cầu. Kết quả: Em đi đúng 2 bước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN02T06-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN02T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a97b205d6601d5c93ef009671bc1ab5cc54584e14f4451bc3f3dcaad7b2d8e25",
+      "round": 1,
+      "retelling": "Đầu tiên mình tìm số bước là 'two' (hai). Sau đó mới nhìn hướng là 'right' (bên phải). Phải làm từng bước một thì mới không bị quên.",
+      "application": "Ví dụ: 'Move three steps left'. Em lấy 3 cái bút, đặt bên trái. Em nhích 1, 2, 3 cái rồi dừng. Kết quả: Đi 3 bước sang trái.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a97b205d6601d5c93ef009671bc1ab5cc54584e14f4451bc3f3dcaad7b2d8e25",
+      "round": 1,
+      "retelling": "Em nhớ là phải xem số bước trước rồi mới nhìn hướng đi sau. Vì nếu nhầm hướng là mình đi sai đường luôn ạ.",
+      "application": "Ví dụ: 'Move three steps left'. Em sẽ đi 3 bước sang trái. Nếu em nhầm thành bên phải là sai, phải kiểm tra lại từ 'left' là bên trái.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-2-0",
+    "kind": "method",
+    "title": "Lần ngược hành động",
+    "route": "methods/LOG-2-0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "358bf93329fb466f33d7758a536de395d4a5604366d01aead91be1e905a78c44",
+      "round": 4,
+      "retelling": "Để tìm số ban đầu, mình bắt đầu từ số cuối rồi làm ngược lại các hành động. Nếu đề nói 'cho đi' thì mình sẽ 'cộng vào', nếu 'nhận thêm' thì mình sẽ 'trừ đi'. Cách này giúp mình quay về con số lúc đầu.",
+      "application": "Bài toán cho 3 nhãn rồi còn 8 nhãn. Mình làm ngược lại: lấy 8 cộng với 3 là được 11 nhãn lúc đầu. Để kiểm tra, mình thử làm xuôi lại: có 11 nhãn, cho đi 3 nhãn thì đúng là còn 8 nhãn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "69ea172a3a895e03d82d9daca5cd864cb5cbb190218d0616dc9b3f0ca2559e20",
+      "round": 1,
+      "retelling": "Để tìm số ban đầu, mình làm ngược từ cuối lên. Nhận là cộng thì giờ thành trừ, bớt là trừ thì giờ thành cộng. Vì làm ngược giúp mình quay về lúc đầu dễ hơn.",
+      "application": "Lỗi là lấy 10 + 4 = 14. Sửa lại: Vì nhận 4 nhãn mới có 10 nên trước đó phải là 10 - 4 = 6. Kiểm tra: 6 + 4 = 10, đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-2-1",
+    "kind": "method",
+    "title": "Ghép đủ các cặp",
+    "route": "methods/LOG-2-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0e3d69a9d020b5b4a1dc5746f9c6ce1f9428a3ae6c94b245e67c6a6e82cbc414",
+      "round": 1,
+      "retelling": "Để tính hết các cách, mình chọn một món ở nhóm đầu rồi thử với tất cả món ở nhóm sau. Làm vậy để không bị sót hay đếm lặp lại.",
+      "application": "Ví dụ: Có 2 cái bút (xanh, đỏ) và 2 cái nắp (to, nhỏ). Bút xanh đi với nắp to, nắp nhỏ (2 cách). Bút đỏ cũng thế (2 cách). Tổng là 4 cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1ec3322598b9ef79a277f0c3ea69b0ac107e04e898baaee75cc675710590ebb0",
+      "round": 3,
+      "retelling": "Để tính số cách ghép cho một loại bánh, mình giữ cố định chiếc bánh đó rồi thử kết hợp với từng loại đồ uống một. Vì có 3 loại đồ uống nên sẽ có 3 cách ghép khác nhau.",
+      "application": "Giả sử có 1 cái bánh và 2 loại nước (nước cam, nước táo). Mình giữ cái bánh, chọn nước cam là 1 cách, chọn nước táo là 1 cách. Vậy có 2 cách. Với đề bài, một loại bánh ghép với 3 đồ uống nên có đúng 3 cách.",
+      "unresolved": ""
+    }
+  }
+]

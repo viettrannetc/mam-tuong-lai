@@ -1,5 +1,7 @@
 # Mầm · Đọc lại từng bài lớp 1–12
 
+[Lượt tiếp theo với lời giảng lại và ví dụ của từng bạn](TEACH-BACK.md)
+
 Hai hồ sơ mô phỏng đã mở cùng **1.117 bài và hoạt động**, cùng **55 thẻ phương pháp** trên bản `ca9327f` và trên bản đã sửa. Mỗi lượt đi theo thứ tự lớp 1 đến 12 trong từng phần của Mầm. Mỗi dòng trong bảng dưới đây dẫn tới nhận xét từng bài, gợi ý thực sự xuất hiện trên màn hình và kết quả khi đọc lại.
 
 Đây là thử nghiệm bằng Chromium và tình huống sư phạm do người biên tập đặt ra. Không có học sinh thật tham gia. Lượt đọc lại kiểm chứng được cách mở, nội dung, thứ tự và khả năng quay lại. Chưa có bằng chứng đo mức tiến bộ hay thời gian hiểu bài của trẻ.

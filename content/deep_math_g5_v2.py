@@ -166,10 +166,10 @@ GRADE5_LESSONS_V2 = {
             'Vận dụng: Rút gọn biểu thức nhiều số hạng trong bài tập thực hành và đề kiểm tra mà không cần đặt tính dài.',
             'Ví dụ: Tính bằng cách thuận tiện: 18,75 − 3,42 − 6,58 + 1,25.\n'
             'Bước 1: Ghép cặp cộng tròn: (18,75 + 1,25) = 20.\n'
-            'Bước 2: Gộp hai số bị trừ vào ngoặc có dấu trừ trước: − (3,42 + 6,58) = − 10.\n'
+            'Bước 2: Lần đầu bớt 3,42. Lần sau bớt 6,58. Gộp lại, ta cần bớt 3,42 + 6,58 = 10.\n'
             'Bước 3: Kết quả: 20 − 10 = 10.',
             'Sai: Viết 18,75 − 3,42 − 6,58 = 18,75 − (3,42 − 6,58).\n'
-            'Đúng: Khi nhóm hai số cùng bị trừ vào sau dấu trừ, dấu bên trong ngoặc phải là dấu CỘNG: a − b − c = a − (b + c).'
+            'Đúng: Khi gộp hai lần bớt, em cộng hai lượng cần bớt rồi trừ tổng đó một lần. a − b − c = a − (b + c).'
         ),
         (
             'Ước lượng & Kiểm tra kết quả bài toán thực tế',
@@ -596,8 +596,8 @@ GRADE5_LESSONS_V2 = {
             'Công thức Vận tốc trung bình cả hành trình: v_TB = (Tổng quãng đường) : (Tổng thời gian).\n'
             'Vận dụng: Giải bài ca nô/thuyền đi sông và bài toán tính vận tốc trung bình cả đi lẫn về.',
             'Ví dụ: Ca nô đi xuôi dòng 28 km/h, ngược dòng 20 km/h. Tính vận tốc dòng nước và vận tốc ca nô khi nước lặng.\n'
-            'Bước 1: Vận tốc dòng nước = (28 − 20) : 2 = 4 (km/h).\n'
-            'Bước 2: Vận tốc ca nô khi nước lặng = (28 + 20) : 2 = 24 (km/h).\n'
+            'Bước 1: Xuôi dòng, nước đẩy ca nô đi nhanh thêm. Ngược dòng, nước làm ca nô chậm đi đúng chừng ấy. Chênh lệch 28 − 20 = 8 km/h bằng hai lần vận tốc dòng nước. Nước chảy với vận tốc 8 : 2 = 4 km/h.\n'
+            'Bước 2: Bớt phần nước đẩy thêm ở lượt xuôi dòng, ta được vận tốc khi nước lặng là 28 − 4 = 24 km/h.\n'
             'Kiểm tra: 24 + 4 = 28; 24 − 4 = 20 (đúng).',
             'Sai: Quên chia 2 khi tìm vận tốc dòng nước (lấy 28 − 20 = 8 km/h), hoặc tính vận tốc trung bình bằng (v₁ + v₂) : 2 khi hai chặng có thời gian khác nhau.\n'
             'Đúng: Luôn chia 2 hiệu (v_xuôi − v_ngược); vận tốc trung bình bắt buộc bằng Tổng quãng đường chia Tổng thời gian.'

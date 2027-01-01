@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {questionPicture,lessonPicture} from './dist/question-pictures.js';
 import assert from 'node:assert/strict';
 import {reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
 import {allGrades} from './dist/all-grades-data.js';
@@ -991,4 +992,120 @@ test('English 4 counts only paths that avoid (1,1) at every step',()=>{
  assert.ok(answerCorrect(item,[String(validPaths.length)]));
  assert.equal(answerCorrect(item,['3']),false);
  assert.match(item.solution,/bước 1 hoặc 2/);
+});
+
+
+test('a learner can trace the two independent patterns without seeing the answer',()=>{
+ const q=reasoningBank['LOG-6-0-4'];
+ const lines=promptParts(q).text.split('\n');
+ assert.equal(lines.length,5);
+ assert.match(lines[1],/đỏ, xanh dương, vàng/);
+ assert.match(lines[2],/ngôi sao, hình tròn, tam giác, hình vuông, trái tim/);
+ assert.match(lines[4],/Sau ô số 1, ô đầu tiên/);
+ const colors=['đỏ','xanh dương','vàng'],shapes=['ngôi sao','hình tròn','tam giác','hình vuông','trái tim'];
+ function check(html,steps,ns,nc){
+  const cells=[...html.matchAll(/aria-label="Ô (\d+), (.*?) màu ([^"]+)"/g)];
+  assert.equal(cells.length,steps);
+  for(const [i,cell] of cells.entries())assert.deepEqual(cell.slice(1),[String(i+1),shapes[i%ns],colors[i%nc]]);
+  return cells.filter(([,n,shape,color])=>color==='đỏ'&&shape==='ngôi sao').map(m=>Number(m[1]));
+ }
+ const prompt=questionPicture(q),solution=questionPicture(q,true);
+ assert.deepEqual(check(prompt,7,5,3),[1]);
+ assert.match(prompt,/Ô màu đỏ.*1 → 4 → 7 → ….*Cộng 3/);
+ assert.match(prompt,/Ô có sao.*1 → 6 → ….*Cộng 5/);
+ assert.doesNotMatch(solution,/stamp-guide/);
+ assert.deepEqual(check(solution,16,5,3),[1,16]);
+ assert.deepEqual(check(lessonPicture('LOG-6-0',1),7,3,2),[1,7]);
+ assert.doesNotMatch(prompt.replace(/<[^>]+>/g,' ')+lines.join(' '),/\b16\b|BCNN|vòng riêng/);
+ assert.equal(questionPicture({...q,solution:'',answers:['15']}),prompt);
+ assert.match(solutionText(q),/1 \+ 15 = 16/);
+ assert.ok(answerCorrect(q,['16'])&&!answerCorrect(q,['15']));
+});
+
+test('question illustrations follow the problem, keep listening private and show a feasible tiling',()=>{
+ const audio=englishCourse.questions['EN06T06-R1'];
+ assert.ok(audio.listen&&audio.listeningOnly);
+ assert.equal(questionPicture(audio),'');
+ assert.match(questionPicture(audio,true),/tick-both/);
+ assert.equal(questionPicture({prompt:'Một đoàn tàu qua cây cầu',image:'original.png'}),'');
+ const grades=new Set();
+ for(const q of Object.values({...reasoningBank,...englishCourse.questions})){
+  const html=questionPicture(q);
+  if(q.listen||q.listeningOnly)assert.equal(html,'',q.id);
+  if(!html)continue;
+  grades.add(q.grade||4);
+  assert.match(html,/<figcaption>[^<]+<\/figcaption>/u,q.id);
+  assert.doesNotMatch(html,/undefined|NaN|\[object Object\]|\$\{/u,q.id);
+  assert.equal(html,questionPicture({...q,answers:null,solution:''}),q.id);
+ }
+ assert.equal(grades.size,12);
+ const domino=reasoningBank['LOG-6-4-3'];
+ assert.doesNotMatch(questionPicture(domino),/width="80"/);
+ const occupied=new Set([0,15]);
+ const tiles=[...questionPicture(domino,true).matchAll(/<rect x="(\d+)" y="(\d+)" width="80" height="36"/g)];
+ for(const [,x,y] of tiles){
+  const c=(x-71)/44,r=(y-9)/44;
+  assert.ok(Number.isInteger(c)&&Number.isInteger(r)&&c>=0&&c<3&&r>=0&&r<4);
+  for(const i of [4*r+c,4*r+c+1]){assert.ok(!occupied.has(i));occupied.add(i);}
+ }
+ assert.equal(tiles.length,6);
+ assert.ok(answerCorrect(domino,[String(tiles.length)]));
+});
+
+
+test('worked pictures keep the stated measurements, sequence and symbols',()=>{
+ const units={...allGrades.units,...course.units,...REASONING_RICH_ALL,...englishCourse.units};
+ const pictures=[];
+ for(const [id,unit] of Object.entries(units))for(const [i,lesson] of unit.lessons.entries()){
+  const html=lessonPicture(id,i);if(!html)continue;
+  assert.match(html,/<figcaption>[^<]+<\/figcaption>/,id);
+  assert.doesNotMatch(html,/undefined|NaN|\[object Object\]|\$\{/,id);
+  pictures.push(`${id}-${i}`);
+ }
+ assert.ok(pictures.length>=77);
+ const placeValue=lessonPicture('G03T04',1);
+ assert.equal((placeValue.match(/<path /g)||[]).length,36);
+ assert.match(placeValue,/1 bó 10 que.*8 que rời.*18 que.*3 nhóm.*6 que/);
+ assert.match(placeValue,/1 : 3 được 0, dư 1 chục.*4 : 3 được 1, dư 1 chục/s);
+ const buses=lessonPicture('G03T04',2);
+ assert.equal((buses.match(/<rect /g)||[]).length,8);
+ assert.equal((buses.match(/fill="#ebbc56"/g)||[]).length,29);
+ assert.equal((lessonPicture('G01T01',2).match(/<circle /g)||[]).length,9);
+ assert.match(lessonPicture('G02T03',1),/10 chục.*9 chục · 14 đơn vị/);
+ assert.equal((lessonPicture('M20',2).match(/<rect /g)||[]).length,7);
+ assert.match(lessonPicture('LOG-4-2',2),/1, 2, 3, 4 ô.*1, 3, 6, 10/);
+ assert.match(lessonPicture('G10T06',0),/C → D → B/);
+ const schedule=lessonPicture('LOG-6-0',2);
+ assert.match(schedule,/Xe A 2, 8, 14, 20, 26, 32/);
+ assert.match(schedule,/Xe B 5, 14, 23, 32/);
+ assert.deepEqual([...schedule.matchAll(/<span class="together">(.*?)<\/span>/g)].map(x=>x[1]),['14','32','●','●','●','●']);
+ assert.match(lessonPicture('G11T04',2),/4 m.*2 m.*1 m/);
+ assert.match(units.G12T07.lessons[1].example,/0z − 2.*hằng số/);
+ assert.match(lessonPicture('G03T04',1),/618 : 3.*10 \+ 8 = 18.*642 : 3.*10 \+ 2 = 12.*12 : 3/s);
+ assert.equal((lessonPicture('G02T06',0).match(/<circle /g)||[]).length,14);
+ assert.equal((lessonPicture('G07T04',1).match(/<rect /g)||[]).length,10);
+ assert.match(lessonPicture('G09T09',2),/d = 9.*d = 8.*d = 6.*d = 2.*d = 1/);
+ assert.match(lessonPicture('G12T07',1),/30°.*60°/);
+ assert.equal((lessonPicture('G03T07',1).match(/<circle /g)||[]).length,24);
+ assert.equal((lessonPicture('LOG-3-0',1).match(/fill="#ebbc56"/g)||[]).length,16);
+ assert.equal((lessonPicture('LOG-3-0',0).match(/fill="#fff"/g)||[]).length,3);
+ assert.match(lessonPicture('G08T08',2),/AD và BC gặp nhau tại M/);
+ const altitude=lessonPicture('G08T12',1);
+ assert.match(altitude,/4 cm.*9 cm/);
+ assert.match(units.G08T12.lessons[1].example,/AH = 6/);
+ assert.equal(Math.sqrt(4*9),6);
+ assert.match(lessonPicture('G08T11',1),/14 cm/);
+ const clocks=lessonPicture('EN02T05',1);
+ assert.match(clocks,/6:30.*thirty.*6:40.*forty.*6:45.*forty-five.*half past six.*six forty-five/);
+ assert.match(lessonPicture('EN06T06',1),/A2 · A4.*I2 · I4.*O2 · O4/);
+ assert.equal((lessonPicture('G10T13',0).match(/>7<\/text>/g)||[]).length,6);
+ assert.equal((lessonPicture('G12T11',0).match(/<circle /g)||[]).length,20);
+ const low=15+(5-4)*5/6,high=20+(15-10)*5/6;
+ const difference=(high-low).toFixed(2).replace('.',',');
+ assert.ok(units.G12T11.lessons[0].example.includes(`≈ ${difference} phút`));
+ assert.doesNotMatch(units.G12T11.lessons[0].example,/8,34/);
+ const profit=x=>500-(10*x-126)**2;
+ const sales=Array.from({length:21},(_,x)=>profit(x));
+ assert.equal(sales.indexOf(Math.max(...sales)),13);
+ assert.match(units['LOG-12-0'].lessons[2].example,/P\(12\) = 464.*P\(13\) = 484/);
 });

@@ -1,0 +1,1754 @@
+[
+  {
+    "key": "AI-7-0",
+    "kind": "ai",
+    "title": "Hình ảnh không tự là bằng chứng",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "76e956f7225aae31166fe1829627a8ee6a9957c921e63d5413c5f2d63b905dfc",
+      "round": 1,
+      "retelling": "Để không bị lừa bởi ảnh giả, mình phải nhớ: Một là kiểm tra ngày tháng và nguồn gốc. Hai là đặt câu hỏi về người đăng. Ba là nếu chưa rõ thì phải nói 'chưa đủ bằng chứng'. Vì ảnh nhìn thật vẫn có thể là giả do thiếu ngữ cảnh.",
+      "application": "Ví dụ: Thấy ảnh một chiếc bánh kem khổng lồ trên phố. Mình sẽ hỏi: 'Ai đăng? Đăng lúc nào? Ở đâu?'. Nếu không thấy thông tin, mình kết luận: 'Chưa đủ bằng chứng'. Kết quả: Cần tìm thêm nguồn tin.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6020377f92577147260eabd76d91e646d1c68cda526280865c45c5882969ceae",
+      "round": 3,
+      "retelling": "Ý chính là hình ảnh không tự là bằng chứng vì có thể bị cắt ghép hoặc thiếu ngữ cảnh. Cách làm là luôn đặt câu hỏi về nguồn gốc và thời gian trước khi tin tưởng. Vì nếu chỉ nhìn bề ngoài, ta dễ bị đánh lừa bởi những thông tin giả mạo.",
+      "application": "Giả sử có ảnh một tòa nhà bị cháy lớn nhưng không ghi ngày tháng. Em biết đây là ảnh sự kiện, nhưng chưa biết nó xảy ra khi nào. Em sẽ kiểm tra bằng cách tìm nguồn đăng và đối chiếu với báo chí chính thống. Nếu không thấy thông tin xác thực, em kết luận là 'chưa đủ bằng chứng'.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-7-1",
+    "kind": "ai",
+    "title": "Vì sao nội dung này xuất hiện?",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "509d1be3e5617495c6e4acba69d8bdb74e3cc5023bf9e6c8ee2a8beb0038438a",
+      "round": 2,
+      "retelling": "Ý chính là hiểu cách thuật toán ưu tiên nội dung dựa trên sở thích. Cách làm là giả lập 3 lượt chọn video bóng đá để thấy bảng tin thay đổi. Vì vậy, em biết được tại sao nội dung mình thích lại xuất hiện nhiều hơn.",
+      "application": "Em thử giả sử: Nếu em xem 3 clip bóng đá liên tiếp, bảng tin sẽ hiện toàn bóng đá. Kết quả là nó bị 'lậm' một chủ đề. Em sửa bằng cách xem thêm tin tức để cân bằng. Em nhờ mẹ xem giúp xem bảng tin có đa dạng hơn không.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "58f1222cb2891c3731f6360d07bb20fb729787cf66d8f0cc0eff095201a880f4",
+      "round": 1,
+      "retelling": "Nội dung hiện ra vì máy tính đoán sở thích của mình qua những gì mình hay xem hoặc bấm vào. Cái quan trọng là mục tiêu của nó là cho mình xem nhiều hơn, còn mình là muốn học kiến thức mới. Nếu mình chỉ xem bóng đá, nó sẽ toàn hiện bóng đá thôi.",
+      "application": "Nếu mình chọn 8 thẻ về 'Game' và 'Đá bóng', máy sẽ gợi ý toàn hai cái đó. Mình sẽ chủ động chọn thêm thẻ 'Lịch sử' để kiểm tra độ đa dạng. Kết quả là bảng tin sẽ cân bằng hơn thay vì chỉ có thể thao.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-7-2",
+    "kind": "ai",
+    "title": "Khảo sát nhỏ, quyền riêng tư lớn",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "00d454a77096ba296571c69fab42dc310f58e92345d46f839a0c32d66fe4bb68",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải chia nhỏ ra: đầu tiên là đặt câu hỏi chọn 1 trong 3 chỗ, sau đó là giả vờ có 10 phiếu để đếm rồi kẻ bảng. Mình làm vậy để bảo vệ quyền riêng tư vì không cần xin tên ai hết.",
+      "application": "Ví dụ: Chọn vị trí ăn trưa (Canteen, Sân trường, Lớp học). Giả sử 3 bạn chọn Canteen, 2 bạn chọn Sân trường, 5 bạn chọn Lớp học. Bảng sẽ hiện số lượng tương ứng. Kết quả là đa số thích ở trong lớp.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a556c8e1f0adead6da0daaf0435047735fba89678f11a14310e338d306fd3ad9",
+      "round": 1,
+      "retelling": "Khi làm khảo sát, mình phải bảo vệ quyền riêng tư bằng cách không hỏi tên hay số điện thoại. Vì nếu lộ thông tin cá nhân thì mọi người sẽ ngại trả lời thật.",
+      "application": "Câu hỏi: 'Bạn thích đọc sách ở đâu? A. Thư viện, B. Sân trường, C. Lớp học'. Mình dùng 10 phiếu giả để tập đếm. Lỗi hay mắc là lấy mẫu quá ít nên không thể kết luận cho toàn trường.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-7-3",
+    "kind": "project",
+    "title": "Bản tin kiểm chứng",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0bc04fc83f773a90b64340615840532d4a3f94ad682e58af02a5facb68f08a10",
+      "round": 2,
+      "retelling": "Ý chính: Kiểm chứng thông tin từ nguồn gốc. Cách làm: So sánh 2 nguồn, tìm bằng chứng riêng, nhờ người xem và sửa lỗi. Vì sao: Tránh tin giả do trích dẫn chéo.",
+      "application": "Em chọn ý 'Sữa chữa xe điện giúp bảo vệ môi trường'. Nguồn A nói giảm khí thải, nguồn B cũng vậy. Em tìm thêm báo cáo của Bộ Tài nguyên để xác nhận số liệu cụ thể. Em đã sửa lỗi ghi sai đơn vị đo và học được cách đối chiếu số liệu thực tế.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4fa2441c47cd96cdd056e5968da77eeaca0fe571404f8b988e3503c15be30b55",
+      "round": 5,
+      "application": "Tớ vừa đọc xong và thấy câu này hay lắm. Hai trang đăng lại cùng một thông báo thì chưa chắc đã xác nhận độc lập cho nhau đâu. Vì có thể cả hai trang đều lấy tin từ cùng một nguồn gốc thôi. Để chắc chắn, mình phải tìm thêm nguồn thứ ba có bằng chứng riêng biệt hoặc kiểm tra trực tiếp thông báo gốc. Nếu không tìm được nguồn khác, mình phải ghi rõ là điểm đó chưa được xác minh trong bản tin của mình.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T01-0",
+    "kind": "math",
+    "title": "Số hữu tỉ, số đối & Thứ tự trên trục số",
+    "route": "topic/G07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b293c32706894f98580e53c68bc63e44cc6f06f0e83c5f2ceb4bc972121d84d4",
+      "round": 1,
+      "retelling": "Để so sánh số hữu tỉ, mình phải đưa tất cả về cùng mẫu số dương. Vì số âm càng xa số 0 thì càng nhỏ nên mình phải cẩn thận khi nhìn tử số.",
+      "application": "Ví dụ: So sánh -1/2 và -3/5. Mình quy đồng thành -5/10 và -6/10. Vì -6 < -5 nên -3/5 < -1/2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d50c8341dd9838ab6ad4f4f94f10ab1d8fa9fb62af2d1a79baf2ac956a9329a7",
+      "round": 1,
+      "retelling": "Số hữu tỉ là số viết được dạng phân số. Để so sánh, mình phải đưa về cùng mẫu số dương. Số âm càng lớn về trị tuyệt đối thì càng nhỏ. Hai số đối nhau cộng lại bằng 0 và nằm đối xứng qua điểm 0 trên trục số.",
+      "application": "Lỗi hay quên: Nhầm -3/4 > -1/2 vì 3 > 2. Sửa lại: Vì là số âm, -3/4 nằm bên trái -1/2 nên -3/4 < -1/2. Kết quả đúng là -3/4 < -1/2 < 0,5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T01-1",
+    "kind": "math",
+    "title": "Cộng, trừ, nhân, chia số hữu tỉ & Quy tắc chuyển vế",
+    "route": "topic/G07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "29e59c2c89eef7bbd6d877f9f8230f9526fba023b8471637ec06674a3140d78d",
+      "round": 1,
+      "retelling": "Để tính số hữu tỉ, mình nhớ là cộng trừ thì phải làm cho mẫu giống nhau rồi mới cộng tử. Còn nhân chia thì lấy tử nhân tử, mẫu nhân mẫu thôi. Khi chuyển vế, mình phải đổi dấu để giữ cân bằng. Nếu có ngoặc mà trước đó là dấu trừ thì phải đổi hết dấu bên trong.",
+      "application": "Ví dụ: x + 1/2 = 3/4. Mình chuyển +1/2 sang phải thành -1/2. Vậy x = 3/4 - 1/2 = 3/4 - 2/4 = 1/4. Giống như mình có 3 cái kẹo, đưa bạn 2 cái thì còn 1 cái.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3472a6c99b22cf0023c3dbca86553776fcb1fef04032265a10c38815cc5d0e92",
+      "round": 1,
+      "retelling": "Khi chuyển vế, mình phải đổi dấu ngay để giữ cân bằng. Cộng trừ thì quy đồng mẫu, nhân chia thì nhân tử với tử, mẫu với mẫu. Nhớ là có dấu trừ trước ngoặc là phải đổi hết dấu bên trong.",
+      "application": "Tìm x: x + 1/2 = 3/4. Chuyển vế: x = 3/4 - 1/2 = 3/4 - 2/4 = 1/4. Kiểm tra: 1/4 + 1/2 = 3/4 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T01-2",
+    "kind": "math",
+    "title": "Lũy thừa với số mũ tự nhiên của số hữu tỉ",
+    "route": "topic/G07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0144831dd59e93010d3915f2b81464d43da62d3d0e7057532f95ce81bb3efd0f",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia nhỏ ra: đầu tiên tính riêng từng cái lũy thừa trước cho đỡ rối. Nếu cơ số âm mà mũ chẵn thì biến thành số dương luôn. Sau đó mới lấy kết quả nhân với nhau rồi mới chia. Lý do là phải xử lý hết mấy cái ngoặc và số mũ trước thì mới tính toán số bình thường được.",
+      "application": "Ví dụ: Tính (1/2)² . (1/2)³. Mình tính (1/2)² = 1/4. Rồi lấy 1/4 . (1/2)³ = 1/4 . 1/8 = 1/32. Hoặc dùng công thức cộng số mũ là (1/2)^(2+3) = (1/2)⁵ = 1/32.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8e74aecbfef2561a13a815ec7f30f1b76466cff2ff62952a7850562ad1762f48",
+      "round": 4,
+      "retelling": "Để tính giá trị A, mình cần giải quyết từng lũy thừa trước rồi mới thực hiện phép nhân và chia. Vì số mũ là số tự nhiên nên mình phải chú ý dấu của cơ số âm.",
+      "application": "Mình tính lại: (-2/3)² = 4/9 vì mũ chẵn nên dương. (3/2)³ = 27/8. (1/2)² = 1/4. Thực hiện phép tính: A = (4/9) * (27/8) : (1/4). Chia cho 1/4 là nhân với 4. Vậy A = (4 * 27 * 4) / (9 * 8) = 432 / 72 = 6. Mình thử lại với số nhỏ hơn: (-1/2)² * (2/1)² : (1/2)² = 1/4 * 4 : 1/4 = 1 * 4 = 4. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-1",
+    "kind": "skill",
+    "title": "Tính tài khoản và biểu diễn số hữu tỉ trên trục số",
+    "route": "topic/G07T01/practice/skill-7-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b5266c5ff9ea66913f90da329262c9893db3729c6afa78cdeb6d95b79feae7d8",
+      "round": 4,
+      "retelling": "Để biểu diễn số hữu tỉ, mình chia đoạn đơn vị thành các phần bằng nhau dựa vào mẫu số. Với lũy thừa, mình nhớ quy tắc mũ chẵn thì kết quả dương và khi chia hai lũy thừa cùng cơ số thì trừ số mũ của chúng.",
+      "application": "Số đối của -3/4 là 3/4. Sắp xếp tăng dần: -3/4 < 1/2 < 3/4. Tính (-3/4)² = 9/16 và (1/2)³ : (1/2)² = (1/2)^(3-2) = 1/2. Số tiền còn lại là 3/4 - 2 x 1/4 = 3/4 - 2/4 = 1/4 triệu đồng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "15f0f343d71f3f294ccf8fe240f38d29c1acc6fd4747ad75db76b8d9cc5cdc1c",
+      "round": 1,
+      "retelling": "Quan trọng là phải đưa về mẫu chung và chia đều đoạn trục số để chấm điểm cho chuẩn. Tính lũy thừa phải nhớ số âm mũ chẵn thì ra dương, còn chia hai lũy thừa thì lấy số mũ trừ nhau.",
+      "application": "Lỗi hay gặp là tính (-3/4)^2 thành -9/16. Sửa lại: vì mũ 2 là số chẵn nên kết quả phải là 9/16. Kết quả đúng là 9/16.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T02-0",
+    "kind": "math",
+    "title": "Căn bậc hai số học & Cách ước lượng căn",
+    "route": "topic/G07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f874445bc05f31c83865d700542a808fd16de03a14478b88f726480a12a738cf",
+      "round": 2,
+      "retelling": "Ý chính là căn bậc hai số học của $a$ luôn không âm ($\\sqrt{a} \\ge 0$). Cách làm là tìm hai số chính phương gần nhất để kẹp giá trị căn, sau đó tính toán dựa trên quy tắc $(\\sqrt{a})^2 = a$.",
+      "application": "Ví dụ: Tính $\\sqrt{12}$. Vì $3^2=9$ và $4^2=16$, nên $9 < 12 < 16$. Suy ra $3 < \\sqrt{12} < 4$. Với phân số, $\\sqrt{25/9} = 5/3$ vì $(5/3)^2 = 25/9$ và $5/3 > 0$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7e4035db418e39812d25913a1c00213d3fb9c29ce5c13c3413c2522e848100b3",
+      "round": 1,
+      "retelling": "Căn bậc hai là tìm số nào bình phương lên bằng nó, nhưng phải là số không âm. Quan trọng là phải biết kẹp nó giữa hai số chính phương để đoán nhanh kết quả.",
+      "application": "Em dễ nhầm √9 = ±3. Sửa lại: √9 chỉ bằng 3 vì đây là căn bậc hai số học. Ví dụ: √10 nằm giữa 3 và 4 nên ≈ 3,16.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T02-1",
+    "kind": "math",
+    "title": "Số thập phân vô hạn tuần hoàn & Số vô tỉ",
+    "route": "topic/G07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "33278d582cfaf1314840dc6c7ad016bcb0054f0126da24ebf3a144c882716c53",
+      "round": 3,
+      "retelling": "Số hữu tỉ là số thập phân hữu hạn hoặc vô hạn tuần hoàn (viết được thành phân số). Số vô tỉ là số thập phân vô hạn không tuần hoàn. Cách làm là kiểm tra xem số đó có lặp lại đều đặn hay không, hoặc căn bậc hai của nó có phải số nguyên không.",
+      "application": "Mình thử ví dụ khác: 0,5 và 0,333... là số hữu tỉ vì chúng là hữu hạn và tuần hoàn. Còn căn 4 bằng 2 nên là số hữu tỉ. Riêng căn 3 không ra số nguyên nên là số vô tỉ. Mình đã nhớ kỹ: thấy căn phải tính xem có ra số đẹp không trước khi kết luận.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8c5800376d306037b0c121809395765d9c85bfa37b7b9301b8c1d7e00ad4f04f",
+      "round": 1,
+      "retelling": "Số hữu tỉ là số viết được thành phân số, gồm số thập phân hữu hạn hoặc vô hạn tuần hoàn. Số vô tỉ là số thập phân vô hạn không tuần hoàn như căn bậc hai của số không phải số chính phương.",
+      "application": "Em hay nhầm √16 là vô tỉ vì có dấu căn. Thực ra √16 = 4 là số hữu tỉ. Cách sửa là tính giá trị căn trước khi loại.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T02-2",
+    "kind": "math",
+    "title": "Tập hợp số thực ℝ & Trục số thực",
+    "route": "topic/G07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9e5729d693c8e17fbaa2754c85c92ff376bbf16cdf23c356628d93a0691cb784",
+      "round": 4,
+      "retelling": "Để so sánh hai số thực, mình đưa về dạng bình phương vì cả hai đều là số dương. Cách này giúp loại bỏ dấu căn để dễ nhìn hơn.",
+      "application": "Mình làm lại ví dụ 2,2 và √5: Vì cả hai số đều lớn hơn 0, mình tính bình phương của chúng. Ta có 2,2 nhân 2,2 bằng 4,84 và √5 bình phương bằng 5. Vì 4,84 nhỏ hơn 5 nên kết luận 2,2 nhỏ hơn √5 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "84a9cd95ee7577565ded444e693fcae2a66d6b8934acafe3e5162986d660bdec",
+      "round": 1,
+      "retelling": "Số thực là tất cả các số mình học, bao gồm cả số nguyên và phân số. Để so sánh số có căn, mình sẽ bình phương cả hai lên vì cả hai đều dương. Ví dụ: So sánh 3 và √10. Ta có 3²=9 và (√10)²=10. Vì 9 < 10 nên 3 < √10.",
+      "application": "Lỗi hay mắc là lấy số âm bình phương rồi bảo số đó lớn hơn. Ví dụ: -4 < -2 nhưng (-4)²=16 > (-2)²=4. Cách sửa là phải kiểm tra dấu trước khi bình phương. Kết quả: -4 vẫn nhỏ hơn -2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-10",
+    "kind": "skill",
+    "title": "Phân loại số hữu tỉ – vô tỉ và kẹp căn bậc hai trên trục số",
+    "route": "topic/G07T02/practice/skill-7-10",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "351dfdd2269b8a8767916e894e318a76b34622aa822abfed863812e58febb08e",
+      "round": 3,
+      "retelling": "Số hữu tỉ là số viết được dưới dạng phân số, còn số vô tỉ không thể viết như vậy. Để kẹp căn bậc hai, mình bình phương hai số gần nhất rồi so sánh với số bên trong căn. Số đối là đổi dấu, giá trị tuyệt đối là lấy số dương.",
+      "application": "Mình thử với √3. Vì 1,7^2 = 2,89 và 1,8^2 = 3,24 nên 2,89 < 3 < 3,24. Vậy 1,7 < √3 < 1,8. Bấm máy thấy √3 ≈ 1,732..., làm tròn đến hàng phần trăm là 1,73.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7bf67f6bea02a89f60879c37ab640f9276f92f556c12e9b1d37016cab11a5c4a",
+      "round": 1,
+      "retelling": "Số hữu tỉ là số viết được thành phân số như 1/3 hay 0,25. Số vô tỉ như √2 không viết được kiểu đó. Để kẹp √2, mình cứ lấy các số gần nó rồi bình phương lên xem có nằm giữa không.",
+      "application": "Lỗi hay mắc là nhầm 0,333... là vô tỉ. Sửa: Nó tuần hoàn nên là hữu tỉ. Kiểm tra: 1/3 = 0,333... (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T03-0",
+    "kind": "math",
+    "title": "Định nghĩa & Tính chất Giá trị tuyệt đối",
+    "route": "topic/G07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cc8c8434771566f680000c67a40a13a34535c72cc4cde4aec64b65c185600711",
+      "round": 2,
+      "retelling": "Giá trị tuyệt đối là khoảng cách đến điểm 0, nên nó luôn không âm. Cách làm là xem biểu thức bên trong dương hay âm để bỏ dấu vạch. Nếu âm thì phải đổi dấu để kết quả ra số dương.",
+      "application": "Mình tự nghĩ ví dụ: Tính |-1,2| + |3 - 4|. Vì -1,2 < 0 nên |-1,2| = 1,2. Vì 3 - 4 = -1 < 0 nên |3 - 4| = 1. Kết quả là 1,2 + 1 = 2,2. Thử lại: 1,2 + 1 đúng bằng 2,2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "25652009e2d7f7fa5a9c95a1825209402c4883289dfc5972e4e909b96cc5ef40",
+      "round": 3,
+      "retelling": "Giá trị tuyệt đối là khoảng cách đến số 0 nên luôn không âm. Khi phá dấu |x|, nếu x âm thì phải đổi dấu thành -x để kết quả dương. Mình cần kiểm tra kỹ biểu thức bên trong trước khi bỏ vạch.",
+      "application": "Ví dụ: Tính |-1,2| + |3|. Vì -1,2 < 0 nên |-1,2| = -(-1,2) = 1,2. Vì 3 > 0 nên |3| = 3. Kết quả là 1,2 + 3 = 4,2. Mình thử lại: khoảng cách từ -1,2 đến 0 là 1,2 và từ 3 đến 0 là 3, cộng lại đúng bằng 4,2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T03-1",
+    "kind": "math",
+    "title": "Giải phương trình chứa dấu giá trị tuyệt đối cơ bản",
+    "route": "topic/G07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f04d96120141058be66946e563540160117a8e1ac0e1fbd6f8c93fc880abf093",
+      "round": 2,
+      "retelling": "Ý chính là giải phương trình $|A| = m$. Cách làm là xét $m$ âm, bằng 0 hoặc dương để chia trường hợp. Vì giá trị tuyệt đối luôn không âm nên nếu $m < 0$ là vô nghiệm.",
+      "application": "Mình tự nghĩ ví dụ: $|x - 1| = 2$. Vì $2 > 0$, mình chia làm hai: $x - 1 = 2 → x = 3$ và $x - 1 = -2 → x = -1$. Thử lại: $|3-1|=2$ (đúng) và $|-1-1|=2$ (đúng). Vậy $x eq 3$ và $x = -1$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c5821db29775ccf077c1ee72512e4b1215425b5e020d6d47021f740a15a65e94",
+      "round": 1,
+      "retelling": "Cái quan trọng là trị tuyệt đối luôn dương, nên nếu bên phải là số âm thì vô nghiệm ngay. Nếu là số dương, mình phải chia làm 2 trường hợp: một cái giữ nguyên, một cái đổi dấu thành âm để tìm hết các giá trị x.",
+      "application": "Ví dụ |x - 3| = 2. Em dễ quên trường hợp âm nên chỉ ra x=5. Sửa lại: x-3=2 (x=5) và x-3=-2 (x=1). Kết quả đúng là x∈{1; 5}.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T03-2",
+    "kind": "math",
+    "title": "Làm tròn số với độ chính xác d cho trước",
+    "route": "topic/G07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fe6563b3e62ade3f2d9f04b51d096b33fc93d830f1a14c0788fc25f19946c03d",
+      "round": 1,
+      "retelling": "Để làm tròn, mình phải tìm xem chữ số nào là 'chốt'. Nếu số bên phải nó nhỏ hơn 5 thì giữ nguyên, lớn hơn hoặc bằng 5 thì cộng thêm 1 vào chỗ đó. Vì độ chính xác d là một nửa của hàng làm tròn nên mình cứ lấy d nhân 2 là ra hàng cần làm tròn.",
+      "application": "Ví dụ: Làm tròn 7,46 với d = 0,1. Hàng làm tròn là 0,1 (phần mười). Số bên phải là 6 (≥5) nên 4 thành 5. Kết quả: 7,5. Tiếng Anh: Round 7.46 to 0.1 precision is 7.5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fae39d51706a45e7e2b2bc6f81955e0854d75682759278d0abad8100b9a1592b",
+      "round": 1,
+      "retelling": "Làm tròn số là để số gọn hơn mà vẫn gần với giá trị thật. Quan trọng là phải chọn đúng hàng làm tròn dựa vào độ chính xác d. Nếu d là 0,005 thì mình phải làm tròn đến hàng phần trăm (0,01) vì nó là bậc hàng gần nhất chứa mức sai số đó.",
+      "application": "Làm tròn 3,14159 với d=0,05. Vì 0,05 là nửa của 0,1 nên làm tròn đến hàng phần mười. Kết quả: 3,1. Nếu nhầm thành 3,14 thì sai vì d=0,05 yêu cầu độ chính xác lớn hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T04-0",
+    "kind": "math",
+    "title": "Tỉ lệ thức & Tính chất tích chéo",
+    "route": "topic/G07T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "71afdc925dfae9d6b7ec999dcf8293491c7fb497c105f13d5556b9c3b931fdad",
+      "round": 1,
+      "retelling": "Tỉ lệ thức là hai phân số bằng nhau. Để giải, mình dùng quy tắc 'nhân chéo': lấy tử số bên này nhân mẫu số bên kia rồi cho bằng nhau. Vì nếu chúng bằng nhau thì tích chéo phải khớp nhau đó ạ.",
+      "application": "Ví dụ: (x + 1)/2 = 4/2. Nhân chéo: 2(x + 1) = 8. Chia cho 2 được x + 1 = 4. Vậy x = 3. Check lại: (3+1)/2 = 4/2 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e32665665524c5a9c52f49d38f836df1471d10e88aa795b8fd1dffa71d3d7c5a",
+      "round": 1,
+      "retelling": "Tỉ lệ thức là hai phân số bằng nhau. Cái quan trọng nhất là 'nhân chéo' vì nó giúp mình biến phép chia thành phép nhân để giải tìm x dễ hơn.",
+      "application": "Ví dụ: (x-2)/6 = 5/3. Em hay quên ngoặc nên viết 3x - 2 = 30 là sai. Phải viết 3(x-2) = 30, suy ra x-2 = 10, x = 12. Thử lại: (12-2)/6 = 10/6 = 5/3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T04-1",
+    "kind": "math",
+    "title": "Tính chất của dãy tỉ số bằng nhau",
+    "route": "topic/G07T04/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "898e489abdc9dc1e74151f248b88420071643978c5c187db93a9e52a10903792",
+      "round": 5,
+      "application": "Để tìm x, y, z, mình sẽ dùng tính chất dãy tỉ số bằng nhau. Vì x/2 = y/3 = z/5 nên mình cộng các tử lại và các mẫu lại: x + y + z chia cho 2 + 3 + 5. Theo đề bài, x + y + z bằng 50, còn tổng mẫu là 10. Vậy tỉ số chung là 50 chia 10 bằng 5. Từ đó, mình tính được x = 2 nhân 5 bằng 10; y = 3 nhân 5 bằng 15; và z = 5 nhân 5 bằng 25. Kết quả là x = 10, y = 15, z = 25.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "73d371eecb4ea505e52ab408475d795dedb257267d2149848c411323aa6b26ff",
+      "round": 5,
+      "application": "Này, bài này dễ lắm! Cứ nhớ là khi các tỉ số bằng nhau thì mình lấy tổng các tử chia cho tổng các mẫu để tìm ra 'giá trị của một phần'. Cụ thể là: x/2 = y/3 = z/5. Tổng các mẫu là 2 + 3 + 5 = 10. Vì x + y + z = 50 nên tỉ số chung sẽ là 50 chia cho 10, bằng 5. Từ đó mình tính ra: x = 2 * 5 = 10 y = 3 * 5 = 15 z = 5 * 5 = 25 Để chắc chắn không bị nhầm, mình cộng lại: 10 + 15 + 25 đúng bằng 50 luôn. Vậy kết quả là x = 10, y = 15, z = 25.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T04-2",
+    "kind": "math",
+    "title": "Đặt hệ số tỉ lệ k & Bài toán chia phần theo tỉ số",
+    "route": "topic/G07T04/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "7d6978b74ff0d0d1a11b33ece24b9902355b108a9a0c95d796a8944855054267",
+      "round": 5,
+      "application": "Để tìm x và y, mình đặt x/3 = y/4 = k. Từ đó, x = 3k và y = 4k. Thay vào biểu thức tích x * y = 48, ta có: (3k) * (4k) = 48. Tính toán ra 12 * k^2 = 48, nên k^2 = 4. Vì x, y là số dương nên k = 2. Cuối cùng, mình tính được x = 3 * 2 = 6 và y = 4 * 2 = 8. Hai số cần tìm là 6 và 8.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "492d62d038a622bbb5b5321dd4fd07d93e6c0d999fa9aa147a7494713975eeac",
+      "round": 5,
+      "application": "Bạn ơi, bài này mình làm theo cách đặt hệ số tỉ lệ cho dễ nhé. Vì x/3 = y/4 nên mình đặt cả hai bằng k, tức là x = 3k và y = 4k. Thay vào phép nhân x * y = 48, ta có (3k) * (4k) = 48, suy ra 12k² = 48. Chia cho 12 thì k² = 4, vì x, y dương nên k = 2. Cuối cùng, mình tính được x = 3 * 2 = 6 và y = 4 * 2 = 8. Kiểm tra lại: 6 * 8 đúng bằng 48 luôn!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-19",
+    "kind": "skill",
+    "title": "Chia cây theo dãy tỉ số và tính giờ làm theo tỉ lệ nghịch",
+    "route": "topic/G07T04/practice/skill-7-19",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e29254e819186573c44d2dadf240939816c5ce5185547e76ce940ab2b1c54aec",
+      "round": 1,
+      "retelling": "Đầu tiên mình cộng các số ở dưới là 2+3+4 bằng 9 để xem có mấy phần. Sau đó lấy tổng cây chia cho 9 để ra mỗi phần là mấy cây. Rồi nhân ngược lại là xong. Với tỉ lệ nghịch, mình lấy số người nhân số giờ để giữ nguyên khối lượng công việc.",
+      "application": "Ví dụ: Chia 10 cái kẹo cho 2 bạn tỉ lệ 1:4. Tổng là 5 phần. Mỗi phần là 10/5=2. Bạn một có 2, bạn hai có 8. Kiểm tra: 2/1 = 8/4 = 2. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "18c380858828a2bd4b424e19685d7189b17342d43f32a1f25cea5c118b55af8b",
+      "round": 1,
+      "retelling": "Để chia cây, mình phải cộng các số tỉ lệ lại rồi lấy tổng cây chia cho đó để ra mỗi phần là bao nhiêu. Với tỉ lệ nghịch, quan trọng là tích số người nhân số giờ phải luôn giữ nguyên vì khối lượng công việc không đổi.",
+      "application": "Nếu tính nhầm 2+3+4=8 thay vì 9, kết quả sẽ sai. Sửa lại: 54/9 = 6. Vậy x=12, y=18, z=24. Tổng 12+18+24=54 là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T05-0",
+    "kind": "math",
+    "title": "Đại lượng tỉ lệ thuận & Hệ số tỉ lệ",
+    "route": "topic/G07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5ae2985f8c24cf12c653a9f120e007e4b644a7d2765d83881107c29726c2b81d",
+      "round": 2,
+      "retelling": "Ý chính là y tỉ lệ thuận với x khi y = kx. Cách làm là tìm k bằng cách lấy y chia cho x, sau đó lập công thức để tính giá trị mới. Vì tỉ số y/x luôn không đổi nên ta mới tìm được k.",
+      "application": "Ví dụ: y tỉ lệ thuận với x, khi x = 2 thì y = 6. Hệ số k = 6 : 2 = 3. Công thức là y = 3x. Nếu x = 4 thì y = 3 * 4 = 12. Kiểm tra lại: 6/2 = 3 và 12/4 = 3, đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "50680268ab48f614eabeff339fcf3442258c3aa389063fe96f5cd95524e5038b",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải tìm được số k trước rồi mới lập được công thức y = kx. Vì nếu không có k thì không biết x và y biến đổi thế nào với nhau.",
+      "application": "Lỗi hay gặp là lấy x chia y thay vì y chia x. Ví dụ: Nếu tính nhầm k = 4/(-12) = -1/3 thì khi x = -5, y sẽ ra 5/3 (sai). Phải nhớ y tỉ lệ thuận với x thì k = y/x.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T05-1",
+    "kind": "math",
+    "title": "Đại lượng tỉ lệ nghịch & Tích không đổi",
+    "route": "topic/G07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d676d99ac6f1df48d0eb8ee6477679c2e22e682fbaeb860bf6d1795b60889106",
+      "round": 3,
+      "retelling": "Đại lượng tỉ lệ nghịch là khi một cái tăng thì cái kia giảm sao cho tích của chúng luôn bằng một số không đổi. Cách làm là lấy tích của hai số đầu tiên rồi chia cho số mới để tìm kết quả.",
+      "application": "Mình lấy ví dụ: 2 người làm xong việc trong 10 giờ. Vậy 5 người làm trong bao lâu? Vì tích không đổi nên 2 x 10 = 20. Số giờ cần tìm là 20 : 5 = 4 giờ. Kiểm tra lại: 5 x 4 = 20, đúng bằng tích ban đầu.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "53d361ce1fd6ff51a05e612599504a027695d29b6305e416498a054a8b9343f2",
+      "round": 4,
+      "retelling": "Số công nhân và thời gian là hai đại lượng tỉ lệ nghịch vì khi số người giảm thì thời gian hoàn thành công việc phải tăng lên. Cách làm là giữ nguyên tích của chúng (tổng khối lượng công việc) rồi chia cho số công nhân mới.",
+      "application": "Để kiểm tra, mình lấy 6 công nhân làm trong 8 giờ, tích là 6 x 8 = 48. Với 4 công nhân, thời gian là 48 : 4 = 12 giờ. Mình thử lại: 4 x 12 = 48, đúng bằng tích ban đầu nên kết quả chính xác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T05-2",
+    "kind": "math",
+    "title": "Phân biệt Tỉ lệ thuận – Tỉ lệ nghịch trong bài toán lời văn",
+    "route": "topic/G07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "161ef70b3f4bdb21b6b8c84d0e28258fd839223d18a2fd760d371b8ab0537710",
+      "round": 4,
+      "retelling": "Để phân biệt, mình nhớ: tỉ lệ thuận là chia nhau (x/y), tỉ lệ nghịch là nhân nhau (x*y). Vì diện tích các cánh đồng bằng nhau nên số máy nhân số ngày phải bằng nhau. Mình lấy bội chung nhỏ nhất của 4, 6, 8 là 24 để đưa về dãy tỉ số bằng nhau.",
+      "application": "Mình làm lại: Đội 1 (4 ngày), Đội 2 (6 ngày), Đội 3 (8 ngày). Vì diện tích bằng nhau nên 4x = 6y = 8z. Chia cho 24 được x/6 = y/4 = z/3. Tổng máy là 26, nên x + y + z = 26. Tổng các mẫu là 6 + 4 + 3 = 13. Vậy x = (26/13) * 6 = 12; y = (26/13) * 4 = 8; z = (26/13) * 3 = 6. Kiểm tra: 12 + 8 + 6 = 26 máy, đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fa6b6868ce981e0f27078b1b151c508628931da80a59d85d3bcff4a0cbc4037a",
+      "round": 1,
+      "retelling": "Vì diện tích đồng như nhau nên số máy và số ngày là tỉ lệ nghịch. Tức là tích giữa chúng phải không đổi. Em nhớ là nếu một cái tăng thì cái kia giảm, nên phải đặt phép nhân trước khi chia để đưa về dãy tỉ số bằng nhau.",
+      "application": "Lỗi hay làm là viết x/4 = y/6 = z/8. Cách sửa là phải lấy tích: 4x = 6y = 8z. Chia cho 24 được x/6 = y/4 = z/3. Tổng máy là 26 nên x=12, y=8, z=6. Kiểm tra: 12*4 = 48, 8*6 = 48, 6*8 = 48. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T06-0",
+    "kind": "math",
+    "title": "Biểu thức đại số & Đa thức một biến",
+    "route": "topic/G07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dd2cbb5a0a0c4ddb39fab56e6875acd7e71186a8256a62b99712938f86a24e63",
+      "round": 3,
+      "retelling": "Để làm đúng, mình phải gom các hạng tử giống nhau rồi mới tính bậc. Nếu chưa thu gọn mà đã nhìn số mũ lớn nhất thì rất dễ bị sai kết quả.",
+      "application": "Mình thử ví dụ: A(x) = 2x + 3x - x^2 + 5. Đầu tiên, mình gom 2x và 3x thành 5x. Vậy A(x) = -x^2 + 5x + 5. Bậc là 2 vì số mũ lớn nhất là 2. Hệ số cao nhất là -1 (phải nhớ dấu trừ). Hệ số tự do là 5. Mình thử lại: nếu x=1 thì A(1) = -1+5+5 = 9.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "788d1c8b1a1ff762ffcc017d0c25467a01eb907679a37963dd89d1a1b6cbd721",
+      "round": 1,
+      "retelling": "Để làm đa thức, mình phải gom mấy cái giống nhau lại rồi sắp xếp từ lớn đến bé cho dễ nhìn. Cái quan trọng là phải thu gọn xong mới được tính bậc, vì nếu không cộng trừ hết các số hạng thì dễ bị nhầm bậc của nó lắm.",
+      "application": "Ví dụ: Q(x) = 5x^2 - x^3 + 2x^2 + x. Mình hay quên chưa trừ hết nên bảo bậc 2 là sai. Sửa lại: Q(x) = -x^3 + (5x^2 + 2x^2) + x = -x^3 + 7x^2 + x. Bậc đúng là 3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T06-1",
+    "kind": "math",
+    "title": "Cộng, trừ, nhân, chia đa thức một biến",
+    "route": "topic/G07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ddb1845e5eeca60b5f09ac5473ecae9189ac0914ac5ac9ce008dcf080f0ad54c",
+      "round": 4,
+      "retelling": "Để cộng trừ đa thức, mình phải đặt các hạng tử cùng bậc thẳng cột với nhau. Khi trước ngoặc là dấu trừ, mình phải đổi dấu tất cả các hạng tử bên trong rồi mới bỏ ngoặc để tránh bị sai kết quả.",
+      "application": "Mình làm lại phép chia (x² + x - 6) chia cho (x - 2). Đầu tiên, lấy x² chia x được x. Nhân ngược lại là x(x - 2) = x² - 2x. Khi trừ: (x² + x - 6) - (x² - 2x) = x + 2x - 6 = 3x - 6. Tiếp theo, lấy 3x chia x được 3. Nhân ngược lại là 3(x - 2) = 3x - 6. Trừ đi thì dư 0. Vậy thương là x + 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d10ee22e232765e3527fda60b80b44dd23701d28b8389324bb17742619b81c75",
+      "round": 3,
+      "retelling": "Khi chia đa thức, bước dễ sai nhất là đổi dấu khi trừ các hạng tử. Cách làm đúng là lấy hạng tử bậc cao nhất của số bị chia chia cho số chia, sau đó nhân ngược lại và trừ đi cẩn thận từng dấu.",
+      "application": "Để kiểm tra, mình thử tính (x + 1)(x + 2) rồi chia cho (x + 1). Đầu tiên, nhân ra được x^2 + 3x + 2. Khi chia (x^2 + 3x + 2) cho (x + 1), lấy x^2 chia x được x. Nhân ngược lại là x^2 + x. Lấy (x^2 + 3x + 2) trừ (x^2 + x) còn 2x + 2. Tiếp tục lấy 2x chia x được 2. Nhân ngược lại là 2x + 2, trừ đi hết dư 0. Kết quả là x + 2. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T06-2",
+    "kind": "math",
+    "title": "Nghiệm của đa thức một biến",
+    "route": "topic/G07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dc73e03e71c8c979d32373e857fa4578ccd28549abbcb648dfe0011ae7526f9d",
+      "round": 2,
+      "retelling": "Nghiệm là số làm cho đa thức bằng 0. Cách làm là thay số vào hoặc giải phương trình. Vì nếu kết quả bằng 0 thì số đó mới là nghiệm.",
+      "application": "Mình tự nghĩ ví dụ: $P(x) = x + 3$. Để tìm nghiệm, mình cho $x + 3 = 0$, suy ra $x = -3$. Kiểm tra lại: $-3 + 3 = 0$ (đúng). Giải thích cho bạn: 'Bạn cứ thay số vào, nếu kết quả ra bằng 0 thì đó là nghiệm nhé!'",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d5a3c5db38c963afc3ad4320ec3e2165d5d1083afee51edcf914bbb3ccbf1d51",
+      "round": 1,
+      "retelling": "Nghiệm là số làm cho đa thức bằng 0. Muốn tìm nghiệm, mình cứ cho đa thức bằng 0 rồi giải tìm x thôi.",
+      "application": "Kiểm tra x=3 cho P(x)=x^2-x-6: P(3)=3^2-3-6=0 nên là nghiệm. Nếu nhầm x=1 thì P(1)=-6, không phải nghiệm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-24",
+    "kind": "skill",
+    "title": "Khai triển đa thức một biến, kiểm tra nghiệm và phép chia",
+    "route": "topic/G07T06/practice/skill-7-24",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8431a24a246472581d341697aeb891c24f352a13ff13bee8e1f44f054c23d2d2",
+      "round": 1,
+      "retelling": "Để khai triển, mình phải lấy từng cái trong ngoặc đầu nhân với từng cái ở ngoặc sau rồi gom lại cho gọn. Vì nếu không chia nhỏ ra là mình dễ quên mất số hạng. Muốn tìm nghiệm thì thay số vào, nếu kết quả bằng 0 thì đó là nghiệm.",
+      "application": "Ví dụ: (x + 1)(x + 2). Mình tính: x*x + x*2 + 1*x + 1*2 = x² + 2x + x + 2 = x² + 3x + 2. Thay x=1 vào: 1²+3(1)+2=6. Nếu đề cho x=-1 thì (-1)²+3(-1)+2=0, vậy x=-1 là nghiệm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7047a5989dec1cbd732751c06df2f0ba6c54a48523f18448fb708f8d002a85d0",
+      "round": 3,
+      "retelling": "Phân biệt biểu thức số và đa thức bằng cách tìm biến x. Khai triển đa thức bằng cách nhân đa thức với đa thức, sau đó thu gọn các hạng tử cùng bậc để tìm bậc của đa thức.",
+      "application": "Biểu thức 2x + 1 có biến x nên là đa thức, còn 2x3 + 1 chỉ là số. Với P(x) = (x - 1)(x + 2), em nhân ra: x^2 + 2x - x - 2 = x^2 + x - 2. Đây là đa thức bậc 2. Thay x = 1 vào, ta có 1^2 + 1 - 2 = 0, vậy x = 1 là nghiệm. Khi chia (x^2 + x - 2) cho (x - 1), ta lấy x^2 chia x được x, rồi trừ đi để ra thương là x + 2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T06-workshop",
+    "kind": "workshop",
+    "title": "Chia đa thức bằng cách khôi phục tích",
+    "route": "topic/G07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a098311a778858a6f95a5478dbcb857196b45318a18ee2220b24f96169451e80",
+      "round": 1,
+      "retelling": "Để chia đa thức, mình sẽ làm từng bước nhỏ thôi. Đầu tiên là lấy hạng tử cao nhất chia cho số đầu của số chia để tìm thương. Sau đó nhân ngược lại rồi trừ đi, nhớ đổi dấu hết các số trong ngoặc nhé. Làm đến khi số dư nhỏ hơn số chia là xong.",
+      "application": "Ví dụ khác: Chia x² + 5x + 6 cho x + 2. Bước 1: x² chia x được x. Nhân ngược x(x+2) rồi trừ đi, còn 3x+6. Bước 2: 3x chia x được 3. Nhân ngược 3(x+2) rồi trừ hết. Kết quả là x+3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8b13aedff65531ab91b0df853dacfd7c3c48a2cd1fbeaac59a6a13e9f6956849",
+      "round": 1,
+      "retelling": "Để chia đa thức, mình phải lấy hạng cao nhất của cái bị chia chia cho hạng cao nhất của số chia để tìm thương. Việc này quan trọng vì nó giúp mình giảm dần bậc của đa thức cho đến khi không chia được nữa.",
+      "application": "Ví dụ: (x² + 3x + 2) : (x + 1). Hạng đầu là x² : x = x. Lấy x nhân ngược lại (x+1) rồi trừ đi. Nếu quên đổi dấu khi trừ, kết quả sẽ sai hoàn toàn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T07-0",
+    "kind": "math",
+    "title": "Góc kề bù, góc đối đỉnh & Tia phân giác",
+    "route": "topic/G07T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1a1ede5a87cfc2f684ace5742154d3b2ee59438b27329e730b6f6a74fccc39f6",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa đọc xong. Nếu có một góc bằng 70 độ thì mình tính như này nhé: Đầu tiên, góc đối đỉnh với nó cũng sẽ bằng 70 độ. Tiếp theo, hai góc kề bù với nó sẽ có số đo là 180 độ trừ đi 70 độ, nên mỗi góc là 110 độ. Cuối cùng, nếu mình vẽ tia phân giác cho góc 70 độ đó, thì nó sẽ chia đôi ra thành hai góc nhỏ hơn, mỗi góc bằng 35 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "562c53d2724676febeff34d2145815d5a295bfd3726e9bc7707b364ef9088304",
+      "round": 4,
+      "retelling": "Để giải bài này, mình cần nhớ góc đối đỉnh thì bằng nhau và hai góc kề bù thì cộng lại bằng 180 độ. Tia phân giác sẽ chia đôi một góc cho đều.",
+      "application": "Với góc 70 độ, góc đối đỉnh với nó cũng là 70 độ. Hai góc kề bù với nó sẽ là 180 - 70 = 110 độ mỗi góc. Cuối cùng, tia phân giác của góc 70 độ sẽ tạo ra hai góc nhỏ hơn, mỗi góc là 70 : 2 = 35 độ. Mình đã thử lại: 110 + 70 = 180 độ, hoàn toàn chính xác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T07-1",
+    "kind": "math",
+    "title": "Dấu hiệu nhận biết hai đường thẳng song song",
+    "route": "topic/G07T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "27a1cef9b1f0553516e26c095a7b1064f760a18558ad3725f459e337caa2b6f8",
+      "round": 2,
+      "retelling": "Để biết hai đường thẳng song song, mình nhớ 4 dấu hiệu: góc so le bằng nhau, đồng vị bằng nhau, trong cùng phía bù nhau (tổng 180 độ) hoặc cùng vuông góc với đường thẳng thứ ba. Cách làm là kiểm tra xem các góc ở vị trí đó có thỏa mãn điều kiện nào không.",
+      "application": "Mình tự nghĩ ví dụ: Đường thẳng c cắt a và b. Góc đồng vị $\\angle A_1 = 40^\\circ$ và $\\angle B_1 = 40^\\circ$. Vì hai góc đồng vị bằng nhau nên $a // b$. Mình thử lại: $40^\\circ = 40^\\circ$, đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "282f279fd1718f3a0d2f7fdd35ce590f6126e2b1dc47e32d9d53e83f649eaa27",
+      "round": 1,
+      "retelling": "Để hai đường thẳng song song thì các góc trong cùng phía phải cộng lại bằng 180 độ. Vì nếu chúng bù nhau thì hai đường thẳng mới không bao giờ cắt nhau.",
+      "application": "Nếu đề cho ∠A₁ = 70° và ∠B₂ = 110°, em sẽ cộng 70 + 110 = 180° để khẳng định a // b. Nếu tổng khác 180° thì không song song.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T07-2",
+    "kind": "math",
+    "title": "Tiên đề Euclid, tính chất đường song song & Định lí",
+    "route": "topic/G07T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c5d20d78f6650b3c1defb353cf97b88d14c41bf143a10fc06fc85184b4bbb492",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia nhỏ ra: Đầu tiên phải nhìn xem đề cho hai đường thẳng đã song song chưa. Nếu rồi, mình mới dùng tính chất để tính góc. Mình hay quên nên phải nhớ kỹ: đồng vị thì bằng nhau, còn trong cùng phía thì cộng lại bằng 180 độ.",
+      "application": "Ví dụ với hai cái thước kẻ đặt song song. Nếu một cái bút cắt qua, góc đồng vị của nó sẽ bằng góc kia. Giả sử góc trên là 60 độ, thì góc đồng vị cũng là 60 độ. Góc trong cùng phía sẽ là 180 - 60 = 120 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a6d17208169150ac9c3ad23a0d9f4ac6bbcf96245dfc073fcd5bfa6b927d6011",
+      "round": 1,
+      "retelling": "Khi hai đường thẳng song song bị cắt bởi đường thẳng thứ ba, các góc đồng vị thì bằng nhau và góc trong cùng phía thì cộng lại bằng 180 độ. Việc nhớ đúng tính chất này giúp mình tính được các góc còn lại.",
+      "application": "Nếu đề cho ∠A1 = 130° thì ∠B1 = 130° (đồng vị) và ∠B2 = 180° - 130° = 50° (trong cùng phía).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-37",
+    "kind": "skill",
+    "title": "Dùng đường thẳng song song chứng minh tổng ba góc tam giác",
+    "route": "topic/G07T07/practice/skill-7-37",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b9fdf3363a95a02ff61f144e76b591aab2d5298f633b543650e621a488b9ef70",
+      "round": 2,
+      "retelling": "Ý chính là dùng đường thẳng song song để chứng minh tổng ba góc tam giác bằng 180 độ. Cách làm là vẽ đường thẳng xy qua đỉnh A song song với BC, sau đó dùng tính chất góc so le trong để thay thế các góc ở đáy vào góc bẹt tại đỉnh A.",
+      "application": "Mình vẽ tam giác ABC có góc B = 40 độ, góc C = 60 độ. Vì xy // BC nên góc bên trái bằng 40 độ, góc bên phải bằng 60 độ. Tổng ba góc là 40 + 80 + 60 = 180 độ. Với góc 70 độ, tia phân giác chia thành hai góc 35 độ. Góc đối đỉnh là 70 độ, góc kề bù là 110 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4db52b8fe08aadd0b4baba3e939311cc8969eaae09818e0c270b60e76223fd47",
+      "round": 2,
+      "retelling": "Ý chính là dùng đường thẳng song song để chứng minh tổng ba góc tam giác bằng 180 độ. Cách làm là kẻ đường thẳng xy qua A song song với BC, sau đó dùng tính chất góc so le trong để thay thế các góc ở đáy vào góc bẹt tại đỉnh A.",
+      "application": "Ví dụ: Với tam giác ABC, ta có góc xAB = góc B và góc yAC = góc C (so le trong). Vì xAy là góc bẹt nên xAB + BAC + yAC = 180 độ. Thay vào ta được góc B + góc A + góc C = 180 độ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T08-0",
+    "kind": "math",
+    "title": "Tổng ba góc của tam giác & Góc ngoài của tam giác",
+    "route": "topic/G07T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "73f52b36ee313375b1549ddfb820772286ae0b78688b6833f5d04d9a19def27f",
+      "round": 1,
+      "retelling": "Tớ nhớ là 3 góc trong tam giác cộng lại luôn bằng 180 độ. Nếu muốn tìm 1 góc, mình lấy 180 trừ đi 2 góc kia. Còn góc ngoài thì bằng tổng 2 góc nằm ở phía xa nó.",
+      "application": "Ví dụ: Tớ có cái ê-ke, góc A là 40 độ, B là 60 độ. Vậy góc C là 180 - (40+60) = 80 độ. Góc ngoài tại C là 40 + 60 = 100 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e93c2f4b0110f0491f1be26a60b6e9c5b7beb458db3a84ae93b3543a888d1617",
+      "round": 4,
+      "retelling": "Tổng ba góc trong tam giác luôn là 180 độ nên mình lấy 180 trừ đi tổng hai góc đã biết để tìm góc còn lại. Góc ngoài tại một đỉnh thì bằng tổng hai góc trong không nằm cạnh nó.",
+      "application": "Với tam giác ABC, góc C là: 180 - (50 + 75) = 55 độ. Góc ngoài tại C là: 50 + 75 = 125 độ. Mình thử lại bằng cách cộng góc trong và góc ngoài tại C: 55 + 125 = 180 độ, khớp với quy tắc hai góc kề bù.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T08-1",
+    "kind": "math",
+    "title": "Ba trường hợp bằng nhau của tam giác thường (c.c.c – c.g.c – g.c.g)",
+    "route": "topic/G07T08/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "d6455d29f5afdf4a5e3b498a6ca5c8565d441874aa0cc730b171a82b0081a873",
+      "round": 4,
+      "retelling": "Để chứng minh hai tam giác bằng nhau, mình cần tìm đủ 3 yếu tố tương ứng như cạnh-góc-cạnh hoặc góc-cạnh-góc. Quan trọng nhất là phải viết đúng thứ tự các đỉnh tương ứng để không bị sai ý nghĩa hình học.",
+      "application": "Mình làm lại ví dụ: Vì O là trung điểm AB nên OA = OB, O là trung điểm CD nên OC = OD. Hai góc đối đỉnh ∠AOC = ∠BOD. Vậy ΔOAC = ΔOBD theo trường hợp cạnh-góc-cạnh. Mình đã kiểm tra kỹ: AC = BD và các góc tương ứng bằng nhau vì hai tam giác này khớp nhau hoàn toàn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c7ea9157024da9930cb39ca4ff0c6f9bed7df2bf411e53abb5f7e3ae4105a791",
+      "round": 3,
+      "retelling": "Để chứng minh hai tam giác bằng nhau, mình phải tìm đủ 3 yếu tố (cạnh hoặc góc) tương ứng. Ở bài này, vì O là trung điểm nên ta có các cặp cạnh bằng nhau, kết hợp với góc đối đỉnh sẽ đủ điều kiện c.g.c.",
+      "application": "Giả sử OA = 2cm, OC = 3cm. Vì O là trung điểm nên OB = 2cm, OD = 3cm. Xét ΔOAC và ΔOBD có: OA = OB, OC = OD và góc AOC = BOD (đối đỉnh). Vậy ΔOAC = ΔOBD (c.g.c). Mình phải viết đúng thứ tự đỉnh tương ứng để không bị sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T08-2",
+    "kind": "math",
+    "title": "Các trường hợp bằng nhau của tam giác vuông",
+    "route": "topic/G07T08/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "61694e17be48f5f402b7d96ac60a2bca5dd9d42719cd99f6957d8476ffafc8d7",
+      "round": 4,
+      "retelling": "Để chứng minh hai tam giác vuông bằng nhau, mình cần nêu rõ vị trí góc vuông trước. Sau đó, tìm cặp cạnh huyền bằng nhau và một cạnh góc vuông tương ứng bằng nhau hoặc một góc nhọn tương ứng bằng nhau.",
+      "application": "Xét ΔAHB và ΔAHC vuông tại H. Vì ΔABC cân tại A nên cạnh huyền AB = AC. Hai tam giác có cạnh góc vuông AH chung. Suy ra ΔAHB = ΔAHC theo trường hợp cạnh huyền - cạnh góc vuông. Mình đã kiểm tra lại: nếu không ghi 'vuông tại H' thì sẽ bị thiếu điều kiện quan trọng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "07e842fab9584bb9a3f1c37341df2cd97f1a52ee007327c8fb0216e122b627dc",
+      "round": 3,
+      "retelling": "Để chứng minh hai tam giác vuông bằng nhau, mình phải xác định rõ chúng vuông tại đâu rồi mới chọn trường hợp cạnh huyền - cạnh góc vuông hoặc cạnh huyền - góc nhọn. Mình hay quên ghi chữ 'vuông tại' nên dễ bị trừ điểm.",
+      "application": "Xét ΔABC cân tại A, kẻ AH vuông góc với BC tại H. Vì ΔABC cân nên AB = AC (cạnh huyền). Hai tam giác ΔAHB và ΔAHC đều vuông tại H và có cạnh góc vuông AH chung. Vậy ΔAHB = ΔAHC (cạnh huyền - cạnh góc vuông). Thử lại với số nhỏ: nếu AH = 3, AB = 5 thì HB = 4, HC cũng bằng 4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-45",
+    "kind": "skill",
+    "title": "Điều kiện nào khóa được hình tam giác?",
+    "route": "topic/G07T08/practice/skill-7-45",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5dca57f51d74cfe544cab4aef684d6c8997dc157611a940f95dc226755331545",
+      "round": 2,
+      "retelling": "Để khóa một tam giác, ta cần 3 dữ kiện độc lập như Cạnh-Cạnh-Cạnh hoặc Cạnh-Góc-Cạnh. Với tam giác vuông, chỉ cần biết cạnh huyền và một cạnh góc vuông là đủ vì định lý Pitago sẽ cố định cạnh còn lại.",
+      "application": "Em thử với số nhỏ: Tam giác vuông có cạnh huyền 5 và cạnh góc vuông 3. Theo công thức $3^2 + 4^2 = 5^2$, cạnh còn lại bắt buộc phải là 4. Nếu thay đổi cạnh này, nó không còn là tam giác vuông nữa.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "69ea9a841b39f33b68430859c839093db55124d2963004bfe974fbd7cba96b24",
+      "round": 4,
+      "retelling": "Để khóa một tam giác, ta cần đủ dữ kiện để không thể vẽ ra nhiều hình khác nhau. Với tam giác vuông, nếu biết cạnh huyền và một cạnh góc vuông thì cạnh còn lại là duy nhất.",
+      "application": "Mình thử với số nhỏ: cho cạnh huyền bằng 5 và một cạnh góc vuông bằng 3. Áp dụng định lý Pitago, cạnh còn lại phải là căn của 5² - 3² = 16, tức là bằng 4. Nếu mình vẽ hai cạnh 3 và 4 với góc 90° ở giữa, cạnh thứ ba bắt buộc phải là 5. Vì vậy, bộ số (5, 3, 4) chỉ tạo ra một tam giác duy nhất.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T09-0",
+    "kind": "math",
+    "title": "Tam giác cân, tam giác đều & Tính chất đường trung trực",
+    "route": "topic/G07T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7023c35fdd88201203f6414953dd2028712f58653f3fadaa7ca75f577f13d447",
+      "round": 2,
+      "retelling": "Ý chính: Tam giác cân có 2 góc đáy bằng nhau; tam giác đều có 3 cạnh bằng nhau và 3 góc bằng 60°. Đường trung trực là đường vuông góc tại trung điểm, giúp tìm điểm cách đều hai đầu mút. Cách làm: Xác định loại tam giác, dùng tổng 180 độ để tính góc hoặc dùng tính chất trung trực.",
+      "application": "Ví dụ: Tam giác ABC cân tại A có góc A = 100°. Vì góc đáy bằng nhau nên ∠B = ∠C. Tổng hai góc đáy là 180° - 100° = 80°. Vậy ∠B = ∠C = 80° : 2 = 40°. Thử lại: 100° + 40° + 40° = 180° (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1c3297bc9af6fd4a92c333798c495e054ddaa6f5ab8a6ca0d0437c7e3ca51cab",
+      "round": 2,
+      "retelling": "Ý chính là tính góc trong tam giác cân và hiểu tính chất đường trung trực. Cách làm là lấy tổng 180° trừ góc đỉnh rồi chia đôi cho hai góc đáy. Vì tam giác cân có hai góc ở đáy bằng nhau nên ta mới chia đều được.",
+      "application": "Đổi dữ kiện: Cho ΔABC cân tại A có ∠A = 20°. Ta có ∠B + ∠C = 180° - 20° = 160°. Vì ∠B = ∠C nên mỗi góc bằng 160° : 2 = 80°. Kiểm tra lại: 20° + 80° + 80° = 180° (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T09-1",
+    "kind": "math",
+    "title": "Đường trung tuyến & Trọng tâm tam giác",
+    "route": "topic/G07T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d4e789cf047cc1606c66a341dc6241357917447e72d0bde3c53fd8b4b75d69b0",
+      "round": 4,
+      "retelling": "Trọng tâm G chia đường trung tuyến AM thành 3 phần bằng nhau. Đoạn từ đỉnh đến trọng tâm (AG) dài gấp đôi đoạn từ trọng tâm đến cạnh (GM). Cách làm là lấy tổng độ dài nhân với 2/3 để tìm AG, sau đó trừ đi để tìm GM.",
+      "application": "Với tam giác ABC có trung tuyến AM = 12 cm, mình tính AG bằng cách lấy 12 nhân với 2 phần 3, ra kết quả là 8 cm. Đoạn còn lại GM là 12 trừ 8, bằng 4 cm. Mình kiểm tra lại: 8 gấp đôi 4 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b9416f9bbb8c63270e6c2c1e371c5023353d9c76492d703abb8de36a3eeb87ea",
+      "round": 1,
+      "retelling": "Trọng tâm G chia trung tuyến thành 3 phần bằng nhau. Đoạn từ đỉnh đến G dài gấp đôi đoạn còn lại vì nó chiếm 2/3 toàn bộ đường kẻ.",
+      "application": "Nếu AM = 15cm, AG = 2/3 * 15 = 10cm, GM = 5cm. Kiểm tra: 10 = 2 * 5 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T09-2",
+    "kind": "math",
+    "title": "Đường phân giác, đường cao & Các điểm đồng quy trong tam giác",
+    "route": "topic/G07T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3bf3d6f85e44e1cc677e3338813d7f384ef1675bd7e94ccb6fe13a51c91ff573",
+      "round": 1,
+      "retelling": "Để không bị lẫn, mình nhớ: Trọng tâm là trung tuyến, Tâm đường tròn nội tiếp là phân giác (cách 3 cạnh), Tâm đường tròn ngoại tiếp là trung trực (cách 3 đỉnh), Trực tâm là đường cao. Phân giác giúp chia đều khoảng cách từ điểm đến 2 cạnh.",
+      "application": "Ví dụ: Tam giác ABC, I là giao 3 phân giác. Gọi d(I, AB) là khoảng cách. Vì I thuộc phân giác góc B nên d(I, AB) = d(I, BC). Vì I thuộc phân giác góc C nên d(I, AC) = d(I, BC). Vậy d(I, AB) = d(I, AC) = d(I, BC).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "28f1720acbd619440bb3febce918d6a9cd340b475bf16002d8d563110692a3be",
+      "round": 1,
+      "retelling": "Điểm giao của 3 đường phân giác là tâm đường tròn nội tiếp, nó cách đều 3 cạnh của tam giác. Vì I nằm trên cả phân giác góc B và C nên khoảng cách từ I đến các cạnh AB, AC, BC đều bằng nhau.",
+      "application": "Nếu đề cho I là giao 3 đường trung trực, em sẽ tính khoảng cách đến 3 đỉnh. Ví dụ ΔABC có $A(0,4), B(-2,0), C(2,0)$, tâm $O$ cách đều $A,B,C$. Nếu nhầm thành phân giác thì $OA eq OB$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-44",
+    "kind": "skill",
+    "title": "Chứng minh tam giác cân, đường trung trực và kiểm tra bất đẳng thức tam giác",
+    "route": "topic/G07T09/practice/skill-7-44",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bae0efc75c9ad181853fc72e91f6504f8f7fb440440c00810a8f08844efea911",
+      "round": 1,
+      "retelling": "Để chứng minh hai tam giác bằng nhau, mình chia nhỏ ra: đầu tiên là so sánh 3 cạnh. Vì AB=AC, BM=CM và chung AM nên chúng bằng nhau theo trường hợp c.c.c. Từ đó suy ra góc tại M bằng nhau, cộng lại là 180 độ nên mỗi góc là 90 độ. Còn bất đẳng thức thì mình nhớ là hai cạnh nhỏ phải cộng lại lớn hơn cạnh lớn nhất.",
+      "application": "Ví dụ: Tam giác có cạnh 3cm, 4cm và cạnh đáy 5cm. Vì 3+4 > 5 nên nó là tam giác hợp lệ. Nếu cạnh đáy là 8cm thì 3+4 < 8, không vẽ được.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fb903c53d4faebf49affab9669b386857863c282bbaf05848725aeaf1a6d1aa3",
+      "round": 1,
+      "retelling": "Để chứng minh tam giác bằng nhau, mình cần tìm 3 cặp cạnh hoặc góc tương ứng bằng nhau. Ở đây là c.c.c vì AB=AC, BM=CM và chung AM. Vì hai tam giác này bằng nhau nên các góc tương ứng cũng bằng nhau, giúp chứng minh AM vuông góc với BC.",
+      "application": "Nếu mình đổi BC thành 11cm thì không vẽ được tam giác vì 5+5 < 11. Cách sửa là phải chọn BC nhỏ hơn 10cm, ví dụ BC=8cm thì 5+5 > 8, thỏa mãn bất đẳng thức.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T09-workshop",
+    "kind": "workshop",
+    "title": "Nhận ra đường trung trực",
+    "route": "topic/G07T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b777e5d1bc3b2ba92f103cd35737283ba338ae24b17d821aeea8453350f66d66",
+      "round": 1,
+      "retelling": "Để tìm đường trung trực, mình phải nhớ hai ý: nó phải đi qua giữa và phải vuông góc. Nếu chỉ đi qua giữa thôi là chưa đúng đâu ạ. Mình chia đôi đoạn thẳng trước để tìm điểm chính giữa, sau đó mới vẽ đường thẳng đứng lên.",
+      "application": "Ví dụ: Đoạn thẳng CD dài 10cm. Trung điểm là 5cm. Vẽ đường vuông góc từ đó. Vậy C và D đều cách điểm đó 5cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "52fcc5e8fa8e8a071dd904f38d44e2ec5a0cdd4408c009aa714685ca86373344",
+      "round": 1,
+      "retelling": "Để tìm đường trung trực, mình phải nhớ là nó phải đi qua đúng giữa đoạn AB và phải vuông góc với nó luôn. Vì nó nằm ở giữa nên mọi điểm trên đó đều cách đều hai đầu A và B.",
+      "application": "Ví dụ AB dài 6 ô, trung điểm là 3 ô. Lỗi hay mắc là chỉ lấy trung điểm mà quên vẽ vuông góc. Cách sửa là dùng thước kẻ góc vuông tại điểm chia đôi. Kết quả: M cách đều A và B.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T10-0",
+    "kind": "math",
+    "title": "Quan hệ giữa góc và cạnh đối diện trong tam giác",
+    "route": "topic/G07T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b7ea406c29264694be957213d5015fc42eb34e8234dd0da02f3b0d81ec66fdff",
+      "round": 1,
+      "retelling": "Để nhớ dễ, mình chia làm 2 bước: đầu tiên là xếp các cạnh từ ngắn đến dài. Sau đó mới nhìn xem mỗi cạnh đó 'nhìn' vào góc nào. Vì cạnh nào dài hơn thì góc đối diện nó phải lớn hơn thôi.",
+      "application": "Ví dụ dùng bút chì và thước: Cạnh AB=3cm, AC=4cm, BC=5cm. Sắp xếp: AB < AC < BC. Góc đối diện lần lượt là C, B, A. Vậy góc C < B < A.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1bfec05e5b13effd7eef1b255a60dfdff4691b70a092b8b26d904dd013c5afee",
+      "round": 1,
+      "retelling": "Trong tam giác, cạnh nào dài hơn thì góc đối diện nó sẽ lớn hơn. Vì vậy để so sánh các góc, mình cứ xếp các cạnh từ nhỏ đến lớn rồi suy ra thứ tự góc tương ứng.",
+      "application": "Nếu nhầm AB đối diện góc A, mình sẽ sửa lại: AB đối diện với góc C. Với đề bài, vì 5 < 6 < 7 nên góc C < B < A.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T10-1",
+    "kind": "math",
+    "title": "Đường vuông góc và đường xiên",
+    "route": "topic/G07T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5cf13a85ce6d9fc54ecdd7145c3f1a99de7259aa482957d66ad882a444fde58e",
+      "round": 4,
+      "retelling": "Để tìm khoảng cách từ A đến d, phải chọn đoạn vuông góc AH chứ không được chọn đường xiên AB vì AH luôn ngắn nhất. Khi so sánh hai đường xiên, ta nhìn vào hình chiếu trên đường thẳng: hình chiếu nào dài hơn thì đường xiên đó dài hơn.",
+      "application": "Xét tam giác ABC vuông tại A, có M nằm giữa A và C. Vì AM là hình chiếu của BM lên AC, mà AM < AC nên đường xiên BM phải ngắn hơn đường xiên BC. Em thử với số: Cho AB = 3, AM = 2, AC = 4. Tính BM = căn(3² + 2²) ≈ 3,62. Tính BC = căn(3² + 4²) = 5. Kết quả 3,62 < 5 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6cf1f7beefe78b9144f6a1499d631af30052138d5bafa77dedc5cc0858a6505d",
+      "round": 3,
+      "retelling": "Đường vuông góc luôn ngắn nhất, còn đường xiên dài hơn. Để chứng minh BM < BC, mình so sánh hai tam giác vuông có chung cạnh huyền hoặc chung cạnh góc vuông.",
+      "application": "Xét tam giác ABC vuông tại A, lấy M nằm giữa A và C. Vì AM < AC nên trong hai tam giác vuông ABM và ABC (có chung cạnh AB), cạnh huyền BM phải nhỏ hơn cạnh huyền BC. Thử số: Cho AB=3, AM=2, AC=4. Tính BM = căn(3^2 + 2^2) = căn(13) ≈ 3.6. Tính BC = căn(3^2 + 4^2) = 5. Vậy 3.6 < 5, đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T10-2",
+    "kind": "math",
+    "title": "Bất đẳng thức tam giác",
+    "route": "topic/G07T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "17abaaeaa0b444326d00f4ccdf04aa11aff35e38db09c4079eb213568b11ee17",
+      "round": 1,
+      "retelling": "Để là tam giác thì cạnh dài nhất phải nhỏ hơn tổng hai cạnh kia. Em chia ra: đầu tiên cộng hai cái ngắn, sau đó so với cái dài nhất. Nếu tổng lớn hơn thì mới được.",
+      "application": "Ví dụ: bút chì 3cm, thước 4cm và một sợi dây x. Để là tam giác thì x phải nhỏ hơn 3+4=7 và lớn hơn 4-3=1. Chọn x=5cm. Vậy 5 < 7 và 5 > 1 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d8f3e874331b0cc988d225784cd809c5656a668e01efc6df6840335b6cff84a8",
+      "round": 1,
+      "retelling": "Để là tam giác thì tổng hai cạnh nhỏ phải lớn hơn cạnh lớn nhất. Vì nếu bằng nhau thì nó chỉ là một đường thẳng thôi.",
+      "application": "Nếu cạnh là 4 và 9, mình dễ nhầm x = 5. Nhưng vì 4+5=9 nên không thành tam giác. Phải lấy x = 6. Kiểm tra: 4+5 > 9 là sai, 4+6 > 9 là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T11-0",
+    "kind": "math",
+    "title": "Hình hộp chữ nhật & Hình lập phương",
+    "route": "topic/G07T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d7461a1d98ec483f66ac4a13fc3feb01af2042efe03fb7cccea87d7edb45adf4",
+      "round": 2,
+      "retelling": "Ý chính là nắm vững công thức tính diện tích xung quanh, diện tích toàn phần và thể tích của hình hộp chữ nhật và hình lập phương. Cách làm là luôn đổi về cùng đơn vị đo trước khi tính. Vì nếu khác đơn vị, kết quả sẽ sai hoàn toàn.",
+      "application": "Mình tự nghĩ ví dụ: Hình hộp chữ nhật có dài 2cm, rộng 1cm, cao 3cm. Chu vi đáy là 2 x (2 + 1) = 6cm. Diện tích xung quanh là 6 x 3 = 18cm². Thể tích là 2 x 1 x 3 = 6cm³. Mình đã thử lại phép tính và thấy đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ba9220f5f8a591cf9d919f799bc8a68ba7fa3c7eaa8a69488bb663c7ef89a4e1",
+      "round": 3,
+      "retelling": "Để tính diện tích xung quanh, mình phải tìm chu vi đáy rồi nhân với chiều cao. Thể tích là tích của ba kích thước. Mình hay nhầm giữa đơn vị diện tích và thể tích nên phải nhìn kỹ đơn vị cuối cùng.",
+      "application": "Mình thử với số nhỏ hơn: Dài 2cm, rộng 1cm, cao 3cm. Chu vi đáy là 2*(2+1)=6cm. Diện tích xung quanh là 6*3=18cm2. Thể tích là 2*1*3=6cm3. Mình đã kiểm tra lại phép nhân và thấy kết quả hoàn toàn chính xác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T11-1",
+    "kind": "math",
+    "title": "Hình lăng trụ đứng tam giác & Lăng trụ đứng tứ giác",
+    "route": "topic/G07T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6938a9b3853b94bfcec1fe114e516c7cd8582b3d49658ab90884c8392569b9ba",
+      "round": 2,
+      "retelling": "Ý chính là lăng trụ đứng có đáy song song, bằng nhau và mặt bên là hình chữ nhật. Cách làm là tính chu vi đáy rồi nhân chiều cao để ra diện tích xung quanh; tính diện tích đáy rồi nhân chiều cao để ra thể tích. Vì diện tích đáy phụ thuộc vào loại hình của nó.",
+      "application": "Mình tự nghĩ ví dụ: Lăng trụ đứng có đáy là tam giác vuông cạnh 2cm, 3cm và cạnh huyền $\\sqrt{13}$cm (làm tròn là 3,6cm), cao 5cm. Chu vi đáy là $2+3+3,6=8,6$cm. Diện tích xung quanh: $8,6 \\times 5 = 43$cm². Diện tích đáy: $(2 \\times 3)/2 = 3$cm². Thể tích: $3 \\times 5 = 15$cm³.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "201f08ba29f9cd1cb73b4317f8ad63d8b424719840ca8cd775df531bdf548b40",
+      "round": 1,
+      "retelling": "Để tính thể tích lăng trụ, mình phải tìm diện tích đáy rồi nhân với chiều cao. Diện tích xung quanh thì lấy chu vi đáy nhân chiều cao. Quan trọng là phải chọn đúng hai cạnh góc vuông để tính diện tích đáy.",
+      "application": "Nếu mình lấy 4x5/2 = 10 làm S_đáy thì V = 10x6 = 60 (sai). Phải dùng 3x4/2 = 6 nên V = 36 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T11-2",
+    "kind": "math",
+    "title": "Khai triển (trải phẳng) & Bài toán vật liệu thực tế",
+    "route": "topic/G07T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2bbf149b44cb9e6bc95375f4ae802e3775fc19e54cd6bad25e006939c1a3da8a",
+      "round": 1,
+      "retelling": "Để tính giấy làm hộp, mình chia làm 2 bước: đầu tiên lấy chu vi đáy nhân chiều cao để ra diện tích xung quanh. Sau đó mới cộng thêm diện tích các mặt đáy vào. Phải nhớ xem đề có yêu cầu nắp hay không để cộng cho đúng số lượng đáy.",
+      "application": "Ví dụ: Làm hộp hình chữ nhật đáy 3x4cm, cao 5cm, có nắp. Chu vi đáy là (3+4)x2=14cm. Diện tích xung quanh là 14x5=70cm2. Hai đáy là 2x(3x4)=24cm2. Tổng là 94cm2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dc46c025e84ca8e87626a17cf1f8ff8dade77be76fac3ce42338e8433afcacb1",
+      "round": 1,
+      "retelling": "Để tính giấy làm hộp, mình phải cộng diện tích xung quanh với diện tích của hai đáy. Công thức là lấy chu vi đáy nhân chiều cao rồi cộng thêm diện tích hai đáy vào. Quan trọng nhất là phải đọc kỹ đề xem hộp có nắp hay không để cộng cho đúng số lượng đáy.",
+      "application": "Nếu đề bảo hộp không nắp, mình sẽ chỉ tính 1 đáy. Ví dụ: Chu vi 12cm, cao 6cm, diện tích 1 đáy là 6cm². Diện tích giấy là (12*6) + 6 = 78 cm².",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-32",
+    "kind": "skill",
+    "title": "Tính diện tích bọc quanh và thể tích hình hộp, lăng trụ đứng",
+    "route": "topic/G07T11/practice/skill-7-32",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d29e25d8058fb31b906db7e91e5529fc5b61c331b00e9d585619059bec70431e",
+      "round": 2,
+      "retelling": "Để tính diện tích xung quanh và thể tích, mình cần xác định đúng đáy và chiều cao. Cách làm là: lấy chu vi đáy nhân với chiều cao để ra diện tích bọc quanh, rồi lấy diện tích đáy nhân với chiều cao để ra thể tích.",
+      "application": "Mình thử ví dụ nhỏ hơn: Hình hộp có đáy 2cm x 1cm, cao 3cm. Chu vi đáy là 2+1+2+1=6cm. Diện tích xung quanh là 6x3=18cm². Thể tích là 2x1x3=6cm³. Mình đã kiểm tra lại phép tính này và thấy đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "696fa1cb6401bdff760a85c35cef5959afaea3cbfdb9a503305c3fca9f23b948",
+      "round": 1,
+      "retelling": "Để tính diện tích xung quanh, mình phải lấy chu vi đáy nhân với chiều cao vì nó giống như trải các mặt bên ra thành một hình chữ nhật lớn. Thể tích thì lấy diện tích đáy nhân chiều cao. Quan trọng là phải xác định đúng mặt đáy nào trước.",
+      "application": "Lăng trụ tam giác có đáy 3, 4, 5 và cao 6. Sxq = (3+4+5)x6 = 72cm2. V = (3x4/2)x6 = 36cm3. Lỗi hay mắc là lấy 3x4 làm diện tích đáy mà quên chia 2. Sửa lại: S_đáy = 6cm2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T12-0",
+    "kind": "math",
+    "title": "Thu thập, phân loại dữ liệu & Tính đại diện của mẫu",
+    "route": "topic/G07T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2163fd4ef30c116fcd929b20b0755cfee8c74c98d199c0887896eea646edbb15",
+      "round": 3,
+      "retelling": "Dữ liệu định lượng là số, định tính là chữ. Mẫu đại diện phải chọn ngẫu nhiên từ mọi nhóm để không bị lệch.",
+      "application": "Để biết sở thích ăn quà vặt của toàn trường, mình chỉ hỏi 5 bạn ở câu lạc bộ nấu ăn. Kết quả này không đại diện vì các bạn này đều thích ăn đồ tự làm, chưa tính đến các bạn khác. Mình cần hỏi ngẫu nhiên từ nhiều lớp khác nhau.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5c1a0eb6572b9415d8d26a9ed092e30ef7a5f1402b2ee82075929f5cfb22ba97",
+      "round": 1,
+      "retelling": "Để biết cả trường đi học bằng gì, mình phải hỏi nhiều lớp khác nhau chứ không chỉ mỗi lớp 7A vì các bạn lớp khác có thể ở xa hoặc đi khác mình. Dữ liệu là số thì gọi là định lượng, còn tên loại phương tiện là định tính.",
+      "application": "Lỗi: Chỉ hỏi 30 bạn lớp 7A. Sửa: Chọn ngẫu nhiên 30 bạn từ mỗi khối 6-9. Kết quả: Mẫu sẽ khách quan hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T12-1",
+    "kind": "math",
+    "title": "Biểu đồ hình quạt tròn (tỉ lệ phần trăm các phần)",
+    "route": "topic/G07T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e6cc8e7e07432009a0ee09fa9885f7d4cb2f5284843cbc132e47e6eb1f4dc0e3",
+      "round": 1,
+      "retelling": "Để vẽ biểu đồ tròn, mình phải chia cái bánh 100% thành các miếng nhỏ. Vì hình tròn là 360 độ nên mỗi 1% sẽ là 3,6 độ. Mình cứ lấy phần trăm nhân với 3,6 là ra góc ạ.",
+      "application": "Ví dụ: Có 4 cái bút, 1 cái màu đỏ (25%). Góc là 25% x 3,6 = 90 độ. Tổng 100% và 360 độ là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bb30696bebb5cafd53d4427de81c43e8514cc7db5615852d2865db39d81e99e6",
+      "round": 1,
+      "retelling": "Để vẽ biểu đồ quạt tròn, mình phải tính xem mỗi nhóm chiếm bao nhiêu phần trăm của cả lớp rồi nhân với 360 độ để ra góc. Quan trọng là tổng phần trăm phải là 100% và tổng góc phải là 360 độ thì mới đúng.",
+      "application": "Nếu lớp có 40 bạn, đi bộ 20 bạn thì tỉ lệ là 20/40 = 50%. Góc sẽ là 50% x 360° = 180°. Mình phải kiểm tra tổng để không bị nhầm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T12-2",
+    "kind": "math",
+    "title": "Biểu đồ đoạn thẳng (xu hướng thay đổi theo thời gian)",
+    "route": "topic/G07T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e8bfcd34116cda499c2afc103f969e0c754b2167bf35deaba9ff6e7ba8782626",
+      "round": 1,
+      "retelling": "Để hiểu biểu đồ đoạn thẳng, mình chia làm 3 ý: Nhìn trục ngang xem thời gian, trục đứng xem số lượng. Đoạn thẳng đi lên là tăng, đi xuống là giảm. Độ dốc càng cao thì thay đổi càng nhanh.",
+      "application": "Ví dụ: Số bút của mình. Thứ Hai có 2 cái, thứ Ba có 5 cái, thứ Tư có 3 cái. Từ thứ Hai đến thứ Ba tăng 3 cái (đường đi lên). Từ thứ Ba đến thứ Tư giảm 2 cái (đường đi xuống).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d32e67fdc1662bdfbb000f2d80913e5647890c2b3e75c3a10729d8a0b48d543a",
+      "round": 2,
+      "retelling": "Ý chính là nhận xét sự thay đổi của số học sinh qua các ngày. Cách làm là so sánh giá trị giữa hai ngày liên tiếp để xem tăng hay giảm, sau đó kết luận xu hướng chung.",
+      "application": "Ví dụ: Thứ Hai có 2 bạn, thứ Ba có 4 bạn (tăng 2), thứ Tư có 1 bạn (giảm 3). Nhận xét: Số bạn đi bộ tăng từ thứ Hai đến thứ Ba và giảm mạnh vào thứ Tư. Đoạn thẳng đi lên thể hiện sự tăng trưởng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-7-53",
+    "kind": "skill",
+    "title": "Lập biểu đồ hình quạt, biểu đồ đoạn thẳng và tính xác suất chọn bạn",
+    "route": "topic/G07T12/practice/skill-7-53",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b62ba9f855109d055acd43d41cf1d48a97ac855c646288aa4c9db58ed3f4080f",
+      "round": 2,
+      "retelling": "Ý chính là tính tỉ lệ %, góc quay và xác suất. Cách làm là lấy số bạn chia tổng số, nhân 100% để ra phần trăm, rồi nhân với 360 độ để vẽ hình quạt. Vì mỗi phần chiếm một tỉ trọng khác nhau nên cần tính toán chính xác trước khi vẽ.",
+      "application": "Ví dụ: Lớp có 10 bạn, 2 bạn đi xe đạp. Tỉ lệ là (2/10) x 100% = 20%. Góc quạt là 20% x 360° = 72°. Xác suất chọn bạn đi xe đạp là 2/10 = 0,2. Biểu đồ đoạn thẳng sẽ nối các điểm số lượng qua các ngày để thấy sự thay đổi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6a6c311af31e3d107a5dd4f950e3d6ccb0dfedf92084f2618f2351ae35ffe6c1",
+      "round": 1,
+      "retelling": "Để vẽ biểu đồ quạt, mình phải lấy số bạn của mỗi loại chia cho tổng số rồi nhân với 360 độ để biết góc bao nhiêu. Vì nếu không tính đúng góc, cái hình tròn sẽ bị lệch, không thể hiện đúng tỉ lệ thực tế của các phương tiện.",
+      "application": "Nếu mình quên nhân 360 độ mà chỉ lấy phần trăm (ví dụ xe đạp là 30%), mình sẽ vẽ sai. Cách sửa là lấy 30% x 360 = 108 độ. Kiểm tra: 180 + 108 + 72 = 360 độ là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T13-0",
+    "kind": "math",
+    "title": "Biến cố chắc chắn, không thể & Ngẫu nhiên",
+    "route": "topic/G07T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7f61cd2234f3068d969beb981506161a36ec762ea6296104ab55ba04ec6f2d4f",
+      "round": 5,
+      "application": "Mình vừa đọc xong và hiểu rồi nè. Với con xúc xắc 6 mặt (có các số 1, 2, 3, 4, 5, 6): - Biến cố A là 'số chấm nhỏ hơn 7': Vì cả 6 mặt đều nhỏ hơn 7 nên lần nào gieo cũng đúng. Vậy đây là biến cố chắc chắn. - Biến cố B là 'số chấm bằng 8': Vì trên xúc xắc không có mặt nào là số 8 nên không bao giờ xảy ra được. Vậy đây là biến cố không thể. - Biến cố C là 'số chấm là số chẵn': Có các mặt 2, 4, 6 có thể xuất hiện nhưng cũng có thể ra số lẻ. Vậy đây là biến cố ngẫu nhiên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1620019011eecd33fc75e43db5219b5958de75d4230a09c970b2dc629bbd7fa6",
+      "round": 1,
+      "retelling": "Cái chắc chắn là kiểu gì cũng xảy ra luôn, còn không thể là đừng mơ nó xảy ra. Ngẫu nhiên là lúc được lúc không. Quan trọng là phải liệt kê hết các mặt xúc xắc rồi mới so sánh được.",
+      "application": "Nếu mình bảo 'ra số 6' là chắc chắn thì sai vì nó chỉ là ngẫu nhiên. Phải kiểm tra: {1,2,3,4,5,6} có số 6 nên nó là ngẫu nhiên thôi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T13-1",
+    "kind": "math",
+    "title": "Xác suất của biến cố đồng khả năng",
+    "route": "topic/G07T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8fa82eb5c4748bed401b0d2c3dce6d98785a636b91c7e19cfcc100a61a4fd332",
+      "round": 1,
+      "retelling": "Để tính xác suất, mình chia làm 2 bước nhỏ: Đầu tiên là đếm tổng số cách có thể xảy ra (gọi là n), sau đó đếm xem có bao nhiêu cách mình muốn (gọi là m). Cuối cùng lấy m chia cho n. Phải nhớ là m phải nhỏ hơn hoặc bằng n nha.",
+      "application": "Ví dụ: Mình có 4 cái bút (xanh, đỏ, tím, đen). Lấy ngẫu nhiên 1 cái. Xác suất lấy được bút màu đỏ là: m=1 (bút đỏ), n=4 (tổng số bút). Vậy P = 1/4 = 0,25.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "db38443b116bb05b22b0133f532c6f9c4e21571b86dc9c72ad5ae4b6a316a519",
+      "round": 1,
+      "retelling": "Xác suất là lấy số kết quả mình muốn chia cho tổng số kết quả có thể xảy ra. Quan trọng là phải đếm đúng số lượng vì nếu đếm sai thì kết quả sai hết.",
+      "application": "Nếu hộp có 20 thẻ, số chia hết cho 3 là {3,6,9,12,15,18} nên m=6. P = 6/20 = 0,3. Nhầm lẫn lấy 20/6 là sai vì xác suất không thể lớn hơn 1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G07T13-2",
+    "kind": "math",
+    "title": "So sánh khả năng xảy ra & Liên hệ thực tế",
+    "route": "topic/G07T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5bff95b7ff2b1ed4c90310522d03ab471e57abb28082c91d9a5c5d219521d273",
+      "round": 1,
+      "retelling": "Để so sánh, mình cứ nhìn cái nào nhiều hơn thì dễ xảy ra hơn. Nếu muốn tính 'không phải A', mình lấy 1 trừ đi xác suất của A cho nhanh.",
+      "application": "Ví dụ: Túi có 3 bút chì (2 xanh, 1 đỏ). Lấy 1 cái. Xác suất không là màu đỏ là: 1 - 1/3 = 2/3. Đúng là có 2 bút xanh.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b85925a29fb852c22cd59dd489b4ec8b9f8fe3d7210c54c21ef46ffa98778cc6",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải biết tổng số bi trước rồi mới tính được tỉ lệ. Vì xác suất là phần số mình muốn chia cho tất cả các lựa chọn. Nếu tổng không đúng thì kết quả sai hết.",
+      "application": "Nếu túi có 8 bi (4 đỏ, 2 xanh, 2 vàng), xác suất không phải đỏ là (2+2)/8 = 4/8 = 0.5. Em sẽ cộng các màu còn lại thay vì lấy 1 trừ đi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-0-0",
+    "kind": "logic",
+    "title": "Khi x gấp đôi thì y thay đổi thế nào?",
+    "route": "reasoning/7/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e77ba239bb3f1f1ff6212307b839ff43181d8a3158c138d14bd8529a7c37c978",
+      "round": 2,
+      "retelling": "Ý chính là xác định mối quan hệ giữa các đại lượng. Nếu tích của chúng cố định (như quãng đường = vận tốc x thời gian), chúng tỉ lệ nghịch. Cách làm là xác định cái gì không đổi, sau đó tính toán dựa trên tỉ lệ.",
+      "application": "Ví dụ: Đi quãng đường 10km với vận tốc 2km/h mất 5 giờ. Nếu vận tốc gấp đôi thành 4km/h, thời gian sẽ giảm một nửa: 5 : 2 = 2,5 giờ. Vì đi nhanh hơn nên thời gian phải ít đi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "49b306c77eef1a0c120e444c4e6b17f06b12d219c0abac397b22f8fddfe797dd",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải biết cái gì đứng yên (cố định). Ví dụ đi cùng quãng đường thì S không đổi, nên vận tốc và thời gian là tỉ lệ nghịch. Nếu vận tốc tăng thì thời gian phải giảm xuống.",
+      "application": "Ví dụ: 'If speed triples, time decreases.' Lỗi hay mắc là lấy 6 nhân 3 thành 18. Cách sửa là kiểm tra thực tế: đi nhanh hơn thì thời gian phải ít đi. Kết quả đúng là 6 : 3 = 2 giờ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-0-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu bẫy “Phí giao hàng cố định”",
+    "route": "reasoning/7/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "14cc8cf7be3237a998b790acb8dc9c91f152dca0d1b268ce16b2b4220f3d577c",
+      "round": 1,
+      "retelling": "Em hiểu là nếu có phí cố định thì không được dùng quy tắc tam suất cho cả tổng tiền. Vì phí cố định chỉ tính một lần thôi, không tăng theo quãng đường ạ.",
+      "application": "Ví dụ: Phí gửi xe 5k, mỗi giờ thêm 2k. Gửi 1 giờ là 7k. Gửi 2 giờ là 5 + 2x2 = 9k. Không phải 7x2=14k đâu!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "85ea435959024a2de7fe5fd4f1b6d61873a313361f41586b72f37ac696a2d6e2",
+      "round": 1,
+      "retelling": "Cái quan trọng là phí cố định chỉ tính một lần thôi, không phải cứ gấp quãng đường là tiền cũng gấp tương ứng. Vì nếu dùng quy tắc tam suất cho cả tổng tiền thì sẽ bị tính thừa phần phí cố định đó.",
+      "application": "Em dễ nhầm là 2km hết 22k thì 4km là 44k. Cách sửa: Tính riêng phí cố định (12k) rồi mới nhân quãng đường. Kết quả đúng: 12 + 5x4 = 32k.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-0-2",
+    "kind": "logic",
+    "title": "Mẹo kiểm tra bảng dữ liệu bằng 2 cặp số liên tiếp",
+    "route": "reasoning/7/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f409d6c776757257d4361d38d75bdd3228e3c2a4869c876421f5c8582600ff95",
+      "round": 2,
+      "retelling": "Để biết hai đại lượng có tỉ lệ thuận không, mình lấy y chia cho x. Nếu kết quả giống nhau ở các cặp số thì là tỉ lệ thuận. Nếu lấy x nhân với y mà giống nhau thì là tỉ lệ nghịch. Mình phải tính ít nhất 2 cặp để chắc chắn, không được nhìn một cặp rồi đoán ngay.",
+      "application": "Ví dụ: 2 cái kẹo giá 10k (10/2 = 5k) và 4 cái kẹo giá 20k (20/4 = 5k). Vì cả hai đều ra 5k nên chúng tỉ lệ thuận. Nếu 4 cái kẹo giá 25k thì không phải tỉ lệ thuận vì đơn giá bị thay đổi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b1f1b12681256d7ac9bfb997f404d7f2f675530d1aa9683db13a708ceacd5e16",
+      "round": 1,
+      "retelling": "Để biết có phải tỉ lệ thuận không, mình phải lấy giá chia cho số lượng của ít nhất 2 lần mua khác nhau. Nếu kết quả ra cùng một con số thì mới là tỉ lệ thuận vì đơn giá không đổi.",
+      "application": "Ví dụ: 4 chai 28k (28/4=7) và 10 chai 70k (70/10=7). Cả hai đều là 7k nên là tỉ lệ thuận. Nếu 10 chai giá 60k thì 60/10=6, khác với 7 nên không phải.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-1-0",
+    "kind": "logic",
+    "title": "Luật sắt của Trung bình cộng: Đừng cộng trung bình — hãy cộng TỔNG!",
+    "route": "reasoning/7/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e929c3893272bb516f65e842ec5a7bd0a334e2fdc6a48eeabb217d74d785a147",
+      "round": 3,
+      "retelling": "Ý chính là muốn tìm hay thay đổi trung bình cộng thì phải tính qua Tổng. Cách làm là lấy Trung bình nhân với Số lượng để ra Tổng, sau đó mới cộng trừ các số lẻ. Vì trung bình cộng không thể cộng trực tiếp như số đơn lẻ.",
+      "application": "Ví dụ: Có 2 bạn có điểm trung bình là 4 và 6. Nếu tính trung bình của cả hai là (4+6)/2 = 5. Nhưng nếu nhóm 1 có 1 bạn (TB 4) và nhóm 2 có 2 bạn (TB 6), thì Tổng là 4 + (2*6) = 16. Trung bình mới là 16/3 = 5,33. Mình phải tính Tổng trước!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cbe06d032791cea82246f3f69546d835366263a18ff3d49eb81d8e5f8839f0f6",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải tính ra Tổng trước rồi mới làm gì tiếp được, vì trung bình cộng nó không cộng trực tiếp như tiền hay độ dài. Công thức là Tổng = Trung bình x Số lượng.",
+      "application": "Ví dụ: 3 bạn TB 8đ và 2 bạn TB 6đ. Lỗi là lấy (8+6)/2=7. Sửa: Tổng là 3x8 + 2x6 = 36. TB mới là 36/(3+2) = 7.2đ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-1-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu “Mục tiêu điểm bài kiểm tra cuối” (cực thực tế)",
+    "route": "reasoning/7/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0c89aec8b9ee32bee56642e20ae3591c8dc67131e1466ba674eeb57c07971298",
+      "round": 1,
+      "retelling": "Để tính điểm cần đạt, mình sẽ dùng cách 'đổi ra tổng' cho dễ nhớ. Đầu tiên là lấy số bài nhân với điểm trung bình để biết tổng điểm đang có. Sau đó lấy tổng số bài sau khi thi nhân với mục tiêu để biết tổng điểm cần có. Cuối cùng lấy hai con số trừ nhau là ra điểm bài cuối.",
+      "application": "Ví dụ: Mình có 2 cái bút, mỗi cái 3 chiếc (tổng 6). Muốn trung bình mỗi cái có 4 chiếc thì cần thêm mấy chiếc? Tổng cần là 2 x 4 = 8. Vậy cần thêm 8 - 6 = 2 chiếc.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "daee94f2d4a2d6574751c4b76d489df83245ce081e3f4631b62f66bbf4a0194c",
+      "round": 1,
+      "retelling": "Muốn tính điểm cần đạt, mình phải đổi về tổng điểm của tất cả các bài. Vì mỗi bài đều đóng góp vào trung bình chung, nên bài cuối phải gánh cả phần thiếu của các bài trước đó.",
+      "application": "Giả sử 3 bài đầu trung bình 8,0, muốn 4 bài trung bình là 9,0. Tổng 3 bài là 24, tổng 4 bài là 36. Vậy bài cuối cần 36 - 24 = 12 điểm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-7-1-2",
+    "kind": "logic",
+    "title": "Cạm bẫy “Thay 1 người” vs “Thêm 1 người mới”",
+    "route": "reasoning/7/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e84220f1ce71a5826b98fb97a855e5b840505f004f3ab6ccd3bf2bd347cbd593",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt thay người (giữ nguyên mẫu số) và thêm người (tăng mẫu số). Cách làm là tính tổng điểm rồi chia cho tổng số người mới. Vì nếu không cộng thêm người vào mẫu số, kết quả sẽ bị sai lệch hoàn toàn.",
+      "application": "Ví dụ: Nhóm 2 bạn TB 4đ (tổng 8) và nhóm 1 bạn TB 10đ (tổng 10). Nếu chỉ lấy trung bình cộng của 4 và 10 là 7đ thì sai. Phải tính tổng điểm là 18, chia cho 3 người là 6đ. Số người tăng từ 2 lên 3 nên mẫu số phải thay đổi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "246a06a4f2fe529b6b935ba5631d3595c8c4fb2316d24909090887ec60edb60a",
+      "round": 1,
+      "retelling": "Khi tính trung bình chung, mình phải lấy tổng điểm của tất cả mọi người rồi mới chia cho tổng số người. Vì nhóm 8 điểm đông hơn nên kết quả phải gần với số 8 hơn là số 6.",
+      "application": "Nếu mình quên cộng số người và lấy 36 chia 2 là sai. Phải tính: (3x8 + 2x6) / (3+2) = 7,2. Kết quả đúng là 7,2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T01-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e5da76293350e6d21f1440ce10e255b9a74587383212294b88829211fd62dd68",
+      "round": 1,
+      "retelling": "Để hiểu câu này, mình chia nhỏ ra nhé. Đầu tiên là 'museum' (bảo tàng), sau đó dùng 'where' để nói về hành động xảy ra tại đó. Mình không được thêm chữ 'it' vào cuối vì 'where' đã thay thế cho địa điểm rồi. Giống như nối hai ý lại thôi.",
+      "application": "Ví dụ: This is the park where I play football. (Đây là công viên nơi mình đá bóng). Kết quả: Đúng cấu trúc.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d33b9445a30f37e52ea16444b55836ec4f8dcba31b25472b3fef533d3f0010b7",
+      "round": 1,
+      "retelling": "Cái 'where' nó giống như một cái cầu nối giữa địa điểm và hành động xảy ra tại đó. Ví dụ: 'The park where I play football'. Nó giúp câu gọn hơn thay vì phải nói hai câu rời rạc.",
+      "application": "Em hay quên bỏ từ ở cuối. Sai: 'The house where I live in'. Sửa: Bỏ 'in' vì 'where' đã thay thế nó rồi. Kết quả: 'The house where I live' là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T01-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "79928cdddbeda6fb8023e9c671ec91eaff4a438533bc42889ae824a38de13fc2",
+      "round": 3,
+      "retelling": "Who dùng để thay thế cho danh từ chỉ người đứng ngay trước nó, đóng vai trò làm chủ ngữ cho hành động phía sau. Mình không được thêm đại từ (như he, she, it) vào cuối câu vì Who đã thay thế rồi.",
+      "application": "Ví dụ: The boy who plays football is tall. (Cậu bé người mà chơi bóng thì cao). Ở đây, 'who' thay cho 'The boy'. Mình không nói 'The boy who plays football he is tall' vì sẽ bị thừa chữ 'he'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "78aafcbd7f1f5fff5e6acde6bdd26cfcde972b3cf21fb3b2c23be04f73a132ed",
+      "round": 1,
+      "retelling": "Who dùng để thay cho người đứng trước nó và làm chủ ngữ. Ví dụ: 'The boy who is tall' (Cậu bé người mà cao). Phải nhớ không được thêm 'it' hay 'he' vào cuối câu.",
+      "application": "Lỗi hay mắc là viết 'The man who I saw him'. Sửa lại thành 'The man who I saw'. Kết quả: Câu đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T01-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c18fd333edb7246a82535da0fc46d92b33cf88522090a35748bd3f3054f8acca",
+      "round": 1,
+      "retelling": "Để chọn từ đúng, mình phải nhìn xem chỗ trống nói về cái gì. Vì 'place' là địa điểm nên mình dùng 'where'. Nó giống như một cái hộp chứa hành động xảy ra bên trong đó vậy.",
+      "application": "Ví dụ: 'This is the house where I live.' (Đây là nhà nơi mình sống). Kết quả: Chọn 'where'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c18fd333edb7246a82535da0fc46d92b33cf88522090a35748bd3f3054f8acca",
+      "round": 1,
+      "retelling": "Dùng 'where' vì nó thay cho địa điểm. Ví dụ: 'This is the house where I live'. Nếu chọn 'who' là sai vì 'who' chỉ dùng cho người.",
+      "application": "Câu gốc: 'This is the place where we met.' Lỗi hay mắc là chọn 'who' vì thấy có người (we). Sửa lại: 'where' vì nó chỉ nơi chốn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T02-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a445f84b270fae18e37d68921ff6a16e1398886fb0e16faa1b064b8a9a8e229f",
+      "round": 1,
+      "retelling": "Khi hành động đang làm thì cái khác xen vào, cái đang làm dùng 'was/were + V-ing', cái xen vào dùng quá khứ đơn thôi.",
+      "application": "Ví dụ: I was eating an apple when the phone rang. (Em đang ăn táo thì điện thoại reo). Kết quả: Ăn là đang làm, reo là cắt ngang.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "df1a3a33d30a73dfc325bb2b86539437f6499ab7944881666e961261ed321713",
+      "round": 2,
+      "retelling": "Khi một hành động đang diễn ra (quá khứ tiếp diễn) thì có hành động khác xen vào (quá khứ đơn). Cấu trúc: S + was/were + V-ing + when + S + V2/ed.",
+      "application": "Ví dụ: I was eating lunch when the phone rang. (Mình đang ăn trưa thì điện thoại reo). 'Was eating' diễn tả việc đang làm, 'rang' là hành động bất chợt cắt ngang.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T02-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "515e22406c867a627c940840ddff4ba4c97780c63de919c1c6532cad52439217",
+      "round": 1,
+      "retelling": "Để nói một việc đang làm thì có cái khác xen vào, mình chia làm 2 phần: việc dài dùng 'were + đuôi ing', việc ngắn cắt ngang dùng quá khứ đơn thôi. Vì việc dài đang diễn ra nên nó chiếm thời gian nhiều hơn.",
+      "application": "Ví dụ: I was brushing my teeth when I saw a spider. (Tớ đang đánh răng thì thấy con nhện). Kết quả: Con nhện xuất hiện bất thình lình.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8636c2691554df1b712eb292c53f0fedca799f453a5f16e57ff58b03af58b13f",
+      "round": 1,
+      "retelling": "Khi một việc đang làm thì có cái khác nhảy vào giữa, mình dùng 'were -ing' cho việc đang làm và quá khứ đơn cho việc xen vào. Ví dụ: 'I was watching TV when my mom called'.",
+      "application": "Lỗi dễ sai là dùng 'was going out' cho hành động ngắn. Sửa lại: 'While I was sleeping, the alarm went off'. Kết quả là câu đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T02-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b9a2ca5fca106dcddb733ac1406214c2c35b742b66db1e74d417b47b435a8710",
+      "round": 1,
+      "retelling": "Khi mình đang làm gì đó lâu lâu thì có việc khác nhảy vào bất thình lình. Hành động dài dùng 'was -ing', hành động ngắn dùng quá khứ đơn. Vì vậy, 'was reading' là nền, còn 'rang' là sự kiện xen vào.",
+      "application": "Ví dụ: While I was eating, the phone rang. (Khi mình đang ăn thì điện thoại reo). Kết quả: was eating.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b9a2ca5fca106dcddb733ac1406214c2c35b742b66db1e74d417b47b435a8710",
+      "round": 1,
+      "retelling": "Khi dùng 'While', mình nên chọn 'was reading' vì nó diễn tả hành động đang kéo dài, còn tiếng chuông là việc bất chợt xen vào giữa.",
+      "application": "Ví dụ: 'While I was eating, the phone rang.' Nếu viết 'While I ate', câu sẽ bị cụt. Kiểm tra bằng cách xem hành động nào dài hơn thì chia quá khứ tiếp diễn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T03-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9c3a175b65bd3ac1c8b9cd02022cd5926fc927c6283ff75b29326a6920ba5d20",
+      "round": 1,
+      "retelling": "Để hiểu 'up to', mình cứ nhớ nó là cái trần nhà, không được vượt quá. Ví dụ: 'up to 3 books' là tối đa 3 cuốn thôi. Nếu đã có 2 thì chỉ được lấy thêm 1 vì nếu lấy thêm nữa là thành 4, bị quá giới hạn rồi.",
+      "application": "Ví dụ: I can eat up to 2 candies. I have 1 candy $\\rightarrow$ I can eat 1 more. Kết quả: I can eat 1 more candy.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "db1da9604b3578a1f7b93bf0e52ff2c9181d473acb3b096eacc3ac4d17e013bd",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt 'up to' (tối đa) và 'at least' (ít nhất). Cách làm là lấy tổng số cho phép trừ đi số đã có để tìm số còn lại. Vì 'up to' là giới hạn trên, nên kết quả không bao giờ được vượt quá con số đó.",
+      "application": "Ví dụ: You may borrow up to 5 books. Nam already has 4 → he can borrow 1 more. (Bạn có thể mượn tối đa 5 cuốn. Nam đã có 4 cuốn $→$ bạn ấy có thể mượn thêm 1 cuốn nữa). Ở đây, 5 - 4 = 1 là con số đúng vì không được quá 5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T03-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cdbd5371b3c8123dd5b6dddc15d59513ce9e90c21093403833758af54e680a44",
+      "round": 1,
+      "retelling": "Em hiểu là 'By' dùng cho thời gian, kiểu như 'trước hoặc đúng lúc đó'. Còn 'Up to' là nói về số lượng tối đa thôi. Em sẽ chia ra: 'By' = hạn chót, 'Up to' = không quá.",
+      "application": "Ví dụ: I can eat up to 2 cookies. (Em ăn tối đa 2 cái). Nếu em ăn 1 hay 2 đều được, nhưng không được ăn 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5590ea05fd9a9217201bb7e60b71c56466b52bc9a9ecd32b6445b722ba149f05",
+      "round": 1,
+      "retelling": "Em hiểu là 'must' dùng khi bắt buộc làm gì đó, còn 'by' là hạn chót, kiểu như phải xong trước hoặc đúng lúc đó thôi. Nó khác với 'up to' là nói về số lượng tối đa.",
+      "application": "Ví dụ: 'You must finish by 9 PM.' (Phải xong trước 9h). Nếu nhầm thành 'at least 9', nghĩa là phải làm ít nhất 9 tiếng, sai bét.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T03-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ac6bcf2a964c0f1a69afdb96edf931418ec0e5b3d66a4e6db28c1a1d16f06584",
+      "round": 1,
+      "retelling": "Cụm 'up to' giống như một cái trần nhà vậy, nó cho mình biết số tối đa được lấy là 4. Vì 4 nằm trong phạm vi cho phép nên mình vẫn lấy được. Nếu lấy 5 là quá trần rồi mới sai.",
+      "application": "Ví dụ: 'You may take up to 3 candies'. Mình lấy đúng 3 cái kẹo. Kết quả: Được phép vì 3 là giới hạn trên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ac6bcf2a964c0f1a69afdb96edf931418ec0e5b3d66a4e6db28c1a1d16f06584",
+      "round": 2,
+      "retelling": "Cụm 'up to' dùng để chỉ giới hạn tối đa (maximum). Khi nói 'up to four', nghĩa là bạn có thể lấy 1, 2, 3 hoặc đúng 4 món. Chỉ khi lấy từ 5 món trở lên mới là vi phạm.",
+      "application": "Ví dụ: 'You may take up to four.' Nếu mình lấy đúng 4 món thì hoàn toàn hợp lệ vì số 4 nằm trong phạm vi cho phép. Câu trả lời đúng là: 'Yes, taking four is allowed because \"up to\" includes the limit.'",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T04-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f0725d806861a0a1cf2a7b5638f331d23ae3217ed2ec64a87faa0cc875efc699",
+      "round": 2,
+      "retelling": "Ý chính là quy tắc lùi thì và cách dùng told/said. Cách làm: Xác định động từ chính (said/told), sau đó lùi thì của động từ phía sau (will -> would, can -> could). Vì đây là câu gián tiếp, hành động đã xảy ra nên phải lùi thì.",
+      "application": "Ví dụ: 'He said he can swim' sai vì chưa lùi thì. Sửa lại thành: 'He said he could swim.' (Anh ấy nói anh ấy có thể bơi). Giải thích: Vì 'said' ở quá khứ nên 'can' phải biến thành 'could'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6e08da2582b5163ea5a3dc2444c7a7a0b0ecf31ba1ac280db7e28e273e3e3c55",
+      "round": 1,
+      "retelling": "Khi kể lại lời người khác, mình phải nhớ dùng 'told' đi với người nghe luôn, không thêm 'to'. Quan trọng nhất là phải lùi thì, ví dụ 'will' phải biến thành 'would' để đúng ngữ pháp.",
+      "application": "Lỗi hay mắc là viết 'told to me'. Sửa lại thành: 'Lan told me that she would arrive at six.' Kết quả là câu đúng cấu trúc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T04-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "147e266f4baad0ceefbd6e6d5db93f67de8ba1f6ae39c0e4e3d0b2d6367317b7",
+      "round": 2,
+      "retelling": "Ý chính là khi chuyển từ câu trực tiếp sang gián tiếp, ta phải đổi đại từ (I -> he/she) và lùi thì của động từ (am -> was). Cách làm: Xác định chủ ngữ, thay đổi đại từ phù hợp với người nói và lùi một thì. Vì đây là quy tắc cơ bản để kể lại lời người khác một cách khách quan.",
+      "application": "Ví dụ: 'I am happy,' said Lan. -> Lan said she was happy. (Lan nói cô ấy đã vui). Mình đã đổi 'I' thành 'she' và 'am' thành 'was' đúng quy tắc.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cf7c39d2f4c1432465244a09470e5bd196b4a248a4882888e177bcd7a180ec30",
+      "round": 1,
+      "retelling": "Khi kể lại lời người khác, mình phải đổi đại từ và lùi thì để đúng ngữ cảnh. Ví dụ: 'I am busy' thành 'He was busy'. Cái quan trọng là phải nhớ 'told' đi trực tiếp với người nghe, còn 'said' thì không.",
+      "application": "Lỗi hay mắc là nói 'told to me'. Sửa lại: 'He told me' hoặc 'He said to me'. Ví dụ: 'He told me he was tired' là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T04-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8c4422c6617d3406eda1922a81eaf2c7c24d0688aa1b425e73de99ada1b0a738",
+      "round": 1,
+      "retelling": "Vì Lan nói 'will' ở hiện tại, khi kể lại mình phải lùi thì về quá khứ nên 'will' biến thành 'would'. Còn 'help' là động từ thường nên giữ nguyên thôi.",
+      "application": "Ví dụ: Nam nói 'I can swim'. Kể lại: Nam said he could swim. Kết quả: could.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8c4422c6617d3406eda1922a81eaf2c7c24d0688aa1b425e73de99ada1b0a738",
+      "round": 1,
+      "retelling": "Khi kể lại lời người khác nói trong quá khứ, mình phải lùi thì. Vì 'will' là tương lai, nên khi chuyển sang câu gián tiếp phải đổi thành 'would'. Cái quan trọng là phải nhớ đổi từ này để đúng ngữ pháp.",
+      "application": "Ví dụ: 'I will go' thành 'He said he would go'. Lỗi hay mắc là quên đổi 'will' thành 'would'. Cách sửa là kiểm tra lại động từ chính, nếu là 'said' thì phải dùng 'would'. Kết quả: 'Lan said she would help' là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T05-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1cc3024a301addd9902857d9a2a0cf9dabba45406e2a634d7874655f91c8ea5d",
+      "round": 2,
+      "retelling": "Cấu trúc 'famous for' dùng để nói về đặc điểm nổi tiếng. Lưu ý quan trọng là 'look forward to' luôn đi với động từ thêm -ing (V-ing). Cách làm là xác định đúng giới từ đi kèm và biến đổi động từ sau 'to'.",
+      "application": "Ví dụ: 'I look forward to visiting Hoi An.' (Mình rất mong chờ được thăm Hội An). Ở đây, 'visiting' là V-ing vì đứng sau 'look forward to'. Hội An nổi tiếng về phố cổ nên dùng 'famous for'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "259339894e6bf61a1499c4f0edea518fd784aa526bb6b387a21fd12e2d269489",
+      "round": 5,
+      "application": "Bạn ơi, nhớ là 'famous for' dùng để nói về đặc điểm nổi tiếng nhé. Ví dụ: I am famous for my cooking (Mình nổi tiếng với việc nấu ăn). Còn lưu ý cực kỳ quan trọng là sau 'look forward to' phải thêm -ing vào động từ nha. Mình đặt câu này nè: I look forward to visiting Hoi An. Câu này nghĩa là mình rất mong chờ được đi thăm Hội An đó!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T05-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a6d8abb9f171dc52823a3c17f00ac0be670c0a57d22cc738fa5b0b4d3cae35a5",
+      "round": 1,
+      "retelling": "Em hiểu là đừng dịch từng chữ mà phải học cả cụm. Ví dụ 'interested in' là một nhóm đi chung với nhau, sau đó mới lắp cái mình thích vào cho nhanh thuộc.",
+      "application": "Ví dụ: I am interested in drawing. (Em thích vẽ). Em dùng cả cụm 'interested in' rồi thêm 'drawing'. Kết quả là câu đúng ngữ pháp.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "09eef278390e559363614ce2105299ee1ff5bf1d7eded5ff264c93528239a35c",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nhớ cả cụm 'interested in' đi cùng nhau luôn. Vì nếu mình chỉ nhớ mỗi 'interested' rồi tự đoán giới từ thì rất dễ sai ngữ pháp.",
+      "application": "Em hay nhầm thành 'interested at'. Sửa lại: 'I am interested in football'. Kiểm tra thấy đúng vì có 'in' nối giữa hai từ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T05-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bc450491a0aef6b88e61917ecb705d8c226dd27f3af147eadecbe750c6f75fed",
+      "round": 1,
+      "retelling": "Em nhớ là 'famous' hay đi với 'for' để nói về đặc điểm nổi tiếng. Em sẽ chia nhỏ: bước 1 tìm từ 'famous', bước 2 chọn 'for'. Vì 'at' chỉ địa điểm thôi ạ.",
+      "application": "Ví dụ: 'She is famous for her voice.' (Cô ấy nổi tiếng vì giọng hát). Kết quả là 'for' đúng rồi ạ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bc450491a0aef6b88e61917ecb705d8c226dd27f3af147eadecbe750c6f75fed",
+      "round": 1,
+      "retelling": "Cụm 'famous for' dùng để nói về đặc điểm nổi bật của một nơi nào đó. Ví dụ: 'Da Nang is famous for its beaches'. Em nhớ là 'for' đi với lý do hoặc đặc sản.",
+      "application": "Em dễ nhầm thành 'famous at'. Nếu viết 'famous at its bridges' là sai. Sửa lại thành 'famous for' để đúng cấu trúc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T06-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7a304b63c6f56a6a714ba070ed84d0f53e8e579b0bfa97c6e42b332f9bdbeb6d",
+      "round": 1,
+      "retelling": "Để tính số món nước, mình chia nhỏ ra: đầu tiên là lấy số cỡ nhân với số nhiệt độ để biết tổng số cách ghép. Sau đó mới trừ đi cái không có sẵn. Vì đề bảo không lặp nên mình chỉ tính các tổ hợp khác nhau thôi.",
+      "application": "Ví dụ: Có 2 loại cốc (nhỏ, lớn) và 2 màu (xanh, đỏ). Tổng là 2x2=4. Nếu không bán cốc nhỏ màu xanh thì còn 3 lựa chọn. Kết quả: 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9181bfec1a9c06412cfc5c4794a30632c595bc5e25eb8bf409dc771598a2d932",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải tính tổng các cách kết hợp trước rồi mới trừ đi cái không có. Vì nếu lấy 3 nhân 2 rồi mới nghĩ đến cái bị loại thì dễ bị sót.",
+      "application": "Ví dụ: 3 sizes x 2 temps = 6. Nếu (Small, Iced) không có, thì 6 - 1 = 5. Lỗi hay mắc là quên trừ hoặc tính nhầm số lượng ban đầu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T06-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b7421d9ee9a56310749f87357b981161c9e5f7a586838d42f5e754a266b117a3",
+      "round": 1,
+      "retelling": "Để làm bài này, mình phải tìm xem cái gì bị cấm trước. Từ 'Only' nghĩa là chỉ có cái đó thôi, nên mình loại hết các phương án sai đi rồi mới tính số lượng còn lại.",
+      "application": "Ví dụ: Có 3 hộp bút (xanh, đỏ, vàng). Chỉ hộp màu xanh mới có bút chì. Vậy chỉ có 1 lựa chọn là 'Blue pen box'. Kết quả là 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5555a98c84170142842883cfc6c7cef2cd9d194cdae40f203f38949049b0a8cb",
+      "round": 1,
+      "retelling": "Từ 'Only' dùng để giới hạn lựa chọn thôi. Ý là mình phải loại bỏ mấy cái không thỏa mãn điều kiện trước, rồi mới tính những cái còn lại.",
+      "application": "Ví dụ: 'Only the riverside route avoids the hill.' Nếu có 3 đường mà 2 đường đi qua đồi, chỉ còn 1 đường ven sông là đúng. Lỗi hay mắc là quên loại bỏ đường có đồi. Sửa bằng cách gạch bỏ các đường vi phạm trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN07T06-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN07T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1daad1f1278d62ebc1a864640f3bdf6312870681243a488bda817c40c707f00b",
+      "round": 1,
+      "retelling": "Để tính số đường đi được, mình phải lấy tổng số đường trừ đi cái đường bị đóng lại. Vì nếu nó đóng thì mình không vào được nên phải bỏ qua.",
+      "application": "Ví dụ: I have 5 pens. 2 are broken. How many can I use? (5 - 2 = 3). I have 3 pens left.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1daad1f1278d62ebc1a864640f3bdf6312870681243a488bda817c40c707f00b",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải lấy tổng số rồi trừ đi cái bị hỏng đi ạ. Vì nếu không trừ là mình tính sai số đường còn lại. Ví dụ: 'There are four routes. One is closed.' thì 4 - 1 = 3.",
+      "application": "Em dễ nhầm là lấy 4 + 1 = 5. Cách sửa là phải nhìn kỹ chữ 'closed' (đóng) để biết là trừ. Kết quả đúng là: 'Three routes are open.'",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-7-0",
+    "kind": "method",
+    "title": "Kiểm tra tỉ lệ",
+    "route": "methods/LOG-7-0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1f4d44c32d8f4c1dd005871d5bb046ce11f9bb05596f9cdfdb96715ea3cca633",
+      "round": 3,
+      "retelling": "Để kiểm tra tỉ lệ, mình cần tìm xem cái gì không đổi. Nếu tỉ lệ thuận thì lấy số sau chia số trước phải bằng nhau. Nếu tỉ lệ nghịch thì lấy số trước nhân số sau phải bằng nhau. Mình làm vậy để chắc chắn quy luật đúng cho mọi cặp số.",
+      "application": "Ví dụ: Mua kẹo, 2 cái giá 10 nghìn (10 chia 2 = 5). Nếu mua 4 cái, giá phải là 20 nghìn (20 chia 4 = 5). Vì thương bằng nhau nên đây là tỉ lệ thuận. Mình thử lại với 6 cái giá 30 nghìn, vẫn ra 5 nên đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4482bc01949e77cedbe3e9729755c5c87273aafb04957b9a4ec2197958be58ae",
+      "round": 1,
+      "retelling": "Nếu quãng đường đứng yên mà tốc độ tăng gấp 3 thì thời gian phải giảm đi 3 lần vì chúng tỉ lệ nghịch với nhau. Muốn kiểm tra, mình lấy tích của vận tốc và thời gian để xem nó có bằng quãng đường không.",
+      "application": "Giả sử đi 60km với vận tốc 10km/h mất 6h. Nếu tăng vận tốc lên 30km/h, thời gian là 60/30 = 2h. Đúng là giảm 3 lần.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-7-1",
+    "kind": "method",
+    "title": "Cân bằng tổng để suy giá trị thiếu",
+    "route": "methods/LOG-7-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d28f664fff4367e0490f739a31d109d4dc36bff197eb3d4121e4d3f615a1e1f4",
+      "round": 2,
+      "retelling": "Ý chính là đổi trung bình cộng thành tổng để tìm số còn lại. Cách làm là lấy tổng mới trừ đi các số đã biết. Vì khi biết tổng, ta dễ dàng tìm ra giá trị thiếu hơn là tính trực tiếp từ trung bình.",
+      "application": "Ví dụ: Ba số có trung bình là 2. Tổng của chúng là 3 × 2 = 6. Nếu hai số là 1 và 1, thì số còn lại là 6 - (1 + 1) = 4. Kiểm tra lại: (1 + 1 + 4) : 3 = 2. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4f5c11ff90f8837a1d495635f4bb564d2a1b50c64b33c9e253ce23b127ad7b99",
+      "round": 1,
+      "retelling": "Để tìm số còn thiếu, mình phải đổi trung bình thành tổng trước bằng cách nhân với số lượng các số. Sau đó lấy tổng đó trừ đi những số đã biết để ra kết quả cuối cùng.",
+      "application": "Ví dụ: Ba số trung bình 8 là 24. Nếu hai số là 5 và 9, số còn lại là 10 (vì 24 - 5 - 9 = 10). Lỗi hay mắc là quên nhân số lượng, ví dụ chỉ lấy 8 làm tổng rồi trừ là sai.",
+      "unresolved": ""
+    }
+  }
+]

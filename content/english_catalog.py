@@ -180,7 +180,7 @@ ENGLISH_CATALOG = [
     T(2, 'Pre-A1', 'Telling Time (Xem giờ đúng & giờ rưỡi)',
       'Đọc giờ đúng (o’clock) và giờ rưỡi (half past / thirty) kèm giới từ “at”.',
       'seven o’clock (7 giờ đúng), half past seven / seven thirty (7 giờ 30), morning, afternoon.',
-      'Dùng “at + giờ” (I go to school at seven thirty).',
+      'Đặt “at” trước giờ để nói em làm gì vào lúc mấy giờ. “I go to school at seven thirty” nghĩa là em đi học lúc 7 giờ 30 phút.',
       '“at” dùng cho giờ, còn “on” dùng cho ngày trong tuần.',
       '“School starts at eight o’clock.” → Trường bắt đầu học lúc 8 giờ đúng.',
       'School starts at eight o’clock.', 'clock',
@@ -379,7 +379,7 @@ ENGLISH_CATALOG = [
     T(4, 'A1+', 'Grid Paths & Step Cases (Xét đủ đường đi & trường hợp)',
       'Đọc chỉ dẫn lưới, kiểm tra trình tự bước và đếm đủ mọi cách thỏa mãn ràng buộc.',
       'shortest path (đường ngắn nhất), without stepping on (không bước vào), different pairs (cặp khác nhau).',
-      'Cố định lựa chọn có điều kiện chặt nhất trước, liệt kê từng trường hợp rồi cộng không trùng.',
+      'Right là sang phải, up là đi lên. Mỗi lần em chỉ đi một ô. Cùng đến một ô, nhưng đổi thứ tự các bước thì em đã đi theo đường khác.',
       'Đừng dừng sau khi tìm thấy 1 đường đi — câu hỏi “How many...” yêu cầu đếm đủ tất cả các cách.',
       '“From A1 to B2 using only RIGHT or UP: 2 paths (R-U and U-R).”',
       'From A1 to B2 using only right or up, there are two paths.', 'grid',
@@ -387,7 +387,7 @@ ENGLISH_CATALOG = [
         Q('cases', 'A robot starts at A1 and can only move RIGHT or UP, one square at a time. How many different ways can it reach B2 (1 right, 1 up)?', '2', 'Robot cần đi một bước sang phải và một bước lên. Có thể đi phải rồi lên hoặc lên rồi phải. Hai thứ tự này cho 2 đường đi.', ['1', '2', '3', '4'], '', False, 'Đếm đủ số đường đi.'),
         Q('listening', 'Listen to the steps: Which step happens RIGHT BEFORE you walk to the gate?', 'put on your shoes', '“Right before” hỏi việc diễn ra ngay trước một việc khác. Tìm “walk to the gate” ở cuối rồi lùi một bước. Em nghe “put on your shoes” (đi giày).', ['open the door', 'take the map', 'put on your shoes', 'lock the window'], 'First, open the door. Next, take the map. Then put on your shoes. Finally, walk to the gate.', True, 'Nghe trình tự các bước và tìm bước ngay trước khi ra cổng.'),
         Q('cases', 'Mia has 2 T-shirts (white, blue) and 3 caps (red, green, yellow). She never wears blue with green. How many valid T-shirt and cap pairs can she choose?', '5', 'Nếu mặc áo trắng, em chọn được cả ba mũ. Nếu mặc áo xanh dương, em phải bỏ mũ xanh lá nên còn hai mũ. Cộng hai nhóm được 3 + 2 = 5 cách.', ['4', '5', '6', '3'], '', False, 'Xét từng màu áo rồi cộng lại.'),
-        Q('cases', 'On a grid, start at (0,0) and reach (3,1) using only RIGHT and UP moves, without stepping on the blocked square (1,1). How many shortest paths are there?', '2', 'Em cần đi sang phải 3 bước và đi lên 1 bước. Nếu đi lên ở bước 1 hoặc 2, sau hai bước em đều tới ô cấm (1,1). Chỉ còn hai cách hợp lệ là phải, phải, lên, phải và phải, phải, phải, lên.', None, '', False, 'Nhập số đường đi ngắn nhất hợp lệ.'),
+        Q('cases', 'Start at (0,0). Move one square RIGHT or UP at a time. How many shortest paths reach (3,1) without stepping on the blocked square (1,1)?', '2', 'Em cần đi sang phải 3 bước và đi lên 1 bước. Nếu đi lên ở bước 1 hoặc 2, sau hai bước em đều tới ô cấm (1,1). Chỉ còn hai cách hợp lệ là phải, phải, lên, phải và phải, phải, phải, lên.', None, '', False, 'Số đầu chỉ cột, số sau chỉ hàng. Em bắt đầu ở góc dưới bên trái, tránh ô có dấu ×.'),
         Q('listening', 'Listen carefully.\nHow many valid 2-letter codes can you make?', '4', 'Chữ đầu chỉ có thể là A hoặc B. Hai chữ phải khác nhau nên bắt đầu bằng A có AB, AC. Bắt đầu bằng B có BA, BC. Đếm được tất cả 4 mã.', ['2', '3', '4', '6'], 'A code has two different letters chosen from A, B, and C. The first letter cannot be C.', True, 'Nghe điều kiện tạo mã rồi đếm đủ số mã.'),
         Q('cases', 'Type the number: How many 2-digit EVEN numbers with different digits can be made from {0, 1, 2, 3}?', '5', 'Chữ số cuối phải là 0 hoặc 2 để số lập được là số chẵn. Nếu cuối là 0, em có 10, 20, 30. Nếu cuối là 2, em có 12, 32 vì hàng chục không thể là 0 hay trùng chữ số 2. Có 3 + 2 = 5 số.', None, '', False, 'Nhập số lượng số chẵn lập được.')
       ]),
@@ -421,7 +421,7 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Choose the right connector: “We stayed at home _______ the heavy storm.”', 'because of', 'Sau because of là cụm danh từ (the heavy storm); sau because phải là mệnh đề.', ['because', 'because of', 'although', 'unless'], ''),
         Q('listening', 'Listen.\nWill Nam get a bonus sticker?', 'no', 'Đoạn nghe nói chỉ nhận sticker nếu nộp trước Thứ Năm; Nam nộp Thứ Sáu.', ['yes', 'no', 'not stated'], 'Students will get a bonus sticker only if they submit the poster before Thursday. Nam submitted his on Friday.', True),
         Q('grammar', 'Sentence Transformation (1 word): “If you don’t hurry, you will miss the bus.” → _______ you hurry, you will miss the bus.', 'Unless', 'Unless = If ... not.', None, ''),
-        Q('grammar', 'Type 1 word: “Although she was tired, she _______ her homework.” (finish — quá khứ)', 'finished', 'Vế trước quá khứ (was) nên vế sau chia quá khứ finished.', None, '')
+        Q('grammar', 'Type 1 word: “Although she was tired, she _______ her homework.” (finish — quá khứ)', 'finished', 'Đề yêu cầu kể việc đã làm xong trong quá khứ. Thêm -ed vào finish để được finished.', None, '')
       ]),
     T(5, 'A2', 'Word Formation & Parts of Speech (Cấu tạo từ cơ bản)',
       'Nhận diện vị trí danh từ, động từ, tính từ, trạng từ để biến đổi đúng gốc từ — dạng trọng tâm thi Vào 6 CLC.',
@@ -568,7 +568,7 @@ ENGLISH_CATALOG = [
       '“3 tasks A, B, C with A before B: ABC, ACB, CAB → 3 valid orders.”',
       'Three tasks with A before B give three valid orders.', 'logic',
       [
-        Q('cases', 'Three tasks A, B, C must be done in order. A must be done before B. How many valid orders are there?', '3', 'ABC, ACB, CAB → 3 thứ tự.', ['2', '3', '4', '6'], ''),
+        Q('cases', 'Do each of the three tasks A, B and C once. A must come before B. How many different orders are possible?', '3', 'ABC, ACB, CAB → 3 thứ tự.', ['2', '3', '4', '6'], ''),
         Q('cases', 'Four teams play each other once in a tournament. How many matches are played in total?', '6', '3 + 2 + 1 = 6 trận.', None, ''),
         Q('listening', 'Listen to the subject rule: How many valid pairs of subjects can you choose?', '5', 'Tổng 6 cặp, loại 1 cặp (Art, Music) → 5 cặp.', ['4', '5', '6', '3'], 'You must choose two subjects from Physics, History, Art, and Music, but you cannot choose both Art and Music.', True),
         Q('cases', 'A password has 1 vowel from {A, E} followed by 1 EVEN digit from {1, 2, 3, 4}. How many passwords are possible?', '4', '2 nguyên âm × 2 chữ số chẵn (2, 4) = 4 mật khẩu.', None, ''),
@@ -887,7 +887,7 @@ ENGLISH_CATALOG = [
       'Đọc nhanh email, lịch bảo trì, thông báo nội bộ và câu ngữ pháp Part 5 chuẩn TOEIC.',
       'maintenance (bảo trì), briefing (buổi phổ biến), shipment (lô hàng), quarterly (hàng quý).',
       'Xác định vai trò người gửi/nhận, mục đích chính và giới hạn thời gian trong thông báo.',
-      'Trong TOEIC Part 5, xác định từ loại cần điền (danh/động/tính/trạng) trước khi dịch cả câu.',
+      'Trong “the completed form”, em nộp thứ gì? “Form” (mẫu đơn) là danh từ chính. Đơn thế nào? “Completed” (đã điền xong) bổ nghĩa cho “form”. Trong “the office form”, “office” cũng đứng trước “form” nhưng là danh từ chỉ loại đơn. Em cần xem nghĩa của cả cụm.',
       '“All staff are required to attend the safety briefing before Friday.”',
       'All staff are required to attend the safety briefing before Friday.', 'schedule',
       [

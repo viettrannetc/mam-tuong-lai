@@ -61,8 +61,8 @@ export const REASONING_RICH_OTHER = {
     body:
      'Đừng chỉ nhìn 1 hình cuối rồi đoán! Con hãy làm theo 3 bước nhẹ nhàng:\n' +
      '• Bước 1 (Chỉ tay đọc to): Đọc thành tiếng từ trái sang phải, ví dụ “Đỏ – đỏ – xanh | đỏ – đỏ – xanh”.\n' +
-     '• Bước 2 (Vạch ranh giới): Hễ thấy giọng đọc quay lại y hệt từ đầu, vạch một đường dọc để chốt 1 nhóm.\n' +
-     '• Bước 3 (Kiểm tra 2 vòng): Xem nhóm thứ 2 có giống hệt nhóm thứ 1 không; nếu khớp thì con đã tìm đúng quy luật!',
+     '• Bước 2 (Vạch ranh giới): Thử vạch một nét sau ba hạt đầu. Đọc ba hạt sau xem có giống ba hạt đầu không.\n' +
+     '• Bước 3 (Kiểm tra 2 vòng): Nếu chỉ lặp “đỏ, đỏ” thì hạt thứ ba cũng phải đỏ. Ở đây hạt thứ ba màu xanh. Em cần đọc đủ “đỏ, đỏ, xanh”.',
     example:
      'Dãy vỗ tay: “Vỗ – Vỗ – Giậm | Vỗ – Vỗ – Giậm”.\n' +
      '• Nhóm lặp có 3 nhịp: (Vỗ, Vỗ, Giậm).\n' +
@@ -72,7 +72,7 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Phải đọc hết tới khi lặp lại cả cụm “đỏ, đỏ, xanh” (3 hạt).',
    },
    {
-    title: 'Ví dụ mẫu: Tìm hình tiếp theo & Đếm số lượng trong N hình đầu',
+    title: 'Hình nào đến tiếp? Có bao nhiêu hạt đỏ?',
     body:
      'Có hai kiểu câu hỏi rất quen thuộc ở lớp 1: hỏi hình đứng ngay tiếp theo, và hỏi có bao nhiêu hình màu đỏ trong một đoạn ngắn:',
     example:
@@ -80,7 +80,7 @@ export const REASONING_RICH_OTHER = {
      '• Nhóm lặp là (●, ▲) gồm 2 hình.\n' +
      '• Đã có đủ 2 nhóm (4 hình) → Hình thứ 5 bắt đầu nhóm mới là ● (hình tròn).\n' +
      '• Hình tròn không có góc nào → Đáp án: 0 góc.\n\n' +
-     'Ví dụ 2: Xâu hạt lặp Đỏ – Đỏ – Xanh. Trong 8 hạt đầu có mấy hạt đỏ?\n' +
+     'Ví dụ 2: Em xâu 2 hạt đỏ rồi 1 hạt xanh. Cứ xâu như thế cho đủ 8 hạt. Có mấy hạt đỏ?\n' +
      '• Nhóm 1 (hạt 1–3): Đỏ, Đỏ, Xanh (2 đỏ).\n' +
      '• Nhóm 2 (hạt 4–6): Đỏ, Đỏ, Xanh (2 đỏ).\n' +
      '• Phần dư (hạt 7–8): Đỏ, Đỏ (2 đỏ).\n' +
@@ -96,7 +96,7 @@ export const REASONING_RICH_OTHER = {
      '• Hãy đánh số nhỏ 1, 2, 3… dưới từng hình hoặc xòe từng ngón tay theo nhóm.\n' +
      '• Đếm xong tổng số hạt từng màu, cộng lại xem có đúng bằng tổng số hạt đề cho không (ví dụ 6 đỏ + 2 xanh = 8 hạt. Nhớ kiểm cả màu của từng hạt).',
     example:
-     'Dãy 8 hạt lặp theo nhóm đỏ, đỏ, xanh. Hai nhóm đủ có 4 đỏ và 2 xanh. Thêm 2 hạt đỏ cuối được 6 đỏ và 2 xanh, vừa đủ 8 hạt.',
+     'Đọc từng hạt trên dây. Đỏ, đỏ, xanh. Đỏ, đỏ, xanh. Đỏ, đỏ. Hai nhóm đủ có 4 đỏ và 2 xanh. Thêm 2 hạt đỏ cuối được 6 đỏ và 2 xanh, vừa đủ 8 hạt.',
     trap:
      'Sai: Đếm nhầm phần dư 2 hạt cuối là “Đỏ – Xanh” thay vì đọc lại từ đầu nhóm là “Đỏ – Đỏ”.\n' +
      'Đúng: Mỗi nhóm mới luôn bắt đầu từ hạt ĐẦU TIÊN của nhóm gốc.',
@@ -670,7 +670,7 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Ví dụ mẫu có phân số: “Cho đi 1/3 rồi nhận thêm 5”',
     body:
-     'Đây là bài hay làm các bạn lớp 4 bối rối nhất. Cứ vẽ sơ đồ thanh 3 phần bằng nhau là nhìn ra ngay:',
+     'Chia số bi ban đầu thành 3 phần bằng nhau. Cho đi một phần thì còn 2 phần. Nếu sau đó nhận thêm bi, hãy bỏ riêng số vừa nhận để tìm số bi của 2 phần còn lại.',
     example:
      'Ví dụ: Cho đi 1/3 số bi, rồi nhận thêm 5 viên thì có 21 viên. Ban đầu có mấy viên bi?\n' +
      '• Bước 1 (Đảo nhận thêm 5): Trước khi nhận thêm có 21 − 5 = 16 viên.\n' +
@@ -679,18 +679,18 @@ export const REASONING_RICH_OTHER = {
      '• Kiểm tra xuôi: 24 cho 1/3 (tức 8 viên) còn 16; nhận 5 thành 21 viên ✓.',
     trap:
      'Sai: Thấy “1/3” liền lấy 16 × 3 = 48 viên (nhầm 16 là 1/3 thay vì 2/3!).\n' +
-     'Đúng: Luôn viết rõ dòng “Phần còn lại = 1 − phần đã cho = 2/3”.',
+     'Đúng: 16 viên là 2 phần bằng nhau. Nếu tự đặt đề cho đi 1/4 số bi, em còn 3 phần. Khi ấy số bi còn lại trước khi nhận thêm phải chia hết cho 3, chẳng hạn 9 viên.',
    },
    {
     title: 'Mở rộng sang bài toán chuyển động trên trục số',
     body:
-     'Bài robot tiến – lùi trên trục số thực chất cũng là lần ngược: tiến k bước là (+k), lùi m bước là (−m).\n' +
+     'Trên dãy ô đánh số, tiến một bước thì số ô tăng 1, lùi một bước thì số ô giảm 1.\n' +
      '• Khi quay ngược từ vị trí cuối: lùi thành tiến (+), tiến thành lùi (−).\n' +
      '• Đi lại theo chiều ban đầu trên trục số. Nếu không đến đúng vị trí cuối, em kiểm tra dấu từng bước.',
     example:
-     'Robot tiến 6 bước, lùi 4 bước rồi đứng ở ô 15.\n' +
-     '• Đảo ngược: 15 + 4 − 6 = 13.\n' +
-     '• Kiểm tra xuôi: 13 + 6 = 19; 19 − 4 = 15 ✓.',
+     'Robot tiến 6 bước, lùi 4 bước rồi đứng ở ô 15. Lúc đầu robot ở ô nào?\n' +
+     '• Trước khi lùi, robot ở ô 15 + 4 = 19. Đó là lúc đã tiến 6 bước. Muốn tìm ô xuất phát, em lùi lại 6 bước nữa, được ô 19 − 6 = 13.\n' +
+     '• Kiểm tra từ ô xuất phát. Từ ô 13 tiến 6 bước tới ô 19, rồi lùi 4 bước về đúng ô 15.',
     trap:
      'Sai: Quên đổi chiều cả hai bước, lấy 15 + 6 − 4 = 17.\n' +
      'Đúng: Đảo cả hai: lùi 4 thành +4, tiến 6 thành −6.',
@@ -757,13 +757,13 @@ export const REASONING_RICH_OTHER = {
     body:
      'Hãy tưởng tượng con kiến đi một vòng quanh mép ngoài cùng của hình ghép:\n' +
      '• Quãng đường kiến đi là CHU VI — kiến KHÔNG đi vào đường nối ở giữa hình!\n' +
-     '• Mỗi 1 chỗ ghép sát trọn cạnh làm mất 2 cạnh (1 của hình này, 1 của hình kia).\n' +
-     '• Còn DIỆN TÍCH là số viên gạch lát mặt phẳng — ghép kiểu gì diện tích cũng bằng tổng diện tích các mảnh.',
+     '• Ở mỗi chỗ ghép, hai cạnh áp sát nhau. Cả hai đều nằm bên trong nên kiến không đi qua.\n' +
+     '• Diện tích đo phần mặt được phủ kín. Khi các mảnh không chồng lên nhau, em cộng diện tích từng mảnh.',
     example:
      'Ghép sát 3 hình vuông cạnh 2 cm thành một hàng ngang:\n' +
      '• Hình chữ nhật mới dài 2 × 3 = 6 cm, rộng 2 cm.\n' +
      '• Chu vi mới = (6 + 2) × 2 = 16 cm (hoặc đếm 8 đoạn cạnh × 2 = 16 cm).\n' +
-     '• Nếu cộng 3 chu vi cũ (3 × 8 = 24 cm) rồi trừ 2 mối ghép (2 × 2 × 2 = 8 cm) cũng ra 24 − 8 = 16 cm!',
+     '• Mỗi hình vuông có diện tích 2 × 2 = 4 cm². Cả ba hình phủ một phần mặt bàn có diện tích 3 × 4 = 12 cm².',
     trap:
      'Sai: Lấy chu vi 1 hình vuông (8 cm) nhân 3 thành 24 cm.\n' +
      'Đúng: Phải bỏ 2 mối ghép bên trong (4 đoạn cạnh), chỉ còn 16 cm.',
@@ -877,8 +877,8 @@ export const REASONING_RICH_OTHER = {
      'Khi đề cho tổng số que và hỏi có bao nhiêu hình vuông/tam giác, công thức “1 + bước × n” biến bài khó thành phép lần ngược 2 dòng:',
     example:
      'Ví dụ: Một dãy hình vuông liền cạnh dùng hết 31 que. Có mấy hình vuông đơn vị trong dãy?\n' +
-     '• Bước 1 (Bỏ 1 que gốc đầu dãy): 31 − 1 = 30 que.\n' +
-     '• Bước 2 (Mỗi hình vuông ứng với 3 que): 30 : 3 = 10 hình vuông.\n' +
+     '• Bước 1: Đặt riêng que dọc ngoài cùng bên trái. Em còn 31 − 1 = 30 que.\n' +
+     '• Bước 2: Mỗi ô cần thêm một que trên, một que dưới và một que bên phải. Vậy có 30 : 3 = 10 ô vuông.\n' +
      '• Kiểm tra xuôi: Hình 1 tốn 4 que + 9 hình sau tốn 9 × 3 = 27 que → 4 + 27 = 31 que ✓.',
     trap:
      'Sai: Dùng công thức 4 + 3 × (n − 1) rồi tính (31 − 4) : 3 = 9 xong chốt luôn đáp án 9 hình (quên cộng lại hình đầu tiên!).\n' +
@@ -887,14 +887,14 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Kiểm tra quy luật trên ít nhất 3 bước đầu tiên',
     body:
-     'Không phải hình lặp nào cũng tăng đều 1 hằng số (ví dụ bậc thang 1, 2, 3 ô tăng thêm 1, 2, 3 theo bậc!).\n' +
-     '• Luôn lập bảng nhỏ cho Bước 1, Bước 2, Bước 3 rồi ghi rõ “phần tăng thêm” giữa hai bước liên tiếp.\n' +
-     '• Nếu phần tăng thêm giống hệt nhau → dãy cách đều; nếu phần tăng thêm tự tăng dần → cộng dồn từng bậc.',
+     'Mỗi hàng mới của chiếc cầu thang có nhiều hơn hàng ngay trên nó 1 ô. Hãy phân biệt số ô của riêng một hàng với số ô của cả hình.\n' +
+     '• Đếm riêng từng hàng từ trên xuống, em được 1, 2, 3, 4 ô. Dãy này mỗi lần tăng 1.\n' +
+     '• Đếm cả hình sau mỗi lần thêm một hàng, em được 1, 3, 6, 10 ô. Tổng tăng lần lượt 2, 3, 4 ô vì em thêm nguyên một hàng.',
     example:
-     'Ba bậc thang có lần lượt 1, 2, 3 ô → Tổng số ô = 1 + 2 + 3 = 6 ô (bậc 4 thêm 4 ô thành 10 ô).',
+     'Hàng thứ ba có mấy ô? Có 3 ô. Cả ba hàng có mấy ô? Có 1 + 2 + 3 = 6 ô. Thêm hàng thứ tư có 4 ô thì cả hình có 6 + 4 = 10 ô.',
     trap:
-     'Sai: Mới nhìn bước 1 và bước 2 đã vội đoán quy luật cho bước 10.\n' +
-     'Đúng: Luôn kiểm xem quy luật có khớp cả bước 3 không trước khi nhân rộng.',
+     'Nếu hàng mới có thêm 1 ô so với hàng trước, có phải cả hình cũng chỉ tăng 1 ô không?\n' +
+     'Thử từ hai hàng sang ba hàng. Cả hình tăng từ 3 lên 6 ô, tức là thêm cả 3 ô của hàng thứ ba.',
    },
   ],
   lifeQuestions: [
@@ -2408,13 +2408,13 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Mỗi cạnh mất x ở đầu trái và x ở đầu phải → còn 12 − 2x.',
    },
    {
-    title: 'Lưu ý đặc biệt cho câu hỏi “Biến rời rạc (số nguyên)”',
+    title: 'Nếu chỉ được bán nguyên chiếc thì chọn số nào?',
     body:
-     'Trong nhiều bài toán kinh tế (x là số sản phẩm, số phòng cho thuê, số chuyến xe), đạo hàm có thể ra nghiệm thập phân như x₀ = 12,4!\n' +
-     '• Đừng vội làm tròn theo quy tắc gần nhất (12,4 → 12) một cách mù quáng với hàm bậc ba hoặc hàm phân thức bất đối xứng!\n' +
-     '• Luôn tính trực tiếp CẢ HAI giá trị nguyên kề cận f(12) và f(13) rồi chọn giá trị tốt hơn.',
+     'Khi x là số áo, em chỉ chọn được số nguyên trong phạm vi đề cho. Đồ thị có thể đạt đỉnh ở giữa hai số nguyên.\n' +
+     '• Nếu lợi nhuận tăng đến đỉnh rồi giảm, hãy thử số nguyên ngay trước và ngay sau đỉnh, miễn là chúng nằm trong phạm vi cho phép.\n' +
+     '• Nếu đồ thị đổi chiều nhiều lần, kiểm tra các số nguyên sát mỗi điểm đổi chiều và cả hai đầu của khoảng số nguyên cho phép.',
     example:
-     'Nếu hàm lợi nhuận đạt đỉnh lý thuyết ở x = 12,6 chiếc áo → tính cả P(12) và P(13) để chắc chắn chọn đúng số áo nguyên cho lợi nhuận cao nhất!',
+     'Một cửa hàng bán từ 0 đến 20 chiếc áo. Lợi nhuận tính bằng nghìn đồng là P(x) = 500 − 100(x − 12,6)². Bình phương nhỏ nhất khi x = 12,6. Hai số nguyên gần nhất là 12 và 13. Tính được P(12) = 464 và P(13) = 484. Bán 13 chiếc thì lãi nhiều nhất, được 484 nghìn đồng.',
     trap:
      'Sai: Giữ nguyên đáp án 12,6 chiếc áo hoặc quên đọc đơn vị (đề hỏi x bằng mấy cm hay hỏi V_max bằng mấy cm³?).\n' +
      'Đúng: Đọc kỹ câu hỏi cuối đề: hỏi ĐẠT TẠI x hay hỏi GIÁ TRỊ LỚN NHẤT f(x)!',

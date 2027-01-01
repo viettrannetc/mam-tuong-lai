@@ -1,0 +1,2197 @@
+[
+  {
+    "key": "AI-6-0",
+    "kind": "ai",
+    "title": "Luật viết sẵn và học từ ví dụ",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "15a1b38e3aad85c5dacee8fa781f8b95f29dc43509ec539e113e1fee44b9fc24",
+      "round": 1,
+      "retelling": "Em hiểu là luật giống như quy tắc cố định, còn học máy là nhìn ví dụ để tự rút ra quy luật. Vì em hay quên nên em chia nhỏ: 1. Viết luật, 2. Cho ví dụ, 3. So sánh. Máy tính không phải gì cũng là học máy đâu ạ.",
+      "application": "Ví dụ: Luật 'Nếu là trái cây thì ăn được'. Dữ liệu: Táo (ăn), Chuối (ăn). Kết quả: Máy hiểu táo và chuối là ăn được. Tiếng Anh: Rule 'If it's a fruit, it's edible'. Data: Apple, Banana.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5212adef9cfda90dab8db1451125c3b25dba75d80602152954e11fe49d0dfeac",
+      "round": 1,
+      "retelling": "Luật là quy tắc do con người đặt ra để máy chạy theo, còn học máy là máy tự rút ra luật từ dữ liệu. Quan trọng là phải phân biệt rõ ai là người đưa ra quy định và ai là người cung cấp ví dụ.",
+      "application": "Lỗi: Nhầm 'nếu thích truyện trinh thám thì chọn sách trinh thám' là học máy. Sửa: Đây là luật viết sẵn (Rule-based). Kết quả: Phân biệt đúng lập trình truyền thống và AI.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-6-1",
+    "kind": "ai",
+    "title": "AI tạo sinh tạo câu trả lời thế nào?",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "10cfa6b5abe9215e1b51ee6ee5af8d91e5e87411e724491dbffe2e5d94f32bbf",
+      "round": 4,
+      "retelling": "AI tạo câu trả lời bằng cách dự đoán từ tiếp theo dựa trên xác suất, không phải hiểu sự thật nên dễ bịa tên sách hay số liệu giả.",
+      "application": "Em tự giải thích cho bạn: 'AI giống như người kể chuyện giỏi nhưng đôi khi nói dối. Ví dụ, nếu bảo nó viết về cuốn sách 'Lửa và Băng', nó có thể viết rất hay dù cuốn đó không có thật. Để kiểm tra, em lập checklist: 1. Gạch chân tên sách; 2. Tra cứu Google xem có tồn tại không; 3. Đối chiếu số trang/tác giả. Em đã thử với câu 'Hôm nay em đi học', AI sẽ đưa ra nhiều cách hợp ngữ cảnh nhưng chưa chắc đúng lịch trình thật của em.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c4965b63caa7cd5c64eef8ee8a7bb5d40da2d5b6428da9aa186ce1360d2f2353",
+      "round": 5,
+      "application": "Bạn ơi, AI tạo câu trả lời bằng cách dự đoán từ tiếp theo dựa trên xác suất, nên nó có thể viết rất hay nhưng lại bịa ra tên sách hoặc số liệu giả. Ví dụ, với câu 'Hôm nay em...', AI có thể viết: 'Hôm nay em đọc cuốn sách Lửa của Rồng' (dù cuốn này không có thật). Cách này hợp ngữ cảnh nhưng sai sự thật. Để kiểm tra, mình cần dùng checklist: 1. Tên sách có thật không? 2. Con số chính xác không? 3. Trích dẫn có nguồn không? Một câu văn trôi chảy không đảm bảo tác giả đã kiểm tra sự thật đâu nhé!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-6-2",
+    "kind": "ai",
+    "title": "Thỏa thuận sử dụng trong gia đình",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a28f0210d1cd9cbb2ab69243dc748cfec6bfe5825c7bbc9be07a611612414057",
+      "round": 3,
+      "retelling": "Ý chính là biến quy tắc chung chung thành hành động cụ thể để dễ thực hiện. Cách làm là thay 'làm việc tốt' bằng hành động rõ ràng, kèm lý do và cách sửa đổi. Vì điều này giúp mọi người hiểu đúng kỳ vọng và dễ tuân thủ hơn.",
+      "application": "Em tự đặt ví dụ: 'Con sẽ không dùng điện thoại trên bàn ăn để cả nhà tập trung trò chuyện'. Lợi ích là gắn kết, lo lắng là con sợ lỡ tin nhắn. Nếu muốn đổi, em sẽ xin phép bố mẹ trước khi ăn. Em đã thử quy tắc này tối qua, kết quả là cả nhà cười nói vui hơn. Em sửa việc hay cầm máy lén xem và nhờ mẹ nhắc nhở nếu em quên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "63f35bc5009cfb00dd183d9bf7136ba95d9f34b4a165df25a37b9b3ee84b9c1a",
+      "round": 2,
+      "retelling": "Ý chính là lập thỏa thuận sử dụng thiết bị trong gia đình. Cách làm: Nêu lợi ích/lo lắng, viết 4 quy tắc kèm lý do và cách xin thay đổi, chọn ngày xem lại. Vì giúp mọi người minh bạch và dễ thực hiện hơn.",
+      "application": "Em giả sử 'Dùng để học' là điều đã biết, còn 'Dùng cho tốt' là mơ hồ. Em sửa lỗi thiếu cách xin thay đổi bằng cách thêm: 'Nếu muốn đổi quy tắc, con sẽ xin phép bố mẹ vào tối Chủ nhật'. Em nhờ mẹ kiểm tra xem quy tắc có công bằng không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-6-3",
+    "kind": "project",
+    "title": "Bản đồ một hệ thống AI",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "4ade3addd3399e57a7b29824a23e11b5cd0c694213105b2bf873df928e397644",
+      "round": 7,
+      "retelling": "Bài này yêu cầu vẽ sơ đồ quy trình AI gợi ý sách và xử lý lỗi khi sách quá khó dù đã là truyện ngắn.",
+      "application": "Chào bạn, mình vẽ sơ đồ hệ thống gợi ý sách như sau: Đầu vào là sở thích của người đọc. Cách gợi ý là lọc theo thể loại phiêu lưu. Đầu ra là danh sách sách. Người kiểm tra là chính người đọc. Có 2 lỗi: 1. Sách quá dài; 2. Truyện ngắn nhưng từ ngữ quá khó. Nếu bạn đọc thấy truyện ngắn vẫn khó hiểu, mình sẽ không chỉ giảm số trang mà còn dùng góp ý để tìm truyện có từ vựng đơn giản hơn rồi nhờ bạn đọc lại lần nữa.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7dd97ec73812329d3ff4a0d7b8ecdf7fad2813fd7f39eca3fd6e3edb008f146d",
+      "round": 7,
+      "retelling": "Sơ đồ này mô tả quy trình AI gợi ý sách dựa trên sở thích và khả năng đọc của bạn. Mình cần chú ý lỗi hệ thống hiểu sai độ khó của từ vựng để điều chỉnh kịp thời.",
+      "application": "Sơ đồ của mình là: Đầu vào (Sở thích phiêu lưu, mức độ đọc cơ bản) -> Cách gợi ý (AI lọc sách phiêu lưu nhưng loại bỏ sách quá nhiều từ chuyên môn) -> Đầu ra (Danh sách truyện ngắn dễ hiểu) -> Người kiểm tra (Bạn đọc thử). Hai lỗi có thể xảy ra: 1. AI chọn truyện ngắn nhưng vẫn chứa quá nhiều từ lạ khiến bạn không hiểu. Cách sửa: Thay vì chỉ giảm số trang, mình sẽ yêu cầu AI tìm truyện có vốn từ đơn giản hơn. 2. AI gợi ý sách quá dài dù bạn chưa đọc được sách dài. Cách sửa: Đánh dấu chỗ bạn báo sách khó để AI lọc lại đúng độ dài phù hợp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T01-0",
+    "kind": "math",
+    "title": "Tập hợp, phần tử và hai cách mô tả tập hợp",
+    "route": "topic/G06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9f63d1e9daed1d9f99f733e3be3fdfda4f57881d4a82646f91d69c280c601f80",
+      "round": 1,
+      "retelling": "Tập hợp là cái hộp, mỗi món đồ là một phần tử. Mình phải nhớ là mỗi món chỉ bỏ vào một lần thôi. Có hai cách nói: một là kể tên hết ra, hai là nói đặc điểm của chúng. Nhớ kỹ dấu ≤ là có lấy số đó nha!",
+      "application": "Ví dụ tập C là các bút chì màu đỏ trong hộp. Nếu có 2 bút xanh, 3 bút đỏ thì C = {Bút đỏ 1; Bút đỏ 2; Bút đỏ 3}. Vậy C có 3 phần tử.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dadcb1b3cb74c8c5a2eccbd701cf5f4975c882e0aa811e56c02649d75a2fc097",
+      "round": 1,
+      "retelling": "Tập hợp là cái hộp chứa đồ, mỗi món chỉ để một lần thôi. Quan trọng là phải nhìn kỹ dấu < (không lấy) và ≤ (có lấy) để không chọn nhầm số ở hai đầu.",
+      "application": "Viết tập hợp C các số tự nhiên lẻ từ 3 đến 7: C = {3; 5; 7}. Em hay quên dấu ≤ nên dễ lấy dư số, phải kiểm tra kỹ đề bài.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T01-1",
+    "kind": "math",
+    "title": "Tập hợp số tự nhiên N, N* & Cấu tạo thập phân",
+    "route": "topic/G06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "07b054c91b64636f482f62ad046e6e680fa591c240f6642862b140e5c6f115af",
+      "round": 1,
+      "retelling": "Số tự nhiên N có số 0, còn N* là bỏ số 0 đi. Muốn đếm dãy số cách đều, mình lấy số cuối trừ số đầu, chia cho khoảng cách rồi phải cộng thêm 1 vì tính cả hai đầu. Số có 2 chữ số là 10 nhân chữ số hàng chục cộng hàng đơn vị.",
+      "application": "Ví dụ: Dãy {5; 8; 11; 14}. Khoảng cách d=3. Số phần tử là (14-5):3 + 1 = 9:3+1 = 4. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3f9423373d6729c557192d52b1bbcfc6e248b4e938ea1ccd6b150cc664419a43",
+      "round": 1,
+      "retelling": "Số phần tử dãy cách đều là lấy số cuối trừ số đầu, chia cho khoảng cách rồi cộng thêm 1 vì phải tính cả số đầu tiên. Tập N có số 0 nhưng N* thì không.",
+      "application": "Tính tập {10; 12; ...; 50}. Lỗi hay quên +1 nên kết quả ra 20. Sửa lại: (50-10):2 + 1 = 21. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T01-2",
+    "kind": "math",
+    "title": "Giao – Hợp hai tập hợp, Biểu đồ Ven & Phản ví dụ (Phủ định)",
+    "route": "topic/G06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "23d207ad6973e3979c18642c8fc49fc7671b0a960372a166f75aa6f55a53f53c",
+      "round": 2,
+      "retelling": "Ý chính là hiểu rõ 3 vùng của biểu đồ Ven: chỉ thuộc A, chỉ thuộc B và phần giao. Cách làm là lấy tổng số phần tử của mỗi tập trừ đi phần giao để tìm phần riêng biệt. Vì phần giao nằm ở cả hai tập nên khi tính 'chỉ thuộc một', ta phải loại bỏ nó hoàn toàn khỏi cả hai.",
+      "application": "Ví dụ: Tập A có 3 quả táo {Táo1, Táo2, Táo chung}, tập B có 2 quả cam {Cam1, Cam chung}. Phần giao là {Cam chung} (giả sử là loại quả hỗn hợp). Số phần tử chỉ thuộc một tập là: (3-1) + (2-1) = 3. Kiểm tra lại: Táo1, Táo2, Cam1 là 3 quả.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4ac4c5fd55b6416eadb745aa17beaf9c3ea6bf3d6d8308e617daad9c643776cc",
+      "round": 3,
+      "retelling": "Để tính số phần tử chỉ thuộc đúng một tập, mình phải loại bỏ phần giao khỏi cả hai tập rồi mới cộng lại. Nếu chỉ trừ một lần thì phần giao vẫn còn sót lại ở một trong hai tập. Phủ định của 'tất cả' chỉ cần một cái 'không phải' là đủ.",
+      "application": "Giả sử tập A có 3 phần tử {1, 2, 3}, tập B có 2 phần tử {3, 4}. Phần giao là {3} (có 1 phần tử). Số phần tử chỉ thuộc đúng một tập là: (3 - 1) + (2 - 1) = 2 + 1 = 3. Kiểm tra lại: các số đó là {1, 2, 4}, đúng là có 3 số.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-1",
+    "kind": "skill",
+    "title": "Viết tập hợp và đổi chữ số La Mã",
+    "route": "topic/G06T01/practice/skill-6-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c3ddbba52c8db9d827d2b392fcb112448392373f418b12887d876976a6167bb6",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia làm 3 bước nhỏ cho dễ nhớ nè. Đầu tiên là liệt kê số từ 26 đến 29 vì đề bảo lớn hơn 25. Thứ hai là tách số 29 ra thành 20 và 9 rồi đổi mỗi phần sang chữ La Mã. Cuối cùng là so khớp số với danh sách.",
+      "application": "Ví dụ: Tập hợp B gồm các số lớn hơn 5 và nhỏ hơn 8. Vậy B = {6, 7}. Số 15 tách là 10 + 5, viết là XV. Khẳng định 6 thuộc B là Đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "868ce62982586b8d2d09d6e5f15a863746a2cd11a0a1572f5c811df63483fc4b",
+      "round": 1,
+      "retelling": "Để viết tập hợp, mình phải nhìn kỹ chữ 'lớn hơn' hay 'nhỏ hơn' để chọn số đúng. Với số La Mã, mình chia số đó ra thành hàng chục và hàng đơn vị rồi mới đổi từng phần cho dễ nhớ.",
+      "application": "Lỗi hay mắc là lấy cả số 25 vào tập hợp A. Cách sửa là kiểm tra lại: vì 25 không lớn hơn 25 nên phải bỏ đi. Kết quả đúng là A = {26; 27; 28; 29}.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T02-0",
+    "kind": "math",
+    "title": "Lũy thừa với số mũ tự nhiên & Quy tắc nhân/chia cùng cơ số",
+    "route": "topic/G06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "55604835e33ba66e15c03480b48ea1207ff5690ba3b76f7a89a7502a19c15b99",
+      "round": 4,
+      "retelling": "Lũy thừa là viết gọn phép nhân nhiều số giống nhau. Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ lại. Khi chia, ta giữ nguyên cơ số và trừ số mũ của số bị chia cho số mũ của số chia.",
+      "application": "Em tính 3³ bằng cách lấy 3 nhân với chính nó ba lần: 3 × 3 × 3 = 27. Với phép tính 2⁵ × 2³ : 2⁶, em giữ nguyên cơ số là 2, sau đó cộng và trừ số mũ: 5 + 3 - 6 = 2. Vậy kết quả là 2² = 4. Em đã thử lại bằng cách lấy 32 nhân 8 rồi chia cho 64, kết quả vẫn là 4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8786b9cdd52174a8ebe381697cb8c66cd42a661a0c99dc790312031634dda9dd",
+      "round": 1,
+      "retelling": "Lũy thừa là cách viết tắt khi nhân nhiều số giống nhau. Khi nhân hai lũy thừa cùng cơ số thì cộng số mũ, còn chia thì trừ số mũ đi. Quan trọng là phải giữ nguyên cái cơ số ban đầu chứ không được đổi nó.",
+      "application": "Tính 2³ = 8. Lỗi hay mắc là lấy 2 nhân 3 bằng 6. Cách sửa: nhớ 2³ là 2 nhân với chính nó 3 lần. Kết quả đúng là 8.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T02-1",
+    "kind": "math",
+    "title": "Thứ tự thực hiện phép tính có lũy thừa và ba loại ngoặc",
+    "route": "topic/G06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e26b3b7a77cb1764b86356451eeeffbb58a9c6e4cbc607b0664f7958c7228e65",
+      "round": 1,
+      "retelling": "Em nhớ là lũy thừa là VIP nên làm trước. Ngoặc thì phải bóc từ trong ra ngoài như bóc vỏ hành ấy ạ. Em sẽ làm từng dòng một cho đỡ quên số.",
+      "application": "Ví dụ: 2 + 3² × (5 - 3). Đầu tiên là ngoặc: 5-3=2. Rồi lũy thừa: 3²=9. Sau đó nhân: 9×2=18. Cuối cùng cộng: 2+18=20.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "998ba9275277599bcfeb70ba48a3e3b666dd2ec5bc8d30bb32d964e108b77a59",
+      "round": 2,
+      "retelling": "Quy tắc là làm trong ngoặc trước, rồi đến lũy thừa, sau đó là nhân/chia và cuối cùng là cộng/trừ. Mình phải bóc từng lớp ngoặc từ trong ra ngoài để không bị rối.",
+      "application": "Ví dụ: Tính 10 - (2 + 1)² × 2. Bước 1: 2 + 1 = 3. Bước 2: 3² = 9. Bước 3: 9 × 2 = 18. Bước 4: 10 - 18 = -8. Mình thử lại bằng cách tính nhẩm nhanh để chắc chắn không sai dấu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T02-2",
+    "kind": "math",
+    "title": "Tìm số mũ, So sánh & Đếm giá trị n trong bất đẳng thức lũy thừa",
+    "route": "topic/G06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "74e7a09c97abe3b48113b75ff01e504b7075d5be978dca9e718ea158a5659578",
+      "round": 1,
+      "retelling": "Để tìm số mũ, mình phải biến hai bên về cùng cơ số hoặc cùng số mũ cho dễ nhìn. Vì mình hay quên số đầu nên mình sẽ kẻ bảng nhân đôi liên tiếp để không bị nhầm.",
+      "application": "Ví dụ: Có bao nhiêu n để 3^n < 27? Mình có 3^0=1, 3^1=3, 3^2=9, 3^3=27. Vì phải nhỏ hơn 27 nên n là {0, 1, 2}. Có 3 giá trị.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bedfa3d8460e91aa0ee91765e959656075e1df61c1c804d887dee4558dc1121d",
+      "round": 1,
+      "retelling": "Để giải bài này, mình phải đưa các số về cùng cơ số hoặc cùng số mũ để so sánh. Quan trọng là phải nhớ $2^0 = 1$ và khi đề bài nói 'nhỏ hơn' thì không được lấy số bằng nhau.",
+      "application": "Ví dụ: $2^n < 32$. Nếu quên $n=0$, mình chỉ đếm được 4 số. Sửa lại: Liệt kê $2^0, 2^1, 2^2, 2^3, 2^4$ đều nhỏ hơn 32. Kết quả là 5 giá trị.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-6",
+    "kind": "skill",
+    "title": "Tính nhanh hóa đơn bằng lũy thừa và ghép số",
+    "route": "topic/G06T02/practice/skill-6-6",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "25d336d1c22a9363f9859b9d0388645e3c12806cd712a50612a9ddcfc3d10e72",
+      "round": 1,
+      "retelling": "Để tính nhanh, mình sẽ gộp các lũy thừa cùng cơ số lại trước cho gọn. Sau đó, khi nhân với tiền, mình tìm cặp số nào nhân vào ra số tròn nghìn cho dễ nhẩm. Cuối cùng nhớ là trừ tiền giảm giá trước rồi mới chia đều cho các bạn.",
+      "application": "Ví dụ: 2³ túi kẹo, mỗi túi 2² viên, giá 1 250 đồng. Tổng viên: 2³x2²=2⁵=32. Tiền: 8x(4x1250)=8x5000=40,000đ. Nếu giảm 5,000đ và chia 5 bạn: (40,000-5,000):5=7,000đ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "15de5b37ee204df6bb1dab502d87d6253bad3d9dee816921a92125709736cef7",
+      "round": 1,
+      "retelling": "Cái quan trọng là khi nhân hai lũy thừa cùng cơ số, mình chỉ cần cộng số mũ lại cho nhanh. Còn khi tính tiền, mình nên tìm cặp số nào nhân với nhau ra số tròn để dễ nhẩm hơn.",
+      "application": "Lỗi hay mắc là lấy 32 nhân 1250 ra 4000 sai số. Cách sửa là tách 32 = 8 x 4, rồi lấy 4 x 1250 = 5000, sau đó 8 x 5000 = 40000. Kết quả đúng là 40000.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T03-0",
+    "kind": "math",
+    "title": "Quan hệ chia hết & Dấu hiệu chia hết cho 2, 3, 5, 9",
+    "route": "topic/G06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "623deb10b70ecabfaddb64c7f9534a44efb1dbe780f13e04767f796f8ba37f8a",
+      "round": 1,
+      "retelling": "Để biết số có chia hết không, mình nhìn đuôi trước. Đuôi là 0,2,4,6,8 thì chia hết cho 2. Đuôi là 0 hoặc 5 thì chia hết cho 5. Còn chia cho 3 hay 9 thì phải cộng hết các chữ số lại xem có chia hết không.",
+      "application": "Ví dụ: Số 1x2 có chia hết cho 2 và 3 không? Vì tận cùng là 2 nên chắc chắn chia hết cho 2. Tổng là 1+x+2 = 3+x. Để chia hết cho 3 thì x có thể là 0, 3, 6, 9. Vậy có 4 số: 102, 132, 162, 192.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f9395c7c73dcfc862fbee0be18ba6ae81758f328ae0bf2ed165420c62e168274",
+      "round": 1,
+      "retelling": "Để một số chia hết cho 5 thì tận cùng phải là 0 hoặc 5. Còn chia hết cho 9 thì cộng hết các chữ số lại phải bằng một số chia hết cho 9. Vì vậy, mình chỉ cần kiểm tra hai điều kiện này thôi.",
+      "application": "Nếu đề cho số 4a5 chia hết cho 2 và 9, em sẽ sai vì 4a5 tận cùng là 5 nên không bao giờ chia hết cho 2. Cách sửa: Kiểm tra chữ số cuối trước, nếu không phải 0, 2, 4, 6, 8 thì loại ngay.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T03-1",
+    "kind": "math",
+    "title": "Số nguyên tố, Hợp số & Vì sao 1 không phải số nguyên tố",
+    "route": "topic/G06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "004f52560e9c34368e73e4d6cab103fc22f33f3e09f7d13bd92ea93777ec5faf",
+      "round": 1,
+      "retelling": "Số nguyên tố là những viên gạch riêng biệt, chỉ chia hết cho 1 và chính nó. Hợp số là số được ghép từ các viên gạch đó. Số 1 không phải vì nó chỉ có một ước thôi, không đủ hai.",
+      "application": "Ví dụ: Số 9 có các ước là 1, 3, 9. Vì có 3 ước nên 9 là hợp số. Tiếng Anh: 9 is a composite number because it has more than two factors.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "13ab7ea5c65b8d2e7817e52c2f2bdcbc2904708fdb6a7b8bd107629238220777",
+      "round": 1,
+      "retelling": "Số nguyên tố là những 'viên gạch' cơ bản chỉ chia hết cho 1 và chính nó. Số 1 không phải vì nó chỉ có một ước thôi, không đủ hai ước như quy định. Hợp số là số được ghép từ các viên gạch này.",
+      "application": "Em hay nhầm 51 là số nguyên tố vì nó lẻ. Nhưng 5+1=6 chia hết cho 3 nên 51 = 3 x 17, là hợp số. Em sẽ kiểm tra tổng chữ số trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T03-2",
+    "kind": "math",
+    "title": "Phân tích thừa số nguyên tố & Công thức đếm số ước",
+    "route": "topic/G06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fed0e97bb391ab9270461c467f9ec4ba0ff1ebbaa5095643eb6d2a3f760d36bb",
+      "round": 1,
+      "retelling": "Để tìm số ước, mình phải 'tháo' số đó ra thành các số nguyên tố nhỏ nhất rồi nhân lại. Sau đó, lấy số mũ của mỗi số cộng thêm 1 rồi nhân hết với nhau. Vì mình có thể chọn dùng số đó 0 lần hoặc nhiều lần nên mới phải cộng 1.",
+      "application": "Ví dụ: Số 20. Mình chia: 20 = 2 x 2 x 5, tức là 2² x 5¹. Số ước là (2+1) x (1+1) = 3 x 2 = 6. Các ước là 1, 2, 4, 5, 10, 20.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b926f88d3b0d1de850f7390cb844395e90586ece65ff4094c0e35e0fe2b82398",
+      "round": 1,
+      "retelling": "Phân tích thừa số nguyên tố là tháo số ra thành các 'viên gạch' cơ bản nhất. Công thức đếm ước là lấy số mũ cộng thêm 1 rồi nhân lại vì mỗi số mũ có thêm lựa chọn là số 0.",
+      "application": "Lỗi hay mắc là quên cộng 1. Ví dụ 72 = 2³ × 3², nếu chỉ lấy 3 × 2 = 6 là sai. Phải là (3+1) × (2+1) = 12 ước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-12",
+    "kind": "skill",
+    "title": "Chia túi quà đều nhau bằng ƯCLN và BCNN",
+    "route": "topic/G06T03/practice/skill-6-12",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6d32a1e71390f95dd3e760dcab7a1f907e8f7f2d5ff15a24cf39316adf3662e9",
+      "round": 3,
+      "retelling": "Để chia quà đều nhất, mình dùng ƯCLN vì muốn tìm số túi lớn nhất mà cả bút và nhãn đều chia hết. Với BCNN, mình tìm số nhỏ nhất chia hết cho cả hai để biết mốc chung. Cách làm là phân tích ra thừa số nguyên tố trước, sau đó chọn số mũ nhỏ nhất cho ƯCLN và lớn nhất cho BCNN.",
+      "application": "Mình thử với 12 bút và 18 nhãn vở. Phân tích: 12 = 2 x 2 x 3; 18 = 2 x 3 x 3. ƯCLN là 2 x 3 = 6. Vậy chia được 6 túi, mỗi túi có 2 bút và 3 nhãn vở. Kiểm tra: 6 x 2 = 12, 6 x 3 = 18 (đúng). BCNN là 2 x 3 x 3 = 18.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "82f1ce85ae3d0920769eb62fe850755bd2d171b49ef32a2d54b110fd9e66b6e9",
+      "round": 3,
+      "retelling": "Để chia quà đều nhau nhiều nhất, ta tìm ƯCLN bằng cách lấy các thừa số chung với số mũ nhỏ nhất. Để tìm BCNN, ta lấy tất cả thừa số với số mũ lớn nhất. Dấu hiệu chia hết giúp kiểm tra nhanh kết quả.",
+      "application": "Ví dụ: Có 8 cái kẹo và 12 cái bánh. Phân tích: 8 = 2^3; 12 = 2^2 x 3. ƯCLN là 2^2 = 4. Vậy chia được 4 túi, mỗi túi có 2 kẹo và 3 bánh. BCNN là 2^3 x 3 = 24. Kiểm tra: 24 chia hết cho 8 và 12 là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T03-workshop",
+    "kind": "workshop",
+    "title": "Sàng các số ở một đoạn ngắn",
+    "route": "topic/G06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8a1a93e3d358cf405e57cf3018acaeb84f96381bd1d4b9b43909f3d0ca658e0f",
+      "round": 3,
+      "retelling": "Để biết một số là số nguyên tố, mình chỉ cần thử chia nó cho các số nhỏ hơn căn bậc hai của nó. Nếu không số nào chia hết thì đó là số nguyên tố. Cách này giúp mình đỡ phải thử quá nhiều số.",
+      "application": "Mình thử số 13. Căn bậc hai của 13 là khoảng 3,6. Vậy mình chỉ cần thử chia 13 cho 2 và 3. Vì 13 không chia hết cho 2 hay 3, và số tiếp theo là 4 đã lớn hơn 3,6 nên 13 chắc chắn là số nguyên tố. Mình thử lại: 2 x 2 = 4, 3 x 3 = 9, còn 4 x 4 = 16 (lớn hơn 13). Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "824ef6dcea6242bed5a3b2fe74335338c6f9b7afccc0a8db4dff2d290b0ee5ca",
+      "round": 2,
+      "retelling": "Ý chính là chỉ cần kiểm tra các ước nguyên tố nhỏ hơn hoặc bằng căn bậc hai của số đó. Cách làm là lấy căn bậc hai, liệt kê các số nguyên tố nhỏ hơn kết quả này rồi thử chia. Vì nếu số đó có ước lớn hơn căn bậc hai thì chắc chắn phải có một ước khác nhỏ hơn căn bậc hai đi kèm.",
+      "application": "Ví dụ với số 49, căn bậc hai là 7. Ta thử các số nguyên tố nhỏ hơn hoặc bằng 7 là: 2, 3, 5, 7. Vì 49 chia hết cho 7 nên nó không phải số nguyên tố. Với số 47, căn bậc hai khoảng 6,6. Ta chỉ cần thử 2, 3, 5. Vì 47 không chia hết cho số nào trong đó nên 47 là số nguyên tố.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T04-0",
+    "kind": "math",
+    "title": "Cách tìm ƯCLN bằng phân tích thừa số nguyên tố",
+    "route": "topic/G06T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c9e2909af938a25957dc2a463141329ccc10ccce2c6928491bf2b76c29bab50c",
+      "round": 1,
+      "retelling": "Để tìm ƯCLN, mình phải tách số ra thành các 'viên gạch' nguyên tố trước. Sau đó, mình chỉ chọn những viên gạch nào mà cả hai số đều có. Vì là ước chung nên mình phải lấy số lượng ít nhất của mỗi loại để cả hai đều chia hết.",
+      "application": "Ví dụ: Tìm ƯCLN(12, 18). Bước 1: 12 = 2² x 3; 18 = 2 x 3². Bước 2: Chung là 2 và 3. Bước 3: Lấy mũ nhỏ nhất là 2¹ x 3¹ = 6. Vậy ƯCLN là 6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4f199f5459e218f413f93dbe88e48121a407dad8227cf53561f707a030f4f296",
+      "round": 1,
+      "retelling": "ƯCLN là 'khối chia chung lớn nhất' để chia đều hai số. Quan trọng là phải chọn thừa số chung và lấy số mũ nhỏ nhất vì đó là phần mà cả hai số đều có đủ để chia hết.",
+      "application": "Tính ƯCLN(12, 18). Em dễ nhầm lấy mũ lớn nhất (2² * 3² = 36). Sửa lại: 12=2²*3, 18=2*3². Thừa số chung là 2 và 3, lấy mũ nhỏ nhất là 2¹*3¹=6. Kiểm tra: 12:6=2, 18:6=3. Đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T04-1",
+    "kind": "math",
+    "title": "Cách tìm BCNN & Tính chất Tích hai số = ƯCLN × BCNN",
+    "route": "topic/G06T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7706d6e4b9b5ef9e1660fe3264d05915a071e133c3e992381920c867715f58dc",
+      "round": 2,
+      "retelling": "Để tìm BCNN, mình cần lấy tất cả các thừa số chung và riêng với số mũ lớn nhất. Vì BCNN là số nhỏ nhất chia hết cho cả hai, nên nó phải chứa đủ 'nguyên liệu' của cả hai số. Công thức tích giúp mình tìm nhanh một số khi biết các giá trị còn lại.",
+      "application": "Mình thử ví dụ nhỏ: Tìm BCNN(4, 6). Ta có 4 = 2², 6 = 2 × 3. Chọn 2² và 3 nên BCNN là 4 × 3 = 12. Kiểm tra: 12 chia hết cho cả 4 và 6. Với tính chất tích: Nếu ƯCLN(2, 4)=2, BCNN(2, 4)=4, thì 2 × 4 = 2 × 4 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "726aaa9d14caeb9666de83399ced054e4dba5da3bbcaf90d2990a9adb82e8eae",
+      "round": 1,
+      "retelling": "BCNN là số nhỏ nhất chia hết cho cả hai số. Muốn tìm nó, mình phải gom hết các 'gạch' nguyên tố của cả hai số lại, mỗi loại lấy số lượng nhiều nhất. Còn tích hai số thì luôn bằng tích của ƯCLN và BCNN của chúng.",
+      "application": "Tìm BCNN(12, 18). Nhầm là lấy 12x18=216. Sửa: 12=2²x3, 18=2x3². Lấy mũ lớn nhất: 2²x3²=36. Kiểm tra: 36 chia hết cho cả 12 và 18.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T04-2",
+    "kind": "math",
+    "title": "Phân biệt bài toán thực tế dùng ƯCLN hay BCNN",
+    "route": "topic/G06T04/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "45ff4dd42098552c60e6fe41ed8e4ede1a5a949f7c0db8be0e4fdb19a93081c4",
+      "round": 2,
+      "retelling": "Để phân biệt ƯCLN và BCNN, mình tự đặt tên cho số cần tìm rồi thử chia. Nếu số đó phải là ước (chia hết cho các số đã cho) thì dùng ƯCLN. Nếu số đó là bội (được chia bởi các số đã cho) thì dùng BCNN.",
+      "application": "Ví dụ: Có 10 cái kẹo và 15 cái bánh, chia đều vào nhiều nhất mấy túi? Vì số túi phải là ước của 10 và 15, mình tìm ƯCLN(10, 15) = 5. Thử lại: 10 : 5 = 2; 15 : 5 = 3. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d87bc8b41ba88e8b01b2d340fd5c5f4c552ed5f03376adaadc1b161f3964dbba",
+      "round": 2,
+      "retelling": "Để phân biệt ƯCLN và BCNN, mình nhìn vào mục tiêu: nếu muốn 'chia nhỏ' hoặc 'chia đều' các nhóm đồ vật thì dùng ƯCLN (số phần phải là ước của tổng số đồ vật). Nếu muốn tìm 'thời điểm lặp lại' hoặc 'gộp chung' các chu kỳ thì dùng BCNN (số cần tìm phải là bội của các khoảng thời gian).",
+      "application": "Ví dụ với 4 bút và 8 vở, chia đều nhiều nhất được ƯCLN(4, 8) = 4 phần (mỗi phần có 1 bút, 2 vở). Với đèn chớp mỗi 4 giây và 8 giây, chúng sẽ cùng chớp lại ở BCNN(4, 8) = 8 giây.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T05-0",
+    "kind": "math",
+    "title": "Tập hợp số nguyên Z & Biểu diễn trên trục số",
+    "route": "topic/G06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3ab667388c64939c48259fbe04083522fde1e2d0a0892c37f4ebcf90756837ed",
+      "round": 1,
+      "retelling": "Số nguyên là các số như tầng hầm hay nhiệt độ. Số bên phải luôn lớn hơn. Số âm càng lớn thì càng nằm bên trái nên nó càng nhỏ.",
+      "application": "Ví dụ: -10, 2, -4. Vì -10 lạnh nhất nên đứng đầu, rồi đến -4, sau đó là 2. Kết quả: -10 < -4 < 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f9fbc8d970cf75efe56c79759fcdb0cfa84aa061eeab168ad81315c08679d01e",
+      "round": 1,
+      "retelling": "Số nguyên Z gồm số âm, số 0 và số dương. Trên trục số, số bên phải luôn lớn hơn bên trái. Với số âm, số nào có trị tuyệt đối lớn hơn thì lại nhỏ hơn vì nó nằm xa về bên trái hơn.",
+      "application": "Sắp xếp -10, 4, -3. Em dễ nhầm -10 > -3 vì 10 > 3. Sửa lại: -10 lạnh hơn -3 nên -10 < -3. Kết quả: -10 < -3 < 4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T05-1",
+    "kind": "math",
+    "title": "Số đối, Giá trị tuyệt đối & Khoảng cách hai điểm trên trục số",
+    "route": "topic/G06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3ca125220ef7bccad460ad61cfaa93fc277915095101d765545d98a96015f2b4",
+      "round": 2,
+      "retelling": "Giá trị tuyệt đối là khoảng cách từ số đó đến vạch 0. Để tính khoảng cách giữa hai số khác dấu, mình cộng hai giá trị tuyệt đối của chúng lại vì chúng nằm ở hai phía của số 0.",
+      "application": "Ví dụ: Tính khoảng cách từ -2 đến 3. Vì -2 và 3 nằm hai bên số 0, nên khoảng cách là |-2| + |3| = 2 + 3 = 5. Kiểm tra lại bằng cách lấy số lớn trừ số bé: 3 - (-2) = 3 + 2 = 5. Kết quả đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9c98885db51359afd796f5c6d87ed954d14eb13d72dfc7e045ee65d0cc8bb33c",
+      "round": 1,
+      "retelling": "Giá trị tuyệt đối là số bước chân từ số đó về vạch 0, nên nó luôn dương. Khoảng cách giữa hai số là lấy số lớn trừ số bé. Nếu $|x|=k$ thì có hai số là $k$ và $-k$.",
+      "application": "Tính khoảng cách từ -3 đến 5. Em hay nhầm lấy $-3-5=-8$, nhưng phải là $5 - (-3) = 8$. Kết quả là 8 đơn vị.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T05-2",
+    "kind": "math",
+    "title": "Đếm số nguyên trong khoảng, |x| < k & Điểm gần đầu mút hơn",
+    "route": "topic/G06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "48b87d6df86ce45d5ee0b63249f66e0cdc4e3d6b769c2c3a8f7a5aa9923b2da9",
+      "round": 1,
+      "retelling": "Để đếm số nguyên $|x| < k$, em chia ra: tìm các số từ $-(k-1)$ đến $k-1$. Vì mỗi bên có $k-1$ số và thêm số 0 nên tổng là $2(k-1) + 1$. Còn tìm điểm gần B hơn A, em tính trung điểm $M$, rồi chọn các số nguyên nằm giữa $M$ và $B$. Làm vậy để không bị lẫn lộn.",
+      "application": "Ví dụ: $|x| < 4$ có các số $-3, -2, -1, 0, 1, 2, 3$. Tổng cộng là 7 số. Với A=0, B=10, trung điểm $M=5$. Các số giữa 5 và 10 là $6, 7, 8, 9$. Có 4 số.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "baaf71cb8ee9e4d82f39a1ea319ab11d0bddb9b8c07a0600806c343b43255acd",
+      "round": 4,
+      "retelling": "Để đếm số nguyên thỏa mãn |x| < 3, ta hiểu x phải nằm trong khoảng từ -3 đến 3 nhưng không lấy hai đầu mút. Cách làm là liệt kê các số nguyên nằm giữa -3 và 3, sau đó đếm tổng số lượng.",
+      "application": "Em kiểm tra lại: Các số thỏa mãn |x| < 3 là -2, -1, 0, 1, 2. Tổng cộng có 5 số. Em thử với k = 2, thì |x| < 2 có các số -1, 0, 1 là 3 số (đúng công thức 2*2 - 1 = 3). Vậy với k = 3, kết quả là 5 số là chính xác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-19",
+    "kind": "skill",
+    "title": "Theo dõi quỹ lớp bằng số nguyên âm và trục số",
+    "route": "topic/G06T05/practice/skill-6-19",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5d055421c30441919a295ff44310aa893e667d30cf86e2edbead4745ea5139c8",
+      "round": 2,
+      "retelling": "Ý chính là dùng số âm để biểu diễn nợ và số dương cho tiền dư. Cách làm là vẽ trục số, thực hiện phép cộng trừ rồi chia đều. Vì số âm càng bên trái thì càng nhỏ nên phải xếp đúng thứ tự.",
+      "application": "Ví dụ: Quỹ nợ 2 nghìn (-2). Có 2 bạn góp mỗi bạn 3 nghìn (+3). Tổng là: -2 + 3 + 3 = 4. Chia cho 2 bạn, mỗi bạn có 4 : 2 = 2 nghìn đồng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c29e197a5a1d32d6ba941a25ebd2f261825d92e8cc4e7875196d06f1feb2ff9d",
+      "round": 1,
+      "retelling": "Số âm là nợ, số dương là có. Số đối của -6 là 6 vì nó nằm đối diện qua số 0. Khi tính quỹ lớp, phải cộng đúng dấu để không bị nhầm tiền nợ thành tiền dư.",
+      "application": "Nếu quên lấy ước âm, mình chỉ tìm được 3 ước thay vì 8. Sửa lại: Ước của -6 là ±1, ±2, ±3, ±6. Kết quả là đủ 8 ước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T06-0",
+    "kind": "math",
+    "title": "Cộng và trừ hai số nguyên",
+    "route": "topic/G06T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "efe323122431fde9e0cd61eba800e72b1c5a2f7c643182f1a25b3ef8684f5c5f",
+      "round": 1,
+      "retelling": "Số dương là tiền mình có, số âm là tiền mình nợ. Nếu khác dấu, mình lấy số lớn trừ số nhỏ rồi lấy dấu của số lớn hơn. Trừ số âm thì biến thành cộng cho dễ nhớ.",
+      "application": "Ví dụ: Mình nợ 10k (-10) và nợ thêm 2k (-2). Tổng là -12k. Lấy bút chì: Đặt ở số 0, lùi 10 bước, lùi tiếp 2 bước là -12.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6c48552cf452f7865c5c92eaa2b98cefe0776b5a557cbf16badaeb05287c39bc",
+      "round": 1,
+      "retelling": "Khi cộng hai số khác dấu, mình phải lấy số lớn trừ số nhỏ rồi lấy dấu của số đứng xa số 0 hơn. Trừ một số âm thì biến thành cộng. Vì nếu không làm vậy sẽ bị nhầm lẫn giữa việc cộng dồn hay trừ bớt.",
+      "application": "Tính -9 + 4: Mình dễ nhầm thành -13 vì cứ thấy dấu cộng là cộng luôn. Cách sửa là lấy 9-4=5, vì -9 xa số 0 hơn nên kết quả là -5. Kết quả đúng là -5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T06-1",
+    "kind": "math",
+    "title": "Quy tắc dấu ngoặc & Tìm x bằng Chuyển vế đổi dấu",
+    "route": "topic/G06T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6198935276beee70606b70fabc8c426c74da2415e0a03f5395101ebb5e9482e9",
+      "round": 1,
+      "retelling": "Dấu trừ trước ngoặc là gương, phải đổi dấu hết mọi số bên trong mới đúng. Khi tìm x, mình chuyển số qua dấu bằng thì phải đổi dấu nó luôn để cân bằng.",
+      "application": "Ví dụ: x + 3 = 7. Chuyển 3 sang phải thành -3. Vậy x = 7 - 3 = 4. Kiểm tra: 4 + 3 = 7. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d7d58b52b8b1afc4c9aa8ae1870b146a038080abec5ba760770ed05fcd6de74e",
+      "round": 1,
+      "retelling": "Khi chuyển vế phải đổi dấu ngay, không được quên. Bỏ ngoặc có dấu trừ phía trước thì phải đổi dấu toàn bộ số hạng bên trong vì nó giống như soi gương ấy.",
+      "application": "Giải x + 3 = -5. Chuyển +3 sang phải thành -3: x = -5 - 3 = -8. Thử lại: -8 + 3 = -5 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T06-2",
+    "kind": "math",
+    "title": "Nhân, chia số nguyên & Quy tắc dấu",
+    "route": "topic/G06T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c6ff229a8998de42e0a3349aeffed36af3649109f09c8d528ed1bebfcb8a86c0",
+      "round": 1,
+      "retelling": "Để nhớ quy tắc này, mình chia làm 2 bước: Một là xem dấu giống hay khác nhau. Hai là đếm xem có bao nhiêu số âm. Nếu số lượng số âm là số chẵn thì kết quả là dương, còn lẻ là âm. Giống như quay ngược hướng ấy ạ.",
+      "application": "Ví dụ: (-2) x (-3) x (-4). Có 3 số âm (số lẻ) nên kết quả là âm. Tính: 2 x 3 x 4 = 24. Vậy là -24.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a177c27021cd4789a76b89c599ef8076bea536b815b10c8ed3c515cf6c180853",
+      "round": 1,
+      "retelling": "Khi nhân hoặc chia, mình cứ nhớ: cùng dấu là dương, khác dấu là âm. Nếu có nhiều số âm thì đếm xem có bao nhiêu cái, số chẵn là dương, số lẻ là âm. Vì nó giống như quay ngược hướng ấy, quay 2 lần là về chỗ cũ.",
+      "application": "Tính (-2) x (-3) x (-4). Em dễ nhầm ra dương vì thấy nhiều số âm. Nhưng đếm có 3 số (lẻ) nên phải là âm. Kết quả: -24. Kiểm tra bằng cách tính (-2)x(-3)=6, rồi 6x(-4)=-24.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T07-0",
+    "kind": "math",
+    "title": "Phân số với tử và mẫu là số nguyên & So sánh",
+    "route": "topic/G06T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e0c2ad6f164330c52adc096a2fee61331f888aa8380160586ac4150ea7ea4dfd",
+      "round": 5,
+      "application": "Để so sánh -2/3 và 3/(-4), đầu tiên mình đưa mẫu số về số dương. Phân số 3/(-4) sẽ trở thành -3/4. Tiếp theo, mình quy đồng mẫu số chung là 12. Ta có: -2/3 = -8/12 và -3/4 = -9/12. Vì -8 lớn hơn -9 nên phân số -8/12 lớn hơn -9/12. Vậy kết quả là -2/3 > 3/(-4).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d02ed624edcae78c90d79b00de9e616f454e42679497c0d2fcf39408b3a6940a",
+      "round": 2,
+      "retelling": "Ý chính là đưa mẫu số về số dương trước khi quy đồng để tránh nhầm lẫn dấu. Cách làm: Đổi $3/(-4)$ thành $-3/4$, sau đó quy đồng mẫu chung là 12. Vì mẫu đã dương, ta chỉ cần so sánh tử số: $-8 > -9$ nên $-8/12 > -9/12$.",
+      "application": "Ví dụ: So sánh $-1/2$ và $2/(-3)$. Bước 1: Đổi thành $-1/2$ và $-2/3$. Bước 2: Quy đồng mẫu là 6, ta có $-3/6$ và $-4/6$. Bước 3: Vì $-3 > -4$ nên $-1/2 > 2/(-3)$. Thử lại: $-0,5 > -0,66$ là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T07-1",
+    "kind": "math",
+    "title": "Cộng, trừ, nhân, chia phân số có dấu âm",
+    "route": "topic/G06T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7933c4f3f0f0bb4406dd22ae936e32eb8d812730079865abc168f7937d9ddfae",
+      "round": 1,
+      "retelling": "Để cộng trừ phân số có dấu âm, mình cứ coi mẫu là dương thôi. Cái quan trọng là cái tử số, mình cứ làm như cộng trừ số nguyên bình thường. Nhân thì lấy tử nhân tử, mẫu nhân mẫu. Chia thì lật ngược phân số rồi nhân vào.",
+      "application": "Ví dụ: Mình có -1/2 cái bánh, bạn cho thêm 1/4 cái nữa. Quy đồng mẫu là 4: -1/2 = -2/4. Cộng tử: (-2 + 1)/4 = -1/4. Vậy mình vẫn còn thiếu 1/4 cái bánh.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5f95aed9b61f512441108ce9ced1291b6627ed2edbc24ea9b09e72e6b9dfe14d",
+      "round": 1,
+      "retelling": "Em hiểu là phân số lớp 6 giống lớp 5 thôi, nhưng phải nhớ dấu âm của tử số. Khi cộng trừ thì quy đồng mẫu rồi tính tử như số nguyên. Nhân thì lấy tử nhân tử, mẫu nhân mẫu. Chia thì lộn ngược phân số thứ hai.",
+      "application": "Lấy -2/5 + 3/10. Em hay quên dấu nên viết nhầm -4/10 thành 4/10. Sửa lại: (-4+3)/10 = -1/10 m. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T07-2",
+    "kind": "math",
+    "title": "Hai bài toán cơ bản, Tìm x đi ngược & Đếm cặp phân số",
+    "route": "topic/G06T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ae9952b56f8fb5a4bf48a28917642e30ab2ac5d06f41b11b25445f7335fa7fcb",
+      "round": 2,
+      "retelling": "Ý chính là kỹ năng tìm x bằng cách làm ngược và tính toán phân số. Cách làm là đảo ngược các phép tính từ cuối lên đầu, chú ý số âm. Vì đi ngược giúp tìm lại giá trị ban đầu một cách logic.",
+      "application": "Ví dụ: Một số cộng 1/2 rồi nhân 2 được 2. Bước 1: 2 : 2 = 1. Bước 2: 1 - 1/2 = 1/2. Kiểm tra: (1/2 + 1/2) x 2 = 2 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "570fa6965a16eb382bc29e143df33d4bc87063c50ad3549ef0ec67089c3350dc",
+      "round": 1,
+      "retelling": "Để tìm x, mình phải làm ngược lại từ cuối lên. Nếu đề cho 'cộng rồi nhân', mình phải 'chia trước rồi trừ'. Với phân số, muốn tìm tổng thể thì lấy số đó chia cho phân số đã biết.",
+      "application": "Lỗi hay gặp là lấy 14 nhân với 2/5 thay vì chia. Sửa lại: 14 : (2/5) = 35 km. Kiểm tra: 35 x 2/5 = 14 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-28",
+    "kind": "skill",
+    "title": "Rút gọn phân số âm và giải bài toán tìm cả ổ bánh",
+    "route": "topic/G06T07/practice/skill-6-28",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "06ac5ebf649f9ee8649e4ad5195715a236d21495c39482ccbbe4632f867ac8ad",
+      "round": 5,
+      "application": "Để tính 3/4 ổ bánh, đầu tiên mình phải tìm xem cả ổ bánh nặng bao nhiêu. Vì 1/2 ổ bánh là 180 g nên cả ổ bánh nặng là: 180 : 1/2 = 360 g. Sau đó, để biết 3/4 ổ bánh nặng bao nhiêu, mình lấy tổng trọng lượng nhân với phân số cần tìm: 360 x 3/4 = 270 g. Vậy 3/4 ổ bánh nặng 270 g.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "96f12532450b1dd58cfd4296289757a077bf6f638195cafdab24e54d94b46e0d",
+      "round": 1,
+      "retelling": "Khi so sánh phân số âm, mình phải đưa dấu trừ ra trước rồi quy đồng mẫu số cho dễ nhìn. Muốn tìm cả ổ bánh thì lấy khối lượng chia cho phần biết. Ví dụ: 1/2 ổ là 180g thì cả ổ là 180 : 1/2 = 360g.",
+      "application": "Lỗi hay mắc là lấy 180 nhân 1/2 ra 90g (quên tìm cả ổ). Sửa lại: 180 : 1/2 = 360. Sau đó 360 x 3/4 = 270g. Kết quả đúng là 270g.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T08-0",
+    "kind": "math",
+    "title": "Số thập phân âm & Các phép tính",
+    "route": "topic/G06T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "03199e6746b0cd2d1e785fd2b0f6dc1bf17e36c4ed9b3ebe3e85493863b75af7",
+      "round": 2,
+      "retelling": "Ý chính là số thập phân âm có quy tắc dấu giống số nguyên. Cách làm là xác định dấu trước, sau đó tính giá trị như số dương. Vì số âm càng lớn về trị tuyệt đối thì càng nhỏ.",
+      "application": "Ví dụ: Tính (-0,5) + 0,2. Vì khác dấu, lấy 0,5 - 0,2 = 0,3 và giữ dấu của số lớn hơn là âm, nên kết quả là -0,3. Thử lại: -0,3 + 0,2 = -0,1 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8eeef6b0b6ee9e69bd78fced84123956c3b2610e85570d6ec290bc7c99bbb6c0",
+      "round": 1,
+      "retelling": "Cộng trừ số âm giống số nguyên, chỉ cần nhớ khác dấu thì lấy số lớn trừ số nhỏ rồi giữ dấu của số lớn hơn. Nhân hai số cùng dấu âm thì ra kết quả dương.",
+      "application": "Tính (-3,4) + 1,9. Em hay nhầm lấy 3,4 - 1,9 = 1,5 rồi quên dấu âm. Sửa lại: vì -3,4 nhỏ hơn nên kết quả phải là -1,5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T08-1",
+    "kind": "math",
+    "title": "Tỉ số, Tỉ số phần trăm & Làm tròn ước lượng",
+    "route": "topic/G06T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "707fba34814ed903bbb78816f01d882824c72b84ae0b027f4cb53b1c95d85d89",
+      "round": 1,
+      "retelling": "Để tính phần trăm, mình chia nhỏ ra: đầu tiên phải đưa về cùng đơn vị rồi mới chia để lấy tỉ số. Sau đó nhân với 100 để ra %. Nếu giảm giá thì lấy 100 trừ đi số phần trăm giảm rồi mới tính tiền.",
+      "application": "Ví dụ: Tớ có 5 cái bút, bạn cho thêm 3 cái. Tỉ số là 3/8. Đổi ra % là (3:8)x100 = 37,5%. Nếu giảm giá 10% cái bút 10k thì giá mới là 10 x (100-10):100 = 9k.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1387ecedaf16640bf2e2f586299cf983f1fff49d271f886186cd04187f7fba63",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải đổi về cùng đơn vị rồi mới tính tỉ số. Dùng phần trăm giúp mình dễ so sánh vì nó luôn tính trên 100 phần. Làm tròn giúp mình đoán trước kết quả xem có hợp lý không.",
+      "application": "Ví dụ: Áo 240k giảm 25%. Lỗi hay mắc là lấy 240 x 0,25 rồi quên trừ đi. Cách sửa là tính luôn giá còn lại: 240 x 75% = 180 nghìn đồng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T08-2",
+    "kind": "math",
+    "title": "Tìm giá gốc ngược, Tăng giảm liên tiếp, Thuế VAT & Lãi suất",
+    "route": "topic/G06T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "aedc506061c8f760976ca143886fc1efda1cda5f1ac57bf626c3a2d7ce452ccd",
+      "round": 1,
+      "retelling": "Để tìm giá gốc, mình phải chia cho phần trăm còn lại chứ không được cộng ngược lại. Ví dụ: Giảm 20% là còn 80%, nên lấy giá hiện tại chia cho 0,8. Tăng rồi giảm liên tiếp thì giá sẽ bị thấp đi vì mỗi lần tính là một mốc mới.",
+      "application": "Ví dụ: Cái bút giá 100 đồng, tăng 10% thành 110, rồi giảm 10% của 110 là còn 99 đồng. Giá cuối là 99.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7645e2994f8f2e35d03bf2647d20642d5d15c789c598216735b963baf147fdb7",
+      "round": 1,
+      "retelling": "Cái quan trọng là khi giá đã giảm rồi, mình phải lấy số tiền còn lại chia cho phần trăm còn lại để tìm giá gốc, chứ không được lấy giá mới cộng thêm % vào. Vì mỗi lần tăng hay giảm là tính trên số tiền mới của bước trước đó.",
+      "application": "Ví dụ: Nếu giá sau giảm 10% là 90 nghìn, em dễ nhầm lấy 90 + 10% = 99. Cách sửa là lấy 90 : 0,9 = 100 nghìn. Kết quả đúng là 100.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-38",
+    "kind": "skill",
+    "title": "Tính giá gốc và tỉ số phần trăm giảm giá",
+    "route": "topic/G06T08/practice/skill-6-38",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "39dd972a833d66ad9d87b0d000f5c204de33e232dc525352dbdd1fa4b1ef1082",
+      "round": 1,
+      "retelling": "Để tính giá gốc, mình phải biết phần trăm còn lại. Vì giảm 12,5% nên mình trả 87,5%. Lấy tiền trả chia cho 0,875 là ra giá đầu.",
+      "application": "Ví dụ: Mua bút giảm 10%, trả 90 đồng. Giá gốc: 90 : 0,9 = 100 đồng. Giảm: 100 - 90 = 10 đồng. Tỉ số: (10 : 90) x 100% ≈ 11,1%.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0e0fc695d149e40e80b37dff3348fb8a424df56d09fefb1f01c57218e0bf7a5b",
+      "round": 1,
+      "retelling": "Để sắp xếp số âm, mình nhớ là số nào có giá trị tuyệt đối lớn hơn thì nhỏ hơn. Khi tính giá gốc, vì đã giảm giá nên giá thực trả chỉ là 87,5% của ban đầu, phải lấy giá đó chia cho 0,875 mới ra gốc.",
+      "application": "Lỗi hay mắc là nhầm -1,2 bé hơn -1,25. Sửa bằng cách viết -1,20 để so sánh. Kết quả: -1,25 < -1,20 < 1,25. Giá gốc là 80 nghìn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T09-0",
+    "kind": "math",
+    "title": "Hiểu bản chất Chu vi, Diện tích & 5 hình phẳng quen thuộc",
+    "route": "topic/G06T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f0e2d49fccd333bbc6a305c051bf88053082d76005c8b364078ef6d3d4333f38",
+      "round": 1,
+      "retelling": "Chu vi là cái hàng rào bao quanh, còn diện tích là phần đất bên trong. Hình bình hành mình cứ tưởng tượng cắt một miếng rồi ghép lại thành hình chữ nhật nên diện tích là đáy nhân chiều cao thôi ạ.",
+      "application": "Lấy quyển vở hình chữ nhật: dài 20cm, rộng 10cm. Chu vi là (20+10)x2 = 60cm. Diện tích là 20x10 = 200cm2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fae1367c4d23cb81b3f539192a3a5342a28487d023e78564acf8807716daa832",
+      "round": 1,
+      "retelling": "Chu vi là độ dài hàng rào bao quanh, còn diện tích là phần đất bên trong để trồng cây. Phải nhớ hình bình hành tính diện tích bằng đáy nhân chiều cao vuông góc chứ không phải cạnh bên.",
+      "application": "Nếu lấy 15 x 10 = 150 m2 thì sai vì 10 là cạnh bên. Phải dùng chiều cao 8m: 15 x 8 = 120 m2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T09-1",
+    "kind": "math",
+    "title": "Tính diện tích & chu vi hình chữ L (cắt nhỏ hoặc trừ góc khuyết)",
+    "route": "topic/G06T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0621a2f8eb1069689c53039904d529a3cec215acdafa8fc795f36f6fa9317900",
+      "round": 1,
+      "retelling": "Để tính diện tích hình chữ L, em sẽ chia nó thành 2 hình chữ nhật rồi cộng lại cho dễ nhớ. Còn chu vi thì giống như mình đẩy hai cạnh lõm ra ngoài, nó vẫn bằng chu vi hình chữ nhật lớn ban đầu thôi ạ.",
+      "application": "Ví dụ: Cái hộp giấy dài 10cm, rộng 6cm, bị cắt mất góc 2x3cm. Diện tích là (10x6) - (2x3) = 54 cm2. Chu vi vẫn là (10+6)x2 = 32cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e0223ec056843ac3117b23840a922fe4662e15685258acee63e1abd2aac2796f",
+      "round": 1,
+      "retelling": "Để tính diện tích hình chữ L, mình cứ lấy diện tích hình lớn rồi trừ đi cái phần bị cắt mất cho nhanh. Còn chu vi thì lạ lắm, dù bị khuyết ở góc nhưng khi mình 'đẩy' các cạnh vào thì nó vẫn bằng chu vi hình chữ nhật ban đầu vì các cạnh vẫn khớp với nhau.",
+      "application": "Nếu sân là 10m x 6m, cắt góc 2m x 3m. Diện tích là (10x6)-(2x3)=54m2. Chu vi vẫn là (10+6)x2=32m. Nhầm lẫn là lấy 32-10, phải nhớ chu vi không đổi.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T09-2",
+    "kind": "math",
+    "title": "Lát gạch, Tìm kích thước từ chu vi (Tổng–Hiệu) & Diện tích lớn nhất",
+    "route": "topic/G06T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a02e25648e8b883144c5f1610e4c5e56e370a39d2d5f5d41393164e1421c78ca",
+      "round": 1,
+      "retelling": "Để tính diện tích, đầu tiên mình phải chia đôi chu vi để ra tổng của chiều dài và chiều rộng. Sau đó mình dùng công thức Tổng - Hiệu để tìm từng cạnh rồi mới nhân lại. Nếu muốn diện tích lớn nhất, mình chọn hai cạnh gần bằng nhau nhất.",
+      "application": "Ví dụ: Hình chữ nhật có chu vi 20cm, dài hơn rộng 2cm. Nửa chu vi là 10cm. Dài là (10+2):2 = 6cm, rộng là 6-2 = 4cm. Diện tích là 6x4 = 24cm2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "05000a211403ad21d885acde06d9c0a360383f87533d8f1e330e5f992bdd1252",
+      "round": 2,
+      "retelling": "Ý chính là tìm kích thước từ chu vi và tối ưu diện tích. Cách làm: Chia đôi chu vi để lấy tổng (dài + rộng), dùng công thức Tổng - Hiệu hoặc liệt kê cặp số. Vì khi tổng không đổi, hai cạnh càng gần nhau thì diện tích càng lớn.",
+      "application": "Ví dụ: Chu vi 20 cm, dài hơn rộng 2 cm. Nửa chu vi là 10 cm. Dài = (10+2):2 = 6 cm; Rộng = 6-2 = 4 cm. Diện tích là 6x4 = 24 cm². Nếu tìm diện tích lớn nhất với nửa chu vi 10, chọn cặp (4,6) cho kết quả 24.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-46",
+    "kind": "skill",
+    "title": "Thực hành vẽ tam giác đều, hình vuông và ghép lục giác đều",
+    "route": "topic/G06T09/practice/skill-6-46",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a92334cad3d01226f767751beaf15dd564bf28896a47a1ddef36b0b737c3792e",
+      "round": 2,
+      "retelling": "Ý chính là tính chu vi lục giác đều từ 6 tam giác đều ghép lại và phân biệt đường chéo các hình. Cách làm là lấy cạnh tam giác (3cm) nhân với 6. Vì lục giác đều có 6 cạnh bằng nhau.",
+      "application": "Mình thử ví dụ khác: Tam giác cạnh 2cm. Chu vi lục giác sẽ là 6 x 2 = 12 cm. Kiểm tra lại: 2+2+2+2+2+2 = 12 cm, đúng rồi! Đường chéo hình chữ nhật bằng nhau, hình thoi vuông góc, hình bình hành cắt nhau tại trung điểm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ff3e7210f51d8e2c2a853800f435d57aa6eb96f56ca558f708d0222cb52974bf",
+      "round": 1,
+      "retelling": "Để vẽ chuẩn, mình phải mở compa đúng bằng độ dài cạnh. Cái quan trọng là 6 tam giác đều chụm lại sẽ tạo thành lục giác vì tổng góc của chúng vừa đủ một vòng tròn.",
+      "application": "Mình dễ vẽ nhầm tam giác cân thay vì đều do quên mở rộng compa. Sửa bằng cách kiểm tra cả 3 cạnh đều phải bằng 3cm. Kết quả: Chu vi lục giác là 18cm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T10-0",
+    "kind": "math",
+    "title": "Hình có trục đối xứng",
+    "route": "topic/G06T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "00f7a4c38c6d506754bf9a38b516738831c43ad010f2bee15a79cc3dec8f124e",
+      "round": 1,
+      "retelling": "Trục đối xứng là khi mình gấp đôi hình lại mà hai nửa nó khít vào nhau hoàn toàn ấy ạ. Em nhớ là hình vuông có 4, còn hình chữ nhật chỉ có 2 thôi vì đường chéo của nó không khớp nhau.",
+      "application": "Em lấy cái hộp sữa hình chữ nhật. Gấp ngang và dọc thì nó khít nhau nên có 2 trục. Gấp chéo thì bị lệch nên không tính. Kết quả là 2 trục.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6eb8ddf1b43283b67ecd6202bd3a49431e128ce57ceb3665d623c75dd110839f",
+      "round": 1,
+      "retelling": "Trục đối xứng là đường chia đôi hình sao cho hai nửa gấp lại là khớp nhau hoàn toàn. Hình chữ nhật chỉ có 2 trục đi qua giữa các cạnh vì đường chéo của nó không khớp nhau.",
+      "application": "Nếu em tính cả đường chéo của hình chữ nhật thành 4 trục là sai vì 10cm khác 6cm nên không chồng khít. Sửa lại: Chỉ đếm 2 đường trung điểm, kết quả là 2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T10-1",
+    "kind": "math",
+    "title": "Hình có tâm đối xứng & Ảnh đối xứng qua tâm O trên lưới ô vuông",
+    "route": "topic/G06T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2d5d6703fcd4d1f25272ae53dc405b34cafee4af41aa2234790ff5ca59903d32",
+      "round": 1,
+      "retelling": "Để biết hình có tâm đối xứng, mình tưởng tượng cắm ghim vào tâm O rồi xoay nửa vòng. Nếu nó khớp lại chỗ cũ thì là có. Khi lấy đối xứng qua O(0;0), mình chỉ cần đổi dấu cả hai số vì nó đi ngược hướng hoàn toàn.",
+      "application": "Ví dụ: Mình có cái bút chì đặt ở (2; 5). Quay qua tâm O là nó nằm ở (-2; -5). Kết quả là (-2; -5).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "724dae3bd8be05ac3c54664d6a0872a33b7ad0a4b1a274484e17b6c18643dd62",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải quay hình đúng nửa vòng (180 độ). Nếu quay xong mà nó vẫn khớp khít vào chỗ cũ thì mới là có tâm đối xứng. Vì khi quay nửa vòng, mọi thứ đều bị đảo ngược cả trên và dưới.",
+      "application": "Em dễ nhầm tam giác đều có tâm vì nó có trục đối xứng. Nhưng nếu quay 180 độ, đỉnh trên sẽ xuống dưới nên không khớp. Ví dụ: Điểm (2; 5) qua O(0;0) phải là (-2; -5). Nếu em chỉ đổi thành (-2; 5) là sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T10-2",
+    "kind": "math",
+    "title": "Phân biệt Trục – Tâm đối xứng trong thực tế & Chữ cái",
+    "route": "topic/G06T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3a977da012bc83a132d4eda0c8af6e05524f9dc1d6482d8b08d95ce7c2a1d445",
+      "round": 3,
+      "retelling": "Trục đối xứng là khi gấp đôi hình lại thì hai nửa khớp nhau hoàn toàn. Tâm đối xứng là khi xoay hình 180 độ thì nó vẫn giữ nguyên hình dạng cũ. Để phân biệt, mình phải thử cả hai cách: vừa gấp vừa xoay.",
+      "application": "Mình lấy chữ S để kiểm tra. Nếu mình gấp đôi chữ S theo chiều ngang hay dọc, hai nửa sẽ không bao giờ khớp nhau vì nét cong bị lệch. Nhưng nếu mình xoay chữ S nửa vòng tròn, nó vẫn là chữ S. Vậy chữ S chỉ có tâm đối xứng thôi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3d0b095c8f24c9cc3e2a64a0f69acd53297ddf6bc8fa99bd51bd55b2bb6b4221",
+      "round": 1,
+      "retelling": "Trục đối xứng là khi mình gấp đôi hình lại thì hai nửa khít nhau. Tâm đối xứng là khi xoay hình 180 độ mà nó vẫn giữ nguyên như cũ. Chữ N đặc biệt vì xoay là vẫn là N nhưng gấp thế nào cũng không khớp.",
+      "application": "Em hay nhầm chữ N có trục chéo. Em thử gấp giấy hình chữ N, thấy hai nét đứng lệch nhau nên biết là sai. Kết quả: N chỉ có tâm đối xứng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-53",
+    "kind": "skill",
+    "title": "Gấp giấy kiểm tra trục đối xứng, quay hình kiểm tra tâm đối xứng",
+    "route": "topic/G06T10/practice/skill-6-53",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b935f1b28ecaa424383b0df8b2bff5af0541e53d993600ef99df83df8da41363",
+      "round": 1,
+      "retelling": "Để tìm trục đối xứng, mình gấp đôi giấy, nếu hai nửa khớp nhau là có. Còn tâm đối xứng là mình lấy một điểm ở giữa, xoay nửa vòng, nếu nó vẫn nằm đúng chỗ cũ thì là có. Mình chia nhỏ ra làm từng bước cho dễ nhớ.",
+      "application": "Mình lấy cái hộp bút hình chữ nhật. Gấp đôi theo chiều dài thì khớp (có trục). Xoay ngược lại cũng khớp (có tâm). Kết quả: Hình chữ nhật có cả hai.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "33204e9e46b55db59a877f0eab5ca7251efd3b77a2af3ca9e3d04ef9613867b8",
+      "round": 1,
+      "retelling": "Trục đối xứng là đường gấp đôi làm hai nửa hình khớp nhau. Tâm đối xứng là điểm ở giữa, quay 180 độ vẫn giống cũ. Tam giác đều có 3 trục nhưng không có tâm vì quay ngược sẽ bị lộn ngược.",
+      "application": "Em vẽ hình chữ nhật, gấp đôi theo chiều dọc thấy khớp nên có trục. Quay nửa vòng thấy cũng khớp nên có tâm. Nếu em quên quay đúng 180 độ mà chỉ quay một chút thì kết quả sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T10-workshop",
+    "kind": "workshop",
+    "title": "Tìm trục đối xứng bằng gấp hình",
+    "route": "topic/G06T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a1148cf0b3586b6f902cb2f9c7b4a3c78f72f21d9998740909b3cfaa48edcb34",
+      "round": 1,
+      "retelling": "Để tìm trục đối xứng, mình phải gấp giấy sao cho hai nửa chồng khít lên nhau hoàn toàn. Nếu chỉ chia đôi diện tích mà các góc không khớp nhau thì không phải trục đối xứng đâu.",
+      "application": "Lấy cái hộp bút hình chữ nhật. Gấp chéo lại, thấy cạnh dài và ngắn lệch nhau nên không khít. Vậy đường chéo không là trục đối xứng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d1b3288bc965cb5c9d38f0c9dd2a6ff069bdd7086f965c1bedd2294277a65360",
+      "round": 1,
+      "retelling": "Để tìm trục đối xứng, mình phải gấp hình sao cho hai nửa chồng khít lên nhau hoàn toàn. Cái quan trọng là diện tích bằng nhau thôi chưa đủ, mà mọi điểm phải khớp nhau mới đúng.",
+      "application": "Mình thử gấp hình chữ nhật 4x6 theo đường chéo. Hai góc không khớp nhau nên không phải trục đối xứng. Sửa lại: Gấp qua trung điểm cạnh dài thì hai nửa khít nhau hoàn toàn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T11-0",
+    "kind": "math",
+    "title": "Điểm, đường thẳng, tia & Ba điểm thẳng hàng",
+    "route": "topic/G06T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8b870fa9fbf711e13e382117e380b606dba4b648c13f863472640d945cf3d118",
+      "round": 1,
+      "retelling": "Để làm đúng, mình phải nhớ là tia giống đèn pin, có chỗ bắt đầu. Muốn hai tia đối nhau thì chúng phải 'cùng một nhà' tức là chung gốc, rồi mới tỏa ra hai hướng ngược nhau. Nếu không chung gốc là sai ngay!",
+      "application": "Ví dụ: Vẽ 3 cái bút chì thẳng hàng A-M-B. Tia MA và MB là hai tia đối nhau vì cùng gốc M. Kết quả: Có 2 tia đối nhau.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c9a5cedeb8dc1f215e0311795bf40a16a0cd04d49e0b70c5142760d16d302e9f",
+      "round": 1,
+      "retelling": "Điểm là dấu chấm, tia như đèn pin chiếu một hướng. Muốn hai tia đối nhau thì phải có chung cái gốc và hướng ngược nhau. Nếu không chung gốc thì không gọi là đối nhau được.",
+      "application": "Cho A, B, C thẳng hàng với B ở giữa. Hai tia đối nhau gốc B là BA và BC. Nếu em ghi tia AB và BC là sai vì gốc khác nhau. Sửa lại là BA và BC.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T11-1",
+    "kind": "math",
+    "title": "Độ dài đoạn thẳng & Quan hệ điểm nằm giữa",
+    "route": "topic/G06T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "62b186ce357c282171c43e64f2e8d975bb65d494def12261012b88d052a9e1e2",
+      "round": 2,
+      "retelling": "Ý chính là khi điểm M nằm giữa A và B thì tổng hai đoạn nhỏ bằng đoạn lớn (AM + MB = AB). Cách làm là vẽ hình nháp để xác định thứ tự, sau đó lập phép tính trừ để tìm đoạn còn lại.",
+      "application": "Ví dụ: Đoạn thẳng AB dài 3 cm. Điểm C nằm giữa A và B sao cho AC = 1 cm. Vì C ở giữa nên AC + CB = AB. Vậy CB = 3 - 1 = 2 cm. Kiểm tra: 1 + 2 = 3 cm (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "99af3ca9d2014816d80d41dec23aba180fe8c600c4dd1b7ec0e17b5684c1b2e9",
+      "round": 1,
+      "retelling": "Nếu điểm C nằm giữa A và B thì đoạn AC với CB phải cộng lại bằng cả đoạn AB. Em nhớ là phải trừ đi cái đã biết để ra cái còn thiếu.",
+      "application": "Đoạn AB dài 20cm, C ở giữa, AC=8cm. Tính CB: CB = 20 - 8 = 12cm. Kiểm tra: 8 + 12 = 20 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T11-2",
+    "kind": "math",
+    "title": "Trung điểm của đoạn thẳng & Công thức tọa độ trên trục số",
+    "route": "topic/G06T11/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "40a4829f1f2b99c18e4f7d1415c0a5bf180db0f148a5132a5479a8f0c6182221",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa học xong cách tìm trung điểm. Để là trung điểm thì điểm đó phải nằm giữa và cách đều hai đầu. Ví dụ như đề cho A ở tọa độ 3 và B ở tọa độ 11. Mình tính trung điểm M bằng cách lấy tổng hai số chia đôi: (3 + 11) : 2 = 7. Vậy trung điểm M có tọa độ là 7. Mình kiểm tra lại: từ 3 đến 7 là 4 đơn vị, và từ 7 đến 11 cũng là 4 đơn vị. Vì nó nằm chính giữa nên M đúng là trung điểm!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "de3c0d718c57fd10c2b728532d6d5a90684fa79f44750a0542523f3274414d8e",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa học xong phần này nè! Để tìm trung điểm M của đoạn AB khi biết A ở 3 và B ở 11, mình chỉ cần lấy tổng hai tọa độ rồi chia đôi thôi. Cụ thể là: M = (3 + 11) : 2 = 7. Để chắc chắn mình không nhầm, mình kiểm tra lại xem: từ 3 đến 7 là cách nhau 4 đơn vị, và từ 7 đến 11 cũng là cách nhau đúng 4 đơn vị. Vì M nằm giữa và cách đều hai đầu nên 7 chính là trung điểm chuẩn luôn!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-59",
+    "kind": "skill",
+    "title": "Vẽ đoạn thẳng, kiểm tra trung điểm và đo góc 120°",
+    "route": "topic/G06T11/practice/skill-6-59",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9c00475b3ab014714fe1f05bc2129cb51aea502bf8c174135dc0571e9c09653e",
+      "round": 1,
+      "retelling": "Đầu tiên mình tính tổng độ dài AC bằng cách cộng AB với BC lại. Sau đó lấy tổng đó chia đôi để tìm trung điểm M. Vì trung điểm phải chia đoạn thẳng thành hai phần bằng nhau nên mình so sánh xem B có bằng nửa AC không.",
+      "application": "Ví dụ: Vẽ đoạn thẳng CD có CD=10cm. Trung điểm là 10:2=5cm. Nếu điểm E cách C là 3cm thì E không phải trung điểm. Kết quả: E không phải trung điểm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dfc44524c1a3a9ebda018a7b06c211a9c89a18ba9c17ba7447e80f8c5285074b",
+      "round": 1,
+      "retelling": "Để tính độ dài AC, mình cộng AB và BC lại. Trung điểm M là điểm chia đôi AC ra hai phần bằng nhau. Mình phải so sánh khoảng cách từ A đến B với AM để biết B có là trung điểm không. Góc nào lớn hơn 90 độ thì là góc tù.",
+      "application": "Nếu mình tính nhầm AC = 2 - 4 = -2 cm (lỗi trừ thay vì cộng), mình sẽ sửa lại bằng cách lấy AB + BC = 6 cm. Khi đó AM = 3 cm, thấy AB = 2 cm nên B không phải trung điểm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T12-0",
+    "kind": "math",
+    "title": "Khái niệm góc & Phân loại 4 loại góc",
+    "route": "topic/G06T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7b829728051fa66e6b26272ac18250c1c551e7a35b6d5d8423805720785d6b88",
+      "round": 1,
+      "retelling": "Góc là độ mở giữa hai kim đồng hồ ạ. Em nhớ là có 2 mốc: 90 độ là vuông, 180 độ là bẹt. Nhỏ hơn 90 là nhọn, lớn hơn 90 nhưng chưa tới 180 là tù.",
+      "application": "Lấy hai chiếc bút chì đặt chồng lên nhau. Nếu mở hẹp là góc nhọn (ví dụ 45 độ), mở rộng ra là góc tù (ví dụ 130 độ).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "eb8aee6035ed6ab63c29456dafb88203c06764eb7332c82f23e28bd679ea0580",
+      "round": 1,
+      "retelling": "Góc là độ mở giữa hai cạnh. Quan trọng nhất là nhớ mốc 90 độ (góc vuông) và 180 độ (góc bẹt) để làm chuẩn. Nhỏ hơn 90 là nhọn, lớn hơn 90 nhưng nhỏ hơn 180 là tù.",
+      "application": "Em hay nhầm góc 180 độ là góc tù vì nó rộng. Nhưng vì nó thẳng hàng nên là góc bẹt. Kiểm tra: 180 độ = góc bẹt. Kết quả đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T12-1",
+    "kind": "math",
+    "title": "Cách dùng thước đo góc không đọc nhầm thang",
+    "route": "topic/G06T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "92a66408f4307205b94d7b8924994b9f6b0f7c758ea5fcce5a604576c62b559f",
+      "round": 1,
+      "retelling": "Để không bị lộn, mình phải nhớ là thước có hai dãy số. Đầu tiên, đặt tâm thước vào đỉnh góc, rồi xoay cho một cạnh nằm đúng vạch số 0. Sau đó mới nhìn cạnh kia. Mình sẽ kiểm tra lại bằng mắt xem nó nhọn hay tù để chắc chắn.",
+      "application": "Ví dụ: Mình dùng cái compa vẽ góc nhọn. Khi đo, cạnh thứ hai chỉ vào số 40 và 140. Vì nó là góc nhọn (nhỏ hơn góc vuông), nên mình chọn 40 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0cae723b71287bf83485479cdfa8a8860991d3835f1a4baa47a77dd75e4696b5",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhìn xem góc đó nhọn hay tù để không bị lừa bởi hai dãy số trên thước. Vì thước có hai vòng số chạy ngược nhau, nên mình phải chọn vòng số bắt đầu từ 0 độ của cạnh đầu tiên. Nếu không, mình sẽ lấy nhầm số của cái góc đối diện.",
+      "application": "Ví dụ: Đo góc nhọn mà thấy vạch 55 và 125 thì chọn 55 vì nó nhỏ hơn 90 độ. Lỗi hay mắc là đọc nhầm 60 thành 120. Cách sửa là nhìn bằng mắt trước: góc nhọn phải bé hơn góc vuông.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T12-2",
+    "kind": "math",
+    "title": "Hai góc kề bù, Chia góc theo tỉ lệ & Góc đồng vị – Hai đường song song",
+    "route": "topic/G06T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ff4895a6db7c311ee1d7caba5aa5cdb2c272b80f9ecca988bfd238922e79a274",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa đọc xong nè. Hai góc kề bù là hai góc nằm cạnh nhau và cộng lại bằng 180 độ. Đề bài cho một góc là 65 độ, nên để tìm góc còn lại, mình lấy tổng là 180 độ trừ đi góc đã biết. Kết quả là: 180 - 65 = 115 độ. Vậy góc kia bằng 115 độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3882e91ecc7d35ce89b21b620b95b2985c86a5f48a3ef5222ab4bdb9001937eb",
+      "round": 4,
+      "retelling": "Hai góc kề bù có tổng là 180 độ. Để tìm góc còn lại, lấy 180 trừ đi góc đã biết. Với góc đồng vị, nếu hai đường thẳng song song thì các góc ở vị trí tương ứng phải bằng nhau.",
+      "application": "Mình tính lại góc kề bù: 180 - 65 = 115 độ. Để kiểm tra, mình thử số nhỏ hơn là góc 20 độ, thì góc kia phải là 180 - 20 = 160 độ. Hai góc này cộng lại đúng bằng 180 độ nên mình chắc chắn là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T13-0",
+    "kind": "math",
+    "title": "Thu thập dữ liệu & Tính hợp lý của dữ liệu",
+    "route": "topic/G06T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d07b8791bd20880bb12cb01878c19ee61892ceb7a91843109e7f310007ce4dac",
+      "round": 1,
+      "retelling": "Dữ liệu có 2 loại: Số (đếm được) và Chữ (tên, màu). Phải kiểm tra xem số có vô lý không, ví dụ cao 5 mét là sai. Không được cộng chữ như số, và ô trống không phải là số 0.",
+      "application": "Ví dụ: Đếm bút của bạn. Lan (3 cái), Minh (2 cái), Hoa ('nhiều'). 'Nhiều' là vô lý vì cần số cụ thể. Kết quả: Cần hỏi lại Hoa để có số lượng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "51c4c68093a395a76a5342bcb6a82406b42adc4e9414db1dba06dda595e52d6c",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt dữ liệu số (định lượng) và dữ liệu chữ (định tính). Cách làm là rà soát các ô dữ liệu, loại bỏ những từ ngữ mơ hồ hoặc con số phi thực tế trước khi tính toán. Vì nếu dữ liệu sai định dạng thì kết quả sẽ vô nghĩa.",
+      "application": "Trong bảng của An, Bình, Chi, Dũng, mình cần hỏi lại bạn Chi vì chữ 'nhiều' không phải là số cụ thể. Nếu Chi có 3 anh chị em, mình sẽ ghi là 3 để tính tổng số anh chị em của cả nhóm là: 1 + 0 + 3 + 2 = 6.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T13-1",
+    "kind": "math",
+    "title": "Đọc biểu đồ tranh, biểu đồ cột & Biểu đồ cột kép",
+    "route": "topic/G06T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bbd7915677e4407f859c7009fa4d9d99caccf7a31064c2579428d058e12d9293",
+      "round": 2,
+      "retelling": "Ý chính là nắm vững quy ước ở chú giải trước khi tính toán. Cách làm là lấy số ký hiệu nhân với giá trị mỗi ký hiệu. Vì nếu quên nhân, kết quả sẽ bị sai hoàn toàn.",
+      "application": "Mai tự nghĩ ví dụ: Biểu đồ tranh có 1 hình sao = 2 bạn. Nhóm 1 có 4 hình sao. Số bạn là 4 x 2 = 8 bạn. Mai kiểm tra lại bằng cách đếm từng nhóm 2 bạn: 2, 4, 6, 8. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "23b01ee3eeb734696d8280987d9e02ada452bb34db24b9ed8b8d1408b0c9ebd6",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phải nhìn Chú giải trước để biết một hình hay một cột đại diện cho bao nhiêu đơn vị. Vì nếu không xem chú giải, mình sẽ đếm sai số lượng thực tế của cả biểu đồ.",
+      "application": "Lỗi hay mắc là quên nhân tỉ lệ. Ví dụ: 1 hình = 3 sách, thấy 5 hình mà ghi là 5 quyển là sai. Phải tính 5 x 3 = 15 quyển mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T13-2",
+    "kind": "math",
+    "title": "Tính tổng, Tìm nhóm thiếu & Đánh giá phạm vi dữ liệu",
+    "route": "topic/G06T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7703cafdd182c2c550df774721a48afa3d94046f31136dd7e68db4437e64497b",
+      "round": 1,
+      "retelling": "Để tính số còn thiếu, mình phải lấy tổng trừ đi những cái đã có. Vì mình hay quên nên mình chia làm 2 bước: cộng các nhóm trước rồi mới trừ. Còn kết luận thì chỉ được nói về những gì có trong bảng thôi ạ.",
+      "application": "Ví dụ: Tổng 10 bút. Nhóm A có 4, nhóm B có 3. Nhóm C = 10 - (4+3) = 3 bút. Nhóm B nhiều nhất trong bảng này.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e567eed672d8220449205b6a53d56cc62873af13b9e0666e237c1049a62dc304",
+      "round": 1,
+      "retelling": "Để tìm số vật còn thiếu, mình lấy tổng trừ đi những nhóm đã biết. Quan trọng là chỉ được kết luận dựa trên số liệu có sẵn trong bảng thôi, không được tự ý đoán mò các nhóm ngoài bảng.",
+      "application": "Nếu đề cho tổng 50, nhóm 1 có 20, nhóm 2 có 15 thì nhóm 3 là 50 - (20 + 15) = 15. Nhóm 1 nhiều nhất trong bảng chứ không phải toàn bộ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-6-67",
+    "kind": "skill",
+    "title": "Lập bảng thống kê và tính xác suất thực nghiệm tung đồng xu",
+    "route": "topic/G06T13/practice/skill-6-67",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d1e09ef52f9a4d3b2a4bdcff5d7fa2659943af2d51c2a94b66fda75c66294020",
+      "round": 2,
+      "retelling": "Để tính số lần Sấp, ta lấy tổng lượt tung trừ đi số lần Ngửa. Xác suất thực nghiệm là lấy tổng số lần Ngửa chia cho tổng số lượt tung của cả hai nhóm cộng lại.",
+      "application": "Ví dụ: Nhóm 1 có 4 Ngửa $→$ 6 Sấp. Nhóm 2 có 7 Ngửa $→$ 3 Sấp. Tổng 2 nhóm là 20 lượt, có $4 + 7 = 11$ lần Ngửa. Xác suất là $11 : 20 = 0,55$. Nhóm 3 không thể có 11 Ngửa vì chỉ tung 10 lần.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3ef3a7e50e7cad1813824ec749c1922d74803ae8f468222a2c9622393742108d",
+      "round": 2,
+      "retelling": "Ý chính là tính số lần Sấp bằng cách lấy tổng lượt trừ đi số lần Ngửa. Cách làm là: Nhóm 1 có 10 - 4 = 6 Sấp; Nhóm 2 có 10 - 7 = 3 Sấp. Xác suất gộp là (4 + 7) / (10 + 10) = 11/20 = 0,55. Vì số lần Ngửa không thể lớn hơn tổng lượt tung nên nhóm 3 không thể có 11 lần Ngửa.",
+      "application": "Nhóm 1: 4 Ngửa, 6 Sấp. Nhóm 2: 7 Ngửa, 3 Sấp. Tổng cộng: 11 Ngửa trên 20 lượt, xác suất là 55%. Nhóm 3 không thể có 11 lần Ngửa vì chỉ tung 10 lần.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T14-0",
+    "kind": "math",
+    "title": "Phép thử nghiệm, kết quả có thể & Sự kiện",
+    "route": "topic/G06T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "22339c887af8b115b067e487f82df8e19b3a510496d9720695f06f2a9e6b1af3",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt phép thử, kết quả có thể và sự kiện. Cách làm là liệt kê hết các mặt của xúc xắc trước, sau đó mới chọn ra các số thỏa mãn yêu cầu. Vì nếu không liệt kê hết sẽ dễ bị sót kết quả.",
+      "application": "Ví dụ: Tung xúc xắc 6 mặt. Tập kết quả là {1, 2, 3, 4, 5, 6}. Sự kiện 'số lớn hơn 4' gồm {5, 6}. Vì có số 5 và 6 nên đây là sự kiện có thể xảy ra.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5756023a9c677d6a6994e54dfc4ebc410c5f20e9987f4397c894e9daddc6736b",
+      "round": 1,
+      "retelling": "Phép thử là hành động mình làm, tập kết quả là tất cả những gì có thể xảy ra, còn sự kiện là cái mình đang tìm. Quan trọng là phải liệt kê đủ hết các trường hợp trước đã.",
+      "application": "Nếu gieo xúc xắc 10 mặt, kết quả là {1..10}. Sự kiện chia hết cho 3 là {3,6,9}. Nhầm lẫn: tưởng số 7 có thể xảy ra trên xúc xắc 6 mặt. Sửa: Chỉ chọn số từ 1 đến 6.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T14-1",
+    "kind": "math",
+    "title": "Công thức Xác suất thực nghiệm (Tần số tương đối) & Gộp hai đợt thử",
+    "route": "topic/G06T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "89271be92797f5f0150eb6999ff24392acc9f2dcda0fa0c0fe6aaf733711dad8",
+      "round": 1,
+      "retelling": "Xác suất là lấy số lần đúng chia cho tổng số lần làm. Khi gộp hai nhóm, mình phải cộng hết số lần đúng lại rồi mới chia cho tổng tất cả các lần thử của cả hai nhóm luôn.",
+      "application": "Ví dụ: Nhóm 1 tung 2 lần ra 1 mặt ngửa. Nhóm 2 tung 3 lần ra 2 mặt ngửa. Tổng ngửa là 1+2=3, tổng tung là 2+3=5. Kết quả là 3/5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1f46dad8a22da7a33b2d5715f17eee2924615de375d1a913454f4ad648087e84",
+      "round": 1,
+      "retelling": "Xác suất thực nghiệm là lấy số lần việc đó xảy ra chia cho tổng số lần làm thử. Khi gộp hai nhóm, mình phải cộng hết số lần xảy ra lại rồi mới chia cho tổng số lần thử của cả hai nhóm chứ không được lấy trung bình cộng.",
+      "application": "Ví dụ: Nhóm A tung 10 lần ra 2 ngửa, Nhóm B tung 20 lần ra 10 ngửa. Nếu lấy trung bình (2/10 + 10/20)/2 = 30% là sai. Đúng phải là (2+10)/(10+20) = 12/30 = 40%.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G06T14-2",
+    "kind": "math",
+    "title": "Ý nghĩa xác suất thực nghiệm, Ước lượng & Bổ sung lượt thử",
+    "route": "topic/G06T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b87823eb099325e73ec0aa385b4ab1144eea61c91472c529eae4a2096f6dbd70",
+      "round": 4,
+      "retelling": "Để tỉ lệ đỏ đạt một nửa, mình phải làm cho số lần đỏ bằng với số lần không đỏ vì số lần không đỏ là cố định. Cách làm là lấy số lần không đỏ trừ đi số lần đỏ hiện có để biết cần thêm bao nhiêu lượt.",
+      "application": "Đã quay 24 lần, có 8 lần đỏ, vậy có 16 lần không đỏ. Để tỉ lệ đỏ là 1/2, mình cần có tổng cộng 16 lần đỏ. Vì đã có 8 lần đỏ nên cần quay thêm ít nhất 8 lượt nữa (với điều kiện cả 8 lượt này đều là đỏ). Kiểm tra lại: Tổng số lần đỏ là 8 + 8 = 16, tổng số lần quay là 24 + 8 = 32. Tỉ lệ là 16/32 = 1/2, hoàn toàn chính xác.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bec4fa1c289828849f0d42d519bde1e00f0053802e5d6c472d175e1b6be29637",
+      "round": 4,
+      "retelling": "Để tỉ lệ đỏ đạt một nửa, mình phải giữ nguyên số lần không đỏ là 16 và làm cho số lần đỏ cũng bằng 16. Cách làm là lấy 16 trừ đi 8 lần đỏ đã có để tìm số lượt cần thêm.",
+      "application": "Đề bài cho 24 lần, có 8 lần đỏ nên có 16 lần không đỏ. Để tỉ lệ đỏ là 1/2, tổng số lần đỏ phải bằng 16. Vậy mình cần thêm ít nhất 16 - 8 = 8 lượt quay nữa. Kiểm tra lại: (8 + 8) / (24 + 8) = 16/32 = 1/2. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-0-0",
+    "kind": "logic",
+    "title": "Hai đèn vừa cùng chớp. Khi nào chúng cùng chớp tiếp?",
+    "route": "reasoning/6/0",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "053f0c9a33db37106f0a4679035a895a70216e0e50c34a4d41d5eff5173da5a8",
+      "round": 2,
+      "retelling": "Ý chính là tìm thời gian chung nhỏ nhất (BCNN) của chu kỳ hai đèn. Cách làm là liệt kê các mốc thời gian chớp của từng đèn rồi tìm số đầu tiên xuất hiện ở cả hai hàng. Vì mỗi đèn có nhịp riêng, chỉ khi thời gian chia hết cho cả 6 và 10 thì chúng mới cùng chớp.",
+      "application": "Ví dụ khác: Đèn C chớp mỗi 2 giây, đèn D mỗi 4 giây. Liệt kê: C (2, 4, 6...), D (4, 8...). Số 4 là số chung nhỏ nhất. Vậy sau 4 giây chúng cùng chớp. Kiểm tra: 4 chia hết cho 2 và 4 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5f4d891f55a50c78ae0ef84c9eac8eba8aefbd370e430dbd1d6b6e97f3a7f01a",
+      "round": 2,
+      "retelling": "Để tìm thời điểm hai đèn cùng chớp, ta cần tìm số giây nhỏ nhất chia hết cho cả chu kỳ của đèn A (6 giây) và đèn B (10 giây). Đó chính là BCNN(6, 10). Sau khi tìm được BCNN, ta lấy tổng thời gian chia cho kết quả này để biết số lần cùng chớp.",
+      "application": "Hai đèn cùng chớp sau 30 giây vì 30 là số nhỏ nhất chia hết cho cả 6 và 10. Trong 90 giây, chúng cùng chớp tại các giây: 30, 60, 90. Vậy có 3 lần.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-0-1",
+    "kind": "logic",
+    "title": "Ô nào có lại đúng hình và màu ban đầu?",
+    "route": "reasoning/6/0",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "b2efd57f29e9cda500c76f5e9f677ade3760d2dd8c550be29cc73526336c6342",
+      "round": 4,
+      "retelling": "Để tìm ô có ngôi sao đỏ tiếp theo sau ô 1, mình cần tìm số bước nhảy sao cho cả màu và hình đều lặp lại. Màu đỏ lặp lại sau mỗi 2 ô, hình ngôi sao lặp lại sau mỗi 3 ô. Số bước nhảy phải chia hết cho cả 2 và 3.",
+      "application": "Mình lập hai hàng số: Ô màu đỏ là 1, 3, 5, 7... Ô có ngôi sao là 1, 4, 7... Từ ô 1 đến ô 7, mình lấy 7 - 1 = 6 bước. Số 6 chia hết cho 2 (màu) và chia hết cho 3 (hình), nên ô 7 chắc chắn là ngôi sao đỏ. Thử lại: 1 + 2 + 2 + 2 = 7; 1 + 3 + 3 = 7. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b72dc2e0ed72e03e606b1fe8a49a2a3d7900ad0808cb61da6fd10207201870f3",
+      "round": 4,
+      "retelling": "Tìm ô có ngôi sao đỏ đầu tiên sau ô 1 bằng cách tìm số bước nhảy chia hết cho cả chu kỳ màu (2) và chu kỳ hình (3). Vì vậy, số bước nhảy phải là bội số chung nhỏ nhất của 2 và 3 là 6.",
+      "application": "Ô đỏ là: 1, 3, 5, 7... Ô có sao là: 1, 4, 7... Ô 7 là ô tiếp theo có ngôi sao đỏ. Từ ô 1 đến ô 7 là 7 - 1 = 6 bước. Số 6 chia hết cho 2 (màu) và 3 (hình). Thử lại: 1 + 6 = 7. Đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-0-2",
+    "kind": "logic",
+    "title": "Nếu hai xe đến bến lần đầu vào hai lúc khác nhau",
+    "route": "reasoning/6/0",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "3bd0ce80575cb84336dc1278a260750421d1a97ac51e68ba6502dbe65ae4b513",
+      "round": 10,
+      "question": "Em đổi sang lịch sau. Xe A từ phút 2, cứ 3 phút đến một lần. B từ phút 5, cứ 6 phút đến một lần. Liệt kê hai hàng giờ đến hết phút 17. Dò từng chuyến B, ghi tất cả lần cả hai cùng đến theo thứ tự và giải thích vì sao em chọn lần thứ hai. Đếm riêng số khoảng chờ và số chuyến của A tính từ lúc bắt đầu tới hết phút 17.",
+      "retelling": "Mình sẽ liệt kê thời gian xe A và B đến bến theo từng bước. Cách làm là viết ra các mốc thời gian rồi so sánh để tìm điểm chung vì việc này giúp mình không bị sót chuyến.",
+      "application": "Tuyến A (cứ 3 phút): 2, 5, 8, 11, 14, 17. Tuyến B (cứ 6 phút): 5, 11, 17. So sánh: - Phút 5: Cả A và B đều có xe (Lần 1). - Phút 11: Cả A và B đều có xe (Lần 2). - Phút 17: Cả A và B đều có xe (Lần 3). Kết quả: Hai lần đầu cùng đến là phút 5 và phút 11. Giải thích lần thứ hai: Tại phút 11, xe A đã đi được 11 - 2 = 9 phút (đúng 3 khoảng chờ 3 phút). Xe B đã đi được 11 - 5 = 6 phút (đúng 1 khoảng chờ 6 phút). Vì cả hai đều khớp với khoảng cách của mình nên đây là lần thứ hai. Số chuyến xe A từ phút 2 đến phút 17: Có 6 chuyến (tính cả chuyến đầu).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1d70c7a43ae8fb8c989e82ae26ef23f734c6fb2c1682b7ed94cb5c17415084ac",
+      "round": 10,
+      "question": "Em đổi sang lịch sau. Xe A từ phút 2, cứ 3 phút đến một lần. B từ phút 5, cứ 6 phút đến một lần. Liệt kê hai hàng giờ đến hết phút 17. Dò từng chuyến B, ghi tất cả lần cả hai cùng đến theo thứ tự và giải thích vì sao em chọn lần thứ hai. Đếm riêng số khoảng chờ và số chuyến của A tính từ lúc bắt đầu tới hết phút 17.",
+      "retelling": "Để giải bài này, mình sẽ liệt kê các mốc thời gian xe đến của cả hai tuyến rồi so sánh. Cách này giúp mình tránh nhầm lẫn vì có thể thấy rõ chuyến nào trùng nhau và đó là lần thứ mấy.",
+      "application": "Xe A: 2, 5, 8, 11, 14, 17. Xe B: 5, 11, 17. Dò từng chuyến của B: Phút 5 có A (lần 1), phút 11 có A (lần 2), phút 17 có A (lần 3). Vậy hai xe cùng đến ở phút 5, 11 và 17. Mình chọn lần thứ hai là phút 11 vì đó là mốc thời gian thứ hai mà cả hai xe cùng xuất hiện trên danh sách. Tính cho xe A: Từ phút 2 đến phút 17 là 15 phút. Số khoảng chờ là 15 : 3 = 5 khoảng. Tổng số chuyến của A là 5 + 1 = 6 chuyến.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-1-0",
+    "kind": "logic",
+    "title": "Chọn đúng nhóm rồi kiểm tra lời khẳng định",
+    "route": "reasoning/6/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6ac3983f53b401f4652145bd3931a92da2a2c1e311679b0b6dcd590378bbaada",
+      "round": 2,
+      "retelling": "Ý chính là tìm một số chia hết cho 3 nhưng không chia hết cho 9 để bác bỏ khẳng định. Cách làm là liệt kê các số chia hết cho 3 (3, 6, 9...) rồi kiểm tra từng số với phép chia cho 9. Vì nếu chỉ cần một số không thỏa mãn là khẳng định sai.",
+      "application": "Em chọn số 6. Vì 6 chia hết cho 3 (6 : 3 = 2) nhưng 6 không chia hết cho 9 (6 : 9 dư 6). Vậy câu nói 'Mọi số chia hết cho 3 đều chia hết cho 9' là sai.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "206e578327d131448620b80c5d6e4561cb632843317e3faf5b0fa6e94a7b4174",
+      "round": 2,
+      "retelling": "Ý chính là kiểm tra tính đúng đắn của khẳng định bằng phản ví dụ. Cách làm là chọn số chia hết cho 3 nhưng không chia hết cho 9. Vì nếu tìm được một số như vậy, khẳng định 'mọi bội của 3 đều là bội của 9' sẽ bị sai.",
+      "application": "Xét số 6. Ta có 6 : 3 = 2 (chia hết), nên 6 là bội của 3. Nhưng 6 : 9 = 0 dư 6, nên 6 không phải bội của 9. Vì 6 là bội của 3 nhưng không là bội của 9, nên khẳng định trên là sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-1-1",
+    "kind": "logic",
+    "title": "Chọn ví dụ theo điều cần kiểm tra",
+    "route": "reasoning/6/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8e6827cb5499967c2ef729b71019b3ba847caa0fbbef18d3e52d9d12797f2274",
+      "round": 2,
+      "retelling": "Để bác bỏ một khẳng định 'mọi', ta cần tìm ít nhất một trường hợp không đúng (ngoại lệ). Cách làm là thử các nhóm số: số âm, số 0, số 1 và số lớn hơn 1 để xem kết quả nào khác biệt.",
+      "application": "An nói bình phương mọi số nguyên đều lớn hơn chính nó. Em thử số 0: 0² = 0 (không lớn hơn 0). Thử số 1: 1² = 1 (không lớn hơn 1). Với số âm như -2, (-2)² = 4 > -2 (đúng). Với số lớn hơn 1 như 3, 3² = 9 > 3 (đúng). Vậy có 2 ngoại lệ là 0 và 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "122d5ca8b5a4c2eae5ef8d1cbbc71f5768a6ebbb107d4e257faa92ac69999309",
+      "round": 2,
+      "retelling": "Ý chính là bác bỏ khẳng định 'x² luôn lớn hơn x' bằng cách tìm phản ví dụ. Cách làm là kiểm tra các nhóm số: số âm, số dương và số 0, 1. Vì chỉ cần một trường hợp sai là đủ để phủ định toàn bộ.",
+      "application": "Ví dụ: Với x = 1, ta có 1² = 1. Vì 1 không lớn hơn 1 nên khẳng định của An sai. Với x = 0, 0² = 0 cũng là một ngoại lệ. Các số khác như -2 hay 3 đều thỏa mãn x² > x.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-1-2",
+    "kind": "logic",
+    "title": "“Có một trường hợp sai” nghĩa là gì?",
+    "route": "reasoning/6/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7b7981715acddb39e406c2a052b1e28b53de2d0eb2d14ed4841714d5614a68a7",
+      "round": 2,
+      "retelling": "Ý chính: Một khẳng định sai chỉ cần một ví dụ phản chứng là đủ. Cách làm: Tìm một cặp số nguyên tố có tổng lẻ để bác bỏ quy luật 'luôn chẵn'. Vì số 2 là số nguyên tố chẵn duy nhất, nên khi cộng với số nguyên tố lẻ khác sẽ ra số lẻ.",
+      "application": "Ví dụ: Xét số 2 và 3. Cả hai đều là số nguyên tố. Tổng 2 + 3 = 5. Vì 5 là số lẻ, nên khẳng định 'tổng hai số nguyên tố luôn chẵn' là sai.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "68143191c5d1103a322130d570d765906b6e6d13a6723cd6f826d36afa3704c9",
+      "round": 2,
+      "retelling": "Ý chính là tìm ra ngoại lệ để bác bỏ quy luật chung. Cách làm là lấy ví dụ phản chứng: tìm hai số nguyên tố mà tổng của chúng là số lẻ. Vì vậy, không thể kết luận tổng hai số nguyên tố luôn chẵn.",
+      "application": "Ví dụ: 2 và 3 là số nguyên tố. Tổng 2 + 3 = 5 (số lẻ). Vì có ít nhất một trường hợp là số lẻ nên khẳng định 'tổng luôn chẵn' là sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-2-0",
+    "kind": "logic",
+    "title": "Hai tính chất vàng nhận diện Số chính phương",
+    "route": "reasoning/6/2",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9c1bf55283f3ebc45d3905c8c1b3073f8a8cecabeb3f379c453e0e4ee1db1c27",
+      "round": 1,
+      "retelling": "Để là số chính phương, các số mũ khi phân tích phải là số chẵn. Nếu lẻ thì mình nhân thêm cho đủ. Còn chữ số tận cùng không được là 2, 3, 7, 8.",
+      "application": "Ví dụ: 12 = 2² x 3¹. Số 3 có mũ 1 (lẻ), nên nhân thêm 3. Kết quả: 12 x 3 = 36 (là 6²).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "414709a2e60548e9efb538d4f000f56f515ebd483a3993f0128f78e0cd7f51d3",
+      "round": 1,
+      "retelling": "Số chính phương là số có các số mũ đều chẵn khi phân tích ra thừa số nguyên tố. Nếu có số nào mũ lẻ thì phải nhân thêm cho đủ số mũ chẵn để biến nó thành bình phương của một số khác.",
+      "application": "Lấy 180 = 2² × 3² × 5¹. Số 5 có mũ 1 (lẻ) nên mình nhân thêm k=5. Kết quả: 180 × 5 = 900 = 30². Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-2-1",
+    "kind": "logic",
+    "title": "Kỹ thuật tách bội & lập bảng ước số cho nghiệm nguyên",
+    "route": "reasoning/6/2",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7101545ea81c5bd67f8aae53a2faa3ff3b146118c3cdfdf118893f5b03a7c6af",
+      "round": 1,
+      "retelling": "Để giải bài này, mình sẽ tách phần trên sao cho xuất hiện cái mẫu ở dưới. Vì cái mẫu luôn chia hết cho chính nó, nên cái số dư còn lại phải là số chia hết cho mẫu đó. Sau đó mình chỉ việc liệt kê ước của số dư rồi loại bỏ những số không đúng yêu cầu đề bài.",
+      "application": "Ví dụ: (3x + 5) chia hết cho (x + 1). Mình tách: 3x + 5 = 3(x + 1) + 2. Vậy x + 1 phải là ước của 2. Ước của 2 là {1, 2}. Nếu x + 1 = 1 thì x = 0; nếu x + 1 = 2 thì x = 1. Kết quả: x ∈ {0, 1}.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2158081211fdca4478324eca83bfef1ea0ecee0ed157b62fe0a8f060915380e9",
+      "round": 1,
+      "retelling": "Để giải bài này, mình phải tách cái tử số sao cho nó xuất hiện cái mẫu số. Cái quan trọng là phần dư sau khi tách phải chia hết cho mẫu đó. Vì nếu phần đầu đã chia hết rồi thì chỉ còn cái số dư thôi. Mình làm vậy để biến bài toán tìm số thành việc liệt kê các ước của số dư đó cho dễ.",
+      "application": "Ví dụ: (3n + 7) chia hết cho (n + 1). Mình tách: 3(n + 1) + 4. Vậy 4 phải chia hết cho (n + 1). Các ước của 4 là 1, 2, 4. Nếu n là số tự nhiên thì n+1 có thể bằng 1, 2, 4 nên n là 0, 1, 3. Kết quả: n ∈ {0, 1, 3}.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-2-2",
+    "kind": "logic",
+    "title": "Dùng bảng ước để tìm cặp số tự nhiên",
+    "route": "reasoning/6/2",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b50e263d5a2ad453fec1c99dfeb3713e2a1c778ac6e74d5cc2fc0ec5048d5ad8",
+      "round": 3,
+      "retelling": "Để giải bài toán này, mình biến đổi phương trình thành dạng tích (x + a)(y + b) = số nào đó. Cách làm là cộng thêm một số vào cả hai vế để có thể nhóm nhân tử chung. Vì khi đưa về dạng tích, số lượng ước là hữu hạn nên mình sẽ không bị sót nghiệm như khi thử mò.",
+      "application": "Mình tự nghĩ ví dụ: Tìm x, y tự nhiên sao cho xy + x + y = 4. Mình cộng thêm 1 vào hai vế để có (x + 1)(y + 1) = 5. Vì 5 là số nguyên tố nên chỉ có hai cặp ước là (1, 5) và (5, 1). Trừ đi 1 ở mỗi số, mình được (x, y) là (0, 4) và (4, 0). Thử lại: 0*4 + 0 + 4 = 4 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8ab31c8f4a7a4b46149fc12a4cdcd76701c75fa100021480d64afe3906709fe3",
+      "round": 2,
+      "retelling": "Ý chính là đưa phương trình về dạng tích (x+a)(y+b) = k. Cách làm là cộng thêm một số vào hai vế để phân tích thành nhân tử, sau đó liệt kê các cặp ước của k. Vì số lượng ước là hữu hạn nên ta sẽ không bỏ sót nghiệm.",
+      "application": "Ví dụ: Tìm x, y tự nhiên sao cho xy + 2x + y = 10. Ta cộng thêm 2 vào hai vế để có (x+1)(y+2) = 12. Các cặp ước của 12 là (1,12), (2,6), (3,4), (4,3), (6,2). Vì y là số tự nhiên nên y+2 ≥ 2, loại (12,1). Trừ đi các số đã cộng, ta được các cặp (x,y) là (0,10), (1,4), (2,2), (3,1), (5,0).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-3-0",
+    "kind": "logic",
+    "title": "Vì sao cần lấy thêm một vật?",
+    "route": "reasoning/6/3",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "24fdd86381894e64d721662b1dbd5f5c7b22e86bd443b7b6f055eb4b98847e9a",
+      "round": 3,
+      "retelling": "Để chắc chắn đạt yêu cầu, ta phải tính trường hợp 'xui xẻo' nhất là lấy nhiều vật nhất có thể nhưng vẫn chưa đủ số lượng cần tìm ở bất kỳ nhóm nào. Sau đó, chỉ cần lấy thêm một vật nữa, nó chắc chắn sẽ làm cho một trong các nhóm đạt đủ số lượng.",
+      "application": "Giả sử túi có 2 viên bi đỏ và 3 viên bi xanh. Cần lấy ít nhất bao nhiêu viên để chắc chắn có 2 viên cùng màu? Bước 1: Nhóm đỏ lấy tối đa 1 viên (vì chỉ cần 2 mới đủ). Bước 2: Nhóm xanh lấy tối đa 1 viên. Tổng là 1 + 1 = 2 viên. Bước 3: Lấy thêm 1 viên nữa là 3 viên. Thử lại: Nếu lấy 2 viên, có thể là 1 đỏ và 1 xanh (chưa đủ). Lấy viên thứ 3 chắc chắn sẽ là đỏ hoặc xanh, giúp ta có đủ 2 viên cùng màu.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5afafc86a3837a9275728baad13a14933171f1e88a0e0ed0adcfffab3d0501b6",
+      "round": 2,
+      "retelling": "Ý chính là tìm số lượng tối thiểu để chắc chắn có đủ số lượng yêu cầu của một loại. Cách làm là lấy số lượng tối đa của mỗi loại mà vẫn chưa đủ yêu cầu, sau đó cộng lại và thêm 1. Vì nếu lấy hết số lượng đó mà vẫn chưa đủ, thì vật tiếp theo chắc chắn sẽ làm cho một loại đạt yêu cầu.",
+      "application": "Ví dụ: Có 3 màu bút, mỗi màu có ít nhất 5 chiếc. Muốn chắc chắn có 5 chiếc cùng màu, ta lấy 4 đỏ + 4 xanh + 4 tím = 12 chiếc (vẫn chưa đủ). Lấy thêm 1 chiếc nữa là 13 chiếc. Thử lại: Với 13 chiếc, dù đen đủi nhất cũng có ít nhất một màu đạt 5 chiếc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-3-1",
+    "kind": "logic",
+    "title": "Cách tự tạo “Chuồng” cho bài Toán Số học (Sáng tạo kiểu Chuyên 10)",
+    "route": "reasoning/6/3",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "90a66c996f7836c7baeb21095e291f251351a33dadc0be43b86b89d20296f5bc",
+      "round": 3,
+      "retelling": "Để giải bài toán chọn số, mình chia các số vào các 'chuồng' sao cho mỗi chuồng chứa các số có tổng bằng một số cố định. Nếu mình chọn nhiều số hơn số lượng chuồng, chắc chắn sẽ có ít nhất một chuồng chứa đủ 2 số.",
+      "application": "Ví dụ: Từ 1 đến 6, chọn ít nhất mấy số để có 2 số tổng bằng 7? Mình chia thành 3 chuồng: {1,6}, {2,5}, {3,4}. Nếu mình chọn 4 số, chắc chắn sẽ có một cặp trong các chuồng này. Thử lại: chọn {1,2,3,4} thì không có cặp nào tổng bằng 7, nhưng chọn số thứ 5 là 5 thì cặp {2,5} xuất hiện.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a3d7da76b14bcdee25b38cde6b23971013fa3b281964e2484c049463a49bbaa7",
+      "round": 1,
+      "retelling": "Để giải bài toán chọn số, mình phải chia các số vào các 'chuồng' sao cho mỗi chuồng chứa các số tạo thành yêu cầu đề bài. Nếu lấy số thứ 11, chắc chắn sẽ có ít nhất một chuồng bị đầy (có 2 số), từ đó tạo ra cặp tổng mong muốn.",
+      "application": "Ví dụ: Chọn 3 số từ {1,2,3,4,5} để có tổng bằng 5. Chuồng là {1,4}, {2,3}. Lấy 3 số thì chắc chắn có một cặp. Kết quả: Chọn 3 số.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-3-2",
+    "kind": "logic",
+    "title": "Phiên bản tổng quát: Nhốt N chim vào k chuồng",
+    "route": "reasoning/6/3",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1a76bd725b4ab4c113682d1012729ad3a074df6c72f90309d0645bf88040d657",
+      "round": 1,
+      "retelling": "Để chia đều, mình lấy tổng chia cho số nhóm. Nếu dư ra dù chỉ một chút thôi, nghĩa là có ít nhất một nhóm phải 'gánh' thêm một con nữa nên kết quả phải là thương cộng thêm 1.",
+      "application": "Ví dụ: Có 10 cái kẹo chia cho 3 bạn. 10 : 3 = 3 dư 1. Vì dư 1 nên chắc chắn có 1 bạn có ít nhất 3 + 1 = 4 cái kẹo.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "5bda78481626af361bf6f3f23f3f6ed10b8c86d5059dfd58f67cf056a0d62a82",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải lấy số dư cộng vào thương. Vì nếu chia đều mà vẫn còn dư thì chắc chắn phải có ít nhất một nhóm nhận thêm con chim hoặc học sinh đó.",
+      "application": "Ví dụ: 10 chim vào 3 chuồng. 10 : 3 = 3 dư 1. Nếu mỗi chuồng chỉ có 3 con thì mới có 9 con, vẫn thiếu 1 con nên phải có chuồng có 4 con.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-4-0",
+    "kind": "logic",
+    "title": "Bất biến chẵn–lẻ & Bất biến tổng trên bảng số",
+    "route": "reasoning/6/4",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "472d482460d165cc99293d6bb57523ab8e8c8423f72c43f82d2740fbc917832f",
+      "round": 2,
+      "retelling": "Ý chính là tìm ra đại lượng không đổi hoặc thay đổi đều đặn sau mỗi bước. Cách làm là tính độ lệch (số mới trừ đi tổng số cũ bị xóa). Vì nếu độ lệch luôn cố định, ta chỉ cần lấy tổng ban đầu cộng hoặc trừ với độ lệch nhân số bước.",
+      "application": "Ví dụ: Bảng có 3 số {2, 3, 4}, tổng là 9. Thay (2, 3) bằng 2+3-1 = 4. Tổng mới là 4+4=8. Mỗi bước tổng giảm đúng 1. Sau 1 bước, tổng còn lại là 9 - 1 = 8. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8feab68f91372c6e7b512b709f9f10a46642587c9e9149050da232d6ee4f93e8",
+      "round": 1,
+      "retelling": "Cái quan trọng là mỗi bước thay đổi làm tổng giảm đúng 1 đơn vị vì mình bỏ đi a và b nhưng chỉ lấy lại (a+b-1). Thay vì ngồi tính từng bước dễ sai, mình chỉ cần lấy tổng đầu trừ đi số bước thực hiện.",
+      "application": "Ví dụ: Bảng có 1..5 (tổng 15). Làm 4 bước. Tổng cuối là 15 - 4 = 11. Lỗi hay mắc là quên trừ 1, tính ra 15. Cách sửa là kiểm tra: mỗi bước tổng giảm bao nhiêu?",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-4-1",
+    "kind": "logic",
+    "title": "Bất biến Tô màu bàn cờ (Phá vỡ bài toán phủ hình)",
+    "route": "reasoning/6/4",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1eca0c98812a3a6f2513e3530810940d32ec335812cde21ef309f80111035da4",
+      "round": 3,
+      "retelling": "Ý chính là dùng cách tô màu xen kẽ để kiểm tra tính khả thi của việc phủ kín. Cách làm là đếm số ô đen và trắng; vì mỗi quân domino luôn chiếm đúng một ô mỗi loại nên số lượng hai loại phải bằng nhau. Vì sao vì nếu lệch số lượng, chắc chắn sẽ dư ô.",
+      "application": "Em thử với bàn cờ 2x2 (4 ô). Giả sử có 2 ô đen, 2 ô trắng. Nếu cắt đi 1 ô trắng, còn lại 2 đen và 1 trắng. Tổng là 3 ô, nhưng vì mỗi quân domino cần 1 đen + 1 trắng nên chỉ đặt được 1 quân, dư lại 1 ô đen. Vậy không thể phủ kín.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6ff9552bbab879a34ced36814d6333d447770e65bdfd9a8e669404b1b4b063e9",
+      "round": 1,
+      "retelling": "Quan trọng là phải tô màu xen kẽ để kiểm tra số ô Đen và Trắng bằng nhau. Vì mỗi quân domino luôn chiếm một ô mỗi loại màu, nên nếu lệch màu thì không bao giờ phủ kín được.",
+      "application": "Nếu bàn cờ 4x4 mất 2 ô góc cùng màu (ví dụ cùng Trắng), còn 8 Đen và 6 Trắng. Vì 8 khác 6 nên không thể phủ hết. Cách sửa là đếm kỹ số lượng từng màu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-4-2",
+    "kind": "logic",
+    "title": "Chiến lược bội số an toàn trong trò chơi 2 người",
+    "route": "reasoning/6/4",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0581e2ffc0014b090c3703ac5b8548b9dc9e63a8849e8edf282de8d8b5f9b7e5",
+      "round": 1,
+      "retelling": "Để thắng, mình phải làm cho số viên còn lại luôn là bội của (số tối đa + 1). Đầu tiên mình tính dư, bốc hết phần dư đó đi. Sau đó, bạn bốc mấy thì mình bốc cho đủ một nhóm nữa là xong.",
+      "application": "Ví dụ: Có 12 cái kẹo, mỗi lượt bốc 1-3 cái. Bước khóa là 4. Vì 12 chia hết cho 4 nên mình đợi bạn bốc trước. Bạn bốc 1 cái, mình bốc 3 cái để còn 8 (bội của 4). Bạn bốc 2 cái, mình bốc 2 cái để còn 4. Mình thắng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dc45d9f7f1781dae6a989e3e68a7991a58ca0f281f090a2510057a3de631db8d",
+      "round": 1,
+      "retelling": "Để thắng, mình phải làm sao để số sỏi còn lại luôn là bội số của 5 (vì mỗi lượt hai đứa bốc tổng cộng được 5). Mình phải tính số dư rồi bốc hết phần dư đó ngay từ đầu.",
+      "application": "Ví dụ có 27 viên, lấy 27 chia 5 dư 2. Mình bốc 2 viên trước để còn 25. Nếu bạn bốc 2 (k=2), mình bốc 3 (5-2=3). Kết quả: 25 - 2 - 3 = 20 (vẫn là bội số của 5).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-5-0",
+    "kind": "logic",
+    "title": "Luôn đủ 2 bước: (1) Đánh giá chặn & (2) Chỉ dấu bằng",
+    "route": "reasoning/6/5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e64114f6b7635d7c0af0f64c232691a524bf19da13193f380ba9c6c8d70ac74e",
+      "round": 1,
+      "retelling": "Để tìm điểm cao nhất, mình phải làm 2 bước: Một là chặn trên (không ai vượt quá số đó), hai là tìm đúng người đạt số đó. Vì bình phương luôn lớn hơn hoặc bằng 0 nên nó sẽ trừ đi giá trị gốc. Mình chia nhỏ ra để không quên.",
+      "application": "Ví dụ: Tìm GTLN của P = 10 - (x-3)². Bước 1: (x-3)² ≥ 0 nên P ≤ 10. Bước 2: P=10 khi x=3. Vậy GTLN là 10.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "00375dae55afe88aed04ad71ff8793e739b4845c5b9fe1f3d6ead620d63cce75",
+      "round": 1,
+      "retelling": "Để tìm giá trị lớn nhất, mình phải làm hai việc: Một là chứng minh nó không thể vượt quá con số đó (như việc nói không ai trên 9 điểm), hai là phải tìm được ít nhất một bạn thực sự đạt đúng 9 điểm. Nếu thiếu một trong hai thì kết luận sẽ sai.",
+      "application": "Ví dụ: Tìm GTLN của P = 10 - (x-3)² với x nguyên. Bước 1: Vì (x-3)² >= 0 nên P <= 10. Bước 2: P=10 khi x=3 (là số nguyên). Kết quả là 10. Lỗi hay gặp là quên kiểm tra x có là số nguyên không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-5-1",
+    "kind": "logic",
+    "title": "Quy tắc “Tổng không đổi — Gần nhau tích càng lớn”",
+    "route": "reasoning/6/5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cc7945d8dab07eb3d0feafb118dbb68cf1c9d137895016ebcf5aea07ce174b50",
+      "round": 1,
+      "retelling": "Tớ hiểu là nếu cộng lại bằng một số thì chọn hai số sát nhau nhất sẽ nhân ra kết quả to nhất. Giống như chia kẹo, chia đều cho hai bạn thì mỗi người nhận được nhiều nhất ấy.",
+      "application": "Ví dụ: Có 10 cái kẹo. Chia 4 và 6 (cách nhau 2) thì 4x6=24. Chia 5 và 5 (bằng nhau) thì 5x5=25. Vậy 25 lớn hơn!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7d9f1d8bc4be8d10e47374a139eaa235ab278d54a1704e39e0b6d573543e1fa4",
+      "round": 1,
+      "retelling": "Nếu tổng không đổi thì hai số càng sát nhau tích càng to. Vì vậy mình phải chọn số sao cho hiệu của chúng là nhỏ nhất.",
+      "application": "Ví dụ: Tổng 10, lấy 4 và 6 (hiệu 2) thì 4x6=24. Nếu lấy 3 và 7 (hiệu 4) thì 3x7=21. Vậy 4x6 lớn hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-6-5-2",
+    "kind": "logic",
+    "title": "Kỹ thuật Phân bổ cực hạn cho bài toán tập số",
+    "route": "reasoning/6/5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "10fa5c85ed5f0fc9ff20fdfc70d21fb866d01761e5c050d908747b91e54ff55d",
+      "round": 1,
+      "retelling": "Để tìm số lớn nhất, mình phải làm các số còn lại thật bé thôi. Vì đề bảo 'khác nhau' và 'nguyên dương' nên mình không được chọn số 0 hay các số giống nhau.",
+      "application": "Ví dụ: Có 3 cái kẹo khác nhau, tổng là 10. Muốn 1 cái lớn nhất thì 2 cái kia là 1 và 2. Vậy cái lớn nhất là 10 - (1+2) = 7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b556b75e25eb7c08b571b98873e07d9698c53ae790bcf368dfe90618301ebc52",
+      "round": 1,
+      "retelling": "Để một số thật lớn thì mình phải làm cho các số còn lại thật bé. Vì tổng không đổi, nên muốn một bên 'khổng lồ' thì các bên kia phải 'lùn' nhất có thể. Phải nhớ là số phải khác nhau và lớn hơn 0.",
+      "application": "Ví dụ: 5 số khác nhau tổng 20. Muốn số lớn nhất? Em chọn 4 số bé nhất là 1, 2, 3, 4 (tổng 10). Số cuối là 20 - 10 = 10. Sai lầm hay mắc là lấy 1, 1, 1, 1 (sai vì không khác nhau). Sửa lại bằng cách chọn số tăng dần.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T01-0",
+    "kind": "en",
+    "title": "Bản đồ 4 thì cơ bản & Dấu hiệu thời gian (Time Markers)",
+    "route": "english-unit/EN06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "db56e212fad18dfc2489da3a915cb56013386993bfaf28a037dd6002f370a620",
+      "round": 1,
+      "retelling": "Để chia đúng động từ, mình phải tìm 'biển báo' thời gian trước. Nếu thấy 'every day' thì dùng Hiện tại đơn, thấy 'right now' là Hiện tại tiếp diễn, có 'ago' là Quá khứ đơn. Mình chia nhỏ ra: tìm dấu hiệu -> chọn thì -> chia động từ.",
+      "application": "Ví dụ với cái bút: 'I lost my pen yesterday' (Quá khứ vì có yesterday). 'I am holding a pen now' (Hiện tại tiếp diễn vì có now). Kết quả: lost và am holding.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fe0ecf98308e3858072076101d4bb5e76b3a0a742fb6a07f2d10eed8094fc81c",
+      "round": 1,
+      "retelling": "Em hiểu là khi làm bài, mình phải nhìn kỹ 'biển báo' thời gian như 'ago', 'now' hay 'every day' để chọn đúng thì. Đừng đoán mò, cứ thấy dấu hiệu là chia động từ cho đúng thôi.",
+      "application": "Lỗi hay gặp là viết 'She didn't played'. Em sửa lại thành 'She didn't play' vì sau 'didn't' phải dùng động từ nguyên mẫu. Kết quả là câu đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T01-1",
+    "kind": "en",
+    "title": "Quá khứ đơn, Quá khứ tiếp diễn với “While” & Động từ bất quy tắc",
+    "route": "english-unit/EN06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "18fe4e643cacb68843c2d086347aefcad75a44729cc20fd8287039667187e544",
+      "round": 1,
+      "retelling": "Khi dùng 'While', mình chia hành động dài là 'was/were + V-ing'. Hành động ngắn xen vào thì dùng Quá khứ đơn (V2). Với câu phủ định, mình mượn 'didn't' rồi đưa động từ về nguyên mẫu cho dễ nhớ.",
+      "application": "Ví dụ: While I was eating, a cat jumped. (Đang ăn thì mèo nhảy). Câu phủ định: I didn't write a letter. Kết quả: rang, didn't go.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "239f4f6c588c070a92e4687df4b2bb60550bc895e6259070e0b456c7b94279c1",
+      "round": 1,
+      "retelling": "Khi dùng 'While', hành động đang làm thì chia 'was/were + V-ing', hành động xen vào thì chia cột 2. Với câu phủ định, phải dùng 'didn't' rồi mới đến động từ nguyên mẫu.",
+      "application": "Lỗi hay mắc là viết 'didn't went'. Sửa lại: 'He didn't go' vì sau 'didn't' phải là động từ gốc. Kết quả: Đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T01-2",
+    "kind": "en",
+    "title": "Chiến thuật nghe phân biệt mốc thời gian (Tuần trước · Tuần này · Tuần tới)",
+    "route": "english-unit/EN06T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8f272a76f6e34ea539efcfca28b21c66934dc026fc4bb840747da071f21d05ed",
+      "round": 1,
+      "retelling": "Để không bị lừa, mình phải chia nhỏ ra: đầu tiên xem câu hỏi hỏi tuần nào. Sau đó khi nghe, mình tách riêng việc của tuần trước và tuần này ra. Cuối cùng là ghép đúng hành động với mốc thời gian đó thôi.",
+      "application": "Ví dụ: 'I bought a pen last week. I will buy a book next week.' Câu hỏi: 'When will she buy a book?' -> Next week. Kết quả: Next week.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dcea8a6daa41c4afac9eede4481aa482d724a8b051ecb09467da7b71a25ee1da",
+      "round": 1,
+      "retelling": "Khi nghe, mình phải tìm đúng hành động của câu hỏi chứ không được chọn ngày đầu tiên mình nghe thấy. Ví dụ 'When will it open?', mình phải đợi đến chữ 'open' rồi mới lấy mốc thời gian đi kèm.",
+      "application": "Câu hỏi: 'What are they doing this week?'. Nếu mình nghe thấy 'Last week we planted herbs' rồi chọn ngay 'planted herbs' là sai. Phải chọn 'testing water samples' vì nó đi với 'This week'.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T02-0",
+    "kind": "en",
+    "title": "Từ vựng biển báo, nội quy & tin nhắn ngắn (Chuẩn KET Part 1)",
+    "route": "english-unit/EN06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1fe0c89ea58555522bc589ee307134e423808d033ee926a3fbf70e50bf9daba3",
+      "round": 2,
+      "retelling": "Ý chính là hiểu biển báo ngắn gọn nhưng đầy đủ điều kiện. Cách làm: Đọc kỹ từng từ (như 'under 16', 'valid ID') và loại trừ đáp án thiếu một trong hai điều kiện. Vì biển báo thường lược bỏ chủ ngữ nên phải tự suy luận đúng đối tượng.",
+      "application": "Ví dụ: 'No dogs allowed'. Nếu thấy bạn mang gấu bông, mình vẫn được vào vì biển báo chỉ cấm chó (dogs), không cấm đồ chơi. Mình đã nhớ quy tắc này!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f03d204c80637e704b0eba932c7f4f51f8958e1011550fd96b8785b19ef2e548",
+      "round": 1,
+      "retelling": "Biển báo thường lược bỏ chủ ngữ, mình phải đọc kỹ hết các điều kiện đi kèm. Ví dụ 'Under 16' là chỉ tính đến 15 tuổi thôi. Phải phân biệt rõ 'không được làm' (mustn't) và 'không cần làm' (don't have to).",
+      "application": "Ví dụ: 'A 17-year-old student with a card'. Sai vì 17 > 16. Sửa thành: 'A 15-year-old student with a card' thì mới được giảm giá.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T02-1",
+    "kind": "en",
+    "title": "Cách đọc mục đích tin nhắn & Tính toán từ thông báo (Giờ xe · Phí trễ)",
+    "route": "english-unit/EN06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "14fc5d641e40c8897a4b72b400ab10f80d05ca1e5daa55d4cf9f8187d917841e",
+      "round": 2,
+      "retelling": "Để làm dạng này, mình cần xác định mục đích chính của tin nhắn (ví dụ: đổi giờ hay hủy buổi) và tính toán mốc thời gian hạn chót trước khi tính tiền phạt.",
+      "application": "Ví dụ: 'The bus runs every 20 minutes from 8:00.' Nếu mình đến lúc 8:35, chuyến trước là 8:30 đã qua, nên chuyến tiếp theo là 8:50. Câu tiếng Anh: 'The next bus will be at 8:50.' (Chuyến xe tiếp theo sẽ vào lúc 8:50). Mình phải cộng đúng mốc thời gian rồi mới trừ để ra số ngày trễ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "403cd39a0f08e05bd0522b8e2ff6c6cbc2031d5808426480ca94ced4e7cb6f49",
+      "round": 1,
+      "retelling": "Em hiểu là phải tìm ý chính của tin nhắn, đừng nhìn lầm từ 'moved' thành 'cancel'. Khi tính phí trễ, phải cộng ngày mượn với số ngày cho phép để ra hạn chót trước rồi mới trừ ngày trả.",
+      "application": "Ví dụ: Borrow on day 10, within 7 days. Deadline is 17. Return on 20. Late: 20-17=3 days. Fine: 3x3000=9000 VND. Em sẽ tự kẻ bảng lịch trình để không bị nhầm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T02-2",
+    "kind": "en",
+    "title": "Tránh bẫy “trùng từ khóa” (Word-spotting) khi đọc & nghe thông báo",
+    "route": "english-unit/EN06T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a7b712f7e369ac4cfeda331c6e0dd2b1a66684c79e76b32bb9bd58500c35b6f4",
+      "round": 1,
+      "retelling": "Để không bị lừa, mình phải hiểu cả câu chứ không được thấy từ giống nhau là chọn ngay. Đầu tiên, mình dịch ý chính ra tiếng Việt. Sau đó mới so sánh đáp án xem cái nào nghĩa giống vậy. Phải cẩn thận với mấy từ trái ngược như 'mở' với 'đóng' nữa.",
+      "application": "Ví dụ: Biển báo 'No dogs'. Câu tóm tắt: Không cho chó vào. Đáp án A: 'Dogs are allowed' (Sai), B: 'Pets are forbidden' (Đúng). Vì 'forbidden' là cấm, giống với 'No'. Kết quả chọn B.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3f77e0c5948f14dc1835f6e5944b738de1577c77448cd0a8ecb93fd45ada84ca",
+      "round": 1,
+      "retelling": "Mình phải hiểu cả câu chứ không được thấy từ nào giống trong đề là chọn ngay. Phải tự dịch ra tiếng Việt rồi mới so sánh đáp án.",
+      "application": "Ví dụ: 'The second floor is closed'. Nếu đề hỏi tầng nào đóng, mình chọn 'second floor' vì nó đi với 'closed', không chọn 'first floor' dù nó cũng có trong bài.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T03-0",
+    "kind": "en",
+    "title": "Phân nhóm liên từ: Nguyên nhân – Kết quả – Tương phản",
+    "route": "english-unit/EN06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f60291610aebef899c92587c02a76147784ed0e4f0a5138ceb35ab20da21dd59",
+      "round": 2,
+      "retelling": "Ý chính là phân loại liên từ theo hướng logic: Cùng chiều (Nguyên nhân - Kết quả) và Ngược chiều (Tương phản). Cách làm là xác định mối quan hệ giữa hai vế trước, sau đó nhìn dấu câu để chọn từ đúng.",
+      "application": "Vì mình hay quên, mình tự đặt ví dụ khác: 'I stayed at home because of the rain.' (Mình ở nhà vì trời mưa). Ở đây 'the rain' là cụm danh từ nên dùng 'because of'. Nếu nói 'because it rained' thì mới dùng 'because'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "50477ebf0832fbf3f3dd902edd6edda4999804924aa0da80c96948922b3c5af1",
+      "round": 1,
+      "retelling": "Liên từ là biển chỉ đường cho ý nghĩa câu. Nhóm Nguyên nhân-Kết quả đi cùng chiều, nhóm Tương phản đi ngược chiều. Phải nhìn cả nghĩa và dấu câu để chọn đúng.",
+      "application": "Sai: She studied hard; however, she won first prize. Sửa: Thay 'however' bằng 'therefore' vì học chăm dẫn đến thắng giải (cùng chiều).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T03-1",
+    "kind": "en",
+    "title": "Nối hai ý bằng “although” hoặc “because”",
+    "route": "english-unit/EN06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "eed3365f4e4353cd8a7568d92e6e80c2a421a1057682f39b97c139cac7367ba1",
+      "round": 2,
+      "retelling": "Ý chính là chọn đúng từ nối dựa trên mối quan hệ (tương phản/nguyên nhân) và cấu trúc ngữ pháp (Mệnh đề hay Cụm danh từ). Cách làm: Đọc cả hai vế, xác định ý nghĩa rồi kiểm tra xem sau chỗ trống là S+V hay danh từ. Vì tiếng Anh chỉ dùng một từ nối cho một cặp ý.",
+      "application": "Mình tự nghĩ ví dụ: 'Because of the heavy rain, we stayed home.' Ở đây mình dùng 'Because of' vì phía sau là cụm danh từ 'the heavy rain', không có động từ chia thì nên không dùng 'Because'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bbd3a9d9b8aaa28f744e9b66e00ebad55db2ec6bf8b5c6430e54c06fe8efd3d4",
+      "round": 1,
+      "retelling": "Khi dùng 'although' hay 'because', mình chỉ được chọn một cái thôi, không được dùng cả hai như tiếng Việt kiểu 'mặc dù... nhưng'. Phải nhìn xem sau nó là câu có động từ hay chỉ là cụm danh từ để chọn 'although' hay 'despite' cho đúng.",
+      "application": "Em dễ viết 'Although it rained, but they played'. Cách sửa là bỏ 'but' đi. Kết quả: 'Although it rained, they played.'",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T03-2",
+    "kind": "en",
+    "title": "Nghe hiểu quan hệ nhân quả & Tương phản (yet / even though)",
+    "route": "english-unit/EN06T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3d148eae98cbdfd3f7fa0326df98d27ed22d1441b062b2731584a3daa163f3bc",
+      "round": 2,
+      "retelling": "Để hiểu đúng quan hệ nhân quả và tương phản, mình cần chú ý các từ nối: 'so' chỉ kết quả (nguyên nhân nằm trước nó), 'yet/even though' chỉ sự đối lập (kết quả thật nằm sau chúng). Cách làm là nghe hết cả câu để không bị đánh lừa bởi thông tin phụ.",
+      "application": "Ví dụ: 'The cake was small, YET it tasted delicious.' (Bánh nhỏ nhưng vẫn rất ngon). Ở đây, dù bánh nhỏ nhưng vị vẫn ngon là ý chính. Nếu nghe 'so', ví dụ: 'It rained, SO we stayed home' thì nguyên nhân là mưa.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d09bf102accc743b3fc8e771bedae16e41631849f96fab44f669c04f04601dc8",
+      "round": 1,
+      "retelling": "Em hiểu là khi nghe thấy 'Even though' hay 'yet', mình phải chú ý vế sau vì nó mới là kết quả thật. Ví dụ: 'Even though it rained, they played' thì họ vẫn chơi. Cái quan trọng là đừng để cái khó khăn ở đầu làm mình chọn sai kết quả ở cuối.",
+      "application": "Nếu đề nói 'Even though the car was old, it ran fast', em dễ chọn 'slow'. Cách sửa là nhìn từ 'fast' ở cuối. Kết quả: Chọn 'fast'.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T04-0",
+    "kind": "en",
+    "title": "Từ lượng hóa All · Every · None · Only và cách đọc chuẩn xác",
+    "route": "english-unit/EN06T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8cda5742d4ec0e912bd22ee7134fe2bae5893dca5a7b157c3689e08a8769648a",
+      "round": 2,
+      "retelling": "Ý chính là hiểu rõ từ lượng hóa (All, None, Only) để suy luận logic 100%. Cách làm là nối các dữ kiện qua từ chung (như 'birds'). Vì nếu sai một chữ nhỏ, cả kết luận sẽ sai.",
+      "application": "Ví dụ: 'All cats are pets. No pet is a bird.' $→$ 'No cat is a bird.' (Mọi con mèo đều là thú cưng. Không con thú cưng nào là chim. Vậy không con mèo nào là chim). Em hiểu là 'cats' nằm trong nhóm 'pets', mà 'pets' bị loại khỏi nhóm 'birds' nên 'cats' cũng bị loại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "be57d0df32a40745a023b652fe277c6d3a0576d76b4561cf45ee1814e885d78b",
+      "round": 3,
+      "retelling": "Từ lượng hóa xác định phạm vi tuyệt đối. 'All' là bao trùm, 'No' là loại trừ hoàn toàn, 'Only' là điều kiện cần. Để không sai, phải suy luận từ dữ kiện cho sẵn, không tự ý thêm thông tin bên ngoài.",
+      "application": "Ví dụ: 'Only students with a pass can enter.' (Chỉ học sinh có thẻ mới được vào). Nếu Nam không có thẻ, Nam chắc chắn không được vào. Nhưng nếu Nam có thẻ, chưa chắc Nam đã được vào (vì có thể còn điều kiện khác). Vậy 'Only' là điều kiện bắt buộc để được vào, không phải cứ có thẻ là mặc định được vào.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T04-1",
+    "kind": "en",
+    "title": "“If P, then Q” cho em biết điều gì?",
+    "route": "english-unit/EN06T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bf6976d54492a901b96040213915736d8db3efcb2527f44846cb9fa8cb03a1e4",
+      "round": 1,
+      "retelling": "Nếu P thì Q nghĩa là P xảy ra thì chắc chắn có Q. Nhưng nếu P không xảy ra, mình không biết Q có hay không. Phải nhớ là 'If' chỉ nói về hướng xuôi thôi ạ.",
+      "application": "Ví dụ: 'If I eat cake, I get a stomachache.' (Nếu ăn bánh, em bị đau bụng). Nếu em không ăn bánh, em vẫn có thể đau bụng vì lý do khác. Kết quả: Not enough information.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3ac92d629f5a3390574308f4c1c6e32f24da7eaaa78d8183f17a1227e816ec5e",
+      "round": 1,
+      "retelling": "Cấu trúc 'If P, then Q' nghĩa là nếu có P thì chắc chắn có Q. Nó chỉ cho mình biết kết quả khi điều kiện xảy ra thôi, chứ không nói gì về lúc điều kiện không xảy ra cả.",
+      "application": "Ví dụ: 'If it rains, we stay home.' Nếu trời nắng, chưa chắc đã ở nhà vì có thể đi chơi. Lỗi hay mắc là nghĩ 'nắng' thì phải 'đi chơi'. Cách sửa là kiểm tra xem đề có nói gì về trường hợp ngược lại không.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T04-2",
+    "kind": "en",
+    "title": "Biểu đồ Ven (Venn Diagram) bằng tiếng Anh — Đếm không trùng lặp",
+    "route": "english-unit/EN06T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d791480f5b792b7a52ff9c4c28c6c38b63c59c51e7613aad77ff62ef9e5ad1b5",
+      "round": 3,
+      "retelling": "Để không bị đếm lặp, ta dùng công thức: Tổng = A + B - Cả hai. Vì những bạn chơi cả hai môn đều nằm trong nhóm A và nhóm B nên nếu cộng thẳng sẽ bị tính 2 lần.",
+      "application": "Ví dụ: Có 10 bạn thích đá bóng, 8 bạn thích bơi, 3 bạn chơi cả hai. Tổng số bạn là: 10 + 8 - 3 = 15 bạn. Câu tiếng Anh: 'There are 15 students in total.' (Có tổng cộng 15 học sinh). Em đã tự vẽ vòng tròn để kiểm tra lại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bbe60ff20ab6d6cd71e8595dc7ed3713150c3b41ad35c8b42dd81a35220e75a9",
+      "round": 1,
+      "retelling": "Khi tính tổng số người, mình phải trừ đi phần 'both' vì những bạn này bị đếm hai lần ở cả hai nhóm. Công thức là: Tổng = A + B - Both.",
+      "application": "Ví dụ: 10 kids like Apple, 8 like Banana, 3 like both. Tổng là 10 + 8 - 3 = 15. Lỗi hay mắc là lấy 10 + 8 = 18 là sai vì dư 3 bạn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T05-0",
+    "kind": "en",
+    "title": "Hiểu bản chất Câu bị động (Passive Voice) & Cụm từ quen thuộc",
+    "route": "english-unit/EN06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "cc9a115db9a0826c38780d11ed56c19c6b52942a9c6e5a59f2601bfbd7a0c9ad",
+      "round": 1,
+      "retelling": "Dạ, em hiểu rồi ạ. Câu chủ động là mình tự làm, còn bị động là mình 'được' hay 'bị' ai đó làm cho. Em phải nhớ là nếu cái vật không tự làm được thì phải dùng 'be + V3'. Em sẽ chia nhỏ ra: xem chủ ngữ, hỏi nó có tự làm không, rồi chọn 'is/are/was/were' cộng với động từ cột 3.",
+      "application": "Ví dụ: A cake is baked by my mom. (Cái bánh được mẹ nướng). Vì cái bánh không tự nướng được nên dùng bị động. Kết quả là 'is baked'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7014ea55bdf8160ac608bea0f3b0126e9eba4e3c33201d400556c4e4d6104f16",
+      "round": 1,
+      "retelling": "Cái quan trọng là xem ai làm việc gì. Nếu cái vật đó không tự làm được mà 'được' ai đó làm thì phải dùng bị động (be + V3). Ví dụ: 'English is spoken' vì tiếng Anh không tự nói.",
+      "application": "Lỗi hay mắc là viết 'Paper makes from wood'. Em sửa thành 'Paper is made from wood' vì giấy phải 'được làm'. Kết quả: Câu đúng ngữ pháp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T05-1",
+    "kind": "en",
+    "title": "Công thức Bị động Hiện tại đơn & Quá khứ đơn + Bảng V3 hay gặp",
+    "route": "english-unit/EN06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "243fd84041c7b33fffc57467165bb62723c13a869b562d499109a424c6337340",
+      "round": 1,
+      "retelling": "Để làm câu bị động, mình chia làm 3 bước nhỏ cho dễ nhớ: Đầu tiên lấy cái bị tác động lên đầu câu. Thứ hai chọn 'is/are' hoặc 'was/were' tùy vào số ít hay nhiều và thời gian. Cuối cùng là chuyển động từ về cột 3 (V3). Lý do phải làm vậy để nhấn mạnh vào vật bị tác động.",
+      "application": "Ví dụ: 'I eat an apple' (Hiện tại). Bước 1: Apple lên đầu. Bước 2: Apple số ít nên dùng 'is'. Bước 3: Eat thành 'eaten'. Kết quả: 'An apple is eaten by me.'",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b572a73d0b37902c55a05548f18cdf8c61ef0c7a785afe78a16fb6e79dc1fa6c",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhìn chủ ngữ mới để chọn 'is/are' hay 'was/were', rồi nhớ đổi động từ sang cột 3 (V3). Vì nếu sai cái này là cả câu bị sai luôn.",
+      "application": "Ví dụ: 'The apples were eat' là sai vì 'eat' chưa là V3. Sửa thành 'The apples were eaten'. Kết quả: Đúng cấu trúc.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T05-2",
+    "kind": "en",
+    "title": "Kỹ năng nghe câu bị động: Bắt đúng Năm (in ...) & Người làm (by ...)",
+    "route": "english-unit/EN06T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "5cb3607b61dfb359708e1fd6c6a5b25b10344467b838c5f3e1394a4141d48f99",
+      "round": 1,
+      "retelling": "Để không bị lẫn, mình sẽ chia nhỏ: cái gì xảy ra trước (built) đi với năm nào, cái gì sau (renovated) đi với năm nào. Còn ai làm thì cứ nghe sau chữ 'by'. Mình phải nhớ kỹ động từ trong câu hỏi trước đã.",
+      "application": "Ví dụ: 'The book was written in nineteen ninety-nine by Nam.' Câu hỏi: 'Who wrote it?' -> Nam. Câu hỏi: 'When was it written?' -> 1999.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1f01598a11e6ea72cde6e04c14fe015610ca923d3a7e1af9e26df48c05e93a9d",
+      "round": 1,
+      "retelling": "Khi nghe câu bị động, mình phải chú ý kỹ cái tên sau chữ 'by' để biết ai làm, còn mốc thời gian thì phải nối đúng với hành động đi kèm nó. Ví dụ: 'The mural was painted by Grade six students'. Mình phải bắt ngay 'Grade six students' là đáp án.",
+      "application": "Nếu câu hỏi 'When was it renovated?' mà mình chọn 1985 là sai vì đó là năm xây (built). Mình phải kiểm tra kỹ động từ trong câu hỏi trước khi chọn năm. Kết quả: Chọn 2010 mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T06-0",
+    "kind": "en",
+    "title": "Từ vựng bài toán Đếm & Tổ hợp bằng tiếng Anh",
+    "route": "english-unit/EN06T06/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "c253e21695186e854d399ea3900570dd137675764b22c2f238665da71a14fc39",
+      "round": 2,
+      "retelling": "Ý chính là hiểu đúng từ khóa tiếng Anh để không bị nhầm lẫn khi đếm. Cách làm là loại trừ các vị trí không thỏa mãn điều kiện (như 'neither first nor last') hoặc cố định thứ tự trước rồi mới xếp các phần tử còn lại.",
+      "application": "Ví dụ: 'A before B' với 3 việc A, B, C. Mình giữ A đứng trước B, sau đó đặt C vào 3 vị trí: C-A-B, A-C-B, A-B-C. Vậy có 3 cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9689b8d31e40264bcaaf7819e88a1d79641276a754b5f28db5c8e33e50b86d2c",
+      "round": 2,
+      "retelling": "Ý chính là hiểu đúng từ khóa tiếng Anh để không bị 'bẫy' khi đếm tổ hợp. Cách làm là phân tích kỹ cụm từ (ví dụ 'before' không phải 'next to') rồi liệt kê các trường hợp thỏa mãn.",
+      "application": "Ví dụ: Với 3 công việc A, B, C mà A trước B, ta có các thứ tự: ABC, ACB, CAB. Vì A đứng trước B nên C có thể ở giữa hoặc sau B.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T06-1",
+    "kind": "en",
+    "title": "Đếm cách xếp, ghép cặp và bỏ những cách không hợp lệ",
+    "route": "english-unit/EN06T06/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "9b879ef00462bdf0fb85362ebfe8b5e5f1f7608a079a22119fa9b2f5a96ec182",
+      "round": 6,
+      "retelling": "Bài này yêu cầu liệt kê các mã số và tính số trận đấu dựa trên điều kiện cho trước. Chúng ta cần tách riêng từng bước chọn chữ cái và chữ số để tránh nhầm lẫn.",
+      "application": "Đầu tiên, mình liệt kê các mã số nhé. Vì mã gồm một nguyên âm (A, I, O) theo sau là một số chẵn (2, 4), nên mình có: A2, A4, I2, I4, O2, O4. Tổng cộng có 6 mã. Tiếp theo là phần thi đấu giữa X, Y, Z. Bình thường có 3 cặp là XY, XZ, YZ. Nhưng vì cấm X gặp Z, nên chỉ còn 2 trận là XY và YZ. Mình không đếm hai lượt vì đề bài nói mỗi cặp chỉ gặp nhau một lần, nên XY và YX là một.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "cac8a9dc1c5970cb35ebe0c6342170e8cc9a2e61b15b23d2bcf2eb4e21647265",
+      "round": 6,
+      "retelling": "Bài này yêu cầu liệt kê các mã thỏa mãn điều kiện nguyên âm đi trước số chẵn và tính số trận đấu loại trừ một cặp. Mình cần cẩn thận không chọn nhầm số lẻ và không đếm lặp các trận đấu.",
+      "application": "Với mã gồm một chữ cái (A, I, O) và một số chẵn (2, 4), mình có các mã: A2, A4, I2, I4, O2, O4. Tổng cộng có 6 mã. Với 3 đội X, Y, Z, thông thường có 3 trận là XY, XZ, YZ. Vì cấm X gặp Z nên chỉ còn 2 trận là XY và YZ. Mình không đếm hai lượt vì đề bài nói mỗi cặp chỉ chơi một lần, nên XY và YX là một trận duy nhất.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN06T06-2",
+    "kind": "en",
+    "title": "Nghe thời gian giữa hai lần chớp đèn",
+    "route": "english-unit/EN06T06/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "de5b701ed00220b6a7f6b232d75270e164b2f175a6a60a3b795b14a4a3a5c565",
+      "round": 2,
+      "retelling": "Ý chính là tìm các mốc thời gian hai đèn cùng chớp trong khoảng cho trước. Cách làm là liệt kê các bội số của chu kỳ mỗi đèn (đèn đỏ +2s, đèn xanh +3s) rồi tìm số chung. Vì đề yêu cầu từ giây 1 nên bỏ qua giây 0.",
+      "application": "Ví dụ: Đèn đỏ chớp ở giây 2, 4, 6, 8, 10, 12. Đèn xanh chớp ở giây 3, 6, 9, 12. Hai đèn cùng chớp tại giây 6 và 12. Câu trả lời: 'At six seconds and at twelve seconds.'",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fb2964381f02dbb546ab0758d580a1b5594fcae94276cbfa30d5337d69ca1597",
+      "round": 2,
+      "retelling": "Ý chính là tìm các mốc thời gian cả hai đèn cùng chớp trong khoảng từ giây 1 đến giây 12. Cách làm là liệt kê các bội của 2 và 3, sau đó tìm số chung. Vì đề yêu cầu từ giây 1 nên ta loại bỏ giây 0.",
+      "application": "Đèn đỏ chớp ở giây: 2, 4, 6, 8, 10, 12. Đèn xanh chớp ở giây: 3, 6, 9, 12. Các mốc chung là 6 và 12. Trả lời: 'At six seconds and at twelve seconds.'",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-0",
+    "kind": "method",
+    "title": "Tìm chu kỳ chung",
+    "route": "methods/LOG-6-0",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "fdfb687a84adfbd8dce6f414ae81f73c08c68d14080dfeae6d723dc8ed15addb",
+      "round": 2,
+      "retelling": "Để tìm chu kỳ chung, mình liệt kê các mốc thời gian của từng việc rồi tìm số đầu tiên xuất hiện ở cả hai danh sách. Cách này giúp mình không bị nhầm lẫn.",
+      "application": "Ví dụ: Đèn A chớp sau 6, 12, 18, 24, 30 giây. Đèn B chớp sau 10, 20, 30 giây. Số 30 là số đầu tiên có ở cả hai hàng. Vậy sau 30 giây chúng cùng chớp. Mình thử lại: 30 chia hết cho cả 6 và 10 nên đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7e52fb98c94a4b83ca8afb572ca7b7c7c653807e7bfa397927f036e2d875bad5",
+      "round": 2,
+      "retelling": "Ý chính là tìm bội chung nhỏ nhất của hai chu kỳ. Cách làm là liệt kê các mốc thời gian của từng đèn rồi tìm số đầu tiên xuất hiện ở cả hai. Vì đây là điểm giao nhau sớm nhất của hai quy luật lặp lại.",
+      "application": "Đèn A chớp vào các giây: 6, 12, 18, 24, 30... Đèn B chớp vào các giây: 10, 20, 30... Số 30 là số đầu tiên cả hai cùng có. Vậy sau 30 giây chúng cùng chớp. Thử lại: 30 chia hết cho cả 6 và 10 nên đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-1",
+    "kind": "method",
+    "title": "Kiểm tra mệnh đề bằng phản ví dụ",
+    "route": "methods/LOG-6-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dd4a0d4438c6e328d79fd92143b681653781d7e5a04717006f7c08626b62321d",
+      "round": 1,
+      "retelling": "Để biết một câu nói 'luôn đúng' có sai không, mình phải tìm một cái tên làm đúng luật chơi nhưng kết quả lại sai. Đầu tiên mình xem nó có đúng luật không đã, rồi mới xem kết quả của nó.",
+      "application": "Ví dụ: 'Mọi con vật có 4 chân đều là chó'. Mình lấy con mèo. Nó có 4 chân (đúng luật) nhưng nó là mèo, không phải chó. Vậy câu đó sai!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "39b14d14e14a9ee65d0738966ef2f660d2659da8202fa7286178e313da7fad9d",
+      "round": 4,
+      "retelling": "Để bác bỏ mệnh đề 'Mọi bội của 3 đều là bội của 9', mình cần tìm một số vừa chia hết cho 3 nhưng không chia hết cho 9. Cách làm là chọn một số nhỏ, kiểm tra điều kiện trước rồi mới xét kết luận.",
+      "application": "Mình chọn số 6. Đầu tiên, 6 chia hết cho 3 nên nó thỏa mãn điều kiện là bội của 3. Tiếp theo, mình thử chia 6 cho 9, thấy 6 không chia hết cho 9. Vì 6 là bội của 3 nhưng không phải bội của 9, nên ví dụ này đã bác bỏ hoàn toàn khẳng định trên.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-2",
+    "kind": "method",
+    "title": "Số học nền Chuyên 10: Số chính phương & Nghiệm nguyên sơ cấp",
+    "route": "methods/LOG-6-2",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fe6f2c2550d255a6a7a1222ec26e440e90f025127fbd20dc7e2938f3b3ac1e5f",
+      "round": 1,
+      "retelling": "Để là số chính phương, các số mũ của thừa số nguyên tố phải là số chẵn. Nếu lẻ thì mình phải nhân thêm cho đủ. Ví dụ: 180 có 5 mũ 1, nên nhân thêm 5 để thành 30².",
+      "application": "Lấy 20 = 2² × 5. Số 5 có mũ 1 (lẻ), nên nhân thêm 5 được 100 (10²). Vậy k=5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d56a3d7f927bc88f6ba31f1f23f99b4db8c8f5acc00d1afd1c6f653180fecc2b",
+      "round": 1,
+      "retelling": "Số chính phương là số khi phân tích ra thừa số nguyên tố thì các số mũ đều phải là số chẵn. Vì sao? Vì nếu có số mũ lẻ, nó sẽ không thể viết dưới dạng bình phương của một số nguyên được.",
+      "application": "Với 180 = 2² × 3² × 5, thừa số 5 có mũ 1 (lẻ). Em dễ nhầm là 180 đã là số chính phương. Cách sửa: Nhân thêm 5 để thành 2² × 3² × 5², kết quả là 30² = 900.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-3",
+    "kind": "method",
+    "title": "Nguyên lý Dirichlet (Chuồng chim bồ câu · Nền Chuyên 10)",
+    "route": "methods/LOG-6-3",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7f61d387fb865942a9856976a49bf3478f66a6608e88ca7757b61ddb4b7b9347",
+      "round": 5,
+      "application": "Để chắc chắn có ít nhất 2 viên cùng màu, mình phải nghĩ đến trường hợp đen đủi nhất là mỗi lần bốc đều ra màu khác nhau. Vì có 3 màu (đỏ, xanh, vàng), mình bốc 3 viên đầu tiên có thể là 3 màu khác nhau hoàn toàn. Đến viên thứ 4, nó bắt buộc phải trùng với một trong ba màu đã lấy trước đó. Vậy mình cần bốc ít nhất 4 viên để chắc chắn có 2 viên cùng màu.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "897caf05d71d253f373baac4cec938b48055a06767a9aa12393c7f3a29d413b8",
+      "round": 4,
+      "retelling": "Ý chính là tìm số bút tối thiểu để chắc chắn có ít nhất một màu có 4 chiếc. Cách làm là lấy số lượng tối đa của mỗi màu mà vẫn chưa đủ 4 chiếc (tức là mỗi màu lấy 3 chiếc), sau đó cộng thêm 1.",
+      "application": "Có 3 màu bút. Để không có màu nào đủ 4 chiếc, mình lấy mỗi màu 3 chiếc, tổng là 3 x 3 = 9 chiếc. Lấy thêm chiếc thứ 10 chắc chắn sẽ có một màu có đủ 4 chiếc. Kiểm tra: nếu lấy 9 chiếc, mỗi màu đều có 3 chiếc nên chưa đủ. Vậy 10 là số đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-4",
+    "kind": "method",
+    "title": "Bất biến, Chẵn–lẻ & Chiến lược trò chơi (Nền Chuyên 10)",
+    "route": "methods/LOG-6-4",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "700454fed2d8e7aa8751732e3fe64cd732bc8ef03838e66a83ec878ec52541ed",
+      "round": 3,
+      "retelling": "Tìm đại lượng không đổi là chìa khóa để giải bài toán biến đổi nhiều bước. Trong trò chơi bốc sỏi, mình cần giữ tổng mỗi lượt bằng (số ít nhất + số nhiều nhất) để kiểm soát số dư. Cách làm là tính tổng thay đổi sau mỗi bước để xem nó có cố định hay không.",
+      "application": "Ví dụ: Thay hai số a và b bằng a + b - 1. Giả sử ban đầu có 5 và 3, tổng là 8. Sau khi thay, ta có (5 + 3 - 1) = 7. Tổng giảm đúng 1 đơn vị. Nếu làm lại với 2 và 4, tổng là 6, sau khi thay thành 5, tổng vẫn giảm đúng 1. Vậy mỗi bước tổng luôn giảm 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1fe66d2d4d9636b4fc9d0cfd89fa5928e98d4b9f81f7cd2ef8cef7e3c03ea7d0",
+      "round": 2,
+      "retelling": "Ý chính là tìm đại lượng bất biến. Cách làm là tính sự thay đổi của tổng sau mỗi bước. Vì mỗi lần thay $a$ và $b$ bằng $a+b-1$, tổng mới sẽ là $(a+b-1)$, tức là giảm đi đúng 1 đơn vị so với tổng cũ.",
+      "application": "Ví dụ: Cho $a=2, b=3$, tổng là 5. Thay bằng $a+b-1 = 4$. Tổng giảm từ 5 xuống 4 (giảm 1). Nếu thay tiếp, tổng sẽ là 3. Vậy sau mỗi bước, tổng luôn giảm 1 đơn vị.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-6-5",
+    "kind": "method",
+    "title": "Cực trị rời rạc & Đánh giá chặn (Nền Chuyên 10)",
+    "route": "methods/LOG-6-5",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "76eb3c59f07f2911ee01678007fa3ca192a281c65c1f70a092f07d78b6aa46fc",
+      "round": 1,
+      "retelling": "Để tìm số lớn nhất hay nhỏ nhất, mình phải làm hai bước: đầu tiên là dùng cái bình phương luôn lớn hơn hoặc bằng 0 để chặn lại, sau đó phải chỉ rõ khi nào nó bằng đúng số đó.",
+      "application": "Ví dụ với A = (x-1)² + 5. Vì (x-1)² ≥ 0 nên A ≥ 5. Khi x=1 thì A=5. Vậy GTNN là 5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3a87d92eabcc609e8441f8be8dfa036ebae28441672aebf261ded9a32147cef6",
+      "round": 1,
+      "retelling": "Để tìm cực trị, mình phải dùng cái bình phương luôn lớn hơn hoặc bằng 0 để chặn giá trị lại. Quan trọng là phải tìm được số cụ thể để bằng dấu bằng đó thì mới đúng.",
+      "application": "Ví dụ: $A = (x-4)^2 + 7$. Vì $(x-4)^2 \\ge 0$ nên $A \\ge 7$. Khi $x=4$, $A=7$. Lỗi hay mắc là quên không ghi $x=4$. Sửa lại là phải ghi rõ điều kiện để kết quả là 7.",
+      "unresolved": ""
+    }
+  }
+]

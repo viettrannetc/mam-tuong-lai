@@ -65,6 +65,7 @@ const firstTask = {
  '11-97':'Trên mặt sàn lấy H(0,0), B(3,0), D(3,4). Dựng A cao 4 đơn vị ngay trên H. Chứng minh BD vuông góc với AB.',
 };
 const firstMethod = {
+ '2-1':'Trong 406, hàng chục là 0 nhưng hàng đơn vị là 6 nên đọc “bốn trăm linh sáu”. Trong 460, 6 là số chục. Em đọc “bốn trăm sáu mươi”.',
  '1-3':'Đếm 5 quả ở hàng thứ nhất. Đếm tiếp hai quả ở hàng dưới, mỗi lần chỉ vào một quả.',
  '1-8':'Vẽ 6 chấm cho 6 bạn có sẵn. Khoanh riêng 3 chấm mới rồi đếm cả hai nhóm.',
  '3-10':'Bắt đầu bằng 2 × 4. Mỗi khi số nhóm tăng thêm 1, tích tăng thêm 4.',
@@ -113,6 +114,8 @@ function attach(root, key, grade, source, {after, audio, focus=[], skill=false}=
   for(const img of media) illustrations.append(img.cloneNode(false));
   find('.reader-controls').before(illustrations);
  }
+ const examplePicture=root.querySelector('.math-sketch')?.cloneNode(true);
+ if(examplePicture)find('.reader-controls').before(examplePicture);
  const audioHome=audio?.parentNode;
  const audioAnchor=audio?.nextSibling;
  const sectionsMenu=find('[data-reading-section]');
@@ -133,6 +136,7 @@ function attach(root, key, grade, source, {after, audio, focus=[], skill=false}=
   next.disabled=pos===pages.length-1;
   next.textContent=next.disabled?'Đã đến cuối':pos===0?'Gợi ý':pos===1?(skill?'Xem cách làm':'Đối chiếu'):pos===2?'Đọc tiếp bài':'Tiếp';
   illustrations.hidden=pos<3;
+  if(examplePicture)examplePicture.hidden=label!=='Ví dụ';
   if (audio) audio.hidden=pos<2 && key.endsWith('-2') && !listening56[key.slice(0,-2)];
   if (next.disabled && document.activeElement===document.body)full.focus({preventScroll:true});
   const r=box.getBoundingClientRect();

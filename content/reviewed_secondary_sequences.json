@@ -591,7 +591,7 @@
     "Chuyên đề · Tìm tuyến đi trong mạng đường",
     "Bước 1: So sánh tổng trọng số các đường đi từ A tới D để tìm đường ngắn nhất.\nBước 2: Kiểm tra bậc các đỉnh để tìm đường đi Euler (đi qua mỗi CẠNH đúng 1 lần; chỉ tồn tại khi có 0 hoặc 2 đỉnh bậc lẻ).\nBước 3: Tìm chu trình Hamilton (thăm mỗi ĐỈNH đúng 1 lần rồi quay về điểm xuất phát).",
     "1. Cho đồ thị vô hướng có trọng số: AB = 2, BC = 2, CD = 2, DA = 8, AC = 3. Tìm đường đi ngắn nhất từ A tới D.\n2. Chỉ ra một đường đi Euler (đi qua mọi cạnh đúng 1 lần) và một chu trình Hamilton (thăm mọi đỉnh đúng 1 lần).\n3. Nêu sự khác biệt về bản chất giữa đường đi Euler và chu trình Hamilton.",
-    "1. So các tuyến A → D: A–C–D dài 3 + 2 = 5 (ngắn nhất), A–B–C–D dài 6, A–D dài 8 ⇒ Đường ngắn nhất là A–C–D (độ dài 5).\n2. Đỉnh A và C có bậc lẻ (3), B và D bậc chẵn (2) ⇒ đường Euler đi từ A đến C: A–B–C–D–A–C. Chu trình Hamilton: A–B–C–D–A.\n3. Đường Euler tối ưu theo CẠNH (mỗi cạnh 1 lần, đỉnh có thể lặp); chu trình Hamilton tối ưu theo ĐỈNH (mỗi đỉnh 1 lần, không bắt buộc đi hết mọi cạnh)."
+    "1. So các tuyến A → D: A–C–D dài 3 + 2 = 5 (ngắn nhất), A–B–C–D dài 6, A–D dài 8 ⇒ Đường ngắn nhất là A–C–D (độ dài 5).\n2. Đỉnh A và C có bậc lẻ (3), B và D bậc chẵn (2) ⇒ đường Euler đi từ A đến C: A–B–C–D–A–C. Chu trình Hamilton: A–B–C–D–A.\n3. Khi tìm đường ngắn nhất, em so tổng độ dài, kể cả đường đi thẳng nếu có. Đường Euler phải dùng mỗi cạnh đúng một lần, có thể qua lại một đỉnh. Chu trình Hamilton phải ghé mỗi đỉnh đúng một lần trước khi về nơi xuất phát. Nó có thể bỏ qua cạnh AC."
   ],
   [
     "12",
@@ -672,7 +672,7 @@
     "Chuyên đề · Từ các lượt thử đến phân bố",
     "Bước 1: Áp dụng phân bố nhị thức B(n = 3; p = 0,5): P(X = k) = C₃ᵏ·(0,5)³ cho k = 0, 1, 2, 3.\nBước 2: Tính kỳ vọng E(X) = np, phương sai V(X) = np(1 − p) và độ lệch chuẩn σ = √V(X).\nBước 3: Diễn giải ý nghĩa trung bình dài hạn của kỳ vọng và dự đoán cho 100 lượt chơi.",
     "1. Tung 3 đồng xu cân đối độc lập. Lập bảng phân bố xác suất của số mặt ngửa X.\n2. Tính kỳ vọng E(X), phương sai V(X), độ lệch chuẩn σ và giải thích ý nghĩa con số E(X) = 1,5.\n3. Dự đoán số lượt xuất hiện ít nhất 2 mặt ngửa trong 100 lượt chơi.",
-    "1. P(X = 0) = 1/8; P(X = 1) = 3/8; P(X = 2) = 3/8; P(X = 3) = 1/8 (tổng = 1).\n2. E(X) = 3·0,5 = 1,5; V(X) = 3·0,5·0,5 = 0,75; σ = √0,75 ≈ 0,866. Kỳ vọng 1,5 là số mặt ngửa trung bình dài hạn qua nhiều lượt tung (không có lượt đơn lẻ nào ra 1,5 mặt ngửa).\n3. P(X ≥ 2) = 3/8 + 1/8 = 1/2 ⇒ trong 100 lượt chơi, kỳ vọng khoảng 100 × 1/2 = 50 lượt có ít nhất 2 mặt ngửa."
+    "1. P(X = 0) = 1/8; P(X = 1) = 3/8; P(X = 2) = 3/8; P(X = 3) = 1/8 (tổng = 1).\n2. E(X) = 3·0,5 = 1,5; V(X) = 3·0,5·0,5 = 0,75; σ = √0,75 ≈ 0,866. Một lượt tung ba đồng xu có thể được 0, 1, 2 hoặc 3 mặt ngửa. Ví dụ, một lượt toàn sấp và một lượt toàn ngửa cho trung bình (0 + 3) : 2 = 1,5. Khi chơi rất nhiều lượt độc lập, số mặt ngửa trung bình mỗi lượt có xu hướng gần 1,5.\n3. P(X ≥ 2) = 3/8 + 1/8 = 1/2 ⇒ trong 100 lượt chơi, kỳ vọng khoảng 100 × 1/2 = 50 lượt có ít nhất 2 mặt ngửa."
   ],
   [
     "12",

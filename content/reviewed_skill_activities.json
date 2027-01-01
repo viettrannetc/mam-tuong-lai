@@ -152,9 +152,9 @@
     [
       "1",
       "Đổi giữa số và cách đọc",
-      "Đọc từng hàng trăm, chục, đơn vị. Hàng chục bằng 0 vẫn cần viết chữ số 0 ở giữa.",
+      "Nhìn lần lượt hàng trăm, chục và đơn vị. Với số có ba chữ số, nếu hàng chục là 0 và hàng đơn vị khác 0, em đọc “linh” hoặc “lẻ”. Số 0 ở cuối không đọc như vậy.",
       "Đọc 406 và 460, rồi viết “tám trăm linh ba”.",
-      "406 là bốn trăm linh sáu, 460 là bốn trăm sáu mươi, số cuối viết 803. Có thể đọc “lẻ” thay cho “linh”."
+      "406 đọc là bốn trăm linh sáu. 460 đọc là bốn trăm sáu mươi. Nếu cả hai hàng cuối đều là 0, như 400, em chỉ đọc bốn trăm. Tám trăm linh ba viết là 803."
     ],
     [
       "1",
@@ -196,7 +196,7 @@
       "Tìm hai đầu của một nhóm số",
       "So lần lượt, giữ lại số lớn nhất đã gặp. Làm lại với số nhỏ nhất.",
       "Trong 470, 407, 704, 740, số bé nhất và lớn nhất lần lượt là gì?",
-      "407 và 740. Đối chiếu trước với nhóm cùng hàng trăm."
+      "Mọi số có 4 trăm đều bé hơn số có 7 trăm. Trong nhóm 4 trăm, 407 bé hơn 470 vì 0 chục bé hơn 7 chục. Trong nhóm 7 trăm, 740 lớn hơn 704 vì 4 chục lớn hơn 0 chục. Vậy số bé nhất là 407 và lớn nhất là 740."
     ],
     [
       "1",
@@ -342,8 +342,8 @@
       "10",
       "Đọc vạch lít",
       "Xem đơn vị trên bình trước khi đọc. Lít dùng để biểu thị dung tích hoặc lượng chất lỏng.",
-      "Đọc 15 l, rồi viết bằng số “hai trăm lít”. Hai bình chứa 3 l và 5 l có tổng bao nhiêu lít?",
-      "Mười lăm lít. Viết 200 l. Tổng là 8 l."
+      "Ba việc riêng. (1) Can ghi 15 l. Em đọc thế nào? (2) Một bể khác chứa hai trăm lít. Em viết số đo của bể bằng chữ số và đơn vị l. (3) Hai bình có 3 l và 5 l. Riêng hai bình có tất cả mấy lít?",
+      "(1) Can có 15 l, đọc là mười lăm lít. (2) Bể có hai trăm lít, viết là 200 l. (3) Hai bình có 3 l + 5 l = 8 l."
     ],
     [
       "9",

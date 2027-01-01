@@ -1,0 +1,1997 @@
+[
+  {
+    "key": "AI-10-0",
+    "kind": "ai",
+    "title": "Xác suất không phải hiểu biết chắc chắn",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "8b119d72417c55eefa98d4499c1fba6edbb4b7e41c75f3c4a734e0fac84f9248",
+      "round": 6,
+      "retelling": "Xác suất chỉ là dự đoán dựa trên dữ liệu cũ nên không thể khẳng định chắc chắn kết quả ở điều kiện mới. Việc thử nghiệm giúp ta biết được mức độ sai sót thay đổi thế nào khi môi trường biến đổi.",
+      "application": "Để kiểm tra, mình đề xuất chia ảnh thành hai nhóm: một nhóm chụp cốc và bát trong phòng sáng (điều kiện quen), nhóm kia chụp cùng món đồ đó nhưng trong phòng tối (điều kiện mới). Yếu tố giữ nguyên là góc chụp, yếu tố thay đổi là độ sáng. Cách làm là đếm số lần máy gọi sai tên ở mỗi nhóm rồi so sánh với nhau. Trước khi thử, mình có thể dự đoán là nhóm ảnh trong phòng tối sẽ có tỉ lệ lỗi cao hơn do thiếu ánh sáng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bb5b7f1a5bc52682aa57112ed0fa255a61d6f39d35d8e8949bb381ce73926ea1",
+      "round": 6,
+      "retelling": "Xác suất chỉ là dự đoán dựa trên dữ liệu cũ, không đảm bảo kết quả ở hoàn cảnh mới. Cần thử nghiệm thực tế để đo lường sự thay đổi của sai số.",
+      "application": "Để kiểm tra, mình sẽ tạo hai bộ ảnh: một bộ chụp cốc và bát trong phòng sáng (điều kiện quen) và một bộ chụp chính các món đó trong phòng tối (điều kiện mới). Giữ nguyên góc chụp để đảm bảo tính khách quan. Sau đó, mình đếm riêng số lần máy gọi sai tên ở mỗi nhóm rồi so sánh tỉ lệ lỗi giữa hai môi trường. Trước khi thử, mình có thể dự đoán là nhóm ảnh trong phòng tối sẽ có tỉ lệ lỗi cao hơn do thiếu ánh sáng làm mờ đặc điểm đồ vật.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-10-1",
+    "kind": "ai",
+    "title": "Quy trình làm việc có kiểm tra",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1d012d9719ffa0ae59212c9986f282969a7f7e6c142a33165bacdff9cd37d4dc",
+      "round": 3,
+      "retelling": "Ý chính là quy trình tự kiểm soát khi dùng AI: tìm nguồn, lập cấu trúc, tự viết, kiểm tra và đối chiếu độc lập. Cách làm là chia nhỏ bước và luôn giữ quyền kiểm chứng cuối cùng vì AI có thể sai lệch kiến thức.",
+      "application": "Em chọn chủ đề 'Quang hợp'. Bước 1: Tìm định nghĩa (Em làm). Bước 2: Lập ý chính (AI gợi ý). Bước 3: Viết đoạn văn (Em tự viết). Bước 4: Kiểm tra sự thật (Em đối chiếu sách giáo khoa). Bước 5: Chỉnh sửa (Em làm). Em đã thử viết 3 câu về lá cây, thấy AI hay nhầm lẫn giữa hô hấp và quang hợp nên em phải tự sửa lại cho đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a06e03a8273a1298f2604c29df72a2c4993e5318ee84eb8613d64a050925d5fe",
+      "round": 2,
+      "retelling": "Ý chính là xây dựng quy trình 5 bước kiểm chứng thông tin. Cách làm: Xác định nguồn, lập kế hoạch, tự viết, kiểm tra độc lập và đối chiếu. Vì AI có thể sai, cần con người kiểm soát nội dung cốt lõi.",
+      "application": "Em chọn chủ đề 'Quang hợp'. Bước 1: Tìm nguồn (Sách giáo khoa). Bước 2: Lập cấu trúc. Bước 3: Viết nháp. Bước 4: Kiểm chứng bằng Google Scholar. Bước 5: Chỉnh sửa. Em thử viết đoạn ngắn về diệp lục, thấy AI nhầm lẫn tỉ lệ hóa học, nên em đã sửa lại và nhờ anh trai kiểm tra.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-10-2",
+    "kind": "ai",
+    "title": "Thử lĩnh vực thay vì chốt nghề",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7e35a768a5fcaefcd6c43106425bffa633db0acd5fe2fa318853482227e25a3f",
+      "round": 2,
+      "retelling": "Ý chính là thử nghiệm lĩnh vực thay vì chốt nghề sớm. Cách làm: Chọn lĩnh vực (ví dụ Y sinh), học kỹ năng nền, thực hiện hoạt động 2 giờ tạo sản phẩm và xin phản hồi. Vì giúp giảm áp lực và hiểu rõ bản thân hơn.",
+      "application": "Em chọn lĩnh vực Y sinh, kỹ năng là giải thích kiến thức. Em đã tự thiết kế bài giảng về 'Cấu trúc tế bào' trong 2 giờ. Sau khi nhận xét là 'nội dung quá khó', em đã đơn giản hóa từ ngữ và vẽ sơ đồ thay vì chỉ viết chữ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "760edee55fb1ce561f2d51f81adde110d98426be43932d6e4855b0bd46c452d8",
+      "round": 1,
+      "retelling": "Thay vì chọn ngay nghề nghiệp, mình nên chọn lĩnh vực yêu thích trước rồi tập kỹ năng nền. Ví dụ: thích Y sinh thì học kiến thức sinh học cơ bản thay vì nhảy vào khám bệnh ngay. Việc này giúp mình biết mình thực sự giỏi hay đam mê cái gì.",
+      "application": "Mình chọn lĩnh vực Đồ họa, kỹ năng là vẽ cơ bản. Thay vì vẽ nhân vật phức tạp, mình thử vẽ 5 loại quả trong 2 giờ. Lỗi dễ mắc là vẽ sai tỉ lệ quả táo. Cách sửa là dùng khung hình tròn trước rồi mới vẽ chi tiết. Kết quả: quả táo trông tự nhiên hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "AI-10-3",
+    "kind": "project",
+    "title": "Nghiên cứu nhỏ có kiểm chứng",
+    "route": "ai-journey.html",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3b84b752fbd9085cf36300f419658dc548edd417ecf711ec1d6bddb0942ff33b",
+      "round": 3,
+      "retelling": "Ý chính là phân biệt tương quan và nhân quả. Cách làm là lấy ví dụ thực tế, tự giải thích và kiểm tra lại. Vì nếu nhầm lẫn giữa hai việc xảy ra cùng lúc với việc cái này gây ra cái kia sẽ dẫn đến kết luận sai.",
+      "application": "Em chọn ví dụ: 'Học sinh uống nhiều cà phê và điểm thi cao'. Cả hai cùng xảy ra nhưng chưa chắc cà phê giúp giỏi hơn. Em đã sửa lại thành: 'Cà phê giúp tỉnh táo hơn khi học'. Em nhờ mẹ xem đoạn này, mẹ bảo chỗ 'tỉnh táo' chưa rõ, em đã sửa thành 'giúp tập trung 15 phút'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "337a4f138bd99d1c2e639b71ee46c4ec2c9177720d11b0d11a136eb2fd70bf27",
+      "round": 1,
+      "retelling": "Để làm nghiên cứu nhỏ, mình phải chọn câu hỏi vừa sức rồi tìm nguồn uy tín. Quan trọng là phải tự hiểu kiến thức chứ không chỉ chép lại. Mình cần kiểm tra xem nguồn có thực sự chứng minh được kết luận hay chỉ là hai việc xảy ra cùng lúc.",
+      "application": "Câu hỏi: 'Cây trồng trong nhà có lớn nhanh hơn ngoài trời?'. Lỗi hay mắc là thấy cây ở trong nhà xanh nên bảo nó lớn nhanh hơn. Cách sửa: Kiểm tra số đo chiều cao thực tế. Kết quả: Cây ngoài trời vẫn cao hơn vì đủ nắng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T01-0",
+    "kind": "math",
+    "title": "Mệnh đề, phủ định và mệnh đề kéo theo – tương đương",
+    "route": "topic/G10T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3be707f6ecb5078c6f9e040e09b8cd4c3d724cbf09097c5f4ec4ecb0231428da",
+      "round": 1,
+      "retelling": "Để không quên, mình chia làm 3 ý: 1 là đổi 'với mọi' thành 'có ít nhất một', 2 là đổi dấu (ví dụ > thành ≤), 3 là kéo theo chỉ sai khi đầu đúng cuối sai. Làm vậy để tránh nhầm lẫn giữa phủ định và đảo.",
+      "application": "Ví dụ: 'Mọi bút trong hộp đều màu xanh'. Phủ định: 'Có ít nhất một bút không màu xanh'. Kết quả: Phủ định đúng nếu có 1 bút đỏ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7c9046497407f5eced497d8fb18f226ef7f511e8040129d1d921f7bb794c5be1",
+      "round": 1,
+      "retelling": "Mệnh đề là câu khẳng định đúng hoặc sai rõ ràng. Khi phủ định, mình phải đổi 'với mọi' thành 'tồn tại' và đảo ngược dấu của biểu thức. Quan trọng là chỉ cần một ví dụ sai là cả mệnh đề 'với mọi' bị bác bỏ.",
+      "application": "Ví dụ: P: '∀x ∈ R, x > 5'. Em dễ nhầm phủ định là '∀x, x ≤ 5'. Sửa lại là '∃x ∈ R, x ≤ 5'. Với x = 0, ta thấy 0 ≤ 5 đúng, vậy P sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T01-1",
+    "kind": "math",
+    "title": "Các phép toán tập hợp & Biểu đồ Ven",
+    "route": "topic/G10T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "51bfa9197b3f561efdcec490b996e97d4a10c278a19588e1612bf1119d5bb1b1",
+      "round": 1,
+      "retelling": "Để nhớ lâu, mình chia nhỏ ra: Giao là 'chung', Hợp là 'gom hết', Hiệu là 'lấy A bỏ B'. Công thức cộng phải trừ phần chung để không bị tính hai lần.",
+      "application": "Ví dụ: Giỏ A có {Táo, Cam}, giỏ B có {Cam, Lê}. Giao là {Cam}. Hợp là {Táo, Cam, Lê}. Hiệu A\\B là {Táo}. Kết quả đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1a30e3c1e07e52378a04ac2946d960a3882b6a9e237c492957dd2b3fc4720958",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phân biệt rõ Giao (lấy chung), Hợp (gom hết) và Hiệu (loại trừ). Phải nhớ Hiệu không đổi chỗ được vì A B khác B A. Công thức đếm phải trừ phần giao để không bị tính lặp.",
+      "application": "Cho A={1,2,3}, B={3,4}. Tính A B và B A. Kết quả: A B={1,2}, B A={4}. Em hay nhầm A B = B A nên phải kiểm tra kỹ phần tử nào thuộc A nhưng không có trong B.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T01-2",
+    "kind": "math",
+    "title": "Các tập con của R: Khoảng, đoạn, nửa khoảng trên trục số",
+    "route": "topic/G10T01/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "9e82a662dedc09b511827af842aa37ce42dbcac69666db5cc0e21e18e8375e61",
+      "round": 6,
+      "retelling": "Bài này hướng dẫn cách vẽ trục số để tìm giao, hợp và hiệu của hai tập hợp. Việc phân biệt ngoặc tròn và vuông rất quan trọng vì nó quyết định xem ta có lấy đầu mút hay không.",
+      "application": "Để giải bài này, mình vẽ hai tập A = (-2; 5] và B = [1; 7) lên trục số. - Giao A ∩ B: Phần chung của hai tập là từ 1 đến 5. Vì cả 1 và 5 đều thuộc cả hai tập nên kết quả là [1; 5]. - Hợp A ∪ B: Lấy toàn bộ từ -2 đến 7. Vì -2 không thuộc A và 7 không thuộc B nên ta dùng ngoặc tròn cho cả hai đầu, kết quả là (-2; 7). - Hiệu A − B: Lấy phần thuộc A nhưng bỏ đi phần thuộc B. Số 1 thuộc B nên phải bị loại bỏ hoàn toàn, kết quả là (-2; 1).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9bcb5f59aada9c628ee0e43808fc6d86f893433efd5cf763a1f3f98c8cfe8645",
+      "round": 6,
+      "retelling": "Phép hợp là lấy tất cả phần tử của cả hai tập hợp. Vì -2 và 7 đều không nằm trong bất kỳ tập nào nên chúng không thể thuộc kết quả.",
+      "application": "Để tìm A ∪ B, mình vẽ hai khoảng lên trục số. Tập A chạy từ -2 (không lấy) đến 5 (có lấy), tập B chạy từ 1 (có lấy) đến 7 (không lấy). Khi gộp lại, ta lấy toàn bộ phần từ -2 đến 7. Vì ở đầu -2 là ngoặc tròn và đầu 7 cũng là ngoặc tròn nên kết quả phải là (-2; 7). Hai số -2 và 7 không thuộc hợp vì chúng đều là đầu mút mở của các khoảng ban đầu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-1",
+    "kind": "skill",
+    "title": "Mệnh đề và sơ đồ tập hợp",
+    "route": "topic/G10T01/practice/skill-10-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9db13ea22c88af4433313ac3f75cde598dea3b9c679174fee301b763b41fa262",
+      "round": 2,
+      "retelling": "Ý chính là xác định tính đúng sai của mệnh đề, sử dụng sơ đồ Ven để tính toán tập hợp. Cách làm: Phủ định lượng từ, dùng công thức cộng trừ để tránh đếm lặp. Vì vậy, ta phải tách biệt rõ phần giao trước khi tính các phần còn lại.",
+      "application": "Ví dụ 1: 'n chia hết cho 4 thì n chẵn' là đúng. Đảo: 'n chẵn thì n chia hết cho 4' là sai (ví dụ n=2). Phủ định: 'Có số nguyên chia hết cho 4 mà lẻ'. Ví dụ 2: Hợp là 18+14-6=26 bạn. Chỉ nhạc là 12, chỉ vẽ là 8. Phần bù là 30-26=4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "db7be974c8cd267faf15391a2c097892a45cfef680d9554dc7c84d645512a116",
+      "round": 1,
+      "retelling": "Cái quan trọng là khi làm mệnh đề đảo phải đổi chỗ 'n chia hết cho 4' với 'n chẵn'. Phải nhớ phủ định là tìm ra trường hợp ngược lại. Với sơ đồ, phải điền phần giao trước để không bị đếm trùng số bạn.",
+      "application": "Lỗi hay mắc là lấy 18 + 14 = 32 bạn (quên trừ phần giao). Sửa bằng cách tính: 18 + 14 - 6 = 26. Ví dụ: 'If n is even, then n is divisible by 4' là mệnh đề đảo sai vì n=2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T02-0",
+    "kind": "math",
+    "title": "Bất phương trình bậc nhất hai ẩn & Cách xác định miền nghiệm",
+    "route": "topic/G10T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "198f29305b33be10c5b3f0bb4d02348ae1722167299b3711f2a1ee50110e9085",
+      "round": 1,
+      "retelling": "Để tìm miền nghiệm, mình chia làm 3 bước nhỏ: Đầu tiên là vẽ đường thẳng bằng cách thay dấu bất phương trình thành dấu bằng. Thứ hai là chọn một điểm không nằm trên đường đó để thử vào. Cuối cùng, nếu đúng thì lấy phía chứa điểm đó, nếu sai thì lấy phía ngược lại.",
+      "application": "Ví dụ: x + y < 3. Mình vẽ đường thẳng x + y = 3 qua (0,3) và (3,0) bằng nét đứt. Thử điểm (0,0): 0+0 < 3 là đúng. Vậy miền nghiệm là phía chứa gốc tọa độ.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f1676456777344414538469aa416aaa338ae4ca3c18bad76ebeb824d913c0351",
+      "round": 1,
+      "retelling": "Để tìm miền nghiệm, mình phải vẽ cái đường thẳng trước rồi chọn một điểm dễ nhất như gốc O(0;0) để thử vào bất phương trình. Nếu đúng thì lấy phía chứa điểm đó, nếu sai thì lấy phía kia. Cái này quan trọng vì nó giúp mình không bị tô nhầm vùng.",
+      "application": "Ví dụ $x - 2y ≥ 0$. Nếu thử O(0;0) sẽ ra $0 ≥ 0$ (luôn đúng), khó biết chọn bên nào. Mình đổi điểm thử thành M(1;0). Thay vào: $1 - 2(0) = 1 ≥ 0$ (Đúng). Vậy miền nghiệm là nửa mặt phẳng chứa (1;0).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T02-1",
+    "kind": "math",
+    "title": "Hệ bất phương trình bậc nhất hai ẩn & Miền đa giác nghiệm",
+    "route": "topic/G10T02/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "808d7eb929a0fdf1a61f88122e05922e3d3b13dfcf5d87272b9ff9ad4700053e",
+      "round": 3,
+      "retelling": "Miền nghiệm là phần chung của tất cả các bất phương trình. Cách làm là vẽ từng đường biên, gạch bỏ phần sai và tìm giao điểm của các đường đó để xác định đỉnh.",
+      "application": "Mình thử hệ: x ≥ 0; y ≥ 0; x + y ≤ 3; x + 2y ≤ 4. Vẽ đường x+y=3 qua (3,0) và (0,3); đường x+2y=4 qua (4,0) và (0,2). Giao điểm: (x+2y)-(x+y)=4-3 => y=1, x=2. Đỉnh là O(0,0), A(3,0), B(2,1), C(0,2). Mình kiểm tra lại: tại A(3,0), 3+2(0)=3 ≤ 4 (đúng), nên A là đỉnh.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4d23efaf18cd598b2f2f01d00fca1a396066b292cdcf4fb08f538612fba2b431",
+      "round": 3,
+      "retelling": "Để tìm đỉnh miền nghiệm, mình cần xác định giao điểm của các đường biên. Chỗ dễ sai là lấy tất cả giao điểm với trục tọa độ mà quên kiểm tra xem nó có thỏa mãn mọi bất phương trình trong hệ không.",
+      "application": "Xét hệ: x ≥ 0; y ≥ 0; x + y ≤ 4; x + 2y ≤ 6. Đường x + y = 4 qua (4,0) và (0,4). Đường x + 2y = 6 qua (6,0) và (0,3). Giao điểm: (x + 2y) - (x + y) = 6 - 4 => y = 2, suy ra x = 2. Kiểm tra: Điểm (4,0) không thỏa mãn x + 2y ≤ 6 (vì 4+0 ≤ 6 đúng, nhưng điểm (6,0) của đường kia lại vi phạm x+y≤4). Vậy các đỉnh là O(0,0), A(4,0), B(2,2), C(0,3).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T02-2",
+    "kind": "math",
+    "title": "Bài toán quy hoạch tuyến tính (tối ưu chi phí, lợi nhuận)",
+    "route": "topic/G10T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "7f16cf4efcc4584c87970d83c0ed4f658db7bdae6fbcaa64d8fa1a7eb2f91898",
+      "round": 1,
+      "retelling": "Để tìm lợi nhuận cao nhất, mình phải vẽ ra cái vùng cho phép rồi tìm các 'góc' của nó. Vì đề bài là đường thẳng nên điểm tốt nhất chắc chắn nằm ở mấy cái góc đó thôi. Mình cứ lấy từng góc bỏ vào công thức rồi so sánh xem số nào to nhất là xong.",
+      "application": "Ví dụ: Mình có 2 loại kẹo. Lợi nhuận F = 5x + 4y. Đỉnh là A(1,2), B(3,1). Tính: F(A)=5(1)+4(2)=13; F(B)=5(3)+4(1)=19. Vậy chọn B với lợi nhuận 19.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "dae19a49ffb2ddadba7b1f30bc201696310ddea819f3feef39939a1d36dad5a1",
+      "round": 1,
+      "retelling": "Để tìm lợi nhuận cao nhất, mình phải kiểm tra giá trị tại tất cả các đỉnh của miền nghiệm vì đó là nơi đạt cực trị. Nếu bỏ sót một đỉnh nào đó, kết quả sẽ không chính xác.",
+      "application": "Ví dụ: F(x,y)=3x+2y với đỉnh B(2,4) thì F=14. Lỗi hay quên tính đỉnh B mà chỉ tính A(4,0) và C(0,6) đều bằng 12, dẫn đến kết quả sai là 12 thay vì 14.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-6",
+    "kind": "skill",
+    "title": "Tối ưu trong miền nghiệm",
+    "route": "topic/G10T02/practice/skill-10-6",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4218029435671503e0605995050932cd85d667c0c89cd9b32a4883965fd6d231",
+      "round": 2,
+      "retelling": "Ý chính là tìm điểm cho lợi nhuận cao nhất trong một vùng giới hạn. Cách làm là vẽ các đường biên, xác định vùng chung (miền nghiệm), tìm các góc của vùng đó rồi thay tọa độ vào công thức tính tiền.",
+      "application": "Ví dụ: Tìm lợi nhuận F = 2x + y với x + y ≤ 3 và x, y ≥ 0. Miền nghiệm là tam giác có các đỉnh (0;0), (3;0), (0;3). Tính F tại các đỉnh: F(0;0)=0, F(3;0)=6, F(0;3)=3. Vậy lợi nhuận lớn nhất là 6 tại điểm (3;0).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "249d85a696847455358f98d59835c829e69b90dd6d7fa2fcf5c0c3bd07c4483b",
+      "round": 1,
+      "retelling": "Để tìm lợi nhuận lớn nhất, mình phải vẽ cái miền nghiệm ra rồi tính giá trị hàm F tại các góc của nó. Vì giá trị cực đại thường nằm ở các đỉnh của đa giác này.",
+      "application": "Lỗi hay mắc là tính nhầm giao điểm B. Thay vì giải hệ x+y=6 và 2x+y=8, mình dễ lấy nhầm số. Tính lại: (2x+y)-(x+y)=8-6 => x=2, y=4. Kết quả F(2;4)=14 là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-78",
+    "kind": "skill",
+    "title": "Chuyên đề · Ba loại vé",
+    "route": "topic/G10T02/practice/skill-10-78",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b3c197d539f9e61219352302e7325b86fe55a15618d4cd0adc1b5593a69a2be6",
+      "round": 2,
+      "retelling": "Ý chính là lập hệ phương trình từ dữ kiện đề bài để tìm số lượng vé mỗi loại. Cách làm là đặt ẩn x, y, z, sau đó dùng phương pháp thế để rút gọn thành phương trình một ẩn. Vì đây là hệ bậc nhất, việc thế giúp tính toán nhanh và chính xác hơn.",
+      "application": "Ví dụ: Có 6 vé loại A, B, C. Số vé B bằng A cộng 1, số vé C bằng A cộng 2. Ta có x+y+z=6; y=x+1; z=x+2. Thế vào: x+(x+1)+(x+2)=6 => 3x=3 => x=1. Vậy x=1, y=2, z=3. Tổng: 1+2+3=6 (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1d9f4f772f34cb173fbe62f878573a5b349e7ccbd49d2f7109bb6d0e36ffbc2b",
+      "round": 1,
+      "retelling": "Quan trọng là phải đặt ẩn đúng và biến các câu chữ thành phương trình. Vì nếu đặt sai hoặc viết nhầm dấu là tính toán cả bài sẽ sai hết.",
+      "application": "Lỗi hay gặp là viết z = 2x + 1 thay vì 2x - 1. Sửa lại: z = 2x - 1. Kiểm tra: x=3 thì z=5, tổng 3+4+5=12 (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T03-0",
+    "kind": "math",
+    "title": "Khái niệm hàm số, tập xác định và tính đồng biến – nghịch biến",
+    "route": "topic/G10T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "63c8b41fd9a61dc31bf8697f7fe696de69f796f8b9d4b8e7628a95e266cda7dd",
+      "round": 4,
+      "retelling": "Để tìm tập xác định, mình cần thỏa mãn hai điều kiện: biểu thức trong căn phải không âm và mẫu số phải khác không. Mình giải bằng cách tách riêng từng phần rồi kết hợp lại để loại bỏ các giá trị không thỏa mãn.",
+      "application": "Với hàm số y = √(x - 1) / (x - 3), mình làm như sau: Đầu tiên, vì có căn bậc hai nên x - 1 ≥ 0, suy ra x ≥ 1. Tiếp theo, vì mẫu số là x - 3 nên x phải khác 3. Kết hợp lại, tập xác định là các số x lớn hơn hoặc bằng 1 nhưng khác 3. Mình đã thử lại với x = 1 (có nghĩa) và x = 3 (không tính được) để chắc chắn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "9cb7e8130600f6260087420e4cbb0ce1982ce9a7f2f98eb1d3a2a7c87936a754",
+      "round": 1,
+      "retelling": "Hàm số là mỗi x cho một y duy nhất. Tập xác định là những x 'hợp lệ'. Cần nhớ: căn bậc hai thì biểu thức bên trong phải $\\ge 0$, mẫu số phải khác $0$. Đồng biến là đi lên, nghịch biến là đi xuống.",
+      "application": "Xét $y = \\frac{1}{\\sqrt{x-5}}$. Dễ sai là lấy $x-5 > 0$ mà quên nó nằm dưới mẫu. Sửa: $x-5 > 0 \\Rightarrow x > 5$. Kết quả: $D = (5; +\\infty)$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T03-1",
+    "kind": "math",
+    "title": "Hàm số bậc hai y = ax² + bx + c (a ≠ 0) & Parabol",
+    "route": "topic/G10T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "61885a3ed32a6de0e380b288c89d5103349860c586cb2775d5487955d03e1b1e",
+      "round": 1,
+      "retelling": "Để vẽ được Parabol, mình phải tìm cái 'đỉnh' trước. Công thức là lấy -b chia cho 2a để tìm x, rồi thay x đó vào hàm số để ra y. Nếu a dương thì nó cười (ngửa lên), a âm thì nó mếu (úp xuống). Nhớ là phải cẩn thận cái dấu trừ của b nha!",
+      "application": "Ví dụ: y = -x² + 2x + 1. Ở đây a = -1, b = 2. Hoành độ đỉnh x = -2 / (2 * -1) = 1. Tung độ y = -(1)² + 2(1) + 1 = 2. Vậy đỉnh là I(1; 2). Vì a < 0 nên nó úp xuống, giá trị cao nhất là 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f571729c6dc82cd1dd8b8d16cb3cab9b73ca3e39f0e7dccfd3eb12f5e3acff6a",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là tìm được đỉnh I vì nó là 'trung tâm' của Parabol. Từ đó mình mới biết trục đối xứng và tập giá trị. Vì nó đối xứng nên chỉ cần tính một bên là ra hết.",
+      "application": "Ví dụ y = x² - 4x + 3. Em hay quên dấu trừ nên tính nhầm x_I = -4/2 = -2. Sửa lại: x_I = -(-4)/2 = 2. Vậy đỉnh là I(2; -1). Tập giá trị là y ≥ -1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T03-2",
+    "kind": "math",
+    "title": "Lập phương trình Parabol & Bài toán tối ưu bậc hai",
+    "route": "topic/G10T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9467aefdb6ffcfd00bdbc24321cc8291332af27ef389f6bf6d38a3602e1ee81b",
+      "round": 2,
+      "retelling": "Ý chính là lập phương trình parabol từ đỉnh và một điểm. Cách làm là chọn gốc tọa độ ở giữa chân cổng để đỉnh nằm trên trục Oy, giúp phương trình đơn giản hơn. Vì dùng dạng $y = ax^2 + y_I$ sẽ ít biến số hơn.",
+      "application": "Em tự nghĩ ví dụ: Cổng vòm đỉnh cao 9m, chân rộng 6m. Đỉnh $I(0;9)$, chân cổng tại $(3;0)$. Phương trình: $y = ax^2 + 9$. Thay $(3;0) → 9a + 9 = 0 → a = -1$. Vậy $y = 9 - x^2$. Tại độ cao 5m: $9 - x^2 = 5 → x^2 = 4 → x = \\text{±}2$. Bề rộng là $2 - (-2) = 4m$. Em đã thử lại bằng cách thay $x=2$ vào $y = 9 - 2^2 = 5$ (đúng).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0fa9881ef109afde6d3a81129bddac54d38c8906808e33fdd8dd945f2b056b9b",
+      "round": 1,
+      "retelling": "Để lập phương trình parabol, mình cần chọn gốc tọa độ khéo léo, tốt nhất là đặt tại trung điểm chân cổng để đỉnh nằm trên trục tung. Việc này giúp phương trình đơn giản hơn vì hệ số b bằng 0, chỉ còn ẩn a để tính.",
+      "application": "Nếu đề cho chân cổng rộng 6m, đỉnh cao 4m thì tọa độ chân cổng là (-3,0) và (3,0). Thay vào y = ax^2 + 4 ta có 9a + 4 = 0 => a = -4/9. Tại y=3: 3 = -4/9x^2 => x = ±1.5. Bề rộng là 1.5 * 2 = 3m.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-9",
+    "kind": "skill",
+    "title": "Parabol của một cổng vòm",
+    "route": "topic/G10T03/practice/skill-10-9",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a75ee9e43f9529532c53a19336b19ccfcb6f6aa84f05c7449eb9cfddff9fe4bd",
+      "round": 4,
+      "retelling": "Để tìm bề rộng, mình giải bất phương trình h ≥ 3 để biết x nằm trong khoảng nào, sau đó lấy hiệu hai giá trị x. Với phương trình căn, mình bình phương hai vế nhưng phải thử lại nghiệm vì bình phương có thể làm xuất hiện nghiệm ngoại lai.",
+      "application": "Với h = 4 - x², để h ≥ 3 thì x² ≤ 1, suy ra x nằm từ -1 đến 1. Bề rộng là 1 - (-1) = 2 m. Với √(x + 2) = x, bình phương được x² - x - 2 = 0, tìm được x = 2 và x = -1. Thử lại: √(-1 + 2) = 1, trong khi vế phải là -1 nên loại. Chỉ nhận x = 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2df46c987f1a9decfeee114d9e350203ae45685750317faeeb184cd9d2867e32",
+      "round": 4,
+      "retelling": "Để tìm bề rộng cổng ở độ cao ít nhất 3m, mình giải bất phương trình 4 - x² ≥ 3. Cách làm là chuyển vế để có x² ≤ 1, từ đó suy ra x nằm trong đoạn [-1; 1]. Vì x là khoảng cách từ tâm, nên bề rộng chính là hiệu giữa giá trị lớn nhất và nhỏ nhất của x.",
+      "application": "Với đề bài h = 4 - x², mình tính tại x = -1 và x = 1 đều ra h = 3. Khoảng cách giữa hai điểm này là 1 - (-1) = 2m. Mình cũng kiểm tra lại đỉnh là (0; 4) vì khi x = 0, h đạt cực đại là 4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T04-0",
+    "kind": "math",
+    "title": "Định lí về dấu của tam thức bậc hai f(x) = ax² + bx + c",
+    "route": "topic/G10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "031b1b7feac726550e77d7729fb3ed7b1f4b582023b553200ee528e96d9bd743",
+      "round": 1,
+      "retelling": "Để biết tam thức âm hay dương, mình phải coi hệ số a là 'chủ nhà'. Nếu Delta âm thì cả nhà cùng dấu với a. Nếu Delta dương, mình dùng mẹo 'Trong trái - Ngoài cùng': giữa hai nghiệm thì ngược dấu a, còn bên ngoài thì giống dấu a.",
+      "application": "Ví dụ: f(x) = x² - 4. Hệ số a = 1 (dương). Nghiệm là -2 và 2. Vì 'Trong trái', nên giữa (-2; 2) là âm. Ngoài đó là dương. Kết quả: f(x) < 0 khi x ∈ (-2; 2).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0de732ec1cbe1dcd6c7dee818d9b405816bde4338b2707a5f007a14d4f3a8ce2",
+      "round": 1,
+      "retelling": "Để xét dấu tam thức, mình phải tìm nghiệm rồi nhớ quy tắc 'trong trái - ngoài cùng'. Tức là giữa hai nghiệm thì trái dấu với hệ số a, còn bên ngoài thì cùng dấu với a. Cái này quan trọng vì nếu quên xem dấu của a là dễ sai hết cả bài.",
+      "application": "Xét f(x) = x² - 4x + 3. Nghiệm là 1 và 3, a=1 > 0. Nếu mình lộn thành 'trong dương' thì sai. Đúng là: Trong (1;3) âm, ngoài dương. Kết quả: f(x) < 0 khi x ∈ (1;3).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T04-1",
+    "kind": "math",
+    "title": "Giải bất phương trình bậc hai & Điều kiện luôn dương/luôn âm",
+    "route": "topic/G10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f6e1aed5478ba41f5fdc59e15a11b06dd64ee753e15ea2538e3f0adff3b9c44c",
+      "round": 1,
+      "retelling": "Để biểu thức luôn dương thì đồ thị phải nằm hoàn toàn trên trục Ox. Vì thế, hệ số a phải dương và Delta phải âm (không có nghiệm). Nếu a chứa m, mình phải tách riêng trường hợp a=0 ra trước.",
+      "application": "Ví dụ: x² + mx + 4 > 0 với mọi x. Vì a=1 > 0, ta cần Δ < 0. Tính m² - 4(1)(4) < 0 => m² < 16. Vậy -4 < m < 4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0720eafda4a3307356fb68e3d7fdbf5f034d60738d8475f08b0e98e417e10543",
+      "round": 1,
+      "retelling": "Để biểu thức luôn dương với mọi x, mình phải nhớ hai điều: hệ số a phải dương và Delta phải nhỏ hơn 0. Vì nếu Delta lớn hơn 0, đồ thị sẽ cắt trục Ox và có phần âm.",
+      "application": "Lỗi hay mắc là quên kiểm tra a > 0. Ví dụ nếu đề cho (m-1)x² + ... > 0, mình phải xét m-1 > 0 trước. Nếu m=1, nó thành bậc nhất, không còn là luôn dương.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T04-2",
+    "kind": "math",
+    "title": "Phương trình quy về bậc hai chứa căn thức",
+    "route": "topic/G10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3ba61aa355dc8e71356dfe88f2e65bff1ad32728a67319eeb6c9fcbb6f7de122",
+      "round": 2,
+      "retelling": "Ý chính là khi giải phương trình có căn, ta phải bình phương hai vế nhưng luôn dễ bị dư nghiệm 'giả'. Cách làm là đặt điều kiện cho vế không chứa căn hoặc luôn thử lại nghiệm vào phương trình gốc. Vì bình phương làm mất dấu âm nên nghiệm âm có thể xuất hiện dù không thỏa mãn.",
+      "application": "Mình tự nghĩ ví dụ: $\\sqrt{x+1} = x-1$. Điều kiện $x-1 \\ge 0 \\Rightarrow x \\ge 1$. Bình phương: $x+1 = (x-1)^2 \\Leftrightarrow x+1 = x^2-2x+1 \\Leftrightarrow x^2-3x=0$. Nghiệm là $x=0$ và $x=3$. Thử lại: $x=0$ loại vì $0 < 1$, $x=3$ thỏa vì $\\sqrt{4}=2$. Vậy nghiệm là $x=3$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b3d23d97a008a35fcf4cbabb1f782435b904575095daed2495561e3e0ed49d49",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phải đặt điều kiện cho vế không có căn và luôn phải thử lại nghiệm vào phương trình gốc vì bình phương dễ làm xuất hiện nghiệm giả.",
+      "application": "Giải √(x + 2) = x. Lỗi: Quên thử lại nên lấy cả x = -1. Sửa: Thử lại √(-1+2) = |-1| => 1 ≠ -1. Kết quả: x = 2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-21",
+    "kind": "skill",
+    "title": "Kiểm nghiệm khi bình phương hai vế",
+    "route": "topic/G10T04/practice/skill-10-21",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6628e3c72839eeb7948c1900327c1ec4d2de3ee227ace837da31a48a44d50d42",
+      "round": 2,
+      "retelling": "Ý chính là khi bình phương hai vế, phải đảm bảo các biểu thức dưới căn không âm và vế không có căn phải không âm. Cách làm: Đặt điều kiện trước, giải phương trình, sau đó thay nghiệm vào đề gốc để kiểm tra.",
+      "application": "Ví dụ: Giải $\\sqrt{x} = 2$. Bình phương được $x = 4$. Thay $x=4$ vào đề: $\\sqrt{4}=2$ (đúng). Nếu giải $\\sqrt{x} = -2$, bình phương vẫn ra $x=4$ nhưng thay vào đề thấy $\\sqrt{4} \\neq -2$ nên loại. Việc kiểm tra giúp tránh nghiệm ngoại lai.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "099ac33ea12f02639d92e577b8f49665c5ff85b3da695b27aaed0c6264dd61fd",
+      "round": 1,
+      "retelling": "Khi bình phương hai vế, mình phải nhớ đặt điều kiện cho biểu thức dưới căn $\\ge 0$. Quan trọng nhất là vế không có căn thì phải $\\ge 0$ vì căn bậc hai luôn dương. Phải thay ngược nghiệm vào đề để kiểm tra xem có bị 'ảo' không.",
+      "application": "Ví dụ $\\sqrt{x^2+3}=2x$, nếu quên điều kiện $2x \\ge 0$ thì lấy cả $x=-1$. Thay lại: $\\sqrt{(-1)^2+3} = \\sqrt{4} = 2$, nhưng $2(-1) = -2$. Vì $2 \\neq -2$ nên loại $-1$. Kết quả đúng là $x=1$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T05-0",
+    "kind": "math",
+    "title": "Giá trị lượng giác của góc từ 0° đến 180° & Góc bù nhau",
+    "route": "topic/G10T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e3cf9c46b9e88a4017e7d336bd91bd0d18be30df0e424119b3711cfcc99b4259",
+      "round": 1,
+      "retelling": "Để tính sin hay cos, mình nhớ tọa độ điểm M trên vòng tròn. Vì góc từ 0 đến 180 độ nên sin luôn dương (vì nằm trên nửa trên). Nếu là góc bù nhau, sin giữ nguyên, còn cos, tan, cot thì đổi dấu. Mình chia nhỏ ra: tìm sin trước rồi mới tính tan.",
+      "application": "Ví dụ: Cho cos α = -4/5. Vì sin²α + cos²α = 1 nên sin²α = 1 - (-4/5)² = 9/25. Do sin dương nên sin α = 3/5. Vậy tan α = (3/5) / (-4/5) = -3/4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ca059a2d16f7b1eda62525262d29405c469a0be636fc17ddedcdeba2dfc965aa",
+      "round": 1,
+      "retelling": "Cái quan trọng nhất là phải nhìn kỹ khoảng của góc. Vì góc từ 0 đến 180 độ nên sin luôn dương. Mình dùng công thức sin² + cos² = 1 để tìm sin, rồi lấy sin chia cos ra tan.",
+      "application": "Ví dụ: Nếu tính sin cho cos α = -3/5 mà quên sin phải dương, mình sẽ lấy -4/5 là sai. Phải kiểm tra lại vì ở góc tù, sin luôn dương nên kết quả đúng là 4/5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T05-1",
+    "kind": "math",
+    "title": "Định lí Côsin & Định lí Sin trong tam giác",
+    "route": "topic/G10T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b3e06394f6f169218bee1500286db9535ac84b57dd2b826a1ed94c8dc0775f9d",
+      "round": 2,
+      "retelling": "Ý chính là dùng Định lí Côsin khi biết 2 cạnh và góc xen giữa, dùng Định lí Sin khi có cạnh và góc đối diện hoặc cần tìm bán kính R. Cách làm là tính cạnh trước bằng Côsin, sau đó dùng Sin để tìm R.",
+      "application": "Mình tự đặt ví dụ nhỏ: Tam giác có b=3, c=4, góc A=90°. Vì là tam giác vuông nên a² = 3² + 4² = 25, suy ra a=5. Sau đó dùng Định lí Sin: 2R = a/sin A = 5/sin 90° = 5. Vậy R = 2,5. Mình nhớ kỹ phải có số 2 trước R.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "67599da0d2d9a982a3c2d073e4bf65c805008419aedbed50f48337057560be76",
+      "round": 1,
+      "retelling": "Để tính cạnh khi biết 2 cạnh và góc kẹp giữa, mình dùng định lý Côsin vì nó liên hệ trực tiếp các đại lượng này. Còn nếu muốn tìm bán kính R hoặc có góc đối diện thì dùng định lý Sin vì tỉ lệ cạnh và sin góc tương ứng luôn bằng 2R.",
+      "application": "Nếu đề cho b=8, c=5, A=60° mà mình quên nhân số 2 ở công thức Côsin, kết quả a² sẽ là 64+25-40=49 (sai). Phải tính đúng: a²=8²+5²-2.8.5.cos60°=49 nên a=7. Kiểm tra lại bằng định lý Sin: 7/sin60° = 14/√3 = 2R.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T05-2",
+    "kind": "math",
+    "title": "Biết những gì thì tính được diện tích tam giác?",
+    "route": "topic/G10T05/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "ab2b088187a44d7ef71a449e2a160df5e90b7c316831500b8ede301e09beda4a",
+      "round": 3,
+      "retelling": "Để tính diện tích tam giác, mình cần chọn công thức phù hợp với dữ kiện đề cho như: biết đáy và cao, biết hai cạnh và góc xen giữa, hay biết cả ba cạnh. Cách làm là xác định đúng loại dữ kiện trước rồi mới áp dụng công thức để tránh nhầm lẫn.",
+      "application": "Mình thử ví dụ đơn giản hơn: Tam giác có ba cạnh a=3, b=4, c=5. Nửa chu vi p = (3+4+5)/2 = 6. Diện tích S = căn(6*(6-3)*(6-4)*(6-5)) = căn(6*3*2*1) = căn(36) = 6. Vì S = p*r nên r = 6/6 = 1. Mình kiểm tra lại: 3+4+5=12, đúng là chu vi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "11b92179538c9e13bcd0b6bb4e071cf1d6ec5f5f202626c6d1b05fa1b91c02a3",
+      "round": 3,
+      "retelling": "Để tính diện tích tam giác, ta cần biết các yếu tố như đáy và chiều cao, hai cạnh và góc xen giữa, hoặc cả ba cạnh. Cách làm là chọn công thức phù hợp với dữ kiện đề bài cho. Ở đây, vì biết cả ba cạnh nên dùng công thức Hê-rông là nhanh nhất.",
+      "application": "Để kiểm tra lại, mình thử với tam giác nhỏ hơn: cạnh a=3, b=4, c=5 (tam giác vuông). Nửa chu vi p = (3+4+5)/2 = 6. Diện tích S = căn(6*(6-3)*(6-4)*(6-5)) = căn(6*3*2*1) = căn(36) = 6. Bán kính nội tiếp r = S/p = 6/6 = 1. Kết quả này khớp với công thức diện tích tam giác vuông (1/2 * 3 * 4 = 6).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-26",
+    "kind": "skill",
+    "title": "Đo khoảng cách không đi thẳng được",
+    "route": "topic/G10T05/practice/skill-10-26",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "3efe278bb32ad09709b601759aebcd697ce681dcb87ec00e4d29ec372bcb1645",
+      "round": 6,
+      "retelling": "Bài này yêu cầu tính cạnh thứ ba và diện tích tam giác bằng định lý Côsin, sau đó dùng định lý Sin để tìm góc còn lại.",
+      "application": "Đầu tiên, mình coi hai lối đi là hai cạnh của tam giác với độ dài 5 km và 8 km, góc giữa chúng là 60 độ. Áp dụng định lý Côsin: c^2 = 5^2 + 8^2 - 2*5*8*cos(60°). Tính ra c^2 = 25 + 64 - 40 = 49, nên khoảng cách giữa hai đầu mút là 7 km. Diện tích tam giác là S = (1/2)*5*8*sin(60°) = 20*(√3/2) = 10√3 km^2. Tiếp theo, dùng định lý Sin: 5/sinA = 7/sin(60°), suy ra sinA = 5*sin(60°)/7 = 5√3/14. Cuối cùng, mình thấy sin(60°) bằng sin(120°) nhưng cos(60°) đối dấu với cos(120°).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "796cf3dda052364ce8c51bf31b81c8d6ad97b041e6fda980a52dc53f6c04966a",
+      "round": 6,
+      "retelling": "Bài này dùng định lý Côsin để tìm cạnh còn lại và công thức diện tích tam giác. Mình cần cẩn thận vì dễ nhầm lẫn giữa các giá trị sin và cos khi góc lớn hơn 90 độ.",
+      "application": "Đầu tiên, mình coi hai lối đi là hai cạnh của tam giác với độ dài 5 km và 8 km, góc giữa chúng là 60 độ. Áp dụng định lý Côsin: c^2 = 5^2 + 8^2 - 2*5*8*cos(60°) = 25 + 64 - 40 = 49, nên khoảng cách giữa hai đầu mút là 7 km. Diện tích tam giác là S = 1/2 * 5 * 8 * sin(60°) = 20 * (√3/2) = 10√3 km^2. Tiếp theo, dùng định lý Sin: 5/sinA = 7/sin(60°), suy ra sinA = 5*sin(60°)/7 = 5√3/14. Cuối cùng, mình kiểm tra lại thấy sin(120°) = sin(60°) nhưng cos(120°) = -cos(60°), chỗ này rất dễ sai dấu nên phải nhớ kỹ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T06-0",
+    "kind": "math",
+    "title": "Khái niệm vectơ, quy tắc 3 điểm, quy tắc trừ & trung điểm",
+    "route": "topic/G10T06/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "cbd6272ff41eb5db5bd68f01a27381500ccdd30afb89aeb46a0c2898a46f3b8b",
+      "round": 7,
+      "retelling": "Vectơ là đoạn thẳng có hướng, quan trọng nhất là quy tắc nối đuôi và trừ vectơ. Mình cần nắm vững cách biến đổi để chứng minh các đẳng thức.",
+      "application": "Để chứng minh AB + CD = AD + CB, mình làm thế này nhé: Đầu tiên, vì đi từ A đến B cũng giống như đi từ A qua D rồi đến B, nên ta có AB = AD + DB. Tiếp theo, mình đổi chỗ hai vectơ cuối để nhóm lại với nhau: AB + CD = (AD + DB) + CD. Lúc này, mình thấy điểm D là điểm cuối của CD và cũng là điểm đầu của DB. Vì vậy, CD + DB chính là CB. Cuối cùng, ta có kết quả AD + CB.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "181455d8f90412e0c3683d53941cab62a621b6ce4aa43d8c18ee473a861f4a7f",
+      "round": 7,
+      "retelling": "Để chứng minh, mình cần tách vectơ AB thành tổng hai đoạn qua điểm D rồi sử dụng quy tắc nối đuôi để nhóm lại. Việc này giúp biến đổi vế trái về đúng vế phải bằng cách thay thế các đoạn tương ứng.",
+      "application": "Đầu tiên, mình tách AB bằng cách đi qua D: AB = AD + DB. Thay vào vế trái ta có AB + CD = (AD + DB) + CD. Sau đó, mình đổi chỗ hai vectơ cuối để nhóm lại: AD + (CD + DB). Tại đây, điểm nối của CD và DB là điểm D (D là điểm cuối của CD và là điểm đầu của DB). Theo quy tắc 3 điểm, CD + DB = CB. Vậy AB + CD = AD + CB. Đúng rồi!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T06-1",
+    "kind": "math",
+    "title": "Tọa độ vectơ, tọa độ điểm và điều kiện cùng phương",
+    "route": "topic/G10T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a064f227a9781ed6334f822c05bf687d37bcc0c7b349dee2770c2ee17ddce000",
+      "round": 2,
+      "retelling": "Để tính vectơ, mình lấy tọa độ điểm cuối trừ điểm đầu. Tính trung điểm là cộng hai điểm rồi chia đôi. Cách này giúp mình không bị lẫn lộn giữa các điểm.",
+      "application": "Mình thử lại: Cho A(1; 1), B(3; 5). Vectơ AB = (3-1; 5-1) = (2; 4). Độ dài AB = √(2² + 4²) = √20. Trung điểm M = ((1+3)/2; (1+5)/2) = (2; 3). Mình đã kiểm tra lại và thấy đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4577cb24d577f9f47b053b838bbf701aaa8b1e897804c7f92631abaa85351660",
+      "round": 1,
+      "retelling": "Để tìm vectơ $\\vec{AB}$, mình phải lấy tọa độ điểm cuối $B$ trừ điểm đầu $A$. Độ dài là tính căn bậc hai của tổng bình phương các thành phần. Trung điểm là trung bình cộng tọa độ hai đầu mút. Quan trọng nhất là thứ tự trừ để không bị sai dấu.",
+      "application": "Tính $\\vec{AB}$ với $A(1;2), B(4,6)$ là $(4-1; 6-2) = (3;4)$. Nếu lấy ngược lại thành $(-3;-4)$ là sai. Kiểm tra: $3^2+4^2=25$, độ dài bằng $5$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T06-2",
+    "kind": "math",
+    "title": "Tích vô hướng, góc giữa hai vectơ & Điều kiện vuông góc",
+    "route": "topic/G10T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "888287d6d43d1ed7ca2e231a4718d2fbacc8385d029e628a78ca002b6003a280",
+      "round": 3,
+      "retelling": "Tích vô hướng là một con số, không phải vectơ. Để kiểm tra hai vectơ có vuông góc không, mình chỉ cần tính tích các tọa độ tương ứng rồi cộng lại, nếu bằng 0 là vuông góc.",
+      "application": "Mình thử ví dụ khác: Cho A(1; 2), B(2; 3) và C(4; 1). Tính BA và BC: BA = (1-2; 2-3) = (-1; -1). BC = (4-2; 1-3) = (2; -2). Tích vô hướng BA.BC = (-1)(2) + (-1)(-2) = -2 + 2 = 0. Vì kết quả bằng 0 nên BA vuông góc với BC, tam giác ABC vuông tại B.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e07ba7b7b53d54963204fccf40edeab5584580c7b537f4da931b6c23a1ab2f6d",
+      "round": 3,
+      "retelling": "Để chứng minh tam giác vuông tại B, mình cần tính tích vô hướng của hai vectơ chung gốc là BA và BC. Nếu kết quả bằng 0 thì hai vectơ đó vuông góc với nhau.",
+      "application": "Giả sử A(1; 2), B(2; 3), C(4; 5). Tính BA = (1-2; 2-3) = (-1; -1) và BC = (4-2; 5-3) = (2; 2). Tích vô hướng BA.BC = (-1)*2 + (-1)*2 = -4. Vì -4 khác 0 nên tam giác này không vuông tại B. Nếu mình đổi C thành (4; 1) thì BC = (2; -2), tích vô hướng là (-1)*2 + (-1)*(-2) = 0, lúc này tam giác mới vuông tại B.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-31",
+    "kind": "skill",
+    "title": "Gộp độ dời bằng tọa độ",
+    "route": "topic/G10T06/practice/skill-10-31",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f2031482f1ad9dc128a575a75a7df4abf120cadfe0f46b8bc7e7167471a78321",
+      "round": 1,
+      "retelling": "Để tính vectơ, mình lấy điểm sau trừ điểm trước để biết nó đi bao nhiêu. Độ dài thì dùng công thức căn bậc hai. Tích vô hướng là nhân tương ứng rồi cộng lại, nếu bằng 0 là vuông góc. Công thì lấy lực nhân với độ dời.",
+      "application": "Ví dụ: Đi từ (1,2) đến (3,5). Vectơ là (3-1; 5-2) = (2,3). Độ dài là $\\sqrt{2^2+3^2}=\\sqrt{13}$. Công với lực $\\vec{F}=(1,1)$ là $1\\cdot2 + 1\\cdot3 = 5$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "04b6767958834b26218e5829b2a4abbd27ec0ce25b883f7d74d116d0b468f78f",
+      "round": 2,
+      "retelling": "Ý chính là dùng tọa độ để tính vectơ, độ dài và công. Cách làm là lấy điểm cuối trừ điểm đầu, dùng công thức $\\sqrt{x^2+y^2}$ cho độ dài và tích vô hướng cho công. Vì nó giúp giải nhanh các bài toán hình học và lực.",
+      "application": "Ví dụ: A(1;1), B(4;5) $\\Rightarrow \\vec{AB} = (4-1; 5-1) = (3;4)$. Độ dài $|\\vec{AB}| = \\sqrt{3^2+4^2} = 5$. Với lực $\\vec{F}=(2;1)$, công $A = 2\\cdot3 + 1\\cdot4 = 10$. Tổng độ dời khép kín luôn bằng $\\vec{0}$ vì quay về điểm xuất phát.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T07-0",
+    "kind": "math",
+    "title": "Phương trình tham số & Phương trình tổng quát của đường thẳng",
+    "route": "topic/G10T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f6cd9413b8cf8e75e9e5cc49fb01f104430b94a0a7ce90ee991c0752c91b92b8",
+      "round": 1,
+      "retelling": "Để viết phương trình, mình nhớ: VTCP là 'hướng đi' nên dùng cho tham số. VTPT là 'ngăn chặn' nên dùng cho tổng quát. Muốn đổi từ hướng đi sang ngăn chặn thì mình đổi chỗ hai số rồi đổi dấu một cái cho nó vuông góc.",
+      "application": "Ví dụ: Đường thẳng qua B(2; 1) có VTCP $\\vec{u}=(1; 2)$. - Tham số: $x = 2 + 1t, y = 1 + 2t$. - Đổi sang VTPT: $\\vec{n} = (-2; 1)$. - Tổng quát: $-2(x-2) + 1(y-1) = 0 \\Rightarrow -2x + y + 3 = 0$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7e547df9cc9537947d68045a0c45b8d5c2819decf11c622a1c9a3d0152d84e3c",
+      "round": 1,
+      "retelling": "Để viết phương trình đường thẳng, mình cần biết điểm đi qua và vectơ đặc trưng. Nếu dùng vectơ chỉ phương (VTCP) thì dùng phương trình tham số để biểu diễn sự thay đổi của x, y theo t. Còn nếu dùng vectơ pháp tuyến (VTPT) thì dùng phương trình tổng quát vì nó vuông góc với đường thẳng.",
+      "application": "Cho A(1; 2), VTCP u=(3; 4). Phương trình tham số là x=1+3t, y=2+4t. Đổi sang VTPT n=(-4; 3). Phương trình tổng quát: -4(x-1)+3(y-2)=0 => -4x+3y-2=0. Lỗi hay làm là lấy thẳng u=(3;4) lắp vào phương trình tổng quát, mình phải đổi chỗ và đổi dấu để có n.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T07-1",
+    "kind": "math",
+    "title": "Vị trí tương đối & Góc giữa hai đường thẳng",
+    "route": "topic/G10T07/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "2513ed97ed86abf4f383f0d5d4503e3c2dbf5a9198c5d3480579cc3d56ac0fd6",
+      "round": 2,
+      "retelling": "Để biết vị trí hai đường thẳng, mình nhìn vào hệ số của x và y. Nếu tỉ lệ bằng nhau thì song song hoặc trùng nhau, khác nhau là cắt nhau. Để tính góc, mình dùng công thức cos phi với trị tuyệt đối ở tử số để góc luôn từ 0 đến 90 độ.",
+      "application": "Mình thử ví dụ nhỏ: Δ1: x + y - 1 = 0 (n1=(1,1)) và Δ2: x - y + 1 = 0 (n2=(1,-1)). Tính cos phi = |1*1 + 1*(-1)| / (sqrt(2)*sqrt(2)) = 0. Vì cos phi = 0 nên góc là 90 độ. Hai đường thẳng này vuông góc với nhau.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "1b54f564a7bd722d0807aa73bdb79f718294e82750624a0e63843220c502db29",
+      "round": 1,
+      "retelling": "Để tính góc giữa hai đường thẳng, mình cần lấy tích vô hướng của hai vectơ pháp tuyến rồi chia cho tích độ dài của chúng. Quan trọng nhất là phải có dấu trị tuyệt đối ở tử số vì góc giữa hai đường thẳng luôn từ 0 đến 90 độ thôi.",
+      "application": "Tính $\\Delta_1: x + y = 0$ và $\\Delta_2: x - y = 0$. $n_1=(1,1), n_2=(1,-1)$. $\\cos\\phi = |1(1)+1(-1)|/(\\sqrt{2}\\cdot\\sqrt{2}) = 0$. Vậy $\\phi=90^\\circ$. Nếu quên trị tuyệt đối mà tử số âm thì sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T07-2",
+    "kind": "math",
+    "title": "Khoảng cách từ một điểm đến đường thẳng",
+    "route": "topic/G10T07/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "7056936b880ca4739a6644e00cb2dc9fb13f391196eafda7c467fd231d6a9f07",
+      "round": 3,
+      "retelling": "Để tính khoảng cách từ điểm đến đường thẳng, mình thay tọa độ điểm vào phương trình rồi lấy trị tuyệt đối, sau đó chia cho căn bậc hai của tổng bình phương các hệ số x và y. Cách này giúp tìm ra độ dài ngắn nhất từ điểm đó đến đường thẳng.",
+      "application": "Mình thử ví dụ: Tính khoảng cách từ M(1; 2) đến Δ: 3x + 4y - 5 = 0. Thay vào ta có |3(1) + 4(2) - 5| = |3 + 8 - 5| = 6. Mẫu số là căn của (3^2 + 4^2) = 5. Vậy khoảng cách là 6/5 = 1,2. Mình đã kiểm tra lại bằng cách thay số và tính toán cẩn thận.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f74e72179e7ff84524bd5d72f19e0f2f9c209aaa42746b41cda71a02d9152755",
+      "round": 3,
+      "retelling": "Cách tính khoảng cách là lấy trị tuyệt đối của kết quả khi thay tọa độ điểm vào phương trình đường thẳng, sau đó chia cho độ dài vectơ pháp tuyến. Mình phải nhớ đưa phương trình về dạng ax + by + c = 0 trước khi làm.",
+      "application": "Để tránh sai sót, mình thử với số nhỏ hơn: Tính khoảng cách từ O(0;0) đến đường thẳng x + y - 2 = 0. Thay tọa độ vào ta có |0 + 0 - 2| = 2. Độ dài vectơ pháp tuyến là căn của (1^2 + 1^2) là căn 2. Vậy khoảng cách là 2 / căn 2 = căn 2. Mình đã kiểm tra lại, kết quả luôn dương vì có trị tuyệt đối.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-41",
+    "kind": "skill",
+    "title": "Quy hoạch một tuyến đường",
+    "route": "topic/G10T07/practice/skill-10-41",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a19f7ef4b09bd49f9a84adfda53d2eb386554aaab3f272c618c874119ee1b431",
+      "round": 1,
+      "retelling": "Để viết phương trình, mình lấy điểm A rồi cộng với vectơ u nhân với t. Để viết tổng quát, mình phải đổi vectơ chỉ phương thành vectơ pháp tuyến bằng cách đảo vị trí và đổi dấu một cái cho dễ nhớ.",
+      "application": "Ví dụ đường thẳng qua B(2; 1) với $\\vec{u}=(1; 2)$. Tham số: $x=2+t, y=1+2t$. Pháp tuyến $\\vec{n}=(2; -1)$. Tổng quát: $2(x-2)-1(y-1)=0 \\Rightarrow 2x-y-3=0$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ea2d6f7201dc7824e2250467f6463ccd6d244d1e24fee63123c3117041fd5521",
+      "round": 1,
+      "retelling": "Để viết phương trình đường thẳng, mình cần một điểm mốc và hướng đi (VTCP). Từ VTCP $\\vec{u}=(3;4)$, mình đổi thành VTPT $\\vec{n}=(4;-3)$ để viết phương trình tổng quát. Khoảng cách và góc thì dùng công thức tính toán dựa trên các hệ số này.",
+      "application": "Nếu quên đổi dấu khi tìm VTPT, mình sẽ lấy sai phương trình. Ví dụ: $4x + 3y + 2 = 0$ là sai vì $\\vec{n}$ phải vuông góc với $\\vec{u}$. Sửa lại: $4(x-1) - 3(y-2) = 0 \\Rightarrow 4x - 3y + 2 = 0$. Kết quả đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T08-0",
+    "kind": "math",
+    "title": "Hai dạng phương trình đường tròn & Điều kiện tồn tại",
+    "route": "topic/G10T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "386210f44a026ddab7e297076923326c2b0200270e855982c1adc6fe58a0bb84",
+      "round": 3,
+      "retelling": "Để tìm tâm và bán kính từ phương trình x^2 + y^2 - 2ax - 2by + c = 0, mình lấy hệ số của x và y chia cho -2 để ra tọa độ tâm I(a; b). Sau đó tính a^2 + b^2 - c để xem có lớn hơn 0 không thì mới là đường tròn. Nếu dương thì căn bậc hai của nó chính là bán kính R.",
+      "application": "Mình thử ví dụ nhỏ: x^2 + y^2 - 2x - 2y - 1 = 0. Hệ số x là -2, y là -2. Chia cho -2 ta được tâm I(1; 1). Với c = -1, tính 1^2 + 1^2 - (-1) = 3. Vì 3 > 0 nên đây là đường tròn có bán kính R = căn của 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d01a6b454e26c7f543e4422421ec81c00c5f3434fa07956591baaf7f8623d3ac",
+      "round": 2,
+      "retelling": "Ý chính là chuyển phương trình đường tròn từ dạng khai triển về dạng chính tắc để xác định tâm I(a; b) và bán kính R. Cách làm là lấy hệ số của x và y chia cho -2 để tìm tâm, sau đó tính R bằng căn bậc hai của (a² + b² - c). Vì nếu không đổi dấu hoặc quên căn bậc hai sẽ bị sai kết quả.",
+      "application": "Để tránh nhầm lẫn như ví dụ Nam nêu, mình thử với số nhỏ: x² + y² - 2x - 2y - 1 = 0. Chia hệ số cho -2 ta có tâm I(1; 1). Tính R = √(1² + 1² - (-1)) = √3. Kiểm tra lại: (x-1)² + (y-1)² = 3, đúng là đường tròn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T08-1",
+    "kind": "math",
+    "title": "Lập phương trình đường tròn (qua 3 điểm, đường kính, tiếp xúc)",
+    "route": "topic/G10T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0741202be22abb51df92b66116cf6c966436b848bbe2e6a586f11797782b6353",
+      "round": 1,
+      "retelling": "Để viết phương trình, mình chia làm 3 trường hợp. Nếu có đường kính AB, mình tìm trung điểm làm tâm rồi tính nửa độ dài AB làm R. Nếu biết tâm và tiếp xúc, R là khoảng cách từ tâm đến đường thẳng đó. Còn nếu có 3 điểm, mình dùng công thức tổng quát rồi thay số vào tìm hệ số.",
+      "application": "Ví dụ: Tâm I(0;0) tiếp xúc với x + y - 2 = 0. R = |0+0-2|/sqrt(1²+1²) = 2/sqrt(2) = sqrt(2). Phương trình là x² + y² = 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3cd617adf69f0b057a38f5f380a3220339b023c0d7706e0fcabaeb22958b422b",
+      "round": 1,
+      "retelling": "Để lập phương trình đường tròn, quan trọng nhất là tìm đúng tâm I và bán kính R. Vì nếu sai một trong hai thì phương trình sẽ lệch hoàn toàn. Với bài tiếp xúc, mình phải dùng công thức khoảng cách từ tâm đến đường thẳng để tính R.",
+      "application": "Lỗi hay mắc là quên bình phương R. Ví dụ nếu R=3 mà viết (x-1)²+(y+2)²=3 là sai. Phải viết = 3²=9 mới đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T08-2",
+    "kind": "math",
+    "title": "Phương trình tiếp tuyến của đường tròn",
+    "route": "topic/G10T08/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "9dfc0674f707bae0e0ab61f5c0e5a08399ee76f3d02904924e785c8ad774dc25",
+      "round": 1,
+      "retelling": "Để tìm tiếp tuyến tại một điểm trên đường tròn, mình phải nhớ là bán kính luôn vuông góc với nó. Vì vậy, vector nối từ tâm đến điểm đó chính là VTPT. Mình sẽ chia làm 3 bước: kiểm tra điểm có nằm trên đường tròn không, tìm VTPT, rồi lắp vào công thức.",
+      "application": "Ví dụ: Đường tròn (x-2)²+(y-1)²=9, tiếp tuyến tại M(5,1). Kiểm tra: (5-2)²+(1-1)²=9 (đúng). VTPT là IM=(5-2; 1-1)=(3;0). Phương trình là 3(x-5)+0(y-1)=0 => 3x-15=0 hay x=5.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "abd50068b313ed6ce232d185c561b531b67fad85fdef3b6a5b629d778679ebfd",
+      "round": 2,
+      "retelling": "Ý chính là tìm phương trình tiếp tuyến tại một điểm thuộc đường tròn. Cách làm là xác định tâm I, tính vectơ pháp tuyến $\\vec{IM}$ và lập phương trình. Vì tiếp tuyến luôn vuông góc với bán kính tại tiếp điểm nên $\\vec{IM}$ chính là vectơ pháp tuyến.",
+      "application": "Đổi dữ kiện: Tìm tiếp tuyến của $(x-1)^2 + (y+2)^2 = 25$ tại $M(1, 3)$. Kiểm tra: $(1-1)^2 + (3+2)^2 = 25$ (đúng). Tâm $I(1; -2)$, $\\vec{IM} = (0; 5)$. Phương trình: $0(x-1) + 5(y-3) = 0 \\Leftrightarrow y = 3$. Thử lại: tại $x=1, y=3$ thỏa mãn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-48",
+    "kind": "skill",
+    "title": "Dựng vùng phủ sóng từ ba điểm",
+    "route": "topic/G10T08/practice/skill-10-48",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "93dfe00934f03fcb40b52a4ad17282f17ce03785f9fc281152a9481f71da0622",
+      "round": 3,
+      "retelling": "Vì tam giác ABC vuông tại A (do A nằm ở gốc tọa độ), tâm I là trung điểm cạnh huyền BC. Cách làm là tính tọa độ trung điểm, tính bán kính R rồi lắp vào phương trình đường tròn.",
+      "application": "Mình thử ví dụ nhỏ hơn: A(0;0), B(2;0), C(0;4). Tam giác ABC vuông tại A nên tâm I là trung điểm BC: I(1; 2). Bán kính R = căn(1^2 + 2^2) = căn(5). Phương trình: (x-1)^2 + (y-2)^2 = 5. Tiếp tuyến tại B(2;0) có vectơ pháp tuyến IB(1; -2) là: 1(x-2) - 2(y-0) = 0 hay x - 2y - 2 = 0. Kiểm tra điểm D(2;4): (2-1)^2 + (4-2)^2 = 1 + 4 = 5, nên D nằm trên đường tròn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "20c3a23b295a20bd8ada082a43fd96198a84f10e71962894c7646c1d8dc99001",
+      "round": 2,
+      "retelling": "Ý chính là tìm đường tròn ngoại tiếp tam giác vuông ABC. Cách làm là xác định trung điểm cạnh huyền làm tâm, tính bán kính và lập phương trình. Vì tam giác vuông tại A nên tâm I nằm trên BC.",
+      "application": "Ví dụ: Với A(0;0), B(2;0), C(0;4). Tam giác ABC vuông tại A nên tâm I là trung điểm BC: I(1;2). Bán kính R = $\\sqrt{1^2+2^2} = \\sqrt{5}$. Phương trình: (x-1)² + (y-2)² = 5. Tiếp tuyến tại B(2;0) có VTPT $\\vec{IB} = (1;-2)$, phương trình: 1(x-2) - 2(y-0) = 0 \\Rightarrow x - 2y - 2 = 0$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T09-0",
+    "kind": "math",
+    "title": "Elip (E): Phương trình chính tắc, tiêu điểm & độ dài trục",
+    "route": "topic/G10T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e8dd652a139123b0ddec26dfe09a8f9e2cffd7d41118b06e2939b22a2d9d610b",
+      "round": 1,
+      "retelling": "Để làm bài này, mình chia làm 3 bước nhỏ cho dễ nhớ nè: Đầu tiên là tìm a và b từ mẫu số (phải lấy căn bậc hai mới đúng). Thứ hai là tính c bằng cách lấy số lớn trừ số nhỏ. Cuối cùng là nhân đôi a và b để ra độ dài trục.",
+      "application": "Ví dụ khác: x²/16 + y²/4 = 1. Bước 1: a=4, b=2. Bước 2: c²=16-4=12 nên c=√12. Bước 3: Trục lớn là 8, trục nhỏ là 4. Tiêu điểm là (±√12; 0).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c30c3cce3f64e9f41f2a148ef6f2328f18f8096e8e5b7f7853af31d6441691bc",
+      "round": 4,
+      "retelling": "Xác định các thông số của Elip từ phương trình chính tắc. Cách làm là so sánh mẫu số để tìm trục lớn, tính tiêu cự c bằng căn bậc hai của hiệu bình phương hai bán trục, rồi xác định tọa độ tiêu điểm.",
+      "application": "Với phương trình x²/25 + y²/9 = 1, mình thấy mẫu số 25 lớn hơn nên trục lớn nằm trên trục Ox. Ta có a² = 25 nên a = 5, b² = 9 nên b = 3. Tính c² = 25 - 9 = 16, suy ra c = 4. Vậy trục lớn là 2 * 5 = 10, trục nhỏ là 2 * 3 = 6. Hai tiêu điểm là F₁(-4; 0) và F₂(4; 0). Mình đã thử lại bằng cách lấy a² - b² = 25 - 9 = 16, đúng bằng c².",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T09-1",
+    "kind": "math",
+    "title": "Hypebol (H): Phương trình chính tắc & Hai tiêu điểm",
+    "route": "topic/G10T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6a715fe9d34322b340e74b224581b5eeb5caa036ae18b4c600b462f4df703ede",
+      "round": 2,
+      "retelling": "Ý chính là tìm tiêu điểm và tiêu cự của Hypebol bằng cách xác định a, b rồi tính c qua công thức c² = a² + b². Cách làm: lấy căn bậc hai để tìm a, b; cộng bình phương chúng để tìm c; cuối cùng nhân đôi c để ra tiêu cự. Vì trong Hypebol, tiêu điểm luôn nằm xa tâm hơn các đỉnh nên c phải là số lớn nhất.",
+      "application": "Mình tự nghĩ ví dụ: x²/4 - y²/12 = 1. Bước 1: a²=4 nên a=2; b²=12 nên b=√12. Bước 2: c² = 4 + 12 = 16, suy ra c = 4. Bước 3: Tiêu điểm là F₁(-4; 0), F₂(4; 0) và tiêu cự là 2c = 8. Mình đã thử lại: 4² = 4 + 12 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "119a6132a5af06eedc85521aa9184c1e99587fbf75b3d0751c75338729dcd06e",
+      "round": 1,
+      "retelling": "Hypebol quan trọng nhất là nhớ công thức c² = a² + b² vì c là số lớn nhất. Phải phân biệt rõ với Elip là trừ nhau. Tiêu điểm nằm trên trục thực, cách tâm một khoảng c.",
+      "application": "Tính x²/25 - y²/144 = 1. Lỗi: lấy c² = 25 - 144 (sai). Sửa: c² = 25 + 144 = 169 => c = 13. Tiêu điểm F(±13; 0).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T09-2",
+    "kind": "math",
+    "title": "Phân biệt nhanh 3 đường Conic & Ứng dụng thực tế",
+    "route": "topic/G10T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e56bf45597b165e118e0c7512ee23a2fc02ea015a90c3f4c52e5de59ae584f4e",
+      "round": 5,
+      "application": "Để giải câu (1) 4x^2 + 9y^2 = 36, mình chia cả hai vế cho 36. Ta được x^2/9 + y^2/4 = 1. Vì đây là Elip nên a^2 = 9 và b^2 = 4. Tính c^2 = a^2 - b^2 = 9 - 4 = 5, suy ra c = căn(5). Vậy tiêu điểm của Elip là (sqrt(5); 0) và (-sqrt(5); 0). Với câu (2) y^2 = 8x, đây là Parabol dạng y^2 = 2px. Ta có 2p = 8 nên p = 4. Tiêu điểm F là (p/2; 0) tức là (2; 0) và đường chuẩn là x = -2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8a88888509c82a93e1419afae851ddf0e6e3a3e66340bb5b3b8ade450831ff4f",
+      "round": 4,
+      "retelling": "Phân biệt Elip, Hypebol qua dấu cộng/trừ và Parabol qua bậc của biến. Cách làm là đưa phương trình về dạng chuẩn để xác định các thông số a, b, p.",
+      "application": "Với (1) 4x² + 9y² = 36, mình chia cả hai vế cho 36 được x²/9 + y²/4 = 1. Vì 9 > 4 nên đây là Elip với a² = 9, b² = 4. Tính c² = 9 - 4 = 5, suy ra tiêu điểm là (±√5; 0). Với (2) y² = 8x, đây là Parabol dạng y² = 2px nên p = 4. Tiêu điểm F(p/2; 0) là (2; 0). Mình đã thử lại bằng cách thay x = 2 vào y² = 8x ta được y² = 16, đúng với tính chất đối xứng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-51",
+    "kind": "skill",
+    "title": "Phân biệt ba đường conic",
+    "route": "topic/G10T09/practice/skill-10-51",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fbcf5a9a0c58aa817aaf77d36a71a36c71602453153700a9efa4e8715be54950",
+      "round": 3,
+      "retelling": "Để phân biệt, mình nhìn dấu giữa x² và y². Nếu là cộng (+) là Elip, trừ (-) là Hypebol, còn nếu chỉ có một biến bình phương là Parabol. Cách làm là xác định a², b² rồi tính c để tìm tiêu điểm.",
+      "application": "Ví dụ: Với y² = 4x, đây là Parabol vì chỉ có y² và x bậc nhất. Ta có 2p = 4 nên p = 2. Tiêu điểm F(1; 0) và đường chuẩn x = -1. Mình kiểm tra lại: vì 2p=4 nên p=2, tiêu điểm là p/2 = 1, đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f2dbcd60910cdf983bf5bd4e2db8e5ca0e54e0f28e8d6fcced077dd4dd80743e",
+      "round": 1,
+      "retelling": "Em nhớ quy tắc: Elip là cộng, Hypebol là trừ, Parabol chỉ có một biến bình phương. Quan trọng là phải tính đúng tiêu cự vì nó là điểm hội tụ của tia sáng.",
+      "application": "Lỗi hay gặp là lấy c² = a² + b² cho Elip. Sửa lại: Elip là hiệu (a²-b²). Ví dụ (E): c² = 25-9=16 nên c=4. Kết quả F(±4;0) là đúng.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T09-workshop",
+    "kind": "workshop",
+    "title": "Phân biệt hai tiêu điểm của elip và hai đỉnh",
+    "route": "topic/G10T09/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f442ad40e2bd66452f95eb52c617383fa12dfe5766dbe22b8c86c4a2b02acd0d",
+      "round": 1,
+      "retelling": "Để phân biệt, mình nhớ là đỉnh là điểm xa nhất trên trục lớn, còn tiêu điểm là điểm nằm bên trong để định nghĩa elip. Công thức tính tiêu điểm là c bình phương bằng a bình phương trừ b bình phương. Vì a là nửa trục lớn nên khoảng cách giữa 2 đỉnh là 2a.",
+      "application": "Ví dụ: Elip x²/16 + y²/4 = 1. Có a=4, b=2. Tính c² = 16 - 4 = 12, nên c = √12. Hai đỉnh cách nhau 8, hai tiêu điểm cách nhau 2√12.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "af05c505c041924f2cfd67fbb2d12a76984e5eb45fd259307dacdb8f8f159b17",
+      "round": 1,
+      "retelling": "Tiêu điểm là điểm đặc biệt để vẽ elip, còn đỉnh là điểm nằm trên trục lớn. Quan trọng là phải nhớ $c^2 = a^2 - b^2$ vì $a$ luôn là cạnh lớn nhất. Nếu nhầm $c^2 = a^2 + b^2$ thì sai hoàn toàn.",
+      "application": "Ví dụ $x^2/25 + y^2/9 = 1$, em tính $c^2 = 25 - 9 = 16 → c = 4$. Khoảng cách tiêu điểm là $2c = 8$. Nếu lấy $a^2+b^2$ sẽ ra $\\text{c} = \\text{sqrt}(34)$, sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T10-0",
+    "kind": "math",
+    "title": "Quy tắc cộng & Quy tắc nhân trong bài toán đếm",
+    "route": "topic/G10T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "69a1e811cb3a3496af6a8d786514f86d533154fcc4556d854b59585e5486368e",
+      "round": 1,
+      "retelling": "Để đếm, nếu là các lựa chọn riêng biệt thì mình cộng lại. Còn nếu phải làm hết các bước liên tiếp mới xong thì mình nhân chúng với nhau. Khi lập số, mình phải ưu tiên chọn chữ số đầu tiên trước để tránh số 0 đứng đầu.",
+      "application": "Ví dụ: Lập số có 2 chữ số từ {1, 2, 3}. Bước 1: Chữ số hàng chục có 3 cách (1, 2, 3). Bước 2: Chữ số hàng đơn vị còn 2 cách. Kết quả: 3 x 2 = 6 số.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4337f83d3b8e8d4d7c96e59fc6e3117a2adbd9f5cd4a44acdeee9c84c7a0c5f6",
+      "round": 1,
+      "retelling": "Quy tắc nhân dùng khi các bước xảy ra liên tiếp để xong việc, còn quy tắc cộng dùng cho các trường hợp riêng biệt. Khi lập số, mình phải chọn chữ số hàng trăm trước vì nó không được là 0.",
+      "application": "Nếu lấy cả số 0 cho hàng trăm thì sẽ dư thừa. Sửa lại: hàng trăm có 4 cách (1-4), hàng chục 4 cách, hàng đơn vị 3 cách. Kết quả đúng là 4*4*3=48.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T10-1",
+    "kind": "math",
+    "title": "Hoán vị (Pₙ), Chỉnh hợp (Aₙᵏ) và Tổ hợp (Cₙᵏ)",
+    "route": "topic/G10T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "535be72c0af3277b0bf988374781239a807635c93e4a57e9f7a33216ef2bf248",
+      "round": 1,
+      "retelling": "Để phân biệt, em nhớ: Hoán vị là xếp hết mọi người. Chỉnh hợp là chọn ra rồi 'phân vai' (thứ tự quan trọng). Tổ hợp chỉ là chọn ra thôi, ai cũng như nhau. Nếu đổi chỗ hai bạn mà kết quả vẫn thế thì là Tổ hợp.",
+      "application": "Ví dụ: Có 3 bút (Xanh, Đỏ, Vàng). Chọn 2 bút làm quà. Nếu tặng cho bạn A bút Xanh, bạn B bút Đỏ khác với ngược lại nên dùng Chỉnh hợp: A3^2 = 3x2 = 6 cách. Nếu chỉ lấy 2 bút bỏ vào túi thì là Tổ hợp: C3^2 = (3x2)/2 = 3 cách.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "bf29caee0fc80ed1261bff00615afd8ab0cbc34fe2354fce5a832fc8d4913df4",
+      "round": 1,
+      "retelling": "Quan trọng nhất là phải xem có 'thứ tự' không. Nếu đổi chỗ mà kết quả khác nhau (như chức vụ) thì dùng Chỉnh hợp. Nếu đổi chỗ mà vẫn như cũ (như nhóm chung) thì dùng Tổ hợp.",
+      "application": "Lỗi hay gặp là tính trực nhật bằng A₁₀². Cách sửa: Vì hai bạn trực nhật vai trò như nhau, phải chia cho 2! để bỏ thứ tự. Kết quả đúng là C₁₀² = 45.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T10-2",
+    "kind": "math",
+    "title": "Bài toán đếm phối hợp & Kỹ thuật đếm phần bù",
+    "route": "topic/G10T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "eed7da7bcbe6f9bc00c52c4e8f8e0e6753a1d9a270b7833aa714113160e3ffa8",
+      "round": 1,
+      "retelling": "Thay vì chia trường hợp dễ bị sót, mình dùng 'phần bù'. Tức là lấy tổng cách chọn rồi trừ đi cái mình không muốn. Ví dụ chọn ít nhất 1 nữ thì mình trừ đi trường hợp toàn nam thôi.",
+      "application": "Ví dụ: Có 3 bút xanh, 2 bút đỏ. Chọn 2 bút có ít nhất 1 bút đỏ. Tổng: C₅²=10. Toàn xanh: C₃²=3. Kết quả: 10-3=7.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "d8e02457354e515596be152e338ce9ac7a42ac96aded833a5fde98478fbc6604",
+      "round": 2,
+      "retelling": "Ý chính là dùng kỹ thuật phần bù để tránh đếm trùng. Cách làm là lấy tổng số cách chọn trừ đi trường hợp không có nữ nào (chỉ toàn nam). Vì 'ít nhất một' rất dễ bị lặp nếu chia trường hợp lẻ.",
+      "application": "Ví dụ: Có 2 nam, 2 nữ. Chọn 2 bạn có ít nhất 1 nữ. Tổng là C4^2 = 6. Trường hợp toàn nam là C2^2 = 1. Vậy kết quả là 6 - 1 = 5 cách. Thử lại: các cặp là (N1,N2), (N1,M1), (N1,M2), (N2,M1), (N2,M2), (M1,M2). Loại bỏ (M1,M2) còn đúng 5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-22",
+    "kind": "skill",
+    "title": "Từ sơ đồ cây tới hệ số",
+    "route": "topic/G10T10/practice/skill-10-22",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "95d9a02e8e4861dc2e6ae1d89443c7d4e0497e54d724df6a7c179c2bc5014233",
+      "round": 2,
+      "retelling": "Ý chính là phân biệt thứ tự: xếp hàng/chọn chức vụ (có thứ tự) và chọn nhóm (không thứ tự). Cách làm là dùng quy tắc nhân, sơ đồ cây và tam giác Pascal. Vì nếu đổi chỗ hai người trong hàng hoặc chức vụ thì kết quả khác nhau, nhưng trong một nhóm thì không.",
+      "application": "Ví dụ: Với 3 bạn A, B, C. Xếp hàng có 3! = 6 cách (ABC khác ACB). Chọn 1 trưởng, 1 phó có A₃² = 6 cách. Chọn 2 bạn đi chơi có C₃² = 3 cách (AB giống BA). Khai triển (1+x)³ là 1+3x+3x²+x³.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c3e59e9e4dc29cccb17c7817eefcabad616e2058b5b848ce1bc12a691753ac1f",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải biết khi nào thứ tự quan trọng (như xếp hàng) thì dùng hoán vị, khi nào không quan trọng (chọn nhóm) thì dùng tổ hợp. Dùng sơ đồ cây để kiểm tra lại cho chắc.",
+      "application": "Lỗi hay mắc là nhầm C4^2 với A4^2. Ví dụ chọn 2 bạn đi chơi (không phân vai) là C4^2=6, nhưng chọn trưởng-phó là A4^2=12 vì đổi chỗ là khác nhau.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T10-workshop",
+    "kind": "workshop",
+    "title": "Dùng cây lựa chọn khi nhánh có ràng buộc",
+    "route": "topic/G10T10/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bd054dccb7aee8fffd0f26c90f977a78ef454d920a1e6d3891b322ccca41f9a2",
+      "round": 1,
+      "retelling": "Để giải bài này, mình chia nhỏ ra: Đầu tiên là chọn chữ đầu tiên, sau đó mới xem các lựa chọn còn lại hợp lệ là gì. Vì đề bảo chọn khác nhau nên mình phải loại bỏ cái đã chọn trước đó để không bị trùng.",
+      "application": "Ví dụ lấy 3 cái bút: Đỏ, Xanh, Vàng. Chọn 1 cái làm quà. Nếu chọn Đỏ trước, thì còn lại 2 cái là Xanh và Vàng. Vậy có 2 cách. Kết quả: 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c325d40d76ffd9cf87684b4b944c456221359ed5c85ff8c3d890953d5a94e991",
+      "round": 1,
+      "retelling": "Khi chọn bước đầu, mình phải vẽ ra các nhánh riêng biệt vì mỗi lựa chọn sẽ làm thay đổi những gì còn lại. Việc này giúp mình không bị nhầm lẫn giữa các trường hợp khác nhau.",
+      "application": "Ví dụ: 'Pick A first'. Nhánh sau chỉ còn B, C nên có 2 cách (AB, AC). Lỗi hay mắc là tính cả AA nhưng đề yêu cầu khác nhau. Sửa bằng cách loại bỏ A khỏi danh sách chọn tiếp theo. Kết quả đúng là 2.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T11-0",
+    "kind": "math",
+    "title": "Công thức Nhị thức Newton & Tam giác Pascal",
+    "route": "topic/G10T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1c8a1798794166e5e3061970180550c371ecb61780c7557244809500a59c1aaa",
+      "round": 1,
+      "retelling": "Để làm Nhị thức Newton, mình chia nhỏ ra: đầu tiên lấy hệ số từ Tam giác Pascal, rồi viết a giảm dần số mũ, b tăng dần lên. Tổng hai số mũ phải bằng n. Lý do là để không bị rối khi tính nhiều số hạng cùng lúc.",
+      "application": "Ví dụ (x + 1)³. Hàng 3 là 1, 3, 3, 1. Ta có: 1x³ + 3x²(1) + 3x(1)² + 1(1)³ = x³ + 3x² + 3x + 1.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f6eac36be59172bfefd931a782b6fa64701ec2e7edf262feada918f96538e160",
+      "round": 1,
+      "retelling": "Quan trọng là tổng số mũ của x và -2 luôn bằng 4. Nhìn vào Tam giác Pascal để lấy hệ số cho nhanh, đừng tính thủ công dễ sai.",
+      "application": "Lỗi hay quên dấu: (-2)³ = -8. Sửa: (x-2)⁴ = x⁴ - 8x³ + 24x² - 32x + 16. Check: x=2 thì kết quả bằng 0.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T11-1",
+    "kind": "math",
+    "title": "Tìm hệ số và số hạng chứa xᵐ trong khai triển",
+    "route": "topic/G10T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e4133e83b21e79e8030aadee9945aa4a27a70a01344e97fc4471455f88bd7d65",
+      "round": 1,
+      "retelling": "Để tìm hệ số, mình chia làm 3 bước nhỏ cho dễ nhớ: Đầu tiên viết công thức tổng quát rồi tách riêng cái số với biến x ra. Tiếp theo, mình cho số mũ của x bằng số đề bài yêu cầu để tìm k. Cuối cùng là thay k vào phần số thôi.",
+      "application": "Ví dụ: Tìm hệ số x² trong (x + 3)⁴. Công thức là C₄ᵏ * x⁴⁻ᵏ * 3ᵏ. Để có x², thì 4-k=2 nên k=2. Hệ số là C₄² * 3² = 6 * 9 = 54.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e5c27c95feac62ab7fac2b9174440bf5624a2011656f229c4f5b904a5d6d3d70",
+      "round": 3,
+      "retelling": "Để tìm hệ số của x^m, mình cần viết công thức số hạng tổng quát T(k+1) = C_n^k * a^(n-k) * b^k. Sau đó cho số mũ của x bằng m để tìm k. Cuối cùng thay k vào phần hệ số. Cách này giúp tránh nhầm lẫn giữa hệ số và cả số hạng.",
+      "application": "Xét (x + 2)^4, tìm hệ số của x^2. Số hạng tổng quát là T(k+1) = C_4^k * x^(4-k) * 2^k. Để có x^2 thì 4-k = 2 nên k = 2. Hệ số là C_4^2 * 2^2 = 6 * 4 = 24. Mình kiểm tra lại: x^2 xuất hiện khi chọn x hai lần và 2 hai lần, đúng là 24.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T11-2",
+    "kind": "math",
+    "title": "Tính tổng các hệ số tổ hợp bằng cách chọn giá trị x",
+    "route": "topic/G10T11/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "bd6a7398d4c344ff7421c5615d19f8e49e61061830df8e5c0fc225cc5066f330",
+      "round": 2,
+      "retelling": "Ý chính là dùng công thức khai triển (1+x)ⁿ để tính nhanh tổng các hệ số tổ hợp. Cách làm là chọn x phù hợp với các hệ số của đề bài. Vì khi thay x vào, các hệ số sẽ biến đổi đúng theo yêu cầu.",
+      "application": "Em thử ví dụ nhỏ: Tính S = C₂⁰ + 2C₂¹ + 4C₂². Thay x=2 vào (1+x)² ta có S = (1+2)² = 3² = 9. Kiểm tra lại: 1 + 2(2) + 4(1) = 1 + 4 + 4 = 9. Đúng rồi!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f85a749b43d98ca7c6d4e81a970963f385be3a17a3e4dac9cb3916a1f6b4bb5a",
+      "round": 1,
+      "retelling": "Cái quan trọng là nhìn ra được các con số như 2, 4, 8... thực chất là $2^1, 2^2, 2^3$. Khi đó mình chỉ cần thay $x=2$ vào công thức $(1+x)^n$ để tính nhanh tổng thay vì cộng từng cái.",
+      "application": "Tính $S = C_4^0 + 3C_4^1 + 9C_4^2 + 27C_4^3 + 81C_4^4$. Thay $x=3$ vào $(1+3)^4 = 4^4 = 256$. Lỗi hay quên $C_4^0=1$, nếu đề chỉ bắt đầu từ $C_4^1$ thì kết quả là $256-1=255$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-72",
+    "kind": "skill",
+    "title": "Chuyên đề · Chứng minh bằng quy nạp",
+    "route": "topic/G10T11/practice/skill-10-72",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "ca0cfc8c9bec955161db7e03588c86a2a5f101c21ea7667d1564c3a550574d3f",
+      "round": 2,
+      "retelling": "Ý chính là dùng quy nạp để chứng minh tổng các số lẻ bằng bình phương số hạng. Cách làm: Kiểm tra n=1, giả sử đúng với k, rồi cộng thêm số hạng tiếp theo để biến thành (k+1). Vì nếu đúng với k thì cộng thêm số thứ k+1 sẽ ra kết quả của k+1.",
+      "application": "Ví dụ: Chứng minh 1 + 3 + ... + (2n-1) = n². Với n=1, 1 = 1² (đúng). Giả sử tổng k số lẻ đầu là k². Khi n=k+1, ta có: (tổng k số đầu) + (số thứ k+1) = k² + [2(k+1)-1] = k² + 2k + 1 = (k+1)². Vậy đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "011f63c02966207914916f38886726639aa5f4c224ed61b38474f77147072e6a",
+      "round": 3,
+      "retelling": "Để chứng minh bằng quy nạp, mình cần làm 3 bước: kiểm tra số đầu tiên, giả sử đúng với k và dùng nó để chứng minh cho k+1. Chỗ dễ sai là quên không thay thế cái 'giả thiết' vào biểu thức mới.",
+      "application": "Ví dụ: Chứng minh 1 + 2 + ... + n = n(n+1)/2. Với n=1, vế trái là 1, vế phải là 1(2)/2 = 1 (đúng). Giả sử với n=k đúng, tức là tổng bằng k(k+1)/2. Khi n=k+1, ta có [tổng k số đầu] + (k+1) = k(k+1)/2 + (k+1). Đặt (k+1) làm nhân tử chung: (k+1)(k/2 + 1) = (k+1)(k+2)/2. Vậy là đúng!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T12-0",
+    "kind": "math",
+    "title": "Số gần đúng, sai số tuyệt đối, sai số tương đối & Quy tròn",
+    "route": "topic/G10T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "96c796a8089847796c3b5e53d980ea58a1b9b6a7ec2a723c91ea8d0a024a8bcf",
+      "round": 4,
+      "retelling": "Để quy tròn số gần đúng, mình phải xác định độ chính xác d nằm ở hàng nào rồi làm tròn lên hàng cao hơn liền kề. Vì sai số tương đối giúp so sánh độ chính xác giữa các phép đo có độ lớn khác nhau.",
+      "application": "Với ā = 12,348 và d = 0,03. Độ chính xác 0,03 nằm ở hàng phần trăm, nên mình phải quy tròn đến hàng phần mười. Chữ số hàng phần trăm là 4, nhỏ hơn 5 nên giữ nguyên hàng phần mười. Kết quả quy tròn là 12,3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "ecb2f9d548cea5723a8305eb435d75715e9127304b16a8964adc103378e9e050",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải quy tròn đến hàng cao hơn hàng của sai số. Vì nếu làm tròn đúng hàng sai số thì mất đi độ tin cậy của phép đo. Sai số tương đối giúp mình biết cái nào chuẩn hơn khi con số lớn khác nhau.",
+      "application": "Cho ā = 12,348 ± 0,05. Em hay nhầm quy tròn thành 12,35. Sửa lại: d=0,05 ở hàng phần trăm nên phải quy tròn đến hàng phần mười. Vì 4 < 5 nên kết quả là 12,3.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T12-1",
+    "kind": "math",
+    "title": "Các số đặc trưng đo xu thế trung tâm (Trung bình, Trung vị, Tứ phân vị, Mốt)",
+    "route": "topic/G10T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "f0b8c8eb248a42ccdd11429f6ad908dd78d8f365fcf68e4f9a4e76c53c4e46fc",
+      "round": 1,
+      "retelling": "Để tính mấy cái số này, đầu tiên mình phải xếp dãy số từ nhỏ đến lớn trước, không là sai hết. Trung bình là cộng hết lại chia đều. Trung vị là số nằm chính giữa. Tứ phân vị là chia làm 4 phần, lấy trung vị của mỗi nửa. Mốt là số hay gặp nhất.",
+      "application": "Ví dụ có 3 cái bút dài: 5cm, 10cm, 5cm. Sắp xếp lại: 5, 5, 10. Trung bình là (5+5+10)/3 = 6.67. Trung vị là số ở giữa: 5. Mốt là 5 vì xuất hiện 2 lần.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "096020997ef8e32240b043c574155953b978bea2dea2efe61d426f74d892b27d",
+      "round": 4,
+      "retelling": "Để tìm các số đặc trưng, bước quan trọng nhất là phải sắp xếp dãy số tăng dần trước khi tính toán. Trung bình là tổng chia cho số lượng, trung vị là số ở giữa, còn tứ phân vị là trung vị của hai nửa dữ liệu.",
+      "application": "Với mẫu 2; 4; 5; 7; 8; 10; 20, em tính lại: Tổng là 56, chia cho 7 nên trung bình bằng 8. Số ở giữa là 7 nên trung vị bằng 7. Nửa trái là 2; 4; 5 nên Q1 bằng 4. Nửa phải là 8; 10; 20 nên Q3 bằng 10. Em thử lại với số nhỏ hơn: mẫu 1; 2; 3; 4; 5 thì trung bình là 3, trung vị là 3, Q1 là 2, Q3 là 4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T12-2",
+    "kind": "math",
+    "title": "Đo độ phân tán: Khoảng biến thiên, IQR, Phương sai & Độ lệch chuẩn",
+    "route": "topic/G10T12/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "1d019e407ae546ec7df19f5459934ba7f9735b488b9ab696a965e91ec3d6f2d8",
+      "round": 1,
+      "retelling": "Để biết dữ liệu ổn định không, mình phải xem độ phân tán. Đầu tiên là khoảng biến thiên (lấy lớn nhất trừ nhỏ nhất). Rồi đến IQR để lọc số lạ. Quan trọng nhất là phương sai và độ lệch chuẩn: tính mỗi số lệch trung bình bao nhiêu rồi bình phương lên, sau đó lấy căn bậc hai để về đơn vị cũ.",
+      "application": "Ví dụ dùng 3 cái bút dài: 10cm, 12cm, 14cm. Trung bình là 12cm. Phương sai là [(10-12)² + (12-12)² + (14-12)²]/3 = (4+0+4)/3 = 8/3. Độ lệch chuẩn là √8/3 ≈ 1.63cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "2a3fa8414173e390eb2d051561a00903c9ee7b180d80de77776415dea3cefb1f",
+      "round": 1,
+      "retelling": "Độ phân tán giúp mình biết dữ liệu ổn định hay nhảy lung tung. Phương sai là bình phương độ lệch, còn độ lệch chuẩn là căn bậc hai của nó để về đúng đơn vị gốc. Độ lệch chuẩn càng nhỏ thì số liệu càng đều.",
+      "application": "Tính mẫu {2; 4; 6}. Trung bình là 4. Sai lầm là quên bình phương: (2-4) + (4-4) + (6-4) = 0. Sửa lại: (2-4)² + (4-4)² + (6-4)² = 8. Phương sai s² = 8/3 ≈ 2,67. Độ lệch chuẩn s = √2,67 ≈ 1,63.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-54",
+    "kind": "skill",
+    "title": "Đọc độ chính xác và độ phân tán",
+    "route": "topic/G10T12/practice/skill-10-54",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "68aa4d8217c7959b7b40aa28110e70ca0b3c2ed77268d85c226476e5a5356396",
+      "round": 2,
+      "retelling": "Ý chính là tính các chỉ số đo lường độ phân tán (phương sai, độ lệch chuẩn) và sai số. Cách làm là sắp xếp số liệu, tính trung bình rồi tính khoảng cách của mỗi số đến trung bình. Vì các chỉ số này cho biết dữ liệu ổn định hay biến động mạnh.",
+      "application": "Ví dụ: Mẫu {2; 2; 4; 4} có trung bình là 3. Độ lệch chuẩn $s = 1$ cm. Mẫu {3; 3; 3; 3} có $s = 0$ nên ổn định hơn. Sai số tuyệt đối là $|3,04 - 3,0| = 0,04$ cm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "3bbcdb031763fe3c70ab68114d8755f38bf5ac1f9b892c024feedc896b063b99",
+      "round": 1,
+      "retelling": "Độ phân tán là độ lệch của các số đo so với trung bình. Nếu độ lệch chuẩn s lớn thì kết quả không ổn định. Ví dụ mẫu {2, 2, 4, 4} có s=1, còn mẫu {3, 3, 3, 3} có s=0 là cực kỳ ổn định.",
+      "application": "Nếu tính phương sai mà quên chia cho n, kết quả sẽ sai. Ví dụ mẫu {2,2,4,4}, nếu không chia 4 thì s²=4, s=2. Sửa lại: s² = (1+1+1+1)/4 = 1, suy ra s=1.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T13-0",
+    "kind": "math",
+    "title": "Không gian mẫu, Biến cố & Công thức xác suất cổ điển",
+    "route": "topic/G10T13/theory",
+    "sketch": true,
+    "revised": true,
+    "Mai": {
+      "source": "a834b09722d8230e7ccae881e7dd0410ebbebf2ef3e6bd24038be23a7a5b38a1",
+      "round": 3,
+      "retelling": "Xác suất là tỉ lệ giữa số kết quả mình muốn với tổng số kết quả có thể xảy ra. Để tính đúng, phải đảm bảo mọi kết quả đều có cơ hội xuất hiện như nhau.",
+      "application": "Giả sử mình có túi 3 viên bi: 1 đỏ, 2 xanh. Lấy ngẫu nhiên 1 viên. Không gian mẫu là {Đỏ, Xanh1, Xanh2} nên n(Ω) = 3. Biến cố lấy được bi đỏ là A = {Đỏ} nên n(A) = 1. Xác suất là P(A) = 1/3. Mình kiểm tra lại: vì có 3 viên mà chỉ có 1 viên đỏ nên tỉ lệ 1 trên 3 là đúng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "6c69f81a38b6a880f2b9997d5685962c7a0f76187ed106df60ffa252b6c5a9f8",
+      "round": 3,
+      "retelling": "Xác suất cổ điển là lấy số kết quả thuận lợi chia cho tổng số kết quả đồng khả năng. Cần phân biệt rõ các đối tượng để không bị sót hoặc lặp.",
+      "application": "Giả sử mình tung 2 đồng xu. Không gian mẫu có 4 kết quả: (Sấp, Sấp), (Sấp, Ngửa), (Ngửa, Sấp), (Ngửa, Ngửa). Vậy n(Ω) = 4. Biến cố 'có ít nhất một mặt Sấp' gồm 3 kết quả thuận lợi là (Sấp, Sấp), (Sấp, Ngửa), (Ngửa, Sấp). Xác suất là P = 3/4. Mình phải coi (Sấp, Ngửa) khác với (Ngửa, Sấp) vì đồng xu 1 và đồng xu 2 là khác nhau.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T13-1",
+    "kind": "math",
+    "title": "Biến cố đối & Quy tắc tính nhanh xác suất \"có ít nhất một\"",
+    "route": "topic/G10T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "029f83962495565b80afdd360bd7ea0182e407757fc97d1d8d13d8ee42f7ad3d",
+      "round": 1,
+      "retelling": "Để tính 'có ít nhất một', mình sẽ tìm cái ngược lại là 'không có cái nào' rồi lấy 1 trừ đi cho nhanh, đỡ phải cộng nhiều trường hợp.",
+      "application": "Ví dụ: Túi có 3 kẹo cam, 2 kẹo táo. Lấy 2 viên. Xác suất ít nhất 1 kẹo táo? Biến cố đối là 'không có kẹo táo nào' (cả 2 đều cam). C(3,2)/C(5,2) = 3/10. Vậy kết quả là 1 - 3/10 = 7/10.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "05d4a06ff1f68f8d897d2f31aab49e31e92fa0ea590f7574b22207a1f983997a",
+      "round": 2,
+      "retelling": "Ý chính là dùng biến cố đối để giải nhanh bài toán 'ít nhất một'. Thay vì tính từng trường hợp (1 xanh, 2 xanh, 3 xanh), mình tính xác suất 'không có bi xanh nào' rồi lấy 1 trừ đi. Cách này giúp tránh bỏ sót trường hợp và tính toán nhanh hơn.",
+      "application": "Ví dụ: Hộp có 5 đỏ, 4 xanh. Rút 3 bi. Biến cố đối là cả 3 bi đều đỏ. Số cách chọn 3 bi đỏ là C(5,3) = 10. Tổng số cách chọn 3 bi là C(9,3) = 84. Xác suất không có bi xanh là 10/84. Vậy xác suất ít nhất 1 bi xanh là 1 - 10/84 = 74/84 = 37/42.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T13-2",
+    "kind": "math",
+    "title": "Phối hợp Tổ hợp – Chỉnh hợp trong bài toán xác suất",
+    "route": "topic/G10T13/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4f108914b56c976e2123c81edc7ede25eb35194fd682b05e200d95a88ddc2113",
+      "round": 3,
+      "retelling": "Để tính xác suất, tử số và mẫu số phải cùng cách đếm (cùng có thứ tự hoặc không). Cách làm là coi nhóm cần đứng cạnh nhau là một khối, sau đó nhân với số cách đổi chỗ bên trong khối đó.",
+      "application": "Ví dụ: Có 3 bạn A, B, C. Tính xác suất A và B đứng cạnh nhau khi xếp hàng ngang. Mẫu số n(Ω) = 3! = 6 cách. Tử số n(A): Coi (AB) là một khối, xếp khối này với C có 2! cách. Trong khối, A và B đổi chỗ cho nhau có 2! cách. Vậy n(A) = 2! * 2! = 4. Xác suất là 4/6 = 2/3. Vì 4 < 6 nên kết quả hợp lý.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "efdfc5552d3e194a2165af4d526d585d7ac4d6a3621d1ac517767a49b2be5e77",
+      "round": 1,
+      "retelling": "Để tính xác suất, quan trọng nhất là phải đếm tử số và mẫu số cùng một kiểu. Nếu mẫu số tính có thứ tự thì tử số cũng phải có thứ tự để kết quả không bị lệch.",
+      "application": "Ví dụ: Xếp 5 bạn, An và Bình cạnh nhau. Tổng là 5! = 120. Coi An-Bình là 1 khối, xếp với 3 bạn còn lại là 4! cách, nhân thêm 2! hoán đổi vị trí $\\Rightarrow$ 2 \\times 24 = 48. Xác suất: 48/120 = 2/5.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "skill-10-66",
+    "kind": "skill",
+    "title": "Chọn biến cố đối để đếm",
+    "route": "topic/G10T13/practice/skill-10-66",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a7263036c38c8e69535cbb69e1be7fa255c15f3c687894f0854490422cdbd782",
+      "round": 1,
+      "retelling": "Để tính xác suất, mình chia nhỏ ra: đầu tiên vẽ cây để biết tổng có bao nhiêu trường hợp. Sau đó đếm cái mình cần. Nếu đề bảo 'ít nhất', mình dùng biến cố đối cho nhanh vì nó chỉ là lấy 1 trừ đi trường hợp 'không có cái nào'.",
+      "application": "Ví dụ tung 2 đồng xu: Tổng là (S,S), (S,N), (N,S), (N,N) là 4. Tính ít nhất 1 mặt Ngửa: Biến cố đối là 0 mặt Ngửa (S,S). Vậy xác suất là 1 - 1/4 = 3/4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "05eb802060d3a0542d16cc5869a6dadbc88c48a51f37af7cf1551cc9231958e0",
+      "round": 2,
+      "retelling": "Ý chính là dùng biến cố đối để tính xác suất 'ít nhất một'. Cách làm là liệt kê không gian mẫu, đếm trực tiếp và dùng công thức 1 - P(biến cố đối). Vì biến cố đối (không có mặt ngửa nào) dễ đếm hơn nhiều so với việc cộng tất cả các trường hợp có 1, 2, hoặc 3 mặt ngửa.",
+      "application": "Tung đồng xu 3 lần, không gian mẫu có 8 kết quả. Xác suất ít nhất 1 ngửa là 1 - P(không có ngửa nào). Vì chỉ có 1 trường hợp là SSS nên xác suất là 1 - 1/8 = 7/8. Thử lại: các trường hợp có ngửa là NNS, NSN, SNN, NSS, SNS, SSN, NNN (đúng 7 trường hợp).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T14-0",
+    "kind": "math",
+    "title": "Tìm miền xác định của hàm chứa căn, mẫu và hàm cho bởi nhiều công thức",
+    "route": "topic/G10T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6e99a749666ac6a6dea97df50d89e011c755ef316944edd2b09a30b615de7566",
+      "round": 1,
+      "retelling": "Để tìm tập xác định, mình chia nhỏ ra: đầu tiên là cái nằm trong căn bậc chẵn phải lớn hơn hoặc bằng 0. Nếu căn nằm dưới mẫu thì nó phải lớn hơn hẳn 0 để không bị chia cho 0. Cuối cùng là lấy phần chung của tất cả các điều kiện đó.",
+      "application": "Ví dụ: y = 1 / √(x - 2). Vì căn ở mẫu nên x - 2 > 0, suy ra x > 2. Vậy D = (2; +∞).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "483872ab06a12996f6729252850fef2c87fee1d173089213d2a3ec3ce5b5d43e",
+      "round": 1,
+      "retelling": "Để tìm tập xác định, mình phải gom hết các điều kiện lại: căn bậc hai thì biểu thức bên trong phải không âm, còn nếu nằm dưới mẫu thì phải lớn hơn 0. Quan trọng là phải lấy phần chung của tất cả các điều kiện đó.",
+      "application": "Lỗi hay mắc là lấy x + 1 ≥ 0 cho mẫu. Sửa lại: x + 1 > 0 nên x > -1. Kết quả đúng là (-1; 4].",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T14-1",
+    "kind": "math",
+    "title": "Đọc đồ thị hàm số: Tập xác định, Tập giá trị & Khoảng biến thiên",
+    "route": "topic/G10T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "90a46b9531cf3f0de44e5b937cb4b00dad89a8285abd1e6127be93d874bfba37",
+      "round": 1,
+      "retelling": "Để tìm Tập xác định, mình nhìn xem đồ thị trải dài từ đâu đến đâu trên trục nằm ngang. Tập giá trị là nhìn xem nó cao nhất và thấp nhất là bao nhiêu trên trục đứng. Đồng biến là khi đi từ trái sang phải mà đường vẽ đi lên.",
+      "application": "Ví dụ: Đồ thị đi từ (1, 2) lên (3, 8) rồi xuống (5, 4). Tập xác định là [1, 5]. Tập giá trị là [2, 8]. Đồng biến trên (1, 3), nghịch biến trên (3, 5).",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "735f2612779786c74c0710a27e3dc358d3a2c2ccc2922ac7bd4dea48fc2fdea5",
+      "round": 1,
+      "retelling": "Để biết tập xác định, mình nhìn xem đồ thị trải dài từ đâu đến đâu trên trục ngang (Ox). Tập giá trị là nhìn xem nó cao nhất và thấp nhất ở mức nào trên trục đứng (Oy). Đồng biến là khi đi từ trái sang phải mà đồ thị đi lên.",
+      "application": "Lỗi hay quên là lấy giá trị Oy làm khoảng đồng biến. Ví dụ nếu nhầm thành đồng biến trên (-1; 5) là sai vì đó là trục tung. Phải sửa lại là (-2; 1) dựa vào trục hoành. Kết quả đúng là (-2; 1).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T14-2",
+    "kind": "math",
+    "title": "Tương giao đồ thị & Giải phương trình, bất phương trình bằng đồ thị",
+    "route": "topic/G10T14/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "df05444b697f6e0bd787e8c1a618c7920b875ecb32b17b1c81d1f2dc54e4a79b",
+      "round": 2,
+      "retelling": "Ý chính là dùng đồ thị để tìm nghiệm. Cách làm là đưa về dạng y = f(x) và so sánh đường thẳng y = m với đồ thị. Vì đồ thị cho ta thấy trực quan số giao điểm và vị trí cao thấp của các hàm số.",
+      "application": "Ví dụ: Cho y = x² có đỉnh (0;0). Tìm m để x² = m có 2 nghiệm phân biệt. Mình cô lập m, thấy parabol hướng lên trên, nên đường ngang y = m phải nằm trên đỉnh thì mới cắt được 2 điểm. Vậy m > 0. Thử với m = 1, ta có x² = 1, có 2 nghiệm là 1 và -1. Đúng!",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "aea83b143497ecefbfc7a57efac8832e810d651f4d22d34b848b9dc3c1ba7827",
+      "round": 1,
+      "retelling": "Để phương trình có 2 nghiệm, mình phải đưa m về một vế để coi nó là đường thẳng nằm ngang y = m. Vì parabol hướng lên và thấp nhất là -1, nên đường y = m phải nằm trên đỉnh đó thì mới cắt được 2 điểm.",
+      "application": "Nếu đề cho x² - 2x + m = 0, mình dễ nhầm thành m > -1. Phải cô lập đúng: x² - 2x = -m, vậy -m > -1 suy ra m < 1. Kiểm tra với m=0, phương trình có 2 nghiệm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T15-0",
+    "kind": "math",
+    "title": "Định nghĩa Parabol theo tiêu điểm và đường chuẩn",
+    "route": "topic/G10T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4df226ae9128ee484cb8b156a414bf97d671915226501bfccce80bccbf7c73bb",
+      "round": 1,
+      "retelling": "Parabol là tập hợp điểm cách đều tiêu điểm F và đường chuẩn. Công thức là y²=2px. Tại sao dùng cái này? Vì nó giúp tính nhanh khi biết tiêu điểm. Phải nhớ là trục đối xứng nằm ngang, đừng nhầm với y=ax² nha.",
+      "application": "Ví dụ: Parabol đi qua M(1; 2). Thay vào y²=2px ta có 2²=2p.1 => 4=2p => p=2. Vậy phương trình là y²=4x.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "7bbf99da9a4a387fdf66b70dfdb351858e78c7a054942983b625bac33c19a812",
+      "round": 1,
+      "retelling": "Parabol là tập hợp các điểm cách đều tiêu điểm F và đường chuẩn Δ. Quan trọng là phải chọn đúng trục Ox đi qua F để có phương trình $y^2 = 2px$. Nếu sai trục, tính toán sẽ lệch hết.",
+      "application": "Lập PT Parabol đi qua A(1; 2). Thay vào $y^2 = 2px$ ta có $2^2 = 2p.1 → p=2$. PT là $y^2 = 4x$. Lỗi hay mắc là lấy $x^2 = 2py$, mình phải kiểm tra xem trục đối xứng là Ox hay Oy.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T15-1",
+    "kind": "math",
+    "title": "Xác định tiêu điểm, đường chuẩn & Bán kính qua tiêu của Parabol",
+    "route": "topic/G10T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "fa1962ed751d9657116f29eb88b92ea46028b6faa344a7c3a12a56a7f002a960",
+      "round": 1,
+      "retelling": "Để tìm tiêu điểm, mình phải lấy số đứng trước x chia cho 2 để ra p. Sau đó tiêu điểm là (p/2; 0), đường chuẩn là x = -p/2. Khoảng cách MF thì lấy hoành độ của M cộng với p/2 thôi.",
+      "application": "Ví dụ y² = 8x. Ta có 2p = 8 nên p = 4, p/2 = 2. Tiêu điểm F(2;0), đường chuẩn x = -2. Với M(4;y), MF = 4 + 2 = 6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "412c67d6b1c4db25e83a721ee22e8324f74a8144f8588f6399fa3841c0f4d53c",
+      "round": 2,
+      "retelling": "Ý chính là xác định các yếu tố của parabol $y^2 = 2px$. Cách làm là tìm $p$ từ hệ số của $x$, sau đó áp dụng công thức tiêu điểm $F(p/2; 0)$, đường chuẩn $x = -p/2$ và bán kính qua tiêu $MF = x_M + p/2$. Vì nếu lấy nhầm $p$ thay vì $2p$ sẽ làm sai lệch toàn bộ kết quả.",
+      "application": "Với $y^2 = 12x$, ta có $2p = 12 → p = 6$. Tiêu điểm $F(3; 0)$, đường chuẩn $x = -3$. Với $M$ có $x_M = 5$, bán kính qua tiêu là $MF = 5 + 3 = 8$. Thử lại với số nhỏ: $y^2 = 4x → p = 2$. Tiêu điểm $F(1; 0)$, đường chuẩn $x = -1$. Với $x_M = 2$, $MF = 2 + 1 = 3$.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "G10T15-2",
+    "kind": "math",
+    "title": "Ứng dụng quang học của Parabol (gương cầu lõm, ăng-ten, đèn pha)",
+    "route": "topic/G10T15/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "0be3d7cfa0fe61431ffc04fababdfefdb66aa193dc51476432e5b483a4d9b1bf",
+      "round": 1,
+      "retelling": "Dạ, em hiểu là Parabol có tính chất đặc biệt: tia song song chiếu vào sẽ tụ tại một điểm gọi là tiêu điểm. Để tìm nó, mình đặt đỉnh ở gốc tọa độ (0,0), rồi lấy một điểm trên mép để tìm hằng số p. Sau đó tiêu điểm là p/2.",
+      "application": "Ví dụ: Đèn pha có miệng rộng 6m, sâu 1m. Bán kính là 3m. Điểm M(1; 3). Thay vào y²=2px: 3²=2p.1 => p=4.5. Tiêu điểm F(2.25; 0). Vậy đặt bóng đèn cách đỉnh 2.25m.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "db653cd378af3c0361e09c887eae7ea4efc07cfe68cef4c65df053a67890bd5b",
+      "round": 1,
+      "retelling": "Điểm quan trọng là tia sáng song song với trục đối xứng sẽ luôn hội tụ tại tiêu điểm. Vì nó giúp tập trung năng lượng cực mạnh như đèn pha hay thu sóng vệ tinh. Em nhớ công thức y² = 2px để tìm tiêu điểm F(p/2; 0).",
+      "application": "Nếu nhầm đường kính 4m vào y, ta có 4² = 2p(0,5) => p=8, tiêu điểm cách đỉnh 4m (sai). Sửa lại: lấy bán kính là 2m, ta có 2² = 2p(0,5) => p=4, tiêu điểm cách đỉnh 2m (đúng).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-0-0",
+    "kind": "logic",
+    "title": "Đọc điều kiện và viết biến cố đối",
+    "route": "reasoning/10/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e612183e5d2def01b63e325cf1b1cc20679ca8d00357e5c44e8f93926b8a02b5",
+      "round": 2,
+      "retelling": "Ý chính là xác định đúng điều kiện đối trước khi tính toán. Cách làm: Xác định thứ tự, sau đó tìm trường hợp trái ngược hoàn toàn. Vì nếu phủ định sai sẽ dẫn đến kết quả sai.",
+      "application": "Ví dụ: Xâu nhị phân dài 2 (có 2²=4 xâu). Điều kiện 'ít nhất một số 1' có biến cố đối là 'không có số 1 nào', tức là xâu '00'. Số xâu thỏa mãn là 4 - 1 = 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a553b2fb12726fd6cc150c2ccfc0da69884667ea4a9f654317c52a13dbb6cde8",
+      "round": 1,
+      "retelling": "Để tìm biến cố đối, mình phải hiểu rõ điều kiện gốc là gì để phủ định cho đúng. Quan trọng nhất là phải biết thứ tự có quan trọng không và biến cố đối phải bao quát hết các trường hợp còn lại, không được bỏ sót.",
+      "application": "Ví dụ: 'At least one 1' (có ít nhất một số 1). Đối của nó là 'No 1s' (không có số 1 nào), tức là toàn số 0. Với xâu dài 3, chỉ có '000'. Kết quả: 8 - 1 = 7 xâu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-0-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu chọn nhóm “ít nhất 1 nữ”: So sánh đếm đối vs đếm trực tiếp",
+    "route": "reasoning/10/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "927a3b614a2836ee335da0df485af987eabb7dfd8cc5aab063db60910bc6f6d3",
+      "round": 5,
+      "application": "Để tính số nhóm có ít nhất 1 nữ từ 4 nữ và 3 nam, mình dùng cách biến cố đối cho nhanh nhé. Đầu tiên, mình tính tổng số cách chọn 3 người bất kỳ từ 7 người là C(7, 3) = 35 nhóm. Sau đó, mình loại bỏ trường hợp không có nữ nào (tức là cả 3 người đều là nam), có C(3, 3) = 1 cách. Vậy kết quả là 35 - 1 = 34 nhóm. Cách này giúp mình tránh bị đếm trùng như khi chọn trước 1 nữ rồi mới chọn các bạn còn lại.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "17415bc133285599956dda4ad07237cab5f67f4e402880d3fb16d34a1cb665a6",
+      "round": 5,
+      "application": "Này, bài này nếu mình chọn trước 1 bạn nữ rồi chọn tiếp 2 bạn bất kỳ từ 6 người còn lại thì sẽ bị đếm lặp đấy! Ví dụ nhóm có 2 bạn nữ sẽ bị tính nhiều lần. Cách chuẩn nhất là dùng biến cố đối cho nhanh: Tổng số cách chọn 3 bạn từ 7 bạn là C(7,3) = 35. Số nhóm toàn nam (không có nữ nào) là C(3,3) = 1. Vậy số nhóm có ít nhất một nữ là 35 - 1 = 34 nhóm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-0-2",
+    "kind": "logic",
+    "title": "Khi nào KHÔNG nên dùng biến cố đối?",
+    "route": "reasoning/10/0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "550ea41bc321bd5235b4f3a06888f4fb405fe6ead1d2a6e742ba1f83a2ed94d0",
+      "round": 2,
+      "retelling": "Không nên dùng biến cố đối khi số trường hợp của biến cố thuận ít hơn hoặc bằng biến cố đối. Cách làm là so sánh số lượng trường hợp của cả hai, chọn cách nào ngắn gọn hơn để tính. Vì nếu tính phần đối mà nhiều hơn phần thuận thì sẽ làm bài toán phức tạp hơn.",
+      "application": "Ví dụ: Chọn 2 người từ 3 nam và 2 nữ sao cho có 'đúng 1 nữ'. Số trường hợp thuận là C(2,1) * C(3,1) = 2 * 3 = 6. Nếu dùng biến cố đối (không có nữ hoặc cả 2 là nữ) cũng mất nhiều bước tính hơn. Với số nhỏ này, đếm thẳng nhanh hơn hẳn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8b84930c6a0902403c66f63ed5bd006d14d3d725020e898c2a9160adc4edfc83",
+      "round": 1,
+      "retelling": "Dùng biến cố đối khi phần đối ít trường hợp hơn hẳn phần thuận để đỡ phải đếm nhiều. Ví dụ 'ít nhất một' thường dùng biến cố đối vì chỉ có 1 trường hợp 'không có cái nào'. Nếu tính trực tiếp quá dài thì dễ sai.",
+      "application": "Tính xâu nhị phân 4 bit: Sai là 2x4=8, đúng là 2^4=16. Vì mỗi vị trí đều có 2 lựa chọn độc lập.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-1-0",
+    "kind": "logic",
+    "title": "Ba bước tìm giá trị lớn nhất và nhỏ nhất trên đoạn [p, q]",
+    "route": "reasoning/10/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "4e3c98b9f2995ae4dbe51db86d41a0da7241f003579a154ac5351702e80e3dd3",
+      "round": 1,
+      "retelling": "Đầu tiên mình phải đưa hàm về dạng đỉnh để biết chỗ thấp nhất là h. Sau đó xem h có nằm trong đoạn cho phép không. Nếu có thì tính cả đỉnh và hai đầu mút. Nếu không, chỉ cần so sánh hai đầu mút thôi vì hàm chỉ đi lên hoặc đi xuống.",
+      "application": "Ví dụ: $f(x) = (x-1)^2 + 2$ trên $[3, 5]$. Đỉnh $h=1$ nằm ngoài đoạn $[3, 5]$. So sánh $f(3)=6$ và $f(5)=18$. Vậy GTNN là 6.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "75e7e5a9e9e34f3e0aa43e277f8ba6fd4aa1c022d2a6560558b42777b7b44776",
+      "round": 1,
+      "retelling": "Để tìm cực trị trên đoạn [p, q], mình phải xem đỉnh của parabol có nằm trong đoạn đó không. Nếu có thì tính cả đỉnh và hai đầu mút, nếu không thì chỉ tính hai đầu mút thôi vì hàm số lúc đó chỉ tăng hoặc giảm.",
+      "application": "Ví dụ (x-5)² trên [0, 3]. Lỗi là lấy ngay giá trị tại đỉnh là 0. Sửa lại: Vì x=5 nằm ngoài [0, 3], ta chọn x=3 gần nhất. Kết quả: (3-5)² = 4.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-1-1",
+    "kind": "logic",
+    "title": "Ví dụ mẫu tối ưu hình học: Vườn rào 3 cạnh dựa tường",
+    "route": "reasoning/10/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "dd56a679106a0feeacfa070edf4a90087b6c53c2d639cdad58852798f865366f",
+      "round": 5,
+      "application": "Để vườn có diện tích lớn nhất, mình gọi hai cạnh vuông góc với tường là x (m). Vì tổng 3 cạnh là 20m nên cạnh song song với tường là 20 - 2x (m). Điều kiện là x phải lớn hơn 0 và nhỏ hơn 10. Diện tích là S = x * (20 - 2x) = -2x^2 + 20x. Đỉnh của hàm số này là x = 5. Khi đó, diện tích lớn nhất là S = 5 * (20 - 2*5) = 50 m2. Lúc này hai cạnh ngắn là 5m và cạnh dài là 10m.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fd81fdcec79975fa35a47a221b4a4d85f5d7dfd664e3654c0ea7d8fdb855e523",
+      "round": 3,
+      "retelling": "Để tìm diện tích lớn nhất, mình phải lập hàm số dựa trên tổng chiều dài dây rào và xác định điều kiện của biến. Vì một cạnh dựa vào tường nên chỉ cần rào 3 cạnh. Cách làm là đặt độ dài hai cạnh vuông góc là x, cạnh còn lại là (Tổng - 2x).",
+      "application": "Giả sử có 12m dây rào. Gọi x là cạnh vuông góc tường, cạnh kia là (12 - 2x). Miền cho phép: x > 0 và 12 - 2x > 0 nên 0 < x < 6. Diện tích S = x(12 - 2x) = -2x^2 + 12x. Đỉnh là x = 3 (nằm trong khoảng cho phép). Vậy diện tích lớn nhất là 3 * (12 - 2*3) = 18 m2. Thử lại: nếu x=2 thì S=16, x=4 thì S=16, nhỏ hơn 18.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "LOG-10-1-2",
+    "kind": "logic",
+    "title": "Mẹo nhẩm nhanh đỉnh parabol bằng trung bình cộng 2 nghiệm",
+    "route": "reasoning/10/1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "db7ac16688ef64a89b26925809a8c2ab8c658d0afb93eaab7b3efe7e5ea2a936",
+      "round": 1,
+      "retelling": "Để tìm đỉnh parabol nhanh, mình chia làm 3 bước: Một là tìm 2 nghiệm bằng cách cho từng ngoặc bằng 0. Hai là lấy hai số đó cộng lại rồi chia đôi. Ba là nhìn hệ số a để biết là cực đại hay cực tiểu.",
+      "application": "Ví dụ: R(x) = (x - 2)(x - 6). Nghiệm là 2 và 6. Trung bình là (2+6)/2 = 4. Vậy đỉnh ở x=4.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "0655e0a6279b93c728a1d9650b2ad1356e0d5b3625db15f4758f0659d14999a7",
+      "round": 1,
+      "retelling": "Để tìm trục đối xứng nhanh, mình chỉ cần cộng hai nghiệm rồi chia đôi thôi. Cách này hay vì không cần khai triển phương trình phức tạp, giúp tiết kiệm thời gian làm bài.",
+      "application": "Ví dụ $R(x) = (40-x)(100+5x)$. Nghiệm là $x_1=40, x_2=-20$. Trục đối xứng là $(40 + (-20))/2 = 10$. Lỗi hay gặp là lấy $40-20$ thay vì cộng, phải cẩn thận dấu âm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T01-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "6854abb4ca89c567e3b71af511ffabb01ecca4bf4f86b8b19c5b374c91de7a1c",
+      "round": 2,
+      "retelling": "Ý chính là xác định dạng động từ sau 'the first/only'. Cách làm: Kiểm tra danh từ đứng trước có tự thực hiện hành động không. Vì Marie Curie tự nhận giải nên dùng 'to win' (chủ động). Lưu ý: 'active' ở đây là tính chất chủ động, không phải luôn là V-ing.",
+      "application": "Ví dụ khác: 'He is the only student to pass the exam.' (Anh ấy là học sinh duy nhất vượt qua kỳ thi). Vì 'student' tự thực hiện hành động 'pass' nên dùng 'to pass'.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "57d96ce8b96fdcc4088cef1cff2e431f7abb531a7952b1b98217cdb5d2f2a71c",
+      "round": 5,
+      "application": "Này, chỗ này dễ nhầm giữa V-ing với V3 lắm. Nhưng vì có 'the first woman' nên mình phải dùng 'to win' nhé. Marie Curie là người thực hiện hành động nhận giải chứ không phải bị ai đó 'nhận' hộ. Câu của mình là: Marie Curie was the first woman to win a Nobel Prize. Nghĩa là: Marie Curie là người phụ nữ đầu tiên giành được giải Nobel. Mình dùng 'to win' vì sau 'the first/only' thì động từ phải ở dạng nguyên mẫu có 'to' để bổ nghĩa cho danh từ đứng trước.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T01-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e1956089f5f00c8079d22924494704e7ed28713d4a4843f2d0e1c0778cb0c9bc",
+      "round": 1,
+      "retelling": "Để dùng đúng, mình phải xem cái đồ vật có tự làm hành động không. Nếu nó 'tự làm' thì dùng V-ing, còn nó 'bị tác động' thì dùng V3/ed. Ví dụ: 'Cái bánh được nướng' là bị tác động nên dùng V3.",
+      "application": "Ví dụ: 'The cake baked by Mom is yummy.' (Cái bánh được mẹ nướng rất ngon). Kết quả: Dùng 'baked' vì bánh không tự nướng được.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "43ccacd3e3d355a29c55f8c429a0189b057fbc429389397dde8dc2ed4abee5f0",
+      "round": 2,
+      "retelling": "Rút gọn mệnh đề quan hệ bằng cách lược bỏ đại từ và trợ động từ. Nếu danh từ thực hiện hành động dùng V-ing, nếu bị tác động dùng V3/ed.",
+      "application": "Ví dụ: 'The girl singing on stage' (Cô gái đang hát - chủ động). Với câu 'The report written yesterday', 'report' không tự viết nên dùng 'written' là chính xác.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T01-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T01/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "e3b4418b2a6299c283796d548630db11715d9db1433289dd46295ccd2f6dc0c9",
+      "round": 1,
+      "retelling": "Vì học sinh là người 'sống' (chủ động) nên mình bỏ 'who' rồi dùng V-ing là 'living'. Nếu dùng 'lived' là bị sai vì nó là quá khứ hoặc bị động.",
+      "application": "Ví dụ: 'People who love cats sit here' thành 'People loving cats sit here'. Kết quả: People loving cats sit here.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e3b4418b2a6299c283796d548630db11715d9db1433289dd46295ccd2f6dc0c9",
+      "round": 2,
+      "retelling": "Rút gọn mệnh đề quan hệ chủ động: Khi đại từ quan hệ (who/which/that) đóng vai trò chủ ngữ và động từ chính ở dạng chủ động, ta bỏ đại từ và chuyển động từ thành V-ing. Vì 'students' thực hiện hành động 'live', nên dùng 'living'.",
+      "application": "Ví dụ: 'The girl who is dancing' $→$ 'The girl dancing'. Ở đây, 'dancing' là rút gọn, không phải thì hiện tại tiếp diễn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T02-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "a42befa8c55d2435d2681823036d01ab80a373287cac860bf1cca77fccf11adb",
+      "round": 2,
+      "retelling": "Ý chính là tránh 'sampling bias' (lệch mẫu) khi khảo sát. Cách làm là chọn mẫu đại diện cho toàn bộ đối tượng cần nghiên cứu. Vì nếu chỉ hỏi người ở phòng gym, kết quả sẽ không phản ánh đúng thói quen của cả thị trấn.",
+      "application": "Ví dụ: 'We asked only people at the park about their healthy diet.' (Chúng mình chỉ hỏi những người ở công viên về chế độ ăn uống lành mạnh). Việc này bị lệch mẫu vì bỏ qua những người không đi công viên.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "02e486cc4934f52e1b9fb13a62be613d8edf207acf55dc4991853bc92e3d2cee",
+      "round": 1,
+      "retelling": "Cái quan trọng là sampling bias (lệch mẫu). Nếu mình chỉ hỏi người ở phòng gym thì kết quả không đại diện cho cả thị trấn vì họ vốn đã thích tập rồi. Nó làm yếu lập luận của bài.",
+      "application": "Ví dụ: 'We asked only gym visitors'. Nếu đổi thành 'We asked everyone in the town', mẫu sẽ khách quan hơn. Kết quả là số liệu đúng với thực tế hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T02-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "63b3e8a28e7cd37aa2f30479e58f54030ff51c5a24b8f794fe152c6b3e945c35",
+      "round": 1,
+      "retelling": "Để hiểu bài này, mình chia ra làm 2 bước: Một là xem ai được hỏi, hai là xem ai bị bỏ quên. Nếu mình chỉ hỏi một nhóm nhỏ mà kết luận cho cả đám đông thì kết quả sẽ bị sai lệch vì những người không tham gia bị lờ đi.",
+      "application": "Ví dụ: 'The survey included only students.' (Khảo sát chỉ gồm học sinh). Vậy là bạn công nhân hay bác lao công không được hỏi. Kết quả về thói quen ăn uống của cả khu phố sẽ bị lệch vì thiếu ý kiến của người lớn tuổi.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4e18983bdbe978b4becf15e4c81eb9af904d910de374a28bfee5906905fe94bc",
+      "round": 1,
+      "retelling": "Ý chính là phải xem kỹ ai được tham gia khảo sát. Nếu mẫu quá hẹp, kết luận cho cả cộng đồng sẽ bị sai vì bỏ sót những người không có mặt ở đó.",
+      "application": "Ví dụ: 'The survey included only students.' Nếu muốn biết ý kiến cả thành phố mà chỉ hỏi học sinh là sai. Cách sửa: Mở rộng mẫu khảo sát cho mọi lứa tuổi để kết quả khách quan hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T02-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T02/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "169b5197cb636500b56ea82a218ca42cdf9363ce3fb81bc0578f882d6f179782",
+      "round": 1,
+      "retelling": "Em hiểu là nếu chỉ hỏi người ở thư viện thì không đại diện được cả thành phố vì nhiều người không đi thư viện. Mẫu bị lệch nên kết quả không chuẩn.",
+      "application": "Ví dụ: Chỉ hỏi học sinh giỏi về việc học thì không biết cả trường học thế nào. Kết quả: Không đủ cơ sở.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "169b5197cb636500b56ea82a218ca42cdf9363ce3fb81bc0578f882d6f179782",
+      "round": 1,
+      "retelling": "Cái quan trọng là mẫu khảo sát phải đại diện cho toàn bộ thành phố. Nếu chỉ hỏi người ở thư viện thì kết quả bị lệch vì bỏ qua những người thích đọc sách tại nhà hay quán cafe. 'The sample may be biased' nghĩa là mẫu bị định kiến, không khách quan.",
+      "application": "Lỗi dễ mắc là lấy mẫu ở siêu thị để đoán thói quen mua sắm của cả thành phố. Cách sửa: Phải chọn mẫu ngẫu nhiên từ nhiều khu vực khác nhau. Kết quả: Dữ liệu sẽ phản ánh đúng đa số người dân hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T03-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T03/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "c69e76beae401bae81ef4425282c3d78be8c59a979e575abd61b222e7abf9ef7",
+      "round": 5,
+      "application": "Bạn ơi, mình vừa hiểu rồi! Trong câu 'the completed form', từ chính là 'form' (mẫu đơn), còn 'completed' chỉ là trạng thái đã điền xong thôi. Để làm đúng yêu cầu, mình đặt câu này: 'All staff must attend the briefing before Friday.' Câu này nghĩa là tất cả nhân viên phải tham gia buổi hướng dẫn trước ngày thứ Sáu (tức là muộn nhất là vào thứ Năm). Mình phải chú ý 'before' để không bị nhầm sang ngày thứ Sáu nhé.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "a1eaca12888751fe6973a3d5535905f42ab9ed78c72c02ec6905db7094848b5d",
+      "round": 5,
+      "application": "Này, câu này ý là tất cả nhân viên bắt buộc phải tham gia buổi hướng dẫn an toàn trước thứ Sáu đấy. Từ 'required' ở đây chỉ nghĩa vụ nên mình dịch là 'phải'. Để tớ lấy ví dụ cho dễ hiểu nhé: 'All workers are required to wear helmets.' Câu này nghĩa là: Tất cả công nhân bắt buộc phải đội mũ bảo hiểm. Ở đây, 'required to' vẫn là bắt buộc, còn 'wear helmets' là hành động cụ thể. Cậu nhớ đừng nhầm 'briefing' với 'shipment' nhé!",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T03-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T03/theory",
+    "sketch": false,
+    "revised": true,
+    "Mai": {
+      "source": "4eb0164483456fec2b1d78e2cffaf4cbfb70b9d7d78591557d4db6517d95cd9d",
+      "round": 6,
+      "retelling": "Phân biệt danh từ chính và tính từ bổ nghĩa để hiểu đúng yêu cầu. Việc nắm rõ giới hạn thời gian giúp tránh nộp muộn.",
+      "application": "Trong 'the completed form', danh từ chính là 'form' (mẫu đơn), còn 'completed' chỉ trạng thái đã điền xong. Với 'the office form', 'office' là loại đơn của văn phòng, danh từ chính vẫn là 'form'. Câu tiếng Anh là: 'Please submit the form by noon on Friday.' Ở đây, 'by' nghĩa là hạn chót, nên nộp trước 12 giờ trưa thứ Sáu là kịp. Nếu đợi đến 1 giờ chiều thì bị trễ vì đã quá mốc thời gian quy định.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4e32dc3da677d2b1e2a9ba834445179c8e595294c87ee0987300d876450c01d5",
+      "round": 6,
+      "retelling": "Phân biệt danh từ chính và tính từ bổ nghĩa để không bị nhầm lẫn đối tượng cần nộp.",
+      "application": "Trong 'the completed form', danh từ chính là 'form' (mẫu đơn), còn 'completed' chỉ trạng thái đã điền xong. Với 'the office form', 'office' là loại đơn của văn phòng. Cả hai đều tập trung vào cái đơn. Để nhắc nộp đơn, mình viết: 'Please submit the form by noon on Friday.' Ở đây, 'by' nghĩa là hạn chót, nên nộp trước 12h trưa là kịp. Nếu nộp lúc 1 giờ chiều thì bị trễ vì đã quá hạn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T03-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T03/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "400d6269cbdb5e19a276d38d8f086e16459fffa8438e163b1548621be9f2ef58",
+      "round": 1,
+      "retelling": "Để biết văn phòng mở khi nào, mình phải tìm từ 'reopen'. Sau đó nhìn ngay chữ sau 'on' là thứ mấy. Vì Tuesday là thứ Ba nên nó mở vào thứ Ba ạ.",
+      "application": "Ví dụ: 'The shop opens on Friday.' Shop mở vào thứ Sáu (Friday). Vậy là thứ Sáu nhé.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "400d6269cbdb5e19a276d38d8f086e16459fffa8438e163b1548621be9f2ef58",
+      "round": 1,
+      "retelling": "Văn phòng mở lại vào thứ Ba chứ không phải thứ Hai. Cái quan trọng là phải nhìn kỹ từ đứng sau 'on' để biết thời gian cụ thể, đừng đoán mò.",
+      "application": "Câu: 'The office reopens on Friday.' Em dễ nhầm thành thứ Năm. Cách sửa là tra từ điển 'Friday' là thứ Sáu. Kết quả: Mở lại thứ Sáu.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T04-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8d6b1405a196018a28d9ad5385e696fe9c2440bdfd70be9d8a3c859e31d3ad92",
+      "round": 2,
+      "retelling": "Dùng 'can't have V3' để phủ định chắc chắn một việc đã xảy ra trong quá khứ dựa trên bằng chứng. Cách làm: Xác định sự kiện trái ngược với thực tế rồi dùng cấu trúc này.",
+      "application": "Ví dụ: 'She can't have stolen the money because she was with me.' (Cô ấy không thể nào đã lấy trộm tiền vì cô ấy ở cùng tôi). Câu này đúng vì bằng chứng 'ở cùng tôi' bác bỏ hành động lấy trộm.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "fdaaabf6512fbdca217a3be38884190f58f14076306a896fa85dcdae843e3cd4",
+      "round": 1,
+      "retelling": "Để nói về việc chắc chắn không thể xảy ra trong quá khứ, mình dùng 'can't have V3'. Ví dụ: 'He can't have taken the key' vì anh ấy ở Đà Nẵng. Cái này quan trọng vì nó giúp mình khẳng định một sự thật dựa trên bằng chứng.",
+      "application": "Lỗi hay mắc là dùng 'mustn't have'. Sửa lại: 'He can't have taken the key'. Kết quả là câu đúng ngữ pháp và tự nhiên hơn.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T04-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "340aafb8a66e47d57aaa7433d8704916ea77abc25b79d8ec55d324d05c26dbc7",
+      "round": 4,
+      "retelling": "Dùng 'might have + V3' để đoán một việc có thể đã xảy ra trong quá khứ nhưng không chắc chắn 100%. Cách làm là xác định hành động đã kết thúc, sau đó dùng 'might have' thay vì 'must have' để giảm độ tin cậy.",
+      "application": "Với câu 'They might have missed the bus', mình hiểu là họ có thể đã lỡ chuyến xe rồi (xảy ra trước lúc nói), nhưng mình không biết chắc họ có lỡ hay không. Mình tự kiểm tra lại: dùng 'might' vì chỉ là dự đoán, không dùng 'must' vì không đủ bằng chứng.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8a41ad814f341299185d0d092b2f3442d43ce856fa67e9563b7f16aa608bbc61",
+      "round": 4,
+      "retelling": "Cấu trúc Might have + V3 dùng để dự đoán một việc có thể đã xảy ra trong quá khứ nhưng không chắc chắn. Cách làm là xác định hành động đã kết thúc và dùng might have để diễn đạt sự phân vân.",
+      "application": "Câu gốc là 'They might have missed the bus' nghĩa là họ có lẽ đã lỡ chuyến xe rồi (không chắc chắn). Mình kiểm tra lại: hành động 'lỡ xe' đã xảy ra trước thời điểm nói nên phải dùng quá khứ. Nếu khẳng định chắc chắn mình dùng 'must have', còn phủ định phải dùng 'can't have'.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T04-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T04/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "8e7f12d6567c5bd7abf9730e24726a4804a8144c67837cae28942ccccfcadb0b",
+      "round": 1,
+      "retelling": "Để nói việc gì đó chắc chắn không xảy ra trong quá khứ, mình dùng 'cannot have + V3'. Vì cô ấy ở Rome cả tuần nên không thể có mặt ở Hà Nội được.",
+      "application": "Ví dụ: 'I cannot have seen him' (Mình không thể đã gặp anh ấy). Nếu mình ở nhà lúc đó, mình không thể thấy anh ấy ở siêu thị.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "8e7f12d6567c5bd7abf9730e24726a4804a8144c67837cae28942ccccfcadb0b",
+      "round": 1,
+      "retelling": "Cấu trúc 'cannot have + V3' dùng để khẳng định chắc chắn một việc gì đó không thể đã xảy ra trong quá khứ dựa trên bằng chứng hiện có.",
+      "application": "Ví dụ: 'She cannot have eaten lunch' vì cô ấy vẫn đang rất đói. Lỗi hay mắc là dùng 'couldn't' (khả năng) thay vì 'cannot have' (suy luận chắc chắn).",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T05-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "46a1efec5e68f638e2bf2aa3d443e74e7ec5911473bd1bf1aa992bdcf1ac73da",
+      "round": 1,
+      "retelling": "Để không bị lừa, mình phải nghe hết câu vì họ hay đưa con số gây nhiễu. Phải tìm từ khóa 'limit' để biết giới hạn thật sự thay vì nhìn số ghế.",
+      "application": "Ví dụ: 'We have 50 apples, but only 10 are ripe.' (Chúng ta có 50 quả táo, nhưng chỉ 10 quả chín). Đáp án là 10 vì từ 'only' và 'ripe' là ý chính.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "4c86185361ce0cb73d206ef22f022083879a0201f4b37fa3f2ab399adc1dbf85",
+      "round": 1,
+      "retelling": "Ý chính là từ 'limit' quy định số người tối đa là 12, còn '20 chairs' chỉ là số ghế có sẵn nên là thông tin gây nhiễu thôi.",
+      "application": "Ví dụ: 'We have 50 seats, but only 30 people can enter.' Nếu hỏi số người tối đa, mình chọn 30. Lỗi hay mắc là chọn 50 vì nghe số đầu tiên.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T05-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "680c7fcd36b0e07416d766e5b24743ad98bbc92d14811e8dd6d8db2e5b298701",
+      "round": 1,
+      "retelling": "Để không bị quên, mình chia làm 3 bước: Một là xem giới hạn từ, hai là đoán loại từ cần điền, ba là nghe hết câu để tránh bị lừa bởi các con số tự sửa của người nói.",
+      "application": "Ví dụ: 'I want two pens, no, three.' Giới hạn ONE WORD. Mình đoán là số. Nghe thấy 'two' rồi 'three', vì có 'no' nên chọn 'three'. Kết quả: three.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "da8682309481dce15b77f128e44147fed7d753515bb9f568cf3074c2a581f6a3",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nghe hết câu vì người ta hay nói rồi tự sửa lại ngay sau đó. Nếu không nghe kỹ sẽ chọn nhầm số đầu tiên.",
+      "application": "Ví dụ: 'The ticket is ten, no, twenty dollars.' Em sẽ đợi đến chữ 'twenty' mới chọn. Kết quả: Chọn 20 thay vì 10.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T05-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T05/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "64111a313b724f73b5bc9552c051a3ab523bac2adb512ceabeb86b3429aca834",
+      "round": 1,
+      "retelling": "Vì bạn ấy nói 'sorry' nên là muốn đổi ý. Lần đầu nói 10 giờ nhưng sau đó sửa lại thành 11 giờ, nên mình phải lấy số cuối cùng là 11.",
+      "application": "Ví dụ: 'I want an apple, no, a banana.' Mình chọn 'banana' vì đây là món cuối cùng bạn ấy chọn.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "64111a313b724f73b5bc9552c051a3ab523bac2adb512ceabeb86b3429aca834",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải nghe đến hết câu vì từ 'sorry' là tín hiệu người ta muốn sửa ý trước đó. Phải lấy số cuối cùng mới đúng.",
+      "application": "Ví dụ: 'Let's go at 5, no, 6'. Em sẽ ghi 6 vì số 5 đã bị hủy. Kết quả: Hẹn đúng giờ.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T06-0",
+    "kind": "en",
+    "title": "Từ và nghĩa trong câu",
+    "route": "english-unit/EN10T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "42ab45e5cc5b0483b9abb836113837c70d1f41b1771884950d3add6f61179820",
+      "round": 1,
+      "retelling": "Để tính số cách chọn, mình sẽ chia nhỏ ra: Đầu tiên tính tổng tất cả các cách chọn 3 người từ 6 người. Sau đó, mình trừ đi những trường hợp 'không đạt' là nhóm chỉ toàn giáo viên hoặc chỉ toàn học sinh. Làm vậy để loại bỏ các nhóm thiếu người của một bên.",
+      "application": "Ví dụ: Có 2 quả táo đỏ, 2 quả táo xanh. Chọn 2 quả có ít nhất 1 mỗi loại. Tổng cách chọn là C(4,2)=6. Loại 2 cách toàn đỏ và 2 cách toàn xanh. Kết quả: 6 - 2 - 2 = 2.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "b5e9a9ba6fc13dcd8ee5220f8a2ea1581570f709905e89bb2366b8820d119eb9",
+      "round": 1,
+      "retelling": "Để chọn nhóm có ít nhất mỗi loại 1 người, mình dùng phương pháp loại trừ. Tổng số cách chọn 3 từ 6 là C(6,3). Mình trừ đi các trường hợp 'lỗi' là chỉ toàn giáo viên hoặc chỉ toàn học sinh.",
+      "application": "Lỗi hay gặp là quên trừ cả hai loại. Ví dụ: C(6,3) - C(3,3) - C(3,3) = 20 - 1 - 1 = 18. Nếu quên một cái sẽ ra 19 là sai.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T06-1",
+    "kind": "en",
+    "title": "Cách dùng trong một câu mới",
+    "route": "english-unit/EN10T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "d3ac2aa9aa09b771e592535145ab8d74c36efa054ba48fddba196bf4e1cd2992",
+      "round": 3,
+      "retelling": "Để tính số cách chọn, ta lấy tổng số trường hợp rồi trừ đi các trường hợp không thỏa mãn điều kiện. Cách này giúp tránh việc phải chia quá nhiều nhóm nhỏ phức tạp.",
+      "application": "Ví dụ: Có 4 người (A, B, C, D) xếp hàng nhưng A và B không được đứng cạnh nhau. Tổng số cách xếp là 4! = 24. Coi A và B là một khối, có 3! cách xếp khối và 2 cách đổi chỗ trong khối, nên có 3! * 2 = 12 cách vi phạm. Vậy số cách đúng là 24 - 12 = 12.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "f83f6669ded32034d4939360e28ee3ff257a5f388ae9b03b6b94f9a46c98fe1c",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải hiểu rõ điều kiện 'ghép cặp'. Nếu mỗi huấn luyện viên đi với một cầu thủ, mình cứ lấy số lượng của nhóm này nhân với nhóm kia. Vì sao? Vì mỗi lựa chọn ở nhóm này đều có các lựa chọn tương ứng ở nhóm kia.",
+      "application": "Ví dụ: 'Pick one coach and one player.' Nếu có 2 huấn luyện viên (A, B) và 3 cầu thủ (1, 2, 3), ta có 2 * 3 = 6 cặp. Lỗi hay mắc là quên không nhân số cách đổi chỗ nếu yêu cầu đứng cạnh nhau. Sửa bằng cách gạch dưới nhóm và nhân thêm 2! Kết quả: 6 cặp.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "EN10T06-2",
+    "kind": "en",
+    "title": "Thử một câu khác",
+    "route": "english-unit/EN10T06/theory",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c62b83cf96848d357914780680361d02d04f2ebd7a8559dcd888ce32d192bb94",
+      "round": 1,
+      "retelling": "Để tính số cặp, mình sẽ nhân tổng số giáo viên với học sinh để ra tất cả các lựa chọn. Sau đó, vì có một cặp không được chọn nên mình chỉ cần trừ đi 1 thôi.",
+      "application": "Ví dụ: Có 2 cái bút (xanh, đỏ) và 3 quyển vở (A, B, C). Tổng là 2x3=6 cặp. Nếu cấm cặp 'Bút xanh - Vở A', thì còn 6-1=5 cặp.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c62b83cf96848d357914780680361d02d04f2ebd7a8559dcd888ce32d192bb94",
+      "round": 1,
+      "retelling": "Cái quan trọng là phải tính tổng số cách trước rồi mới trừ đi cái không được chọn. Vì nếu mình cứ đếm lẻ tẻ sẽ dễ bị sót hoặc đếm lặp.",
+      "application": "Ví dụ: 2 giáo viên (A, B) và 3 học sinh (1, 2, 3). Tổng là 2x3=6 cặp. Nếu cấm cặp (A,1), ta lấy 6-1=5 cặp. Lỗi hay gặp là trừ 2 lần nếu không để ý.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-10-0",
+    "kind": "method",
+    "title": "Đếm qua biến cố đối",
+    "route": "methods/LOG-10-0",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "c231585b50db8b268ba3fedb5485e69ff2fcd7a7729a63f5bd0ad1100c218c66",
+      "round": 3,
+      "retelling": "Để đếm biến cố 'ít nhất một', mình dùng phương pháp lấy tổng số trường hợp trừ đi trường hợp 'không có cái nào'. Cách này nhanh hơn vì việc liệt kê các trường hợp có 1, 2, 3... cái rất dễ bị sót.",
+      "application": "Ví dụ: Có 2 hộp quà, mỗi hộp có thể chọn hoặc không chọn (tổng cộng 2*2 = 4 cách). Đề bài yêu cầu 'có ít nhất một hộp'. Trường hợp vi phạm là 'không chọn hộp nào' (chỉ có 1 cách). Vậy kết quả là 4 - 1 = 3 cách. Mình thử lại bằng cách liệt kê: (Hộp 1, không), (không, Hộp 2), (Hộp 1, Hộp 2) đúng là 3.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "c3ec15bde7876d9905639a81b2a2c3b46ea5d56c4514f3703f14bb4047fc8ec5",
+      "round": 1,
+      "retelling": "Để đếm biến cố 'có ít nhất một số 1', mình sẽ lấy tổng số xâu trừ đi trường hợp 'không có số 1 nào'. Việc này quan trọng vì tính trực tiếp rất khó, nhưng loại bỏ trường hợp vi phạm thì dễ hơn nhiều.",
+      "application": "Ví dụ xâu 4 bit: Tổng là $2^4=16$. Trường hợp vi phạm là 0000 (1 cách). Kết quả: $16 - 1 = 15$. Lỗi hay mắc là quên không trừ trường hợp vi phạm.",
+      "unresolved": ""
+    }
+  },
+  {
+    "key": "method-LOG-10-1",
+    "kind": "method",
+    "title": "Tìm cực trị trên miền cho phép",
+    "route": "methods/LOG-10-1",
+    "sketch": false,
+    "revised": false,
+    "Mai": {
+      "source": "b186831b71eb077df2abc6e2d4f33448a99ac37f687865957c3fe3e8c4755e06",
+      "round": 1,
+      "retelling": "Để tìm giá trị lớn nhất hay nhỏ nhất, mình phải biến biểu thức về dạng bình phương để thấy điểm thấp nhất (đỉnh). Sau đó, mình xem cái đỉnh đó có nằm trong phạm vi đề bài cho không. Nếu nó nằm ngoài thì mình phải lấy giá trị ở đầu mút gần nó nhất.",
+      "application": "Ví dụ: Tìm giá trị nhỏ nhất của $y = (x-1)^2 + 2$ trên đoạn $[3, 5]$. Đỉnh là $x=1$, nhưng $1$ không nằm trong $[3, 5]$. Vì vậy, mình chọn $x=3$ gần nhất. Kết quả là $(3-1)^2 + 2 = 6$.",
+      "unresolved": ""
+    },
+    "Nam": {
+      "source": "e7f2b7c866a9ee2c189c73f31db9ded4e1a9e3dc743aa73d8f781793a5e1d857",
+      "round": 1,
+      "retelling": "Để tìm cực trị, mình phải đưa biểu thức về dạng bình phương để thấy giá trị nhỏ nhất. Quan trọng là phải xem cái đỉnh đó có nằm trong khoảng đề bài cho không. Nếu không nằm trong thì phải lấy giá trị ở đầu mút gần nó nhất.",
+      "application": "Ví dụ (x-2)² + 5 trên [4, 7]. Đỉnh là x=2 nhưng không thuộc [4, 7]. Thay x=4 vào được 9. Kết quả: Giá trị nhỏ nhất là 9.",
+      "unresolved": ""
+    }
+  }
+]

@@ -15,6 +15,7 @@ export function promptParts(q) {
   }
   // Split at a sentence boundary only. Decimal points, abbreviations, quoted
   // passages, formulae and original multi-part line breaks stay in place.
+  if (q.id === 'LOG-6-0-4') text = text.replace(/\. (?=Màu lần |Hình lần |Ô số 1 |Sau ô số 1)/g, '.\n');
   if (text.length > 88 && !text.includes('\n')) {
     const parts = text.split(/(?<=\.) +(?=(?:Hỏi|Tính|Tìm|Hãy|Chứng minh|Giải phương trình|Xác định|Viết|Cần|Có bao nhiêu|Sau bao lâu|What|Which|Find|How|Calculate|Determine) )/u);
     if (parts.length > 1) {
@@ -50,6 +51,7 @@ export function paperBreakdown(paper) {
 }
 
 export function answerInstruction(q) {
+  if (q.id === 'LOG-6-0-4') return 'Điền số thứ tự của ô em tìm được.';
   if (q.selfCheck) return 'Làm bài trên giấy. Em có thể ghi lại ý chính vào ô bên dưới.';
   if (q.id.startsWith('EXIT12-TF-')) return 'Với mỗi ý từ a đến d, hãy chọn Đúng hoặc Sai.';
   if (q.options) {

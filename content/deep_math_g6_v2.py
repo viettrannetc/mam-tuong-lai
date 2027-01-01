@@ -180,11 +180,11 @@ GRADE6_LESSONS_V2 = {
             'Phân biệt bài toán thực tế dùng ƯCLN hay BCNN',
             'Hiểu trực quan: Số nào phải chia hết cho số nào? Hãy thử đặt tên cho số cần tìm rồi viết một phép chia.\n'
             '• Chia quà thành các phần giống nhau và dùng hết mọi thứ. Số bút và số vở đều phải chia hết cho số phần. Muốn chia được nhiều phần nhất, em tìm ước chung lớn nhất (ƯCLN).\n'
-            '• Hai đèn bắt đầu chớp cùng lúc. Thời gian chờ đến lần cùng chớp tiếp theo phải chia hết cho chu kỳ của từng đèn. Muốn tìm thời gian chờ ngắn nhất, em tìm bội chung nhỏ nhất (BCNN).\n'
+            '• Hai đèn vừa cùng chớp. Khoảng chờ giữa hai lần chớp liên tiếp của một đèn gọi là chu kỳ của đèn đó. Để hai đèn lại cùng chớp, số giây chờ phải chia hết cho cả hai chu kỳ. Muốn tìm thời gian chờ ngắn nhất, em tìm bội chung nhỏ nhất (BCNN).\n'
             'Vận dụng: Thử với 4 và 8. ƯCLN là 4 vì cả hai số đều chia hết cho 4. BCNN là 8 vì 8 chia hết cho cả 4 và 8. Kết quả có thể bằng một số đã cho.',
             'Ví dụ đối chiếu:\n'
             '• Bài A (Chia quà): Có 24 bút và 36 vở, chia đều vào nhiều nhất mấy phần? → Cả 24 và 36 đều phải chia hết cho số phần. Ta cần ước chung lớn nhất → dùng ƯCLN(24, 36) = 12 phần.\n'
-            '• Bài B (Chu kỳ): Hai đèn chớp mỗi 15 giây và 20 giây, cùng chớp lúc 0 giây. Sau ít nhất mấy giây lại cùng chớp? → Đèn thứ nhất chớp ở giây 15, 30, 45, 60. Đèn thứ hai chớp ở giây 20, 40, 60. Mốc chung đầu tiên sau khi bật là giây 60. Vậy BCNN(15, 20) = 60.',
+            '• Bài B (Chu kỳ): Hai đèn cùng chớp lúc 0 giây. Đèn thứ nhất cứ 15 giây chớp một lần. Đèn thứ hai cứ 20 giây chớp một lần. Sau ít nhất mấy giây lại cùng chớp? → Đèn thứ nhất chớp ở giây 15, 30, 45, 60. Đèn thứ hai chớp ở giây 20, 40, 60. Mốc chung đầu tiên sau khi bật là giây 60. Vậy BCNN(15, 20) = 60.',
             'Sai: Thấy “nhiều nhất” nên chọn bội chung lớn nhất. Các bội chung dương còn tăng mãi, nên không có bội chung lớn nhất.\n'
             'Đúng: Kiểm tra bằng phép chia. Với 12 phần quà, mỗi phần có 24 : 12 = 2 bút và 36 : 12 = 3 vở. Sau 60 giây, hai đèn đã đi hết 60 : 15 = 4 và 60 : 20 = 3 chu kỳ.'
         ),

@@ -1,0 +1,61 @@
+[
+  {
+    "key": "LOG-6-0-4",
+    "prompt": "Mai in một hình màu vào mỗi ô trên dải giấy, từ trái sang phải. Màu lần lượt là đỏ, xanh dương, vàng, rồi lặp lại từ màu đỏ. Hình lần lượt là ngôi sao, hình tròn, tam giác, hình vuông, trái tim, rồi lặp lại từ ngôi sao. Ô số 1 có ngôi sao đỏ. Sau ô số 1, ô đầu tiên có ngôi sao đỏ là ô số mấy?",
+    "labels": [
+      "Ô 1, ngôi sao màu đỏ",
+      "Ô 2, hình tròn màu xanh dương",
+      "Ô 3, tam giác màu vàng",
+      "Ô 4, hình vuông màu đỏ",
+      "Ô 5, trái tim màu xanh dương",
+      "Ô 6, ngôi sao màu vàng",
+      "Ô 7, hình tròn màu đỏ"
+    ],
+    "guide": "Ô màu đỏ 1 → 4 → 7 → … Cộng 3 Ô có sao 1 → 6 → … Cộng 5 So với ô 1, ô 4 cùng màu đỏ nhưng là hình vuông. Ô 6 cũng là ngôi sao nhưng có màu vàng. Em viết tiếp hai hàng trên giấy. Sau số 1, số nào có mặt ở cả hai hàng trước tiên?",
+    "Mai": {
+      "firstChoice": "6",
+      "red": "1, 4, 7, 10, 13, 16, 19",
+      "stars": "1, 6, 11, 16, 21",
+      "steps": "15",
+      "answer": "16",
+      "review": "ô 4 có màu giống ô 1 vì cả hai đều là màu đỏ. ô 6 có hình giống ô 1 vì cả hai đều là hình ngôi sao. Em kiểm tra lại và thấy mình đã phân tích đúng. Ô 1 là ngôi sao đỏ. Quy luật màu là lặp lại sau mỗi 3 ô (đỏ, xanh dương, vàng), nên các ô màu đỏ là 1, 4, 7, 10, 13, 16... Quy luật hình là lặp lại sau mỗi 5 ô (sao, tròn, tam giác, vuông, tim), nên các ô có ngôi sao là 1, 6, 11, 16, 21... So sánh hai dãy số này, sau số 1 thì số đầu tiên xuất hiện chung ở cả hai dãy là số 16. Vậy kết quả cuối cùng là 16."
+    },
+    "Nam": {
+      "firstChoice": "6",
+      "red": "1, 4, 7, 10, 13, 16, 19",
+      "stars": "1, 6, 11, 16, 21",
+      "steps": "15",
+      "answer": "16",
+      "review": "ô 4 có màu giống ô 1 vì cả hai đều là màu đỏ. ô 6 có hình giống ô 1 vì cả hai đều là hình ngôi sao. Em kiểm tra lại thấy mình đã xác định đúng quy luật. Ô 1 là ngôi sao đỏ. Quy luật màu lặp lại sau mỗi 3 ô (1, 4, 7, 10, 13, 16...), quy luật hình lặp lại sau mỗi 5 ô (1, 6, 11, 16...). Số đầu tiên xuất hiện ở cả hai hàng sau số 1 là số 16. Kết quả cuối cùng là 16."
+    }
+  },
+  {
+    "key": "G03T04-1",
+    "prompt": "Chia đều 525 que cho 5 bạn. Có 5 bó trăm, 2 bó chục, 5 que lẻ. Ghi số bó trăm, số bó chục nguyên một bạn nhận được. Tháo các bó chục dư ra, cộng que lẻ rồi chia. Tính số que của một bạn và nhân thử.",
+    "Mai": "Bước 1: 5 trăm : 5 = 1 trăm (dư 0). Viết 1.\nBước 2: Hạ 2 chục. 2 chục < 5 chục nên viết 0.\nBước 3: Đổi 2 chục thành 20 que, cộng 5 que lẻ được 25 que. 25 : 5 = 5.\nKết quả: 105.\nKiểm tra: 105 x 5 = 525 (Đúng).",
+    "Nam": "Bước 1: 5 : 5 = 1, viết 1. \nBước 2: Hạ 2, 2 < 5 nên viết 0. \nBước 3: Đổi 2 chục thành 20 đơn vị, hạ 5 được 25. 25 : 5 = 5, viết 5. \nKết quả: 105. \nKiểm tra: 105 x 5 = 525 (Đúng)."
+  },
+  {
+    "key": "LOG-6-0-1",
+    "prompt": "Dán mỗi ô một hình. Đỏ, xanh dương, vàng, xanh lá rồi lặp. Ngôi sao, hình tròn, hình vuông rồi lặp. Ô 1 là ngôi sao đỏ. Viết các số trên hai hàng như hình, cả hai đều bắt đầu bằng 1. Dò số đầu tiên có mặt ở cả hai hàng sau 1. Tự kiểm tra sự khác nhau giữa số bước từ ô 1 và số thứ tự ô.",
+    "Mai": "Bước 1: Xác định chu kỳ màu là 4 (Đỏ, Xanh dương, Vàng, Xanh lá). \nBước 2: Xác định chu kỳ hình là 3 (Sao, Tròn, Vuông). \nBước 3: Tìm bội chung nhỏ nhất của 4 và 3 là 12. \nBước 4: Tính ô tiếp theo: 1 + 12 = 13. \nKiểm tra: Ô 13 có màu đỏ (13 chia 4 dư 1) và hình sao (13 chia 3 dư 1). Đúng.",
+    "Nam": "Bước 1: Xác định quy luật màu (chu kỳ 4) và hình (chu kỳ 3). \nBước 2: Tìm số bước (n) sao cho n chia hết cho cả 4 và 3. \nBước 3: Số bước nhỏ nhất là LCM(4, 3) = 12. \nBước 4: Ô cần tìm là 1 + 12 = 13. \nKiểm tra: Ô 13 có màu đỏ (13-1=12, chia hết cho 4) và hình ngôi sao (12 chia hết cho 3). Đúng."
+  },
+  {
+    "key": "G03T04-1",
+    "prompt": "Kiểm tra bằng phép nhân. Một bạn tính 636 : 6 = 105. Nếu mỗi người nhận 105 que thì 6 người đã nhận tất cả bao nhiêu que? Còn mấy que chưa chia? Chia nốt cho cả 6 người rồi cho biết thương đúng. Nhân thử lần nữa.",
+    "Mai": "1. Kiểm tra kết quả của bạn: 105 x 6 = 630 (Vì 630 khác 636 nên bạn tính chưa đúng). \n2. Số que còn dư: 636 - 630 = 6 (que). \n3. Chia nốt số que dư: 6 : 6 = 1 (que mỗi người nhận thêm). \n4. Thương đúng là: 105 + 1 = 106. \n5. Nhân thử lại lần nữa: 106 x 6 = 636 (Đúng rồi!).",
+    "Nam": "1. Kiểm tra kết quả của bạn: 105 x 6 = 630 (Vì 630 khác 636 nên bạn tính chưa đúng). \n2. Số que chưa chia: 636 - 630 = 6 (còn dư 6 que). \n3. Chia nốt cho cả 6 người: Vì 6 que chia cho 6 người thì mỗi người được thêm 1 que nữa. \n4. Thương đúng: 105 + 1 = 106. \n5. Nhân thử lần nữa: 106 x 6 = 636 (Đúng rồi!)."
+  },
+  {
+    "key": "LOG-6-0-2",
+    "prompt": "Tuyến M từ phút 4, cứ 4 phút có một chuyến. Tuyến N từ phút 1, cứ 3 phút có một chuyến. Viết đủ các chuyến của M, N từ đầu đến hết phút 28. Dò theo thứ tự và tìm lần gặp thứ nhất và thứ hai của hai tuyến này.",
+    "Mai": "Các chuyến của tuyến M (bắt đầu từ phút 4, mỗi chuyến cách nhau 4 phút):\n- Chuyến 1: 4\n- Chuyến 2: 4 + 4 = 8\n- Chuyến 3: 8 + 4 = 12\n- Chuyến 4: 12 + 4 = 16\n- Chuyến 5: 16 + 4 = 20\n- Chuyến 6: 20 + 4 = 24\n- Chuyến 7: 24 + 4 = 28\n=> Các chuyến của M là: 4, 8, 12, 16, 20, 24, 28. (Kiểm tra: 28 - 4 = 24, chia hết cho 4 là đúng).\n\nCác chuyến của tuyến N (bắt đầu từ phút 1, mỗi chuyến cách nhau 3 phút):\n- Chuyến 1: 1\n- Chuyến 2: 1 + 3 = 4\n- Chuyến 3: 4 + 3 = 7\n- Chuyến 4: 7 + 3 = 10\n- Chuyến 5: 10 + 3 = 13\n- Chuyến 6: 13 + 3 = 16\n- Chuyến 7: 16 + 3 = 19\n- Chuyến 8: 19 + 3 = 22\n- Chuyến 9: 22 + 3 = 25\n- Chuyến 10: 25 + 3 = 28\n=> Các chuyến của N là: 1, 4, 7, 10, 13, 16, 19, 22, 25, 28. (Kiểm tra: 28 - 1 = 27, chia hết cho 3 là đúng).\n\nSo sánh hai dãy số:\n- Tuyến M: 4, 8, 12, 16, 20, 24, 28\n- Tuyến N: 1, 4, 7, 10, 13, 16, 19, 22, 25, 28\n\nCác số chung là: 4, 16, 28.\nLần gặp thứ nhất là ở phút thứ 4.\nLần gặp thứ hai là ở phút thứ 16.",
+    "Nam": "Các chuyến của tuyến M (bắt đầu từ phút 4, mỗi 4 phút một chuyến):\n- Chuyến 1: 4\n- Chuyến 2: 4 + 4 = 8\n- Chuyến 3: 8 + 4 = 12\n- Chuyến 4: 12 + 4 = 16\n- Chuyến 5: 16 + 4 = 20\n- Chuyến 6: 20 + 4 = 24\n- Chuyến 7: 24 + 4 = 28\nDanh sách M: {4, 8, 12, 16, 20, 24, 28}\n\nCác chuyến của tuyến N (bắt đầu từ phút 1, mỗi 3 phút một chuyến):\n- Chuyến 1: 1\n- Chuyến 2: 1 + 3 = 4\n- Chuyến 3: 4 + 3 = 7\n- Chuyến 4: 7 + 3 = 10\n- Chuyến 5: 10 + 3 = 13\n- Chuyến 6: 13 + 3 = 16\n- Chuyến 7: 16 + 3 = 19\n- Chuyến 8: 19 + 3 = 22\n- Chuyến 9: 22 + 3 = 25\n- Chuyến 10: 25 + 3 = 28\nDanh sách N: {1, 4, 7, 10, 13, 16, 19, 22, 25, 28}\n\nSo sánh hai danh sách:\n- Lần gặp thứ nhất: Cả hai tuyến đều có chuyến vào phút 4.\n- Lần gặp thứ hai: Cả hai tuyến đều có chuyến vào phút 16.\n- (Kiểm tra lại: Chuyến cuối cùng của cả hai đều là phút 28, nên cũng có lần gặp thứ ba ở phút 28).\n\nTrả lời: Lần gặp thứ nhất là ở phút 4, lần gặp thứ hai là ở phút 16."
+  },
+  {
+    "key": "G03T04-1",
+    "prompt": "Em thử kiểm tra hai cách viết. A có 31 bó chục và 1 que rời. B có 21 bó chục và 1 que rời. Với mỗi cách, em tính số que của một bạn rồi nhân với 4. Cách nào có đúng 844 que cho cả 4 bạn? Em giải thích chênh nhau bao nhiêu que một bạn và cả nhóm.",
+    "Nam": "Cách 1 (Bạn A):\nSố que của bạn A là: 31 bó chục và 1 que rời = 310 + 1 = 311 (que).\nTổng số que của 4 bạn là: 311 x 4 = 1244 (que).\n\nCách 2 (Bạn B):\nSố que của bạn B là: 21 bó chục và 1 que rời = 210 + 1 = 211 (que).\nTổng số que của 4 bạn là: 211 x 4 = 844 (que).\n\nKết luận: Cách viết của bạn B đúng vì có tổng số que là 844.\n\nChênh lệch:\nSố que một bạn chênh nhau là: 311 - 211 = 100 (que).\nCả nhóm chênh nhau là: 1244 - 844 = 400 (que).\n(Hoặc có thể tính: 100 x 4 = 400 que)."
+  }
+]

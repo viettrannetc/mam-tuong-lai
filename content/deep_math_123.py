@@ -30,13 +30,13 @@ GRADE1_LESSONS = {
             'Lỗi hay sai: Nghĩ rằng mỗi số chỉ tách được theo một cách duy nhất. Thực ra 7 có thể tách thành 6 và 1, 5 và 2, hoặc 4 và 3.'
         ),
         (
-            'Đếm theo nhóm nhỏ & Tự kiểm tra',
+            'Đếm từng nhóm rồi đếm lại',
             'Khi gặp nhiều đồ vật xếp lộn xộn:\n'
             '• Hãy khoanh thành nhóm 5 vật (bằng một bàn tay) rồi đếm thêm phần còn lại.\n'
-            '• Để kiểm tra lại, em hãy đếm ngược từ phải sang trái: nếu ra cùng một số là đúng!',
+            '• Để kiểm tra, em đổi đầu và đếm lại từ 1. Chạm vào mỗi vật đúng một lần.',
             'Ví dụ: Có mấy quả dâu? 🍓🍓🍓🍓🍓  🍓🍓🍓🍓\n'
             'Bước 1: Đếm nhóm bên trái được 5 quả. Đếm thêm nhóm bên phải được 6, 7, 8, 9.\n'
-            'Bước 2: Đếm lại từ phải sang trái. Vẫn có 9 quả.',
+            'Bước 2: Bắt đầu từ quả ngoài cùng bên phải. Đếm 1, 2, 3, 4 rồi đếm tiếp 5, 6, 7, 8, 9. Đổi hướng đếm, em vẫn được 9 quả.',
             'Lỗi hay sai: Thấy các vật xếp thưa hơn thì tưởng là nhiều hơn nhóm xếp sát nhau. Số lượng chỉ phụ thuộc vào kết quả đếm, không phụ thuộc độ rộng.'
         ),
     ],
@@ -68,7 +68,7 @@ GRADE1_LESSONS = {
         (
             'Sắp xếp các số theo thứ tự từ bé đến lớn và ngược lại',
             'Trên tia số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10:\n'
-            '• Số đứng bên TRÁI thì BÉ HƠN, số đứng bên PHẢI thì LỚN HƠN.\n'
+            '• Trên tia số này, số bên trái bé hơn số bên phải. Nếu các thẻ chưa xếp, thẻ bên trái có thể lớn hơn. Ví dụ, trong hai thẻ 7, 2 thì 7 vẫn lớn hơn 2.\n'
             '• Khi xếp từ bé đến lớn: chọn số bé nhất viết trước, gạch số đó đi rồi chọn tiếp.\n'
             '• Khi xếp từ lớn đến bé: làm ngược lại, chọn số lớn nhất trước.',
             'Ví dụ: Xếp các số 7, 2, 9, 5 theo thứ tự từ bé đến lớn.\n'
@@ -104,7 +104,7 @@ GRADE1_LESSONS = {
             'Cộng nhiều số liên tiếp & Bài toán thêm vào',
             'Khi có phép cộng ba số (ví dụ 3 + 4 + 2):\n'
             '• Tính lần lượt từ trái sang phải: lấy số thứ nhất cộng số thứ hai, được bao nhiêu cộng tiếp số thứ ba.\n'
-            '• Đọc kỹ lời văn có từ "thêm", "cả hai", "tất cả" để chọn phép cộng.',
+            '• Nếu biết số kẹo trong từng túi và muốn biết hai túi có tất cả bao nhiêu, em cộng hai số lại.',
             'Ví dụ: Trên cành có 4 con chim, bay đến thêm 3 con nữa, rồi lại thêm 2 con nữa. Hỏi có tất cả mấy con chim?\n'
             'Bước 1: Viết phép tính: 4 + 3 + 2.\n'
             'Bước 2: Tính 4 + 3 = 7, sau đó 7 + 2 = 9 (con chim).',
@@ -138,7 +138,7 @@ GRADE1_LESSONS = {
             'Tính liên tiếp cộng trừ & Bài toán còn lại',
             'Khi gặp dãy tính có cả cộng và trừ (ví dụ 8 − 3 + 4):\n'
             '• Thực hiện lần lượt từ TRÁI sang PHẢI.\n'
-            '• Đọc kỹ lời văn có từ "còn lại", "bay đi", "cho bạn" để chọn phép trừ.',
+            '• Hãy hỏi số đồ vật của ai thay đổi. Mai cho An 2 cái kẹo thì Mai bớt 2 cái, còn An được thêm 2 cái.',
             'Ví dụ: Tính 10 − 4 + 2.\n'
             'Bước 1: Tính từ trái sang phải: 10 − 4 = 6.\n'
             'Bước 2: Lấy 6 cộng tiếp 2: 6 + 2 = 8.\n'
@@ -519,14 +519,14 @@ GRADE2_LESSONS = {
         ),
         (
             'Trừ có nhớ trong phạm vi 1 000',
-            'Áp dụng cho số có ba chữ số:\n'
-            '• Trừ lần lượt đơn vị → chục → trăm.\n'
-            '• Đặc biệt chú ý số có chữ số 0 ở giữa như 400 − 156: phải đổi liên tiếp từ hàng trăm sang chục rồi sang đơn vị.',
+            'Khi trừ, em có thể đổi 1 trăm thành 10 chục, hoặc 1 chục thành 10 đơn vị.\n'
+            '• Trừ từ hàng đơn vị sang hàng chục rồi đến hàng trăm.\n'
+            '• Nếu thiếu đơn vị mà hàng chục lại là 0, em phải đổi 1 trăm ra chục trước.',
             'Ví dụ: Tính 504 − 138.\n'
-            'Bước 1: Đơn vị: 4 không trừ được 8, lấy 14 − 8 = 6, viết 6 nhớ trả 1 sang chục.\n'
-            'Bước 2: Chục: 3 thêm 1 là 4; 0 không trừ được 4, lấy 10 − 4 = 6, viết 6 nhớ trả 1 sang trăm.\n'
-            'Bước 3: Trăm: 1 thêm 1 là 2; 5 − 2 = 3. Kết quả: 366.',
-            'Lỗi hay sai: Gặp 504 − 138 lại hạ thẳng số 3 xuống ở hàng chục vì thấy trên là số 0.'
+            'Bước 1: Chỉ có 4 đơn vị nên chưa lấy đi 8 được. Số 504 có 5 trăm, 0 chục và 4 đơn vị. Đổi 1 trăm ra 10 chục, còn 4 trăm.\n'
+            'Bước 2: Đổi 1 trong 10 chục thành 10 đơn vị. Bây giờ em có 4 trăm, 9 chục và 14 đơn vị. Tổng vẫn là 504.\n'
+            'Bước 3: Trừ từng hàng. Có 14 − 8 = 6 đơn vị, 9 − 3 = 6 chục, 4 − 1 = 3 trăm. Vậy 504 − 138 = 366.',
+            'Lỗi hay sai: Sau khi đổi 1 chục ra 10 đơn vị, em chỉ còn 9 chục. Thử lại bằng phép cộng 366 + 138 = 504.'
         ),
         (
             'Bài toán nhiều hơn, ít hơn & Kiểm tra bằng phép cộng',
@@ -613,14 +613,14 @@ GRADE2_LESSONS = {
     'G02T06': [
         (
             'Hai ý nghĩa của phép chia: Chia đều và Chia thành nhóm',
-            'Phép chia (:) có hai tình huống thực tế rất quan trọng:\n'
+            'Cùng là phép chia 12 : 2, em có thể trả lời hai câu hỏi khác nhau.\n'
             '• Chia đều: Có 12 cái bánh chia đều cho 2 bạn → mỗi bạn được 12 : 2 = 6 (cái bánh).\n'
             '• Chia theo nhóm: Có 12 cái bánh, xếp mỗi đĩa 2 cái → xếp được 12 : 2 = 6 (đĩa).\n'
             'Trong 12 : 2 = 6: 12 là SỐ BỊ CHIA, 2 là SỐ CHIA, 6 là THƯƠNG.',
             'Ví dụ: Có 14 quả bóng chia đều vào 2 rổ. Hỏi mỗi rổ có mấy quả bóng?\n'
             'Bước 1: Chia đều vào 2 rổ → phép chia 14 : 2.\n'
-            'Bước 2: Nhớ 2 × 7 = 14 nên 14 : 2 = 7 (quả bóng).',
-            'Lỗi hay sai: Viết sai đơn vị đáp số (đề hỏi số đĩa nhưng lại ghi đơn vị là cái bánh).'
+            'Bước 2: Vì 2 × 7 = 14 nên mỗi rổ có 7 quả bóng.\nĐổi câu hỏi. Vẫn 14 quả bóng ấy, nếu mỗi rổ chỉ đựng 2 quả thì cần mấy rổ? Em ghép từng cặp, được 7 cặp. Vậy cần 7 rổ.',
+            'Lỗi hay sai: Em nhìn xem số 2 chỉ gì. Chia vào 2 rổ thì tìm số bóng trong mỗi rổ. Xếp mỗi rổ 2 quả thì tìm số rổ.'
         ),
         (
             'Bảng chia 2 & Quan hệ ngược với bảng nhân 2',
@@ -715,13 +715,13 @@ GRADE2_LESSONS = {
     'G02T09': [
         (
             'Đơn vị đề-xi-mét (dm), mét (m) và ki-lô-mét (km)',
-            'Bảng mốc đổi đơn vị độ dài cực kỳ quan trọng:\n'
+            'Hãy hình dung em đặt các thước ngắn nối tiếp nhau, không chừa khoảng trống.\n'
             '• 1 dm = 10 cm.\n'
             '• 1 m = 10 dm = 100 cm.\n'
             '• 1 km = 1 000 m (dùng để đo quãng đường dài giữa các xã, thành phố).\n'
-            'Chỉ được cộng, trừ hoặc so sánh hai độ dài khi chúng đã CÙNG ĐƠN VỊ.',
+            'Muốn cộng hoặc so sánh, em đổi về cùng một đơn vị. Đo cùng một đoạn bằng thước ngắn hơn, em sẽ cần nhiều lần đặt thước hơn.',
             'Ví dụ: Đổi 2 m 30 cm sang cm và so sánh 1 km với 850 m.\n'
-            'Bước 1: 2 m = 200 cm, cộng thêm 30 cm được 230 cm.\n'
+            'Bước 1: Mỗi mét có 100 cm. Hai mét có 100 + 100 = 200 cm. Thêm 30 cm nữa, em được 230 cm.\n'
             'Bước 2: 1 km = 1 000 m; vì 1 000 m > 850 m nên 1 km > 850 m.',
             'Lỗi hay sai: So sánh 1 km với 850 m lại thấy 1 < 850 nên viết 1 km < 850 m! Phải đổi về cùng đơn vị mét trước!'
         ),
@@ -800,11 +800,11 @@ GRADE2_LESSONS = {
             '• Tháng có 31 ngày: tháng 1, 3, 5, 7, 8, 10, 12.\n'
             '• Tháng có 30 ngày: tháng 4, 6, 9, 11.\n'
             '• Tháng 2 đặc biệt: có 28 ngày (năm nhuận có 29 ngày).\n'
-            'Mẹo đếm tuần: Cách nhau đúng 7 ngày thì rơi vào CÙNG MỘT THỨ trong tuần.',
+            'Cách nhau 7 ngày thì cùng thứ. Nếu hôm nay là thứ Hai, sau 7 ngày cũng là thứ Hai. Chỉ biết ngày trong tháng thì chưa biết hôm đó là thứ mấy.',
             'Ví dụ: Ngày 4 tháng 5 là Thứ Hai. Hỏi Thứ Hai tuần sau là ngày mấy?\n'
             'Bước 1: Một tuần có 7 ngày.\n'
             'Bước 2: 4 + 7 = 11 → Thứ Hai tuần sau là ngày 11 tháng 5.',
-            'Lỗi hay sai: Tưởng tháng nào cũng kết thúc ở ngày 30 (ví dụ sau ngày 30 tháng 5 là ngày 31 tháng 5, chưa sang tháng 6!).'
+            'Nếu sang tháng mới, em đếm tiếp từ ngày 1. Chẳng hạn, sau ngày 30 tháng 5 là ngày 31 tháng 5, rồi đến các ngày 1, 2, 3, 4, 5, 6 tháng 6. Đếm đủ 7 ngày thì đến ngày 6 tháng 6.'
         ),
         (
             'Tiền Việt Nam & Tính tiền mua hàng, tiền thừa',
@@ -874,12 +874,12 @@ GRADE2_LESSONS = {
         ),
         (
             'So sánh số liệu từ biểu đồ tranh',
-            'Từ biểu đồ tranh đã đọc đúng số liệu, em có thể trả lời:\n'
+            'Đọc chú thích trước để biết một hình thay cho mấy vật. Đếm số vật ở từng hàng, rồi so sánh.\n'
             '• Nhóm nào nhiều nhất? Nhóm nào ít nhất?\n'
             '• Nhóm A nhiều hơn nhóm B bao nhiêu? (Lấy số lượng A trừ số lượng B).\n'
             '• Tổng số của tất cả các nhóm là bao nhiêu?',
-            'Ví dụ: Lớp 2A có 8 quả táo, lớp 2B có 12 quả táo, lớp 2C có 6 quả táo. Lớp nào có nhiều nhất? Nhiều hơn lớp ít nhất mấy quả?\n'
-            'Bước 1: Lớp 2B nhiều nhất (12 quả), lớp 2C ít nhất (6 quả).\n'
+            'Ví dụ: Một ngôi sao thay cho 2 quả táo. Lớp 2A có 4 sao, lớp 2B có 6 sao và lớp 2C có 3 sao. Lớp nào có nhiều táo nhất? Nhiều hơn lớp ít nhất mấy quả?\n'
+            'Bước 1: Đếm thêm 2 cho mỗi sao. Lớp 2A có 8 quả, lớp 2B có 12 quả và lớp 2C có 6 quả. Lớp 2B nhiều nhất, lớp 2C ít nhất.\n'
             'Bước 2: Lớp 2B nhiều hơn lớp 2C: 12 − 6 = 6 (quả táo).',
             'Lỗi hay sai: Tự coi ô trống thiếu dữ liệu là số 0 mà không kiểm tra đề bài.'
         ),
@@ -897,14 +897,14 @@ GRADE2_LESSONS = {
             'Lỗi hay sai: Gặp hộp có 9 bi đỏ và 1 bi xanh thì nói "chắc chắn lấy được bi đỏ". Dù chỉ có 1 bi xanh, vẫn CÓ THỂ rút trúng bi xanh!'
         ),
         (
-            'Xét tình huống nhiều màu & Luật chơi thực tế',
-            'Trước khi kết luận, hãy liệt kê ĐỦ tất cả các đồ vật đang có:\n'
-            '• Nếu rút 1 quả bóng từ túi có bóng vàng và bóng tím: rút bóng vàng là CÓ THỂ, rút bóng tím là CÓ THỂ, rút bóng đen là KHÔNG THỂ.\n'
-            '• Câu "rút được bóng vàng HOẶC bóng tím" là CHẮC CHẮN.',
+            'Có bóng vàng thì có chắc lấy được bóng vàng?',
+            'Trong túi chỉ có một bóng vàng và một bóng tím. Em lấy một bóng mà không nhìn.\n'
+            '• Em có thể lấy được bóng vàng. Nhưng em cũng có thể lấy phải bóng tím, nên chưa chắc em lấy được bóng vàng. Em không thể lấy được bóng đen.\n'
+            '• Nếu nói “bóng lấy ra có màu vàng hoặc tím” thì chắc chắn đúng. Em thử lấy từng quả xem có quả nào làm câu đó sai không.',
             'Ví dụ: Gieo xúc xắc có các mặt 1, 2, 3, 4, 5, 6. Có thể ra số 7 không? Còn số 6 thì sao?\n'
             'Bước 1: Ra mặt có số 7 → KHÔNG THỂ (vì chỉ có số từ 1 đến 6).\n'
-            'Bước 2: Ra mặt có số 6 → CÓ THỂ.\n'
-            'Bước 3: Ra mặt có số bé hơn 10 → CHẮC CHẮN.',
+            'Bước 2: Em có thể gieo được 6. Nhưng nếu mặt 5 ở trên thì em đâu được 6.\n'
+            'Bước 3: Mặt lớn nhất cũng chỉ là 6, nên em chắc chắn gieo được một số bé hơn 10.',
             'Lỗi hay sai: Không đọc kỹ chữ "bé hơn 10" hoặc "hoặc" nên phân loại nhầm giữa Có thể và Chắc chắn.'
         ),
         (
@@ -1041,14 +1041,14 @@ GRADE3_LESSONS = {
         ),
         (
             'Đặt tính chia số có nhiều chữ số cho số có một chữ số',
-            'Chia từ TRÁI sang PHẢI (ngược chiều với cộng, trừ, nhân!):\n'
+            'Chia từ trái sang phải. Mỗi lần hạ một chữ số, em chỉ mang theo phần còn dư. Phần đã chia hết thì không dùng lại.\nEm có thể kẻ ba cột Trăm, Chục, Đơn vị. Mỗi cột ghi phần một bạn nhận được. Một bó trăm đổi được 10 bó chục. Một bó chục đổi được 10 que rời.\n'
             '• Lấy chữ số đầu tiên chia cho số chia (nếu bé hơn số chia thì lấy 2 chữ số đầu).\n'
-            '• Mỗi lần hạ một chữ số xuống phải chia ngay; nếu số hạ xuống bé hơn số chia thì viết 0 ở thương rồi mới hạ tiếp chữ số sau.',
+            '• Khi đã viết chữ số đầu của thương, mỗi lần hạ một chữ số em viết thêm một chữ số vào thương. Trước khi chia, em đổi phần dư sang hàng tiếp theo. Chẳng hạn, còn dư 1 chục thì đổi thành 10 đơn vị. Hạ 2 được 10 + 2 = 12. Nếu hạ 8 thì được 10 + 8 = 18.\n• Khi nào em viết 0? So sánh cả số vừa ghép với số chia. Nếu số đó bé hơn số chia, em viết 0 ở hàng đang tính rồi giữ lại cả số đó làm số dư.',
             'Ví dụ: Đặt tính rồi tính 618 : 3.\n'
-            'Bước 1: 6 : 3 = 2, viết 2 (dư 0).\n'
-            'Bước 2: Hạ 1; 1 : 3 = 0, viết 0 vào thương (dư 1).\n'
-            'Bước 3: Hạ 8 được 18; 18 : 3 = 6, viết 6 (dư 0). Kết quả: 206.',
-            'Lỗi hay sai: Quên viết chữ số 0 ở giữa thương khi số hạ xuống bé hơn số chia (viết 618 : 3 = 26 thay vì 206!). Kiểm tra: 26 × 3 = 78 ≠ 618.'
+            'Bước 1: Chia đều 6 trăm cho 3 bạn. Mỗi bạn được 2 trăm, còn dư 0 trăm. Viết 2 ở hàng trăm. Đã chia hết 6 trăm nên khi hạ 1, em chỉ có 1 chục.\n'
+            'Bước 2: Có 1 bó chục mà có tới 3 bạn. Không bạn nào được một bó chục nguyên vẹn. Ghi 0 ở cột Chục để giữ chỗ. Em vẫn còn bó chục đó để chia tiếp.\n'
+            'Bước 3: Hãy hình dung em còn 1 bó 10 que và 8 que rời. Tháo bó đó ra, em có 10 + 8 = 18 que. Chia 18 que cho 3 bạn, mỗi bạn được 6 que. Vậy mỗi bạn có 2 trăm, 0 chục và 6 đơn vị. Thương là 206.',
+            'Lỗi hay sai: Nếu chỉ chia 8 cho 3, em đã bỏ quên cả bó 10 que. Nếu viết 26, chữ số 2 lại chỉ 2 chục. Mỗi bạn đã nhận 2 trăm nên em phải viết 206. Thử lại thấy 26 × 3 = 78, còn 206 × 3 = 618. Đổi sang 642 : 3. Sau khi chia 4 chục cho 3 còn dư 1 chục, hạ 2 được 12. Dù 2 bé hơn 3, em vẫn viết 4 vì 12 : 3 = 4. Vậy 642 : 3 = 214.\n\nTự thử với 824 que chia đều cho 4 bạn. Sau khi chia 8 trăm, em còn 2 bó chục và 4 que rời. Tháo cả hai bó, em có bao nhiêu que để chia tiếp? Hãy viết số que mỗi bạn nhận ở cả ba hàng rồi nhân với 4. Nếu không được 824, em kiểm tra xem đã dùng hết phần dư chưa.'
         ),
         (
             'Xử lý số dư trong bài toán thực tế',

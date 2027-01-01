@@ -730,9 +730,9 @@ export const REASONING_RICH_G56 = {
 
  'LOG-6-0': {
   coreIdea: 'Để tìm lần trùng tiếp theo của hai việc lặp đều, hãy viết thời điểm xảy ra từng việc. Nếu cùng bắt đầu, khoảng cách giữa hai lần trùng là bội chung nhỏ nhất của hai chu kỳ.',
-  svg: wrapSvg('Chu kỳ chung: Cùng xuất phát (BCNN) & Lệch pha (tìm điểm gặp đầu)',
+  svg: wrapSvg('Khi nào hai việc cùng xảy ra?',
    '<rect x="28" y="64" width="744" height="150" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
-   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">TH 1: Cùng xuất phát lúc 0 (Chuông A: 4 phút · Chuông B: 6 phút)</text>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Hai chuông vừa cùng reo. Mỗi chấm là một lần reo.</text>' +
    '<line x1="90" y1="130" x2="730" y2="130" stroke="#2f664b" stroke-width="2.5"/>' +
    '<line x1="90" y1="176" x2="730" y2="176" stroke="#4c74a0" stroke-width="2.5"/>' +
    '<text x="44" y="135" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">A (+4)</text>' +
@@ -748,74 +748,45 @@ export const REASONING_RICH_G56 = {
    '<text x="380" y="206" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#c85a32">Gặp lần 1: 12</text>' +
    '<text x="652" y="206" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#c85a32">Gặp lần 2: 24</text>' +
    '<rect x="28" y="230" width="744" height="154" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
-   '<text x="48" y="258" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">TH 2: Lệch pha (không cùng bắt đầu ở 0!)</text>' +
-   '<text x="48" y="286" font-family="Arial,sans-serif" font-size="14.5" fill="#2f664b">• Dãy A (từ phút 2, mỗi 6 phút):  2,  8,  <tspan font-weight="700" fill="#c85a32">14</tspan>,  20,  26,  <tspan font-weight="700" fill="#c85a32">32</tspan> ...</text>' +
-   '<text x="48" y="314" font-family="Arial,sans-serif" font-size="14.5" fill="#1e446b">• Dãy B (từ phút 5, mỗi 9 phút):  5,  <tspan font-weight="700" fill="#c85a32">14</tspan>,  23,  <tspan font-weight="700" fill="#c85a32">32</tspan> ...</text>' +
+   '<text x="48" y="258" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Hai tuyến xe đến bến lần đầu vào hai lúc khác nhau.</text>' +
+   '<text x="48" y="286" font-family="Arial,sans-serif" font-size="14.5" fill="#2f664b">• Xe A (từ phút 2, mỗi 6 phút):  2,  8,  <tspan font-weight="700" fill="#c85a32">14</tspan>,  20,  26,  <tspan font-weight="700" fill="#c85a32">32</tspan> ...</text>' +
+   '<text x="48" y="314" font-family="Arial,sans-serif" font-size="14.5" fill="#1e446b">• Xe B (từ phút 5, mỗi 9 phút):  5,  <tspan font-weight="700" fill="#c85a32">14</tspan>,  23,  <tspan font-weight="700" fill="#c85a32">32</tspan> ...</text>' +
    '<rect x="48" y="332" width="700" height="38" rx="9" fill="#fff6eb" stroke="#e4bc7c" stroke-width="1.5"/>' +
-   '<text x="64" y="356" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a441a">Gặp đầu tiên ở 14 → Các lần tiếp theo cộng thêm BCNN(6, 9) = 18 (14, 32, 50...)</text>'
+   '<text x="64" y="356" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a441a">Phút 14, cả hai cùng đến. Đợi thêm 18 phút, cả hai lại cùng đến vào phút 32.</text>'
   ),
   imageWhy: 'Hai chuông cùng reo lúc đầu. Chuông thứ nhất reo lại sau 4, 8, 12 phút. Chuông thứ hai reo lại sau 6, 12 phút. Mốc chung đầu tiên sau lúc bắt đầu là phút 12.',
   check: ['Nếu một chuông bắt đầu muộn hơn thì làm thế nào?', 'Ghi đúng mốc đầu của từng dãy. Với 2, 8, 14 và 5, 14 thì lần trùng đầu tiên là phút 14. Không thể mặc định cả hai cùng bắt đầu ở phút 0.'],
   applications: {
-   math: [
-    'Ứng dụng trực tiếp bài ƯCLN – BCNN của Toán 6 và mở đường cho bài toán đồng dư (phép chia có dư) ở Toán chuyên.',
-    'Liên kết chặt chẽ với bài đếm chu kỳ trong Tiếng Anh lớp 6 (Conditions & Case Counting).',
-   ],
-   realWorld: [
-    'Lịch hai tuyến xe buýt cùng cập bến, hai đèn tín hiệu giao thông cùng chuyển xanh, hay lịch trực nhật chung của hai bạn.',
-    'Thiên văn học: tính chu kỳ các hành tinh hoặc sao chổi quay về cùng vị trí thẳng hàng.',
-   ],
+   math: ['Bội của 4 là những số đếm được khi em đếm thêm 4 từ 0. Tìm lần reo chung cũng là tìm một số vừa là bội của 4 vừa là bội của 6.', 'Nếu xe chỉ bắt đầu đến ở phút 2, hãy trừ 2 trước khi kiểm tra số phút đã trôi qua.'],
+   realWorld: ['Tìm ngày hai bạn cùng trực nhật bằng cách đánh dấu từng lịch trên một tờ lịch chung.', 'Trên một dây hạt, tìm hạt tiếp theo có cùng cả màu và hình với hạt ban đầu.'],
   },
   lessons: [
    {
-    title: 'Cùng xuất phát ở 0 → Dùng BCNN & Đếm số lần trùng',
-    body:
-     'Khi hai chu kỳ a và b cùng bắt đầu tại mốc 0:\n' +
-     '• Lần trùng dương ĐẦU TIÊN = BCNN(a, b).\n' +
-     '• Trong khoảng T phút tiếp theo (tính từ sau mốc 0 đến mốc T): số lần trùng = phần nguyên của (T : BCNN(a, b)).\n' +
-     'Ghi nhớ: Chú ý đề hỏi “kể cả mốc 0” hay “trong T phút TIẾP THEO” (không tính mốc 0)!',
-    example:
-     'Ví dụ: Hai đèn nháy lúc 0 giây rồi nháy lặp mỗi 6 giây và 10 giây. Trong 90 giây tiếp theo (kể cả giây 90) chúng cùng nháy mấy lần?\n' +
-     '• BCNN(6, 10) = 30 giây.\n' +
-     '• Các mốc cùng nháy trong 90 giây tiếp theo: 30, 60, 90 → có 90 : 30 = 3 lần.',
-    trap:
-     'Sai: Quên đọc chữ “trong 60 phút tiếp theo” mà cộng luôn cả mốc 0 (thành 4 lần thay vì 3), hoặc lấy 6 × 10 = 60 thay vì BCNN = 30!\n' +
-     'Đúng: Luôn tìm BCNN (bội chung NHỎ NHẤT), không lấy tích hai số khi chúng còn ước chung.',
+    title: 'Hai đèn vừa cùng chớp. Khi nào chúng cùng chớp tiếp?',
+    body: 'Mỗi lần đèn A chớp, ta đợi đúng 6 giây thì thấy nó chớp lần nữa. Khoảng chờ 6 giây ấy gọi là chu kỳ.\nĐèn B cứ 10 giây chớp một lần. Tính từ lúc cả hai cùng chớp, em viết riêng số giây phải chờ cho từng đèn.\nSố dương nhỏ nhất có trong cả hai hàng gọi là bội chung nhỏ nhất, viết tắt là BCNN. Đó là thời gian chờ đến lần cùng chớp kế tiếp.',
+    example: 'Ví dụ: Trong 90 giây tới, hai đèn cùng chớp mấy lần? Bỏ qua lúc bắt đầu và tính cả giây 90.\n• Đèn A chớp ở các giây 6, 12, 18, 24, 30…\n• Đèn B chớp ở các giây 10, 20, 30…\n• Hai hàng gặp nhau lần đầu sau 30 giây. Khi ấy hai đèn lại cùng bắt đầu, nên cứ 30 giây lại gặp nhau.\n• Ta đếm được 3 lần ở giây 30, 60 và 90.',
+    trap: 'Sai: Chỉ tính ở giây 60 vì lấy 6 × 10.\nĐúng: 30 đã chia hết cho cả 6 và 10. Nếu bắt đầu ở 60 thì em bỏ sót lần đầu ở 30. Giây 0 cũng không tính vì đề hỏi 90 giây tiếp theo.',
    },
    {
-    title: 'Xuất phát lệch pha & Bắt đầu từ ô số 1 (không phải số 0!)',
-    body:
-     'Hai biến thể cực hay gặp ở lớp 6:\n' +
-     '• Biến thể 1 (Lệch pha): Ví dụ A từ phút 1 mỗi 4 phút; B từ phút 3 mỗi 6 phút. Mẹo nhanh: viết dãy có BƯỚC LỚN HƠN (B: 3, 9, 15...) rồi kiểm tra xem số nào chia 4 dư 1 → thấy ngay số 9!\n' +
-     '• Biến thể 2 (Đánh số vị trí từ Ô 1): Nếu Ô 1 có cặp ban đầu và chu kỳ chung là 15 bước, thì ô kế tiếp mang cặp ấy là Ô 1 + 15 = Ô 16 (KHÔNG phải ô 15!).',
-    example:
-     'Ví dụ: Con dấu lặp màu theo vòng 2 ô và hình theo vòng 3 ô. Ô 1 là (Đỏ, Sao).\n' +
-     '• Chu kỳ chung = BCNN(2, 3) = 6 bước.\n' +
-     '• Kiểm tra tay: Ô 1 (Đỏ,Sao), Ô 2 (Xanh,Tròn), Ô 3 (Đỏ,Tam giác), Ô 4 (Xanh,Sao), Ô 5 (Đỏ,Tròn), Ô 6 (Xanh,Tam giác), Ô 7 (Đỏ,Sao)!\n' +
-     '• Ô lặp lại là 1 + 6 = Ô 7.',
-    trap:
-     'Sai: Nghĩ chu kỳ 15 nên ô lặp lại là ô 15 (nhầm mốc bắt đầu 1 với mốc 0!).\n' +
-     'Đúng: Luôn kiểm tra nhanh với vòng nhỏ (2 và 3 → 1 + 6 = 7) để không bao giờ lệch 1!',
+    title: 'Ô nào có lại đúng hình và màu ban đầu?',
+    body: 'Em in một hình màu vào mỗi ô, từ trái sang phải.\n• Màu xen kẽ đỏ, xanh dương, đỏ, xanh dương…\n• Hình lần lượt là ngôi sao, hình tròn, tam giác. Hết ba hình, em lại bắt đầu từ ngôi sao.\nHãy đọc cả hình lẫn màu trong cùng một ô. Khi bắt đầu lại nhóm hình, em vẫn tiếp tục tô màu theo thứ tự cũ.',
+    example: 'Ví dụ: Ô 1 là ngôi sao đỏ. Ô nào tiếp theo cũng là ngôi sao đỏ?\n• Ô 3 đã đỏ, nhưng hình là tam giác. Ô 4 lại là ngôi sao, nhưng màu xanh.\n• Các ô đỏ là 1, 3, 5, 7… Các ô có sao là 1, 4, 7…\n• Bỏ ô 1 đã biết. Ô 7 là ô đầu tiên còn lại có mặt trong cả hai hàng. Để kiểm tra, em tính 7 − 1 = 6 bước. Mỗi 2 bước thì màu đỏ trở lại, nên 6 bước vừa đủ 3 lượt màu. Mỗi 3 bước thì ngôi sao trở lại, nên 6 bước vừa đủ 2 lượt hình.',
+    trap: 'Sai: Đi thêm 6 bước nên chọn ô 6.\nĐúng: Đặt ngón tay ở ô 1. Bước đầu tiên đưa em tới ô 2. Sau 6 bước, em tới ô 1 + 6 = 7. Số chia hết cho cả 2 và 3 là 6 bước. Số 7 chỉ là tên ô em đến.',
    },
    {
-    title: 'Tự kiểm tra kết quả bằng phép chia có dư',
-    body:
-     'Sau khi tìm ra mốc gặp nhau t, thử trừ mốc đầu của cả A lẫn B xem hiệu có chia hết cho bước nhảy từng bên không.\n' +
-     'Dãy A bắt đầu ở 2, mỗi lần thêm 6. Dãy B bắt đầu ở 5, mỗi lần thêm 9. Số 14 thuộc cả hai dãy vì 14 − 2 chia hết cho 6 và 14 − 5 chia hết cho 9.',
-    example:
-     'Kiểm tra xem có mốc nào NHỎ HƠN 14 thỏa mãn không: dãy B trước 14 chỉ có 5, mà (5 − 2) = 3 không chia hết 6 ⇒ 14 là lần đầu tiên!',
-    trap:
-     'Sai: Tìm thấy một lần trùng (vd 32) nhưng không kiểm xem trước đó đã gặp nhau chưa.\n' +
-     'Đúng: Nếu t > BCNN, thử trừ đi BCNN xem còn hợp lệ không!',
+    title: 'Nếu hai xe đến bến lần đầu vào hai lúc khác nhau',
+    body: 'Viết giờ đến của từng tuyến, bắt đầu từ chuyến đầu. Dò theo tuyến ít chuyến hơn. Mỗi khi thấy một số có ở cả hai hàng, em khoanh số đó và ghi lần thứ mấy hai xe cùng đến.\nVí dụ, tuyến A đến ở các phút 1, 3, 5, 7, 9, 11. Tuyến B đến ở các phút 3, 7, 11. Dò lần lượt từng chuyến B. Phút 3 có A, đó là lần thứ nhất. Phút 7 cũng có A, đó là lần thứ hai. Phút 11 là lần thứ ba.\nBây giờ em thử một lịch khác. Tuyến A có xe đầu tiên đến ở phút 2. Cứ 6 phút sau lại có một chuyến. Tuyến B có xe đầu tiên đến ở phút 5. Cứ 9 phút sau lại có một chuyến.',
+    example: 'Ví dụ: Với lịch bắt đầu ở phút 2 và phút 5, tìm hai lần đầu cả hai tuyến có xe đến cùng lúc.\n• Tuyến A đến ở các phút 2, 8, 14, 20, 26, 32… Tuyến B đến ở các phút 5, 14, 23, 32…\n• Trước phút 14, tuyến B chỉ đến ở phút 5. Khi ấy tuyến A chưa có chuyến nào đến cùng lúc.\n• Kiểm tra phút 14. Từ phút 2 đã qua 12 phút, đúng hai khoảng chờ, mỗi khoảng 6 phút. Tính cả chuyến đầu, đây là chuyến thứ ba của A. Từ phút 5 đã qua 9 phút. Vậy lần đầu là phút 14.\n• Dò tiếp hàng B. Phút 23 chỉ có B. Đến phút 32 mới có cả hai, nên đây là lần thứ hai.',
+    trap: 'Sai: Chọn phút 18 vì 18 là bội chung nhỏ nhất của 6 và 9.\nĐúng: Hai xe không cùng đến ở phút 0. 18 phút là khoảng cách giữa hai lần cùng đến. Sau lần đầu ở phút 14, lần tiếp theo là phút 14 + 18 = 32.',
    },
   ],
   lifeQuestions: [
-   {place: 'home', q: 'Ở nhà em, nếu mẹ tưới lan mỗi 3 ngày và tưới sen đá mỗi 5 ngày, hôm nay tưới cả hai thì sau ít nhất mấy ngày lại tưới cùng lúc?'},
-   {place: 'home', q: 'Ngắm dây đèn nháy trang trí: dải vàng nháy 2 giây/lần, dải trắng nháy 3 giây/lần — trong 1 phút chúng cùng sáng mấy lần?'},
-   {place: 'road', q: 'Tại bến xe buýt gần nhà, tuyến A cứ 10 phút có 1 chuyến, tuyến B cứ 15 phút có 1 chuyến — sau mấy phút hai xe lại cùng cập bến?'},
-   {place: 'road', q: 'Quan sát 2 đèn đỏ ở ngã tư liên tiếp có chu kỳ 40 giây và 60 giây — sau bao lâu hai đèn cùng chuyển xanh đồng thời?'},
-   {place: 'school', q: 'Em trực nhật mỗi 4 ngày học, bạn thân ở tổ khác trực mỗi 6 ngày học — sau bao nhiêu ngày học hai đứa lại trực cùng ngày?'},
-   {place: 'school', q: 'Hai câu lạc bộ ở trường sinh hoạt cách 2 tuần và 3 tuần: nếu tuần 1 trùng buổi thì tuần mấy lại trùng nhau?'},
+   {place: 'home', q: 'Hôm nay mẹ tưới cả lan và sen đá. Cứ 3 ngày mẹ tưới lan một lần, cứ 5 ngày mẹ tưới sen đá một lần. Sau ít nhất mấy ngày mẹ lại tưới cả hai?'},
+   {place: 'home', q: 'Hai dây đèn vừa cùng chớp. Dây vàng chớp mỗi 2 giây, dây trắng mỗi 3 giây. Từ giây 1 đến hết giây 60 có mấy lần cả hai cùng chớp?'},
+   {place: 'road', q: 'Xe buýt A và B vừa cùng đến bến. Tuyến A có một chuyến mỗi 10 phút, tuyến B mỗi 15 phút. Sau ít nhất mấy phút cả hai tuyến lại có xe đến cùng lúc?'},
+   {place: 'road', q: 'Hai đèn giao thông vừa cùng chuyển xanh. Đèn thứ nhất cứ 40 giây lại chuyển xanh, đèn thứ hai cứ 60 giây. Khi nào hai đèn cùng chuyển xanh lần tiếp theo?'},
+   {place: 'school', q: 'Hôm nay em và An cùng trực nhật. Cứ 4 ngày học em lại trực, cứ 6 ngày học An lại trực. Phải qua ít nhất bao nhiêu ngày học để hai bạn lại cùng trực?'},
+   {place: 'school', q: 'Hai câu lạc bộ cùng họp vào chiều thứ sáu của tuần 1. Sau đó nhóm vẽ họp 2 tuần một lần, nhóm cờ 3 tuần một lần, vẫn vào chiều thứ sáu. Tuần nào cả hai lại họp cùng buổi lần đầu?'},
   ],
  },
 

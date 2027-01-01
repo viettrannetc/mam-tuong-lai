@@ -310,7 +310,7 @@ GRADE7_LESSONS = {
             '• c.g.c (Cạnh – Góc – Cạnh): 2 cạnh và góc XEN GIỮA hai cạnh đó bằng nhau.\n'
             '• g.c.g (Góc – Cạnh – Góc): 1 cạnh và 2 góc KỀ cạnh đó bằng nhau.',
             'Ví dụ: Cho đoạn AB và CD cắt nhau tại trung điểm O của mỗi đoạn. Chứng minh ΔOAC = ΔOBD.\n'
-            'Bước 1: Xét ΔOAC và ΔOBD có: OA = OB (gt), OC = OD (gt).\n'
+            'Bước 1: O là trung điểm của AB nên OA = OB. O cũng là trung điểm của CD nên OC = OD.\n'
             'Bước 2: ∠AOC = ∠BOD (hai góc đối đỉnh, xen giữa OA, OC và OB, OD).\n'
             'Bước 3: Vậy ΔOAC = ΔOBD (c.g.c). Suy ra AC = BD và ∠OAC = ∠OBD.',
             'Lỗi hay sai: Dùng trường hợp "cạnh – cạnh – góc không xen giữa" (c.c.g — KHÔNG phải dấu hiệu bằng nhau!) hoặc viết sai thứ tự đỉnh (ΔOAC = ΔODB là sai!).'
@@ -828,9 +828,9 @@ GRADE8_LESSONS = {
             '4) Các góc đối bằng nhau.\n'
             '5) Hai đường chéo cắt nhau tại trung điểm mỗi đường.',
             'Ví dụ: Cho ΔABC, M là trung điểm BC. Lấy D sao cho M là trung điểm AD. Chứng minh ABDC là hình bình hành.\n'
-            'Bước 1: Xét tứ giác ABDC có hai đường chéo là AD và BC.\n'
+            'Bước 1: Nối A với B, B với D, D với C rồi C với A. Trong tứ giác ABDC vừa vẽ, AD và BC nối hai cặp đỉnh đối diện.\n'
             'Bước 2: Theo giả thiết, M vừa là trung điểm BC vừa là trung điểm AD.\n'
-            'Bước 3: Hai đường chéo cắt nhau tại trung điểm mỗi đường ⇒ ABDC là hình bình hành (dấu hiệu 5).',
+            'Bước 3: Mỗi đường chéo chia đường kia thành hai phần bằng nhau. Vì vậy ABDC là hình bình hành.',
             'Lỗi hay sai: Ghép nhầm hai cặp cạnh khác nhau (một cặp song song, cặp KIA bằng nhau — đó có thể là hình thang cân chứ không phải hình bình hành!). Phải là CÙNG MỘT CẶP cạnh đối vừa song song vừa bằng nhau.'
         ),
     ],
@@ -919,7 +919,7 @@ GRADE8_LESSONS = {
             '• Hệ quả Thalès (có thêm đoạn song song ở giữa): AD/AB = AE/AC = DE/BC.\n'
             '• Định lí Thalès đảo: Nếu D ∈ AB, E ∈ AC sao cho AD/AB = AE/AC (hoặc AD/DB = AE/EC) thì DE // BC.',
             'Ví dụ: Cho ΔABC có DE // BC (D ∈ AB, E ∈ AC) với AD = 4, DB = 6, BC = 15. Tính DE.\n'
-            'Bước 1: Tính cạnh lớn AB = AD + DB = 4 + 6 = 10.\n'
+            'Bước 1: D nằm giữa A và B nên AB = AD + DB = 4 + 6 = 10.\n'
             'Bước 2: Áp dụng hệ quả Thalès (DE // BC): DE/BC = AD/AB.\n'
             'Bước 3: Thay số: DE/15 = 4/10 ⇒ DE = (15 · 4)/10 = 6.',
             'Lỗi hay sai: Viết sai hệ quả thành DE/BC = AD/DB (= 4/6)! Đoạn song song DE tương ứng với cả tam giác nhỏ ΔADE, nên phải chia cho CẢ CẠNH LỚN AB (AD/AB), không phải phần dưới DB!'
@@ -927,7 +927,7 @@ GRADE8_LESSONS = {
         (
             'Đường trung bình của tam giác',
             '• Định nghĩa: Đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác.\n'
-            '• Tính chất vàng: Đường trung bình của tam giác thì SONG SONG với cạnh thứ ba và bằng NỬA cạnh ấy (D là trung điểm AB, E là trung điểm AC ⇒ DE // BC và DE = BC/2).\n'
+            '• Đường trung bình song song với cạnh thứ ba và dài bằng một nửa cạnh ấy (D là trung điểm AB, E là trung điểm AC ⇒ DE // BC và DE = BC/2).\n'
             '• Dấu hiệu ngược: Đường thẳng đi qua trung điểm một cạnh và song song với cạnh thứ hai thì đi qua trung điểm cạnh thứ ba.',
             'Ví dụ: Cho ΔABC có BC = 14 cm. Gọi M, N lần lượt là trung điểm AB và AC. Tính MN.\n'
             'Bước 1: Vì M là trung điểm AB, N là trung điểm AC nên MN là đường trung bình của ΔABC.\n'
@@ -967,12 +967,12 @@ GRADE8_LESSONS = {
             '1) Một góc nhọn bằng nhau (trường hợp g.g).\n'
             '2) Hai cạnh góc vuông tỉ lệ (trường hợp c.g.c với góc xen giữa 90°).\n'
             '3) Cạnh huyền và một cạnh góc vuông tỉ lệ.\n'
-            'Hệ thức vàng từ Δ vuông có đường cao AH (H ∈ BC): ΔAHB ∽ ΔCHA ∽ ΔCAB ⇒ AH² = HB · HC; AB² = BH · BC; AC² = CH · CB.',
+            'Trong tam giác ABC vuông tại A, hạ AH vuông góc với BC tại H. Hai tam giác nhỏ và tam giác ban đầu đồng dạng với nhau: ΔAHB ∽ ΔCHA ∽ ΔCAB ⇒ AH² = HB · HC; AB² = BH · BC; AC² = CH · CB.',
             'Ví dụ: Cho ΔABC vuông tại A, đường cao AH. Biết BH = 4 cm, CH = 9 cm. Tính AH.\n'
-            'Bước 1: Chứng minh ΔAHB ∽ ΔCHA (g.g) vì ∠AHB = ∠CHA = 90° và ∠BAH = ∠ACH (cùng phụ ∠HAC).\n'
-            'Bước 2: Lập tỉ số cạnh tương ứng: AH/CH = BH/AH ⇒ AH² = BH · CH.\n'
+            'Bước 1: Hai tam giác nhỏ đều vuông tại H. Tại A, hai góc BAH và HAC ghép lại thành góc vuông BAC. Trong tam giác AHC vuông tại H, hai góc HAC và ACH cũng có tổng 90°. Cùng bớt góc HAC ở hai tổng, ta được góc BAH bằng góc ACH. Vậy ΔAHB ∽ ΔCHA theo trường hợp góc – góc.\n'
+            'Bước 2: Đọc đúng thứ tự các đỉnh. AH của tam giác thứ nhất ứng với CH, còn BH ứng với AH. Vì thế AH/CH = BH/AH. Nhân chéo được AH² = BH · CH.\n'
             'Bước 3: Thay số: AH² = 4 · 9 = 36 ⇒ AH = 6 (cm).',
-            'Lỗi hay sai: Nhầm cạnh góc vuông với cạnh huyền khi áp dụng tỉ số đồng dạng trong hai tam giác vuông.'
+            'Hai tam giác nhỏ có chung cạnh AH. Ở đỉnh A, một bên là góc BAH, bên kia là góc HAC. Em cần so góc BAH với góc ACH ở đỉnh C. Khi lập tỉ số, hãy ghép cạnh huyền AB với cạnh huyền AC.'
         ),
         (
             'Tỉ số chu vi, tỉ số diện tích & Đo gián tiếp chiều cao',
@@ -981,10 +981,10 @@ GRADE8_LESSONS = {
             '• Tỉ số chu vi: C′/C = k.\n'
             '• Tỉ số DIỆN TÍCH: S′/S = k² (BÌNH PHƯƠNG tỉ số đồng dạng!).\n'
             'Ứng dụng đo gián tiếp: Tia nắng mặt trời song song tạo ra hai tam giác vuông đồng dạng giữa (Cọc – Bóng cọc) và (Cây – Bóng cây).',
-            'Ví dụ: Một cọc thẳng đứng cao 2 m có bóng dài 3 m. Cùng lúc đó, một cái cây có bóng dài 9 m. Tính chiều cao cây.\n'
+            'Ví dụ: Trên cùng một sân phẳng, một chiếc cọc và một cây đều thẳng đứng. Cọc cao 2 m. Cùng lúc, người ta đo được bóng cọc dài 3 m và bóng cây dài 9 m. Cây cao bao nhiêu mét?\n'
             'Bước 1: Vì tia nắng song song và cọc, cây đều vuông góc mặt đất nên hai tam giác vuông tạo bởi vật và bóng đồng dạng (g.g).\n'
             'Bước 2: Lập tỉ số: (Chiều cao cây) / (Chiều cao cọc) = (Bóng cây) / (Bóng cọc) ⇒ h / 2 = 9 / 3.\n'
-            'Bước 3: Giải ra h = 2 · 3 = 6 (m).',
+            'Bước 3: Bóng cây dài gấp 9 : 3 = 3 lần bóng cọc. Chiều cao cũng gấp 3 lần, nên cây cao 2 × 3 = 6 m.',
             'Lỗi hay sai: Nhầm tỉ số diện tích của hai tam giác đồng dạng bằng k thay vì k² (ví dụ cạnh gấp 2 lần thì diện tích gấp 2² = 4 lần!).'
         ),
     ],
@@ -1311,10 +1311,10 @@ GRADE9_LESSONS = {
             'Chiến lược lập phương trình/hệ:\n'
             '• Luôn quy đổi thời gian về giờ (phút : 60).\n'
             '• Lập bảng (s, v, t) cho từng chặng để viết phương trình tổng thời gian (t₁ + t₂ = T) hoặc hiệu thời gian (t_chậm − t_nhanh = Δt).',
-            'Ví dụ: Một canô chạy xuôi dòng 30 km rồi ngược dòng 30 km hết tổng cộng 4 giờ. Biết vận tốc dòng nước là 4 km/h. Tính vận tốc thực của canô.\n'
-            'Bước 1: Gọi vận tốc thực canô là x (km/h, x > 4). Khi đó v_xuôi = x + 4, v_ngược = x − 4.\n'
+            'Ví dụ: Ca nô đi 30 km theo chiều nước chảy rồi quay lại đúng chỗ xuất phát. Hai lượt đi hết 4 giờ. Nước chảy với vận tốc 4 km/h. Nếu nước đứng yên và động cơ vẫn chạy như cũ, ca nô đi được bao nhiêu ki-lô-mét trong một giờ?\n'
+            'Bước 1: Gọi vận tốc ca nô khi nước lặng là x km/h. Xuôi dòng, nước đẩy thêm nên vận tốc là x + 4. Ngược dòng, vận tốc còn x − 4. Phải có x > 4 thì ca nô mới đi ngược dòng được.\n'
             'Bước 2: Phương trình tổng thời gian: 30/(x + 4) + 30/(x − 4) = 4.\n'
-            'Bước 3: Quy đồng khử mẫu: 30(x − 4) + 30(x + 4) = 4(x² − 16) ⇒ 4x² − 60x − 64 = 0 ⇒ x² − 15x − 16 = 0 ⇒ x = 16 (nhận) hoặc x = −1 (loại). Vậy v_thực = 16 km/h.',
+            'Bước 3: Quy đồng khử mẫu: 30(x − 4) + 30(x + 4) = 4(x² − 16) ⇒ 4x² − 60x − 64 = 0 ⇒ x² − 15x − 16 = 0 ⇒ x = 16 (nhận) hoặc x = −1 (loại). Vậy vận tốc khi nước lặng là 16 km/h. Thử lại, lượt đi mất 30 : 20 = 1,5 giờ và lượt về mất 30 : 12 = 2,5 giờ. Tổng đúng 4 giờ.',
             'Lỗi hay sai: Quên điều kiện x > v_nước (nếu x ≤ 4 canô không thể đi ngược dòng!), hoặc không loại nghiệm âm khi giải phương trình bậc hai.'
         ),
         (
@@ -1377,7 +1377,7 @@ GRADE9_LESSONS = {
             '• (Cạnh huyền) × sin(góc đối)  HOẶC  (Cạnh huyền) × cos(góc kề).\n'
             '• (Cạnh góc vuông kia) × tan(góc đối)  HOẶC  (Cạnh góc vuông kia) × cot(góc kề).\n'
             'Giải tam giác vuông: Tìm tất cả cạnh và góc còn lại khi biết (1 cạnh + 1 góc nhọn) hoặc (2 cạnh).',
-            'Ví dụ: Đứng cách chân tháp 20 m, nhìn lên đỉnh tháp với góc nâng 35°, mắt người cao 1,5 m. Tính chiều cao tháp.\n'
+            'Ví dụ: Em đứng trên sân phẳng, cách chân tháp 20 m. Mắt em cách mặt sân 1,5 m. Đường nhìn từ mắt lên đỉnh tháp tạo với đường ngang một góc 35°. Tháp cao khoảng bao nhiêu mét?\n'
             'Bước 1: Phần tháp cao hơn tầm mắt là cạnh đối góc 35°, khoảng cách 20 m là cạnh kề.\n'
             'Bước 2: Dùng tan: h₁ = 20 · tan 35° ≈ 20 · 0,7002 ≈ 14,0 (m).\n'
             'Bước 3: Cộng thêm chiều cao tầm mắt: H = 14,0 + 1,5 = 15,5 (m).',
@@ -1558,7 +1558,7 @@ GRADE9_LESSONS = {
             'Ví dụ: Thời gian chạy (giây) của 6 bạn là: 12; 12; 13; 15; 16; 16. Lập bảng tần số và tần số tương đối.\n'
             'Bước 1: Cỡ mẫu N = 6. Các giá trị khác nhau: 12; 13; 15; 16.\n'
             'Bước 2: Tần số tương ứng: 2; 1; 1; 2 (kiểm tra tổng: 2 + 1 + 1 + 2 = 6).\n'
-            'Bước 3: Tần số tương đối: 2/6 = 33,3%; 1/6 = 16,7%; 1/6 = 16,7%; 2/6 = 33,3% (tổng 100%).',
+            'Bước 3: Chia số bạn ở mỗi mức cho 6. Có 2 trong 6 bạn chạy hết 12 giây nên tần số tương đối là 2/6 ≈ 33,3%. Với 13, 15 và 16 giây, ta lần lượt được khoảng 16,7%, 16,7% và 33,3%.',
             'Lỗi hay sai: So sánh trực tiếp số lượng (tần số) giữa hai lớp có sĩ số khác nhau thay vì so sánh tần số tương đối (%).'
         ),
         (

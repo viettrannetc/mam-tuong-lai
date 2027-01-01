@@ -269,8 +269,8 @@ GRADE4_DEEP = {
             '• Lượng còn dư = Lượng ban đầu − (Số cốc đầy × dung tích 1 cốc).',
             'Ví dụ: Có 7/8 lít sữa, rót vào các cốc, mỗi cốc 1/4 lít. Được mấy cốc đầy và dư bao nhiêu lít?\n'
             'Bước 1: Đưa về cùng mẫu 8: 1/4 = 2/8 lít.\n'
-            'Bước 2: 7/8 : 2/8 = 7/2 = 3 dư 1/2 cốc → được 3 cốc đầy.\n'
-            'Bước 3: Lượng sữa dư: 7/8 − 3 × 2/8 = 1/8 (lít).',
+            'Bước 2: Cứ 2 phần tám lít thì đầy 1 cốc. Có 7 phần như vậy, em ghép được 3 cặp và còn 1 phần. Vậy có 3 cốc đầy.\n'
+            'Bước 3: Ba cốc chứa 3 × 2/8 = 6/8 lít. Còn lại 7/8 − 6/8 = 1/8 lít. Phần này bằng nửa cốc vì 1/8 chỉ bằng một nửa của 2/8.',
             'Lỗi hay sai: Trả lời "3,5 cốc đầy" hoặc nhầm phần dư 1/2 cốc thành 1/2 lít.'
         ),
     ],

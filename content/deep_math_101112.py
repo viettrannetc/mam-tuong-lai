@@ -43,7 +43,7 @@ GRADE10_LESSONS = {
             'Quy trình tìm A ∩ B, A ∪ B, A \\ B: Vẽ trục số, gạch bỏ phần KHÔNG lấy (đối với phép giao) hoặc tô đậm phần lấy (đối với phép hợp), kiểm tra kỹ từng đầu mút.',
             'Ví dụ: Cho A = (−2; 5] và B = [1; 7). Tìm A ∩ B, A ∪ B và A \\ B.\n'
             'Bước 1: Giao A ∩ B lấy phần chung từ 1 đến 5, cả hai đầu mút đều thuộc hai tập ⇒ A ∩ B = [1; 5].\n'
-            'Bước 2: Hợp A ∪ B trải liên tục từ −2 đến 7 ⇒ A ∪ B = (−2; 7).\n'
+            'Bước 2: Hợp gồm những số thuộc ít nhất một trong hai tập. Cả −2 và 7 đều không thuộc tập nào nên phải bỏ cả hai đầu. Do đó A ∪ B = (−2; 7).\n'
             'Bước 3: Hiệu A \\ B giữ phần thuộc A nhưng bỏ từ 1 trở đi (bỏ cả số 1 vì 1 ∈ B) ⇒ A \\ B = (−2; 1).',
             'Lỗi hay sai: Viết A \\ B = (−2; 1] dù số 1 đã thuộc B và phải bị loại; hoặc viết [−∞; 3] thay vì (−∞; 3].'
         ),
@@ -203,7 +203,7 @@ GRADE10_LESSONS = {
             'Lỗi hay sai: Viết thiếu số 2 trong −2bc·cos A, hoặc viết a / sin A = R (thiếu hệ số 2 trước R!).'
         ),
         (
-            'Năm công thức diện tích tam giác & Bài toán đo đạc thực tế',
+            'Biết những gì thì tính được diện tích tam giác?',
             'Tùy dữ kiện đề bài mà chọn công thức diện tích S nhanh nhất:\n'
             '1) S = (1/2)a·h_a (biết đáy và đường cao).\n'
             '2) S = (1/2)ab·sin C = (1/2)bc·sin A = (1/2)ca·sin B (biết 2 cạnh và góc xen giữa).\n'
@@ -214,7 +214,7 @@ GRADE10_LESSONS = {
             'Bước 1: Nửa chu vi p = (5 + 7 + 8)/2 = 10.\n'
             'Bước 2: Theo Hê-rông: S = √[10(10 − 5)(10 − 7)(10 − 8)] = √(10·5·3·2) = √300 = 10√3.\n'
             'Bước 3: Từ S = p·r ⇒ r = S / p = 10√3 / 10 = √3.',
-            'Lỗi hay sai: Dùng chu vi C = a + b + c thay cho NỬA chu vi p = (a + b + c)/2 trong công thức Hê-rông và S = p·r.'
+            'Em thử kiểm tra p theo hai cách. Nhân đôi p phải ra chu vi. Ngoài ra, p phải lớn hơn cạnh dài nhất vì tổng hai cạnh kia lớn hơn cạnh ấy. Với ba cạnh 5, 7, 8 thì 2 × 10 = 20 và 10 > 8. Nếu p − 8 bằng 0 hoặc âm, em cần kiểm tra lại cả ba cạnh và phép tính.'
         ),
     ],
     'G10T06': [
@@ -228,9 +228,9 @@ GRADE10_LESSONS = {
             '• Trung điểm I của AB: IA⃗ + IB⃗ = 0⃗ và MA⃗ + MB⃗ = 2MI⃗ (với mọi M).\n'
             '• Trọng tâm G của ΔABC: GA⃗ + GB⃗ + GC⃗ = 0⃗ và MA⃗ + MB⃗ + MC⃗ = 3MG⃗.',
             'Ví dụ: Cho 4 điểm A, B, C, D bất kỳ. Chứng minh AB⃗ + CD⃗ = AD⃗ + CB⃗.\n'
-            'Bước 1: Chèn điểm D vào AB⃗ theo quy tắc 3 điểm: AB⃗ = AD⃗ + DB⃗.\n'
-            'Bước 2: Thay vào vế trái: VT = AD⃗ + DB⃗ + CD⃗ = AD⃗ + (CD⃗ + DB⃗).\n'
-            'Bước 3: Thu gọn CD⃗ + DB⃗ = CB⃗ ⇒ VT = AD⃗ + CB⃗ = VP (đpcm).',
+            'Bước 1: Đi từ A qua D tới B có cùng độ dời với đi thẳng từ A tới B. Vì thế AB⃗ = AD⃗ + DB⃗. Điểm D không cần nằm trên đoạn AB.\n'
+            'Bước 2: Đổi chỗ hai vectơ cuối trong tổng để ghép chặng từ C đến D với chặng từ D đến B. Vế trái bằng AD⃗ + DB⃗ + CD⃗ = AD⃗ + (CD⃗ + DB⃗).\n'
+            'Bước 3: CD⃗ + DB⃗ = CB⃗. Vậy vế trái bằng AD⃗ + CB⃗, đúng bằng vế phải.',
             'Lỗi hay sai: Nhầm quy tắc trừ OB⃗ − OA⃗ thành BA⃗ (nhớ: chữ cái sau của vectơ bị trừ đứng đầu: OB⃗ − OA⃗ = AB⃗).'
         ),
         (
@@ -297,7 +297,7 @@ GRADE10_LESSONS = {
             '• Khoảng cách giữa hai đường thẳng song song Δ₁, Δ₂: lấy 1 điểm bất kỳ M ∈ Δ₁ rồi tính d(M, Δ₂).',
             'Ví dụ: Tính khoảng cách từ gốc tọa độ O(0; 0) đến đường thẳng Δ: 4x − 3y + 10 = 0.\n'
             'Bước 1: Thay x₀ = 0, y₀ = 0 vào vế trái: |4(0) − 3(0) + 10| = 10.\n'
-            'Bước 2: Tính độ dài VTPT ở mẫu: √(4² + (−3)²) = √25 = 5.\n'
+            'Bước 2: Hai hệ số của x và y là 4 và −3. Vectơ pháp tuyến (4; −3) có độ dài √(4² + (−3)²) = 5. Đây là mẫu số.\n'
             'Bước 3: d(O, Δ) = 10 / 5 = 2.',
             'Lỗi hay sai: Quên dấu trị tuyệt đối nên ra khoảng cách âm, hoặc quên chia cho √(a² + b²), hoặc chưa đưa phương trình đường thẳng về vế phải bằng 0.'
         ),
@@ -510,8 +510,8 @@ GRADE10_LESSONS = {
             '• Biến cố A là một tập con của Ω; số kết quả thuận lợi cho A là n(A).\n'
             '• Công thức xác suất cổ điển: P(A) = n(A) / n(Ω).\n'
             'Tính chất cơ bản: 0 ≤ P(A) ≤ 1; P(∅) = 0 (biến cố không thể); P(Ω) = 1 (biến cố chắc chắn).',
-            'Ví dụ: Gieo đồng thời hai con xúc xắc cân đối. Tính xác suất để tổng số chấm hai mặt bằng 7.\n'
-            'Bước 1: Số phần tử không gian mẫu: n(Ω) = 6 × 6 = 36 (xét theo cặp có thứ tự (a; b)).\n'
+            'Ví dụ: Em gieo một xúc xắc đỏ và một xúc xắc xanh. Cả hai đều cân đối và kết quả độc lập với nhau. Xác suất để tổng số chấm bằng 7 là bao nhiêu?\n'
+            'Bước 1: Ghi số chấm của viên đỏ trước, viên xanh sau. Mỗi kết quả của viên đỏ đi với 6 kết quả của viên xanh. Có 6 × 6 = 36 cặp đồng khả năng.\n'
             'Bước 2: Liệt kê các cặp có tổng 7: (1;6), (2;5), (3;4), (4;3), (5;2), (6;1) ⇒ n(A) = 6.\n'
             'Bước 3: P(A) = 6 / 36 = 1/6.',
             'Lỗi hay sai: Coi cặp (2; 5) và (5; 2) là một kết quả duy nhất (làm mất tính đồng khả năng khi n(Ω) = 36)!'
@@ -770,10 +770,10 @@ GRADE11_LESSONS = {
             '• Tổng vô hạn: S = u₁ + u₂ + u₃ + ... = u₁ / (1 − q) (vì qⁿ → 0 khi n → +∞).\n'
             'Ứng dụng: Đổi số thập phân vô hạn tuần hoàn sang phân số, tính tổng quãng đường quả bóng nảy giảm dần, tổng diện tích các hình đồng dạng lồng nhau.',
             'Ví dụ: Một quả bóng thả rơi từ độ cao 4 m; mỗi lần chạm đất lại nảy lên bằng 1/2 độ cao trước đó. Tính tổng quãng đường bóng đi được cho đến khi dừng hẳn.\n'
-            'Bước 1: Quãng đường rơi lần đầu là 4 m. Sau đó mỗi nhịp bóng vừa nảy lên vừa rơi xuống tạo quãng đường: 2·(2) = 4 m; 2·(1) = 2 m; 2·(0,5) = 1 m; ...\n'
-            'Bước 2: Phần sau là CSN lùi vô hạn với u₁ = 4, q = 1/2 ⇒ S_sau = 4 / (1 − 1/2) = 8 m.\n'
+            'Bước 1: Bóng rơi 4 m đúng một lần. Sau đó bóng lên 2 m và xuống 2 m, tổng là 4 m. Lần tiếp theo lên 1 m và xuống 1 m, tổng là 2 m. Các đoạn cả lên lẫn xuống dài lần lượt 4 m, 2 m, 1 m, …\n'
+            'Bước 2: Các đoạn này tạo thành cấp số nhân có số hạng đầu 2 × 4 × 1/2 = 4 và công bội 1/2. Tổng của chúng bằng 4 : (1 − 1/2) = 8 m.\n'
             'Bước 3: Tổng quãng đường = 4 + 8 = 12 m.',
-            'Lỗi hay sai: Quên nhân đôi các đoạn nảy sau (bóng vừa đi LÊN rồi lại rơi XUỐNG cùng một độ cao!), hoặc áp dụng công thức u₁/(1 − q) khi |q| ≥ 1.'
+            'Lỗi hay sai: Đổi tỉ lệ nảy thì phải tính lại cả độ cao lần nảy đầu. Nếu tỉ lệ là 1/3, lần đầu bóng lên 4/3 m, rồi xuống 4/3 m. Tổng các đoạn sau lần rơi đầu là (8/3) : (1 − 1/3) = 4 m. Tính cả 4 m rơi đầu tiên mới được 8 m. Công thức tổng vô hạn chỉ áp dụng khi |q| < 1.'
         ),
     ],
     'G11T05': [
@@ -822,9 +822,9 @@ GRADE11_LESSONS = {
             '  - Đa thức/phân thức: phân tích tử và mẫu để rút gọn nhân tử chung (x − x₀).\n'
             '  - Có căn thức: nhân liên hợp ở tử hoặc mẫu để xuất hiện nhân tử (x − x₀) rồi rút gọn, sau đó mới thay x = x₀.',
             'Ví dụ: Tính lim_(x→2) (x² − 4) / (x − 2) và lim_(x→1) (√(x + 3) − 2) / (x − 1).\n'
-            'Bước 1: Thay x = 2 được 0/0. Phân tích tử: (x − 2)(x + 2) / (x − 2) = x + 2 ⇒ lim = 2 + 2 = 4.\n'
-            'Bước 2: Với giới hạn thứ hai, nhân liên hợp (√(x + 3) + 2): tử thành (x + 3) − 4 = x − 1.\n'
-            'Bước 3: Rút gọn (x − 1) còn 1 / (√(x + 3) + 2) ⇒ thay x = 1 được 1 / (2 + 2) = 1/4.',
+            'Bước 1: Tại x = 2, cả tử và mẫu đều bằng 0. Khi x gần 2 nhưng khác 2, ta chia được cả tử và mẫu cho x − 2. Vì x² − 4 = (x − 2)(x + 2), thương còn x + 2, tiến tới 4.\n'
+            'Bước 2: Với giới hạn thứ hai, nhân cả tử và mẫu với √(x + 3) + 2. Hiệu hai bình phương ở tử bằng (x + 3) − 4 = x − 1.\n'
+            'Bước 3: Với x khác 1, chia cả tử và mẫu cho x − 1. Biểu thức còn 1 / (√(x + 3) + 2). Khi x tiến tới 1, mẫu tiến tới 4 nên giới hạn bằng 1/4.',
             'Lỗi hay sai: Thay x = 2 vào mẫu ra 0 rồi kết luận ngay hàm không có giới hạn (khi tử cũng bằng 0 thì đó là điểm khuyết, vẫn tồn tại giới hạn hữu hạn!).'
         ),
         (
@@ -974,27 +974,27 @@ GRADE11_LESSONS = {
     ],
     'G11T10': [
         (
-            'Vận tốc trung bình vs Vận tốc tức thời v(t) = s′(t)',
-            'Cho chất điểm chuyển động có phương trình quãng đường (hoặc tọa độ) s = s(t):\n'
+            'Vận tốc trung bình và vận tốc tại một thời điểm',
+            'Chọn một chiều dương trên đường thẳng. Gọi s(t) là tọa độ của vật lúc t. Khi vật đi ngược chiều dương, tọa độ giảm dù quãng đường đã đi vẫn tăng.\n'
             '• Vận tốc trung bình trên khoảng [t₁; t₂]: v_tb = [s(t₂) − s(t₁)] / (t₂ − t₁).\n'
             '• Vận tốc tức thời tại thời điểm t₀: v(t₀) = s′(t₀) (đạo hàm bậc 1 của s theo t).\n'
-            '• Khi vật DỪNG LẠI (hoặc đổi chiều chuyển động): v(t) = s′(t) = 0.',
-            'Ví dụ: Một vật chuyển động với s(t) = t³ − 6t² + 9t (m, giây). Tìm vận tốc lúc t = 2s và thời điểm vật dừng lại.\n'
+            '• Vật dừng tức thời khi v(t) = 0. Để biết vật có đổi chiều hay không, so dấu của v trước và sau thời điểm đó.',
+            'Ví dụ: Một vật chuyển động trên đường thẳng. Sau t giây, tọa độ của vật là s(t) = t³ − 6t² + 9t mét. Tính vận tốc sau 2 giây. Vật dừng lại ở những thời điểm nào?\n'
             'Bước 1: Tính hàm vận tốc v(t) = s′(t) = 3t² − 12t + 9.\n'
-            'Bước 2: Lúc t = 2s: v(2) = 3(4) − 12(2) + 9 = −3 (m/s) (vật đang đi ngược chiều dương).\n'
+            'Bước 2: Thay t = 2 vào v(t), được v(2) = 3 × 4 − 12 × 2 + 9 = −3 m/s. Dấu âm cho biết vật đang đi ngược chiều dương. Tốc độ của vật là 3 m/s.\n'
             'Bước 3: Vật dừng lại khi v(t) = 0 ⇔ 3t² − 12t + 9 = 0 ⇔ t = 1s hoặc t = 3s.',
             'Lỗi hay sai: Giải s(t) = 0 khi đề hỏi "thời điểm vật dừng lại" (s(t) = 0 là vật ở gốc tọa độ, còn dừng lại phải là v(t) = s′(t) = 0!).'
         ),
         (
             'Gia tốc tức thời a(t) = v′(t) = s″(t) & Đọc chuyển động',
-            'Gia tốc tức thời là đạo hàm của vận tốc (tức đạo hàm cấp hai của quãng đường):\n'
+            'Khi vật chuyển động trên một đường thẳng, gọi s(t) là tọa độ tại thời điểm t. Gia tốc tức thời là đạo hàm của vận tốc.\n'
             '• a(t) = v′(t) = s″(t) (đơn vị m/s²).\n'
             '• Ý nghĩa dấu: Khi v(t) và a(t) cùng dấu thì vật chạy NHANH DẦN; khi v(t) và a(t) trái dấu thì vật chạy CHẬM DẦN.\n'
             '• Trong chuyển động ném thẳng đứng h(t) = h₀ + v₀t − (1/2)gt²: vật đạt độ cao cực đại khi v(t) = h′(t) = 0.',
-            'Ví dụ: Một ô tô đang chạy thì đạp phanh, quãng đường đi thêm là s(t) = 20t − 2t² (m). Hỏi sau bao lâu xe dừng hẳn và gia tốc lúc phanh là bao nhiêu?\n'
+            'Ví dụ: Người lái ô tô đạp phanh. Tính từ lúc đạp phanh đến khi xe dừng, quãng đường xe đi thêm sau t giây là s(t) = 20t − 2t² (m). Hỏi sau bao lâu xe dừng hẳn và gia tốc lúc phanh là bao nhiêu?\n'
             'Bước 1: Vận tốc v(t) = s′(t) = 20 − 4t.\n'
             'Bước 2: Xe dừng khi v(t) = 0 ⇔ 20 − 4t = 0 ⇔ t = 5 giây.\n'
-            'Bước 3: Gia tốc a(t) = v′(t) = −4 m/s² (dấu âm chứng tỏ chuyển động chậm dần đều).',
+            'Bước 3: Gia tốc a(t) = v′(t) = −4 m/s². Trước khi dừng, vận tốc dương và gia tốc âm. Xe chậm dần đều vì cứ sau một giây, tốc độ giảm 4 m/s.',
             'Lỗi hay sai: Quên ghi đơn vị m/s (vận tốc) và m/s² (gia tốc), hoặc kết luận xe đi được s(5) mà quên thay t = 5 vào s(t).'
         ),
         (
@@ -1411,9 +1411,9 @@ GRADE12_LESSONS = {
             '• Doanh thu R(x) = x · p(x) (số lượng × giá bán đơn vị).\n'
             '• Lợi nhuận P(x) = R(x) − C(x) (Doanh thu trừ Tổng chi phí).\n'
             '• Chi phí trung bình mỗi sản phẩm: C̄(x) = C(x) / x.\n'
-            'Lưu ý đặc biệt với BIẾN NGUYÊN: Nếu đạo hàm cho điểm cực trị liên tục x₀ không nguyên (ví dụ x₀ = 7,75 sản phẩm), bắt buộc phải tính và so sánh HAI SỐ NGUYÊN KỀ NÓ là x = 7 và x = 8!',
+            'Số sản phẩm phải là số nguyên. Nếu lợi nhuận tăng đến x = 7,75 rồi giảm trên phần còn lại của miền xét, chỉ cần so sánh 7 và 8 sản phẩm khi cả hai đều hợp lệ. Nếu hàm đổi chiều nhiều lần, hãy xét các số nguyên gần từng điểm đổi chiều và cả hai đầu miền.',
             'Ví dụ: Lợi nhuận khi bán x sản phẩm (x nguyên, 0 ≤ x ≤ 12) là P(x) = −2x² + 31x − 40 (triệu đồng). Tìm x để lợi nhuận lớn nhất.\n'
-            'Bước 1: P′(x) = −4x + 31 = 0 ⇔ x = 7,75.\n'
+            'Bước 1: P′(x) = −4x + 31 = 0 khi x = 7,75. Đạo hàm dương ở bên trái và âm ở bên phải điểm này nên lợi nhuận tăng rồi giảm.\n'
             'Bước 2: Vì x phải là số nguyên nên kiểm tra 2 số nguyên kề 7,75 là x = 7 và x = 8:\n'
             '  P(7) = −2(49) + 217 − 40 = 79;   P(8) = −2(64) + 248 − 40 = 80.\n'
             'Bước 3: Vậy bán x = 8 sản phẩm cho lợi nhuận tối đa 80 triệu đồng.',
@@ -1525,7 +1525,7 @@ GRADE12_LESSONS = {
             '  - Góc giữa 2 đường thẳng: cos(d₁, d₂) = |u₁⃗·u₂⃗| / (|u₁⃗|·|u₂⃗|).\n'
             '  - Góc giữa ĐƯỜNG THẲNG và MẶT PHẲNG: SIN(d, (P)) = |u_d⃗·n_P⃗| / (|u_d⃗|·|n_P⃗|) (dùng SIN vì n_P⃗ vuông góc (P)!).',
             'Ví dụ: Tính góc giữa đường thẳng d có vectơ chỉ phương u⃗ = (1; 0; 1) và mặt phẳng (P): x + y − 2 = 0.\n'
-            'Bước 1: Đọc vectơ pháp tuyến n_P⃗ = (1; 1; 0).\n'
+            'Bước 1: Viết đủ ba biến, ta có 1x + 1y + 0z − 2 = 0. Lấy các hệ số của x, y, z được vectơ pháp tuyến n_P⃗ = (1; 1; 0). Số −2 là hằng số, không phải hệ số của z.\n'
             'Bước 2: Dùng công thức SIN: sin φ = |1·1 + 0·1 + 1·0| / (√2 · √2) = 1/2.\n'
             'Bước 3: Suy ra góc φ = 30°.',
             'Lỗi hay sai: Dùng COS thay cho SIN khi tính góc giữa đường thẳng và mặt phẳng (ra 60° thay vì 30°).'
@@ -1673,10 +1673,10 @@ GRADE12_LESSONS = {
             'Ý nghĩa: R dễ bị ảnh hưởng bởi giá trị ngoại lệ; còn Δ_Q đo độ phân tán của 50% dữ liệu ở giữa nên ổn định và tin cậy hơn.',
             'Ví dụ: Thời gian hoàn thành bài (phút) của 20 học sinh: [10; 15): 4; [15; 20): 6; [20; 25): 6; [25; 30): 4. Tính khoảng biến thiên R và khoảng tứ phân vị Δ_Q.\n'
             'Bước 1: Khoảng biến thiên R = 30 − 10 = 20 (phút).\n'
-            'Bước 2: n/4 = 5 ∈ nhóm [15; 20) (tích lũy trước C = 4, nₘ = 6) ⇒ Q₁ = 15 + [(5 − 4)/6]·5 = 15,83.\n'
-            'Bước 3: 3n/4 = 15 ∈ nhóm [20; 25) (C = 10, nₘ = 6) ⇒ Q₃ = 20 + [(15 − 10)/6]·5 = 24,17.\n'
-            'Kết luận: Δ_Q = Q₃ − Q₁ ≈ 24,17 − 15,83 = 8,34 (phút).',
-            'Lỗi hay sai: Lấy trung điểm nhóm cuối trừ trung điểm nhóm đầu làm khoảng biến thiên R (theo SGK mới, R lấy ĐẦU MÚT PHẢI nhóm cuối trừ ĐẦU MÚT TRÁI nhóm đầu!).'
+            'Bước 2: Vị trí n/4 = 5 thuộc nhóm [15; 20) vì nhóm đầu chỉ có 4 bạn. Q₁ = 15 + [(5 − 4)/6] × 5 = 95/6 phút.\n'
+            'Bước 3: Vị trí 3n/4 = 15 thuộc nhóm [20; 25) vì hai nhóm trước có 10 bạn và nhóm này có 6 bạn. Q₃ = 20 + [(15 − 10)/6] × 5 = 145/6 phút.\n'
+            'Kết luận: Giữ nguyên phân số đến phép trừ cuối cùng. Δ_Q = Q₃ − Q₁ = (145 − 95)/6 = 25/3 ≈ 8,33 phút.',
+            'Với R, lấy hai đầu ngoài cùng là 30 và 10. Với Q₁, Q₃, đếm xem có bao nhiêu bạn ở các nhóm trước. Nếu vị trí cần tìm đúng vào cuối một nhóm, em đã đi hết nhóm đó. Ví dụ, nhóm đầu từ 10 đến dưới 15 phút có 4 bạn. Ở vị trí thứ 4, công thức cho 10 + (4 − 0) : 4 × 5 = 15 phút. Đây là mốc ước lượng từ bảng, em chưa biết thời gian chính xác của từng bạn.'
         ),
         (
             'Phương sai (s²) và Độ lệch chuẩn (s) của mẫu ghép nhóm',

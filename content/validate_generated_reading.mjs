@@ -6,17 +6,89 @@ import {generateEnglishBankExam} from '../dist/english-exam-gen.js';
 import {generateTopicQuickCheck, topicQuickCheckCount} from '../dist/topic-quick-checks.js';
 import {answerCorrect} from '../dist/course-core.js';
 import {solutionText, reviewFields} from '../dist/question-reading.js';
+import {questionPicture} from '../dist/question-pictures.js';
 import {course} from '../dist/course-data.js';
 import {allGrades} from '../dist/all-grades-data.js';
 import {englishCourse} from '../dist/english-data.js';
 
 const totals = {};
+const covered = new Set();
+const illustrated = [
+  [/^Lan viết các số lẻ từ 1 vào bảng/, 'zigzag'],
+  [/^Bốn ghế đặt quanh/, 'seats'],
+  [/^Một người đi bộ từ A lên đỉnh dốc B/, 'hill'],
+  [/^Một xe máy đi từ A với vận tốc .*một ô tô xuất phát/, 'groups'],
+  [/^Trên bàn cờ ô vuông [34] × /, 'kings'],
+  [/^Mỗi hạt trên dây được ghi một số/, 'groups'],
+  [/^Một tháp gạch xếp /, 'stairs'],
+  [/^Một đoàn tàu .*cây cầu/, 'bridge'],
+  [/^Ba chuông cùng reo/, 'clock'],
+  [/^Hai đèn vừa cùng chớp/, 'clock'],
+  [/^Lan có một số nhãn vở\. Lần đầu/, 'flow'],
+  [/^Buổi sáng cửa hàng bán 1\//, 'grid'],
+  [/^Một khối có \d+ bạn thích Toán/, 'sets'],
+];
+function inspectIllustration(q,stats){
+  const html=questionPicture(q),worked=questionPicture(q,true);
+  if(q.listen || q.listeningOnly)assert.equal(html,'',q.id);
+  if(html)stats.sketches++;
+  if(q.image&&!q.image.includes('assets/english-grades/')){
+    stats.images++;
+    assert.equal(html,'',q.id);
+  }
+  assert.doesNotMatch(html+worked,/undefined|\bNaN\b|\[object Object\]|\$\{/,q.id);
+  if(!q.mathBankExam)return;
+  for(const [pattern,kind] of illustrated){
+    if(!pattern.test(q.prompt))continue;
+    covered.add(pattern);
+    assert.ok(html.includes(`data-sketch="${kind}"`),q.id+' '+q.prompt);
+  }
+  const s=q.prompt;
+  assert.doesNotMatch(s+q.solution,/\d+[.,]\d{7,}/,q.id);
+  if(q.grade<=5)assert.doesNotMatch(s,/(?:^|[\s(])[-−]\d+/u,q.id);
+  let m;
+  if((m=s.match(/^Lan có một số nhãn vở.*thêm (\d+) nhãn.*còn (\d+) nhãn/))){
+    assert.ok(+m[2]>0&&answerCorrect(q,[String(2*(+m[1]+ +m[2]))]),q.id);
+  }
+  if((m=s.match(/^Buổi sáng cửa hàng bán 1\/(\d+).*thêm (\d+) kg.*còn (\d+) kg/))){
+    const original=(+m[2]+ +m[3])*m[1]/(m[1]-1);
+    assert.ok(+m[3]>0&&Number.isInteger(original)&&answerCorrect(q,[String(original)]),q.id);
+  }
+  if((m=s.match(/^Một xe máy đi từ A với vận tốc (\d+) km\/h\. Sau (\d+) phút, một ô tô .*vận tốc (\d+) km\/h/))){
+    const [,v1,min,v2]=m.map(Number), ac=v1*min*v2/(60*(v2-v1));
+    const cd=+q.answers[0];
+    assert.ok(Math.abs(ac/v1-(ac+2*cd)/v2)<1e-9,q.id);
+  }
+  if((m=s.match(/^Lan viết các số lẻ .*Số (\d+) nằm ở hàng/)))assert.ok(answerCorrect(q,[String(Math.ceil((+m[1]+1)/8))]),q.id);
+  if(!q.image?.startsWith('data:image/svg+xml'))return;
+  const svg=decodeURIComponent(q.image.slice(q.image.indexOf(',')+1));
+  assert.doesNotMatch(svg,/undefined|\bNaN\b|\$\{/,q.id);
+  if((m=s.match(/hai góc kề bù.*Một góc bằng (\d+)°/u))){
+    const ray=svg.match(/<line x1="160" y1="146" x2="([\d.]+)" y2="([\d.]+)"/);
+    assert.ok(ray,q.id);
+    const degrees=Math.atan2(146-ray[2],ray[1]-160)*180/Math.PI;
+    assert.ok(Math.abs(degrees-m[1])<0.01&&answerCorrect(q,[String(180-m[1])]),q.id);
+  }
+  if((m=s.match(/^Xếp (\d+) khối lập phương cạnh .*thành một hàng/)))assert.equal((svg.match(/<rect /g)||[]).length,+m[1],q.id);
+  if((m=s.match(/^Cho (\d+) điểm trên đường thẳng/)))assert.equal((svg.match(/<circle /g)||[]).length,+m[1],q.id);
+  if((m=s.match(/^Một hình vuông cạnh (\d+) cm .*bỏ một ô ở hàng trên/)))assert.equal((svg.match(/<rect /g)||[]).length,m[1]**2,q.id);
+  if(/tứ giác (?:BMNC|AEGD)|tam giác DNP/.test(s)){
+    const areas=[...svg.matchAll(/<polygon points="([^"]+)"/g)].map(([,list])=>{
+      const pts=list.split(' ').map(p=>p.split(',').map(Number));
+      return Math.abs(pts.reduce((a,[x,y],i)=>{const [u,v]=pts[(i+1)%pts.length];return a+x*v-y*u;},0))/2;
+    });
+    const total=Number(s.match(/diện tích (?:bằng )?(\d+) cm²/)[1]);
+    const fraction=areas.at(-1)/(areas.length===1?208*124:areas[0]);
+    assert.ok(Math.abs(fraction*total-Number(q.answers[0]))<1e-8,`${q.id} shaded area ${s}`);
+  }
+}
 function checkPaper(kind, bank, paper) {
-  const stats = totals[kind] ??= {papers:0, questions:0};
+  const stats = totals[kind] ??= {papers:0, questions:0, sketches:0, images:0};
   stats.papers++;
   assert.ok(paper.ids.length, `${kind} empty paper`);
   for (const id of paper.ids) {
     const q = bank[id];
+    inspectIllustration(q,stats);
     const explanation = solutionText(q);
     // Pairing a row with a second copy is different from undoing successive operations.
     if (/^Tính tổng (các số tự nhiên liên tiếp|tất cả các số lẻ) từ 1 đến |^Một tháp gạch xếp /u.test(q.prompt)) {
@@ -61,4 +133,5 @@ assert.ok(totals.quick.papers >= 2450);
 assert.equal(totals.math.papers, 24000);
 assert.equal(totals.english.papers, 18000);
 assert.ok(totals.quick.questions >= 14700 && totals.math.questions >= 336000 && totals.english.questions >= 256500);
+for(const [rx] of illustrated)assert.ok(covered.has(rx),'Missing generated family '+rx);
 console.table(totals);

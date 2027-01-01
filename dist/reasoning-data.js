@@ -3,17 +3,17 @@ export const skillsByGrade = {};
 function skill(grade, name, signal, example, lines, kind = 'answer') {
   const items = lines.trim().split('\n').map(line => {
     const [prompt, answer, solution] = line.split('|');
-    return {prompt, answer, solution};
+    return {prompt, answer, solution:solution.replaceAll('\\n','\n')};
   });
   (skillsByGrade[grade] ??= []).push({name, signal, example, items, kind});
 }
 
 skill(1,'Tìm nhóm lặp','Chỉ tay vào từng vật. Tìm nhóm ngắn nhất xuất hiện lại rồi đọc thêm một vòng.','Đỏ, xanh, đỏ, xanh gồm những cặp đỏ – xanh. Vật thứ năm bắt đầu cặp mới.',`
 ● ▲ ● ▲ … Hình tiếp theo có mấy góc? (Hình tròn có 0 góc.)|0|Sau mỗi tam giác lại đến hình tròn.
-Lan vỗ tay 2 lần rồi giậm chân 1 lần. Lan làm như vậy 2 vòng. Lan vỗ tay tất cả mấy lần?|4|Mỗi vòng có 2 tiếng vỗ nên hai vòng có 4.
+Lan vỗ tay 2 lần rồi giậm chân 1 lần. Lan làm lại y như thế một lần nữa. Lan vỗ tay tất cả mấy lần?|4|Mỗi vòng có 2 tiếng vỗ nên hai vòng có 4.
 Mai xâu 2 hạt đỏ rồi 1 hạt xanh. Mai cứ lặp lại như thế. Trong 8 hạt đầu có mấy hạt đỏ?|6|Hai nhóm đủ có 4 hạt đỏ. Hai hạt tiếp đều đỏ.
-Trên dây, cứ 1 hình sao rồi đến 2 hình trăng. Đếm từ đầu dây. Sau vị trí số 6, hình trăng đầu tiên ở vị trí nào?|8|Vị trí 7 bắt đầu vòng mới bằng sao. Vị trí 8 mới là trăng.
-Đèn nháy 1 lần ngắn rồi 2 lần dài, lặp lại. Trong 7 lần nháy đầu có mấy lần dài?|4|Hai vòng có 4 lần dài. Lần thứ 7 ngắn.`)
+Mai treo 1 ngôi sao rồi 2 mặt trăng. Mai cứ treo như thế từ trái sang phải. Sau hình thứ 6, mặt trăng tiếp theo là hình thứ mấy?|8|Vị trí 7 bắt đầu vòng mới bằng sao. Vị trí 8 mới là trăng.
+Đèn chớp một lần ngắn, rồi hai lần dài. Đèn cứ chớp như thế. Trong 7 lần đầu có mấy lần chớp dài?|4|Hai vòng có 4 lần dài. Lần thứ 7 ngắn.`)
 skill(1,'Tìm phần bị che','Nhìn tổng số rồi lấy đi phần nhìn thấy. Đếm gộp lại để kiểm tra.','Có 7 hạt, thấy 5. Đếm tiếp 6, 7 nên có 2 hạt bị che.',`
 Có 5 quả cam. Em thấy 3 quả ở ngoài giỏ. Trong giỏ còn mấy quả cam?|2|3 thêm 2 bằng 5.
 Hai tay có tất cả 9 viên sỏi. Tay trái có 4 viên. Tay phải có mấy viên?|5|9 trừ 4 bằng 5.
@@ -24,12 +24,12 @@ skill(2,'Lần ngược hành động','Bắt đầu ở số cuối. Đọc cá
 Mai được tặng thêm 4 nhãn vở thì có 10 nhãn. Trước đó Mai có mấy nhãn vở?|6|10 − 4 = 6.
 Bình cho bạn 5 viên bi rồi được tặng thêm 2 viên. Bây giờ Bình có 12 viên. Lúc đầu Bình có mấy viên bi?|15|12 − 2 + 5 = 15.
 Từ một số, An cộng 6 rồi bớt một chục được 18. Số đầu là bao nhiêu?|22|Một chục là 10. Đi ngược từ 18 được 28 rồi 22.
-Hai bạn cùng kết thúc ở ô 15. Mai đi tới 4 ô. Hà lùi 3 ô. Hai ô xuất phát cách nhau mấy bước?|7|Mai ở 11, Hà ở 18. Hai ô cách 7 bước.
+Các ô được đánh số từ trái sang phải. Mai đi sang phải 4 ô, Hà đi sang trái 3 ô. Cả hai dừng ở ô 15. Hai ô xuất phát cách nhau mấy bước?|7|Mai ở 11, Hà ở 18. Hai ô cách 7 bước.
 Sau khi 3 bạn ra về và 7 bạn đến, sân có 20 bạn. Lúc đầu có mấy bạn?|16|Trước khi 7 bạn đến có 13 bạn, trước khi 3 bạn về có 16.`)
 skill(2,'Ghép đủ các cặp','Giữ một lựa chọn ở nhóm đầu. Ghép lần lượt với mọi lựa chọn được phép ở nhóm sau.','Có áo đỏ và xanh, mỗi áo phối với quần đen hoặc trắng. Đếm từng áo được 2 + 2 = 4 bộ.',`
 Gấu bông có 3 chiếc mũ khác nhau. Em có mấy cách chọn một chiếc mũ cho gấu?|3|Mỗi mũ cho một cách.
 Quầy có 2 loại bánh và 3 loại nước uống. Em chọn một loại bánh và một loại nước uống. Có mấy cách chọn?|6|Mỗi bánh có 3 cách ghép.
-Có 3 xe và 2 cờ khác màu. Xe đỏ chỉ được mang cờ vàng, hai xe kia mang cờ nào cũng được. Có mấy cặp?|5|Theo từng xe có 1 + 2 + 2 cặp.
+Có 3 xe màu đỏ, trắng, đen và 2 lá cờ màu vàng, xanh. Em chọn 1 xe và 1 cờ. Xe đỏ chỉ được mang cờ vàng. Hai xe kia có thể mang một trong hai lá cờ. Có mấy cách chọn?|5|Theo từng xe có 1 + 2 + 2 cặp.
 Có áo đỏ, xanh, vàng và mũ đỏ, xanh. Áo và mũ phải khác màu. Có mấy bộ?|4|Áo đỏ có 1 lựa chọn, xanh có 1, vàng có 2.
 Phòng có 3 cửa. Em đi vào bằng một cửa rồi đi ra bằng một cửa khác. Có mấy cách chọn cửa vào và cửa ra?|6|Mỗi cửa vào còn đúng 2 cửa ra.`, 'cases')
 skill(3,'Tách hình để đếm','Chia hình thành các hàng hoặc mảnh không chồng nhau rồi cộng. Có thể đếm hình bao ngoài rồi trừ lỗ.','Bảng 3 hàng, mỗi hàng 4 ô, khuyết 2 ô thì còn 12 − 2 = 10 ô.',`
@@ -37,7 +37,7 @@ Có 2 hàng gạch, mỗi hàng 5 viên. Cả hai hàng có bao nhiêu viên g�
 Sân được chia thành 4 hàng, mỗi hàng 6 ô. Người ta lát gạch tất cả các ô trừ 3 ô để trồng cây. Có bao nhiêu ô được lát gạch?|21|24 − 3 = 21.
 Một bảng có 5 hàng và 5 cột. Em tô màu các ô nằm sát mép bảng. Có tất cả bao nhiêu ô được tô màu?|16|Bỏ vùng giữa 3 × 3 khỏi 25 ô.
 Trong bảng 4 hàng 7 cột, tô hàng đầu, hàng cuối và cột đầu. Mấy ô khác nhau được tô?|16|Hai hàng có 14 ô. Cột đầu chỉ thêm 2 ô giữa.
-Vườn 6 hàng, mỗi hàng 5 cây. Chỉ hái cây ngoài rìa. Có mấy cây ở phía trong?|12|Bỏ hai hàng mép và hai cột mép. Còn 4 × 3 cây.`, 'cases')
+Vườn có 6 hàng, mỗi hàng 5 cây. Các cây thẳng hàng, thẳng cột. Bỏ qua hàng đầu, hàng cuối và hai cột ngoài cùng. Còn mấy cây ở phía trong?|12|Bỏ hai hàng mép và hai cột mép. Còn 4 × 3 cây.`, 'cases')
 skill(3,'Xét các khả năng','Chọn một đại lượng để thử theo thứ tự. Kiểm từng khả năng bằng điều kiện còn lại.','Túi có 3 đồng, mỗi đồng trị giá 1 hoặc 2 điểm. Muốn được 5 điểm phải có hai đồng 2 điểm.',`
 Một con xúc xắc có 6 mặt, ghi các số từ 1 đến 6. Có mấy mặt ghi số lớn hơn 4?|2|Có 5 và 6.
 Từ 1 đến 12 có mấy số vừa chẵn vừa lớn hơn 5?|4|6, 8, 10, 12.
@@ -56,7 +56,7 @@ skill(4, "Đọc quan hệ trong hình", "Dùng khi các hình vuông hoặc hì
 Hình vuông cạnh 4 cm có chu vi mấy cm?|16|Có bốn cạnh dài 4.
 Ghép sát 3 hình vuông cạnh 2 cm thành một hàng. Chu vi hình chữ nhật mới là mấy cm?|16|Hình mới dài 6 và rộng 2.
 Hai hình vuông bằng nhau ghép trọn một cạnh thành hình chữ nhật chu vi 30 cm. Một hình vuông có diện tích mấy cm²?|25|Chu vi mới gồm 6 cạnh nhỏ. Cạnh nhỏ là 5.
-Một nền 6 × 6 ô. Bỏ một ô vuông đơn vị ở giữa cạnh trên, không phải ô góc. Chu vi tăng mấy cạnh đơn vị?|2|Mất một cạnh ngoài, lộ thêm ba cạnh.
+Một tấm bìa vuông chia thành 6 hàng, mỗi hàng 6 ô vuông. Cắt bỏ ô thứ 3 từ trái sang ở hàng trên cùng. Đường bao quanh tấm bìa dài thêm bằng mấy cạnh ô vuông?|2|Mất một cạnh ngoài, lộ thêm ba cạnh.
 Hai vườn vuông cạnh 5 m chung trọn một cạnh. Rào quanh cả hai và chừa một cổng rộng 2 m. Cần mấy mét rào?|28|Bao ngoài dài 30 m, trừ 2 m cổng.
 `)
 skill(5, "Đếm theo điểm đổi quy luật", "Dùng khi đếm số lượng mà quy tắc tính BỊ THAY ĐỔI giữa chừng (ví dụ: đánh số trang 1–9 chỉ cần 1 chữ số mỗi trang, nhưng từ trang 10 trở đi cần 2 chữ số mỗi trang). Ta tách riêng từng đoạn có cùng quy tắc, tính từng đoạn rồi cộng lại.", "Ví dụ 1 (Đánh số trang sách): Từ trang 1 đến trang 12 cần bao nhiêu chữ số?\n• Đoạn 1 (trang 1–9): 9 trang × 1 chữ số = 9 chữ số.\n• Đoạn 2 (trang 10–12): (12 − 10 + 1) = 3 trang × 2 chữ số = 6 chữ số.\n• Tổng cộng: 9 + 6 = 15 chữ số.\n\nVí dụ 2 (Cước taxi bậc thang): 2 km đầu giá 15 nghìn/km, từ km thứ 3 giá 10 nghìn/km. Đi 5 km hết bao nhiêu?\n• Đoạn 1 (2 km đầu): 2 × 15 = 30 nghìn.\n• Đoạn 2 (3 km sau): 3 × 10 = 30 nghìn.\n• Tổng cộng: 30 + 30 = 60 nghìn.\n\nVí dụ 3 (Gắn đèn cầu): 3 nhịp đầu mỗi nhịp 2 đèn, 4 nhịp sau mỗi nhịp 3 đèn → 3×2 + 4×3 = 18 đèn.", `
@@ -73,12 +73,12 @@ A, B, C là ba chữ số khác nhau lấy từ 1, 2, 3. A lớn hơn B, C lẻ,
 Một khoá là số từ 10 đến 39. Hai chữ số khác nhau, tổng là 6 và hàng đơn vị chẵn. Mã là bao nhiêu?|24|Các số có tổng 6 là 15, 24, 33. Chỉ 24 đạt đủ điều kiện.
 Ba đội nhận ba giải 1, 2, 3. Đội Sen đứng trước Trúc, Trúc đứng trước Mai. Tổng số thứ hạng của Sen và Mai là bao nhiêu?|4|Thứ tự bắt buộc là Sen, Trúc, Mai. Cộng 1 và 3.
 `)
-skill(6, "Tìm chu kỳ chung", "Liệt kê vài mốc của từng nhịp. Tìm lần trùng dương đầu tiên rồi lặp theo khoảng đó.", "Hai chuông cách 4 và 6 phút cùng reo lúc đầu. Các mốc 4, 8, 12 và 6, 12 gặp ở 12.", `
-Đèn nháy mỗi 3 giây từ giây 0. Lần nháy kế sau giây 9 ở giây mấy?|12|9 + 3 = 12.
-Máy thứ nhất phát tín hiệu mỗi 6 phút, máy thứ hai mỗi 8 phút. Hai máy vừa phát tín hiệu cùng lúc. Sau ít nhất bao nhiêu phút hai máy lại cùng phát tín hiệu?|24|24 là bội chung dương nhỏ nhất.
-Hai chuông cùng reo lúc 0 rồi cách 4 và 10 phút. Trong 60 phút tiếp theo, kể cả phút 60, chúng trùng mấy lần?|3|Trùng ở 20, 40 và 60.
-Xe A đến từ phút 2 mỗi 6 phút. Xe B đến từ phút 5 mỗi 9 phút. Lần đầu cùng đến là phút mấy?|14|Dãy A là 2, 8, 14. Dãy B là 5, 14.
-Một con dấu lặp màu theo vòng 3 ô và biểu tượng theo vòng 5 ô. Ô 1 có đúng cặp ban đầu. Ô kế tiếp có cặp ấy ở vị trí mấy nếu mỗi màu và mỗi biểu tượng chỉ xuất hiện một lần trong vòng riêng?|16|Sau 15 bước cả hai quay lại, nên là ô 16.
+skill(6, "Tìm chu kỳ chung", "Khi hai việc cứ lặp đi lặp lại, em hãy ghi riêng những lúc mỗi việc xảy ra. Tìm số đầu tiên có ở cả hai hàng mà đề cho phép tính.", "Hai chuông vừa cùng reo. Chuông A reo lại sau 4, 8, 12 phút. Chuông B reo lại sau 6, 12 phút. Số 12 xuất hiện ở cả hai hàng lần đầu, nên sau 12 phút hai chuông lại cùng reo.", `
+Một đèn chớp sáng ở giây 0. Cứ sau 3 giây, đèn lại chớp một lần. Đèn vừa chớp ở giây thứ 9. Lần chớp tiếp theo là ở giây thứ mấy?|12|Đèn chớp ở các giây 0, 3, 6, 9. Đợi thêm 3 giây kể từ giây thứ 9, ta đến giây thứ 9 + 3 = 12.
+Hai máy vừa cùng phát tín hiệu. Cứ sau 6 phút, máy A lại phát một lần. Cứ sau 8 phút, máy B lại phát một lần. Phải chờ ít nhất bao nhiêu phút để cả hai cùng phát tiếp?|24|Máy A phát lại sau 6, 12, 18, 24 phút. Máy B phát lại sau 8, 16, 24 phút. Số đầu tiên ở cả hai hàng là 24, nên phải chờ 24 phút.
+Hai chuông vừa cùng reo. Chuông A cứ 4 phút reo một lần. Chuông B cứ 10 phút reo một lần. Trong 60 phút tới, hai chuông sẽ cùng reo mấy lần? Bỏ qua lúc bắt đầu và tính cả phút thứ 60.|3|Chuông B reo vào các phút 10, 20, 30, 40, 50, 60. Muốn A cũng reo thì số phút chờ phải chia hết cho 4. Chỉ có 20, 40 và 60 thỏa mãn, nên có 3 lần.
+Ở cùng một bến, xe tuyến A đến lần đầu vào phút thứ 2, rồi cứ 6 phút lại có một chuyến. Xe tuyến B đến lần đầu vào phút thứ 5, rồi cứ 9 phút lại có một chuyến. Lần đầu hai tuyến có xe đến cùng lúc là phút thứ mấy?|14|Bắt đầu ở 2 rồi cộng 6, ta được các phút 2, 8, 14 của tuyến A. Bắt đầu ở 5 rồi cộng 9, ta được các phút 5, 14 của tuyến B. Phút thứ 5 chưa có xe A đến, nên phút thứ 14 là lần đầu cả hai cùng đến.
+Mai in một hình màu vào mỗi ô trên dải giấy, từ trái sang phải. Màu lần lượt là đỏ, xanh dương, vàng, rồi lặp lại từ màu đỏ. Hình lần lượt là ngôi sao, hình tròn, tam giác, hình vuông, trái tim, rồi lặp lại từ ngôi sao. Ô số 1 có ngôi sao đỏ. Sau ô số 1, ô đầu tiên có ngôi sao đỏ là ô số mấy?|16|Bước 1: Ô 4 là hình vuông đỏ. Ô 6 là ngôi sao vàng. Cả hai đều chỉ đúng một phần.\\nBước 2: Sau ô 1, màu đỏ xuất hiện ở ô 4, 7, 10, 13, 16… Ngôi sao xuất hiện ở ô 6, 11, 16…\\nBước 3: Số đầu tiên có trong cả hai hàng là 16. Từ ô 1 đi thêm 15 bước thì tới ô 1 + 15 = 16.\\nĐáp số: Ô 16.
 `)
 skill(6, "Kiểm tra mệnh đề bằng phản ví dụ", "Với lời khẳng định về mọi trường hợp, hãy tìm một trường hợp đúng điều kiện nhưng sai kết luận. Hãy kiểm tra điều kiện trước khi xét kết luận.", "Số 2 chỉ có hai ước dương là 1 và 2 nên là số nguyên tố. Vì 2 chẵn, câu “Mọi số nguyên tố đều lẻ” sai.", `
 Số chẵn dương nhỏ nhất là bao nhiêu?|2|0 chẵn nhưng không dương. Số 1 lẻ. Số tiếp theo là 2, vừa dương vừa chia hết cho 2.
@@ -91,12 +91,12 @@ skill(7, "Kiểm tra tỉ lệ", "Xác định đại lượng cố định. So 
 Mua 4 chai nước cùng giá hết 28 nghìn đồng. Mỗi chai giá bao nhiêu nghìn đồng?|7|28 : 4 = 7.
 Một xe đi đều hết quãng đường trong 6 giờ. Nếu vận tốc tăng gấp 3 lần, xe đi hết quãng đường đó trong bao nhiêu giờ?|2|Tích vận tốc và thời gian giữ nguyên.
 Phí giao hàng gồm 12 nghìn đồng cố định và 5 nghìn đồng cho mỗi ki-lô-mét. Giao hàng cách 6 km hết bao nhiêu nghìn đồng?|42|12 + 5 × 6 = 42.
-3 thợ làm đều trong 8 giờ xong việc. Sau 2 giờ có thêm 3 thợ cùng năng suất. Tổng thời gian từ đầu là mấy giờ?|5|Còn 18 giờ công. 6 thợ làm 3 giờ nữa.
+Nếu chỉ có 3 người thợ, họ cần 8 giờ để làm xong việc. Thực tế, sau khi 3 người làm được 2 giờ thì có thêm 3 người cùng làm. Mọi người làm nhanh như nhau. Tính từ lúc bắt đầu, mất mấy giờ để xong việc?|5|Nếu giữ nguyên 3 thợ, họ còn phải làm 8 − 2 = 6 giờ. Nay số người tăng gấp đôi nên cùng phần việc đó chỉ cần 6 : 2 = 3 giờ. Tính cả 2 giờ đầu, tổng thời gian là 2 + 3 = 5 giờ.
 Một ảnh rộng 12 cm, cao 8 cm. Phóng đều đến khi chiều cao tăng thêm 4 cm. Chiều rộng tăng mấy cm?|6|Tỉ số mới/cũ là 12/8. Chiều rộng mới 18.
 `)
 skill(7, "Cân bằng tổng để suy giá trị thiếu", "Đổi trung bình thành tổng. Khi thay một số, tính phần tổng tăng hoặc giảm.", "Ba số trung bình 7 có tổng 21. Biết hai số là 6 và 8 thì số còn lại là 7.", `
 Trung bình của 4 và 10 là bao nhiêu?|7|(4 + 10) : 2 = 7.
-Thời gian trung bình của 5 lượt chạy là 8 phút mỗi lượt. Bốn lượt đầu hết 31 phút. Lượt cuối mất bao nhiêu phút?|9|40 − 31 = 9.
+Thời gian trung bình của 5 lượt chạy là 8 phút mỗi lượt. Bốn lượt đầu hết 31 phút. Lượt cuối mất bao nhiêu phút?|9|Trung bình mỗi lượt mất 8 phút nên cả 5 lượt mất 8 × 5 = 40 phút. Trừ đi 31 phút của bốn lượt đầu, lượt cuối mất 40 − 31 = 9 phút.
 Nhóm 3 bạn trung bình 8 điểm và nhóm 2 bạn trung bình 6 điểm. Cả nhóm trung bình bao nhiêu?|7,2|(24 + 12) : 5 = 7,2.
 Một dãy 6 số trung bình 10. Bỏ một số rồi thêm số 4 thì trung bình mới là 9. Số bị bỏ là bao nhiêu?|10|Tổng giảm 6 nên số cũ hơn 4 đúng 6.
 Bốn ngày mỗi ngày cần đóng 25 gói để đạt kế hoạch. Ba ngày đầu đóng 20, 28, 24. Ngày cuối phải đóng mấy gói?|28|Tổng mục tiêu 100, đã đóng 72.
@@ -106,7 +106,7 @@ Hai hộp có tất cả 18 chiếc bút. Nếu số bút trong hai hộp bằng
 Ba vé cùng giá có tổng tiền thanh toán là 51 nghìn đồng, đã bao gồm 6 nghìn đồng phí chung. Mỗi vé giá bao nhiêu nghìn đồng?|15|3x + 6 = 51.
 Đi x km thì tiền thuê xe theo gói A là 20 + 4x, theo gói B là 8 + 6x, cùng tính bằng nghìn đồng. Đi bao nhiêu ki-lô-mét thì hai gói có cùng giá?|6|12 = 2x.
 Một xe đi nửa quãng đường với vận tốc 30 km/h, nửa sau 60 km/h, tổng thời gian 3 giờ. Quãng đường dài mấy km?|120|Gọi mỗi nửa là x. x/30 + x/60 = 3 nên x = 60.
-Một bức ảnh rộng hơn chiều cao 4 cm. Khung viền đều dày 1 cm làm chu vi ngoài bằng 48 cm. Ảnh cao mấy cm?|8|Cạnh ngoài là x + 2 và x + 6. Hai cạnh cộng được 24 nên x = 8.
+Chiều ngang của bức ảnh dài hơn chiều cao 4 cm. Người ta ghép thêm một dải viền rộng 1 cm bên ngoài mỗi cạnh. Chu vi cả khung là 48 cm. Bức ảnh chưa có viền cao bao nhiêu cm?|8|Cạnh ngoài là x + 2 và x + 6. Hai cạnh cộng được 24 nên x = 8.
 `)
 skill(8, "So sánh bằng hiệu", "Lấy biểu thức thứ nhất trừ biểu thức thứ hai, thu gọn. Dấu của hiệu cho biết thứ tự.", "(x + 1)² − x² = 2x + 1, nên với x dương bình phương mới lớn hơn.", `
 Hiệu của 3x + 7 và 3x khi x = 5 bằng bao nhiêu?|7|Hai phần 3x triệt tiêu.
@@ -130,7 +130,7 @@ Giải √(2x + 3) = x. Nhập nghiệm thỏa đề gốc.|3|Bình phương cho
 Một hình vuông cạnh x mét có diện tích bằng 2x + 8 mét vuông. Cạnh dài mấy mét?|4|x² − 2x − 8 = 0 cho 4 và −2, loại chiều dài âm.
 `)
 skill(10, "Đếm qua biến cố đối", "Đếm toàn bộ kết quả rồi trừ nhóm vi phạm. Trước tiên xác định thứ tự có phân biệt không.", "Xâu 3 bit có 8 cách. Chỉ 000 không có số 1 nên có 7 xâu chứa ít nhất một số 1.", `
-Có mấy xâu nhị phân dài 2, cho phép bắt đầu bằng 0?|4|2 × 2 = 4.
+Em viết vào mỗi ô một chữ số 0 hoặc 1. Có hai ô xếp từ trái sang phải. Có bao nhiêu dãy khác nhau nếu được dùng lại chữ số và được viết 0 ở ô đầu?|4|2 × 2 = 4.
 Có bao nhiêu dãy gồm 4 kí tự, mỗi kí tự là 0 hoặc 1, trong đó có ít nhất một kí tự 0?|15|16 trừ xâu 1111.
 Từ 4 nữ và 3 nam chọn nhóm 3 người. Có bao nhiêu nhóm có ít nhất một nữ?|34|C(7,3) − C(3,3) = 34.
 Mã gồm 3 chữ số từ 0 đến 9, được bắt đầu bằng 0. Có mấy mã lặp ít nhất một chữ số?|280|1000 − 10 × 9 × 8 = 280.
@@ -144,11 +144,11 @@ Với x nguyên từ 0 đến 5, giá trị lớn nhất của 7x − x² là ba
 Lợi nhuận P = 36 − (n − 6)² triệu đồng, với n nguyên từ 8 đến 12. Lợi nhuận cao nhất là mấy triệu?|32|Chọn số gần 6 nhất trong miền là 8.
 `)
 skill(11, "Nhìn sự thay đổi qua từng bước", "Xác định phần thay đổi là hiệu cố định, tỉ số cố định hay phụ thuộc bước. Ghi rõ chỉ số của trạng thái đầu.", "Ngày 1 có 5 chồi. Mỗi ngày gấp đôi, ngày 4 có 5 × 2³ = 40 chồi.", `
-Dãy bắt đầu 7 và tăng thêm 3 mỗi bước. Số hạng thứ 4 là bao nhiêu?|16|Từ số đầu qua 3 bước.
+Số hạng đầu tiên là 7. Từ số hạng thứ hai, mỗi số bằng số ngay trước cộng 3. Số hạng thứ 4 là bao nhiêu?|16|Viết lần lượt 7, 10, 13, 16. Để đi từ số thứ nhất đến số thứ tư, ta cộng 3 đúng ba lần.
 Ban đầu có 80 g một chất. Cứ sau mỗi giờ, khối lượng còn lại bằng một nửa khối lượng ở đầu giờ đó. Sau 3 giờ còn bao nhiêu gam?|10|80 × (1/2)³ = 10.
-Đầu tháng có 100 cây. Cuối mỗi tháng thêm 10% số đang có rồi trồng thêm 10 cây. Sau hai tháng có mấy cây?|142|Tháng đầu 120, tháng hai 132 + 10.
-Tài khoản ban đầu 0. Cuối mỗi tháng nhân số dư với 2 rồi cộng 3. Sau 4 tháng số dư là bao nhiêu?|45|Các số dư là 3, 9, 21, 45. Cộng 3 vào mỗi số dư sẽ được dãy nhân đôi.
-Một bức hình có 2 chấm lúc đầu. Lượt 1 thêm 3 chấm, mỗi lượt sau thêm gấp đôi lượt trước. Sau 4 lượt có mấy chấm?|47|2 + 3 + 6 + 12 + 24 = 47.
+Đầu tháng thứ nhất, vườn có 100 cây. Cuối mỗi tháng, người ta trồng thêm số cây bằng 10% số cây đang có trong vườn. Sau đó họ trồng thêm 10 cây nữa. Sau hai tháng có mấy cây?|142|Tháng đầu thêm 10% của 100 là 10 cây rồi trồng thêm 10 cây nữa, được 120 cây. Tháng sau tính 10% của 120, được 12 cây. Tổng mới là 120 + 12 + 10 = 142 cây.
+Một trò chơi cho em 0 điểm lúc bắt đầu. Cuối mỗi tháng, máy nhân đôi số điểm hiện có rồi cộng thêm 3 điểm. Sau 4 tháng, em có bao nhiêu điểm?|45|Tháng đầu được 0 × 2 + 3 = 3 điểm. Tháng thứ hai được 3 × 2 + 3 = 9 điểm. Hai tháng sau lần lượt được 9 × 2 + 3 = 21 và 21 × 2 + 3 = 45 điểm.
+Trên giấy đã có 2 chấm. Lượt đầu em vẽ thêm 3 chấm. Từ lượt thứ hai, số chấm vẽ thêm trong mỗi lượt gấp đôi số chấm vẽ thêm ở lượt ngay trước. Sau 4 lượt có mấy chấm?|47|2 + 3 + 6 + 12 + 24 = 47.
 `)
 skill(11, "Tách các nhánh xác suất", "Vẽ nhánh theo thứ tự xảy ra. Nhân xác suất dọc một nhánh độc lập và cộng các nhánh loại trừ nhau.", "Hai lượt độc lập có xác suất thành công 1/2 mỗi lượt. Đúng một lần thành công gồm hai nhánh, tổng 1/2.", `
 Hai đồng xu cân đối tung độc lập. Xác suất cả hai ngửa bằng bao nhiêu?|1/4|Nhân 1/2 với 1/2.
@@ -158,9 +158,9 @@ Ba cảm biến độc lập cùng xác suất báo 1/2. Hệ thống bật nế
 Hai đường truyền độc lập có xác suất mất kết nối 1/10 và 1/5. Một gói đến nếu có ít nhất một đường tốt. Xác suất đến là bao nhiêu?|49/50|Chỉ thất bại khi cả hai cùng mất, xác suất 1/50.
 `)
 skill(12, "Tối ưu với ràng buộc thực tế", "Chọn biến và miền khả thi trước khi đạo hàm. So giá trị ở điểm dừng với các biên, rồi thử số nguyên lân cận nếu cần.", "Với P = 8x − x² trên [0,3], đỉnh ở 4 ngoài miền. P tăng trong đoạn nên chọn x = 3.", `
-Trên [0,5], f(x) = 6x − x² đạt lớn nhất tại x bằng bao nhiêu?|3|f′ = 6 − 2x đổi từ dương sang âm tại 3.
+Trên đoạn [0; 5], f(x) = 6x − x² đạt lớn nhất tại x bằng bao nhiêu?|3|f′ = 6 − 2x đổi từ dương sang âm tại 3.
 Tìm giá trị lớn nhất của 6x − x² khi x thuộc đoạn [4; 8].|8|Hàm giảm trên đoạn. Tại 4 giá trị là 8.
-Một hộp không nắp làm từ tấm vuông cạnh 12 cm bằng cách cắt bốn ô vuông cạnh x ở góc rồi gấp. Để thể tích lớn nhất, x bằng mấy cm?|2|V = x(12 − 2x)². Đạo hàm bằng (12 − 2x)(12 − 6x). Hai biên cho thể tích 0.
+Từ tấm bìa vuông cạnh 12 cm, em cắt ở mỗi góc một hình vuông cạnh x cm. Gấp bốn mép lên để được một hộp không nắp. Cần chọn x bằng bao nhiêu cm để hộp có thể tích lớn nhất?|2|V = x(12 − 2x)². Đạo hàm bằng (12 − 2x)(12 − 6x). Hai biên cho thể tích 0.
 Chi phí C(n) = n + 50/n, với n nguyên từ 1 đến 12. Chọn n để chi phí thấp nhất.|7|Hàm giảm rồi tăng qua √50. So 7 + 50/7 với 8 + 50/8, chọn 7.
 Sản lượng theo thời gian t là S(t) = 12t² − t³, với 0 ≤ t ≤ 10. Sản lượng tăng nhanh nhất ở thời điểm t nào?|4|Cần tối đa tốc độ S′ = 24t − 3t², có đỉnh tại t = 4.
 `)
@@ -173,17 +173,17 @@ Túi A có 2 bi đỏ, 1 xanh. Túi B có 1 đỏ, 3 xanh. Chọn ngẫu nhiên 
 `)
 // A second unseen context per skill keeps later checkpoints independent.
 const laterContexts = [
-  ['Sàn lát lặp 2 ô vàng rồi 1 ô xanh. Có mấy ô vàng trong 10 ô đầu?|7|Ba nhóm đủ có 6 ô vàng. Ô thứ 10 là vàng.', 'Có 9 bạn trong hai đội. Đội Mây có 2 bạn đứng và 3 bạn ngồi. Đội Nắng có mấy bạn?|4|Đội Mây có 5, còn 4 bạn.'],
+  ['Dọc lối đi, bác thợ lát 2 viên gạch vàng rồi 1 viên gạch xanh. Bác cứ lát như thế. Trong 10 viên đầu có mấy viên màu vàng?|7|Ba nhóm đủ có 6 ô vàng. Ô thứ 10 là vàng.', 'Có 9 bạn trong hai đội. Đội Mây có 2 bạn đứng và 3 bạn ngồi. Đội Nắng có mấy bạn?|4|Đội Mây có 5, còn 4 bạn.'],
   ['Trên cân có vài quả cam. Thêm 6 quả rồi lấy 2 quả thì có 17 quả. Lúc đầu có mấy quả?|13|17 + 2 − 6 = 13.', 'Có ba chữ A, B, C. Viết mã hai chữ khác nhau, chữ đầu phải là A hoặc B. Có mấy mã?|4|A ghép B hoặc C, B ghép A hoặc C.'],
   ['Bảng 8 hàng 4 cột. Dán nhãn lên tất cả các ô ở cột đầu hoặc hàng cuối. Cần mấy nhãn?|11|Cột đầu 8 ô, hàng cuối thêm 3 ô.', 'Một cửa hàng chỉ bán hộp 3 hoặc 4 bánh. Mua đúng 3 hộp được 11 bánh. Có mấy hộp loại 4?|2|Ba hộp nhỏ có 9 bánh. Đổi hai hộp thành loại lớn.'],
-  ['Máy cắt bỏ 8 cm dây rồi chia đều phần còn lại thành 3 đoạn, mỗi đoạn 11 cm. Dây ban đầu dài mấy cm?|41|Ba đoạn cần 33 cm, cộng lại đoạn cắt bỏ.', 'Xếp 4 bàn vuông cạnh 1 m thành khối 2 hàng, 2 cột. Nếu chuyển thành một hàng thẳng sát nhau thì mép ngoài dài thêm mấy mét?|2|Khối vuông có chu vi 8, dãy bàn có chu vi 10.'],
+  ['An cắt bỏ 8 cm ở một đầu sợi dây. An chia đều phần còn lại thành 3 đoạn, mỗi đoạn dài 11 cm. Lúc đầu sợi dây dài bao nhiêu xăng-ti-mét?|41|Ba đoạn còn lại dài 11 × 3 = 33 cm. Ghép lại đoạn đã cắt ở đầu dây, ta được 33 + 8 = 41 cm.', 'Xếp 4 bàn vuông cạnh 1 m thành khối 2 hàng, 2 cột. Nếu chuyển thành một hàng thẳng sát nhau thì mép ngoài dài thêm mấy mét?|2|Khối vuông có chu vi 8, dãy bàn có chu vi 10.'],
   ['Mỗi xe chở 12 hộp. Chỉ 5 xe đầu được chở thêm 2 hộp mỗi xe. Để chở đúng 106 hộp nếu xe nào cũng đầy, cần mấy xe?|8|5 xe đầu chở 70. Còn 36 hộp vừa 3 xe.', 'Ba thẻ ghi 12, 15, 18. An giữ thẻ chia hết cho 5, Vy giữ thẻ nhỏ hơn thẻ An. Thẻ còn lại ghi số mấy?|18|An giữ 15. Vy giữ 12.'],
-  ['Lịch trực A lặp mỗi 4 ngày từ ngày 1. B lặp mỗi 6 ngày từ ngày 3. Ngày đầu cả hai trực là ngày mấy?|9|A trực 1, 5, 9. B trực 3, 9.', 'Một bạn nói mọi hình chữ nhật có chu vi 12 cm và cạnh nguyên dương đều có diện tích bằng nhau. Có bao nhiêu diện tích khác nhau?|3|Nửa chu vi là 12 : 2 = 6 cm. Chiều rộng không lớn hơn chiều dài nên chỉ có thể là 1, 2 hoặc 3 cm. Ba diện tích là 1 × 5 = 5 cm², 2 × 4 = 8 cm² và 3 × 3 = 9 cm². Đổi vị trí hai cạnh vẫn cho cùng diện tích.'],
+  ['An trực lần đầu vào ngày 1, sau đó cứ 4 ngày lại trực. Bình trực lần đầu vào ngày 3, sau đó cứ 6 ngày lại trực. Ngày đầu tiên hai bạn cùng trực là ngày mấy?|9|Từ ngày 1, cộng thêm 4 ngày mỗi lần, An trực các ngày 1, 5, 9. Từ ngày 3, cộng thêm 6 ngày, Bình trực các ngày 3, 9. An không trực ngày 3, nên ngày 9 là lần đầu hai bạn cùng trực.', 'Một bạn nói mọi hình chữ nhật có chu vi 12 cm và cạnh nguyên dương đều có diện tích bằng nhau. Có bao nhiêu diện tích khác nhau?|3|Nửa chu vi là 12 : 2 = 6 cm. Chiều rộng không lớn hơn chiều dài nên chỉ có thể là 1, 2 hoặc 3 cm. Ba diện tích là 1 × 5 = 5 cm², 2 × 4 = 8 cm² và 3 × 3 = 9 cm². Đổi vị trí hai cạnh vẫn cho cùng diện tích.'],
   ['Một vòi chảy đều. Sau 3 phút trong thùng có 17 lít, sau 5 phút có 25 lít. Thùng có sẵn mấy lít lúc mở vòi?|5|Hai phút tăng 8 lít nên 3 phút tăng 12 lít.', 'Hai lớp trung bình lần lượt 7 và 9 điểm. Lớp đầu 30 bạn, lớp sau 10 bạn. Điểm trung bình chung bằng bao nhiêu?|7,5|Tổng điểm 210 + 90, chia 40.'],
   ['Hai bồn có 50 và 14 lít. Mỗi phút chuyển 3 lít từ bồn đầu sang bồn sau. Sau mấy phút lượng nước bằng nhau?|6|50 − 3t = 14 + 3t, nên t = 6.', 'Tăng cả hai kích thước của hình chữ nhật thêm 1 cm làm diện tích tăng 14 cm². Chu vi ban đầu là mấy cm?|26|Phần tăng bằng dài + rộng + 1. Tổng dài và rộng là 13.'],
   ['Bán 20 hộp gồm loại 4 bút và 7 bút được 101 bút. Có mấy hộp loại 4 bút?|13|So với 80 bút, phần thêm 21 ứng với 7 hộp lớn. Còn 13 hộp nhỏ.', 'Quãng đường dương s thỏa s² = 5s. Có mấy giá trị s phù hợp?|1|Hai nghiệm 0 và 5, chỉ 5 là dương.'],
   ['Chọn hai người từ 5 người trong đó có Lan. Có mấy cặp chứa Lan?|4|Tổng 10 cặp trừ 6 cặp từ bốn người kia.', 'Chi phí là (t − 4,5)² + 2. Chỉ đặt được t là số nguyên từ 1 đến 4. Chi phí nhỏ nhất bằng bao nhiêu?|2,25|Số nguyên khả thi gần 4,5 nhất là 4.'],
-  ['Một máy ghi 5 byte ở lượt đầu. Mỗi lượt sau ghi hơn lượt trước 2 byte. Sau 5 lượt đã ghi tổng cộng mấy byte?|45|5 + 7 + 9 + 11 + 13 = 45.', 'Hai cầu thủ sút độc lập, xác suất ghi bàn lần lượt 3/4 và 2/3. Xác suất đúng một người ghi bàn là bao nhiêu?|5/12|3/4 × 1/3 + 1/4 × 2/3 = 5/12.'],
+  ['Một máy lưu dữ liệu theo từng lượt. Lượt đầu máy lưu 5 byte. Mỗi lượt sau, lượng dữ liệu mới lưu nhiều hơn lượt trước 2 byte. Sau 5 lượt đã ghi tổng cộng mấy byte?|45|5 + 7 + 9 + 11 + 13 = 45.', 'Hai cầu thủ sút độc lập, xác suất ghi bàn lần lượt 3/4 và 2/3. Xác suất đúng một người ghi bàn là bao nhiêu?|5/12|3/4 × 1/3 + 1/4 × 2/3 = 5/12.'],
   ['Độ cao h(t) = 30t − 5t² mét trong 4 giây đầu. Trong khoảng từ giây 1 đến giây 2 kể cả hai đầu, độ cao lớn nhất là mấy mét?|40|h tăng trên đoạn vì đạo hàm dương. h(2) = 40.', 'Một lớp có 12 bạn đi xe buýt, 8 bạn đi bộ. Hôm nay 3 bạn đi xe buýt và 1 bạn đi bộ đến muộn. Chọn ngẫu nhiên một bạn đến đúng giờ. Xác suất bạn đó đi bộ là bao nhiêu?|7/16|Có 7 bạn đi bộ đúng giờ trên tổng số 16 bạn đúng giờ.']
 ];
 laterContexts.forEach((pair, index) => pair.forEach((line, slot) => {
@@ -192,10 +192,10 @@ laterContexts.forEach((pair, index) => pair.forEach((line, slot) => {
 }));
 skill(4, "Đếm phần mới trong hình lặp", "Đánh dấu phần đã có rồi chỉ đếm những gì hình kế tiếp thêm vào. Thử quy tắc trên hai bước liên tiếp.", "Một hình vuông cần 4 que. Ghép hình vuông thứ hai chung một cạnh chỉ cần thêm 3 que, nên hai hình dùng 7 que.", `
 Ba bậc thang có lần lượt 1, 2, 3 ô. Cả ba bậc có mấy ô?|6|1 + 2 + 3 = 6.
-Xếp 5 tam giác thành dải, mỗi tam giác sau chỉ chung đúng một cạnh với dải cũ. Có mấy que cạnh khác nhau?|11|Tam giác đầu 3 que, sau đó thêm 2 que bốn lần.
-Một dãy hình vuông liền cạnh dùng 31 que. Có mấy hình vuông đơn vị trong dãy?|10|Sau 4 que đầu còn 27 que, đủ thêm 9 hình.
+Em dùng que để xếp 5 tam giác liền nhau thành một dải. Mỗi cạnh cần 1 que. Mỗi tam giác mới dùng chung đúng 1 cạnh với phần đã xếp. Cần tất cả mấy que?|11|Tam giác đầu 3 que, sau đó thêm 2 que bốn lần.
+Xếp những hình vuông bằng nhau thành một hàng, mỗi cạnh dùng 1 que. Hai hình liền nhau dùng chung 1 que. Xếp hết 31 que thì được mấy hình vuông nhỏ?|10|Sau 4 que đầu còn 27 que, đủ thêm 9 hình.
 Sáu bàn vuông kê liền thành hàng. Mỗi cạnh ngoài đặt một ghế. Tách dãy thành hai hàng ba bàn, cách xa nhau. Số ghế tăng bao nhiêu?|2|Một chỗ ghép bị tách làm lộ hai cạnh mới.
-Một hàng rào có 9 khoang nối nhau, mỗi khoang nằm giữa hai trụ liền kề. Thêm 4 khoang vào một đầu hàng rào thì tổng cộng có mấy trụ?|14|13 khoang cần 14 trụ.
+Trên một hàng rào thẳng, đoạn giữa hai trụ liền nhau gọi là một khoang. Hàng rào có 9 khoang. Thêm 4 khoang vào một đầu hàng rào thì tổng cộng có mấy trụ?|14|13 khoang cần 14 trụ.
 `, 'cases')
 skill(4, "Chia trường hợp để đếm đủ", "Giữ một lựa chọn cố định rồi xét hết các lựa chọn còn lại.", "Chọn hai số từ 1, 2, 3. Viết số nhỏ trước được ba cặp 12, 13, 23.", `
 Chọn một trong 3 bút và một trong 2 vở có mấy cách?|6|Mỗi bút ghép hai vở.
@@ -233,7 +233,7 @@ Mở rộng hình vuông thêm một đơn vị ở cả hai chiều cần thêm
 Một hội có 7 bạn. Mỗi cặp đã có một tấm thiệp chung. Có thêm 2 bạn. Cần thêm mấy thiệp để mọi cặp có thiệp?|15|Bạn thứ tám tạo 7 cặp mới, bạn thứ chín tạo 8.
 `, 'cases')
 
-skill(4, "Suy ngược nhiều bước (kiểu Ams & Archimedes)", "Ghi lượng còn lại sau từng lượt. Đi từ kết quả cuối, đảo ngược phép tính rồi chạy xuôi để kiểm tra.", "An cho 1/3 số nhãn rồi cho thêm 4 nhãn thì còn 12 nhãn. Trước khi cho thêm có 16 nhãn, ứng 2/3 số đầu, nên ban đầu có 24 nhãn.", `
+skill(4, "Suy ngược nhiều bước (kiểu Ams & Archimedes)", "Ghi lượng còn lại sau từng lượt. Đi từ kết quả cuối, đảo ngược phép tính rồi chạy xuôi để kiểm tra.", "An tặng bạn một phần ba số nhãn dán của mình, rồi tặng tiếp 4 nhãn. An còn 12 nhãn. Trước lần tặng thứ hai, An có 12 + 4 = 16 nhãn. Đây là hai trong ba phần bằng nhau lúc đầu. Ban đầu An có 16 : 2 × 3 = 24 nhãn. Thử lại từ 24, An tặng 8 nhãn còn 16, tặng tiếp 4 thì còn 12.", `
 Một hộp bi lấy ra một nửa số bi rồi thêm 5 viên vào hộp thì có 17 viên. Lúc đầu hộp có mấy viên bi?|24|Trước khi thêm 5 viên có 12 viên. Đây là một nửa số bi ban đầu nên lúc đầu có 24 viên.
 Lan đọc 1/4 số trang sách trong ngày thứ nhất, ngày thứ hai đọc thêm 12 trang thì còn lại 30 trang chưa đọc. Quyển sách có bao nhiêu trang?|56|Trước ngày thứ hai còn 30 + 12 = 42 trang, ứng với 3/4 quyển sách. Vậy quyển sách có 42 : 3 × 4 = 56 trang.
 Minh cho Tuấn một nửa số thẻ rồi cho thêm 2 thẻ. Sau đó Minh cho Hùng một nửa số thẻ còn lại và thêm 1 thẻ thì Minh còn 5 thẻ. Lúc đầu Minh có mấy thẻ?|28|Trước khi cho Hùng thêm 1 thẻ còn 6 thẻ, nên trước khi cho Hùng có 12 thẻ. Trước khi cho Tuấn thêm 2 thẻ có 14 thẻ, nên lúc đầu có 28 thẻ.
@@ -266,7 +266,7 @@ Từ các chữ số 0, 2, 4, 5, 7 lập được bao nhiêu số lẻ có 3 ch�
 Có bao nhiêu số có 3 chữ số khác nhau lập từ 1, 2, 3, 4 và chia hết cho 3?|12|Chỉ có hai bộ ba chữ số tổng chia hết cho 3 là {1, 2, 3} và {2, 3, 4}. Mỗi bộ lập được 6 số nên có 12 số.
 Có bao nhiêu cách chọn 3 số khác nhau từ 1, 2, 3, 4, 5, 6 sao cho tổng của ba số đó là số chẵn (không phân biệt thứ tự)?|10|Trường hợp 3 số chẵn có 1 cách {2, 4, 6}. Trường hợp 1 chẵn và 2 lẻ có 3 × 3 = 9 cách. Tổng 10 cách.
 Từ các chữ số 0, 1, 2, 3, 5 lập được bao nhiêu số có 3 chữ số khác nhau lớn hơn 300 và chia hết cho 5?|9|Hàng trăm là 3 có 2 × 3 = 6 số (tận cùng 0 hoặc 5). Hàng trăm là 5 chỉ có tận cùng 0 nên có 3 số. Tổng 9 số.
-Một bàn tròn có 4 ghế đánh số 1, 2, 3, 4 theo vòng tròn. Dùng 3 màu Đỏ, Xanh, Vàng để tô mỗi ghế một màu sao cho hai ghế cạnh nhau khác màu. Có mấy cách tô?|18|Ghế 1 và 3 cùng màu có 3 × 2 × 2 = 12 cách. Ghế 1 và 3 khác màu có 3 × 2 × 1 × 1 = 6 cách. Tổng 18 cách.
+Bốn ghế đặt quanh một bàn tròn, đánh số lần lượt 1, 2, 3, 4. Ghế 4 cũng cạnh ghế 1. Chọn màu đỏ, xanh hoặc vàng cho từng ghế. Có thể dùng lại màu, nhưng hai ghế cạnh nhau phải khác màu. Có mấy cách tô?|18|Chọn màu ghế 1 có 3 cách. Nếu ghế 3 cùng màu với ghế 1, mỗi ghế 2 và 4 đều còn 2 màu để chọn. Có 3 × 2 × 2 = 12 cách. Nếu ghế 3 khác màu với ghế 1, có 2 cách chọn màu ghế 3. Ghế 2 và ghế 4 đều phải dùng màu thứ ba. Có 3 × 2 = 6 cách. Tổng cộng 12 + 6 = 18 cách.
 `, 'cases')
 
 skill(6, "Số học nền Chuyên 10: Số chính phương & Nghiệm nguyên sơ cấp", "Dùng phân tích thừa số nguyên tố (số mũ chẵn), chữ số tận cùng / số dư chia 3, 4 và kỹ thuật tách ước số để giải phương trình nghiệm nguyên cơ bản.", "Muốn 72 × k là số chính phương: phân tích 72 = 2³ × 3². Thừa số 2 có số mũ lẻ (3), nên cần nhân tối thiểu k = 2 để thành 2⁴ × 3² = 12².", `
@@ -289,11 +289,11 @@ Lớp 6A có 37 học sinh. Khi xếp các bạn theo 12 tháng sinh, chắc ch�
 
 skill(6, "Bất biến, Chẵn–lẻ & Chiến lược trò chơi (Nền Chuyên 10)", "Khi quá trình biến đổi qua rất nhiều bước, hãy tìm đại lượng KHÔNG ĐỔI (tính chẵn–lẻ, tổng cộng thêm hằng số, hoặc màu ô bàn cờ). Trong trò chơi bốc sỏi 2 người, hãy giữ tổng mỗi cặp lượt bằng (1 + tối đa) để luôn làm chủ cuộc chơi.", "Bốc 1, 2 hoặc 3 viên từ 21 viên (ai bốc viên cuối thắng): mỗi cặp lượt giữ tổng 1 + 3 = 4. Vì 21 = 4×5 + 1, người đi trước bốc 1 viên để đưa về bội của 4 (20), sau đó luôn bốc bù (4 − k).", `
 Trên bàn có 15 đồng xu đang ngửa. Mỗi lượt ta phải lật đồng thời đúng 2 đồng xu bất kỳ. Hỏi sau nhiều lượt lật, số đồng xu đang sấp LỚN NHẤT có thể đạt được là bao nhiêu?|14|Mỗi lần lật 2 đồng xu, số đồng xu sấp chỉ thay đổi +2, 0 hoặc −2, nên số đồng xu sấp LUÔN LÀ SỐ CHẴN (bất biến chẵn–lẻ). Số chẵn lớn nhất không vượt quá 15 là 14 (đạt được sau 7 lượt lật các cặp riêng biệt).
-Có 21 viên kẹo trên bàn. An và Bình luân phiên bốc, mỗi lượt bốc 1, 2 hoặc 3 viên; ai bốc viên cuối cùng là thắng. An đi trước muốn CHẮC CHẮN thắng thì ở lượt đầu tiên phải bốc mấy viên?|1|Nhóm cặp lượt theo bội số 1 + 3 = 4. Vì 21 = 4 × 5 + 1, lượt đầu An bốc 1 viên để còn lại 20 (bội của 4). Từ đó mỗi khi Bình bốc k viên, An bốc (4 − k) viên thì An chắc chắn bốc viên cuối cùng.
+Trên bàn có 21 viên kẹo. An lấy trước, rồi đến Bình. Hai bạn cứ thay nhau lấy, mỗi lượt lấy 1, 2 hoặc 3 viên. Ai lấy viên cuối thì thắng. Lượt đầu An cần lấy mấy viên để luôn có cách thắng dù Bình lấy thế nào?|1|An lấy 1 viên, còn 20 viên. Sau đó Bình lấy 1, 2 hoặc 3 viên thì An lần lượt lấy 3, 2 hoặc 1 viên. Mỗi lần như vậy hai bạn lấy đúng 4 viên. Vì 20 = 5 × 4, sau 5 lần ghép hai lượt như thế, An lấy viên cuối. Nếu An lấy 2 hoặc 3 viên ngay đầu, Bình có thể lấy bù cho còn 16 và dùng chính cách này để thắng.
 Trên bảng viết 10 số 1, 2, 3, ..., 10. Mỗi bước xóa 2 số a, b bất kỳ rồi viết thay bằng số (a + b − 1). Sau 9 bước chỉ còn đúng 1 số trên bảng. Số cuối cùng đó bằng bao nhiêu?|46|Tổng ban đầu của 10 số là 1 + 2 + ... + 10 = 55. Mỗi bước thay a, b bằng a + b − 1 làm tổng các số trên bảng giảm đi đúng 1 (bất biến thay đổi đều). Sau 9 bước, số cuối cùng là 55 − 9 = 46.
-Một bàn cờ 4 × 4 bị cắt bỏ 2 ô ở hai góc ĐỐI DIỆN (còn 14 ô). Mỗi quân domino phủ đúng 2 ô kề cạnh. Hỏi đặt được TỐI ĐA bao nhiêu quân domino không chồng lên nhau vào 14 ô còn lại?|6|Tô bàn cờ 4 × 4 xen kẽ 8 ô đen và 8 ô trắng. Hai ô góc đối diện luôn CÙNG MÀU (giả sử đều màu trắng), nên sau khi cắt còn 8 ô đen và 6 ô trắng. Mỗi quân domino luôn phủ 1 ô đen + 1 ô trắng nên tối đa chỉ đặt được 6 quân (và có thể xếp được 6 quân thật).
+Trên bàn cờ có 4 hàng, mỗi hàng 4 ô. Bỏ ô ở góc trên bên trái và ô ở góc dưới bên phải. Mỗi quân domino che kín hai ô chung một cạnh, nằm ngang hoặc dọc. Không được đặt chồng lên nhau hay che ô đã bỏ. Có thể đặt nhiều nhất bao nhiêu quân?|6|Một bàn cờ có 8 ô xanh và 8 ô trắng xen kẽ. Hai ô đã bỏ đều màu trắng, nên chỉ còn 6 ô trắng. Mỗi quân phải che một ô trắng và một ô xanh. Vì thế không thể đặt quân thứ 7. Đặt ngang 1 quân ở hàng đầu, 2 quân ở mỗi hàng giữa và 1 quân ở hàng cuối như hình. Vậy đặt được 1 + 2 + 2 + 1 = 6 quân.
 Trên bảng viết 8 số 2, 4, 6, 8, 10, 12, 14, 16. Mỗi bước xóa 2 số a, b rồi viết thay bằng (a + b + 2). Sau 7 bước chỉ còn 1 số trên bảng. Số cuối cùng là bao nhiêu?|86|Tổng 8 số ban đầu là (2 + 16) × 8 : 2 = 72. Mỗi bước làm tổng tăng thêm đúng 2. Sau 7 bước, số cuối cùng là 72 + 7 × 2 = 86.
-Có 27 viên sỏi. Hai bạn chơi bốc sỏi luân phiên, mỗi lượt bốc 1, 2, 3 hoặc 4 viên; ai bốc viên cuối thắng. An đi trước muốn chắc chắn thắng thì lượt đầu tiên phải bốc mấy viên?|2|Mỗi cặp lượt gom tổng 1 + 4 = 5. Vì 27 = 5 × 5 + 2, lượt đầu An bốc 2 viên để còn lại 25 (bội của 5), sau đó cứ Bình bốc k viên thì An bốc (5 − k) viên là chắc thắng.
+An và Bình có 27 viên sỏi. Hai bạn thay nhau lấy sỏi. Mỗi lượt được lấy 1, 2, 3 hoặc 4 viên. Ai lấy viên cuối thì thắng. An đi trước. An phải lấy mấy viên ở lượt đầu để sau đó luôn có cách thắng?|2|An lấy 2 viên, còn 25. Từ đây nếu Bình lấy 1, 2, 3 hoặc 4 viên thì An lấy tương ứng 4, 3, 2 hoặc 1 viên. Cứ hết lượt An lại bớt được 5 viên so với hai lượt trước. Sau 5 cặp lượt như vậy, An lấy viên cuối. Nếu An lấy 1, 3 hoặc 4 viên ngay đầu, Bình có thể để lại 25 hoặc 20 viên rồi làm tương tự.
 `, 'answer')
 
 skill(6, "Cực trị rời rạc & Đánh giá chặn (Nền Chuyên 10)", "Muốn tìm Giá trị lớn nhất (GTLN) hay nhỏ nhất (GTNN), luôn thực hiện đủ 2 bước: (1) Đánh giá chặn bằng tính chất bình phương không âm, trị tuyệt đối không âm hoặc phân bổ cực hạn; (2) Chỉ ra cụ thể giá trị biến đạt dấu bằng.", "Với A = (x − 4)² + 7: vì (x − 4)² ≥ 0 với mọi x nên A ≥ 7. Dấu bằng xảy ra khi x = 4 ⇒ GTNN của A bằng 7.", `

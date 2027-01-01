@@ -91,19 +91,15 @@ DEEP_ENGLISH_56_LESSONS = {
             'Đúng: Vế If dùng Hiện tại đơn (“rains”); sau “Unless” động từ ở dạng khẳng định (“Unless you hurry”).'
         ),
         (
-            'Hòa hợp thì với Although & Nghe hiểu điều kiện “only if”',
-            'Khi nối hai vế bằng “Although” (mặc dù), em cần kiểm tra HAI điều:\n'
-            '• Thứ nhất (Nghĩa tương phản): Vế trước nói khó khăn (tired = mệt), vế sau nói kết quả ngược lại (finished her homework = vẫn làm xong bài).\n'
-            '• Thứ hai (Hòa hợp thì): Nếu vế trước chia quá khứ (“was tired”), vế sau kể việc xảy ra cùng lúc đó cũng chia quá khứ (“finished”).\n'
-            'Mẹo nghe câu điều kiện:\n'
-            '• Khi bài nghe có hai nhánh “If A..., we will X. If B..., we will Y.”, phải nghe xem câu hỏi đang hỏi trường hợp A hay B.\n'
-            '• Khi nghe “only if ... before Thursday” (chỉ khi nộp TRƯỚC Thứ Năm), hãy so sánh ngày thực tế (Friday = Thứ Sáu → muộn hơn hạn → KHÔNG đạt điều kiện).\n'
-            'Vận dụng: Xử lý trọn vẹn bài tập chia thì với Although và câu Nghe hiểu có 2 tình huống dễ gây nhiễu.',
-            'Ví dụ 1: “Although she was tired, she finished her homework.”\n'
-            '• Bước 1: Vế đầu có “was” (quá khứ đơn) → vế sau chia quá khứ của finish là “finished”.\n'
-            'Ví dụ 2 (Nghe điều kiện): Quy định “only if before Thursday”; Nam nộp “on Friday” → Thứ Sáu nằm sau Thứ Năm → đáp án là “no”.',
-            'Sai: Dùng đồng thời cả “Although” và “but” trong cùng một câu (“Although she was tired, but she finished...”), hoặc quên kiểm tra thời điểm “before Thursday” vs “Friday”.\n'
-            'Đúng: Chỉ dùng “Although” ở đầu câu (bỏ “but”); đối chiếu kỹ mốc thời gian trong bài nghe.'
+            '“Although” nối hai ý tương phản. “Only if” nêu điều kiện cần',
+            '“Although” nghĩa là “mặc dù”. Em thử đoán điều thường xảy ra khi một bạn mệt. Có thể bạn sẽ nghỉ. Nếu bạn vẫn làm xong bài, kết quả ấy khác với điều em vừa đoán.\n'
+            '• Chọn thì theo thời điểm của từng việc. Từ “although” không bắt hai vế dùng cùng một thì.\n'
+            '• Khi nghe “only if” (chỉ khi), em tìm điều kiện bắt buộc. Ví dụ, nếu phải nộp trước thứ Năm thì nộp ngay thứ Năm cũng đã muộn.\nVận dụng: Gạch dưới từ chỉ thời gian ở mỗi vế. Khi nghe điều kiện nhận thưởng, hãy tìm hạn chót rồi so với ngày bạn nộp bài.',
+            '• “Although she was tired, she finished her homework.” Bạn ấy mệt nhưng vẫn làm xong bài. Cả hai việc đều đã xảy ra nên dùng “was” và “finished”.\n'
+            '• “Although it rained yesterday, it is sunny today.” Hôm qua trời mưa nhưng hôm nay trời nắng. “Yesterday” đi với “rained”, còn “today” ở đây đi với “is”.\n'
+            '• “You get a sticker only if you hand in the poster before Thursday.” Nam nộp hôm thứ Sáu. Nam có được nhận nhãn dán không? Không, vì thứ Sáu đã qua hạn.',
+            'Sai: “Although she was tired, but she finished her homework.”\n'
+            'Đúng: “Although she was tired, she finished her homework.” Đã dùng “although” để nối hai ý này thì bỏ “but”.'
         ),
     ],
     'EN05T03': [
@@ -590,7 +586,7 @@ DEEP_ENGLISH_56_LESSONS = {
             '• vowel (nguyên âm: A, E, I, O, U) và even digit (chữ số chẵn: 0, 2, 4, 6, 8).\n'
             '• cannot choose both X and Y (không được chọn đồng thời cả X và Y).\n'
             '• neither first nor last (không đứng nhất cũng không đứng chót).\n'
-            '• flash together (cùng nhấp nháy một lúc — chính là Bội chung của chu kỳ!).\n'
+            '• flash together nghĩa là hai đèn chớp cùng lúc.\n'
             'Vận dụng: Đọc hiểu chính xác mọi bài toán tổ hợp, mật khẩu, giải đấu và chu kỳ viết bằng tiếng Anh.',
             'Ví dụ giải mã “A is neither first nor last” trong 5 người chạy:\n'
             '• 5 vị trí về đích là: 1, 2, 3, 4, 5.\n'
@@ -599,35 +595,30 @@ DEEP_ENGLISH_56_LESSONS = {
             'Đúng: “A before B” chỉ yêu cầu A xuất hiện trước B (có thể có C xen giữa như ACB).'
         ),
         (
-            '4 quy tắc đếm vàng: Liệt kê · Quy tắc nhân · Bắt cặp · Loại trừ',
-            'Mọi bài đếm trường hợp ở lớp 6 đều rơi vào 1 trong 4 công thức cực gọn sau:\n'
-            '• Quy tắc 1 — Liệt kê có thứ tự: Với 3 việc A, B, C có 6 thứ tự tất cả; giữ các thứ tự mà A đứng trước B: ABC, ACB, CAB → 3 cách (một nửa số thứ tự!).\n'
-            '• Quy tắc 2 — Quy tắc nhân (chọn liên tiếp): Mật khẩu gồm 1 nguyên âm (2 cách chọn) nối tiếp 1 số chẵn (2 cách chọn) → số mật khẩu = 2 × 2 = 4.\n'
-            '• Quy tắc 3 — Đếm cặp bắt tay / giải đấu n đội: Đội 1 gặp (n−1) đội, đội 2 gặp thêm (n−2) đội... Với 4 đội: 3 + 2 + 1 = 6 trận (hoặc công thức n × (n − 1) : 2).\n'
-            '• Quy tắc 4 — Tổng trừ phần bị cấm (Biến cố đối): Chọn 2 môn trong 4 môn có 6 cặp; cấm chọn cả Art và Music (1 cặp) → còn 6 − 1 = 5 cặp!\n'
-            'Vận dụng: Làm nhanh và kiểm tra chéo được ngay mọi bài đếm trường hợp không bị sót.',
-            'Ví dụ Quy tắc nhân (Mã tủ đồ):\n'
-            '• Ký tự 1: nguyên âm trong {A, I, O} → 3 lựa chọn.\n'
-            '• Ký tự 2: chữ số CHẴN trong {1, 2, 3, 4} → chỉ có {2, 4} (2 lựa chọn).\n'
-            '• Tổng số mã = 3 × 2 = 6 (liệt kê kiểm tra: A2, A4, I2, I4, O2, O4 — đủ 6!).',
-            'Sai: Quên lọc điều kiện “EVEN digit” nên nhân 2 × 4 = 8, hoặc đếm lặp trận đấu A–B và B–A thành 4 × 3 = 12 trận.\n'
-            'Đúng: Luôn kiểm kỹ tính từ lọc (even, different, without both) và tự liệt kê lại khi số trường hợp nhỏ (≤ 6).'
+            'Đếm cách xếp, ghép cặp và bỏ những cách không hợp lệ',
+            'Khi đọc “How many ways?”, em cần tìm số cách. Trước khi đếm, hãy hỏi xem đổi thứ tự có tạo ra cách mới không.\n'
+            '• “A comes before B.” Xếp ba bạn A, B, C thành hàng sao cho A đứng trước B. Thử đặt C ở đầu, giữa hoặc cuối. Có ba cách là CAB, ACB và ABC.\n'
+            '• “Each pair plays once.” Bốn đội A, B, C, D thi đấu. Mỗi cặp chỉ gặp nhau một lần. A gặp B, C, D. B đã gặp A nên chỉ tính thêm BC và BD. Cuối cùng còn CD. Có 3 + 2 + 1 = 6 trận.\n'
+            '• “A and B cannot play each other.” Nếu A và B không được gặp nhau, em gạch đúng trận AB. Vẫn còn AC, AD, BC, BD, CD, tức 5 trận.\n'
+            'Vận dụng: Khi mỗi lựa chọn đầu đều có cùng số lựa chọn sau, em có thể dùng phép nhân như trong ví dụ dưới đây.',
+            '“Choose a letter from A, I, O followed by an even digit from 1, 2, 3, 4.” Có bao nhiêu mã khác nhau?\n'
+            '• “Followed by” nghĩa là theo sau. Mã bắt đầu bằng A, I hoặc O.\n'
+            '• “Even digit” là chữ số chẵn. Mỗi chữ cái chỉ ghép được với 2 hoặc 4.\n'
+            '• Có 3 × 2 = 6 mã. Em kiểm tra bằng cách đọc từng cặp mã bắt đầu bằng cùng một chữ cái.',
+            'Sai: Quên chữ “even” nên tính cả 1 và 3, ra 3 × 4 = 12 mã.\nĐúng: Giữ 2 và 4 vì chỉ hai chữ số này là số chẵn. Khi đếm trận đấu, em cũng cần đọc điều kiện. AB và BA là cùng một trận vì hai đội chỉ gặp nhau một lần.'
         ),
         (
-            'Kết nối Toán BCNN với bài nghe Chu kỳ & Tự kiểm tra kết quả',
-            'Một số bài nghe Tiếng Anh lớp 6 kiểm tra đồng thời kỹ năng nghe số liệu và kiến thức Bội chung nhỏ nhất (BCNN) của Toán Lớp 6!\n'
-            '• Cách làm bài hai đèn cùng nhấp nháy:\n'
-            '  - Bước 1: Nghe và ghi ra nháp chu kỳ hai đèn (ví dụ đèn đỏ 2 giây, đèn xanh 3 giây).\n'
-            '  - Bước 2: Tìm BCNN(2, 3) = 6 → cứ mỗi 6 giây hai đèn lại cùng chớp một lần.\n'
-            '  - Bước 3: Liệt kê các bội của 6 nằm trong khoảng đề hỏi (from second 1 through second 12 → 6s và 12s; chú ý KHÔNG tính 0s vì đề hỏi từ 1 đến 12 giây!).\n'
-            'Ghi nhớ: Khi làm bài nghe kết hợp toán, luôn ghi ngay con số và điều kiện cấm xuống giấy nháp để không quên.\n'
-            'Vận dụng: Vận dụng mượt mà kiến thức Toán (BCNN, tổ hợp) vào môi trường song ngữ Tiếng Anh.',
-            'Ví dụ bài nghe chọn 2 câu lạc bộ:\n'
-            '• Lời thoại: Chọn 2 CLB từ 4 CLB {Chess, Coding, Drama, Dance}, cấm chọn cả Drama và Dance.\n'
-            '• Bước 1: Tổng số cặp chọn 2 từ 4 CLB = 3 + 2 + 1 = 6 cặp.\n'
-            '• Bước 2: Trừ đúng 1 cặp bị cấm là (Drama, Dance) → còn 6 − 1 = 5 cặp hợp lệ.',
-            'Sai: Ở bài đèn chớp “from second 1 through second 12”, chọn thiếu 12s (chỉ lấy 6s) hoặc liệt kê sai bội chung thành 4s, 8s, 12s.\n'
-            'Đúng: Kiểm tra từng mốc thời gian xem có chia hết cho CẢ HAI chu kỳ (2 và 3) không: 6 chia hết cho 2 và 3; 12 chia hết cho 2 và 3.'
+            'Nghe thời gian giữa hai lần chớp đèn',
+            'Every two seconds nghĩa là cứ 2 giây lại có một lần. Flash together nghĩa là hai đèn cùng chớp.\n'
+            '• Tìm lúc bắt đầu trước. At zero seconds cho biết lúc đó là giây 0.\n'
+            '• Viết một hàng riêng cho mỗi đèn. Ở hàng đèn đỏ, mỗi lần em cộng 2 giây. Ở hàng đèn xanh, mỗi lần em cộng 3 giây.\n'
+            '• From second 1 through second 12 nghĩa là từ giây 1 đến hết giây 12. Giữ lại cả giây 12 nếu hai đèn cùng chớp.\nVận dụng: Khoanh những số có ở cả hai hàng và nằm trong khoảng đề hỏi. Đọc các số đó bằng tiếng Anh.',
+            'Ví dụ: Both lights flash at zero seconds. The red light flashes every two seconds. The blue light flashes every three seconds.\n'
+            '• Đèn đỏ chớp ở giây 0, 2, 4, 6, 8, 10, 12. Đèn xanh chớp ở giây 0, 3, 6, 9, 12.\n'
+            '• Có ba số chung là 0, 6 và 12. Đề chỉ hỏi từ giây 1, nên em trả lời “At six seconds and at twelve seconds.”\n'
+            '• Kiểm tra bằng toán. Bội chung nhỏ nhất của 2 và 3 là 6. Từ lần cùng chớp ở giây 0, cứ thêm 6 giây hai đèn lại cùng chớp.',
+            'Sai: Tính cả giây 0 hoặc bỏ sót giây 12.\n'
+            'Đúng: Em gạch dưới from để biết khi nào bắt đầu đếm và through để nhớ tính cả mốc cuối.'
         ),
     ],
 }
@@ -712,7 +703,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         'Bước 1: Vế đầu “Although she was tired” chia ở thì Quá khứ đơn (“was”).\n'
         'Bước 2: Hành động làm xong bài tập xảy ra cùng thời điểm quá khứ đó nên chia Quá khứ đơn của “finish” (thêm -ed) → “finished”.\n'
         'Đáp án: finished.',
-        [{'route': 'english-lesson/EN05T02/2', 'note': 'Hòa hợp thì trong câu có Although'}]
+        [{'route': 'english-lesson/EN05T02/2', 'note': 'Chọn thì theo thời điểm của từng việc'}]
     ),
 
     'EN05T03-C1': (
@@ -1105,7 +1096,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T06/1', 'note': 'Quy tắc nhân cho lựa chọn liên tiếp'}, {'route': 'english-lesson/EN06T06/0', 'note': 'Từ khóa vowel và even digit'}]
     ),
     'EN06T06-R1': (
-        'Bước 1: Ghi chu kỳ từ lời thoại: đèn đỏ chớp mỗi 2 giây, đèn xanh mỗi 3 giây.\n'
+        'Bước 1: Cả hai đèn cùng chớp ở giây 0. Sau đó đèn đỏ cứ 2 giây chớp một lần, đèn xanh cứ 3 giây chớp một lần.\n'
         'Bước 2: Hai đèn cùng chớp tại các bội chung của 2 và 3. Vì BCNN(2, 3) = 6, hai đèn cùng chớp ở các mốc chia hết cho 6.\n'
         'Bước 3: Trong khoảng từ 1 đến 12 giây (“from second 1 through second 12”), các mốc chia hết cho 6 là 6s và 12s.\n'
         'Đáp án: 6s and 12s.',
@@ -1180,7 +1171,7 @@ DEEP_ENGLISH_56_LISTEN = {
     'EN06T06': [
         'Three tasks A, B, and C with A before B give three valid orders.',
         'Each locker code has one vowel followed by one even digit.',
-        'A red light flashes every two seconds and a blue light flashes every three seconds.'
+        'Both lights flash at zero seconds. The red light flashes every two seconds. The blue light flashes every three seconds.'
     ],
 }
 

@@ -66,12 +66,12 @@ const svgSquareDMN = side => svgUri(
 const svgTriangleBMNC = (k1, k2) => svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
   `<polygon points="155,24 55,168 265,168" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
-  `<polygon points="122,72 210,96 265,168 55,168" fill="#c3e6df" fill-opacity="0.75" stroke="#174c3c" stroke-width="2"/>` +
+  `<polygon points="${155-100/k1},${24+144/k1} ${155+110/k2},${24+144/k2} 265,168 55,168" fill="#c3e6df" fill-opacity="0.75" stroke="#174c3c" stroke-width="2"/>` +
   `<text x="151" y="18" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">A</text>` +
   `<text x="42" y="175" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">B</text>` +
   `<text x="270" y="175" font-family="sans-serif" font-size="13" font-weight="700" fill="#173e34">C</text>` +
-  `<text x="104" y="72" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">M</text>` +
-  `<text x="216" y="94" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">N</text>` +
+  `<text x="${135-100/k1}" y="${29+144/k1}" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">M</text>` +
+  `<text x="${165+110/k2}" y="${29+144/k2}" font-family="sans-serif" font-size="13" font-weight="700" fill="#174c3c">N</text>` +
   `<text x="14" y="45" font-family="sans-serif" font-size="11" fill="#4f6359">AM = 1/${k1} AB</text>` +
   `<text x="225" y="45" font-family="sans-serif" font-size="11" fill="#4f6359">AN = 1/${k2} AC</text>`
 );
@@ -91,13 +91,11 @@ const svgRect3Squares = p => svgUri(
   `<text x="160" y="42" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#173e34">Chu vi hình chữ nhật = ${p} cm</text>` +
   `<text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Gồm 3 hình vuông bằng nhau ghép liền</text>`
 );
-const svgCutSquare = s => svgUri(
-  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
-  `<path d="M90,34 L145,34 L145,62 L175,62 L175,34 L230,34 L230,174 L90,174 Z" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
-  `<rect x="145" y="34" width="30" height="28" fill="#fbeee6" stroke="#b56c2a" stroke-dasharray="4 3"/>` +
-  `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#b56c2a">Cắt bỏ 1 ô cạnh 1 cm</text>` +
-  `<text x="45" y="108" font-family="sans-serif" font-size="12" fill="#173e34">${s} cm</text>`
-);
+const svgCutSquare = s => {
+  const size=144/s;
+  const cells=Array.from({length:s*s},(_,i)=>`<rect x="${88+(i%s)*size}" y="${30+Math.floor(i/s)*size}" width="${size}" height="${size}" ${i===1?'fill="#ffe1a8" stroke="#a54619" stroke-dasharray="3 2"':'fill="#edf4e3" stroke="#245448"'}/>`);
+  return svgUri(cells.join('')+`<g font-size="13" font-family="sans-serif" text-anchor="middle" fill="#173e34"><text x="160" y="20">Bỏ ô màu vàng ở hàng đầu</text><text x="52" y="108">${s} cm</text><text x="160" y="193">Mỗi ô nhỏ có cạnh 1 cm</text></g>`);
+};
 const svgTwoSquares = side => svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
   `<rect x="60" y="48" width="100" height="100" fill="#c3e6df" stroke="#173e34" stroke-width="2.5"/>` +
@@ -208,25 +206,31 @@ const svgCircleBasic = r => svgUri(
   `<text x="192" y="86" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">r = ${r} cm</text>` +
   `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hình tròn tâm O, bán kính r = ${r} cm (π = 3,14)</text>`
 );
+function cubeLines(n){
+  if(!Number.isInteger(n)||n<2||n>10)return '';
+  return Array.from({length:n-1},(_,i)=>{
+    const t=(i+1)/n;
+    return `<path d="M${104+84*t} 154V70l34-28 M104 ${70+84*t}h84l34-28 M${104+34*t} ${70-28*t}h84v84" fill="none" stroke="#8a5a1e" stroke-width="1"/>`;
+  }).join('');
+}
 const svgCubeBasic = (s, caption = 'Hình lập phương') => svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
   `<polygon points="104,70 188,70 222,42 138,42" fill="#f7e3b5" stroke="#8a5a1e" stroke-width="2"/>` +
   `<polygon points="188,70 222,42 222,126 188,154" fill="#ecd092" stroke="#8a5a1e" stroke-width="2"/>` +
   `<rect x="104" y="70" width="84" height="84" fill="#fbf0d5" stroke="#8a5a1e" stroke-width="2.5"/>` +
+  (s.endsWith(' khối')?cubeLines(parseInt(s,10)):'') +
   `<text x="146" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#6f4b18">Cạnh = ${s}</text>` +
   `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">${caption}</text>`
 );
-const svgCubeRow = (a, s) => svgUri(
-  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
-  `<rect x="46" y="76" width="54" height="54" fill="#e2efd4" stroke="#173e34" stroke-width="2"/>` +
-  `<rect x="100" y="76" width="54" height="54" fill="#d8ebcf" stroke="#173e34" stroke-width="2"/>` +
-  `<rect x="154" y="76" width="54" height="54" fill="#e2efd4" stroke="#173e34" stroke-width="2"/>` +
-  `<rect x="208" y="76" width="54" height="54" fill="#d8ebcf" stroke="#173e34" stroke-width="2"/>` +
-  `<polygon points="46,76 262,76 284,56 68,56" fill="#c3dec0" stroke="#173e34" stroke-width="2"/>` +
-  `<polygon points="262,76 284,56 284,110 262,130" fill="#a8cca4" stroke="#173e34" stroke-width="2"/>` +
-  `<text x="160" y="38" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">Xếp ${a} khối lập phương cạnh ${s} cm thành 1 hàng</text>` +
-  `<text x="160" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Các mặt ghép sát nhau bị che khuất bên trong</text>`
-);
+const svgCubeRow = (a,s) => {
+  const u=Math.min(64,268/(a+0.4)), x=160-(a+0.4)*u/2, y=103-0.3*u;
+  const faces=Array.from({length:a},(_,i)=>{
+    const left=x+i*u;
+    return `<rect x="${left}" y="${y}" width="${u}" height="${u}" fill="#e2efd4"/><path d="M${left} ${y}h${u}l${0.4*u} ${-0.4*u}h${-u}Z" fill="#c3dec0"/>`;
+  });
+  return svgUri(`<g stroke="#173e34" stroke-width="1.8">${faces.join('')}<path d="M${x+a*u} ${y}l${0.4*u} ${-0.4*u}v${u}l${-0.4*u} ${0.4*u}Z" fill="#a8cca4"/></g>`+
+    `<g font-family="sans-serif" font-size="13" fill="#173e34" text-anchor="middle"><text x="160" y="32">${a} khối lập phương, mỗi cạnh dài ${s} cm</text><text x="160" y="182">Hai mặt áp vào nhau bị che khuất.</text></g>`);
+};
 const svgExpandSquare = added => svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
   `<rect x="86" y="42" width="110" height="110" fill="#e2efd4" stroke="#173e34" stroke-width="2.5"/>` +
@@ -248,28 +252,32 @@ const svgMidpointSimple = ab => svgUri(
   `<text x="100" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">AM = ?</text>` +
   `<text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6359">Cả đoạn AB = ${ab} cm · M là trung điểm (AM = MB)</text>`
 );
-const svgSuppAngles = ang => svgUri(
-  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
-  `<line x1="36" y1="146" x2="284" y2="146" stroke="#173e34" stroke-width="3"/>` +
-  `<line x1="160" y1="146" x2="226" y2="54" stroke="#c85a32" stroke-width="3"/>` +
-  `<circle cx="160" cy="146" r="4.5" fill="#173e34"/>` +
-  `<path d="M 196 146 A 36 36 0 0 0 181 117" fill="none" stroke="#2f664b" stroke-width="2.5"/>` +
-  `<path d="M 181 117 A 36 36 0 0 0 124 146" fill="none" stroke="#c85a32" stroke-width="2.5"/>` +
-  `<text x="218" y="130" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2f664b">${ang}°</text>` +
-  `<text x="116" y="124" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c85a32">?°</text>` +
-  `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hai góc kề bù tạo thành đường thẳng (tổng 180°)</text>`
-);
+const svgSuppAngles = ang => {
+  const at = (radius, degrees) => {
+    const a=degrees*Math.PI/180;
+    return [(160+radius*Math.cos(a)).toFixed(2), (146-radius*Math.sin(a)).toFixed(2)];
+  };
+  const [x,y]=at(118,ang), cut=at(36,ang).join(' ');
+  const note=(value,deg,color)=>{
+    const [tx,ty]=at(86,deg);
+    return `<text x="${tx}" y="${ty}" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="${color}">${value}°</text>`;
+  };
+  return svgUri(
+    `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
+    `<line x1="36" y1="146" x2="284" y2="146" stroke="#173e34" stroke-width="3"/>` +
+    `<line x1="160" y1="146" x2="${x}" y2="${y}" stroke="#c85a32" stroke-width="3"/>` +
+    `<circle cx="160" cy="146" r="4.5" fill="#173e34"/>` +
+    `<path d="M196 146A36 36 0 0 0 ${cut}" fill="none" stroke="#2f664b" stroke-width="2.5"/>` +
+    `<path d="M${cut}A36 36 0 0 0 124 146" fill="none" stroke="#c85a32" stroke-width="2.5"/>` +
+    note(ang,ang/2,'#2f664b')+note('?',(ang+180)/2,'#a33e17')+
+    `<text x="160" y="176" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hai góc ghép thành một góc bẹt (180°).</text>`
+  );
+};
 const svgCollinearPoints = n => svgUri(
-  `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
-  `<line x1="28" y1="100" x2="292" y2="100" stroke="#173e34" stroke-width="2.5"/>` +
-  `<circle cx="52" cy="100" r="5" fill="#c85a32"/><circle cx="100" cy="100" r="5" fill="#c85a32"/>` +
-  `<circle cx="148" cy="100" r="5" fill="#c85a32"/><circle cx="220" cy="100" r="5" fill="#c85a32"/><circle cx="268" cy="100" r="5" fill="#c85a32"/>` +
-  `<text x="184" y="96" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#4f6359">…</text>` +
-  `<text x="52" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₁</text>` +
-  `<text x="100" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₂</text>` +
-  `<text x="148" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A₃</text>` +
-  `<text x="268" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#173e34">A${n}</text>` +
-  `<text x="160" y="150" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">${n} điểm phân biệt trên cùng 1 đường thẳng</text>`
+  `<path d="M18 100H302" stroke="#173e34" stroke-width="2.5"/>`+
+  Array.from({length:n},(_,i)=>`<circle cx="${30+i*260/(n-1)}" cy="100" r="5" fill="#ad4513"/>`).join('')+
+  `<text x="160" y="60" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#173e34">${n} điểm trên cùng một đường thẳng</text>`+
+  `<text x="160" y="152" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#173e34">Thử nối điểm đầu với lần lượt từng điểm còn lại.</text>`
 );
 const svgGridSquares = n => {
   const size = 120, x0 = 100, y0 = 32, step = size / n;
@@ -316,36 +324,43 @@ const svgRectShrink = (p1, p2) => svgUri(
   `<text x="160" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#8a4715">Hình cũ: P = ${p1} cm (phần cam bị cắt bớt)</text>` +
   `<text x="160" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4f6359">Hai dải bị cắt giao nhau tại 1 hình vuông góc</text>`
 );
-const svgRectDiagAEGD = k => svgUri(
+const svgRectDiagAEGD = k => {
+  const ex=56+208/k, gx=56+208*k/(2*k-1), gy=158-124*k/(2*k-1);
+  return svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
   `<rect x="56" y="34" width="208" height="124" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
-  `<polygon points="56,34 125,34 185,84 56,158" fill="#f8d59b" fill-opacity="0.85" stroke="#b56c2a" stroke-width="2.2"/>` +
+  `<polygon points="56,34 ${ex},34 ${gx},${gy} 56,158" fill="#f8d59b" fill-opacity="0.85" stroke="#b56c2a" stroke-width="2.2"/>` +
   `<line x1="56" y1="158" x2="264" y2="34" stroke="#173e34" stroke-width="2"/>` +
-  `<line x1="125" y1="34" x2="264" y2="158" stroke="#2e6f5b" stroke-width="2"/>` +
-  `<circle cx="125" cy="34" r="4" fill="#b56c2a"/><circle cx="185" cy="84" r="4.5" fill="#c85a32"/>` +
+  `<line x1="${ex}" y1="34" x2="264" y2="158" stroke="#2e6f5b" stroke-width="2"/>` +
+  `<circle cx="${ex}" cy="34" r="4" fill="#b56c2a"/><circle cx="${gx}" cy="${gy}" r="4.5" fill="#c85a32"/>` +
   `<text x="44" y="30" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">A</text>` +
   `<text x="268" y="30" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">B</text>` +
   `<text x="268" y="168" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">C</text>` +
   `<text x="42" y="168" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">D</text>` +
-  `<text x="120" y="24" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b56c2a">E</text>` +
-  `<text x="193" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">G</text>` +
+  `<text x="${ex-5}" y="24" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b56c2a">E</text>` +
+  `<text x="${gx+12}" y="${gy+4}" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c85a32">G</text>` +
   `<text x="160" y="185" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">AE = 1/${k} AB · G là giao điểm của DB và EC</text>`
-);
-const svgTrapezoidRatio = k => svgUri(
+  );
+};
+const svgTrapezoidRatio = k => {
+  const bx=104+216/k, px=52+(bx-52)*k/(2*k+1), py=156-122*k/(2*k+1);
+  return svgUri(
   `<rect width="320" height="200" rx="12" fill="#f7faf7"/>` +
-  `<polygon points="104,34 184,34 268,156 52,156" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
-  `<polygon points="78,95 162,156 52,156" fill="#c3e6df" fill-opacity="0.9" stroke="#174c3c" stroke-width="2"/>` +
+  `<polygon points="104,34 ${bx},34 268,156 52,156" fill="#edf4e3" stroke="#173e34" stroke-width="2.5"/>` +
+  `<polygon points="78,95 ${px},${py} 52,156" fill="#c3e6df" fill-opacity="0.9" stroke="#174c3c" stroke-width="2"/>` +
   `<line x1="104" y1="34" x2="268" y2="156" stroke="#173e34" stroke-width="1.8" stroke-dasharray="4 3"/>` +
   `<line x1="78" y1="95" x2="268" y2="156" stroke="#2e6f5b" stroke-width="1.8"/>` +
-  `<line x1="184" y1="34" x2="52" y2="156" stroke="#c85a32" stroke-width="1.8" stroke-dasharray="4 3"/>` +
+  `<line x1="${bx}" y1="34" x2="52" y2="156" stroke="#c85a32" stroke-width="1.8" stroke-dasharray="4 3"/>` +
   `<circle cx="78" cy="95" r="4" fill="#174c3c"/>` +
   `<text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">A</text>` +
-  `<text x="188" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">B</text>` +
+  `<text x="${bx+5}" y="28" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">B</text>` +
   `<text x="272" y="164" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">C</text>` +
   `<text x="38" y="164" font-family="sans-serif" font-size="13" font-weight="bold" fill="#173e34">D</text>` +
-  `<text x="60" y="96" font-family="sans-serif" font-size="13" font-weight="bold" fill="#174c3c">N</text>` +
-  `<text x="160" y="184" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">Hình thang ABCD có CD = ${k} × AB · N là trung điểm AD</text>`
-);
+  `<text x="55" y="94" font-family="sans-serif" font-size="13" font-weight="bold" fill="#174c3c">N</text>` +
+  `<circle cx="${px}" cy="${py}" r="3" fill="#173e34"/><text x="${px+6}" y="${py+23}" font-size="14" font-family="sans-serif" fill="#173e34">P</text>` +
+  `<text x="160" y="184" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6359">CD = ${k} × AB. Điểm N ở chính giữa AD.</text>`
+  );
+};
 
 function inferMathMethod(prompt, solution, image) {
   const txt = `${prompt} ${solution}`.toLowerCase();
@@ -357,6 +372,7 @@ function inferMathMethod(prompt, solution, image) {
   return 'group';
 }
 function formatMathBankSolution(solution, answer) {
+  const displayAnswer = String(answer).replace(/^(\d+)\.(\d+)$/, '$1,$2');
   const s = String(solution || '').trim();
   if (!s || s.includes('Bước 1:')) return s;
   const rawSteps = s
@@ -364,10 +380,10 @@ function formatMathBankSolution(solution, answer) {
     .map(x => x.trim().replace(/\.+$/, ''))
     .filter(Boolean);
   if (rawSteps.length <= 1) {
-    return `Bước 1: ${s.replace(/\.+$/, '')}.\nĐáp số: ${answer}.`;
+    return `Bước 1: ${s.replace(/\.+$/, '')}.\nĐáp số: ${displayAnswer}.`;
   }
   const lines = rawSteps.map((step, i) => `Bước ${i + 1}: ${step}.`);
-  if (!/đáp số/i.test(lines.at(-1))) lines.push(`Đáp số: ${answer}.`);
+  if (!/đáp số/i.test(lines.at(-1))) lines.push(`Đáp số: ${displayAnswer}.`);
   return lines.join('\n');
 }
 
@@ -569,8 +585,8 @@ const G4_ADV = [
     return qItem(id, 4, 'advanced', `Cho dãy số cách đều: ${start}, ${start + step}, ${start + 2 * step}, … Tìm số hạng thứ ${n} của dãy.`, nth, `Mỗi lần em cộng thêm ${start + step} − ${start} = ${step}. Từ số đầu đến số thứ ${n} cần ${n} − 1 = ${n - 1} lần cộng. Vậy số cần tìm là ${start} + ${n - 1} × ${step} = ${nth}.`);
   },
   (rng, id) => {
-    const init = rng.int(12, 36) * 2, give = rng.int(4, 15), left = init / 2 - give;
-    return qItem(id, 4, 'advanced', `Lan có một số nhãn vở. Lan cho em một nửa số nhãn, rồi cho thêm ${give} nhãn nữa thì Lan còn lại ${left} nhãn. Hỏi lúc đầu Lan có bao nhiêu nhãn vở?`, init, `Đi ngược từ cuối: trước khi cho thêm ${give} nhãn có ${left} + ${give} = ${init / 2} nhãn (ứng với một nửa). Lúc đầu có ${init / 2} × 2 = ${init} nhãn.`);
+    const init = rng.int(12, 36) * 2, give = Math.min(rng.int(4, 15), init / 2 - 1), left = init / 2 - give;
+    return qItem(id, 4, 'advanced', `Lan có một số nhãn vở. Lần đầu Lan cho em một nửa số nhãn. Lần sau Lan cho em thêm ${give} nhãn. Sau cả hai lần, Lan còn ${left} nhãn. Hỏi lúc đầu Lan có bao nhiêu nhãn vở?`, init, `Đi ngược từ cuối: trước khi cho thêm ${give} nhãn có ${left} + ${give} = ${init / 2} nhãn (ứng với một nửa). Lúc đầu có ${init / 2} × 2 = ${init} nhãn.`);
   },
   (rng, id) => {
     const side = rng.int(4, 11);
@@ -636,7 +652,7 @@ const G4_CHG = [
   (rng, id) => {
     // Cut square perimeter increase
     const s = rng.int(5, 12);
-    return qItem(id, 4, 'challenge', `Một hình vuông cạnh ${s} cm được ghép từ các ô vuông nhỏ cạnh 1 cm. Nếu cắt bỏ đúng 1 ô vuông nhỏ nằm ở giữa cạnh trên (không phải ô góc) thì chu vi hình mới là bao nhiêu cm?`, 4 * s + 2, `Chu vi ban đầu là ${4 * s} cm. Bỏ 1 ô ở giữa cạnh mất 1 đoạn 1 cm nhưng lộ thêm 3 đoạn 1 cm ⇒ chu vi tăng 2 cm thành ${4 * s + 2} cm.`, 'Chu vi mới (cm)', 'Đếm số đoạn bị mất và số đoạn mới lộ ra.', svgCutSquare(s), `Hình vuông cạnh ${s} cm cắt bỏ 1 ô ở giữa cạnh trên`);
+    return qItem(id, 4, 'challenge', `Một hình vuông cạnh ${s} cm được ghép từ các ô vuông nhỏ cạnh 1 cm. Em bỏ một ô ở hàng trên cùng, ngay bên phải ô đầu tiên. Chu vi phần còn lại là bao nhiêu xăng-ti-mét?`, 4 * s + 2, `Chu vi ban đầu là ${4 * s} cm. Bỏ một ô ở cạnh trên, ngoài hai góc, làm mất 1 đoạn 1 cm nhưng lộ thêm 3 đoạn 1 cm ⇒ chu vi tăng 2 cm thành ${4 * s + 2} cm.`, 'Chu vi mới (cm)', 'Đếm số đoạn bị mất và số đoạn mới lộ ra.', svgCutSquare(s), `Hình vuông cạnh ${s} cm cắt bỏ 1 ô ở giữa cạnh trên`);
   },
   (rng, id) => {
     // Book page digits
@@ -662,9 +678,10 @@ const G4_CHG = [
   },
   (rng, id) => {
     // Fraction work backward
-    const d = rng.pick([3, 4, 5]), add = rng.int(5, 15), part = rng.int(6, 16);
+    const d = rng.pick([3, 4, 5]), requested = rng.int(5, 15), part = rng.int(6, 16);
+    const add = Math.min(requested, (d - 1) * part - 1);
     const rem = (d - 1) * part - add;
-    return qItem(id, 4, 'challenge', `Buổi sáng cửa hàng bán 1/${d} số gạo, buổi chiều bán thêm ${add} kg thì còn lại ${rem} kg. Hỏi lúc đầu cửa hàng có bao nhiêu kg gạo?`, d * part, `Trước buổi chiều còn ${rem} + ${add} = ${(d - 1) * part} kg, ứng với ${d - 1}/${d} số gạo ⇒ lúc đầu có ${d * part} kg.`, 'Số kg');
+    return qItem(id, 4, 'challenge', `Buổi sáng cửa hàng bán 1/${d} số gạo ban đầu. Buổi chiều cửa hàng bán thêm ${add} kg. Cuối ngày còn ${rem} kg. Lúc đầu cửa hàng có bao nhiêu ki-lô-gam gạo?`, d * part, `Trước khi bán buổi chiều, cửa hàng còn ${rem} + ${add} = ${(d - 1) * part} kg. Chia số gạo ban đầu thành ${d} phần bằng nhau. Buổi sáng bán 1 phần nên ${(d - 1) * part} kg ứng với ${d - 1} phần. Mỗi phần nặng ${(d - 1) * part} : ${d - 1} = ${part} kg. Lúc đầu có ${part} × ${d} = ${d * part} kg.`, 'Số kg');
   },
   (rng, id) => {
     // Rectangle area change
@@ -757,16 +774,16 @@ const G5_ADV = [
     const mode = rng.int(0, 3);
     const v1 = rng.int(32, 54), v2 = rng.int(38, 60), t = rng.int(2, 5), s = (v1 + v2) * t;
     if (mode === 0) {
-      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc đi ngược chiều từ A và B cách nhau ${s} km với vận tốc ${v1} km/h và ${v2} km/h. Hỏi sau mấy giờ hai xe gặp nhau?`, t, `Tổng vận tốc: ${v1} + ${v2} = ${v1 + v2} km/h. Thời gian gặp nhau: ${s} : ${v1 + v2} = ${t} giờ.`, 'Số giờ');
+      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc từ A và B, đi về phía nhau. Hai điểm cách nhau ${s} km. Xe từ A đi ${v1} km/h, xe từ B đi ${v2} km/h. Hỏi sau mấy giờ hai xe gặp nhau?`, t, `Tổng vận tốc: ${v1} + ${v2} = ${v1 + v2} km/h. Thời gian gặp nhau: ${s} : ${v1 + v2} = ${t} giờ.`, 'Số giờ');
     }
     if (mode === 1) {
       return qItem(id, 5, 'advanced', `Xe máy đi từ A (${v1} km/h) và ô tô đi từ B (${v2} km/h) khởi hành cùng lúc ngược chiều nhau trên quãng đường AB dài ${s} km. Chỗ hai xe gặp nhau cách A bao nhiêu km?`, v1 * t, `Thời gian gặp nhau = ${s} : (${v1} + ${v2}) = ${t} giờ ⇒ chỗ gặp cách A: ${v1} × ${t} = ${v1 * t} km.`, 'Khoảng cách (km)');
     }
     if (mode === 2) {
-      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc ngược chiều từ A và B cách nhau ${s} km và gặp nhau sau ${t} giờ. Biết xe đi từ A có vận tốc ${v1} km/h, tính vận tốc xe đi từ B (km/h).`, v2, `Tổng vận tốc = ${s} : ${t} = ${v1 + v2} km/h ⇒ vận tốc xe B = ${v1 + v2} − ${v1} = ${v2} km/h.`, 'Vận tốc xe B (km/h)');
+      return qItem(id, 5, 'advanced', `Hai xe khởi hành cùng lúc từ A và B, đi về phía nhau. Hai điểm cách nhau ${s} km. Sau ${t} giờ, hai xe gặp nhau. Biết xe đi từ A có vận tốc ${v1} km/h, tính vận tốc xe đi từ B (km/h).`, v2, `Tổng vận tốc = ${s} : ${t} = ${v1 + v2} km/h ⇒ vận tốc xe B = ${v1 + v2} − ${v1} = ${v2} km/h.`, 'Vận tốc xe B (km/h)');
     }
     const dist = v1 + (v1 + v2) * t;
-    return qItem(id, 5, 'advanced', `Quãng đường AB dài ${dist} km. Xe A (${v1} km/h) đi trước 1 giờ, sau đó xe B (${v2} km/h) mới xuất phát từ B đi ngược chiều về A. Hỏi sau mấy giờ kể từ lúc xe B xuất phát thì hai xe gặp nhau?`, t, `Sau 1 giờ xe A đi được ${v1} km, quãng đường còn lại là ${dist} − ${v1} = ${s} km ⇒ gặp nhau sau ${s} : (${v1} + ${v2}) = ${t} giờ.`, 'Số giờ');
+    return qItem(id, 5, 'advanced', `Quãng đường AB dài ${dist} km. Xe A chạy từ A về B với vận tốc ${v1} km/h. Xe A đi trước 1 giờ, rồi xe B mới xuất phát từ B về A với vận tốc ${v2} km/h. Hỏi sau mấy giờ kể từ lúc xe B xuất phát thì hai xe gặp nhau?`, t, `Sau 1 giờ xe A đi được ${v1} km, quãng đường còn lại là ${dist} − ${v1} = ${s} km ⇒ gặp nhau sau ${s} : (${v1} + ${v2}) = ${t} giờ.`, 'Số giờ');
   },
   (rng, id) => {
     const mode = rng.int(0, 2);
@@ -783,13 +800,14 @@ const G5_ADV = [
     const mode = rng.int(0, 2);
     const side = rng.int(2, 6) * 4;
     const ans = (side * side * 3) / 8;
+    const ratio = 'Hãy nhìn ba tam giác ở ngoài DMN. DAM và NCD có hai cạnh góc vuông dài bằng một cạnh và nửa cạnh hình vuông, nên mỗi tam giác chiếm 1/4 hình vuông. MBN có cả hai cạnh góc vuông bằng nửa cạnh hình vuông nên chiếm 1/8. Phần DMN còn lại chiếm 1 − 1/4 − 1/4 − 1/8 = 3/8 hình vuông.';
     if (mode === 0) {
-      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm. Lấy M là trung điểm AB, N là trung điểm BC. Tính diện tích tam giác DMN (cm²).`, ans, `S(ABCD) = ${side * side}. Trừ 3 tam giác vuông DAM, MBN, NCD (tổng 5/8 diện tích) còn 3/8 × ${side * side} = ${ans} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ 3 tam giác vuông xung quanh.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với trung điểm M, N và tam giác DMN`);
+      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm. Lấy M là trung điểm AB, N là trung điểm BC. Tính diện tích tam giác DMN (cm²).`, ans, `${ratio} Diện tích DMN bằng 3/8 × (${side} × ${side}) = ${ans} cm².`, 'Diện tích (cm²)', 'Lấy diện tích hình vuông trừ 3 tam giác vuông xung quanh.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với trung điểm M, N và tam giác DMN`);
     }
     if (mode === 1) {
-      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD, lấy M là trung điểm AB, N là trung điểm BC. Biết diện tích tam giác DMN bằng ${ans} cm², tính diện tích hình vuông ABCD (cm²).`, side * side, `Tam giác DMN chiếm 3/8 diện tích hình vuông ABCD ⇒ S(ABCD) = ${ans} : 3 × 8 = ${side * side} cm².`, 'Diện tích ABCD (cm²)', 'Tính tỉ số giữa S(DMN) và S(ABCD).', svgSquareDMN('?'), 'Hình vuông ABCD với trung điểm M, N và tam giác DMN');
+      return qItem(id, 5, 'advanced', `Cho hình vuông ABCD, lấy M là trung điểm AB, N là trung điểm BC. Biết diện tích tam giác DMN bằng ${ans} cm², tính diện tích hình vuông ABCD (cm²).`, side * side, `${ratio} Diện tích hình vuông bằng ${ans} : 3 × 8 = ${side * side} cm².`, 'Diện tích ABCD (cm²)', 'Tính tỉ số giữa S(DMN) và S(ABCD).', svgSquareDMN('?'), 'Hình vuông ABCD với trung điểm M, N và tam giác DMN');
     }
-    return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm, M là trung điểm AB và N là trung điểm BC. Hỏi diện tích tam giác DMN chiếm bao nhiêu phần trăm diện tích hình vuông ABCD (nhập số thập phân, ví dụ 12,5)?`, 37.5, `S(DMN) = 3/8 S(ABCD) = 3 : 8 × 100% = 37,5% (không phụ thuộc độ dài cạnh).`, 'Số phần trăm', 'Tính tỉ số diện tích rồi đổi sang phần trăm.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với tam giác DMN`);
+    return qItem(id, 5, 'advanced', `Cho hình vuông ABCD cạnh ${side} cm, M là trung điểm AB và N là trung điểm BC. Hỏi diện tích tam giác DMN chiếm bao nhiêu phần trăm diện tích hình vuông ABCD (nhập số thập phân, ví dụ 12,5)?`, 37.5, `${ratio} Đổi ra phần trăm, ta có 3 : 8 × 100% = 37,5%.`, 'Số phần trăm', 'Tính tỉ số diện tích rồi đổi sang phần trăm.', svgSquareDMN(side), `Hình vuông ABCD cạnh ${side} cm với tam giác DMN`);
   },
   (rng, id) => {
     const mode = rng.int(0, 3);
@@ -804,10 +822,10 @@ const G5_ADV = [
     }
     if (mode === 2) {
       const atLeast2 = 12 * (n - 2) + 8;
-      return qItem(id, 5, 'advanced', `Ghép các khối lập phương đơn vị thành một khối lập phương cạnh ${n} rồi sơn cả 6 mặt ngoài. Có bao nhiêu khối nhỏ được sơn ít nhất 2 mặt?`, atLeast2, `Có 8 khối góc sơn 3 mặt và 12 × (${n} − 2) khối cạnh sơn 2 mặt ⇒ tổng ${atLeast2} khối.`, 'Số khối nhỏ', 'Cộng số khối ở 8 góc (sơn 3 mặt) với số khối dọc 12 cạnh (sơn 2 mặt).', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+      return qItem(id, 5, 'advanced', `Ghép các khối lập phương nhỏ bằng nhau thành một khối lập phương lớn, mỗi cạnh gồm ${n} khối nhỏ. Sơn cả 6 mặt ngoài của khối lớn. Có bao nhiêu khối nhỏ được sơn ít nhất 2 mặt?`, atLeast2, `Có 8 khối góc sơn 3 mặt và 12 × (${n} − 2) khối cạnh sơn 2 mặt ⇒ tổng ${atLeast2} khối.`, 'Số khối nhỏ', 'Cộng số khối ở 8 góc (sơn 3 mặt) với số khối dọc 12 cạnh (sơn 2 mặt).', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
     }
     const oneFace = 6 * (n - 2) * (n - 2);
-    return qItem(id, 5, 'advanced', `Sơn cả 6 mặt ngoài khối lập phương lớn cạnh ${n}. Có bao nhiêu khối nhỏ được sơn đúng 1 mặt?`, oneFace, `Mỗi mặt có (${n} − 2)² khối ở giữa ⇒ 6 mặt có ${oneFace} khối.`, 'Số khối nhỏ', 'Khối sơn 1 mặt nằm ở giữa 6 mặt, không chạm cạnh ngoài.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
+    return qItem(id, 5, 'advanced', `Ghép một khối lập phương lớn, mỗi cạnh gồm ${n} khối lập phương nhỏ bằng nhau. Sơn cả 6 mặt ngoài của khối lớn. Có bao nhiêu khối nhỏ được sơn đúng 1 mặt?`, oneFace, `Mỗi mặt có (${n} − 2)² khối ở giữa ⇒ 6 mặt có ${oneFace} khối.`, 'Số khối nhỏ', 'Khối sơn 1 mặt nằm ở giữa 6 mặt, không chạm cạnh ngoài.', svgCubeBasic(`${n} khối`, `Khối lập phương lớn ${n}×${n}×${n} sơn 6 mặt ngoài`), `Khối lập phương lớn cạnh ${n}`);
   },
   (rng, id) => {
     const mode = rng.int(0, 2);
@@ -867,9 +885,9 @@ const G5_ADV = [
       return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây đi qua một cây cầu dài ${adjBridge} m. Hỏi từ lúc đầu tàu lên cầu đến lúc toa cuối rời hẳn cầu mất bao nhiêu giây?`, time, `Quãng đường tàu phải đi = ${trainLen} + ${adjBridge} = ${total} m ⇒ thời gian = ${total} : ${speed} = ${time} giây.`, 'Số giây');
     }
     if (mode === 1) {
-      return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây đi qua hết một cây cầu trong ${time} giây. Tính chiều dài cây cầu (m).`, adjBridge, `Tổng quãng đường tàu đi trong ${time} giây là ${speed} × ${time} = ${total} m ⇒ chiều dài cầu = ${total} − ${trainLen} = ${adjBridge} m.`, 'Chiều dài cầu (m)');
+      return qItem(id, 5, 'advanced', `Một đoàn tàu dài ${trainLen} m chạy với vận tốc ${speed} m/giây qua một cây cầu. Từ lúc đầu tàu vừa tới cầu đến lúc đuôi tàu vừa ra khỏi cầu là ${time} giây. Tính chiều dài cây cầu (m).`, adjBridge, `Tổng quãng đường tàu đi trong ${time} giây là ${speed} × ${time} = ${total} m ⇒ chiều dài cầu = ${total} − ${trainLen} = ${adjBridge} m.`, 'Chiều dài cầu (m)');
     }
-    return qItem(id, 5, 'advanced', `Một đoàn tàu chạy với vận tốc ${speed} m/giây vượt qua một cây cầu dài ${adjBridge} m hết ${time} giây. Tính chiều dài đoàn tàu (m).`, trainLen, `Tổng quãng đường tàu đi = ${speed} × ${time} = ${total} m ⇒ chiều dài tàu = ${total} − ${adjBridge} = ${trainLen} m.`, 'Chiều dài tàu (m)');
+    return qItem(id, 5, 'advanced', `Một đoàn tàu chạy với vận tốc ${speed} m/giây qua một cây cầu dài ${adjBridge} m. Từ lúc đầu tàu vừa tới cầu đến lúc đuôi tàu vừa ra khỏi cầu là ${time} giây. Tính chiều dài đoàn tàu (m).`, trainLen, `Tổng quãng đường tàu đi = ${speed} × ${time} = ${total} m ⇒ chiều dài tàu = ${total} − ${adjBridge} = ${trainLen} m.`, 'Chiều dài tàu (m)');
   }
 ];
 
@@ -908,7 +926,7 @@ const G5_CHG = [
     const colors = rng.pick([3, 4]);
     const ways = colors * (colors - 1) * (colors - 1) + colors * (colors - 1) * (colors - 2) * (colors - 2);
     // For 4 chairs in a circle with c colors: same (1,3): c*(c-1)*(c-1); diff (1,3): c*(c-1)*(c-2)*(c-2)
-    return qItem(id, 5, 'challenge', `Một bàn tròn có 4 ghế đánh số 1, 2, 3, 4 theo vòng tròn. Dùng ${colors} màu khác nhau để tô mỗi ghế một màu sao cho hai ghế cạnh nhau khác màu. Có mấy cách tô?`, ways, `Ghế 1 và 3 cùng màu: ${colors}×${colors - 1}×${colors - 1} = ${colors * (colors - 1) * (colors - 1)}. Ghế 1 và 3 khác màu: ${colors}×${colors - 1}×${colors - 2}×${colors - 2} = ${colors * (colors - 1) * (colors - 2) * (colors - 2)}. Tổng ${ways} cách.`);
+    return qItem(id, 5, 'challenge', `Bốn ghế đặt quanh một bàn tròn, đánh số lần lượt 1, 2, 3, 4. Ghế 4 cũng cạnh ghế 1. Có ${colors} màu để chọn. Tô mỗi ghế một màu sao cho hai ghế cạnh nhau khác màu. Có thể dùng lại màu và không cần dùng hết các màu. Có mấy cách tô?`, ways, `Ghế 1 và 3 cùng màu: ${colors}×${colors - 1}×${colors - 1} = ${colors * (colors - 1) * (colors - 1)}. Ghế 1 và 3 khác màu: ${colors}×${colors - 1}×${colors - 2}×${colors - 2} = ${colors * (colors - 1) * (colors - 2) * (colors - 2)}. Tổng ${ways} cách.`);
   },
   (rng, id) => {
     // Parity case-counting: choose 3 from 1..6 with even sum (or 1..8)
@@ -973,7 +991,7 @@ const G5_CHG = [
     const xKm = Number((2.4 * k).toFixed(1));
     const tTotalH = mult + k; // exact integer hours!
     const totalAD = Number((2 * xKm + flatKm).toFixed(1));
-    return qItem(id, 5, 'challenge', `Quãng đường AD gồm đoạn lên dốc AB, đoạn xuống dốc BC (biết AB = BC) và đoạn đường bằng CD dài ${flatKm} km. Một người đi bộ lên dốc ${vUp} km/h, xuống dốc ${vDown} km/h và đi đường bằng ${vFlat} km/h hết tất cả ${tTotalH} giờ. Tính độ dài quãng đường AD (km).`, totalAD, `Thời gian đi đoạn đường bằng CD là ${flatKm} : ${vFlat} = ${mult} giờ ⇒ Thời gian đi cả AB và BC là ${tTotalH} − ${mult} = ${k} giờ. Vì AB = BC nên tỉ số vận tốc lên/xuống là 4 : 6 = 2 : 3 ⇒ tỉ số thời gian lên/xuống là 3 : 2 ⇒ Thời gian lên dốc AB là ${k} : 5 × 3 = ${String(0.6 * k).replace('.', ',')} giờ ⇒ AB = BC = 4 × ${String(0.6 * k).replace('.', ',')} = ${String(xKm).replace('.', ',')} km ⇒ AD = 2 × ${String(xKm).replace('.', ',')} + ${flatKm} = ${String(totalAD).replace('.', ',')} km.`, 'Độ dài AD (km)');
+    return qItem(id, 5, 'challenge', `Một người đi bộ từ A lên đỉnh dốc B, xuống dốc đến C rồi đi trên đường bằng đến D. Hai đoạn dốc AB và BC dài bằng nhau. Đoạn CD dài ${flatKm} km. Người đó đi lên với vận tốc ${vUp} km/h, đi xuống ${vDown} km/h và đi trên đường bằng ${vFlat} km/h. Cả chuyến đi hết ${tTotalH} giờ, không nghỉ. Người đó đã đi bao nhiêu ki-lô-mét?`, totalAD, `Thời gian đi đoạn đường bằng CD là ${flatKm} : ${vFlat} = ${mult} giờ ⇒ Thời gian đi cả AB và BC là ${tTotalH} − ${mult} = ${k} giờ. Hai dốc dài bằng nhau. Đi lên chậm hơn nên mất nhiều thời gian hơn. Cứ 3 giờ lên dốc đi được 4 × 3 = 12 km, bằng 2 giờ xuống dốc (6 × 2 = 12 km). Chia thời gian đi hai dốc thành 3 + 2 = 5 phần bằng nhau. Thời gian lên dốc là ${k} : 5 × 3 = ${String(6 * k / 10).replace('.', ',')} giờ ⇒ AB = BC = 4 × ${String(6 * k / 10).replace('.', ',')} = ${String(xKm).replace('.', ',')} km ⇒ AD = 2 × ${String(xKm).replace('.', ',')} + ${flatKm} = ${String(totalAD).replace('.', ',')} km.`, 'Độ dài AD (km)');
   },
   (rng, id) => {
     // 2. Symmetric triple sums of 4 people (Archimedes style)
@@ -1046,7 +1064,7 @@ const G5_CHG = [
     const posInRow = rng.int(1, 4);
     const idx = (row - 1) * 4 + posInRow;
     const num = 2 * idx - 1;
-    return qItem(id, 5, 'challenge', `Các số tự nhiên lẻ 1, 3, 5, 7, … được điền lần lượt vào một bảng gồm 4 cột (hàng lẻ từ trái sang phải, hàng chẵn từ phải sang trái). Hỏi số ${num} nằm ở HÀNG thứ mấy?`, row, `Số ${num} là số lẻ thứ (${num} − 1) : 2 + 1 = ${idx} trong dãy. Vì mỗi hàng có 4 số và ${idx} = ${row - 1} × 4 + ${posInRow} nên số ${num} nằm ở hàng thứ ${row}.`, 'Số thứ tự hàng');
+    return qItem(id, 5, 'challenge', `Lan viết các số lẻ từ 1 vào bảng, mỗi hàng 4 số. Hàng 1, Lan viết từ trái sang phải. Hàng 2, Lan bắt đầu ở ô ngoài cùng bên phải và viết từ phải sang trái. Cứ xuống một hàng, Lan lại đổi chiều viết. Số ${num} nằm ở hàng thứ mấy?`, row, `Số ${num} là số lẻ thứ (${num} − 1) : 2 + 1 = ${idx} trong dãy. Đổi chiều viết chỉ làm đổi cột. Mỗi hàng vẫn có 4 số. Viết ${idx} = ${row - 1} × 4 + ${posInRow}. Sau ${row - 1} hàng đầy, Lan viết thêm ${posInRow} số ở hàng tiếp theo để tới ${num}. Đó là hàng ${row}.`, 'Số thứ tự hàng');
   }
 ];
 
@@ -1094,7 +1112,7 @@ const G6_BASIC = [
   },
   (rng, id) => {
     const ang = rng.int(25, 145);
-    return qItem(id, 6, 'basic', `Hai góc kề bù có tổng bằng 180°. Một góc bằng ${ang}°. Góc còn lại bằng bao nhiêu độ?`, 180 - ang, `Góc còn lại = 180° − ${ang}° = ${180 - ang}°.`, 'Số đo (độ)', 'Lấy 180° trừ đi góc đã biết.', svgSuppAngles(ang), `Hai góc kề bù với một góc ${ang} độ`);
+    return qItem(id, 6, 'basic', `Hai góc có chung một cạnh. Hai cạnh còn lại tạo thành một đường thẳng như hình. Đây là hai góc kề bù, có tổng bằng 180°. Một góc bằng ${ang}°. Góc còn lại bằng bao nhiêu độ?`, 180 - ang, `Góc còn lại = 180° − ${ang}° = ${180 - ang}°.`, 'Số đo (độ)', 'Lấy 180° trừ đi góc đã biết.', svgSuppAngles(ang), `Hai góc kề bù với một góc ${ang} độ`);
   },
   (rng, id) => {
     const n = rng.int(10, 40), a = rng.int(2, 8);
@@ -1128,7 +1146,7 @@ const G6_ADV = [
   },
   (rng, id) => {
     const a = rng.pick([6, 8, 10, 12]), b = rng.pick([9, 12, 15, 16]);
-    return qItem(id, 6, 'advanced', `Hai đèn tín hiệu cùng sáng lúc 0 giây. Đèn A nháy mỗi ${a} giây, đèn B nháy mỗi ${b} giây. Sau ít nhất bao nhiêu giây hai đèn lại cùng sáng?`, lcm(a, b), `Thời điểm trùng đầu tiên là BCNN(${a}, ${b}) = ${lcm(a, b)} giây.`);
+    return qItem(id, 6, 'advanced', `Hai đèn vừa cùng chớp. Đèn A cứ ${a} giây chớp một lần. Đèn B cứ ${b} giây chớp một lần. Sau ít nhất bao nhiêu giây hai đèn lại cùng chớp?`, lcm(a, b), `Muốn cả hai cùng chớp, số giây phải chờ phải chia hết cho cả ${a} và ${b}. Số dương nhỏ nhất như vậy là BCNN(${a}, ${b}) = ${lcm(a, b)}. Kiểm tra sau ${lcm(a,b)} giây, đèn A đã chớp thêm ${lcm(a,b)/a} lần và đèn B đã chớp thêm ${lcm(a,b)/b} lần.`);
   },
   (rng, id) => {
     const a = rng.int(2, 4), k = rng.int(2, 4), c = rng.int(1, 5);
@@ -1297,7 +1315,7 @@ const G6_CHG = [
     const L = lcm(a, b);
     const mult = rng.int(2, 4);
     const target = L * mult;
-    return qItem(id, 6, 'challenge', `Số học sinh khối 6 nằm trong khoảng từ ${target - L + 5} đến ${target + L - 5}. Khi xếp hàng ${a} hoặc hàng ${b} đều vừa đủ. Hỏi khối 6 có bao nhiêu học sinh?`, target, `Số học sinh là bội chung của ${a} và ${b} (BCNN = ${L}) nằm trong khoảng đã cho ⇒ ${target} học sinh.`);
+    return qItem(id, 6, 'challenge', `Số học sinh khối 6 nằm trong khoảng từ ${target - L + 5} đến ${target + L - 5}. Nếu mỗi hàng có ${a} bạn thì không thừa bạn nào. Nếu mỗi hàng có ${b} bạn thì cũng vừa đủ. Hỏi khối 6 có bao nhiêu học sinh?`, target, `Số học sinh là bội chung của ${a} và ${b} (BCNN = ${L}) nằm trong khoảng đã cho ⇒ ${target} học sinh.`);
   }
 ];
 
@@ -1358,12 +1376,11 @@ const G4_BRK = [
     return qItem(id, 4, 'breakthrough', `Ba bạn An, Bình, Chi có tổng cộng ${3 * end} nhãn vở. An cho Bình ${x1} nhãn, Bình cho Chi ${x2} nhãn, rồi Chi cho An ${x3} nhãn thì cả ba bạn có số nhãn bằng nhau. Hỏi lúc đầu An có bao nhiêu nhãn vở?`, a0, `Cuối cùng mỗi bạn có ${end} nhãn. An cho đi ${x1} và nhận lại ${x3} ⇒ lúc đầu An có ${end} + ${x1} − ${x3} = ${a0} nhãn.`);
   },
   (rng, id) => {
-    // Remainder cycle of days
-    const days = rng.int(30, 100);
-    const rem = days % 7;
-    // Start Monday (2), after days -> (2 + rem): 2=T2,3=T3,4=T4,5=T5,6=T6,7=T7,8=CN(use number of days left to Sunday? Better: numeric mod!)
-    const pos = ((days - 1) % 5) + 1;
-    return qItem(id, 4, 'breakthrough', `Xâu hạt lặp theo chu kỳ 5 hạt mang số thứ tự 1, 2, 3, 4, 5 rồi lại 1, 2, 3, 4, 5… Hỏi hạt thứ ${days} mang số mấy?`, pos, `Chia ${days} cho 5: nếu chia hết là số 5, còn lại lấy số dư. Hạt thứ ${days} mang số ${pos}.`);
+    const position = rng.int(30, 100);
+    const pos = ((position - 1) % 5) + 1;
+    const groups = Math.floor(position / 5);
+    const rest = position % 5;
+    return qItem(id, 4, 'breakthrough', `Mỗi hạt trên dây được ghi một số. Năm hạt đầu lần lượt ghi 1, 2, 3, 4, 5. Năm hạt tiếp theo cũng ghi 1, 2, 3, 4, 5 theo đúng thứ tự đó. Cứ tiếp tục như vậy, hạt thứ ${position} ghi số mấy?`, pos, `Mỗi nhóm có 5 hạt. Ta có ${position} = ${groups} × 5 + ${rest}. ${rest ? `Sau ${groups} nhóm đủ, ta đếm thêm ${rest} hạt trong nhóm kế tiếp. Hạt đó ghi số ${pos}.` : `Đếm vừa hết ${groups} nhóm. Hạt cuối mỗi nhóm ghi số 5 nên hạt thứ ${position} ghi số 5.`}`);
   },
   (rng, id) => {
     // Number of squares in an n x n grid
@@ -1397,14 +1414,14 @@ const G5_BRK = [
     // Meeting 1 at d1 from A, Meeting 2 at d2 from B -> AB = 3*d1 - d2 (ensure > d1 and > d2)
     const dist1 = rng.int(30, 55), dist2 = rng.int(15, dist1 - 5);
     const AB = 3 * dist1 - dist2;
-    return qItem(id, 5, 'breakthrough', `Hai xe xuất phát cùng lúc từ A và B đi ngược chiều nhau. Lần gặp nhau thứ nhất cách A ${dist1} km. Sau đó hai xe tiếp tục đi đến đầu bên kia rồi quay ngay lại và gặp nhau lần thứ hai cách B ${dist2} km. Tính quãng đường AB (km).`, AB, `Khi gặp nhau lần 1, tổng quãng đường hai xe là 1×AB và xe A đi được ${dist1} km. Khi gặp lần 2, tổng quãng đường là 3×AB nên xe A đi được 3 × ${dist1} = ${3 * dist1} km, chính bằng AB + ${dist2} ⇒ AB = ${3 * dist1} − ${dist2} = ${AB} km.`, 'Quãng đường AB (km)');
+    return qItem(id, 5, 'breakthrough', `Hai xe xuất phát cùng lúc từ A và B, đi về phía nhau. Mỗi xe luôn giữ nguyên tốc độ. Lần gặp nhau thứ nhất cách A ${dist1} km. Sau đó hai xe tiếp tục đi đến đầu bên kia rồi quay ngay lại và gặp nhau lần thứ hai cách B ${dist2} km. Tính quãng đường AB (km).`, AB, `Khi gặp nhau lần 1, tổng quãng đường hai xe là 1×AB và xe A đi được ${dist1} km. Khi gặp lần 2, tổng quãng đường là 3×AB nên xe A đi được 3 × ${dist1} = ${3 * dist1} km, chính bằng AB + ${dist2} ⇒ AB = ${3 * dist1} − ${dist2} = ${AB} km.`, 'Quãng đường AB (km)');
   },
   (rng, id) => {
     // Triangle area ratio: M on AB (AM = 1/3 AB), N on AC (AN = 1/2 AC) -> S(AMN) = 1/6 S(ABC)
     const k1 = rng.pick([2, 3, 4]), k2 = rng.pick([2, 3]);
     const unit = rng.int(4, 15);
     const S_ABC = k1 * k2 * unit;
-    return qItem(id, 5, 'breakthrough', `Cho tam giác ABC có diện tích ${S_ABC} cm². Trên cạnh AB lấy điểm M sao cho AM = 1/${k1} AB; trên cạnh AC lấy điểm N sao cho AN = 1/${k2} AC. Tính diện tích tứ giác BMNC (cm²).`, S_ABC - unit, `S(AMN) = (1/${k1}) × (1/${k2}) × S(ABC) = ${unit} cm² ⇒ S(BMNC) = ${S_ABC} − ${unit} = ${S_ABC - unit} cm².`, 'Diện tích (cm²)', 'Tính tỉ số diện tích tam giác AMN so với tam giác ABC trước.', svgTriangleBMNC(k1, k2), `Tam giác ABC với điểm M trên AB, N trên AC và phần tứ giác BMNC`);
+    return qItem(id, 5, 'breakthrough', `Cho tam giác ABC có diện tích ${S_ABC} cm². Trên cạnh AB lấy điểm M sao cho AM = 1/${k1} AB; trên cạnh AC lấy điểm N sao cho AN = 1/${k2} AC. Tính diện tích tứ giác BMNC (cm²).`, S_ABC - unit, `Nối M với C. Tam giác AMC và ABC có cùng chiều cao từ C. Đáy AM bằng 1/${k1} đáy AB, nên diện tích AMC là ${S_ABC} : ${k1} = ${unit*k2} cm². Tam giác AMN và AMC lại có cùng chiều cao từ M. Đáy AN bằng 1/${k2} đáy AC, nên diện tích AMN là ${unit*k2} : ${k2} = ${unit} cm². Bỏ tam giác AMN khỏi ABC, phần BMNC còn ${S_ABC} − ${unit} = ${S_ABC - unit} cm².`, 'Diện tích (cm²)', 'Tính tỉ số diện tích tam giác AMN so với tam giác ABC trước.', svgTriangleBMNC(k1, k2), `Tam giác ABC với điểm M trên AB, N trên AC và phần tứ giác BMNC`);
   },
   (rng, id) => {
     // Pigeonhole worst case with 4 colours
@@ -1554,9 +1571,11 @@ const G5_BRK = [
       [40, 60, 30, 60, 15]
     ];
     const [v1, v2, headMin, ac, cd] = rng.pick(cases);
-    const tCatchH = (v1 * (headMin / 60)) / (v2 - v1);
-    const tRetH = ac / v1;
-    return qItem(id, 5, 'breakthrough', `Một xe máy đi từ A với vận tốc ${v1} km/h. Sau đó ${headMin} phút, một ô tô cũng xuất phát từ A đuổi theo với vận tốc ${v2} km/h và gặp xe máy tại điểm C. Ngay tại C, xe máy quay về A, còn ô tô đi tiếp tới D rồi mới quay về A và về đến A CÙNG LÚC với xe máy. Tính quãng đường CD (km).`, cd, `Xe máy đi trước ${headMin} phút được ${v1 * headMin / 60} km ⇒ Ô tô đuổi kịp tại C sau ${String(tCatchH).replace('.', ',')} giờ (AC = ${ac} km). Từ C về A xe máy mất ${ac} : ${v1} = ${String(tRetH).replace('.', ',')} giờ. Trong cùng ${String(tRetH).replace('.', ',')} giờ đó, ô tô đi chặng C → D → C → A dài ${v2} × ${String(tRetH).replace('.', ',')} = ${String(v2 * tRetH).replace('.', ',')} km ⇒ 2 × CD = ${String(v2 * tRetH).replace('.', ',')} − ${ac} = ${String(2 * cd).replace('.', ',')} ⇒ CD = ${String(cd).replace('.', ',')} km.`, 'Độ dài CD (km)');
+    const catchMinutes = v1 * headMin / (v2 - v1);
+    const backMinutes = 60 * ac / v1;
+    const carDistance = v2 * backMinutes / 60;
+    const vi = n => String(n).replace('.', ',');
+    return qItem(id, 5, 'breakthrough', `Một xe máy đi từ A với vận tốc ${v1} km/h. Sau ${headMin} phút, một ô tô xuất phát từ A, đi cùng đường với vận tốc ${v2} km/h. Ô tô đuổi kịp xe máy ở C. Xe máy quay về A ngay. Ô tô đi tiếp đến D rồi quay lại, qua C và về đến A cùng lúc với xe máy. Hai xe luôn giữ vận tốc ban đầu và không dừng nghỉ. Đoạn CD dài bao nhiêu ki-lô-mét?`, cd, `Xe máy đi trước ${v1} × ${headMin} : 60 = ${v1*headMin/60} km. Mỗi giờ ô tô rút ngắn ${v2} − ${v1} = ${v2-v1} km. Ô tô đuổi kịp sau ${v1*headMin/60} × 60 : ${v2-v1} = ${catchMinutes} phút. Vậy AC dài ${v2} × ${catchMinutes} : 60 = ${ac} km. Xe máy đi từ C về A mất ${ac} × 60 : ${v1} = ${backMinutes} phút. Trong thời gian đó ô tô đi ${v2} × ${backMinutes} : 60 = ${vi(carDistance)} km. Cả hai cùng đi đoạn CA, riêng ô tô đi thêm CD và DC. Do đó CD dài (${vi(carDistance)} − ${ac}) : 2 = ${vi(cd)} km.`, 'Độ dài CD (km)');
   },
   (rng, id) => {
     // 5. Boys/girls seating table invariant (Ams 2023 TL2 style)
@@ -1581,10 +1600,10 @@ const G5_BRK = [
     // 7. Non-attacking white & black kings on 3x3 or 4x4 grid (AMC 8 2024 #17 style)
     const mode = rng.pick([3, 4]);
     if (mode === 3) {
-      return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 3 × 3, một quân Vua tấn công mọi ô kề với nó theo hàng ngang, cột dọc hoặc đường chéo. Có bao nhiêu cách đặt 1 quân Vua trắng và 1 quân Vua đen vào 2 ô khác nhau sao cho hai quân không ăn nhau?`, 32, `Vua trắng không đặt được ở ô tâm (khống chế cả 8 ô còn lại). • Đặt ở 1 trong 4 ô góc: Vua đen còn 9 − 4 = 5 ô → 4 × 5 = 20 cách. • Đặt ở 1 trong 4 ô cạnh giữa: Vua đen còn 9 − 6 = 3 ô → 4 × 3 = 12 cách. Tổng cộng 20 + 12 = 32 cách.`, 'Số cách đặt');
+      return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 3 × 3, hai quân vua có thể ăn nhau nếu hai ô chúng đứng chung một cạnh hoặc một góc. Có bao nhiêu cách đặt một vua trắng và một vua đen vào hai ô khác nhau để chúng không ăn nhau?`, 32, `Vua trắng không đặt được ở ô tâm (khống chế cả 8 ô còn lại). • Đặt ở 1 trong 4 ô góc: Vua đen còn 9 − 4 = 5 ô → 4 × 5 = 20 cách. • Đặt ở 1 trong 4 ô cạnh giữa: Vua đen còn 9 − 6 = 3 ô → 4 × 3 = 12 cách. Tổng cộng 20 + 12 = 32 cách.`, 'Số cách đặt');
     }
     // On 4x4 (16 squares): 4 corners attack 4 squares -> 12 left (4*12=48); 8 edges attack 6 -> 10 left (8*10=80); 4 inner attack 9 -> 7 left (4*7=28). Total = 48+80+28 = 156!
-    return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 4 × 4, một quân Vua tấn công mọi ô kề với nó theo hàng ngang, cột dọc hoặc đường chéo. Có bao nhiêu cách đặt 1 quân Vua trắng và 1 quân Vua đen vào 2 ô khác nhau sao cho hai quân không ăn nhau?`, 156, `Chia 3 loại ô đặt Vua trắng trên lưới 16 ô: • 4 ô góc (khống chế 4 ô, còn 12 ô): 4 × 12 = 48 cách; • 8 ô cạnh (khống chế 6 ô, còn 10 ô): 8 × 10 = 80 cách; • 4 ô giữa (khống chế 9 ô, còn 7 ô): 4 × 7 = 28 cách ⇒ Tổng cộng 48 + 80 + 28 = 156 cách.`, 'Số cách đặt');
+    return qItem(id, 5, 'breakthrough', `Trên bàn cờ ô vuông 4 × 4, hai quân vua có thể ăn nhau nếu hai ô chúng đứng chung một cạnh hoặc một góc. Có bao nhiêu cách đặt một vua trắng và một vua đen vào hai ô khác nhau để chúng không ăn nhau?`, 156, `Chia 3 loại ô đặt Vua trắng trên lưới 16 ô: • 4 ô góc (khống chế 4 ô, còn 12 ô): 4 × 12 = 48 cách; • 8 ô cạnh (khống chế 6 ô, còn 10 ô): 8 × 10 = 80 cách; • 4 ô giữa (khống chế 9 ô, còn 7 ô): 4 × 7 = 28 cách ⇒ Tổng cộng 48 + 80 + 28 = 156 cách.`, 'Số cách đặt');
   },
   (rng, id) => {
     // 8. Two trains passing each other in opposite directions (classic Grade 5 specialized)

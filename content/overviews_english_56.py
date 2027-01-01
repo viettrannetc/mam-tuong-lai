@@ -98,7 +98,7 @@ ENGLISH56_OVERVIEWS = {
             'Công thức Câu điều kiện loại 1: If + S + V (Hiện tại đơn), S + will / won’t + V nguyên mẫu — dù có “tomorrow”, vế If TUYỆT ĐỐI không dùng will.',
             'Quy tắc biến đổi If...not ↔ Unless: Thay “If + S + don’t/doesn’t...” bằng “Unless + S + V (khẳng định)” và giữ nguyên vế kết quả.',
             'Phân biệt nguyên nhân: because + Mệnh đề (S + V), còn because of + Cụm danh từ / V-ing; cặp kết quả đồng nghĩa: too + adj + to V ↔ so + adj + that + S + cannot V.',
-            'Hòa hợp thì & tránh lặp từ với Although: Không dùng cả “Although” và “but” trong cùng một câu; kiểm tra kỹ thì quá khứ/hiện tại khớp nhau giữa hai vế.',
+            'Dùng “although” để nối hai ý tương phản thì bỏ “but”. Chọn thì theo thời điểm của từng việc. Ví dụ, “Although it rained yesterday, it is sunny today.”',
         ],
         'methods': [
             {
@@ -836,7 +836,7 @@ ENGLISH56_OVERVIEWS = {
         },
         'takeaways': [
             'Dịch chuẩn từ khóa điều kiện: “A before B” = A đứng trước B (không cần sát nhau, tính cả ACB); “vowel” = A, E, I, O, U; “even digit” = 0, 2, 4, 6, 8; “neither first nor last” = bỏ hạng 1 và hạng cuối.',
-            '4 quy tắc đếm vàng: (1) Liệt kê có thứ tự · (2) Quy tắc nhân (chọn liên tiếp) · (3) Đếm cặp giải đấu n × (n − 1) : 2 · (4) Tổng trừ phần bị cấm (biến cố đối).',
+            'Khi đếm, hãy xem đổi chỗ hai bạn có tạo ra cách mới không. An gặp Bình và Bình gặp An chỉ là một trận. Nếu đề cấm một cặp, gạch cặp đó đi rồi đếm các cặp còn lại.',
             'Bài nghe chu kỳ “flash together”: Ghi nhanh chu kỳ hai đèn, tìm BCNN (ví dụ BCNN(2, 3) = 6) rồi liệt kê các bội chung nằm ĐÚNG trong khoảng đề hỏi (from second 1 through second 12 → 6s và 12s, không tính 0s).',
             'Khi có ít trường hợp, em có thể viết từng trường hợp ra giấy để kiểm tra. Chẳng hạn, nếu A phải đứng trước B thì trong ba chữ A, B, C chỉ có ba cách xếp là ABC, ACB và CAB.',
         ],

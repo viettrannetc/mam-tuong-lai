@@ -60,7 +60,7 @@
     "Ba đường vuông góc trong một mặt cắt",
     "Cho H là chân vuông góc từ A đến mặt đáy, B thuộc đáy và khác H. Hình chiếu của AB là HB. Một đường trong đáy qua B vuông góc HB cũng vuông góc AB vì nó vuông góc cả HB và hướng AH.",
     "Trên giấy kẻ ô lấy H(0,0), B(3,0), D(3,4) trên mặt sàn. Dựng A cao 4 đơn vị ngay trên H. Chứng minh BD vuông góc AB, tìm khoảng cách từ A đến đường BD và vẽ ảnh vuông góc của tam giác ABD xuống sàn.",
-    "BD vuông góc HB, và hướng đứng AH vuông góc sàn. Vì vậy BD vuông góc AB tại B. Khoảng cách bằng AB=5. Hình chiếu là tam giác HBD."
+    "Trên sàn, HB nằm ngang và BD vuông góc HB. Qua B kẻ đường thẳng song song với AH. Đường này vuông góc sàn nên cũng vuông góc BD. Vậy BD vuông góc với hai đường cắt nhau trong mặt phẳng (AHB), suy ra BD vuông góc (AHB) và vuông góc AB tại B. Khoảng cách từ A đến BD là AB = √(3² + 4²) = 5. Khi chiếu xuống sàn, A thành H, còn B và D giữ nguyên. Ta được tam giác HBD."
   ],
   [
     "12",
