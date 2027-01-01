@@ -26,7 +26,7 @@ GRADE5_LESSONS_V2 = {
             '• Nhân phân số: Tử nhân tử, mẫu nhân mẫu (nên rút gọn chéo trước khi nhân để số thật nhỏ).\n'
             'Công thức: Phép chia phân số: (a/b) : (c/d) = (a/b) × (d/c) (giữ phân số đầu, nhân đảo ngược phân số thứ hai với c ≠ 0).\n'
             'Vận dụng: Dùng để tính giá trị biểu thức có hỗn số, chia đều lượng nước/vải vào từng phần bằng nhau.',
-            'Ví dụ: Tính 1 và 2/3 × 3/5 : 2/7.\n'
+            'Ví dụ: Tính (1 + 2/3) × 3/5 : 2/7. Số trong ngoặc là hỗn số một và hai phần ba.\n'
             'Bước 1: Đổi hỗn số sang phân số: 1 và 2/3 = (1 × 3 + 2)/3 = 5/3.\n'
             'Bước 2: Nhân trước (rút gọn chéo 3 với 3, 5 với 5): 5/3 × 3/5 = 1.\n'
             'Bước 3: Chia cho 2/7 bằng nhân với 7/2: 1 × 7/2 = 7/2.\n'
@@ -204,7 +204,7 @@ GRADE5_LESSONS_V2 = {
             'Chia cho số tự nhiên & Chia cho số thập phân',
             'Hiểu trực quan: Có 4,5 lít nước rót vào các chai 0,75 lít. Nếu em đổi cả hai sang mi-li-lít (4 500 ml : 750 ml = 6 chai) thì số chai KHÔNG ĐỔI! Đó chính là lý do ta nhân cả số bị chia và số chia với cùng 10, 100, 1 000 để số chia biến thành số tự nhiên.\n'
             '• Chia cho số tự nhiên: Chia phần nguyên trước → gặp dấu phẩy thì viết dấu phẩy vào thương rồi hạ tiếp phần thập phân.\n'
-            'Quy tắc vàng chia cho số thập phân: Đếm số chữ số phần thập phân ở SỐ CHIA → dịch dấu phẩy của CẢ số bị chia lẫn số chia sang PHẢI bấy nhiêu hàng (thiếu chữ số thì thêm 0) rồi chia như chia cho số tự nhiên.\n'
+            'Đếm các chữ số sau dấu phẩy của số chia. Dịch dấu phẩy ở cả hai số sang phải bấy nhiêu hàng. Nếu thiếu chữ số, viết thêm số 0 bên phải. Bây giờ em có thể chia cho số tự nhiên.\n'
             '• Mẹo hay: Chia cho 0,5 bằng nhân 2; chia cho 0,25 bằng nhân 4; chia cho 0,1 bằng nhân 10.\n'
             'Vận dụng: Chia lượng sữa/nước vào cốc, tính vận tốc/thời gian và chia đều chi phí.',
             'Ví dụ: Có 4,5 lít sữa rót đầy mỗi cốc 0,75 lít. Rót được mấy cốc?\n'
@@ -294,7 +294,7 @@ GRADE5_LESSONS_V2 = {
         ),
         (
             'Bài toán Hiệu – Tỉ & Tỉ số ẩn',
-            'Hiểu trực quan: Khi biết số lớn hơn số bé bao nhiêu đơn vị (Hiệu) và tỉ số của chúng (ví dụ 2 : 5), hãy nhìn phần ĐOẠN THỪA RA trên sơ đồ: 5 phần trừ 2 phần còn 3 phần dư — đúng bằng Hiệu đề bài cho!\n'
+            'Hiểu trực quan: Hai số có tỉ số 2 : 5. Vẽ một đoạn 2 phần và một đoạn 5 phần bằng nhau. Đoạn dài hơn có thêm 5 − 2 = 3 phần. Ba phần ấy chính là hiệu của hai số.\n'
             'Quy trình giải bài toán Hiệu – Tỉ:\n'
             '• Bước 1: Tính HIỆU số phần bằng nhau (Số phần lớn − Số phần bé).\n'
             '• Bước 2: Giá trị 1 phần = Hiệu ÷ Hiệu số phần.\n'
@@ -318,7 +318,7 @@ GRADE5_LESSONS_V2 = {
             'Ví dụ 1 (Đếm cặp theo tỉ số): Có bao nhiêu cặp số nguyên dương tỉ số 2 : 3 có tổng nhỏ hơn 25?\n'
             '• Tỉ số tối giản là 2 : 3 (tổng = 5). Nhân lần lượt với k = 1, 2, 3, 4:\n'
             '  (2, 3) tổng 5; (4, 6) tổng 10; (6, 9) tổng 15; (8, 12) tổng 20. (k = 5 cho tổng 25 không nhỏ hơn 25 → dừng). Có 4 cặp.\n'
-            'Ví dụ 2 (Tổng ngày công): 6 người làm xong việc trong 8 ngày. Hỏi 12 người làm trong mấy ngày?\n'
+            'Ví dụ 2 (Tổng ngày công): 6 người làm xong việc trong 8 ngày. Nếu mỗi người làm được cùng một lượng việc mỗi ngày thì 12 người làm xong công việc đó trong mấy ngày?\n'
             '• Tổng ngày công = 6 × 8 = 48 (ngày công) → 12 người cần 48 : 12 = 4 (ngày).',
             'Sai: Khi số người tăng gấp đôi lại nhân đôi số ngày (tưởng tỉ lệ thuận!), hoặc quên rút gọn tỉ số về tối giản (ví dụ 2 : 4 phải rút thành 1 : 2) trước khi đếm cặp.\n'
             'Đúng: Nhiều người hơn → làm NHANH hơn (tỉ lệ nghịch, dùng Tổng ngày công = Người × Ngày); luôn rút gọn tỉ số về tối giản trước khi nhân k = 1, 2, 3...'
@@ -406,8 +406,8 @@ GRADE5_LESSONS_V2 = {
             'Hiểu trực quan: Diện tích tam giác tỉ lệ thuận với đáy (khi giữ nguyên chiều cao) và tỉ lệ thuận với chiều cao (khi giữ nguyên đáy).\n'
             '3 kỹ thuật nâng cao cực mạnh cho Lớp 5:\n'
             '• Quy tắc 1 (Tỉ số diện tích): Giữ nguyên chiều cao, đáy gấp k lần ⇒ diện tích gấp k lần (ví dụ đáy tăng gấp đôi → diện tích tăng gấp đôi!). Tương tự khi chung đáy, tỉ số diện tích bằng tỉ số hai chiều cao.\n'
-            '• Quy tắc 2 (Tổng diện tích hai tam giác chung đáy a): S₁ + S₂ = (a × h₁) : 2 + (a × h₂) : 2 = a × (h₁ + h₂) : 2 → rút ra đáy chung a = 2 × (S₁ + S₂) : (h₁ + h₂).\n'
-            '• Quy tắc 3 (Trừ phần bao quanh — bài toán hình vuông ABCD có tam giác DMN bên trong): Khi khó đo trực tiếp đáy và chiều cao của tam giác nghiêng DMN, hãy tính diện tích hình vuông lớn ABCD rồi TRỪ ĐI 3 tam giác vuông dễ tính ở 3 góc xung quanh!\n'
+            '• Hai tam giác có chung đáy a và chiều cao lần lượt là h₁, h₂.\n• Tổng diện tích là S₁ + S₂ = a × (h₁ + h₂) : 2.\n• Để tìm đáy, tính a = 2 × (S₁ + S₂) : (h₁ + h₂).\n'
+            '• Khi khó đo đáy và chiều cao của tam giác DMN, em thử tính phần bao quanh.\n• Nếu ba tam giác vuông ở góc cùng với DMN ghép kín hình vuông ABCD, hãy tính diện tích từng tam giác vuông.\n• Lấy diện tích hình vuông trừ tổng diện tích ba tam giác đó.\n'
             'Vận dụng: Chinh phục các câu Vận dụng, Thử thách và bài toán hình học nổi tiếng trong đề thi Vào 6 CLC.',
             'Ví dụ (Tổng diện tích hai tam giác chung đáy): Hai tam giác cùng đáy a, chiều cao 4 cm và 6 cm, tổng diện tích 45 cm². Tìm đáy chung a.\n'
             'Bước 1: Tổng diện tích = a × (4 + 6) : 2 = a × 5.\n'
@@ -448,7 +448,7 @@ GRADE5_LESSONS_V2 = {
         ),
         (
             'Thay đổi tổng hai đáy (Δ) & Tách – trừ phần hình khuyết',
-            'Hiểu trực quan: Nếu giữ nguyên chiều cao h của hình thang rồi thay đổi hai đáy sao cho TỔNG hai đáy tăng thêm một lượng Δ (ví dụ đáy bé tăng 4 cm, đáy lớn giảm 1 cm thì tổng hai đáy tăng Δ = 4 − 1 = 3 cm), phần diện tích tăng thêm đúng bằng một tam giác có đáy Δ và chiều cao h!\n'
+            'Hiểu trực quan: Giữ nguyên chiều cao h của hình thang. Ta chỉ thay đổi hai đáy.\nNếu đáy bé tăng 4 cm và đáy lớn giảm 1 cm, tổng hai đáy tăng 4 − 1 = 3 cm.\nGọi phần tăng của tổng hai đáy là Δ. Diện tích tăng thêm bằng diện tích một tam giác có đáy Δ và chiều cao h.\n'
             'Công thức: Khi giữ nguyên chiều cao h và tổng hai đáy tăng thêm Δ:\n'
             '• Diện tích tăng thêm: S_tăng = (Δ × h) : 2 ⇒ Suy ngược chiều cao: h = (2 × S_tăng) : Δ.\n'
             '• Bài toán hình thang có phần khuyết bên trong (ví dụ trừ giếng nước/ô vuông/bồn hoa): Tính diện tích toàn bộ hình thang lớn trước, rồi TRỪ ĐI diện tích phần khuyết (giữ nguyên các kích thước đáy ban đầu).\n'
@@ -510,7 +510,7 @@ GRADE5_LESSONS_V2 = {
     'G05T12': [
         (
             'Hình hộp chữ nhật: Sxq, Stp & Hộp không nắp',
-            'Hiểu trực quan: Hãy tưởng tượng em dùng kéo cắt dọc một mép đứng của chiếc hộp giấy rồi TRẢI PHẲNG 4 mặt bên ra — chúng ghép thành đúng một hình chữ nhật lớn có chiều dài bằng Chu vi đáy 2 × (a + b) và chiều rộng chính là chiều cao c!\n'
+            'Hiểu trực quan: Tưởng tượng em mở dọc một mép đứng của hộp giấy rồi trải phẳng bốn mặt bên.\nHình vừa trải là một hình chữ nhật. Một cạnh bằng chu vi đáy 2 × (a + b). Cạnh kia bằng chiều cao c của hộp.\n'
             'Công thức (cùng đơn vị đo, dài a, rộng b, cao c):\n'
             '• Diện tích xung quanh (4 mặt bên): Sxq = 2 × (a + b) × c.\n'
             '• Diện tích toàn phần (đủ 6 mặt = 4 mặt bên + 2 đáy): Stp = Sxq + 2 × (a × b).\n'
@@ -546,7 +546,7 @@ GRADE5_LESSONS_V2 = {
             '• Dạng 1 (Mực nước & Thả vật chìm): Chiều cao mực nước h_nước = V_nước : S_đáy. Khi thả chìm vật: V_vật = S_đáy × (h_sau − h_trước).\n'
             '• Dạng 2 (Xếp khối lập phương & Đếm mặt sơn lộ ra):\n'
             '  - Xếp k khối lập phương cạnh a thẳng hàng sát mặt nhau → chiều dài thành k × a, rộng a, cao a; số mặt lộ ra ngoài (kể cả đáy) = 6 × k − 2 × (k − 1) = 4 × k + 2.\n'
-            '  - Khối lập phương lớn cạnh n ghép từ n³ khối đơn vị rồi sơn 6 mặt ngoài: 8 khối góc (sơn 3 mặt); 12 × (n − 2) khối cạnh (sơn 2 mặt); 6 × (n − 2)² khối giữa mặt (sơn 1 mặt); (n − 2)³ khối lõi bên trong (0 mặt sơn).\n'
+            '  • Ghép n³ khối đơn vị thành khối lập phương cạnh n, với n từ 2 trở lên. Sơn sáu mặt ngoài.\n• Ở tám góc có 8 khối được sơn 3 mặt.\n• Dọc theo cạnh, bỏ các góc, có 12 × (n − 2) khối được sơn 2 mặt.\n• Giữa các mặt có 6 × (n − 2)² khối được sơn 1 mặt.\n• Trong lõi có (n − 2)³ khối không dính sơn.\n'
             'Vận dụng: Giải tự tin các bài mực nước, xếp bậc khối gỗ và sơn khối lập phương trong đề Vào 6 CLC.',
             'Ví dụ (Xếp khối): Xếp 2 khối lập phương cạnh 5 cm thành một hàng sát mặt nhau. Tính diện tích toàn phần khối mới.\n'
             'Bước 1: Hai khối có tổng 2 × 6 = 12 mặt vuông; chỗ ghép sát che mất 2 mặt → còn lộ ra 12 − 2 = 10 mặt vuông.\n'

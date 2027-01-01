@@ -2,6 +2,7 @@
 from pathlib import Path
 import html, json
 from english_catalog import ENGLISH_CATALOG
+from english_lesson_steps import short_lessons
 from deep_english_56 import apply_deep_english_56
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -151,29 +152,7 @@ def build():
                 'goal': row['goal'],
                 'image': img_rel,
                 'imageAlt': f'Minh họa chủ đề {row["title"]}',
-                'lessons': [
-                    {
-                        'title': 'Từ vựng & Ngữ cảnh',
-                        'body': row['vocab'],
-                        'example': row['example'],
-                        'listen': row['listen_ex'],
-                        'trap': row['trap']
-                    },
-                    {
-                        'title': 'Ngữ pháp & Cách nhận diện',
-                        'body': row['grammar'],
-                        'example': row['example'],
-                        'listen': row['listen_ex'],
-                        'trap': row['trap']
-                    },
-                    {
-                        'title': 'Lỗi dễ nhầm & Tự kiểm tra',
-                        'body': f'Trước khi chốt đáp án: kiểm tra thì, dạng từ, số ít/số nhiều và phân biệt điều bài nói rõ với điều không nêu (not stated). {row["trap"]}',
-                        'example': row['example'],
-                        'listen': row['listen_ex'],
-                        'trap': 'Không tự dịch từng từ rời rạc; luôn đọc cả câu hoặc nghe hết câu trước khi chọn.'
-                    }
-                ],
+                'lessons': [] if grade in (5, 6) else short_lessons(grade, idx+1, row),
                 'practice': practice_ids,
                 'reviewPool': review_pool
             }

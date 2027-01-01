@@ -813,3 +813,113 @@ test('reading: reversed bounds remain distinct and the smallest number of portio
 
 // Complete adventure tests are part of the required all-grades suite.
 import './adventure-tests.mjs';
+
+import {readingParts,skillStarter,starter} from './dist/lesson-reader.js';
+import {firstMoves,englishFocus,listening,listening56,thinking,tryFirst,skillHints} from './dist/lesson-hints.js';
+import {lessons as introLessons} from './dist/learning-data.js';
+
+test('reader: a complete first question, clue and worked step for every lesson and skill',()=>{
+ const math={...course.units,...allGrades.units};
+ const grades=new Set(), hints=new Set(), skills=new Set();
+ assert.deepEqual(Object.keys(firstMoves).sort(),Object.keys(math).sort());
+ assert.deepEqual(Object.keys(thinking).sort(),Object.keys(REASONING_RICH_ALL).map(id=>id.slice(4)).sort());
+ assert.deepEqual(Object.keys(englishFocus).sort(),Object.keys(listening).sort());
+ assert.deepEqual([...Object.keys(listening),...Object.keys(listening56)].sort(),Object.keys(englishCourse.units).sort());
+ function check(key,parts){
+  assert.equal(parts.length,3,key);
+  for(const part of parts)assert.ok(typeof part==='string'&&part.trim()&&!/undefined|\[object Object\]/.test(part),key);
+  assert.equal(new Set(parts).size,3,key);
+  assert.ok(!hints.has(parts[1]),'reused clue '+key);hints.add(parts[1]);
+  assert.doesNotMatch(parts[0],/[,;:]$|(?:như|ví dụ|bài toán) ở trên/i,key);
+  assert.doesNotMatch(parts[2],/[,;:]$/,key);
+ }
+ for(const [id,u] of Object.entries({...math,...englishCourse.units,...REASONING_RICH_ALL})){
+  if(math[id])grades.add(u.grade??4);
+  u.lessons.forEach((l,i)=>check(`${id}-${i}`,starter(`${id}-${i}`,l)));
+  if(u.workshop)check(id+'-workshop',tryFirst[id+'-workshop']);
+  for(const skill of u.skills||[]){
+   skills.add(skill.id.slice(6));check(skill.id,skillStarter(skill,u.grade??4));
+  }
+ }
+ assert.deepEqual(skills,new Set(Object.keys(skillHints)));
+ assert.equal(grades.size,12);
+ for (const l of introLessons)check(l.id,tryFirst[l.id]);
+ check('year-lesson',tryFirst['year-lesson']);
+ assert.equal(hints.size,1061);
+});
+
+test('reader: the audio and the example change between English lessons and leave a new question to try',()=>{
+ for(const [id,u] of Object.entries(englishCourse.units)){
+  assert.equal(new Set(u.lessons.map(l=>l.listen)).size,3,id);
+  assert.equal(new Set(u.lessons.map(l=>l.example)).size,3,id);
+  for(const [i,lesson] of u.lessons.entries()){
+   const [prompt,hint,worked]=starter(`${id}-${i}`,lesson);
+   if(i<2||listening56[id])assert.equal(prompt,lesson.listen,id);
+   else {assert.equal(prompt,lesson.body);assert.ok(worked.includes(lesson.listen));}
+   if(i===1)assert.notEqual(hint,lesson.body,id);
+  }
+ }
+ assert.match(englishFocus.EN10T02,/mẫu/);
+ assert.match(englishCourse.units.EN01T02.lessons[0].trap,/\/z\//);
+ assert.match(englishCourse.units.EN11T06.lessons[0].listen,/independent/);
+ assert.match(englishCourse.units.EN12T06.lessons[0].trap,/có thể khác/);
+});
+
+test('reader: numbers, equations and complete original paragraphs survive splitting',()=>{
+ const flat=text=>text.replace(/\s+/gu,'');
+ const notation='1. Đổi 3,14 m.\n2. Tính √(x² + 1) với x = −2.\n3. P(A | B) = 1/2.';
+ for(const grade of [1,4,12])assert.deepEqual(readingParts(notation,grade),notation.split('\n'));
+ for(const [id,u] of Object.entries({...course.units,...allGrades.units,...englishCourse.units,...REASONING_RICH_ALL})){
+  const grade=u.grade??4;
+  for(const l of [...u.lessons,...(u.workshop?[u.workshop]:[]),...(u.skills||[])]){
+   for(const key of ['body','example','trap','task','method','criteria'])if(l[key]){
+    const parts=readingParts(l[key],grade);
+    assert.equal(flat(parts.join('')),flat(l[key]),`${id} ${key}`);
+    assert.ok(parts.every(p=>p.trim()&&!/^\d+\.$/.test(p)),`${id} ${key}`);
+   }
+  }
+ }
+});
+
+test('reader: the opening task contains the data its first step uses',()=>{
+ const math={...course.units,...allGrades.units};
+ const first=(id,i)=>starter(`${id}-${i}`,math[id].lessons[i])[0];
+ assert.equal([...first('G01T01',0)].filter(c=>c==='🍬').length,7);
+ assert.match(first('G02T13',1),/mấy quả táo thật/);
+ assert.match(first('G03T11',0),/mấy phút/);
+ assert.match(first('M21',2),/45.*1\/5.*2\/5/);
+ assert.match(first('G05T01',1),/\(1 \+ 2\/3\)/);
+ assert.match(first('G06T04',2),/24.*36/);
+ assert.match(first('G07T05',2),/Mỗi máy/);
+ assert.match(first('G08T04',0),/điều kiện xác định/i);
+ assert.match(first('G08T14',0),/so sánh hai nhóm.*gộp cả 40 lượt.*tỉ lệ/);
+ assert.match(first('G09T03',0),/độc lập/);
+ assert.match(first('G09T03',2),/mẫu số không còn dấu căn/);
+ assert.match(first('G10T14',1),/tập giá trị/);
+ assert.match(first('G11T14',1),/giây/);
+ assert.match(first('G12T12',2),/60%.*40%.*2%.*3%/);
+ const factors=REASONING_RICH_ALL['LOG-6-2'].lessons[2].example;
+ for(let x=0;x<=10;x++)for(let y=0;y<=10;y++)if(x*y+2*x+y===10)assert.ok(factors.includes(`(${x}, ${y})`));
+ const skills=Object.fromEntries(Object.values(math).flatMap(u=>(u.skills||[]).map(s=>[s.id,skillStarter(s,u.grade??4)])));
+ assert.match(skills['skill-11-128'][1],/từ A.*qua Oy.*qua O /);
+ assert.match(skills['skill-4-16'][0],/a \+ 3/);
+ assert.match(skills['skill-5-1'][0],/795 000.*800 000.*759 000/);
+ assert.match(skills['skill-7-24'][2],/2x \+ 1/);
+});
+
+import {runInNewContext} from 'node:vm';
+test('reader: each AI project has its own trial, self-check and answer',()=>{
+ const grades=runInNewContext(fs.readFileSync(new URL('./dist/curriculum.js',import.meta.url),'utf8')+'\ncurriculum');
+ assert.equal(grades.length,12);
+ const unique=new Set();
+ for(const [i,g] of grades.entries()){
+  assert.equal(g.grade,i+1);
+  assert.equal(g.lessons.length,3);
+  assert.equal(g.projectCheck.length,3);
+  for(const part of g.projectCheck){
+   assert.ok(part.trim() && !part.includes('|') && !unique.has(part),g.project);
+   unique.add(part);
+  }
+  assert.ok(g.projectCheck[1].endsWith('?'));
+ }
+});

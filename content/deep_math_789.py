@@ -202,9 +202,9 @@ GRADE7_LESSONS = {
             'Phân biệt Tỉ lệ thuận – Tỉ lệ nghịch trong bài toán lời văn',
             'Quy trình 3 bước giải bài toán thực tế:\n'
             '• Bước 1: Xác định đại lượng KHÔNG ĐỔI (tỉ số không đổi → tỉ lệ thuận; tích không đổi → tỉ lệ nghịch).\n'
-            '• Bước 2: Chuyển quan hệ tỉ lệ nghịch sang dãy tỉ số bằng nhau: nếu x, y, z tỉ lệ nghịch với 2; 3; 4 thì 2x = 3y = 4z ⇒ x/(1/2) = y/(1/3) = z/(1/4) (hoặc chia cả ba cho BCNN(2,3,4) = 12 được x/6 = y/4 = z/3).\n'
+            '• Khi x, y, z tỉ lệ nghịch với 2, 3, 4 thì 2x = 3y = 4z.\n• Muốn đưa về ba tỉ số, chia từng vế cho 12, là bội chung nhỏ nhất của 2, 3, 4.\n• Ta được x/6 = y/4 = z/3.\n'
             '• Bước 3: Áp dụng tính chất dãy tỉ số bằng nhau để giải và kiểm tra tính hợp lý.',
-            'Ví dụ: Ba đội máy cày cùng cày 3 cánh đồng có diện tích như nhau. Đội 1, 2, 3 hoàn thành lần lượt trong 4, 6, 8 ngày. Tổng số máy là 26 máy. Tìm số máy mỗi đội.\n'
+            'Ví dụ: Ba đội cày ba cánh đồng có diện tích bằng nhau. Mỗi máy cày được cùng một diện tích trong một ngày. Đội 1, 2, 3 hoàn thành lần lượt trong 4, 6, 8 ngày. Tổng số máy là 26 máy. Tìm số máy mỗi đội.\n'
             'Bước 1: Gọi số máy ba đội là x, y, z. Cùng diện tích nên số máy tỉ lệ nghịch với số ngày: 4x = 6y = 8z.\n'
             'Bước 2: Chia cả ba vế cho BCNN(4, 6, 8) = 24: x/6 = y/4 = z/3.\n'
             'Bước 3: Áp dụng dãy tỉ số: x/6 = y/4 = z/3 = (x + y + z)/(6 + 4 + 3) = 26/13 = 2 ⇒ x = 12, y = 8, z = 6 (máy).',
@@ -228,7 +228,7 @@ GRADE7_LESSONS = {
             'Cộng, trừ, nhân, chia đa thức một biến',
             '• Cộng/trừ đa thức: Đặt thẳng cột theo từng bậc hoặc bỏ ngoặc (nhớ đổi dấu khi trước ngoặc là dấu "−") rồi gom hạng tử cùng bậc.\n'
             '• Nhân đa thức: Nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích lại.\n'
-            '• Chia đa thức A(x) cho B(x) ≠ 0: Đặt phép chia theo lũy thừa giảm dần, chia hạng tử bậc cao nhất của số bị chia cho hạng tử bậc cao nhất của số chia, nhân ngược rồi trừ cho đến khi bậc của dư nhỏ hơn bậc của B(x).',
+            '• Khi chia A(x) cho B(x) khác đa thức 0, xếp các hạng tử theo bậc giảm dần.\n• Chia hạng tử bậc cao nhất của số bị chia cho hạng tử bậc cao nhất của số chia. Nhân ngược lại rồi trừ.\n• Dừng khi dư bằng 0 hoặc bậc của phần dư nhỏ hơn bậc của B(x).',
             'Ví dụ: Tính (x − 2)(x + 3) rồi chia kết quả cho (x − 2).\n'
             'Bước 1: Nhân từng hạng tử: (x − 2)(x + 3) = x² + 3x − 2x − 6 = x² + x − 6.\n'
             'Bước 2: Đặt chia (x² + x − 6) : (x − 2): x² : x = x; nhân ngược được x² − 2x; trừ đi còn 3x − 6.\n'
@@ -269,7 +269,7 @@ GRADE7_LESSONS = {
             '• Một cặp góc ĐỒNG VỊ bằng nhau.\n'
             '• Một cặp góc TRONG CÙNG PHÍA bù nhau (tổng bằng 180°).\n'
             '• Cả a và b cùng vuông góc với đường thẳng c.',
-            'Ví dụ: Đường thẳng c cắt a tại A, cắt b tại B. Biết góc so le trong ∠A₁ = 65° và góc trong cùng phía với ∠A₁ là ∠B₂ = 115°. Chứng minh a // b.\n'
+            'Ví dụ: Đường thẳng c cắt a tại A, cắt b tại B. Hai góc trong cùng phía có số đo ∠A₁ = 65° và ∠B₂ = 115°. Chứng minh a // b.\n'
             'Bước 1: Tính tổng hai góc trong cùng phía: ∠A₁ + ∠B₂ = 65° + 115° = 180°.\n'
             'Bước 2: Hai góc này ở vị trí trong cùng phía và bù nhau.\n'
             'Bước 3: Kết luận a // b (theo dấu hiệu nhận biết hai đường thẳng song song).',
@@ -339,7 +339,7 @@ GRADE7_LESSONS = {
             'Bước 1: Vì ΔABC cân tại A nên ∠B = ∠C.\n'
             'Bước 2: Tổng ba góc bằng 180° ⇒ ∠B + ∠C = 180° − 40° = 140°.\n'
             'Bước 3: Suy ra ∠B = ∠C = 140° : 2 = 70°.',
-            'Lỗi hay sai: Khi đề cho "tam giác cân có một góc 50°" mà không nói đỉnh hay đáy, học sinh chỉ xét 1 trường hợp và bỏ sót trường hợp góc ở đỉnh = 50° hay góc ở đáy = 50°.'
+            'Nếu chỉ biết một góc của tam giác cân bằng 50°, em cần xét hai trường hợp. Góc 50° có thể là góc ở đỉnh hoặc một góc ở đáy.'
         ),
         (
             'Đường trung tuyến & Trọng tâm tam giác',
@@ -416,7 +416,7 @@ GRADE7_LESSONS = {
             '• Hình hộp chữ nhật (dài a, rộng b, cao h): Sxq = 2(a + b)h; Stp = Sxq + 2ab; V = a · b · h.\n'
             '• Hình lập phương (cạnh a): Sxq = 4a²; Stp = 6a²; V = a³.\n'
             'Lưu ý: Mọi kích thước phải đổi về CÙNG ĐƠN VỊ trước khi thế vào công thức.',
-            'Ví dụ: Một hộp chữ nhật có kích thước 3 cm × 4 cm × 6 cm. Tính diện tích xung quanh và thể tích.\n'
+            'Ví dụ: Một hình hộp chữ nhật có đáy dài 4 cm, rộng 3 cm và chiều cao 6 cm. Tính diện tích xung quanh và thể tích.\n'
             'Bước 1: Chu vi đáy C = 2(3 + 4) = 14 (cm).\n'
             'Bước 2: Diện tích xung quanh Sxq = C · h = 14 · 6 = 84 (cm²).\n'
             'Bước 3: Thể tích V = 3 · 4 · 6 = 72 (cm³).',
@@ -440,7 +440,7 @@ GRADE7_LESSONS = {
             'Khai triển (trải phẳng) & Bài toán vật liệu thực tế',
             'Khi trải phẳng các mặt bên của hình lăng trụ đứng, ta được một hình chữ nhật lớn có chiều rộng bằng chiều cao h và chiều dài bằng chu vi đáy C_đáy.\n'
             'Trong bài toán thực tế (làm hộp, sơn tường, bọc giấy): đọc thật kỹ xem có NẮP HAY KHÔNG, hay chỉ tính mặt xung quanh, rồi cộng đúng số mặt đáy cần thiết.',
-            'Ví dụ: Cần làm một hộp giấy hình lăng trụ đứng tam giác có đầy đủ 2 đáy như ví dụ trên (C_đáy = 12 cm, S_đáy = 6 cm², h = 6 cm). Tính diện tích giấy tối thiểu (không tính mép dán).\n'
+            'Ví dụ: Cần làm một hộp giấy hình lăng trụ đứng tam giác có đủ hai đáy. Mỗi đáy có chu vi 12 cm và diện tích 6 cm². Chiều cao hộp là 6 cm. Tính diện tích giấy tối thiểu (không tính mép dán).\n'
             'Bước 1: Diện tích xung quanh: Sxq = 12 · 6 = 72 (cm²).\n'
             'Bước 2: Diện tích 2 mặt đáy: 2 · S_đáy = 2 · 6 = 12 (cm²).\n'
             'Bước 3: Diện tích toàn phần giấy cần dùng: Stp = 72 + 12 = 84 (cm²).',
@@ -644,7 +644,7 @@ GRADE8_LESSONS = {
             '• Điều kiện xác định (ĐKXĐ): Cho mẫu thức B ≠ 0 (luôn đặt ĐKXĐ TRƯỚC KHI rút gọn!).\n'
             '• Rút gọn phân thức: Phân tích cả tử và mẫu thành nhân tử → chia cả tử và mẫu cho nhân tử chung.\n'
             '• Quy tắc đổi dấu: A/B = (−A)/(−B) và −(A/B) = (−A)/B = A/(−B).',
-            'Ví dụ: Tìm ĐKXĐ và rút gọn phân thức A = (x² − 1)/(x² − x).\n'
+            'Ví dụ: Tìm điều kiện xác định (ĐKXĐ) rồi rút gọn A = (x² − 1)/(x² − x).\n'
             'Bước 1: ĐKXĐ: x² − x ≠ 0 ⇔ x(x − 1) ≠ 0 ⇔ x ≠ 0 và x ≠ 1.\n'
             'Bước 2: Phân tích tử và mẫu: A = [(x − 1)(x + 1)] / [x(x − 1)].\n'
             'Bước 3: Chia cả tử và mẫu cho (x − 1) ≠ 0: A = (x + 1)/x (với x ≠ 0, x ≠ 1).',
@@ -955,7 +955,7 @@ GRADE8_LESSONS = {
             '1) c.c.c: 3 cặp cạnh tương ứng tỉ lệ.\n'
             '2) c.g.c: 2 cặp cạnh tương ứng tỉ lệ và góc XEN GIỮA bằng nhau.\n'
             '3) g.g (HAY DÙNG NHẤT): Chỉ cần 2 cặp góc tương ứng bằng nhau!',
-            'Ví dụ: Cho ΔABC có đường cao BD và CE cắt nhau tại H. Chứng minh ΔABD ∽ ΔACE.\n'
+            'Ví dụ: Cho tam giác nhọn ABC. Hai đường cao BD và CE cắt nhau tại H. Chứng minh ΔABD ∽ ΔACE.\n'
             'Bước 1: Xét ΔABD và ΔACE có: ∠ADB = ∠AEC = 90° (vì BD ⊥ AC, CE ⊥ AB).\n'
             'Bước 2: Có góc A chung (∠BAD = ∠CAE).\n'
             'Bước 3: Vậy ΔABD ∽ ΔACE (g.g). Suy ra AB/AC = AD/AE ⇒ AB · AE = AC · AD.',
@@ -1034,9 +1034,9 @@ GRADE8_LESSONS = {
             '  – Biểu đồ CỘT / CỘT KÉP: So sánh độ lớn giữa các nhóm hoặc giữa 2 đối tượng.\n'
             '  – Biểu đồ HÌNH QUẠT TRÒN: So sánh tỉ lệ phần trăm các phần trong cùng 1 tổng thể.\n'
             '  – Biểu đồ ĐOẠN THẲNG: Theo dõi xu hướng thay đổi theo thời gian.',
-            'Ví dụ: Hai nhóm học sinh rút bi (mỗi nhóm 20 lượt): Nhóm 1 ra 7 xanh, 13 đỏ; Nhóm 2 ra 9 xanh, 11 đỏ. Nên dùng biểu đồ nào?\n'
-            'Bước 1: Để so sánh trực tiếp số lượt xanh/đỏ giữa Nhóm 1 và Nhóm 2 → dùng biểu đồ CỘT KÉP.\n'
-            'Bước 2: Gộp cả hai nhóm (40 lượt): 16 xanh (40%), 24 đỏ (60%) → để thấy tỉ lệ cơ cấu dùng biểu đồ HÌNH QUẠT TRÒN (144° và 216°).\n'
+            'Ví dụ: Nhóm 1 rút được 7 lượt bi xanh và 13 lượt bi đỏ. Nhóm 2 có 9 lượt xanh và 11 lượt đỏ. Dùng biểu đồ nào để so sánh hai nhóm theo từng màu? Khi gộp cả 40 lượt, biểu đồ nào thể hiện tỉ lệ mỗi màu?\n'
+            'Bước 1: Dùng biểu đồ cột kép. Với màu xanh, đặt hai cột cao 7 và 9 cạnh nhau. Với màu đỏ, làm tương tự với 13 và 11.\n'
+            'Bước 2: Gộp hai nhóm, ta có 7 + 9 = 16 lượt xanh và 13 + 11 = 24 lượt đỏ. Trên biểu đồ hình quạt tròn, phần xanh chiếm 16/40 = 40% (144°), phần đỏ chiếm 24/40 = 60% (216°).\n'
             'Bước 3: Kiểm tra tổng: 16 + 24 = 40 lượt (khớp).',
             'Lỗi hay sai: Vẽ biểu đồ đoạn thẳng cho các nhóm không có thứ tự thời gian (như các tỉnh thành hoặc môn học).'
         ),
@@ -1049,14 +1049,14 @@ GRADE8_LESSONS = {
             'Bước 1: Tổng số kết quả đồng khả năng: n = 2 + 3 = 5.\n'
             'Bước 2: Số kết quả thuận lợi cho biến cố "rút được bi xanh": m = 2.\n'
             'Bước 3: Xác suất lí thuyết: P = 2/5 = 0,4 = 40%.',
-            'Lỗi hay sai: Tưởng tung 2 đồng xu chỉ có 3 kết quả đồng khả năng (2 ngửa, 2 sấp, 1 ngửa 1 sấp) — sai vì "1 ngửa 1 sấp" có tới 2 cách (N,S) và (S,N) nên xác suất là 2/4 = 1/2, không phải 1/3!'
+            'Tung hai đồng xu cân đối, độc lập. Gọi ngửa là N và sấp là S. Có bốn kết quả đồng khả năng gồm NN, NS, SN và SS. Một ngửa, một sấp có hai cách là NS và SN nên xác suất bằng 2/4 = 1/2.'
         ),
         (
             'Mối liên hệ giữa Xác suất thực nghiệm và Xác suất lí thuyết',
             '• Xác suất thực nghiệm sau n lần thử: f(E) = k / n (k là số lần E thực sự xảy ra).\n'
             '• Quy luật số lớn (ý niệm trực quan): Khi số lần thử n CÀNG LỚN, xác suất thực nghiệm k/n càng có xu hướng GẦN với xác suất lí thuyết P(E).\n'
             '• Với mẫu nhỏ, tần suất quan sát có thể lệch khỏi xác suất lí thuyết — điều đó hoàn toàn bình thường.',
-            'Ví dụ: Trong ví dụ túi 2 bi xanh, 3 bi đỏ (P = 40%), nhóm 1 rút 20 lần (có hoàn lại) ra 7 xanh; nhóm 2 rút 20 lần ra 9 xanh. So sánh với lí thuyết.\n'
+            'Ví dụ: Túi có 2 bi xanh và 3 bi đỏ như nhau về kích thước. Mỗi nhóm rút ngẫu nhiên 20 lần, mỗi lần trả bi lại. Nhóm 1 được 7 lượt xanh, nhóm 2 được 9 lượt xanh. So sánh tỉ lệ xanh với xác suất lí thuyết 40%.\n'
             'Bước 1: Tần suất nhóm 1: 7/20 = 35%; nhóm 2: 9/20 = 45% (đều hơi lệch 40%).\n'
             'Bước 2: Gộp cả hai nhóm (40 lần): (7 + 9)/40 = 16/40 = 40%, trùng khớp xác suất lí thuyết.\n'
             'Bước 3: Kết luận: Mẫu càng lớn, tỉ lệ thực nghiệm càng ổn định gần 40%.',
@@ -1076,7 +1076,7 @@ GRADE9_LESSONS = {
             '  3) Giải phương trình vừa thu được.\n'
             '  4) Đối chiếu từng nghiệm với ĐKXĐ rồi kết luận.',
             'Ví dụ: Giải phương trình (x + 1)/(x − 2) = 2.\n'
-            'Bước 1: ĐKXĐ: x − 2 ≠ 0 ⇔ x ≠ 2.\n'
+            'Bước 1: Điều kiện xác định là x − 2 ≠ 0 ⇔ x ≠ 2.\n'
             'Bước 2: Quy đồng và khử mẫu: x + 1 = 2(x − 2) ⇒ x + 1 = 2x − 4.\n'
             'Bước 3: Giải ra x = 5. So sánh với ĐKXĐ (5 ≠ 2, thỏa mãn). Vậy nghiệm là x = 5.',
             'Lỗi hay sai: Quên bước đối chiếu ĐKXĐ nên nhận luôn nghiệm ngoại lai làm mẫu bằng 0!'
@@ -1154,7 +1154,7 @@ GRADE9_LESSONS = {
             '• Hằng đẳng thức QUAN TRỌNG NHẤT chương căn thức:\n'
             '  √(A²) = |A| = A (nếu A ≥ 0)  hoặc  −A (nếu A < 0).\n'
             '• Không bao giờ được viết thẳng √(A²) = A khi chưa biết dấu của A!',
-            'Ví dụ: Tìm ĐKXĐ của √(2x − 4) và rút gọn √[(x − 2)²] với x < 2.\n'
+            'Ví dụ: Làm hai ý độc lập. (a) Tìm điều kiện để √(2x − 4) có nghĩa. (b) Với x < 2, rút gọn √[(x − 2)²].\n'
             'Bước 1: √(2x − 4) xác định ⇔ 2x − 4 ≥ 0 ⇔ 2x ≥ 4 ⇔ x ≥ 2.\n'
             'Bước 2: √[(x − 2)²] = |x − 2|.\n'
             'Bước 3: Vì x < 2 nên x − 2 < 0 ⇒ |x − 2| = −(x − 2) = 2 − x.',
@@ -1179,7 +1179,7 @@ GRADE9_LESSONS = {
             '• Dạng 1: A / √B = (A√B) / B (với B > 0).\n'
             '• Dạng 2 (nhân biểu thức liên hợp): C / (√A ± √B) = [C(√A ∓ √B)] / (A − B) (với A, B ≥ 0, A ≠ B).\n'
             'Mẹo rút gọn biểu thức chứa √x: Luôn viết x = (√x)² để nhận diện ngay hằng đẳng thức (√x − 1)(√x + 1) = x − 1 hoặc (√x ± 1)².',
-            'Ví dụ: Trục căn thức ở mẫu biểu thức 6 / (√5 − √2).\n'
+            'Ví dụ: Viết lại 6 / (√5 − √2) sao cho mẫu số không còn dấu căn. Cách làm này gọi là trục căn thức ở mẫu.\n'
             'Bước 1: Biểu thức liên hợp của (√5 − √2) là (√5 + √2).\n'
             'Bước 2: Nhân cả tử và mẫu với (√5 + √2): [6(√5 + √2)] / [(√5)² − (√2)²].\n'
             'Bước 3: Rút gọn mẫu (5 − 2 = 3): [6(√5 + √2)] / 3 = 2(√5 + √2).',
@@ -1244,8 +1244,8 @@ GRADE9_LESSONS = {
             '• Nhận trục tung Oy làm TRỤC ĐỐI XỨNG.\n'
             '• Nếu a > 0: parabol nằm phía TRÊN trục Ox (bề lõm quay lên); nếu a < 0: nằm phía DƯỚI trục Ox (bề lõm quay xuống).\n'
             'Cách vẽ chuẩn: Lập bảng giá trị 5 điểm đối xứng qua x = 0 (thường chọn x ∈ {−2; −1; 0; 1; 2}, hoặc chọn x chia hết cho mẫu của a để y là số đẹp), chấm 5 điểm rồi vẽ nét cong trơn đều.',
-            'Ví dụ: Lập bảng 5 điểm đẹp để vẽ parabol y = (1/8)x².\n'
-            'Bước 1: Vì mẫu là 8, chọn x = 0; ±2; ±4 để y đẹp.\n'
+            'Ví dụ: Chọn 5 hoành độ, lập bảng tọa độ để vẽ parabol y = (1/8)x².\n'
+            'Bước 1: Vì mẫu là 8, chọn x = 0; ±2; ±4 để tính y thuận tiện.\n'
             'Bước 2: Tính y tương ứng: x = −4 → y = 2; x = −2 → y = 0,5; x = 0 → y = 0; x = 2 → y = 0,5; x = 4 → y = 2.\n'
             'Bước 3: Vẽ 5 điểm đối xứng qua Oy và nối thành đường cong parabol quay lên trên.',
             'Lỗi hay sai: Nối các điểm bằng đoạn thẳng gấp khúc (tạo hình chữ V) thay vì đường cong trơn parabol, hoặc chọn bảng giá trị không đối xứng qua 0.'
@@ -1513,7 +1513,7 @@ GRADE9_LESSONS = {
             '• Diện tích xung quanh: Sxq = 2πRh.\n'
             '• Diện tích toàn phần (gồm 2 đáy tròn): Stp = 2πRh + 2πR².\n'
             '• Thể tích: V = S_đáy · h = πR²h.',
-            'Ví dụ: Tính Sxq, Stp và V của hình trụ có bán kính đáy R = 3 cm, chiều cao h = 4 cm.\n'
+            'Ví dụ: Tính diện tích xung quanh (Sxq), diện tích toàn phần (Stp) và thể tích (V) của hình trụ có bán kính đáy R = 3 cm, chiều cao h = 4 cm.\n'
             'Bước 1: Sxq = 2π · 3 · 4 = 24π (cm²).\n'
             'Bước 2: Stp = 24π + 2 · π · 3² = 24π + 18π = 42π (cm²).\n'
             'Bước 3: V = π · 3² · 4 = 36π (cm³).',

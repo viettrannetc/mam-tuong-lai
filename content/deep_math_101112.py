@@ -81,7 +81,7 @@ GRADE10_LESSONS = {
             '• Bước 2: Lập hệ bất phương trình ràng buộc từ đề bài và hàm mục tiêu F(x; y).\n'
             '• Bước 3: Xác định tọa độ tất cả các đỉnh của miền nghiệm.\n'
             '• Bước 4: Tính F tại từng đỉnh rồi so sánh chọn giá trị tối ưu.',
-            'Ví dụ: Với miền tứ giác O(0; 0), A(4; 0), B(2; 4), C(0; 6), tìm GTLN của lợi nhuận F(x; y) = 3x + 2y (triệu đồng).\n'
+            'Ví dụ: Với miền tứ giác O(0; 0), A(4; 0), B(2; 4), C(0; 6), tìm giá trị lớn nhất của lợi nhuận F(x; y) = 3x + 2y (triệu đồng).\n'
             'Bước 1: Tính F tại các đỉnh: F(0; 0) = 0; F(4; 0) = 12; F(2; 4) = 3(2) + 2(4) = 14; F(0; 6) = 12.\n'
             'Bước 2: So sánh các giá trị: 14 là lớn nhất.\n'
             'Bước 3: Kết luận lợi nhuận tối đa là 14 triệu đồng khi x = 2 và y = 4.',
@@ -268,7 +268,7 @@ GRADE10_LESSONS = {
             '• Vectơ chỉ phương (VTCP) u⃗ = (u₁; u₂) có giá SONG SONG hoặc TRÙNG với Δ → lập phương trình THAM SỐ qua M₀(x₀; y₀): x = x₀ + u₁t; y = y₀ + u₂t.\n'
             '• Vectơ pháp tuyến (VTPT) n⃗ = (a; b) có giá VUÔNG GÓC với Δ → lập phương trình TỔNG QUÁT qua M₀(x₀; y₀): a(x − x₀) + b(y − y₀) = 0 ⇔ ax + by + c = 0.\n'
             'Chuyển đổi cực nhanh: u⃗ = (u₁; u₂) ⇔ n⃗ = (−u₂; u₁) hoặc n⃗ = (u₂; −u₁) (đổi chỗ rồi đổi dấu 1 thành phần).',
-            'Ví dụ: Viết phương trình tham số và tổng quát của đường thẳng Δ qua A(1; 2) có VTCP u⃗ = (3; 4).\n'
+            'Ví dụ: Viết phương trình tham số và tổng quát của đường thẳng Δ qua A(1; 2) có vectơ chỉ phương u⃗ = (3; 4).\n'
             'Bước 1 (Tham số): x = 1 + 3t; y = 2 + 4t (t ∈ R).\n'
             'Bước 2 (Đổi sang VTPT): Từ u⃗ = (3; 4) chọn n⃗ = (4; −3) (kiểm tra: 3·4 + 4·(−3) = 0).\n'
             'Bước 3 (Tổng quát): 4(x − 1) − 3(y − 2) = 0 ⇔ 4x − 3y + 2 = 0.',
@@ -283,7 +283,7 @@ GRADE10_LESSONS = {
             'Góc φ giữa hai đường thẳng luôn nằm trong [0°; 90°]:\n'
             '• cos φ = |n₁⃗·n₂⃗| / (|n₁⃗|·|n₂⃗|) = |a₁a₂ + b₁b₂| / [√(a₁² + b₁²)·√(a₂² + b₂²)].',
             'Ví dụ: Tính góc giữa Δ₁: x + 2y − 3 = 0 và Δ₂: 3x − y + 1 = 0.\n'
-            'Bước 1: Đọc VTPT n₁⃗ = (1; 2) và n₂⃗ = (3; −1).\n'
+            'Bước 1: Đọc vectơ pháp tuyến n₁⃗ = (1; 2) và n₂⃗ = (3; −1).\n'
             'Bước 2: Tính cos φ = |1·3 + 2·(−1)| / [√(1² + 2²)·√(3² + (−1)²)] = |1| / (√5·√10) = 1 / (5√2) = √2 / 10.\n'
             'Bước 3: Bấm arccos(√2 / 10) ≈ 81,87°.',
             'Lỗi hay sai: Quên dấu giá trị tuyệt đối ở tử số khi tính cos φ nên ra góc tù (góc giữa hai đường thẳng không bao giờ vượt quá 90°).'
@@ -559,7 +559,7 @@ GRADE10_LESSONS = {
             '• Tập xác định D: chiếu toàn bộ đồ thị xuống trục hoành Ox.\n'
             '• Tập giá trị T: chiếu toàn bộ đồ thị sang trục tung Oy (từ điểm thấp nhất đến điểm cao nhất).\n'
             '• Khoảng đồng biến / nghịch biến: LUÔN đọc theo giá trị trên trục hoành Ox (đi từ trái sang phải, thấy nét vẽ đi lên là đồng biến, đi xuống là nghịch biến).',
-            'Ví dụ: Đồ thị hàm y = f(x) vẽ trên đoạn [−2; 4] đi lên từ (−2; −1) đến (1; 5) rồi đi xuống đến (4; 0).\n'
+            'Ví dụ: Đồ thị hàm y = f(x) vẽ trên đoạn [−2; 4] đi lên từ (−2; −1) đến (1; 5) rồi đi xuống đến (4; 0). Tìm tập xác định, tập giá trị và các khoảng đồng biến, nghịch biến.\n'
             'Bước 1: Tập xác định D = [−2; 4].\n'
             'Bước 2: Tập giá trị T = [−1; 5] (tung độ thấp nhất −1, cao nhất 5).\n'
             'Bước 3: Hàm đồng biến trên (−2; 1) và nghịch biến trên (1; 4).',
@@ -656,7 +656,7 @@ GRADE11_LESSONS = {
             '• y = tan x = sin x / cos x: TXĐ R \\ {π/2 + kπ}; TGT R; hàm LẺ; chu kỳ T = π.\n'
             '• y = cot x = cos x / sin x: TXĐ R \\ {kπ}; TGT R; hàm LẺ; chu kỳ T = π.\n'
             'Mẹo tìm GTLN/GTNN: Xuất phát từ −1 ≤ sin u ≤ 1 (hoặc 0 ≤ sin²u ≤ 1) rồi biến đổi từng bước.',
-            'Ví dụ: Tìm GTLN và GTNN của hàm số y = 3 sin(2x) − 1.\n'
+            'Ví dụ: Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm số y = 3 sin(2x) − 1.\n'
             'Bước 1: Với mọi x ∈ R ta luôn có −1 ≤ sin(2x) ≤ 1.\n'
             'Bước 2: Nhân 3 các vế: −3 ≤ 3 sin(2x) ≤ 3.\n'
             'Bước 3: Trừ 1 các vế: −4 ≤ 3 sin(2x) − 1 ≤ 2 ⇒ GTNN = −4 (khi sin 2x = −1), GTLN = 2 (khi sin 2x = 1).',
@@ -711,7 +711,7 @@ GRADE11_LESSONS = {
             '• Công thức truy hồi: u_(n+1) = uₙ + d.\n'
             '• Số hạng tổng quát: uₙ = u₁ + (n − 1)d.\n'
             '• Tính chất 3 số hạng liên tiếp: a, b, c lập thành CSC ⇔ a + c = 2b (số ở giữa là trung bình cộng hai số kề).',
-            'Ví dụ: Cho CSC (uₙ) có u₁ = 5 và công sai d = 3. Tính u₂₀ và hỏi số 92 là số hạng thứ mấy?\n'
+            'Ví dụ: Cho cấp số cộng (uₙ) có u₁ = 5 và công sai d = 3. Tính u₂₀ và hỏi số 92 là số hạng thứ mấy?\n'
             'Bước 1: u₂₀ = u₁ + (20 − 1)d = 5 + 19 × 3 = 62.\n'
             'Bước 2: Đặt uₙ = 92 ⇔ 5 + (n − 1)·3 = 92 ⇔ 3(n − 1) = 87 ⇔ n − 1 = 29 ⇒ n = 30.\n'
             'Kết luận: 92 là số hạng thứ 30.',
@@ -724,7 +724,7 @@ GRADE11_LESSONS = {
             '• Dạng 2 (biết u₁ và công sai d): Sₙ = n[2u₁ + (n − 1)d] / 2.\n'
             'Mẹo giải bài tập cho hệ 2 phương trình (ví dụ biết u₃ và u₇): Đưa tất cả về hai ẩn cơ bản u₁ và d rồi giải hệ bậc nhất hai ẩn.',
             'Ví dụ: Một rạp hát có 15 hàng ghế: hàng đầu có 18 ghế, mỗi hàng sau nhiều hơn hàng ngay trước 2 ghế. Tính tổng số ghế của rạp.\n'
-            'Bước 1: Số ghế mỗi hàng lập thành CSC với u₁ = 18, d = 2, n = 15.\n'
+            'Bước 1: Số ghế mỗi hàng lập thành cấp số cộng với u₁ = 18, d = 2, n = 15.\n'
             'Bước 2: Dùng Dạng 2: S₁₅ = 15·[2(18) + (15 − 1)·2] / 2 = 15·(36 + 28) / 2.\n'
             'Bước 3: S₁₅ = 15 × 64 / 2 = 15 × 32 = 480 (ghế).',
             'Lỗi hay sai: Quên số 2 ở chỗ 2u₁ trong công thức Dạng 2, hoặc nhầm lẫn giữa tìm u₁₅ (số ghế hàng 15) với tìm S₁₅ (tổng số ghế cả 15 hàng).'
@@ -734,7 +734,7 @@ GRADE11_LESSONS = {
             'Để chứng minh (uₙ) là CSC: tính hiệu u_(n+1) − uₙ; nếu kết quả là MỘT HẰNG SỐ d (không còn phụ thuộc vào n) thì dãy là CSC.\n'
             'Dấu hiệu nhận diện nhanh: Dãy có công thức bậc nhất theo n (uₙ = an + b) luôn là CSC với công sai d = a.\n'
             'Mẹo đặt ẩn đẹp cho 3 số lập thành CSC có tổng biết trước: đặt (x − d), x, (x + d) để tổng = 3x tìm ngay được x!',
-            'Ví dụ: Cho CSC (uₙ) thỏa u₂ + u₅ = 24 và u₄ − u₁ = 9. Tìm u₁ và d.\n'
+            'Ví dụ: Cho cấp số cộng (uₙ) thỏa u₂ + u₅ = 24 và u₄ − u₁ = 9. Tìm u₁ và d.\n'
             'Bước 1: Chuyển hết về u₁ và d: u₄ − u₁ = (u₁ + 3d) − u₁ = 3d = 9 ⇒ d = 3.\n'
             'Bước 2: u₂ + u₅ = (u₁ + d) + (u₁ + 4d) = 2u₁ + 5d = 24.\n'
             'Bước 3: Thay d = 3: 2u₁ + 15 = 24 ⇒ 2u₁ = 9 ⇒ u₁ = 4,5.',
@@ -748,7 +748,7 @@ GRADE11_LESSONS = {
             '• Công thức truy hồi: u_(n+1) = uₙ · q.\n'
             '• Số hạng tổng quát: uₙ = u₁ · qⁿ⁻¹.\n'
             '• Tính chất 3 số hạng liên tiếp: a, b, c lập thành CSN ⇔ a·c = b².',
-            'Ví dụ: Cho CSN (uₙ) có u₁ = 3 và q = −2. Tính u₆.\n'
+            'Ví dụ: Cho cấp số nhân (uₙ) có u₁ = 3 và q = −2. Tính u₆.\n'
             'Bước 1: Áp dụng uₙ = u₁ · qⁿ⁻¹ với n = 6.\n'
             'Bước 2: u₆ = 3 · (−2)⁶⁻¹ = 3 · (−2)⁵ = 3 · (−32) = −96.',
             'Lỗi hay sai: Dùng nhầm số mũ n thay vì n − 1, hoặc khi giải q² = 4 chỉ lấy q = 2 mà bỏ sót q = −2 (trừ khi đề cho dãy toàn số dương).'
@@ -759,7 +759,7 @@ GRADE11_LESSONS = {
             '• Khi q ≠ 1: Sₙ = u₁ · (1 − qⁿ) / (1 − q) = u₁ · (qⁿ − 1) / (q − 1).\n'
             '• Khi q = 1: mọi số hạng đều bằng u₁ nên Sₙ = n · u₁.\n'
             'Mẹo chọn dạng: Nếu q > 1 dùng (qⁿ − 1)/(q − 1) cho cả tử và mẫu cùng dương; nếu |q| < 1 dùng (1 − qⁿ)/(1 − q).',
-            'Ví dụ: Tính tổng 6 số hạng đầu của CSN có u₁ = 2 và q = 3.\n'
+            'Ví dụ: Tính tổng 6 số hạng đầu của cấp số nhân có u₁ = 2 và q = 3.\n'
             'Bước 1: Vì q = 3 > 1 nên dùng S₆ = u₁ · (q⁶ − 1) / (q − 1).\n'
             'Bước 2: S₆ = 2 · (3⁶ − 1) / (3 − 1) = 2 · (729 − 1) / 2 = 728.',
             'Lỗi hay sai: Viết số mũ là qⁿ⁻¹ trong công thức tổng Sₙ (trong Sₙ phải là qⁿ, còn trong uₙ mới là qⁿ⁻¹!).'
@@ -785,7 +785,7 @@ GRADE11_LESSONS = {
             'Quy tắc tìm giới hạn phân thức đa thức lim P(n)/Q(n) (dạng ∞/∞):\n'
             '• Chia cả tử và mẫu cho nᵏ với k là SỐ MŨ CAO NHẤT của mẫu (hoặc của cả tử và mẫu).\n'
             '• Mẹo kiểm tra nhanh: Bậc tử = bậc mẫu ⇒ tỉ số 2 hệ số đầu; Bậc tử < bậc mẫu ⇒ 0; Bậc tử > bậc mẫu ⇒ ±∞.',
-            'Ví dụ: Tính lim (3n² − 5n + 1) / (2n² + n − 4).\n'
+            'Ví dụ: Khi n → +∞, tính giới hạn của dãy (3n² − 5n + 1) / (2n² + n − 4).\n'
             'Bước 1: Bậc cao nhất ở cả tử và mẫu là n². Chia cả tử và mẫu cho n².\n'
             'Bước 2: Biểu thức thành (3 − 5/n + 1/n²) / (2 + 1/n − 4/n²).\n'
             'Bước 3: Khi n → +∞, các số hạng 1/n và 1/n² tiến về 0 ⇒ Giới hạn = 3/2.',
@@ -795,7 +795,7 @@ GRADE11_LESSONS = {
             'Giới hạn dãy chứa căn thức & Kỹ thuật nhân liên hợp',
             '• Nếu biểu thức có căn ở dạng ∞/∞ (ví dụ √(4n² + n) / (n + 1)): rút n ra ngoài căn (vì n > 0 nên √(n²) = n) rồi chia tử và mẫu cho n.\n'
             '• Nếu biểu thức ở dạng vô định ∞ − ∞ (ví dụ √(n² + 4n) − n): KHÔNG được tách lim từng phần! Phải NHÂN LƯỢNG LIÊN HỢP (√A − B)(√A + B) = A − B² để khử bậc cao nhất.',
-            'Ví dụ: Tính lim [√(n² + 4n) − n].\n'
+            'Ví dụ: Khi n → +∞, tính giới hạn của dãy [√(n² + 4n) − n].\n'
             'Bước 1: Nhân và chia với lượng liên hợp √(n² + 4n) + n:\n'
             '  [(n² + 4n) − n²] / [√(n² + 4n) + n] = 4n / [√(n² + 4n) + n].\n'
             'Bước 2: Chia cả tử và mẫu cho n (đưa n vào trong căn thành n²): 4 / [√(1 + 4/n) + 1].\n'
@@ -807,7 +807,7 @@ GRADE11_LESSONS = {
             'Với phân thức chứa lũy thừa cơ số dương (dạng (aⁿ + bⁿ)/(cⁿ + dⁿ)):\n'
             '• Chia cả tử và mẫu cho CƠ SỐ LỚN NHẤT mũ n (khi đó mọi phân số dạng (r/M)ⁿ với |r/M| < 1 đều tiến về 0).\n'
             '• Quy tắc giới hạn vô cực: Nếu lim uₙ = L ≠ 0 và lim vₙ = 0 (vₙ giữ nguyên 1 dấu) thì lim (uₙ/vₙ) = ±∞ tùy tích dấu của L và vₙ.',
-            'Ví dụ: Tính lim (2·5ⁿ + 3ⁿ) / (5ⁿ⁺¹ − 4ⁿ).\n'
+            'Ví dụ: Khi n → +∞, tính giới hạn của dãy (2·5ⁿ + 3ⁿ) / (5ⁿ⁺¹ − 4ⁿ).\n'
             'Bước 1: Đưa 5ⁿ⁺¹ = 5·5ⁿ. Cơ số lớn nhất là 5 ⇒ chia cả tử và mẫu cho 5ⁿ.\n'
             'Bước 2: Biểu thức thành [2 + (3/5)ⁿ] / [5 − (4/5)ⁿ].\n'
             'Bước 3: Vì 3/5 < 1 và 4/5 < 1 nên (3/5)ⁿ → 0 và (4/5)ⁿ → 0 ⇒ Giới hạn = 2/5.',
@@ -1146,7 +1146,7 @@ GRADE11_LESSONS = {
             '  M_e = uₘ + [ (n/2 − C) / nₘ ] · (uₘ₊₁ − uₘ)\n'
             '  (trong đó C là tần số tích lũy của các nhóm TRƯỚC nhóm chứa M_e, nₘ là tần số của nhóm chứa M_e).\n'
             '• Tứ phân vị Q₁ thay n/2 bằng n/4; tứ phân vị Q₃ thay n/2 bằng 3n/4.',
-            'Ví dụ: Với mẫu 20 học sinh ở trên: [10; 12): 4; [12; 14): 10; [14; 16): 6. Tính trung vị M_e.\n'
+            'Ví dụ: Thời gian chạy của 20 học sinh được chia theo các khoảng sau (đơn vị giây). [10; 12): 4; [12; 14): 10; [14; 16): 6. Tính trung vị M_e.\n'
             'Bước 1: Tính n/2 = 10. Tần số tích lũy: nhóm 1 là 4 (< 10); nhóm 2 là 4 + 10 = 14 (≥ 10) ⇒ M_e thuộc [12; 14).\n'
             'Bước 2: Xác định uₘ = 12, C = 4, nₘ = 10, độ rộng lớp = 14 − 12 = 2.\n'
             'Bước 3: M_e = 12 + [(10 − 4) / 10] × 2 = 12 + 1,2 = 13,2 (giây).',
@@ -1159,7 +1159,7 @@ GRADE11_LESSONS = {
             '  M₀ = uₘ + [ (nₘ − nₘ₋₁) / ((nₘ − nₘ₋₁) + (nₘ − nₘ₊₁)) ] · (uₘ₊₁ − uₘ).\n'
             '  (Quy ước: nếu nhóm chứa mốt là nhóm đầu thì nₘ₋₁ = 0; nếu là nhóm cuối thì nₘ₊₁ = 0).\n'
             'Ý nghĩa: Mốt luôn nằm trong nhóm có cột cao nhất và bị kéo lệch về phía cột kề cao hơn.',
-            'Ví dụ: Với bảng trên ([10; 12): 4; [12; 14): 10; [14; 16): 6), tìm Mốt M₀.\n'
+            'Ví dụ: Thời gian chạy tính bằng giây. Có 4 bạn ở nhóm [10; 12), 10 bạn ở [12; 14) và 6 bạn ở [14; 16). Hãy ước lượng mốt M₀.\n'
             'Bước 1: Nhóm tần số lớn nhất là [12; 14) với nₘ = 10; hai nhóm kề có nₘ₋₁ = 4 và nₘ₊₁ = 6.\n'
             'Bước 2: Hiệu với nhóm trước: 10 − 4 = 6; hiệu với nhóm sau: 10 − 6 = 4.\n'
             'Bước 3: M₀ = 12 + [6 / (6 + 4)] × 2 = 12 + 1,2 = 13,2.',
@@ -1263,7 +1263,7 @@ GRADE12_LESSONS = {
             '3) Lập bảng xét dấu y′ (lưu ý: qua nghiệm BỘI LẺ đổi dấu, qua nghiệm BỘI CHẴN giữ nguyên dấu!).\n'
             '4) Kết luận các khoảng đồng biến, nghịch biến (KHÔNG dùng dấu ∪ để gộp 2 khoảng!).',
             'Ví dụ: Tìm các khoảng đơn điệu của hàm số y = x³ − 3x + 2.\n'
-            'Bước 1: TXĐ D = R. Tính y′ = 3x² − 3 = 3(x − 1)(x + 1).\n'
+            'Bước 1: Tập xác định D = R. Tính y′ = 3x² − 3 = 3(x − 1)(x + 1).\n'
             'Bước 2: y′ = 0 ⇔ x = −1 hoặc x = 1.\n'
             'Bước 3: Xét dấu tam thức bậc hai (a = 3 > 0): y′ > 0 trên (−∞; −1) và (1; +∞); y′ < 0 trên (−1; 1).\n'
             'Kết luận: Hàm đồng biến trên (−∞; −1) và (1; +∞); nghịch biến trên (−1; 1).',
@@ -1286,7 +1286,7 @@ GRADE12_LESSONS = {
             'Hai công thức tham số m kinh điển trong đề thi THPT:\n'
             '• Hàm bậc 3 y = ax³ + bx² + cx + d (a ≠ 0) ĐỒNG BIẾN trên R ⇔ y′ = 3ax² + 2bx + c ≥ 0 ∀x ∈ R ⇔ a > 0 và Δ′_(y′) = b² − 3ac ≤ 0.\n'
             '  (Nghịch biến trên R ⇔ a < 0 và b² − 3ac ≤ 0).\n'
-            '• Hàm phân thức y = (ax + b)/(cx + d) (c ≠ 0, ad − bc ≠ 0) đồng biến trên từng khoảng xác định (không chứa x = −d/c) ⇔ ad − bc > 0 (nghịch biến ⇔ ad − bc < 0; CHÚ Ý KHÔNG có dấu "=" vì nếu ad − bc = 0 thì hàm là hàm hằng!).',
+            '• Với y = (ax + b)/(cx + d) và c ≠ 0, loại x = −d/c rồi xét từng khoảng xác định.\n• Đạo hàm có mẫu là một bình phương dương. Dấu của đạo hàm là dấu của ad − bc.\n• Nếu ad − bc dương, hàm đồng biến trên từng khoảng. Nếu âm, hàm nghịch biến trên từng khoảng. Nếu bằng 0, hàm có giá trị không đổi trên tập xác định.',
             'Ví dụ: Tìm m để hàm số y = (1/3)x³ − mx² + (m + 2)x − 1 đồng biến trên R.\n'
             'Bước 1: y′ = x² − 2mx + m + 2.\n'
             'Bước 2: Hệ số a = 1 > 0. Yêu cầu Δ′ ≤ 0 ⇔ (−m)² − 1·(m + 2) ≤ 0 ⇔ m² − m − 2 ≤ 0.\n'
@@ -1317,7 +1317,7 @@ GRADE12_LESSONS = {
             '• Bước 2: Tính giá trị hàm số tại các nghiệm giữ lại VÀ tại HAI ĐẦU MÚT f(a), f(b).\n'
             '• Bước 3: Số lớn nhất là Max, số nhỏ nhất là Min trên [a; b].\n'
             'Lưu ý: Cực đại là giá trị lớn nhất CỤC BỘ; trên đoạn [a; b], Max hoàn toàn có thể rơi vào đầu mút a hoặc b!',
-            'Ví dụ: Tìm GTLN và GTNN của f(x) = x³ − 3x + 1 trên đoạn [0; 2].\n'
+            'Ví dụ: Tìm giá trị lớn nhất và giá trị nhỏ nhất của f(x) = x³ − 3x + 1 trên đoạn [0; 2].\n'
             'Bước 1: f′(x) = 3x² − 3 = 0 ⇔ x = 1 (nhận vì 1 ∈ [0; 2]) hoặc x = −1 (LOẠI vì −1 ∉ [0; 2]).\n'
             'Bước 2: Tính tại đầu mút và điểm dừng: f(0) = 1; f(1) = −1; f(2) = 8 − 6 + 1 = 3.\n'
             'Bước 3: Kết luận Min_[0;2] f(x) = −1 (tại x = 1); Max_[0;2] f(x) = 3 (tại x = 2).',
@@ -1327,7 +1327,7 @@ GRADE12_LESSONS = {
             'GTLN – GTNN trên khoảng mở & Bằng phương pháp đổi biến',
             'Khi xét trên khoảng mở (a; b) hoặc nửa khoảng [a; +∞): PHẢI lập bảng biến thiên và tính giới hạn tại các đầu mút để biết hàm có đạt Max/Min hay chỉ có giới hạn chặn.\n'
             'Khi gặp hàm hợp (ví dụ y = sin²x − 2 sin x + 3): đặt ẩn phụ t = sin x với miền t ∈ [−1; 1] để quy về tìm Max/Min của hàm đa thức trên đoạn kín [−1; 1].',
-            'Ví dụ: Tìm GTNN của f(x) = x + 4/x trên khoảng (0; +∞).\n'
+            'Ví dụ: Tìm giá trị nhỏ nhất của f(x) = x + 4/x trên khoảng (0; +∞).\n'
             'Bước 1: f′(x) = 1 − 4/x² = 0 ⇔ x² = 4 ⇒ x = 2 (vì x > 0).\n'
             'Bước 2: Bảng biến thiên trên (0; +∞): f′ < 0 trên (0; 2) (giảm), f′ > 0 trên (2; +∞) (tăng).\n'
             'Bước 3: GTNN của f(x) trên (0; +∞) là f(2) = 2 + 4/2 = 4 (khớp bất đẳng thức Cauchy x + 4/x ≥ 2√4 = 4).',
@@ -1343,9 +1343,9 @@ GRADE12_LESSONS = {
             'Mẹo nhanh cho hàm phân thức y = (ax + b)/(cx + d) (c ≠ 0, ad − bc ≠ 0):\n'
             '• Tiệm cận đứng: x = −d/c (nghiệm mẫu);   Tiệm cận ngang: y = a/c (tỉ số hai hệ số bậc nhất).',
             'Ví dụ: Tìm các đường tiệm cận của đồ thị y = (2x − 1) / (x + 3).\n'
-            'Bước 1: TXĐ D = R \\ {−3}. Nghiệm mẫu x = −3 không làm tử bằng 0 (tử = −7 ≠ 0) ⇒ Tiệm cận đứng x = −3.\n'
+            'Bước 1: Tập xác định D = R \\ {−3}. Nghiệm mẫu x = −3 không làm tử bằng 0 (tử = −7 ≠ 0) ⇒ Tiệm cận đứng x = −3.\n'
             'Bước 2: lim_(x→±∞) (2x − 1)/(x + 3) = 2/1 = 2 ⇒ Tiệm cận ngang y = 2.',
-            'Lỗi hay sai: Thấy mẫu có 2 nghiệm liền kết luận có 2 tiệm cận đứng mà quên rút gọn nhân tử chung với tử (nếu tử cũng bằng 0 cùng bậc thì đó là điểm khuyết, KHÔNG phải tiệm cận đứng!).'
+            'Đừng đếm nghiệm của mẫu để kết luận ngay số tiệm cận đứng. Rút gọn nhân tử chung rồi xét giới hạn tại từng điểm bị loại. Nếu giới hạn hữu hạn thì đồ thị chỉ bị khuyết tại đó.'
         ),
         (
             'Đường tiệm cận xiên y = ax + b (a ≠ 0) của hàm hữu tỉ',
@@ -1358,7 +1358,7 @@ GRADE12_LESSONS = {
             'Bước 1: Chia tử cho mẫu: x² − 2x + 3 = (x − 1)(x − 1) + 2 ⇒ y = x − 1 + 2/(x − 1).\n'
             'Bước 2: Nghiệm mẫu x = 1 làm phần dư 2 ≠ 0 ⇒ Tiệm cận đứng x = 1.\n'
             'Bước 3: Khi x → ±∞ thì 2/(x − 1) → 0 ⇒ Tiệm cận xiên là y = x − 1.',
-            'Lỗi hay sai: Chia đa thức sai dấu phần dư hoặc nhầm rằng đồ thị đã có tiệm cận ngang ở +∞ thì vẫn có thêm tiệm cận xiên ở +∞ (mỗi phía vô cực chỉ có tối đa 1 tiệm cận ngang HOẶC 1 tiệm cận xiên).'
+            'Khi chia đa thức, kiểm tra dấu của phần dư. Xét riêng từng phía vô cực. Nếu đã có tiệm cận ngang tại +∞ thì không thể có thêm tiệm cận xiên ở cùng phía đó.'
         ),
         (
             'Nhận diện đồ thị 3 hàm số trọng tâm thi THPT',
@@ -1370,7 +1370,7 @@ GRADE12_LESSONS = {
             '2) Hàm phân thức bậc 1/bậc 1 (y = (ax + b)/(cx + d)):\n'
             '   • Đọc TCĐ x = −d/c, TCN y = a/c, giao Oy tại (0; b/d) và chiều đi lên/xuống (ad − bc > 0 hay < 0).\n'
             '3) Hàm bậc 2/bậc 1: nhận diện 1 TCĐ + 1 TCX và tâm đối xứng là giao điểm của TCĐ và TCX.',
-            'Ví dụ: Đồ thị hàm y = ax³ + bx² + cx + d có nhánh phải đi lên, cắt Oy phía dưới trục Ox và có 2 điểm cực trị dương (x₁ > 0, x₂ > 0). Xác định dấu a, d, b, c.\n'
+            'Ví dụ: Đồ thị hàm y = ax³ + bx² + cx + d có nhánh phải đi lên, cắt Oy phía dưới trục Ox và có hai điểm cực trị với hoành độ dương (x₁ > 0, x₂ > 0). Xác định dấu a, d, b, c.\n'
             'Bước 1: Nhánh phải đi lên ⇒ a > 0. Cắt Oy dưới Ox ⇒ d < 0.\n'
             'Bước 2: y′ = 3ax² + 2bx + c có 2 nghiệm dương x₁, x₂ ⇒ Tổng −2b/(3a) > 0 ⇒ b < 0; Tích c/(3a) > 0 ⇒ c > 0.',
             'Lỗi hay sai: Nhìn nhánh trái thay vì nhánh phải cùng để xác định dấu hệ số a, hoặc quên dấu trừ trong định lí Vi-ét x₁ + x₂ = −2b/(3a).'
@@ -1385,10 +1385,10 @@ GRADE12_LESSONS = {
             '3) Bảng biến thiên đầy đủ (dấu y′, chiều mũi tên, cực trị, giới hạn).\n'
             '4) Điểm đặc biệt: giao trục Oy (x = 0), giao trục Ox (y = 0), tâm đối xứng.\n'
             '5) Vẽ đồ thị trơn đẹp, đi qua các điểm đặc biệt và bám sát các đường tiệm cận.',
-            'Ví dụ: Khảo sát nhanh tâm đối xứng và điểm đặc biệt của y = (x + 1)/(x − 1).\n'
-            'Bước 1: TXĐ D = R \\ {1}. y′ = −2/(x − 1)² < 0 ∀x ≠ 1 ⇒ hàm nghịch biến trên (−∞; 1) và (1; +∞).\n'
-            'Bước 2: TCĐ x = 1; TCN y = 1 ⇒ Tâm đối xứng là I(1; 1).\n'
-            'Bước 3: Cắt Oy tại (0; −1); cắt Ox tại (−1; 0). Lấy thêm điểm (2; 3) đối xứng qua I để vẽ hai nhánh hypebol.',
+            'Ví dụ: Cho hàm số y = (x + 1)/(x − 1). Xét chiều biến thiên, tìm các tiệm cận, tâm đối xứng và giao điểm của đồ thị với hai trục tọa độ.\n'
+            'Bước 1: Tập xác định D = R \\ {1}. y′ = −2/(x − 1)² < 0 ∀x ≠ 1 ⇒ hàm nghịch biến trên (−∞; 1) và (1; +∞).\n'
+            'Bước 2: Viết y = 1 + 2/(x − 1). Tiệm cận đứng x = 1 cắt tiệm cận ngang y = 1 tại tâm đối xứng I(1; 1).\n'
+            'Bước 3: Cắt Oy tại (0; −1); cắt Ox tại (−1; 0). Lấy thêm điểm (2; 3) đối xứng với (0; −1) qua I để vẽ hai nhánh hypebol.',
             'Lỗi hay sai: Vẽ đồ thị cắt qua đường tiệm cận đứng, hoặc quên vẽ nét đứt cho đường tiệm cận xiên/ngang/đứng.'
         ),
         (
@@ -1471,7 +1471,7 @@ GRADE12_LESSONS = {
             '• x/a + y/b + z/c = 1.\n'
             'Các mặt phẳng tọa độ: (Oxy): z = 0; (Oyz): x = 0; (Oxz): y = 0.',
             'Ví dụ: Viết phương trình mặt phẳng (P) đi qua M(1; −2; 3) và vuông góc với đường thẳng AB với A(2; 0; 1), B(4; −1; 3).\n'
-            'Bước 1: Vì (P) ⊥ AB nên chọn VTPT n⃗ = AB⃗ = (2; −1; 2).\n'
+            'Bước 1: Vì (P) ⊥ AB nên chọn vectơ pháp tuyến n⃗ = AB⃗ = (2; −1; 2).\n'
             'Bước 2: Viết phương trình qua M(1; −2; 3): 2(x − 1) − 1(y + 2) + 2(z − 3) = 0.\n'
             'Bước 3: Rút gọn: 2x − y + 2z − 10 = 0.',
             'Lỗi hay sai: Đọc sai hệ số VTPT khi phương trình khuyết một ẩn (ví dụ 2x − 3z + 1 = 0 có VTPT là (2; 0; −3), KHÔNG phải (2; −3; 1)!).'
@@ -1496,7 +1496,7 @@ GRADE12_LESSONS = {
             '• Góc φ giữa hai mặt phẳng (0° ≤ φ ≤ 90°):\n'
             '  cos φ = |n₁⃗·n₂⃗| / (|n₁⃗|·|n₂⃗|).',
             'Ví dụ: Tính góc giữa hai mặt phẳng (P): x + y − 1 = 0 và (Q): y + z + 2 = 0.\n'
-            'Bước 1: Đọc VTPT n_P⃗ = (1; 1; 0) và n_Q⃗ = (0; 1; 1).\n'
+            'Bước 1: Đọc vectơ pháp tuyến n_P⃗ = (1; 1; 0) và n_Q⃗ = (0; 1; 1).\n'
             'Bước 2: cos φ = |1·0 + 1·1 + 0·1| / [√(1² + 1² + 0²)·√(0² + 1² + 1²)] = 1 / (√2·√2) = 1/2.\n'
             'Bước 3: Suy ra góc φ = 60°.',
             'Lỗi hay sai: Quên dấu trị tuyệt đối ở tử khi tính cos φ (ra cos âm và góc tù 120° thay vì 60°).'
@@ -1511,7 +1511,7 @@ GRADE12_LESSONS = {
             'Mẹo tìm VTCP nhanh:\n'
             '• Qua A, B ⇒ u⃗ = AB⃗.   • Vuông góc (P) ⇒ u⃗ = n_P⃗.   • Là giao tuyến (P) ∩ (Q) ⇒ u⃗ = [n_P⃗, n_Q⃗].',
             'Ví dụ: Viết phương trình tham số và chính tắc của đường thẳng d qua A(1; −2; 3) và B(3; 0; −1).\n'
-            'Bước 1: Tính VTCP u⃗ = AB⃗ = (2; 2; −4), rút gọn chọn u⃗ = (1; 1; −2).\n'
+            'Bước 1: Tính vectơ chỉ phương u⃗ = AB⃗ = (2; 2; −4), rút gọn chọn u⃗ = (1; 1; −2).\n'
             'Bước 2 (Tham số): x = 1 + t; y = −2 + t; z = 3 − 2t (t ∈ R).\n'
             'Bước 3 (Chính tắc): (x − 1)/1 = (y + 2)/1 = (z − 3)/(−2).',
             'Lỗi hay sai: Đọc sai dấu điểm đi qua từ phương trình chính tắc (x + 2)/1 = (y − 1)/2 = z/3 (điểm qua là (−2; 1; 0), KHÔNG phải (2; −1; 0)!).'
@@ -1524,8 +1524,8 @@ GRADE12_LESSONS = {
             '• Công thức GÓC (CHÚ Ý sin vs cos!):\n'
             '  - Góc giữa 2 đường thẳng: cos(d₁, d₂) = |u₁⃗·u₂⃗| / (|u₁⃗|·|u₂⃗|).\n'
             '  - Góc giữa ĐƯỜNG THẲNG và MẶT PHẲNG: SIN(d, (P)) = |u_d⃗·n_P⃗| / (|u_d⃗|·|n_P⃗|) (dùng SIN vì n_P⃗ vuông góc (P)!).',
-            'Ví dụ: Tính góc giữa đường thẳng d có VTCP u⃗ = (1; 0; 1) và mặt phẳng (P): x + y − 2 = 0.\n'
-            'Bước 1: Đọc VTPT n_P⃗ = (1; 1; 0).\n'
+            'Ví dụ: Tính góc giữa đường thẳng d có vectơ chỉ phương u⃗ = (1; 0; 1) và mặt phẳng (P): x + y − 2 = 0.\n'
+            'Bước 1: Đọc vectơ pháp tuyến n_P⃗ = (1; 1; 0).\n'
             'Bước 2: Dùng công thức SIN: sin φ = |1·1 + 0·1 + 1·0| / (√2 · √2) = 1/2.\n'
             'Bước 3: Suy ra góc φ = 30°.',
             'Lỗi hay sai: Dùng COS thay cho SIN khi tính góc giữa đường thẳng và mặt phẳng (ra 60° thay vì 30° — lỗi mất điểm kinh điển thi THPT!).'
@@ -1556,7 +1556,7 @@ GRADE12_LESSONS = {
             'Bước 1: Tính nguyên hàm từng số hạng:\n'
             '  ∫3x² dx = x³;   ∫(−2/x) dx = −2 ln|x|;   ∫eˣ dx = eˣ;   ∫(−sin x) dx = +cos x.\n'
             'Bước 2: Ghép lại và cộng hằng số C: F(x) = x³ − 2 ln|x| + eˣ + cos x + C.\n'
-            'Bước 3 (Kiểm tra ngược bằng đạo hàm): F′(x) = 3x² − 2/x + eˣ − sin x (khớp 100%!).',
+            'Bước 3 (Kiểm tra ngược bằng đạo hàm): F′(x) = 3x² − 2/x + eˣ − sin x, đúng bằng f(x).',
             'Lỗi hay sai: Quên dấu trị tuyệt đối trong ln|x|, nhầm dấu của ∫sin x dx = −cos x + C với đạo hàm, hoặc quên cộng hằng số + C.'
         ),
         (
@@ -1624,7 +1624,7 @@ GRADE12_LESSONS = {
             'Ví dụ: Một ô tô đang chạy vận tốc 15 m/s thì tăng tốc với vận tốc v(t) = 15 + 2t (m/s). Tính quãng đường xe đi được trong 5 giây đầu tăng tốc.\n'
             'Bước 1: Vì v(t) = 15 + 2t > 0 trên [0; 5] nên quãng đường S = ∫_0^5 (15 + 2t)dt.\n'
             'Bước 2: Tính nguyên hàm [15t + t²]|_0^5 = (15·5 + 25) − 0 = 100 (m).',
-            'Lỗi hay sai: Khi ô tô phanh dừng hẳn ở t = 5s nhưng đề hỏi quãng đường trong 8 giây, vẫn tích phân từ 0 đến 8 (sau giây thứ 5 xe đã đứng yên, chỉ được tích phân trên [0; 5]!).'
+            'Xe dừng sau 5 giây và đứng yên trong 3 giây sau. Dù đề hỏi quãng đường trong 8 giây, em chỉ dùng công thức vận tốc khi phanh từ giây 0 đến giây 5.'
         ),
     ],
     'G12T10': [
@@ -1671,7 +1671,7 @@ GRADE12_LESSONS = {
             '• Khoảng biến thiên: R = u_(k+1) − u₁ (hiệu đầu mút phải nhóm cuối và đầu mút trái nhóm đầu).\n'
             '• Khoảng tứ phân vị: Δ_Q = Q₃ − Q₁ (trong đó Q₁, Q₃ tính theo công thức nội suy lớp ghép nhóm từ lớp 11).\n'
             'Ý nghĩa: R dễ bị ảnh hưởng bởi giá trị ngoại lệ; còn Δ_Q đo độ phân tán của 50% dữ liệu ở giữa nên ổn định và tin cậy hơn.',
-            'Ví dụ: Thời gian hoàn thành bài (phút) của 20 học sinh: [10; 15): 4; [15; 20): 6; [20; 25): 6; [25; 30): 4. Tính R và Δ_Q.\n'
+            'Ví dụ: Thời gian hoàn thành bài (phút) của 20 học sinh: [10; 15): 4; [15; 20): 6; [20; 25): 6; [25; 30): 4. Tính khoảng biến thiên R và khoảng tứ phân vị Δ_Q.\n'
             'Bước 1: Khoảng biến thiên R = 30 − 10 = 20 (phút).\n'
             'Bước 2: n/4 = 5 ∈ nhóm [15; 20) (tích lũy trước C = 4, nₘ = 6) ⇒ Q₁ = 15 + [(5 − 4)/6]·5 = 15,83.\n'
             'Bước 3: 3n/4 = 15 ∈ nhóm [20; 25) (C = 10, nₘ = 6) ⇒ Q₃ = 20 + [(15 − 10)/6]·5 = 24,17.\n'
@@ -1732,8 +1732,8 @@ GRADE12_LESSONS = {
             'Công thức Bayes giúp trả lời câu hỏi NGƯỢC: "Đã thấy kết quả A xảy ra, vậy xác suất nguyên nhân đến từ nhóm B là bao nhiêu?"\n'
             '• P(B|A) = [ P(B) · P(A|B) ] / P(A) = [ P(B)·P(A|B) ] / [ P(B)·P(A|B) + P(B̄)·P(A|B̄) ].\n'
             'Mẹo nhớ siêu dễ: "Xác suất của nhánh B thuận lợi chia cho TỔNG xác suất tất cả các nhánh dẫn tới A".',
-            'Ví dụ: Tiếp ví dụ 2 phân xưởng trên (P(B) = 0,6, P(A|B) = 0,02; P(B̄) = 0,4, P(A|B̄) = 0,03). Biết sản phẩm lấy ra BỊ LỖI, tính xác suất nó do phân xưởng II sản xuất.\n'
-            'Bước 1: Đã tính ở công thức toàn phần: P(A) = 0,012 + 0,012 = 0,024.\n'
+            'Ví dụ: Xưởng I làm 60% sản phẩm, xưởng II làm 40%. Tỉ lệ lỗi tương ứng là 2% và 3%. Chọn ngẫu nhiên một sản phẩm và thấy nó bị lỗi. Xác suất sản phẩm này đến từ xưởng II là bao nhiêu?\n'
+            'Bước 1: Gọi A là biến cố sản phẩm bị lỗi, B là biến cố sản phẩm do xưởng I làm. Xưởng II ứng với B̄. Tính từ cả hai xưởng, P(A) = 0,6 × 0,02 + 0,4 × 0,03 = 0,024.\n'
             'Bước 2: Nhánh từ xưởng II bị lỗi: P(B̄)·P(A|B̄) = 0,4 × 0,03 = 0,012.\n'
             'Bước 3: Theo Bayes: P(B̄|A) = 0,012 / 0,024 = 0,5 (50%).',
             'Lỗi hay sai: Lấy luôn P(A|B̄) = 0,03 làm đáp số cho P(B̄|A), hoặc chia nhầm mẫu số cho P(B̄) thay vì P(A).'

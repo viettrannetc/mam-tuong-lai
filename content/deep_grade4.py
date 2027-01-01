@@ -26,7 +26,7 @@ GRADE4_DEEP = {
             'Bước 2: Xoay thước sao cho một cạnh của góc nằm trùng lên vạch 0°.\n'
             'Bước 3: Đọc số đo tại cạnh còn lại trên ĐÚNG VÒNG SỐ bắt đầu từ 0° đó.\n'
             'Mẹo tự kiểm: Nhìn bằng mắt xem góc hẹp hay rộng hơn góc vuông 90° để không đọc nhầm hai vòng số (ví dụ 60° và 120°).',
-            'Ví dụ: Đo một góc thấy hẹp hơn góc vuông, cạnh kia chỉ ngay vạch 60° / 120°.\n'
+            'Ví dụ: Một góc hẹp hơn góc vuông. Một cạnh trùng vạch 0°, cạnh kia đi qua vạch ghi cả 60° và 120°. Em đọc số nào?\n'
             'Bước 1: Vì góc hẹp hơn góc vuông nên là góc nhọn (< 90°).\n'
             'Bước 2: Kết luận số đo đúng là 60° (không phải 120°).',
             'Lỗi hay sai: Đọc nhầm vòng số ngược chiều trên thước đo góc, làm góc nhọn 60° bị ghi thành 120°.'
@@ -131,7 +131,7 @@ GRADE4_DEEP = {
             'Cách vẽ vuông góc và song song bằng thước & êke',
             '• Vẽ đường thẳng vuông góc qua điểm M: Đặt một cạnh góc vuông của êke trùng đường thẳng gốc, trượt sao cho cạnh góc vuông kia đi qua M rồi kẻ.\n'
             '• Vẽ đường thẳng song song: Vẽ một đường vuông góc trung gian, hoặc dùng thước thẳng làm đường ray trượt êke giữ nguyên hướng qua điểm M.',
-            'Ví dụ: Qua điểm A nằm ngoài đường thẳng d, kẻ đường thẳng a ⊥ d, rồi qua B cũng kẻ b ⊥ d.\n'
+            'Ví dụ: Trên đường thẳng d, lấy hai điểm A và B khác nhau. Qua A kẻ a vuông góc với d. Qua B kẻ b vuông góc với d. Hai đường a và b có song song không?\n'
             'Nhận xét quan trọng: Hai đường thẳng phân biệt cùng vuông góc với đường thẳng d thì SONG SONG với nhau (a ∥ b).',
             'Lỗi hay sai: Chỉ vẽ theo cảm giác "nằm ngang" hoặc "thẳng đứng" mà không đặt êke kiểm góc vuông khi hình bị xoay nghiêng.'
         ),
@@ -139,7 +139,7 @@ GRADE4_DEEP = {
             'Đọc quan hệ hình học từ dữ kiện bài toán',
             'Chỉ kết luận vuông góc hoặc song song khi có ký hiệu góc vuông, đo bằng êke, hoặc suy từ tính chất hình chữ nhật / hình vuông / hình bình hành.\n'
             'Chú ý: Hai đoạn thẳng song song KHÔNG nhất thiết phải dài bằng nhau (ví dụ hai đáy của hình thang).',
-            'Ví dụ: Trong hình thang vuông ABCD (góc A và góc D vuông), cạnh AB dài 5 cm, cạnh DC dài 9 cm.\n'
+            'Ví dụ: Trong hình thang vuông ABCD (góc A và góc D vuông), cạnh AB dài 5 cm, cạnh DC dài 9 cm. Hai cạnh này có song song không? Độ dài có bằng nhau không?\n'
             'Bước 1: AB và DC cùng vuông góc với AD nên AB ∥ DC.\n'
             'Bước 2: Dù AB ∥ DC nhưng độ dài chúng khác nhau (5 cm ≠ 9 cm).',
             'Lỗi hay sai: Thấy hai đoạn song song liền cho rằng độ dài chúng bằng nhau.'
@@ -160,7 +160,7 @@ GRADE4_DEEP = {
             'Ghép hình, tách hình & Bảo toàn diện tích',
             'Khi cắt một hình thành nhiều mảnh rồi ghép lại (không chồng lên nhau, không bỏ sót mảnh nào), TỔNG DIỆN TÍCH không đổi, nhưng CHU VI có thể thay đổi.\n'
             'Ví dụ: Cắt một tam giác vuông ở đầu hình bình hành chuyển sang đầu kia sẽ ghép thành đúng một hình chữ nhật!',
-            'Ví dụ: Ghép hai hình vuông cạnh 5 cm sát cạnh nhau thành một hình chữ nhật.\n'
+            'Ví dụ: Ghép hai hình vuông cạnh 5 cm dọc theo một cạnh chung. Tính diện tích và chu vi hình chữ nhật vừa ghép.\n'
             'Bước 1: Chiều dài mới là 5 + 5 = 10 cm, chiều rộng giữ nguyên 5 cm.\n'
             'Bước 2: Tổng diện tích giữ nguyên: 25 + 25 = 50 cm² (= 10 × 5).\n'
             'Bước 3: Chu vi mới là (10 + 5) × 2 = 30 cm (nhỏ hơn tổng chu vi hai hình vuông ban đầu là 40 cm vì mất đi 2 cạnh dính bên trong!).',
@@ -305,7 +305,7 @@ GRADE4_DEEP = {
             '• Ước lượng nhanh: Làm tròn các số ra số tròn chục/trăm để xem đáp số có hợp lý không (ví dụ 298 + 405 phải gần 300 + 400 = 700).\n'
             '• Tính ngược lại: Làm phép trừ thì cộng ngược; làm phép chia thì nhân ngược.',
             'Ví dụ: Lan tính 815 − 268 = 647. Hãy kiểm tra nhanh xem đúng hay sai.\n'
-            'Bước 1 (Ước lượng): 800 − 300 = 500, vậy đáp số phải gần 550 chứ không thể lên tới 647!\n'
+            'Bước 1 (Ước lượng): Làm tròn đến hàng chục, ta có 820 − 270 = 550. Số 647 cách khá xa 550, nên em cần tính lại.\n'
             'Bước 2 (Tính lại): 815 − 268 = 547. Kiểm tra ngược: 547 + 268 = 815 (đúng).',
             'Lỗi hay sai: Tính xong viết đáp số luôn mà không kiểm tra, dẫn đến mất điểm oan vì sai nhớ 1 đơn vị.'
         ),
@@ -568,7 +568,7 @@ GRADE4_DEEP = {
             '• Nhìn trục ngang (tên các nhóm: lớp, ngày, loại sách...).\n'
             '• Nhìn trục đứng (số lượng và đơn vị; chú ý mỗi vạch cách nhau 1, 2, 5 hay 10 đơn vị!).\n'
             '• Đọc số ghi ngay trên đỉnh mỗi cột để tìm cột cao nhất (nhiều nhất), thấp nhất (ít nhất) và hiệu giữa hai cột.',
-            'Ví dụ: Biểu đồ số sách đọc trong tháng của 4 bạn: An 8 quyển, Bình 12 quyển, Chi 6 quyển, Dũng 10 quyển.\n'
+            'Ví dụ: Biểu đồ số sách đọc trong tháng của 4 bạn: An 8 quyển, Bình 12 quyển, Chi 6 quyển, Dũng 10 quyển. Bạn đọc nhiều nhất hơn bạn đọc ít nhất mấy quyển?\n'
             'Bước 1: Bạn đọc nhiều nhất là Bình (12 quyển), ít nhất là Chi (6 quyển).\n'
             'Bước 2: Bình đọc nhiều hơn Chi: 12 − 6 = 6 (quyển).',
             'Lỗi hay sai: Đếm số ô trên trục đứng rồi quên nhân với giá trị của 1 ô (ví dụ mỗi ô ứng với 5 quyển).'
@@ -722,7 +722,7 @@ GRADE4_DEEP = {
         (
             'Tự lập phương án & kiểm tra đáp số bằng cộng ngược',
             'Sau khi giải xong bài toán phân số nhiều bước, luôn kiểm tra bằng cách cộng tất cả các phần (lần 1 + lần 2 + phần còn lại) xem có bằng ĐÚNG tổng ban đầu không.',
-            'Ví dụ: Kiểm tra lại bài toán kho 45 tấn gạo ở trên.\n'
+            'Ví dụ: Kho có 45 tấn gạo. Hai ngày lần lượt xuất 1/5 và 2/5 số gạo ban đầu. Một bạn tính còn 18 tấn. Em thử cộng ngược để kiểm tra.\n'
             'Bước 1: Ngày đầu xuất: 45 × 1/5 = 9 (tấn).\n'
             'Bước 2: Ngày sau xuất: 45 × 2/5 = 18 (tấn).\n'
             'Bước 3: Cộng ngược: 9 + 18 + 18 (còn lại) = 45 tấn (khớp 100%!).',
@@ -746,7 +746,7 @@ GRADE4_DEEP = {
             '• CHẮC CHẮN xảy ra: Mọi kết quả đều thỏa mãn (ví dụ: trong hộp chỉ có bóng đỏ, lấy ra 1 quả chắc chắn là bóng đỏ).\n'
             '• KHÔNG THỂ xảy ra: Không có kết quả nào thỏa mãn (ví dụ: hộp chỉ có bóng đỏ, không thể lấy ra bóng xanh).\n'
             '• CÓ THỂ xảy ra: Vừa có khả năng xảy ra, vừa có khả năng không xảy ra (ví dụ: hộp có cả bóng đỏ và bóng xanh).',
-            'Ví dụ: Một hộp có 5 viên bi xanh và 2 viên bi vàng. Lấy ngẫu nhiên 1 viên.\n'
+            'Ví dụ: Hộp chỉ có 5 viên bi xanh và 2 viên bi vàng. Lấy ngẫu nhiên 1 viên. Có thể lấy được bi đỏ không? Những màu nào có thể lấy được?\n'
             'Bước 1: "Lấy được bi đỏ" → KHÔNG THỂ (vì không có bi đỏ).\n'
             'Bước 2: "Lấy được bi xanh hoặc vàng" → CHẮC CHẮN.\n'
             'Bước 3: "Lấy được bi vàng" → CÓ THỂ (dù ít bi vàng hơn bi xanh).',

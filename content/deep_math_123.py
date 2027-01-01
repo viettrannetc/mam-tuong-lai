@@ -12,7 +12,7 @@ GRADE1_LESSONS = {
             '• Chỉ tay hoặc chấm nhẹ vào từng đồ vật, mỗi vật chỉ đếm ĐÚNG MỘT LẦN.\n'
             '• Số đọc cuối cùng chính là tổng số vật có trong nhóm.\n'
             '• Số 0 dùng để chỉ nhóm KHÔNG CÓ vật nào (cái giỏ rỗng có 0 quả táo).',
-            'Ví dụ: Trên bàn có một hàng kẹo. Em muốn đếm xem có tất cả mấy viên.\n'
+            'Ví dụ: Có mấy viên kẹo? 🍬 🍬 🍬 🍬 🍬 🍬 🍬\n'
             'Bước 1: Đếm lần lượt từ trái sang phải: 1, 2, 3, 4, 5, 6, 7.\n'
             'Bước 2: Không còn viên kẹo nào chưa đếm. Số đọc cuối cùng là 7 nên có tất cả 7 viên kẹo.',
             'Lỗi hay sai: Đếm nhanh quá nên bỏ sót một vật hoặc đếm trùng một vật hai lần. Khi vật xếp thành vòng tròn, hãy đánh dấu vật đầu tiên!'
@@ -23,7 +23,7 @@ GRADE1_LESSONS = {
             '• Ví dụ với 6: 6 gồm 5 và 1; 6 gồm 4 và 2; 6 gồm 3 và 3.\n'
             '• Ngược lại, gộp 4 và 2 được 6; gộp 2 và 4 cũng được 6.\n'
             'Mẹo nhớ nhanh: Thuộc các cặp gộp thành 10 như (9 và 1), (8 và 2), (7 và 3), (6 và 4), (5 và 5).',
-            'Ví dụ: Có 8 chấm tròn gồm 5 chấm xanh và 3 chấm vàng.\n'
+            'Ví dụ: Có tất cả mấy chấm? 🔵🔵🔵🔵🔵  🟡🟡🟡\n'
             'Bước 1: Nhìn nhanh nhóm chấm xanh có 5 chấm, không cần đếm lại từ 1.\n'
             'Bước 2: Đếm thêm 3 chấm vàng: 6, 7, 8.\n'
             'Kết luận: Gộp 5 và 3 được 8 (tách 8 được 5 và 3).',
@@ -34,9 +34,9 @@ GRADE1_LESSONS = {
             'Khi gặp nhiều đồ vật xếp lộn xộn:\n'
             '• Hãy khoanh thành nhóm 5 vật (bằng một bàn tay) rồi đếm thêm phần còn lại.\n'
             '• Để kiểm tra lại, em hãy đếm ngược từ phải sang trái: nếu ra cùng một số là đúng!',
-            'Ví dụ: Trong khay có 9 quả dâu tây xếp không thẳng hàng.\n'
-            'Bước 1: Gạch nhẹ từng quả khi đếm từ trên xuống dưới: được 9 quả.\n'
-            'Bước 2: Đếm lại từ dưới lên trên để kiểm tra: vẫn đúng 9 quả.',
+            'Ví dụ: Có mấy quả dâu? 🍓🍓🍓🍓🍓  🍓🍓🍓🍓\n'
+            'Bước 1: Đếm nhóm bên trái được 5 quả. Đếm thêm nhóm bên phải được 6, 7, 8, 9.\n'
+            'Bước 2: Đếm lại từ phải sang trái. Vẫn có 9 quả.',
             'Lỗi hay sai: Thấy các vật xếp thưa hơn thì tưởng là nhiều hơn nhóm xếp sát nhau. Số lượng chỉ phụ thuộc vào kết quả đếm, không phụ thuộc độ rộng.'
         ),
     ],
@@ -47,7 +47,7 @@ GRADE1_LESSONS = {
             '• Ghép đôi 1 vật bên này với 1 vật bên kia.\n'
             '• Nhóm nào còn thừa ra vật chưa có cặp thì nhóm đó NHIỀU HƠN; nhóm hết trước thì ÍT HƠN.\n'
             '• Nếu ghép vừa khít không bên nào thừa thì hai nhóm BẰNG NHAU.',
-            'Ví dụ: Có 6 cái cốc và 4 cái thìa.\n'
+            'Ví dụ: Có 6 cái cốc và 4 cái thìa. Cốc hay thìa nhiều hơn? Nhiều hơn mấy cái?\n'
             'Bước 1: Đặt mỗi cái thìa vào một cái cốc.\n'
             'Bước 2: Hết 4 cái thìa nhưng vẫn thừa 2 cái cốc.\n'
             'Kết luận: Số cốc nhiều hơn số thìa (6 > 4); số thìa ít hơn số cốc (4 < 6).',
@@ -153,7 +153,7 @@ GRADE1_LESSONS = {
             '• Trên / dưới: Quyển sách ở TRÊN mặt bàn; đôi dép ở DƯỚI gầm bàn.\n'
             '• Trái / phải: Tay cầm bút viết (với đa số bạn) là bên PHẢI, tay giữ vở là bên TRÁI.\n'
             '• Trước / sau / ở giữa: Bạn đứng đầu hàng ở TRƯỚC, bạn đứng cuối ở SAU.',
-            'Ví dụ: Ba đồ chơi xếp thành hàng ngang từ trái sang phải: Xe ô tô, Gấu bông, Quả bóng.\n'
+            'Ví dụ: Ba đồ chơi xếp thành hàng ngang từ trái sang phải: ô tô, gấu bông, quả bóng. Đồ chơi nào ở giữa? Hai bên là đồ chơi nào?\n'
             'Bước 1: Gấu bông nằm Ở GIỮA xe ô tô và quả bóng.\n'
             'Bước 2: Xe ô tô nằm bên TRÁI gấu bông; quả bóng nằm bên PHẢI gấu bông.',
             'Lỗi hay sai: Nhầm tay trái và tay phải, hoặc quên nói rõ đang so vị trí với vật nào.'
@@ -164,7 +164,7 @@ GRADE1_LESSONS = {
             '• Khối lập phương (con xúc xắc, khối ru-bích): có 6 mặt đều là HÌNH VUÔNG bằng nhau, xếp chồng rất vững, không tự lăn tròn.\n'
             '• Khối hộp chữ nhật (hộp sữa, quyển sách, viên gạch): có 6 mặt phẳng là hình chữ nhật, xếp chồng được.\n'
             '• Quả bóng (khối cầu) có mặt cong nên LĂN được mọi hướng, không xếp chồng lên nhau được.',
-            'Ví dụ: Em có một hộp phấn, một con xúc xắc và một quả bóng bàn.\n'
+            'Ví dụ: Em có một hộp phấn, một con xúc xắc và một quả bóng bàn. Vật nào dễ lăn? Vật nào dễ xếp chồng?\n'
             'Bước 1: Hộp phấn có dạng khối hộp chữ nhật; con xúc xắc có dạng khối lập phương → cả hai đều xếp chồng lên nhau được.\n'
             'Bước 2: Quả bóng bàn tròn đều → lăn được nhưng không xếp chồng vững được.',
             'Lỗi hay sai: Gọi khối lập phương (vật 3 chiều cầm nắm được) là "hình vuông" (hình phẳng vẽ trên giấy).'
@@ -176,7 +176,7 @@ GRADE1_LESSONS = {
             '• Hình vuông: có 4 cạnh thẳng BẰNG NHAU và 4 góc vuông đều nhau.\n'
             '• Hình chữ nhật: có 4 cạnh thẳng (2 cạnh dài bằng nhau, 2 cạnh ngắn bằng nhau) và 4 góc vuông.\n'
             '• Hình tròn: có đường bao cong khép kín, không có cạnh thẳng hay góc nhọn.',
-            'Ví dụ: Cô giáo xoay nghiêng một hình vuông sao cho một đỉnh chĩa lên trên.\n'
+            'Ví dụ: Cô giáo xoay nghiêng một hình vuông sao cho một đỉnh chĩa lên trên. Hình đó có còn là hình vuông không?\n'
             'Bước 1: Kiểm tra 4 cạnh: vẫn có 4 cạnh thẳng bằng nhau và 4 góc vuông.\n'
             'Bước 2: Kết luận hình đó VẪN LÀ HÌNH VUÔNG.',
             'Lỗi hay sai: Thấy hình vuông xoay nghiêng thì tưởng không phải hình vuông, hoặc đếm nhầm hình ghép từ 2 tam giác.'
@@ -189,7 +189,7 @@ GRADE1_LESSONS = {
             '• 10 que tính bó lại thành 1 CHỤC (10 đơn vị = 1 chục).\n'
             '• Số 14 gồm 1 chục và 4 đơn vị (viết 14 = 10 + 4, đọc là mười bốn).\n'
             '• Số 20 gồm 2 chục và 0 đơn vị (đọc là hai mươi).',
-            'Ví dụ: Em có 1 bó 10 que tính và 6 que tính rời.\n'
+            'Ví dụ: Em có 1 bó 10 que tính và 6 que tính rời. Có tất cả mấy que?\n'
             'Bước 1: 1 bó là 1 chục (10), thêm 6 que rời là 6 đơn vị.\n'
             'Bước 2: Ghép lại được số 16 (đọc là mười sáu).',
             'Lỗi hay sai: Viết số "mười sáu" thành 106 vì nghĩ 10 ghép với 6. Nhớ là số có 2 chữ số: chữ số 1 ở hàng chục, chữ số 6 ở hàng đơn vị → 16!'
@@ -367,7 +367,7 @@ GRADE1_LESSONS = {
             '• Đặt hai vật nằm thẳng và cho MỘT ĐẦU BẰNG NHAU.\n'
             '• Nhìn đầu còn lại: vật nào thừa ra dài hơn là DÀI HƠN.\n'
             '• Em có thể ước lượng độ dài bằng gang tay, sải tay hoặc bước chân khi chưa có thước.',
-            'Ví dụ: So sánh độ dài bút chì và bút mực.\n'
+            'Ví dụ: Đặt bút chì và bút mực cạnh nhau, hai đuôi bút cùng chạm mép sách. Đầu bút chì nhô xa hơn. Bút nào dài hơn?\n'
             'Bước 1: Đặt đuôi bút chì và đuôi bút mực chạm sát vào cùng một mép sách.\n'
             'Bước 2: Đầu bút chì nhô ra xa hơn đầu bút mực → bút chì dài hơn bút mực.',
             'Lỗi hay sai: Không đặt hai đầu bằng nhau mà nhìn lệch nên đoán sai vật nào dài hơn.'
@@ -379,7 +379,7 @@ GRADE1_LESSONS = {
             '• Bước 1: Đặt một đầu vật trùng đúng VẠCH SỐ 0 của thước.\n'
             '• Bước 2: Đặt thân vật nằm sát dọc theo mép thước.\n'
             '• Bước 3: Nhìn thẳng vào đầu kia của vật xem trùng vạch số mấy — đó là độ dài theo cm.',
-            'Ví dụ: Đo chiều dài một cục tẩy.\n'
+            'Ví dụ: Một đầu cục tẩy ở vạch 0 cm. Đầu kia ở vạch 4 cm. Cục tẩy dài mấy xăng-ti-mét?\n'
             'Bước 1: Đặt đầu bên trái cục tẩy ngay tại vạch 0 cm.\n'
             'Bước 2: Đầu bên phải cục tẩy chỉ đúng vạch số 4.\n'
             'Kết luận: Cục tẩy dài 4 cm.',
@@ -414,7 +414,7 @@ GRADE1_LESSONS = {
             '• Kim NGẮN chỉ GIỜ.\n'
             '• Kim DÀI chỉ PHÚT.\n'
             '• Quy tắc giờ đúng: Khi kim DÀI chỉ thẳng vào số 12, kim NGẮN chỉ số mấy thì lúc đó là MẤY GIỜ ĐÚNG.',
-            'Ví dụ: Kim dài chỉ đúng số 12, kim ngắn chỉ đúng số 8.\n'
+            'Ví dụ: Kim dài chỉ số 12. Kim ngắn chỉ số 8. Bây giờ là mấy giờ?\n'
             'Bước 1: Thấy kim dài ở số 12 → đây là giờ đúng.\n'
             'Bước 2: Nhìn kim ngắn chỉ số 8 → đồng hồ chỉ 8 giờ.',
             'Lỗi hay sai: Nhìn nhầm kim dài thành kim giờ (thấy kim ngắn ở 8, kim dài ở 12 lại đọc thành "12 giờ 8").'
@@ -764,7 +764,7 @@ GRADE2_LESSONS = {
             'Lít viết tắt là l, là đơn vị đo DUNG TÍCH (lượng chất lỏng như nước, sữa, dầu).\n'
             '• Quy tắc bảo toàn lượng nước: Rót ĐÚNG 1 lít nước từ ca thấp rộng sang chai cao hẹp thì lượng nước VẪN LÀ 1 LÍT — chỉ hình dáng thay đổi, lượng nước không tăng cũng không giảm!\n'
             '• Phép tính với lít: chỉ cộng/trừ các số đo cùng đơn vị lít.',
-            'Ví dụ: Can A chứa 12 lít nước. Rót từ can A sang đầy một bình 5 lít. Hỏi trong can A còn lại bao nhiêu lít nước?\n'
+            'Ví dụ: Can A chứa 12 lít nước. Bình 5 lít đang rỗng. Rót nước từ can A cho đầy bình. Hỏi trong can A còn lại bao nhiêu lít nước?\n'
             'Bước 1: Rót đi → phép trừ: 12 l − 5 l = 7 l.\n'
             'Trả lời: Trong can A còn lại 7 lít nước.',
             'Lỗi hay sai: Thấy chai cao hơn mực nước dâng lên cao hơn nên tưởng chai cao chứa nhiều nước hơn ca thấp.'
@@ -825,7 +825,7 @@ GRADE2_LESSONS = {
             '• Đoạn thẳng AB bị giới hạn bởi hai đầu mút A và B nên ĐO ĐƯỢC ĐỘ DÀI.\n'
             '• Đường thẳng kéo dài mãi về hai phía, không có đầu mút.\n'
             '• Ba điểm thẳng hàng là ba điểm cùng nằm trên MỘT ĐƯỜNG THẲNG (kiểm tra bằng mép thước thẳng).',
-            'Ví dụ: Trên một đường thẳng đặt lần lượt 3 điểm A, B, C.\n'
+            'Ví dụ: Ba điểm nằm trên một đường thẳng theo thứ tự A — B — C. Điểm nào ở giữa?\n'
             'Bước 1: Đặt mép thước thẳng đi qua cả 3 điểm → A, B, C là 3 điểm thẳng hàng.\n'
             'Bước 2: Điểm B nằm GIỮA điểm A và điểm C.',
             'Lỗi hay sai: Đoán ba điểm thẳng hàng bằng mắt mà không đặt thước kiểm tra, hoặc đếm thiếu đoạn thẳng lớn AC khi đã có AB và BC.'
@@ -835,7 +835,7 @@ GRADE2_LESSONS = {
             'Cách nhận dạng qua số cạnh đường bao:\n'
             '• Hình tam giác: hình khép kín có ĐÚNG 3 cạnh thẳng và 3 đỉnh.\n'
             '• Hình tứ giác: hình khép kín có ĐÚNG 4 cạnh thẳng và 4 đỉnh (hình vuông và hình chữ nhật cũng là hình tứ giác đặc biệt!).',
-            'Ví dụ: Quan sát một hình có 4 đỉnh M, N, P, Q nối kín bởi 4 đoạn thẳng.\n'
+            'Ví dụ: Nối M với N, N với P, P với Q rồi Q với M thành một hình kín, các cạnh không cắt nhau ở giữa. Hình này có mấy cạnh? Em gọi hình đó là gì?\n'
             'Bước 1: Đếm theo đường bao xung quanh: MN, NP, PQ, QM → có 4 cạnh.\n'
             'Bước 2: Kết luận MNPQ là hình tứ giác.',
             'Lỗi hay sai: Đếm luôn đường chéo nằm bên trong hình là cạnh của đường bao, hoặc quên rằng hình vuông cũng là một hình tứ giác.'
@@ -857,7 +857,7 @@ GRADE2_LESSONS = {
             'Cách thu thập số liệu gọn gàng không bị sót:\n'
             '• Chia các đồ vật thành từng nhóm theo đặc điểm (màu sắc, loại quả, môn thể thao).\n'
             '• Đếm từng nhóm bằng vạch kiểm đếm (mỗi vạch 1 vật, cứ 5 vạch gạch chéo thành 1 bó 5 để đếm cực nhanh).',
-            'Ví dụ: Tổ 1 bình chọn trái cây yêu thích: 6 bạn chọn Xoài, 4 bạn chọn Cam, 5 bạn chọn Nho.\n'
+            'Ví dụ: Tổ 1 bình chọn trái cây yêu thích: 6 bạn chọn Xoài, 4 bạn chọn Cam, 5 bạn chọn Nho. Mỗi bạn chỉ chọn một loại. Lập bảng và tính số bạn đã chọn.\n'
             'Bước 1: Lập bảng 3 dòng: Xoài (6), Cam (4), Nho (5).\n'
             'Bước 2: Kiểm tra tổng số bạn: 6 + 4 + 5 = 15 (bạn).',
             'Lỗi hay sai: Đếm xong quên cộng tổng các nhóm để đối chiếu xem có khớp tổng số bạn trong tổ không.'
@@ -867,7 +867,7 @@ GRADE2_LESSONS = {
             'Biểu đồ tranh dùng hình vẽ nhỏ để thể hiện số lượng:\n'
             '• Bước 1 (QUAN TRỌNG NHẤT): Đọc kỹ CHÚ GIẢI bên dưới xem 1 hình vẽ đại diện cho mấy vật (1 vật hay 2 vật, 5 vật?).\n'
             '• Bước 2: Đếm số hình vẽ ở mỗi hàng rồi NHÂN với giá trị ghi trong chú giải.',
-            'Ví dụ: Biểu đồ tranh quy ước: 1 hình quả táo = 2 quả táo thật. Hàng của lớp 2A có 4 hình quả táo.\n'
+            'Ví dụ: Biểu đồ tranh quy ước: 1 hình quả táo = 2 quả táo thật. Hàng của lớp 2A có 4 hình quả táo. Lớp 2A có mấy quả táo thật?\n'
             'Bước 1: Đếm được 4 hình quả táo.\n'
             'Bước 2: Nhân với 2 theo chú giải: 2 × 4 = 8 (quả táo).',
             'Lỗi hay sai: Quên đọc chú giải nên trả lời lớp 2A có 4 quả táo thay vì 8 quả táo!'
@@ -878,7 +878,7 @@ GRADE2_LESSONS = {
             '• Nhóm nào nhiều nhất? Nhóm nào ít nhất?\n'
             '• Nhóm A nhiều hơn nhóm B bao nhiêu? (Lấy số lượng A trừ số lượng B).\n'
             '• Tổng số của tất cả các nhóm là bao nhiêu?',
-            'Ví dụ: Lớp 2A có 8 quả táo, lớp 2B có 12 quả táo, lớp 2C có 6 quả táo.\n'
+            'Ví dụ: Lớp 2A có 8 quả táo, lớp 2B có 12 quả táo, lớp 2C có 6 quả táo. Lớp nào có nhiều nhất? Nhiều hơn lớp ít nhất mấy quả?\n'
             'Bước 1: Lớp 2B nhiều nhất (12 quả), lớp 2C ít nhất (6 quả).\n'
             'Bước 2: Lớp 2B nhiều hơn lớp 2C: 12 − 6 = 6 (quả táo).',
             'Lỗi hay sai: Tự coi ô trống thiếu dữ liệu là số 0 mà không kiểm tra đề bài.'
@@ -891,7 +891,7 @@ GRADE2_LESSONS = {
             '• CHẮC CHẮN: Mọi trường hợp có thể xảy ra đều cho kết quả đó.\n'
             '• KHÔNG THỂ: Không có vật nào trong hộp thỏa mãn kết quả đó.\n'
             '• CÓ THỂ: Trong hộp vừa có loại đó, vừa có loại khác nên có khi rút trúng, có khi không.',
-            'Ví dụ: Trong hộp có 5 viên bi toàn màu đỏ. Không nhìn vào hộp, lấy ra 1 viên bi.\n'
+            'Ví dụ: Trong hộp có 5 viên bi toàn màu đỏ. Em lấy ra 1 viên bi mà không nhìn. Em có chắc lấy được bi đỏ không?\n'
             'Bước 1: Lấy được viên bi đỏ → CHẮC CHẮN (vì cả hộp chỉ có bi đỏ).\n'
             'Bước 2: Lấy được viên bi xanh → KHÔNG THỂ (vì không có viên bi xanh nào).',
             'Lỗi hay sai: Gặp hộp có 9 bi đỏ và 1 bi xanh thì nói "chắc chắn lấy được bi đỏ". Dù chỉ có 1 bi xanh, vẫn CÓ THỂ rút trúng bi xanh!'
@@ -901,7 +901,7 @@ GRADE2_LESSONS = {
             'Trước khi kết luận, hãy liệt kê ĐỦ tất cả các đồ vật đang có:\n'
             '• Nếu rút 1 quả bóng từ túi có bóng vàng và bóng tím: rút bóng vàng là CÓ THỂ, rút bóng tím là CÓ THỂ, rút bóng đen là KHÔNG THỂ.\n'
             '• Câu "rút được bóng vàng HOẶC bóng tím" là CHẮC CHẮN.',
-            'Ví dụ: Gieo một con xúc xắc 6 mặt ghi số 1, 2, 3, 4, 5, 6.\n'
+            'Ví dụ: Gieo xúc xắc có các mặt 1, 2, 3, 4, 5, 6. Có thể ra số 7 không? Còn số 6 thì sao?\n'
             'Bước 1: Ra mặt có số 7 → KHÔNG THỂ (vì chỉ có số từ 1 đến 6).\n'
             'Bước 2: Ra mặt có số 6 → CÓ THỂ.\n'
             'Bước 3: Ra mặt có số bé hơn 10 → CHẮC CHẮN.',
@@ -912,7 +912,7 @@ GRADE2_LESSONS = {
             'Khi rút thẻ xong rồi BỎ LẠI VÀO TÚI (có hoàn lại):\n'
             '• Lượt trước vừa rút ra thẻ đỏ KHÔNG làm thẻ đỏ biến mất ở lượt sau.\n'
             '• Ở lượt tiếp theo, cả hai màu có trong túi vẫn đều CÓ THỂ xuất hiện.',
-            'Ví dụ: Trong túi có 1 thẻ đỏ và 1 thẻ xanh. Lan rút 3 lần liên tiếp (mỗi lần đều bỏ lại) và cả 3 lần đều ra thẻ đỏ.\n'
+            'Ví dụ: Trong túi có 1 thẻ đỏ và 1 thẻ xanh. Lan rút 3 lần liên tiếp (mỗi lần đều bỏ lại) và cả 3 lần đều ra thẻ đỏ. Lần thứ 4 có chắc sẽ ra thẻ xanh không?\n'
             'Bước 1: Lần thứ 4, trong túi vẫn còn 1 thẻ đỏ và 1 thẻ xanh.\n'
             'Bước 2: Vậy lần thứ 4, thẻ xanh và thẻ đỏ đều CÓ THỂ xuất hiện (không chắc chắn ra xanh).',
             'Lỗi hay sai: Nghĩ rằng "vừa ra 3 lần đỏ rồi nên lần thứ 4 chắc chắn phải ra xanh".'
@@ -1019,7 +1019,7 @@ GRADE3_LESSONS = {
             'Trước hoặc sau khi đặt tính, hãy làm tròn số lớn để ước lượng nhanh:\n'
             '• Ví dụ 1 980 × 4 gần với 2 000 × 4 = 8 000.\n'
             '• Nếu tính ra 792 hoặc 79 200 là biết ngay đã sai một hàng chữ số!',
-            'Ví dụ: Kiểm tra nhanh kết quả của 312 × 3.\n'
+            'Ví dụ: Ước lượng 312 × 3 rồi tính chính xác để kiểm tra.\n'
             'Bước 1: Làm tròn 312 gần 300 → 300 × 3 = 900.\n'
             'Bước 2: Tính chính xác: 312 × 3 = 936 (rất gần 900, hợp lý!).',
             'Lỗi hay sai: Tính xong không kiểm tra lại độ lớn nên không nhận ra mình viết thiếu chữ số 0.'
@@ -1137,7 +1137,7 @@ GRADE3_LESSONS = {
             '• Điều kiện bắt buộc: Chia hình ban đầu thành n PHẦN BẰNG NHAU.\n'
             '• Lấy hoặc tô màu ĐÚNG 1 PHẦN trong n phần đó.\n'
             '• Ví dụ: 1/4 đọc là "một phần tư" (chia làm 4 phần bằng nhau, lấy 1 phần).',
-            'Ví dụ: Một chiếc bánh hình chữ nhật được cắt thành 4 miếng bằng nhau. Lan ăn 1 miếng.\n'
+            'Ví dụ: Một chiếc bánh hình chữ nhật được cắt thành 4 miếng bằng nhau. Lan ăn 1 miếng. Lan ăn mấy phần của chiếc bánh? Còn mấy miếng?\n'
             'Bước 1: Toàn bộ chiếc bánh chia thành 4 phần đều nhau.\n'
             'Bước 2: 1 miếng Lan ăn là 1/4 chiếc bánh; phần còn lại là 3 miếng.',
             'Lỗi hay sai: Chia hình thành 4 phần KHÔNG BẰNG NHAU rồi vẫn gọi 1 phần là 1/4.'
@@ -1203,7 +1203,7 @@ GRADE3_LESSONS = {
             'Diện tích là phần bề mặt nằm BÊN TRONG một hình.\n'
             '• Xăng-ti-mét vuông (viết là cm²) là diện tích của một hình vuông có cạnh dài 1 cm.\n'
             '• Để đo diện tích một hình trên lưới ô vuông 1 cm², ta đếm số ô vuông phủ kín hình đó (không chồng lên nhau).',
-            'Ví dụ: Hình A gồm 6 ô vuông 1 cm², hình B gồm 8 ô vuông 1 cm².\n'
+            'Ví dụ: Hình A gồm 6 ô vuông, hình B gồm 8 ô vuông. Mỗi ô có diện tích 1 cm². Hình nào có diện tích lớn hơn? Lớn hơn bao nhiêu cm²?\n'
             'Bước 1: Diện tích hình A là 6 cm², diện tích hình B là 8 cm².\n'
             'Bước 2: Diện tích hình B lớn hơn diện tích hình A là 8 − 6 = 2 (cm²).',
             'Lỗi hay sai: Viết thiếu số mũ 2 nhỏ ở trên (ghi 8 cm thay vì 8 cm²). Nhớ: độ dài là cm, diện tích phải là cm²!'
@@ -1237,7 +1237,7 @@ GRADE3_LESSONS = {
             '• 1 cm = 10 mm.\n'
             '• 1 dm = 100 mm; 1 m = 1 000 mm.\n'
             '• Trên thước học sinh, mỗi vạch chia nhỏ nhất giữa hai số cm liên tiếp chính là 1 mm.',
-            'Ví dụ: Đổi 3 cm 4 mm sang mm và đo độ dài 25 mm sang cm, mm.\n'
+            'Ví dụ: Đổi 3 cm 4 mm sang mi-li-mét. Sau đó viết 25 mm dưới dạng xăng-ti-mét và mi-li-mét.\n'
             'Bước 1: 3 cm = 30 mm → 3 cm 4 mm = 30 + 4 = 34 mm.\n'
             'Bước 2: 25 mm = 20 mm + 5 mm = 2 cm 5 mm.',
             'Lỗi hay sai: Nghĩ 1 cm = 100 mm nên đổi nhầm 3 cm thành 300 mm.'
@@ -1271,7 +1271,7 @@ GRADE3_LESSONS = {
             '• Mỗi số lớn cách nhau 5 phút; mỗi vạch nhỏ là 1 phút.\n'
             '• Cách đọc giờ hơn: đếm phút từ số 12 theo chiều kim đồng hồ (ví dụ 6 giờ 42 phút).\n'
             '• Cách đọc giờ kém (khi kim phút qua số 6): tính số phút còn thiếu đến giờ kế tiếp (6 giờ 42 phút còn gọi là 7 giờ kém 18 phút vì 60 − 42 = 18).',
-            'Ví dụ: Kim giờ nằm giữa số 6 và số 7, kim phút qua số 8 thêm 2 vạch nhỏ.\n'
+            'Ví dụ: Kim giờ nằm giữa số 6 và số 7. Kim phút đi qua số 8 thêm 2 vạch nhỏ. Đồng hồ chỉ mấy giờ, mấy phút?\n'
             'Bước 1: Kim giờ qua số 6 → 6 giờ.\n'
             'Bước 2: Số 8 là 8 × 5 = 40 phút, thêm 2 vạch là 42 phút → 6 giờ 42 phút (hoặc 7 giờ kém 18 phút).',
             'Lỗi hay sai: Thấy kim giờ gần sát số 7 nên đọc nhầm 6 giờ 42 phút thành 7 giờ 42 phút!'
@@ -1313,7 +1313,7 @@ GRADE3_LESSONS = {
             'Đổi tiền & Ghép nhiều cách trả đúng số tiền',
             'Một số tiền có thể ghép từ nhiều bộ tờ tiền khác nhau:\n'
             '• Mẹo tìm cách trả gọn nhất: ưu tiên chọn tờ tiền mệnh giá lớn nhất nhưng không vượt quá số tiền cần trả trước, rồi bù thêm các tờ nhỏ hơn.',
-            'Ví dụ: Tìm hai cách dùng tờ 50 000, 20 000 và 10 000 đồng để trả đúng 70 000 đồng.\n'
+            'Ví dụ: Em có một tờ 50 000 đồng, một tờ 20 000 đồng và hai tờ 10 000 đồng. Tìm hai cách trả đúng 70 000 đồng.\n'
             'Bước 1: Cách 1: 1 tờ 50 000 + 1 tờ 20 000 = 70 000 (đồng).\n'
             'Bước 2: Cách 2: 1 tờ 50 000 + 2 tờ 10 000 = 70 000 (đồng).',
             'Lỗi hay sai: Đếm thiếu hoặc dư 1 tờ 10 000 đồng khi nhẩm mà không cộng kiểm tra lại.'
@@ -1324,7 +1324,7 @@ GRADE3_LESSONS = {
             '• Bước 1: Tính tiền từng loại món (Giá 1 món × Số lượng mua).\n'
             '• Bước 2: Cộng tổng tất cả các món và so với số tiền mình đang có (nếu tổng > tiền có thì không đủ mua!).\n'
             '• Bước 3: Tính tiền thừa = Tiền đưa − Tổng tiền mua.',
-            'Ví dụ: Em có 50 000 đồng, mua 3 quyển vở giá 8 000 đồng/quyển và 1 cây bút giá 6 000 đồng. Hỏi còn thừa mấy tiền?\n'
+            'Ví dụ: Em có 50 000 đồng, mua 3 quyển vở giá 8 000 đồng/quyển và 1 cây bút giá 6 000 đồng. Sau khi mua vở và bút, em còn bao nhiêu tiền?\n'
             'Bước 1: Tiền mua 3 quyển vở: 8 000 × 3 = 24 000 (đồng).\n'
             'Bước 2: Tổng tiền mua hàng: 24 000 + 6 000 = 30 000 (đồng).\n'
             'Bước 3: Tiền thừa: 50 000 − 30 000 = 20 000 (đồng).',
@@ -1373,7 +1373,7 @@ GRADE3_LESSONS = {
             'Bảng số liệu giúp nhìn nhanh thông tin của nhiều nhóm:\n'
             '• Đọc kỹ tên hàng (dòng ngang) và tên cột (cột dọc) trước khi lấy con số.\n'
             '• Luôn kiểm tra tổng các thành phần bằng cách cộng lại tất cả các cột/hàng.',
-            'Ví dụ: Bảng số sách quyên góp của 3 lớp: 3A (18 quyển), 3B (24 quyển), 3C (20 quyển).\n'
+            'Ví dụ: Bảng số sách quyên góp của 3 lớp: 3A (18 quyển), 3B (24 quyển), 3C (20 quyển). Cả ba lớp góp bao nhiêu quyển? Lớp góp nhiều nhất hơn lớp góp ít nhất mấy quyển?\n'
             'Bước 1: Tổng số sách cả 3 lớp: 18 + 24 + 20 = 62 (quyển).\n'
             'Bước 2: Lớp nhiều nhất là 3B (24 quyển), nhiều hơn lớp ít nhất 3A là: 24 − 18 = 6 (quyển).',
             'Lỗi hay sai: Dóng nhầm hàng trên sang cột dưới khi bảng có nhiều cột số liệu.'
@@ -1384,7 +1384,7 @@ GRADE3_LESSONS = {
             '• Trước khi thử: liệt kê tất cả các kết quả CÓ THỂ xảy ra.\n'
             '• Trong khi thử: sau mỗi lượt, ghi ngay 1 vạch vào đúng ô của kết quả vừa xuất hiện.\n'
             '• Sau khi thử: cộng số lượt của tất cả các ô phải bằng ĐÚNG TỔNG SỐ LƯỢT đã thử.',
-            'Ví dụ: Cho thẻ Đỏ và thẻ Xanh vào túi, rút rồi trả lại 8 lượt. Kết quả ghi được: 5 lượt Đỏ, 3 lượt Xanh.\n'
+            'Ví dụ: Cho thẻ Đỏ và thẻ Xanh vào túi, rút rồi trả lại 8 lượt. Kết quả ghi được: 5 lượt Đỏ, 3 lượt Xanh. Có ghi đủ 8 lượt không? Màu nào xuất hiện nhiều hơn và hơn mấy lượt?\n'
             'Bước 1: Kiểm tra tổng: 5 + 3 = 8 lượt (khớp!).\n'
             'Bước 2: Nhận xét: Trong 8 lượt vừa rồi, thẻ Đỏ xuất hiện nhiều hơn thẻ Xanh 5 − 3 = 2 lượt.',
             'Lỗi hay sai: Quên đánh dấu một lượt nên tổng các hàng trong bảng không khớp với tổng số lượt chơi.'

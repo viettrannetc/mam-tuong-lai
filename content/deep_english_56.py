@@ -63,7 +63,7 @@ DEEP_ENGLISH_56_LESSONS = {
             '• because / because of (bởi vì): chỉ NGUYÊN NHÂN.\n'
             '• although (mặc dù): chỉ sự TƯƠNG PHẢN (hai vế trái ngược kỳ vọng).\n'
             'Ghi nhớ: Phân biệt nhanh BECAUSE và BECAUSE OF: sau “because” là CẢ MỘT MỆNH ĐỀ (có Chủ ngữ + Động từ), còn sau “because of” chỉ là CỤM DANH TỪ hoặc V-ing.\n'
-            '• Cặp cấu trúc kết quả đồng nghĩa hay thi Vào 6: “too + adj + (for sb) + to V” ↔ “so + adj + that + S + cannot + V” (quá ... đến nỗi không thể ..., ví dụ: The tea is too hot for me to drink ↔ The tea is so hot that I cannot drink it).\n'
+            '• Muốn nói trà quá nóng nên mình không uống được, có thể dùng hai cách.\n• The tea is too hot for me to drink. Cụm too hot cho biết nhiệt độ vượt mức mình chịu được.\n• The tea is so hot that I cannot drink it. Phần sau that nêu kết quả là mình không thể uống.\n'
             'Vận dụng: Giúp em không bị bẫy chọn nhầm “because” thay cho “because of”, viết lại câu “too...to ↔ so...that” và hiểu đúng ý nghĩa khi nghe điều kiện.',
             'Ví dụ phân biệt because và because of:\n'
             '• Dùng because + S + V: “We stayed at home because it rained heavily.” (có chủ ngữ “it” + động từ “rained”).\n'
@@ -1126,7 +1126,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
 DEEP_ENGLISH_56_LISTEN = {
     'EN05T01': [
         'Hoa has visited Hue twice, but she has never been to Sa Pa.',
-        'My family has lived in Hanoi for five years, and she has taught here since twenty nineteen.',
+        'My family has lived in Hanoi for five years. My mother has taught here since twenty nineteen.',
         'We have already cleaned the classroom. Have you read this book yet?'
     ],
     'EN05T02': [
@@ -1151,7 +1151,7 @@ DEEP_ENGLISH_56_LISTEN = {
     ],
     'EN05T06': [
         'The shop is open from eight to eleven thirty in the morning and from two to five in the afternoon.',
-        'Three chairs in a row and An cannot sit in the middle gives four possible orders.',
+        'Three friends sit in a row. If An cannot sit in the middle, there are four possible orders.',
         'Your departure gate has changed from Gate C two to Gate D five. Please bring a water bottle.'
     ],
     'EN06T01': [

@@ -41,9 +41,9 @@ GRADE6_LESSONS_V2 = {
             '• |A ∪ B| = |A| + |B| − |A ∩ B|.\n'
             '• Chỉ thuộc A = |A| − |A ∩ B|; Chỉ thuộc B = |B| − |A ∩ B|.\n'
             '• Chỉ thuộc ĐÚNG MỘT trong hai tập = (|A| − |A ∩ B|) + (|B| − |A ∩ B|) = |A| + |B| − 2 × |A ∩ B|.\n'
-            '• Kiểm tra khẳng định “Mọi...” (Phủ định mệnh đề bằng phản ví dụ): Một câu khẳng định “Mọi số trong tập A đều chẵn” bị bác bỏ (sai) ngay khi chỉ cần tồn tại ÍT NHẤT MỘT số trong A KHÔNG chẵn (gọi là phản ví dụ — KHÔNG cần mọi số trong A đều lẻ!).\n'
+            '• Làm sao bác bỏ câu “Mọi số trong A đều chẵn”?\n• Chỉ cần tìm một số lẻ thuộc A. Số này là một phản ví dụ. Các số khác vẫn có thể chẵn.\n'
             'Vận dụng: Giải chuẩn xác các bài đếm phần tử giao/hợp/chỉ thuộc 1 tập và bài toán bác bỏ khẳng định bằng phản ví dụ.',
-            'Ví dụ 1 (Chỉ thuộc đúng 1 tập): Tập A có 10 phần tử, tập B có 8 phần tử, phần giao có 3 phần tử.\n'
+            'Ví dụ 1 (Chỉ thuộc đúng 1 tập): Tập A có 10 phần tử, tập B có 8 phần tử, phần giao có 3 phần tử. Có bao nhiêu phần tử chỉ thuộc đúng một trong hai tập?\n'
             '• Chỉ thuộc A: 10 − 3 = 7; Chỉ thuộc B: 8 − 3 = 5.\n'
             '• Chỉ thuộc đúng một tập: 7 + 5 = 12 (phần tử). Hợp |A ∪ B| = 10 + 8 − 3 = 15.\n'
             'Ví dụ 2 (Phản ví dụ): Để phủ định câu “Mọi bạn trong lớp đều thích bơi”, ta nói “Có ít nhất một bạn trong lớp không thích bơi” (chỉ cần 1 bạn không thích là đủ!).',
@@ -84,7 +84,7 @@ GRADE6_LESSONS_V2 = {
         ),
         (
             'Tìm số mũ, So sánh & Đếm giá trị n trong bất đẳng thức lũy thừa',
-            'Hiểu trực quan: Khi cơ số lớn hơn 1 (như cơ số 2 hoặc 3), số mũ tăng lên thì giá trị lũy thừa tăng rất nhanh: 2⁰ = 1, 2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16, 2⁵ = 32, 2⁶ = 64... Nên em chỉ cần lập bảng lũy thừa nhỏ là tìm hoặc đếm được ngay!\n'
+            'Hiểu trực quan: Với cơ số lớn hơn 1, tăng số mũ thì giá trị lũy thừa cũng tăng. Thử nhân đôi liên tiếp từ 1.\n2⁰ = 1, 2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16, 2⁵ = 32, 2⁶ = 64.\nDùng bảng này để kiểm tra từng số mũ.\n'
             '• Tìm số mũ (ví dụ 2ⁿ = 32): Đưa hai vế về CÙNG CƠ SỐ (32 = 2⁵ ⇒ n = 5).\n'
             '• Tìm cơ số (ví dụ (x − 1)³ = 27): Đưa hai vế về CÙNG SỐ MŨ (27 = 3³ ⇒ x − 1 = 3 ⇒ x = 4).\n'
             '• Đếm số nguyên n ≥ 0 thỏa mãn 2ⁿ < M: Liệt kê bảng bắt đầu từ n = 0 (NHỚ 2⁰ = 1!) và dừng ngay trước mốc đạt M.\n'
@@ -106,7 +106,7 @@ GRADE6_LESSONS_V2 = {
             '• Chia hết cho 3 (hoặc 9): TỔNG các chữ số chia hết cho 3 (hoặc 9).\n'
             '• Tính chất chia hết của tổng: Mọi số hạng chia hết cho m ⇒ tổng chia hết cho m. Nếu có ĐÚNG MỘT số hạng không chia hết cho m ⇒ tổng không chia hết cho m.\n'
             'Vận dụng: Tìm chữ số ẩn, sàng nhanh hợp số và kiểm tra nhanh tính chia hết của biểu thức lớn.',
-            'Ví dụ: Tìm chữ số a để 4a5 chia hết cho cả 5 và 9.\n'
+            'Ví dụ: Số 4a5 có hàng trăm là 4, hàng chục là a và hàng đơn vị là 5. Chữ số a nhận những giá trị nào để số đó chia hết cho cả 5 và 9?\n'
             'Bước 1: Tận cùng là 5 nên 4a5 luôn chia hết cho 5.\n'
             'Bước 2: Tổng các chữ số = 4 + a + 5 = 9 + a. Để chia hết cho 9 (với a từ 0 đến 9), ta có a = 0 hoặc a = 9.\n'
             'Kết luận: Có hai số thỏa mãn là 405 và 495.',
@@ -133,7 +133,7 @@ GRADE6_LESSONS_V2 = {
             'Hiểu trực quan: Phân tích một số ra thừa số nguyên tố giống như “tháo rời” số đó thành các viên gạch nguyên tố (2, 3, 5, 7...) nhân với nhau. Từ dạng phân tích này, ta đếm được ngay số ước mà không sợ liệt kê sót!\n'
             '• Cách chia cột dọc: Chia dần cho các số nguyên tố từ nhỏ đến lớn (2 → 3 → 5 → 7...) đến khi thương bằng 1, rồi viết gọn bằng lũy thừa.\n'
             'Công thức đếm số ước nguyên dương: Nếu n = p₁ᵃ × p₂ᵇ × ... thì số ước nguyên dương của n bằng (a + 1) × (b + 1) × ...\n'
-            '• Vì sao cộng 1 vào mỗi số mũ? Ví dụ 12 = 2² × 3¹: khi tạo một ước của 12, thừa số 2 có 3 cách chọn mũ (2⁰, 2¹, 2² → 2 + 1 = 3 cách), thừa số 3 có 2 cách chọn mũ (3⁰, 3¹ → 1 + 1 = 2 cách) ⇒ có 3 × 2 = 6 ước (1, 2, 3, 4, 6, 12)!\n'
+            '• Vì sao cộng 1 vào mỗi số mũ? Hãy xét 12 = 2² × 3¹.\n• Số mũ của 2 được chọn từ 0, 1, 2. Có 3 cách vì tính cả số 0.\n• Số mũ của 3 được chọn từ 0, 1. Có 2 cách.\n• Ghép lại có 3 × 2 = 6 ước. Đó là 1, 2, 3, 4, 6, 12.\n'
             'Vận dụng: Bước nền tảng bắt buộc để tìm ƯCLN, BCNN và đếm nhanh số ước của một số lớn.',
             'Ví dụ: Phân tích 72 ra thừa số nguyên tố và đếm số ước nguyên dương của 72.\n'
             'Bước 1: 72 : 2 = 36 → : 2 = 18 → : 2 = 9 → : 3 = 3 → : 3 = 1 ⇒ 72 = 2³ × 3².\n'
@@ -152,7 +152,7 @@ GRADE6_LESSONS_V2 = {
             '• Bước 3: Lập tích các thừa số chung đó, mỗi thừa số lấy với số mũ NHỎ NHẤT.\n'
             '• Nếu hai số không có thừa số nguyên tố chung nào thì ƯCLN = 1 (gọi là hai số nguyên tố cùng nhau).\n'
             'Vận dụng: Rút gọn phân số về tối giản chỉ trong 1 bước và giải bài chia đều quà/nhóm nhiều nhất không dư.',
-            'Ví dụ: Tìm ƯCLN(24, 36).\n'
+            'Ví dụ: Tìm ước chung lớn nhất (ƯCLN) của 24 và 36.\n'
             'Bước 1: 24 = 2³ × 3¹ và 36 = 2² × 3².\n'
             'Bước 2: Thừa số nguyên tố chung là 2 và 3.\n'
             'Bước 3: Lấy mũ nhỏ nhất: 2² và 3¹ ⇒ ƯCLN(24, 36) = 2² × 3 = 4 × 3 = 12.\n'
@@ -183,7 +183,7 @@ GRADE6_LESSONS_V2 = {
             '• Dùng BCNN (kết quả ≥ số đề cho): Hai đèn chớp / hai xe buýt / hai bạn trực nhật theo chu kỳ khác nhau, hỏi sau ít nhất bao lâu LẠI CÙNG GẶP NHAU; hoặc tìm số học sinh xếp hàng vừa đủ nhiều loại hàng.\n'
             'Vận dụng: Nhận diện trong 5 giây bài toán lời văn cần gọi ƯCLN hay BCNN.',
             'Ví dụ đối chiếu:\n'
-            '• Bài A (Chia quà): Có 24 bút và 36 vở, chia đều vào nhiều nhất mấy phần? → Số phần nhỏ hơn 24 và chia hết cả 24, 36 → dùng ƯCLN(24, 36) = 12 phần.\n'
+            '• Bài A (Chia quà): Có 24 bút và 36 vở, chia đều vào nhiều nhất mấy phần? → Cả 24 và 36 đều phải chia hết cho số phần. Ta cần ước chung lớn nhất → dùng ƯCLN(24, 36) = 12 phần.\n'
             '• Bài B (Chu kỳ): Hai đèn chớp mỗi 15 giây và 20 giây, cùng chớp lúc 0 giây. Sau ít nhất mấy giây lại cùng chớp? → Số giây lớn hơn 20 và chia hết cho 15, 20 → dùng BCNN(15, 20) = 60 giây.',
             'Sai: Thấy chữ “nhiều nhất” ở bài chia quà liền nhầm sang BCNN (hoặc thấy “nhỏ nhất” ở bài chu kỳ lại nhầm sang ƯCLN).\n'
             'Đúng: Chia NHỎ đồ ra thành nhóm → ƯCLN; Gặp LẠI sau các vòng lặp → BCNN.'
@@ -314,7 +314,7 @@ GRADE6_LESSONS_V2 = {
             'Hiểu trực quan: Mọi bài toán phân số lớp 6 tập trung vào 3 kỹ năng thực chiến:\n'
             '• Bài toán 1 (Tìm giá trị phân số m/n của số a): Lấy a × (m/n).\n'
             '• Bài toán 2 (Tìm số a biết m/n của nó bằng b): Lấy b : (m/n) = b × (n/m).\n'
-            '• Kỹ thuật tìm x đi ngược & Đếm cặp phân số cùng mẫu m có tổng p/q: Giải ngược phép tính từ ngoài vào trong (nhân ↔ chia, cộng ↔ trừ) giống Lớp 5 nhưng chú ý kết quả có thể là số âm hoặc 0; với bài đếm cặp tử dương (tử 1 < tử 2), quy đồng tổng về mẫu m rồi liệt kê theo tử nhỏ tăng dần.\n'
+            '• Tìm x bằng cách đi ngược. Đảo từng phép tính, bắt đầu từ phép làm cuối cùng. Kết quả có thể là số âm hoặc 0.\n• Muốn tìm hai phân số cùng mẫu m và có tổng p/q, hãy đưa tổng về mẫu m nếu được.\n• Để đếm các cặp tử dương có tử thứ nhất nhỏ hơn tử thứ hai, liệt kê theo tử nhỏ tăng dần.\n'
             'Vận dụng: Giải nhanh cả bài toán thực tế, tìm x chứa phân số âm và bài đếm cặp phân số nâng cao.',
             'Ví dụ 1 (Đi ngược): Một số cộng 1/4 rồi nhân 2 được 0. Tìm số đó.\n'
             '• Bước 1 (Chia 2): 0 : 2 = 0.\n'
@@ -381,7 +381,7 @@ GRADE6_LESSONS_V2 = {
             '• Hình thoi cạnh a, hai đường chéo m, n: C = 4 × a; S = (m × n) : 2.\n'
             '• Hình thang cân đáy a, b, chiều cao h: S = (a + b) × h : 2.\n'
             'Vận dụng: Tính chính xác chu vi và diện tích mọi mảnh đất, bảng hiệu hay ô gạch trong thực tế.',
-            'Ví dụ: Khu vườn hình bình hành đáy 15 m, cạnh bên 10 m, chiều cao 8 m.\n'
+            'Ví dụ: Vườn hình bình hành có đáy 15 m, cạnh bên 10 m, chiều cao ứng với đáy là 8 m. Tính chu vi và diện tích vườn.\n'
             'Bước 1 (Chu vi = hàng rào): C = (15 + 10) × 2 = 50 (m).\n'
             'Bước 2 (Diện tích = đáy × chiều cao vuông góc): S = 15 × 8 = 120 (m²).',
             'Sai: Lấy 15 × 10 = 150 m² làm diện tích hình bình hành, hoặc quên chia 2 ở diện tích hình thoi.\n'
@@ -394,7 +394,7 @@ GRADE6_LESSONS_V2 = {
             '• Cách 2 (Trừ góc khuyết — nhanh nhất): Lấy diện tích hình chữ nhật lớn đầy đủ TRỪ đi phần góc khuyết.\n'
             'Ghi nhớ về Chu vi hình khuyết 1 góc: “Đẩy” hai cạnh lõm ra sát viền ngoài — chúng khớp khít thành hình chữ nhật lớn ban đầu nên Chu vi KHÔNG HỀ GIẢM!\n'
             'Vận dụng: Tính nhanh diện tích sân vườn, mặt bằng căn phòng có góc khuyết.',
-            'Ví dụ: Sân hình chữ nhật lớn 12 m × 8 m bị khuyết một góc 4 m × 3 m.\n'
+            'Ví dụ: Từ sân hình chữ nhật 12 m × 8 m, cắt đi ở một góc một hình chữ nhật 4 m × 3 m dọc theo hai cạnh sân. Tính diện tích và chu vi phần còn lại.\n'
             'Bước 1 (Diện tích): S_lớn = 12 × 8 = 96 m²; S_khuyết = 4 × 3 = 12 m² ⇒ S_còn = 96 − 12 = 84 (m²).\n'
             'Bước 2 (Chu vi): Đẩy hai cạnh lõm ra góc ngoài ⇒ Chu vi vẫn bằng (12 + 8) × 2 = 40 (m).',
             'Sai: Lấy chu vi hình lớn trừ chu vi phần khuyết (40 − 14 = 26 m là SAI!).\n'
@@ -405,9 +405,9 @@ GRADE6_LESSONS_V2 = {
             'Hiểu trực quan: Từ chu vi hình chữ nhật C = (dài + rộng) × 2, ta luôn rút ra NỬA CHU VI = dài + rộng. Khi biết tổng hai cạnh cố định, hình càng gần hình vuông thì diện tích càng lớn!\n'
             '• Dạng 1 (Lát gạch & Hàng rào): Đổi hết về cùng đơn vị (cm hoặc dm) → Số viên gạch = S_nền : S_1 viên. Làm hàng rào có cổng thì nhớ trừ chiều rộng cổng.\n'
             '• Dạng 2 (Biết chu vi và hiệu dài – rộng): Tìm nửa chu vi (tổng) = C : 2 → dùng Tổng – Hiệu tìm dài và rộng → nhân lại ra diện tích!\n'
-            '• Dạng 3 (Nửa chu vi cố định, tìm diện tích LỚN NHẤT với dài > rộng nguyên dương): Liệt kê các cặp (rộng, dài) có tổng = nửa chu vi và rộng < dài; cặp hai số GẦN NHAU NHẤT (nhưng không bằng nhau vì dài > rộng) cho tích diện tích lớn nhất!\n'
+            '• Nếu nửa chu vi cố định, tổng chiều rộng và chiều dài không đổi.\n• Liệt kê các cặp số nguyên dương có tổng đó và chiều rộng nhỏ hơn chiều dài.\n• Cặp gần nhau nhất cho diện tích lớn nhất. Không chọn hai số bằng nhau nếu đề yêu cầu dài hơn rộng.\n'
             'Vận dụng: Giải quyết trọn vẹn các bài lát gạch thực tế, tìm diện tích từ chu vi và bài tối ưu diện tích.',
-            'Ví dụ 1 (Tổng – Hiệu): Hình chữ nhật chu vi 28 cm, dài hơn rộng 4 cm.\n'
+            'Ví dụ 1 (Tổng – Hiệu): Hình chữ nhật có chu vi 28 cm, chiều dài hơn chiều rộng 4 cm. Tính diện tích hình chữ nhật.\n'
             '• Nửa chu vi = 28 : 2 = 14 cm → Dài = (14 + 4) : 2 = 9 cm; Rộng = 9 − 4 = 5 cm → S = 9 × 5 = 45 (cm²).\n'
             'Ví dụ 2 (Diện tích lớn nhất): Nửa chu vi bằng 10 (dài > rộng nguyên dương) → Các cặp (1,9)=9; (2,8)=16; (3,7)=21; (4,6)=24 (loại 5,5 vì dài > rộng) → Lớn nhất là 24.',
             'Sai: Dùng luôn cả chu vi làm tổng hai cạnh (quên chia 2 tìm nửa chu vi!), hoặc chọn trường hợp hai cạnh bằng nhau khi đề ghi rõ “dài hơn rộng”.\n'
@@ -452,7 +452,7 @@ GRADE6_LESSONS_V2 = {
             '• Chỉ có tâm đối xứng: N, S, Z.\n'
             '• Có CẢ trục và tâm đối xứng: H, I, O, X.\n'
             'Vận dụng: Nhận diện nhanh tính đối xứng của chữ cái, biển báo giao thông và họa tiết trang trí.',
-            'Ví dụ: Trong các chữ cái A, H, N, M, chữ nào chỉ có tâm đối xứng mà không có trục đối xứng?\n'
+            'Ví dụ: Xét các chữ in hoa A, H, N, M viết bằng nét thẳng đều, không chân, hai bên cân đối về kích thước. Chữ nào chỉ có tâm đối xứng mà không có trục đối xứng?\n'
             'Bước 1: A và M có trục dọc, quay 180° bị lộn ngược → chỉ có trục.\n'
             'Bước 2: H có cả 2 trục và tâm.\n'
             'Bước 3: N quay 180° vẫn là N, nhưng gấp mọi đường đều không khớp → Chọn chữ N.',
@@ -526,7 +526,7 @@ GRADE6_LESSONS_V2 = {
             '• Bước 2: Xoay thước sao cho một cạnh góc đi qua vạch 0°.\n'
             '• Bước 3: Đọc số đo tại cạnh còn lại theo đúng thang bắt đầu từ vạch 0° đó, rồi kiểm bằng mắt (góc nhọn phải < 90°, góc tù phải > 90°!).\n'
             'Vận dụng: Đo và vẽ chính xác số đo góc trên giấy mà không bao giờ đọc nhầm 60° thành 120°.',
-            'Ví dụ: Khi đo một góc nhọn, cạnh thứ hai đi qua vạch ghi cả hai số 55 và 125.\n'
+            'Ví dụ: Khi đo một góc nhọn, cạnh thứ hai đi qua vạch ghi hai số 55 và 125. Em chọn số đo nào? Vì sao?\n'
             '• Vì mắt nhìn thấy góc mở HẸP hơn góc vuông 90° (góc nhọn) nên số đo đúng chắc chắn là 55°.',
             'Sai: Đọc nhầm thang ngoài với thang trong khiến góc nhọn 55° lại ghi thành 125°.\n'
             'Đúng: Luôn kiểm tra chéo bằng mắt (nhọn < 90°, tù > 90°) ngay sau khi đọc số.'
@@ -536,7 +536,7 @@ GRADE6_LESSONS_V2 = {
             'Hiểu trực quan: Khi đặt một tia bất kỳ lên giữa một đường thẳng (góc bẹt 180°), nó tách góc bẹt thành HAI GÓC KỀ BÙ luôn cộng lại vừa khít 180°!\n'
             '• Hai góc kề bù: có tổng bằng 180° ⇒ Góc còn lại = 180° − góc đã biết.\n'
             '• Chia góc bẹt (180°) thành nhiều góc kề nhau theo tỉ lệ (ví dụ 1 : 2 : 3): Dùng bài toán Tổng – Tỉ với tổng = 180°! (Tổng số phần = 6 → mỗi phần 180° : 6 = 30°).\n'
-            '• Mở rộng hình học nền tảng — Góc đồng vị & Song song (hình chữ F): Khi một đường thẳng cắt hai đường thẳng khác, hai góc nằm ở CÙNG MỘT VỊ TRÍ (ví dụ cùng phía trên và cùng bên phải, tạo thành hình chữ F) gọi là HAI GÓC ĐỒNG VỊ.\n'
+            '• Một đường thẳng cắt hai đường thẳng khác tại hai điểm. Hãy nhìn cùng một vị trí ở hai giao điểm.\n• Chẳng hạn, chọn góc phía trên bên phải ở mỗi giao điểm. Ta được một cặp góc đồng vị.\n'
             'Công thức song song: (1) Nếu hai đường thẳng SONG SONG thì hai góc đồng vị BẰNG NHAU; (2) Ngược lại (dấu hiệu nhận biết), nếu có một cặp góc đồng vị bằng nhau thì ĐỦ kết luận hai đường thẳng đó SONG SONG!\n'
             'Vận dụng: Tính nhanh góc kề bù, chia góc bẹt theo tỉ số và nhận biết hai đường thẳng song song qua góc đồng vị.',
             'Ví dụ 1 (Kề bù): Hai góc kề bù, một góc 65° → Góc kia = 180° − 65° = 115°.\n'
@@ -553,7 +553,7 @@ GRADE6_LESSONS_V2 = {
             '• Kiểm tra tính hợp lý: Loại dữ liệu sai định dạng (ví dụ hỏi chiều cao lại ghi tên bạn), hoặc số vượt phạm vi thực tế (ví dụ học sinh lớp 6 cao 5 m hay nặng −10 kg).\n'
             'Ghi nhớ: Không bao giờ cộng các nhãn định tính như cộng số, và dữ liệu bỏ trống KHÔNG tự động hiểu là số 0.\n'
             'Vận dụng: Phát hiện điểm bất thường trong bảng khảo sát lớp học và phân loại đúng loại dữ liệu.',
-            'Ví dụ: Bảng ghi số anh chị em của 4 bạn: An (1), Bình (0), Chi (“nhiều”), Dũng (2).\n'
+            'Ví dụ: Bảng ghi số anh chị em của 4 bạn: An (1), Bình (0), Chi (“nhiều”), Dũng (2). Cần hỏi lại bạn nào để có đủ số liệu?\n'
             '• Dữ liệu chưa hợp lý là ô của Chi (“nhiều”) vì đây là câu hỏi lấy dữ liệu số, không ghi chữ mơ hồ.',
             'Sai: Coi số 0 (không có anh chị em) là dữ liệu vô lý, hoặc coi ô trống là 0.\n'
             'Đúng: Số 0 hoàn toàn hợp lý khi đếm số lượng; chỉ từ ngữ không đúng định dạng hoặc số phi thực tế mới là bất hợp lý.'
@@ -575,7 +575,7 @@ GRADE6_LESSONS_V2 = {
             '• Tính tỉ lệ phần trăm của 1 nhóm: (Số liệu nhóm đó : Tổng số liệu) × 100%.\n'
             'Ghi nhớ phạm vi mẫu: Kết luận rút ra CHỈ ĐÚNG cho các nhóm có mặt trong bảng! Nếu bảng chỉ ghi nhóm A, B, C thì KHÔNG đủ cơ sở khẳng định chắc chắn về nhóm D, E ngoài bảng.\n'
             'Vận dụng: Giải quyết trọn vẹn các câu tính tổng, tìm ô thiếu và câu hỏi tư duy phản biện phạm vi dữ liệu.',
-            'Ví dụ: Bảng ghi 3 nhóm có tổng 30 vật; nhóm 1 có 9 vật, nhóm 2 có 13 vật.\n'
+            'Ví dụ: Bảng ghi 3 nhóm có tổng 30 vật; nhóm 1 có 9 vật, nhóm 2 có 13 vật. Nhóm 3 có mấy vật? Nhóm nào có nhiều nhất trong bảng?\n'
             '• Nhóm 3 có: 30 − (9 + 13) = 8 (vật). Nhóm 2 lớn nhất trong 3 nhóm đã ghi, nhưng không thể kết luận nhóm 2 lớn hơn mọi nhóm khác ngoài bảng.',
             'Sai: Lấy phần tử lớn nhất trong bảng (nhóm B) rồi khẳng định “chắc chắn lớn hơn mọi nhóm khác” dù chưa khảo sát các nhóm ngoài bảng.\n'
             'Đúng: Phân biệt rõ “lớn nhất trong các nhóm đã ghi” với “lớn nhất trong tất cả mọi nhóm”.'
@@ -590,7 +590,7 @@ GRADE6_LESSONS_V2 = {
             '  - Không thể xảy ra (không bao giờ đúng, ví dụ tung xúc xắc 6 mặt ra số 7).\n'
             '  - Có thể xảy ra (lúc xảy ra, lúc không).\n'
             'Vận dụng: Liệt kê đủ không gian kết quả có thể trước khi tính xác suất.',
-            'Ví dụ: Gieo một con xúc xắc 6 mặt. Tập kết quả có thể là {1; 2; 3; 4; 5; 6}.\n'
+            'Ví dụ: Gieo xúc xắc có 6 mặt đánh số từ 1 đến 6. Những mặt nào cho số chia hết cho 3?\nTập kết quả có thể là {1; 2; 3; 4; 5; 6}.\n'
             '• Sự kiện “ra số chia hết cho 3” có 2 kết quả thuận lợi là {3; 6} → Có thể xảy ra.',
             'Sai: Nghĩ “có thể xảy ra” đồng nghĩa với “khả năng 50–50” (một hộp 9 bi đỏ, 1 bi xanh thì rút bi xanh vẫn “có thể xảy ra” nhưng ít khả năng hơn nhiều!).\n'
             'Đúng: Luôn dựa vào đúng danh sách các vật/kết quả thực tế có trong phép thử.'

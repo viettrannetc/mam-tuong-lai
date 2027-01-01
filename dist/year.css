@@ -319,3 +319,24 @@
 .course-prompt{max-width:72ch;overflow-wrap:anywhere;text-wrap:pretty}
 .question-instruction{font-size:.95rem;color:#305949;line-height:1.55;margin:1rem 0 .65rem}
 .course-answer-options .button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+
+/* The optional reader shares the existing lesson and leaves practice controls in place. */
+.reader-away,.lesson-reader [hidden]{display:none!important}
+.lesson-reader{min-width:0;max-width:100%;scroll-margin-top:18px;margin:6px 0 12px}
+.lesson-reader button,.reader-jump{appearance:none;border:1px solid #92b7a3;border-radius:12px;background:#f3faef;color:#174737;font:inherit;font-size:15px;font-weight:650;letter-spacing:normal;min-height:44px;padding:10px 14px;line-height:1.35;white-space:normal;cursor:pointer}
+.reader-jump{margin:5px 0 10px;display:block}
+.lesson-reader button:focus-visible,.reader-jump:focus-visible{outline:3px solid #bf7529;outline-offset:3px}
+.lesson-reader button:disabled{opacity:.6;cursor:default}
+.reader-card{padding:clamp(12px,3vw,22px);border:1px solid #c2d9c7;border-radius:16px;background:#f5faf2;margin:10px 0 0;color:#173e34;overflow-wrap:anywhere}
+.reader-label{font-size:14px;font-weight:700;color:#386450}
+[data-reading-pane]{font-size:clamp(18px,2vw,21px);line-height:1.65;margin:10px 0 18px;white-space:pre-line;max-width:56ch;min-height:3.3em}
+.reader-controls,.reader-actions,.reader-card .course-listen{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.reader-controls{margin-top:10px}.reader-controls button{flex:1 1 auto}
+.lesson-reader [data-reading-next]{color:white;background:#1c5844;border-color:#1c5844}
+.lesson-reader [data-read-full]{border:none;background:transparent;text-decoration:underline;padding-inline:0}
+.lesson-accordion-body{grid-template-columns:minmax(0,1fr)}
+
+.reader-context{font-size:16px;line-height:1.5;padding:10px 0;margin-top:4px;border-bottom:1px solid #d3e0cf;color:#375749;white-space:pre-line}
+.reader-images img{display:block;max-width:100%;width:auto;height:auto;max-height:170px;margin:auto}
+.reader-nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#385846}
+.reader-nav select{max-width:100%;min-height:44px;flex:1 0 110px;width:0;padding:5px 8px;border:1px solid #92b7a3;border-radius:10px;background:white;color:#174737;font-size:16px}

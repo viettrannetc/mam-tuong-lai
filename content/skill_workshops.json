@@ -53,7 +53,7 @@
     "G06T03",
     "Sàng các số ở một đoạn ngắn",
     "Để kiểm tra một số nhỏ có nguyên tố hay không, tìm các cặp thừa số. Nếu thừa số nhỏ đã lớn hơn căn bậc hai của số đó, mọi cặp có thể có đã được xét.",
-    "Với 47, thử 2, 3 và 5. Không số nào chia hết 47. Từ 7 trở lên, tích của hai thừa số đều từ 7 sẽ vượt 47.",
+    "Với 47, thử 2, 3 và 5. 47 không chia hết cho 2, 3 hay 5. Nếu cả hai thừa số đều từ 7 trở lên thì tích ít nhất là 49. Vậy 47 là số nguyên tố.",
     "Chỉ loại các số chẵn chưa đủ. Chẳng hạn 49 = 7 × 7.",
     "Trong các số 51, 53, 55, 57 và 59, có bao nhiêu số nguyên tố?",
     "2",

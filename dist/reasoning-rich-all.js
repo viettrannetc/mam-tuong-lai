@@ -95,9 +95,9 @@ export const REASONING_RICH_OTHER = {
     body:
      'Khi tổng số hạt không chia tròn nhóm (như 8 hạt với nhóm 3), phần dư ở cuối dễ làm con đếm thiếu hoặc thừa 1 hạt.\n' +
      '• Hãy đánh số nhỏ 1, 2, 3… dưới từng hình hoặc xòe từng ngón tay theo nhóm.\n' +
-     '• Đếm xong tổng số hạt từng màu, cộng lại xem có đúng bằng tổng số hạt đề cho không (ví dụ 6 đỏ + 2 xanh = 8 hạt → chắc chắn đúng!).',
+     '• Đếm xong tổng số hạt từng màu, cộng lại xem có đúng bằng tổng số hạt đề cho không (ví dụ 6 đỏ + 2 xanh = 8 hạt. Nhớ kiểm cả màu của từng hạt).',
     example:
-     'Kiểm tra Ví dụ 2: 6 hạt đỏ + 2 hạt xanh = 8 hạt. Không thừa, không thiếu hạt nào!',
+     'Dãy 8 hạt lặp theo nhóm đỏ, đỏ, xanh. Hai nhóm đủ có 4 đỏ và 2 xanh. Thêm 2 hạt đỏ cuối được 6 đỏ và 2 xanh, vừa đủ 8 hạt.',
     trap:
      'Sai: Đếm nhầm phần dư 2 hạt cuối là “Đỏ – Xanh” thay vì đọc lại từ đầu nhóm là “Đỏ – Đỏ”.\n' +
      'Đúng: Mỗi nhóm mới luôn bắt đầu từ hạt ĐẦU TIÊN của nhóm gốc.',
@@ -283,11 +283,11 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Luôn đổi “1 chục = 10”, “1 tá = 12” thành số rõ ràng trước khi tính.',
    },
    {
-    title: 'Mẹo tự kiểm tra 3 giây chống bẫy từ khóa',
+    title: 'Thử lại theo thứ tự câu chuyện',
     body:
      'Nhiều bạn cứ thấy chữ “cho đi” là trừ, “thêm” là cộng mà quên mất đề đang hỏi số LÚC ĐẦU.\n' +
      '• Câu thần chú: “Hỏi LÚC SAU thì làm XUÔI; hỏi LÚC ĐẦU thì đi NGƯỢC”.\n' +
-     '• Luôn bỏ 3 giây cuối thay đáp số vào câu chuyện đọc từ đầu đến cuối — nếu ra đúng số cuối của đề thì chắc chắn 100% đúng!',
+     '• Lấy số em tìm được và làm lại từ đầu câu chuyện. So kết quả với số cuối trong đề.',
     example:
      'Cho đi 3 viên bi rồi còn 8 viên. Nếu nhầm ra 5: thử 5 − 3 = 2 (khác 8 → sai ngay!). Nếu ra 11: thử 11 − 3 = 8 (khớp → đúng!).',
     trap:
@@ -345,7 +345,7 @@ export const REASONING_RICH_OTHER = {
   applications: {
    math: [
     'Bước khởi đầu trực quan của Quy tắc nhân và Quy tắc cộng trong Tổ hợp.',
-    'Giúp giải chắc chắn các bài đếm đường đi, phối đồ, chọn thực đơn ở Toán lớp 2–4.',
+    'Dùng khi đếm đường đi, phối đồ hoặc chọn thực đơn ở lớp 2–4.',
    ],
    realWorld: [
     'Phối trang phục (áo + quần/váy) hoặc chọn bữa sáng (1 đồ ăn + 1 thức uống).',
@@ -464,7 +464,7 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Khi nào nên “Cắt mảng” và khi nào nên “Bù trừ”?',
     body:
-     'Trước khi đặt bút tính, hãy nhìn tổng thể hình trong 3 giây để chọn cách ít phép tính nhất:\n' +
+     'Trước khi đặt bút tính, hãy nhìn tổng thể hình để chọn cách đếm thuận tiện:\n' +
      '• Chọn BÙ TRỪ (Bao ngoài − Lỗ khuyết): Khi hình gần kín như một hình chữ nhật lớn, chỉ thiếu vài ô lẻ hoặc có một lỗ gọn ở giữa.\n' +
      '• Chọn CẮT MẢNG (Tách không chồng): Khi hình gồm vài dải chữ nhật ghép lệch nhau (chữ L, chữ T, bậc thang).\n' +
      '• Nguyên tắc tối thượng: Mỗi ô chỉ được thuộc ĐÚNG 1 mảng (không sót, không đếm 2 lần).',
@@ -498,7 +498,7 @@ export const REASONING_RICH_OTHER = {
     body:
      'Một thói quen cực tốt ở lớp 3 là tự kiểm chứng kết quả bằng hai cách tách khác nhau:\n' +
      '• Cắt ngang tính ra tổng A, cắt dọc (hoặc bù trừ) tính ra tổng B.\n' +
-     '• Nếu A = B thì gần như chắc chắn 100% em không đếm sót hay đếm trùng góc nào!',
+     '• Nếu hai cách cho cùng kết quả, em hãy kiểm thêm xem mỗi góc đã được đếm đúng một lần chưa.',
     example:
      'Với khung viền 5×5: Cách bù trừ (25 − 9 = 16) = Cách tách mảng (5 + 5 + 3 + 3 = 16) = Cách trừ góc (4×5 − 4 = 16). Khớp cả 3!',
     trap:
@@ -693,7 +693,7 @@ export const REASONING_RICH_OTHER = {
     body:
      'Bài robot tiến – lùi trên trục số thực chất cũng là lần ngược: tiến k bước là (+k), lùi m bước là (−m).\n' +
      '• Khi quay ngược từ vị trí cuối: lùi thành tiến (+), tiến thành lùi (−).\n' +
-     '• Chạy xuôi kiểm tra trên trục số là cách chắc ăn 100% không nhầm dấu.',
+     '• Đi lại theo chiều ban đầu trên trục số. Nếu không đến đúng vị trí cuối, em kiểm tra dấu từng bước.',
     example:
      'Robot tiến 6 bước, lùi 4 bước rồi đứng ở ô 15.\n' +
      '• Đảo ngược: 15 + 4 − 6 = 13.\n' +
@@ -791,7 +791,7 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Chu vi hình ghép KHÔNG bằng 2 lần chu vi hình vuông (chỉ có 6 cạnh thay vì 8 cạnh).',
    },
    {
-    title: 'Mẹo vẽ phác 5 giây cho mọi kiểu ghép lạ',
+    title: 'Vẽ phác hình ghép và lần theo đường bao',
     body:
      'Đôi khi 4 hình vuông ghép thành hình vuông lớn 2×2 (bao ngoài chỉ còn 8 cạnh), nhưng ghép thành 1 hàng dài 1×4 lại có tới 10 cạnh bao ngoài!\n' +
      '• Dù diện tích như nhau, cách ghép GỌN hơn (nhiều cạnh chung hơn) sẽ có chu vi NHỎ hơn.\n' +
@@ -866,7 +866,7 @@ export const REASONING_RICH_OTHER = {
   },
   lessons: [
    {
-    title: 'Mẹo “1 que gốc + phần lặp đều” siêu dễ nhớ',
+    title: 'Đếm que đầu rồi đếm phần lặp lại',
     body:
      'Nhiều bạn hay nhầm giữa nhân với n và nhân với (n − 1). Có một cách nhìn còn sạch hơn nữa:\n' +
      '• Với dãy hình vuông nối cạnh: Tách riêng 1 que dựng đứng ở đầu trái. Khi đó MỖI hình vuông đều cần đúng 3 que (trên, phải, dưới)!\n' +
@@ -1192,13 +1192,13 @@ export const REASONING_RICH_OTHER = {
      'Đúng: 30 là số trang CHƯA ĐỌC (còn lại); trước khi đọc 12 trang, số trang chưa đọc phải NHIỀU HƠN: 30 + 12 = 42.',
    },
    {
-    title: 'Chiến thuật kiểm tra xuôi 10 giây đạt điểm tuyệt đối bài thi',
+    title: 'Kiểm tra số ban đầu bằng cách làm lại từng lượt',
     body:
-     'Trong phòng thi Ams/Archimedes, đề thường chỉ chấm đáp số cuối cùng — sai 1 dấu là mất trọn điểm!\n' +
-     '• Quy tắc bất di bất dịch: Tìm ra số ban đầu X xong, hãy viết nháp nhanh chuỗi số chạy xuôi từ X qua từng lượt.\n' +
-     '• Nếu kết quả cuối khớp đúng con số đề bài cho và mọi phép chia đều chia hết đẹp → em cầm chắc 100% điểm câu này!',
+     'Sau khi tính ngược, em có thể kiểm tra bằng chính các dữ kiện của bài.\n' +
+     '• Bắt đầu với số X vừa tìm. Viết số còn lại sau từng lần cho hoặc nhận.\n' +
+     '• So từng lượt với đề, nhất là chỗ ghi một phần của số còn lại. Cuối cùng, xem em có trả lời đúng câu hỏi không.',
     example:
-     'Kiểm tra bài Minh (X = 28): Cho Tuấn 1/2 (14) + 2 = 16 → còn 12. Cho Hùng 1/2 của 12 (6) + 1 = 7 → còn 5. Khớp 100%!',
+     'Minh có 28 viên bi. Minh cho Tuấn nửa số bi và thêm 2 viên, tức 14 + 2 = 16 viên. Minh còn 12 viên. Minh cho Hùng nửa số còn lại và thêm 1 viên, tức 6 + 1 = 7 viên. Cuối cùng Minh còn 12 − 7 = 5 viên.',
     trap:
      'Sai: Quên đổi mẫu số khi phân số là 1/4 (lại chia cho 1 thay vì chia cho tử số phần còn lại là 3).\n' +
      'Đúng: Đọc 1/4 thì còn 3/4 → phải CHIA 3 rồi NHÂN 4.',
@@ -1373,7 +1373,7 @@ export const REASONING_RICH_OTHER = {
   },
   lessons: [
    {
-    title: 'Phép thử 5 giây: “Gấp đôi x xem y thế nào?”',
+    title: 'Khi x gấp đôi thì y thay đổi thế nào?',
     body:
      'Đứng trước một tình huống thực tế, hãy luôn hỏi ngay: “Cái gì đang CỐ ĐỊNH trong bài?”\n' +
      '• Nếu ĐƠN GIÁ (y/x) cố định và không có phí nền → Tỉ lệ thuận (x gấp k lần thì y gấp k lần).\n' +
@@ -1494,7 +1494,7 @@ export const REASONING_RICH_OTHER = {
      '  – Tổng 4 bài hiện có: 4 × 7,5 = 30 điểm.\n' +
      '  – Tổng 5 bài cần đạt: 5 × 8,0 = 40 điểm.\n' +
      '  – Bài thứ 5 cần đạt: 40 − 30 = 10 điểm!\n' +
-     '• Cách 2 (Cân bằng thừa–thiếu trong 3 giây):\n' +
+     '• Cách 2 (Cân bằng phần thừa và phần thiếu):\n' +
      '  – 4 bài cũ mỗi bài đang thiếu 0,5đ so với mốc 8,0 → tổng thiếu 4 × 0,5 = 2,0đ.\n' +
      '  – Bài thứ 5 phải đạt 8,0 + 2,0 = 10 điểm ✓.',
     trap:
@@ -1729,7 +1729,7 @@ export const REASONING_RICH_OTHER = {
 
  'LOG-9-0': {
   coreIdea:
-   'Nhiều bài toán có tới 2 đại lượng chưa biết cùng lúc và 2 manh mối độc lập. Mỗi manh mối là một phương trình (một đường thẳng) cắt lọc vô số cặp số; giao điểm thỏa đồng thời CẢ HAI điều kiện chính là nghiệm duy nhất của hệ phương trình — kỹ năng ghi điểm chắc chắn trong đề thi vào lớp 10 và Toán Chuyên.',
+   'Nhiều bài toán có tới 2 đại lượng chưa biết cùng lúc và 2 manh mối độc lập. Mỗi manh mối là một phương trình (một đường thẳng) cắt lọc vô số cặp số; giao điểm thỏa đồng thời CẢ HAI điều kiện chính là nghiệm duy nhất của hệ phương trình.',
   svg: wrapSvg('Giao hai điều kiện bằng Hệ phương trình: 2 ẩn ↔ 2 ràng buộc độc lập',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 10 vé (20k &amp; 30k), tổng 240k</text>' +
@@ -1805,12 +1805,12 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Kiểm tra dấu hiệu nhận diện & Mẹo kiểm nhanh bằng giả thiết tạm',
     body:
-     'Với câu trắc nghiệm tốc độ (Olympia hoặc ĐGNL), em có thể kiểm chéo bài “10 vé 20k & 30k tổng 240k” trong 5 giây bằng giả thiết tạm:\n' +
+     'Mười vé giá 20 hoặc 30 nghìn đồng có tổng giá 240 nghìn đồng. Thử giả sử cả mười vé cùng một giá trước.\n' +
      '• Giả sử cả 10 vé đều là 20k → tổng 200k, đang hụt 240 − 200 = 40k.\n' +
      '• Mỗi lần đổi 1 vé 20k sang 30k tăng thêm 10k → số vé 30k = 40 : 10 = 4 vé!\n' +
      '• Giả thiết tạm thực chất chính là bước “trừ 2×PT(1)” trong đại số!',
     example:
-     'Kiểm lại: 4 vé 30k (120k) + 6 vé 20k (120k) = 240k. Hai cách (đại số & giả thiết tạm) khớp 100%!',
+     'Kiểm lại: 4 vé 30k (120k) + 6 vé 20k (120k) = 240k. Cả hai cách đều cho cùng kết quả.',
     trap:
      'Sai: Tìm ra x = 6, y = 4 nhưng đọc nhầm đề hỏi “có mấy vé 30 nghìn” lại điền 6!\n' +
      'Đúng: Ghi chú rõ bên cạnh lúc đặt ẩn: x = vé 20k, y = vé 30k.',
@@ -1873,7 +1873,7 @@ export const REASONING_RICH_OTHER = {
     title: '3 nơi sinh ra “nghiệm giả” phải luôn cảnh giác',
     body:
      'Mỗi khi biến đổi phương trình, hãy bật đèn báo động ngay khi gặp 1 trong 3 phép toán sau:\n' +
-     '• Cảnh báo 1 (Bình phương hai vế): √A = B ⇔ { B ≥ 0 và A = B² }. Quên B ≥ 0 là chắc chắn dính nghiệm ngoại lai!\n' +
+     '• Cảnh báo 1 (Bình phương hai vế): √A = B ⇔ { B ≥ 0 và A = B² }. Nếu bỏ điều kiện B ≥ 0, em có thể nhận thêm nghiệm không thỏa đề.\n' +
      '• Cảnh báo 2 (Nhân khử mẫu): Nhân hai vế với biểu thức chứa x có thể làm mất điều kiện Mẫu ≠ 0.\n' +
      '• Cảnh báo 3 (Chia hai vế cho biểu thức chứa x): Có thể làm MẤT NGHIỆM (ví dụ chia x² = 2x cho x sẽ mất nghiệm x = 0!).',
     example:
@@ -1905,11 +1905,11 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Căn bậc hai số học √A luôn ≥ 0 nên vế phải x bắt buộc ≥ 0 → chỉ có 1 nghiệm.',
    },
    {
-    title: 'Thói quen 5 giây: Luôn thử lại vào PHƯƠNG TRÌNH GỐC',
+    title: 'Thay nghiệm vào phương trình ban đầu',
     body:
      'Tại sao phải thử vào phương trình GỐC ban đầu chứ không phải phương trình đã rút gọn?\n' +
      '• Vì chính phép rút gọn (nhân mẫu, bình phương, đổi dấu) có thể đã làm thay đổi tập nghiệm!\n' +
-     '• Thay x trực tiếp vào đề bài mất đúng 5 giây nhưng phát hiện ngay cả nghiệm ngoại lai lẫn lỗi tính toán cộng–trừ.',
+     '• Thay từng giá trị x vào hai vế ban đầu. Loại giá trị làm một vế không xác định hoặc hai vế khác nhau.',
     example:
      'Với √x = 4: x = 16. Thử lại √16 = 4 (chú ý: √16 = 4, KHÔNG phải ±4!).',
     trap:
@@ -1923,7 +1923,7 @@ export const REASONING_RICH_OTHER = {
    {place: 'road', q: 'Một vật rơi tự do chạm đất khi 5t² = 20 ⇒ t = ±2 giây. Vì sao thực tế chỉ lấy t = 2 giây?'},
    {place: 'road', q: 'Nếu công thức tính khoảng cách tầm nhìn là d = 3,5√h (h là độ cao so với mặt đất), giá trị h phải thỏa điều kiện gì để công thức có nghĩa?'},
    {place: 'school', q: 'Khi giải phương trình x(x − 3) = 0, vì sao KHÔNG ĐƯỢC chia hai vế cho x rồi kết luận chỉ có 1 nghiệm x = 3?'},
-   {place: 'school', q: 'Kiểm tra nhanh không cần giải: x = −2 có thể là nghiệm của phương trình √(3x + 10) = x không? Tại sao biết ngay trong 1 giây?'},
+   {place: 'school', q: 'Kiểm tra nhanh không cần giải: x = −2 có thể là nghiệm của phương trình √(3x + 10) = x không? Hãy so dấu của hai vế.'},
   ],
  },
 
@@ -1959,7 +1959,7 @@ export const REASONING_RICH_OTHER = {
    '<rect x="426" y="274" width="322" height="88" rx="10" fill="#f7efdd" stroke="#b3823d" stroke-width="2"/>' +
    '<text x="442" y="300" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7c4d14">Bước 3 (Trừ phần đối):</text>' +
    '<text x="442" y="328" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#244d3e">35 − 1 = 34 nhóm hợp lệ ✓</text>' +
-   '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#466357">(Đếm thẳng: 12 + 18 + 4 = 34 — khớp 100%!)</text>'
+   '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#466357">(Đếm trực tiếp được 12 + 18 + 4 = 34.)</text>'
   ),
   imageWhy:
    'Sơ đồ hộp Ω bên trái cho thấy tập cần đếm A và phần đối Ā cắt đôi không gian thành hai mảnh không giao nhau. Nhờ đó ở Ví dụ 2, thay vì tính 3 trường hợp (1 nữ, 2 nữ, 3 nữ), ta chỉ cần 1 phép trừ C(7,3) − C(3,3) = 34.',
@@ -1975,7 +1975,7 @@ export const REASONING_RICH_OTHER = {
   },
   lessons: [
    {
-    title: 'Từ khóa nhận diện & Bảng dịch sang biến cố đối chính xác 100%',
+    title: 'Đọc điều kiện và viết biến cố đối',
     body:
      'Trước khi lấy phần bù, phải xác định rõ 2 điều: (1) Thứ tự CÓ phân biệt không (xâu/mật khẩu → có; nhóm/tập hợp → không)? (2) Phủ định chính xác của điều kiện là gì?\n' +
      '• Phủ định của “ÍT NHẤT 1 nữ”  ↔  “KHÔNG CÓ nữ nào” (toàn nam).\n' +
@@ -2081,7 +2081,7 @@ export const REASONING_RICH_OTHER = {
   },
   lessons: [
    {
-    title: 'Quy trình 3 bước bất bại cho cực trị bậc hai trên [p, q]',
+    title: 'Ba bước tìm giá trị lớn nhất và nhỏ nhất trên đoạn [p, q]',
     body:
      'Đừng bao giờ mặc định GTNN của (x − h)² + k luôn bằng k! Phải luôn kiểm tra vị trí của đỉnh h = −b/(2a) so với đoạn [p, q]:\n' +
      '• Bước 1: Đưa f(x) = ax² + bx + c về dạng a(x − h)² + k (tìm tọa độ đỉnh h = −b/(2a)).\n' +
@@ -2115,7 +2115,7 @@ export const REASONING_RICH_OTHER = {
     body:
      'Nếu hàm bậc hai viết sẵn dưới dạng tích như S(x) = x(20 − 2x) hay Doanh thu R(x) = (100 + 5x)(40 − x), em KHÔNG CẦN khai triển vất vả!\n' +
      '• Tìm ngay 2 nghiệm làm biểu thức bằng 0 (ví dụ x₁ = 0 và x₂ = 10).\n' +
-     '• Trục đối xứng (hoành độ đỉnh parabol) luôn là TRUNG BÌNH CỘNG hai nghiệm: h = (x₁ + x₂) / 2 = (0 + 10) / 2 = 5! Giải tốc độ Olympia chỉ trong 3 giây!',
+     '• Trục đối xứng (hoành độ đỉnh parabol) luôn là TRUNG BÌNH CỘNG hai nghiệm: h = (x₁ + x₂) / 2 = (0 + 10) / 2 = 5!',
     example:
      'Với R(x) = (40 − x)(100 + 5x): hai nghiệm x₁ = 40 và x₂ = −20 → Đỉnh ở h = (40 + (−20)) / 2 = 10 ngay lập tức!',
     trap:
@@ -2288,7 +2288,7 @@ export const REASONING_RICH_OTHER = {
    'Cây xác suất bên trái thể hiện đủ 4 nhánh kết quả (tổng xác suất 1/6 + 1/6 + 2/6 + 2/6 = 1), giúp nhìn thấy ngay “trúng đúng 1 lượt” gồm 2 nhánh xanh đậm (TK và KT) chứ không chỉ 1 nhánh! Bên phải nhắc phân biệt “cả hai cùng hoạt động” với “ít nhất một máy hoạt động”.',
   applications: {
    math: [
-    'Giải chắc chắn mọi bài toán quy tắc cộng, quy tắc nhân xác suất, biến cố độc lập và xung khắc lớp 11–12.',
+    'Luyện quy tắc cộng, quy tắc nhân xác suất và cách phân biệt biến cố độc lập với biến cố xung khắc ở lớp 11–12.',
     'Trọng tâm ăn điểm trong đề thi Tốt nghiệp THPT và các bài kiểm tra ĐGNL.',
    ],
    realWorld: [
@@ -2331,7 +2331,7 @@ export const REASONING_RICH_OTHER = {
     title: 'Đừng bao giờ quên thứ tự khi tính “Đúng 1 lần thành công”',
     body:
      'Với 2 lượt bắn có xác suất trúng 1/3 và 1/2, “trúng đúng 1 lượt” KHÔNG CHỈ là lượt 1 trúng – lượt 2 trượt! Nó còn nhánh đối xứng: lượt 1 trượt – lượt 2 trúng.\n' +
-     '• Vẽ đủ cả 2 nhánh trên cây là cách duy nhất đảm bảo em không bao giờ bỏ sót một nửa đáp án!',
+     '• Vẽ và kiểm tra cả hai nhánh để tránh bỏ sót trường hợp.',
     example:
      'P(trúng đúng 1 lượt) = (1/3)(1 − 1/2) + (1 − 1/3)(1/2) = 1/6 + 2/6 = 1/2.',
     trap:

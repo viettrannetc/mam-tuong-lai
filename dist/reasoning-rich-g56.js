@@ -193,7 +193,7 @@ export const REASONING_RICH_G56 = {
    {
     title: 'Kiểm tra ngược toàn bộ điều kiện (Bước chốt điểm)',
     body:
-     'Một câu logic chỉ mất 5 giây kiểm tra ngược nhưng cứu 100% lỗi đọc nhầm câu hỏi cuối (đề hỏi tổng thứ hạng hay hỏi ai hạng 2?).\n' +
+     'Đọc lại câu hỏi cuối. Em cần tìm tổng thứ hạng hay tên bạn đứng thứ hai?\n' +
      'Ghi nhớ: Gạch chân đúng đối tượng câu hỏi cuối đang hỏi trước khi gõ đáp số!',
     example:
      'Nếu tìm ra Sen (1), Trúc (2), Mai (3) mà đề hỏi “Tổng thứ hạng của Sen và Mai”, đáp số là 1 + 3 = 4 (không phải 3!).',
@@ -315,10 +315,10 @@ export const REASONING_RICH_G56 = {
      'Đúng: Vì “đổ thêm 4 lít” xảy ra SAU CÙNG nên khi tua ngược phải TRỪ 4 TRƯỚC, rồi mới NHÂN 2!',
    },
    {
-    title: 'Bước 3: Bẫy kinh điển & Bí quyết “Thử xuôi 5 giây”',
+    title: 'Bước 3. Thử lại theo thứ tự các việc đã xảy ra',
     body:
-     'Làm bài lần ngược có một siêu năng lực mà ít dạng toán nào có: em luôn tự biết 100% đáp số mình ĐÚNG hay SAI mà không cần đáp án!\n' +
-     '• Cách tự kiểm tra (“Chạy xuôi 5 giây”): Lấy số ban đầu em vừa tìm được, làm lại đúng từng hành động đề bài kể từ đầu đến cuối. Nếu ra ĐÚNG số cuối cùng của đề → chắc chắn đúng tuyệt đối! Nếu lệch → kiểm tra ngay thứ tự gỡ phép tính.',
+     'Sau khi tính ngược để tìm số ban đầu, em có thể tự thử lại.\n' +
+     '• Lấy số ban đầu em vừa tìm được, làm lại đúng từng hành động đề bài kể từ đầu đến cuối. Nếu chưa khớp số cuối trong đề, em kiểm tra thứ tự làm ngược từng phép tính.',
     example:
      'Nếu ở Ví dụ 2 em tính nhầm ra 20 lít, chạy xuôi thử: 20 : 2 + 4 = 14 lít; lượt 2: 14 : 2 + 4 = 11 lít ≠ 12 lít → phát hiện sai ngay lập tức!',
     trap:
@@ -516,8 +516,8 @@ export const REASONING_RICH_G56 = {
    {
     title: 'Mẹo thử quy tắc trên 2 bước nhỏ liên tiếp',
     body:
-     'Trước khi áp dụng công thức cho bước lớn (như n = 8 hay n = 20), luôn kiểm tra lại công thức trên n = 2 và n = 3 xem khớp 100% không.\n' +
-     'Ghi nhớ: Chỉ mất 5 giây thử bước nhỏ nhưng đảm bảo công thức không bao giờ lệch 1 đơn vị!',
+     'Trước khi áp dụng công thức cho bước lớn (như n = 8 hay n = 20), luôn kiểm tra lại công thức trên n = 2 và n = 3 xem có khớp với kết quả đếm trực tiếp không.\n' +
+     'Thử số nhỏ có thể giúp phát hiện lỗi. Để kết luận cho mọi bước, em cần giải thích vì sao quy luật luôn đúng.',
     example:
      'Thử công thức tam giác n × (n + 1) : 2 với n = 3: 3 × 4 : 2 = 6 ô (đếm tay: 1 + 2 + 3 = 6 → khớp!).',
     trap:
@@ -809,7 +809,7 @@ export const REASONING_RICH_G56 = {
     title: 'Tự kiểm tra kết quả bằng phép chia có dư',
     body:
      'Sau khi tìm ra mốc gặp nhau t, thử trừ mốc đầu của cả A lẫn B xem hiệu có chia hết cho bước nhảy từng bên không.\n' +
-     'Ví dụ t = 14: (14 − 2) = 12 chia hết cho 6 ✓; (14 − 5) = 9 chia hết cho 9 ✓ → chắc chắn 100%!',
+     'Dãy A bắt đầu ở 2, mỗi lần thêm 6. Dãy B bắt đầu ở 5, mỗi lần thêm 9. Số 14 thuộc cả hai dãy vì 14 − 2 chia hết cho 6 và 14 − 5 chia hết cho 9.',
     example:
      'Kiểm tra xem có mốc nào NHỎ HƠN 14 thỏa mãn không: dãy B trước 14 chỉ có 5, mà (5 − 2) = 3 không chia hết 6 ⇒ 14 là lần đầu tiên!',
     trap:
@@ -1009,12 +1009,14 @@ export const REASONING_RICH_G56 = {
      'Đúng: Luôn gạch chân cụm từ “tự nhiên (≥ 0)”, “nguyên dương (≥ 1)” hay “nguyên (cả âm)” trước khi lọc bảng.',
    },
    {
-    title: 'Cầu nối lên đề thi Chuyên lớp 10 (#exit/9)',
+    title: 'Dùng bảng ước để tìm cặp số tự nhiên',
     body:
-     'Hầu hết câu Số học trong đề PTNK, Chuyên KHTN, Hà Nội và AMC 10 đều mở rộng trực tiếp từ kỹ thuật đưa về tích `(x + a)(y + b) = k` và xét số dư số chính phương. Khi nắm vững bước lập bảng ước từ Lớp 6, lên Lớp 8–9 em chỉ cần thêm hằng đẳng thức là giải mượt!',
+     'Ta có thể đưa một số phương trình hai ẩn về dạng tích bằng một số đã biết. Hãy liệt kê các cặp ước rồi tìm lại hai ẩn.',
     example:
      'Ví dụ kiểu Chuyên 10: Tìm (x, y) tự nhiên sao cho xy + 2x + y = 10.\n' +
-     '• Cộng thêm 2 vào hai vế: xy + 2x + y + 2 = 12 ⇔ (x + 1)(y + 2) = 12 → quay đúng về bài Lớp 6 em vừa học!',
+     '• Cộng thêm 2 vào hai vế: xy + 2x + y + 2 = 12 ⇔ (x + 1)(y + 2) = 12.\n' +
+     '• Các cặp (x + 1, y + 2) thỏa mãn là (1, 12), (2, 6), (3, 4), (4, 3), (6, 2). Không lấy (12, 1) vì y + 2 ≥ 2.\n' +
+     '• Trừ 1 ở số đầu và 2 ở số sau. Được (x, y) là (0, 10), (1, 4), (2, 2), (3, 1), (5, 0).',
     trap:
      'Sai: Thử mò ngẫu nhiên vài giá trị rồi dừng nên bỏ sót nghiệm.\n' +
      'Đúng: Đưa về tích bằng hằng số để khóa chặt số trường hợp hữu hạn.',
