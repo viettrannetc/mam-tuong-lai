@@ -77,7 +77,7 @@
     "D chỉ là trung điểm khi hai cạnh kề góc A bằng nhau.",
     "Trong tam giác ABC, AB=8 cm, AC=12 cm và BC=15 cm. Phân giác góc A cắt BC ở D. DC bằng bao nhiêu cm?",
     "9",
-    "BD:DC=2:3. Đoạn DC chiếm 3/5 của 15 cm."
+    "Vì AD là đường phân giác, BD : DC = AB : AC = 8 : 12 = 2 : 3. Chia BC thành 2 + 3 = 5 phần bằng nhau, DC chiếm 3 phần nên dài 15 : 5 × 3 = 9 cm."
   ],
   [
     "G09T13",
@@ -87,7 +87,7 @@
     "Tổng phần trăm có thể xê dịch nhẹ do làm tròn, nhưng tổng số bạn đếm được phải khớp.",
     "Có 45 phiếu hợp lệ, mỗi phiếu chỉ chọn một mục. Ba mục đầu có 14, 9 và 17 phiếu. Mục cuối phải có bao nhiêu phiếu?",
     "5",
-    "Ba mục đầu có 40 phiếu. Lấy 45 trừ 40."
+    "Ba mục đầu có 14 + 9 + 17 = 40 phiếu. Mỗi phiếu chỉ thuộc một mục nên 45 − 40 = 5 phiếu còn lại đều thuộc mục cuối."
   ],
   [
     "G10T10",

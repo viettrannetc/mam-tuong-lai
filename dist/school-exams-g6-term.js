@@ -39,7 +39,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề GK1 Toán 6 Archimedes · Bài 1a] Tính hợp lí giá trị biểu thức: 32 × 42 + 58 × 32.',
     answers: ['3200'],
     labels: ['Kết quả'],
-    solution: 'Bước 1: Đặt thừa số chung 32: 32 × (42 + 58) = 32 × 100 = 3200.\nĐáp số: 3200.',
+    solution: 'Bước 1: Đổi 58 × 32 thành 32 × 58 để thấy cả hai tích đều có thừa số 32.\nBước 2: Gộp lại được 32 × (42 + 58) = 32 × 100 = 3 200.\nĐáp số: 3200.',
     refs: [{route: 'learn/G06T01/1', note: 'Tính chất phân phối của phép nhân với phép cộng'}],
    },
    {
@@ -69,7 +69,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề GK1 Toán 6 Archimedes · Bài 2a] Tìm số tự nhiên x biết: 124 + (118 − x) = 217.',
     answers: ['25'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: 118 − x = 217 − 124 = 93.\nBước 2: x = 118 − 93 = 25.\nĐáp số: 25.',
+    solution: 'Bước 1: Xem cả ngoặc là một số hạng.\nBước 2: Lấy tổng trừ số hạng đã biết, ta có 118 − x = 217 − 124 = 93. Lấy 118 trừ 93 được số phải bớt đi, tức x = 25.\nĐáp số: 25.',
     refs: [{route: 'learn/G06T01/1', note: 'Tìm thành phần chưa biết trong phép cộng trừ số tự nhiên'}],
    },
    {
@@ -348,7 +348,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Cầu Giấy 2023–2024 · Bài 2a] Tìm số tự nhiên x biết: 3 · (x − 2) + 15 = 33.',
     answers: ['8'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: 3 · (x − 2) = 33 − 15 = 18 ⇒ x − 2 = 6 ⇒ x = 8.\nĐáp số: 8.',
+    solution: 'Bước 1: Trừ 15 ở cả hai vế, ta có 3 × (x − 2) = 18.\nBước 2: Chia cho 3 được x − 2 = 6. Cộng lại 2 vào hai vế được x = 8.\nĐáp số: 8.',
     refs: [{route: 'learn/G06T06/1', note: 'Tìm x bằng chuyển vế'}],
    },
    {
@@ -388,7 +388,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Cầu Giấy 2023–2024 · Bài 4c] Tiếp bài 4 trên (khu vui chơi MNPQ rộng 128 m²). Chi phí lát gạch là 150 000 đồng/m². Tính tổng chi phí lát gạch (đồng).',
     answers: ['19200000'],
     labels: ['Tổng chi phí (đồng)'],
-    solution: 'Bước 1: Tổng chi phí = 128 × 150 000 = 19 200 000 đồng.\nĐáp số: 19200000.',
+    solution: 'Bước 1: Mỗi mét vuông tốn 150 000 đồng.\nBước 2: Khu vui chơi rộng 128 m² nên phải trả 128 × 150 000 = 19 200 000 đồng.\nĐáp số: 19200000.',
     refs: [{route: 'learn/G06T09/2', note: 'Tính chi phí lát gạch theo diện tích'}],
    },
    {
@@ -432,7 +432,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Ngô Sĩ Liên 2024 · Bài 1a] Thực hiện phép tính: (−117) + (−93).',
     answers: ['-210'],
     labels: ['Kết quả'],
-    solution: 'Bước 1: Cộng hai số nguyên âm: −(117 + 93) = −210.\nĐáp số: -210.',
+    solution: 'Bước 1: Cả hai số đều âm nên trên trục số ta đi về bên trái hai lần.\nBước 2: Tổng quãng đi là 117 + 93 = 210 đơn vị. Bắt đầu ở 0, ta đến −210.\nĐáp số: -210.',
     refs: [{route: 'learn/G06T06/0', note: 'Cộng hai số nguyên cùng dấu âm'}],
    },
    {
@@ -442,7 +442,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Ngô Sĩ Liên 2024 · Bài 1b] Tính hợp lí: 21 × 136 − 21 × 36 + 3².',
     answers: ['2109'],
     labels: ['Kết quả'],
-    solution: 'Bước 1: Đặt 21 chung: 21 × (136 − 36) + 9 = 21 × 100 + 9 = 2109.\nĐáp số: 2109.',
+    solution: 'Bước 1: Hai tích đầu cùng có thừa số 21 nên hiệu là 21 × (136 − 36) = 2 100.\nBước 2: Tính riêng 3² = 9 rồi cộng lại, ta được 2 109.\nĐáp số: 2109.',
     refs: [{route: 'learn/G06T02/1', note: 'Tính hợp lý kết hợp lũy thừa'}],
    },
    {
@@ -462,7 +462,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Ngô Sĩ Liên 2024 · Bài 2a] Tìm số tự nhiên x biết: 2x + 12 = 38.',
     answers: ['13'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: 2x = 38 − 12 = 26 ⇒ x = 13.\nĐáp số: 13.',
+    solution: 'Bước 1: Trừ 12 ở cả hai vế để chỉ còn 2x ở vế trái.\nBước 2: Ta được 2x = 38 − 12 = 26. Chia hai vế cho 2 được x = 13.\nĐáp số: 13.',
     refs: [{route: 'learn/G06T06/1', note: 'Tìm x bằng quy tắc chuyển vế'}],
    },
    {
@@ -472,7 +472,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề HK1 Toán 6 Ngô Sĩ Liên 2024 · Bài 2b] Tìm số tự nhiên x biết: 46 : (x − 3) − 10 = 13.',
     answers: ['5'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: 46 : (x − 3) = 13 + 10 = 23.\nBước 2: x − 3 = 46 : 23 = 2 ⇒ x = 5.\nĐáp số: 5.',
+    solution: 'Bước 1: Cộng 10 vào hai vế để tìm thương, ta có 46 : (x − 3) = 23.\nBước 2: Số chia bằng 46 : 23 = 2 nên x − 3 = 2. Vậy x = 5, thỏa điều kiện x khác 3.\nĐáp số: 5.',
     refs: [{route: 'learn/G06T06/1', note: 'Tìm x đi ngược từng phép tính'}],
    },
    {
@@ -539,7 +539,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề GK2 Toán 6 Cầu Giấy 2025 · Bài 2a] Tìm x biết: x − 15/8 = −15/16 (nhập phân số tối giản).',
     answers: ['15/16'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: x = −15/16 + 15/8 = −15/16 + 30/16 = 15/16.\nĐáp số: 15/16.',
+    solution: 'Bước 1: Cộng 15/8 vào hai vế để tìm x.\nBước 2: Quy đồng 15/8 = 30/16. Vậy x = −15/16 + 30/16 = 15/16.\nĐáp số: 15/16.',
     refs: [{route: 'learn/G06T07/2', note: 'Tìm x bằng quy tắc chuyển vế phân số'}],
    },
    {
@@ -549,7 +549,7 @@ export const G6_TERM_PAPERS = [
     prompt: '[Đề GK2 Toán 6 Cầu Giấy 2025 · Bài 2b] Biết 16/5 của x bằng 64. Tìm x.',
     answers: ['20'],
     labels: ['Giá trị x'],
-    solution: 'Bước 1: (16/5) × x = 64 ⇒ x = 64 : (16/5) = 64 × 5/16 = 4 × 5 = 20.\nĐáp số: 20.',
+    solution: 'Bước 1: Đề cho (16/5) × x = 64.\nBước 2: Muốn tìm thừa số x, lấy 64 chia cho 16/5, tức nhân với phân số đảo 5/16. Vậy x = 64 × 5/16 = 20.\nĐáp số: 20.',
     refs: [{route: 'learn/G06T07/2', note: 'Tìm một số khi biết giá trị một phân số của nó'}],
    },
    {
@@ -700,7 +700,7 @@ export const G6_TERM_PAPERS = [
      'Cộng vế theo vế và khử liên tiếp: A < (1 − 1/2) + (1/2 − 1/3) + … + (1/2023 − 1/2024) = 1 − 1/2024 < 1.',
      'Kết luận: Vì 0 < A < 1 (nằm giữa hai số tự nhiên liên tiếp) nên A không phải số tự nhiên!',
     ],
-    solution: 'Bước 1: Dễ thấy A > 0 vì là tổng các phân số dương.\nBước 2: Với mọi số tự nhiên k ≥ 2, ta có k² = k · k > (k − 1) · k ⇒ 1/k² < 1/[(k − 1) · k] = 1/(k − 1) − 1/k.\nBước 3: Áp dụng cho k = 2, 3, …, 2024 rồi cộng lại (khử dây chuyền):\nA < (1/1 − 1/2) + (1/2 − 1/3) + … + (1/2023 − 1/2024) = 1 − 1/2024 < 1.\nBước 4: Vì 0 < A < 1 nên A không thể là số tự nhiên (đpcm)!',
+    solution: 'Bước 1: Mỗi phân số trong tổng A có tử và mẫu đều dương. Cộng các số dương lại, ta được A > 0.\nBước 2: Với mọi số tự nhiên k ≥ 2, ta có k² = k · k > (k − 1) · k ⇒ 1/k² < 1/[(k − 1) · k] = 1/(k − 1) − 1/k.\nBước 3: Áp dụng cho k = 2, 3, …, 2024 rồi cộng lại (khử dây chuyền):\nA < (1/1 − 1/2) + (1/2 − 1/3) + … + (1/2023 − 1/2024) = 1 − 1/2024 < 1.\nBước 4: Vì 0 < A < 1 nên A không thể là số tự nhiên (đpcm)!',
     refs: [{route: 'learn/G06T07/0', note: 'So sánh phân số cùng tử (mẫu nhỏ hơn thì phân số lớn hơn)'}, {route: 'reasoning/6/5', note: 'Kỹ thuật đánh giá chặn trên – chặn dưới'}],
    },
   ],

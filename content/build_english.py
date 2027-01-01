@@ -1,6 +1,7 @@
 """Build structured English 1-12 bundle (dist/english-data.js) and SVG illustrations."""
 from pathlib import Path
-import html, json
+import json
+from reading_figures import write_readings
 from english_catalog import ENGLISH_CATALOG
 from english_lesson_steps import short_lessons
 from deep_english_56 import apply_deep_english_56
@@ -10,65 +11,8 @@ OUT = ROOT / 'dist'
 ASSETS = OUT / 'assets' / 'english-grades'
 ASSETS.mkdir(parents=True, exist_ok=True)
 
-VISUAL_PALETTES = {
-    'classroom': ('#edf4e3', '#477659', 'Vocab & Grammar · Read & Listen'),
-    'numbers':   ('#fff0df', '#b56c2a', 'Count · Compare · Check'),
-    'family':    ('#ede9fb', '#5b4b99', 'People · Context · Pronouns'),
-    'animals':   ('#e3f2ec', '#2e6f5b', 'Nature · Actions · Compare'),
-    'food':      ('#fff4e1', '#b25d27', 'Daily Life · Quantities'),
-    'positions': ('#e8f1f8', '#34668c', 'In · On · Under · Next to'),
-    'schedule':  ('#fff0df', '#7a4b1f', 'Timeline · Days · Hours'),
-    'weather':   ('#e6f2fa', '#2e6487', 'Weather · Conditions'),
-    'house':     ('#f3efe6', '#6e583b', 'Rooms · There is / There are'),
-    'clock':     ('#fdf2e9', '#8a5022', 'Time · Prepositions (at / on)'),
-    'grid':      ('#e6f3ea', '#2b6748', 'Map · Directions · Shortest Paths'),
-    'boxes':     ('#fbeee6', '#8d482b', 'Clues · Boxes · Notices'),
-    'logic':     ('#ece8fa', '#4d3f8a', 'Elimination · Conditions · Cases'),
-    'science':   ('#e4f3ef', '#1f6b5a', 'Science · Academic Reading'),
-}
-
-def make_svg(uid, grade, cefr, title, visual):
-    bg, stroke, subtitle = VISUAL_PALETTES.get(visual, ('#edf4e3', '#477659', 'English Study Visual'))
-    t_esc = html.escape(title[:58])
-    sub_esc = html.escape(f'Lớp {grade} · Chuẩn {cefr} · {subtitle}')
-    icon = ''
-    if visual in ('boxes', 'positions', 'classroom'):
-        icon = (
-            '<rect x="70" y="135" width="120" height="90" rx="12" fill="#e96b5c" stroke="#173e34" stroke-width="2.5"/>'
-            '<rect x="230" y="135" width="120" height="90" rx="12" fill="#5a9bd4" stroke="#173e34" stroke-width="2.5"/>'
-            '<rect x="390" y="135" width="120" height="90" rx="12" fill="#63a36f" stroke="#173e34" stroke-width="2.5"/>'
-            '<text x="130" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Clue A</text>'
-            '<text x="290" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Clue B</text>'
-            '<text x="450" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Clue C</text>'
-        )
-    elif visual in ('grid', 'schedule', 'clock'):
-        icon = (
-            '<rect x="70" y="125" width="135" height="105" rx="12" fill="#ffffff" stroke="' + stroke + '" stroke-width="2.5"/>'
-            '<rect x="225" y="125" width="135" height="105" rx="12" fill="#ffffff" stroke="' + stroke + '" stroke-width="2.5"/>'
-            '<rect x="380" y="125" width="135" height="105" rx="12" fill="#ffffff" stroke="' + stroke + '" stroke-width="2.5"/>'
-            '<text x="137" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#173e34">Step 1</text>'
-            '<text x="292" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#173e34">Step 2</text>'
-            '<text x="447" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#173e34">Step 3</text>'
-        )
-    else:
-        icon = (
-            '<circle cx="150" cy="180" r="52" fill="#ffffff" stroke="' + stroke + '" stroke-width="3"/>'
-            '<circle cx="300" cy="180" r="52" fill="#ffffff" stroke="' + stroke + '" stroke-width="3"/>'
-            '<circle cx="450" cy="180" r="52" fill="#ffffff" stroke="' + stroke + '" stroke-width="3"/>'
-            '<text x="150" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">Listen</text>'
-            '<text x="300" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">Read</text>'
-            '<text x="450" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">Check</text>'
-        )
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" role="img" aria-label="{t_esc}">'
-        f'<rect width="600" height="280" rx="18" fill="{bg}"/>'
-        f'<text x="36" y="48" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#173e34">{t_esc}</text>'
-        f'<text x="36" y="80" font-family="Arial,sans-serif" font-size="15" fill="#4f6359">{sub_esc}</text>'
-        f'{icon}'
-        f'</svg>'
-    )
-
 TIERS = [('C', 'Cơ bản'), ('V', 'Vận dụng'), ('N', 'Nâng cao'), ('T', 'Thử thách')]
+
 
 def build():
     modules = []
@@ -91,8 +35,6 @@ def build():
             g_units.append(uid)
             w_start = week_starts[idx] if idx < len(week_starts) else 1 + idx * 5
             w_end = w_start + 4
-            svg_file = ASSETS / f'{uid}.svg'
-            svg_file.write_text(make_svg(uid, grade, row['cefr'], row['title'], row['visual']), encoding='utf-8')
             img_rel = f'./assets/english-grades/{uid}.svg'
 
             practice_ids = []
@@ -198,6 +140,7 @@ def build():
         }
 
     apply_deep_english_56(units, questions, ASSETS)
+    write_readings(units, ASSETS)
     bundle = {
         'grades': grades,
         'modules': modules,

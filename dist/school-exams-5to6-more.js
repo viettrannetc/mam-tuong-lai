@@ -174,7 +174,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     prompt: '[Đề chính thức Cầu Giấy 2025 · Câu 1] Làm tròn số 4,65 tấn đến số tự nhiên gần nhất (tấn).',
     answers: ['5'],
     labels: ['Kết quả làm tròn (tấn)'],
-    solution: 'Bước 1: Chữ số hàng phần mười là 6 ≥ 5 nên làm tròn lên thành 5 tấn.\nĐáp số: 5.',
+    solution: 'Bước 1: Muốn làm tròn đến số tấn nguyên, nhìn chữ số đầu tiên sau dấu phẩy.\nBước 2: Đó là 6, lớn hơn 5, nên tăng 4 lên 5. Khối lượng làm tròn là 5 tấn.\nĐáp số: 5.',
     refs: [{route: 'learn/G05T03/1', note: 'Quy tắc làm tròn số thập phân đến số tự nhiên gần nhất'}],
    },
    {
@@ -254,7 +254,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     prompt: '[Đề chính thức Cầu Giấy 2025 · Tự luận 1a] Liên đọc một cuốn sách dày 375 trang trong 4 ngày. Ngày đầu Liên đọc 1/5 cuốn sách. Hỏi ngày thứ nhất Liên đọc bao nhiêu trang?',
     answers: ['75'],
     labels: ['Số trang ngày 1'],
-    solution: 'Bước 1: Số trang đọc ngày thứ nhất = 375 × (1/5) = 75 trang.\nĐáp số: 75 trang.',
+    solution: 'Bước 1: Ngày đầu Liên đọc một phần năm cuốn sách.\nBước 2: Chia 375 trang thành 5 phần bằng nhau, mỗi phần có 375 : 5 = 75 trang. Ngày đầu Liên đọc 75 trang.\nĐáp số: 75 trang.',
     refs: [{route: 'learn/G05T01/1', note: 'Tìm phân số của một số'}],
    },
    {
@@ -311,7 +311,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['450', '45', '4,5', '50'],
     answers: ['45'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: Đặt 4,5 chung: 4,5 × (5,5 + 4,7 − 0,2) = 4,5 × 10 = 45.\nĐáp án: 45.',
+    solution: 'Bước 1: Cả ba tích đều có thừa số 4,5.\nBước 2: Đưa 4,5 ra ngoài ngoặc và giữ dấu trừ trước 0,2. Trong ngoặc còn 5,5 + 4,7 − 0,2 = 10. Kết quả là 4,5 × 10 = 45.\nĐáp án: 45.',
     refs: [{route: 'learn/G05T05/0', note: 'Đặt thừa số chung và nhân nhẩm số thập phân với 10'}],
    },
    {
@@ -705,7 +705,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     prompt: '[Archimedes 2023 · Bài 1] Giá trị của chữ số 1 trong số 9 012 023 là bao nhiêu?',
     answers: ['10000'],
     labels: ['Giá trị chữ số 1'],
-    solution: 'Bước 1: Chữ số 1 đứng ở hàng chục nghìn ⇒ giá trị là 10 000.\nĐáp số: 10000.',
+    solution: 'Bước 1: Đếm từ phải sang trái trong 9 012 023, chữ số 1 đứng thứ năm, tức hàng chục nghìn.\nBước 2: Giá trị của nó là 1 × 10 000 = 10 000.\nĐáp số: 10000.',
     refs: [{route: 'learn/G06T01/1', note: 'Giá trị theo hàng của chữ số trong số tự nhiên'}],
    },
    {
@@ -715,7 +715,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     prompt: '[Archimedes 2023 · Bài 2] Tính nhanh: 32 × 19 + 32.',
     answers: ['640'],
     labels: ['Kết quả'],
-    solution: 'Bước 1: Đặt 32 chung: 32 × (19 + 1) = 32 × 20 = 640.\nĐáp số: 640.',
+    solution: 'Bước 1: Coi 32 ở cuối là 32 × 1.\nBước 2: Có 19 nhóm 32 và thêm 1 nhóm 32, tức 20 nhóm. Vậy 32 × (19 + 1) = 32 × 20 = 640.\nĐáp số: 640.',
     refs: [{route: 'learn/G06T02/1', note: 'Tính chất phân phối của phép nhân'}],
    },
    {
@@ -791,7 +791,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['18,84 cm²', '28,26 cm²', '7,065 cm²', '9,42 cm²'],
     answers: ['28,26 cm²'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: S = 3 × 3 × 3,14 = 28,26 cm².\nĐáp án: 28,26 cm².',
+    solution: 'Bước 1: Đề cho bán kính r = 3 cm.\nBước 2: Diện tích hình tròn bằng π × r × r. Thay số, ta có 3,14 × 3 × 3 = 28,26 cm².\nĐáp án: 28,26 cm².',
     refs: [{route: 'learn/G05T11/1', note: 'Công thức tính diện tích hình tròn'}],
    },
    {
@@ -813,7 +813,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['31400', '314', '0,0314', '3140'],
     answers: ['3140'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: Vì 1 m³ = 1000 dm³ nên 3,14 m³ = 3,14 × 1000 = 3140 dm³.\nĐáp án: 3140.',
+    solution: 'Bước 1: Một khối lập phương cạnh 1 m có mỗi cạnh dài 10 dm.\nBước 2: Vì thế 1 m³ bằng 10 × 10 × 10 = 1 000 dm³. Đổi 3,14 m³ được 3,14 × 1 000 = 3 140 dm³.\nĐáp án: 3140.',
     refs: [{route: 'learn/G05T06/1', note: 'Đổi m³ sang dm³'}],
    },
    {
@@ -824,7 +824,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['21', '6', '24', '12'],
     answers: ['6'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: 2 : 0,5 = 4; 10 × 0,2 = 2 ⇒ A = 4 + 2 = 6.\nĐáp án: 6.',
+    solution: 'Bước 1: Tính phép chia và phép nhân trước khi cộng.\nBước 2: Trong 2 có bốn phần 0,5 nên 2 : 0,5 = 4. Mặt khác 10 × 0,2 = 2. Vậy A = 4 + 2 = 6.\nĐáp án: 6.',
     refs: [{route: 'learn/G05T05/1', note: 'Nhân chia nhẩm số thập phân'}],
    },
    {
@@ -1109,7 +1109,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['70', '84', '100', '106', '120'],
     answers: ['120'],
     labels: ['Choose the total votes'],
-    solution: 'Bước 1: Tổng số phiếu = 36 : 30 × 100 = 120 phiếu.\nĐáp án: 120.',
+    solution: 'Bước 1: Có 36 phiếu ứng với 30% số phiếu.\nBước 2: Chia cả hai số cho 3, ta thấy 10% ứng với 12 phiếu. Vậy 100% ứng với 12 × 10 = 120 phiếu.\nĐáp án: 120.',
     refs: [{route: 'learn/G05T08/0', note: 'Tìm tổng khi biết giá trị phần trăm'}],
    },
    {
@@ -1190,7 +1190,7 @@ export const OFFICIAL_PAPERS_56_MORE = [
     options: ['605', '655', '665', '1005', '1105'],
     answers: ['665'],
     labels: ['Choose total minutes'],
-    solution: 'Bước 1: 11 × 60 + 5 = 660 + 5 = 665 phút.\nĐáp án: 665.',
+    solution: 'Bước 1: Câu hỏi cần số phút.\nBước 2: Mỗi giờ có 60 phút, nên 11 giờ là 11 × 60 = 660 phút. Tính cả 5 phút lẻ được 665 phút.\nĐáp án: 665.',
     refs: [{route: 'learn/G05T13/0', note: 'Đổi giờ và phút sang phút'}],
    },
    {

@@ -340,3 +340,38 @@
 .reader-images img{display:block;max-width:100%;width:auto;height:auto;max-height:170px;margin:auto}
 .reader-nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#385846}
 .reader-nav select{max-width:100%;min-height:44px;flex:1 0 110px;width:0;padding:5px 8px;border:1px solid #92b7a3;border-radius:10px;background:white;color:#174737;font-size:16px}
+
+/* Keep figures legible without requiring zoom to read the explanation. */
+.pilot-visual-grid{grid-template-columns:minmax(0,1fr);gap:14px;overflow-wrap:anywhere}
+.pilot-visual-grid h3{font-size:1.05rem;color:#193f31;margin:0 0 6px}
+.pilot-visual-grid p{line-height:1.6;font-size:1rem;margin:0}
+.figure-zoom{display:block;width:100%;padding:0;background:none;border:none;cursor:zoom-in;color:#21563b;text-align:center;font:inherit}
+.figure-zoom span{display:inline-block;margin-top:7px;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+.figure-zoom:focus-visible,.pilot-visual-grid summary:focus-visible{outline:3px solid #296391;outline-offset:3px}
+.figure-check,.claim-list{padding:14px 18px;border:1px solid #e5dac0;border-radius:12px;background:#fffcf5}
+.pilot-visual-grid summary{cursor:pointer;color:#205338;font-weight:650;padding:12px 0;line-height:1.5}
+.figure-check details,.claim-example{border-top:1px solid #dfddcb;margin-top:10px}
+.claim-list{background:white;border-color:#dde5d9}
+.claim-example p+p{margin-top:4px}
+.guide-dialog{width:min(96vw,1240px);max-width:96vw;max-height:94dvh;border:0;border-radius:16px;padding:14px;box-sizing:border-box;color:#1c4435}
+.guide-dialog::backdrop{background:rgba(12,33,25,.78)}
+.guide-dialog form{text-align:right;margin-bottom:10px}
+.figure-pan{max-height:68dvh;overflow:auto;overscroll-behavior:contain;background:#f8fbf5}
+.figure-pan img,.figure-pan svg{display:block;width:100%;height:auto;max-width:none}
+.guide-dialog p{font-size:1rem;line-height:1.65;margin:12px 4px 4px}
+@media(max-width:600px){.pilot-visual-grid{padding:9px;gap:10px}.pilot-image-why,.figure-check,.claim-list{padding:12px}.pilot-visual-grid summary{min-height:44px}.pilot-core-idea p{font-size:1rem}}
+.skip:not(:focus){visibility:visible;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0;white-space:nowrap}
+@media(max-width:600px){
+ .year-panel.pilot-value-section{padding:14px 10px}
+ .pilot-visual-grid{padding:6px}
+ .mam-fb-fab{position:static;display:block;margin:12px auto 22px;min-height:44px}
+ .pilot-visual-grid .figure-zoom img,.pilot-visual-grid .figure-zoom svg{height:auto}
+}
+
+.review-fields {list-style:none;padding:0;margin:.7rem 0;display:grid;gap:.55rem}
+.review-fields li {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem .8rem;padding:.65rem .8rem;border:1px solid #c5ddcf;border-radius:10px;background:#f7fbf7;overflow-wrap:anywhere}
+.review-fields li>b {grid-column:1/-1;color:#174338}
+.review-fields strong {display:block}
+.result-card .explain-steps p,.result-card .result-user-answer,.explain-transcript p {overflow-wrap:anywhere;line-height:1.65}
+.result-card .course-listen {flex-wrap:wrap}
+.result-card .course-listen button {white-space:normal;max-width:100%}

@@ -1168,7 +1168,7 @@ export const OFFICIAL_PAPERS_UNI_THPT = [
     options: ['(-∞; 3]', '[3; +∞)', '(-∞; 2)', '[0; 3]'],
     answers: ['(-∞; 3]'],
     labels: ['Chọn tập nghiệm'],
-    solution: 'Bước 1: 2ˣ ≤ 8 = 2³ ⇔ x ≤ 3 (vì cơ số 2 > 1). Tập nghiệm là (−∞; 3].\nĐáp án: (-∞; 3].',
+    solution: 'Bước 1: Viết 8 thành 2³.\nBước 2: Hàm số 2ˣ tăng vì cơ số 2 lớn hơn 1, nên 2ˣ ≤ 2³ tương đương x ≤ 3. Có dấu bằng nên lấy cả điểm 3.\nĐáp án: (-∞; 3].',
     refs: [{route: 'learn/G11T16/0', note: 'Giải bất phương trình mũ cơ bản'}],
    },
    {
@@ -1323,7 +1323,7 @@ export const OFFICIAL_PAPERS_UNI_THPT = [
     options: ['x² + 3x + C', 'x² + C', '2x² + 3x + C', '(1/2)x² + 3x + C'],
     answers: ['x² + 3x + C'],
     labels: ['Chọn nguyên hàm đúng'],
-    solution: 'Bước 1: ∫(2x + 3)dx = 2·(x²/2) + 3x + C = x² + 3x + C.\nĐáp án: x² + 3x + C.',
+    solution: 'Bước 1: Vì đạo hàm của x² là 2x và đạo hàm của 3x là 3, một nguyên hàm là x² + 3x.\nBước 2: Cộng hằng số tùy ý C để được cả họ nguyên hàm.\nĐáp án: x² + 3x + C.',
     refs: [{route: 'learn/G12T08/0', note: 'Nguyên hàm hàm đa thức'}],
    },
    {
@@ -1345,7 +1345,7 @@ export const OFFICIAL_PAPERS_UNI_THPT = [
     options: ['6', '9', '3', '12'],
     answers: ['3'],
     labels: ['Chọn bán kính đáy R'],
-    solution: 'Bước 1: Công thức S_xq = 2πRh = 36π ⇒ 2·R·6 = 36 ⇒ 12R = 36 ⇒ R = 3.\nĐáp án: 3.',
+    solution: 'Bước 1: Trải phẳng mặt xung quanh hình trụ, ta có hình chữ nhật với hai cạnh 2πR và 6.\nBước 2: Do đó 2πR × 6 = 36π. Chia cả hai vế cho 12π được R = 3.\nĐáp án: 3.',
     refs: [{route: 'learn/G09T12/0', note: 'Diện tích xung quanh hình trụ S_xq = 2πRh'}],
    },
    {

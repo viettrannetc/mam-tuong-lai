@@ -25,6 +25,10 @@ for id,q in data['questions'].items():
  if q.get('formula'):check(id+' expression',len(q['answers'])==1 and calc(q['formula'])==F(q['answers'][0]))
  # Independent enumerations of the nonroutine cases using only the prompt's data.
  p=q['prompt'];nums=[F(v) for v in re.findall(r'(?<![\w])[-−]?\d+(?:/\d+)?',p.replace('−','-'))];ans=q['answers']
+ if q.get('family')=='skill-G07T03-T':
+  shift,limit,bound=map(int,re.search(r'\|x − (\d+)\| ≤ (\d+).*\|x\| < (\d+)',p).groups())
+  eligible=[x for x in range(1-bound,bound) if abs(x-shift)<=limit]
+  check(id+' simultaneous bounds',len(eligible)==int(ans[0]))
  if p.startswith('Tung hai con xúc xắc'):
   check(id+' dice',F(sum(a+b==7 for a in range(1,7) for b in range(1,7)),36)==F(ans[0]))
  if 'Có bao nhiêu số nguyên x' in p and '|x|<' in p:

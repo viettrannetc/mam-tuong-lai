@@ -25,7 +25,7 @@ DEEP_ENGLISH_56_LESSONS = {
             'Chọn trợ động từ theo chủ ngữ:\n'
             '• I, You, We, They, danh từ số nhiều → dùng have.\n'
             '• He, She, It, tên riêng 1 người, danh từ số ít (my family khi coi là 1 tập thể) → dùng has.\n'
-            'Quy tắc vàng phân biệt FOR và SINCE:\n'
+            'Phân biệt “for” và “since”:\n'
             '• for + KHOẢNG thời gian (đếm được bao lâu): for 5 years (trong 5 năm), for two weeks (trong 2 tuần), for a long time.\n'
             '• since + MỐC thời gian bắt đầu (từ lúc nào): since 2019 (từ năm 2019), since Monday, since last summer, hoặc since + mệnh đề quá khứ (since he was six = từ khi cậu ấy 6 tuổi).\n'
             'Vận dụng: Đây là dạng xuất hiện thường xuyên nhất trong bài tập điền 1 từ và đề thi tuyển sinh vào lớp 6.',
@@ -77,7 +77,7 @@ DEEP_ENGLISH_56_LESSONS = {
             'Vì sao không dùng “will” trong vế If?\n'
             '• Dù câu có từ “tomorrow” (ngày mai), vế đứng ngay sau “If” LUÔN chia Hiện tại đơn (he/she/it thêm -s/-es).\n'
             '• Chỉ vế kết quả (mệnh đề chính) mới dùng “will + V”.\n'
-            'Quy tắc vàng đổi “If ... not” sang “Unless”:\n'
+            'Quy tắc đổi “If ... not” sang “Unless”:\n'
             '• Bỏ “If” và bỏ phủ định “don’t / doesn’t / isn’t...”, thay bằng “Unless” ở đầu vế.\n'
             '• Giữ nguyên vế kết quả phía sau.\n'
             'Vận dụng: Dùng trực tiếp cho dạng điền động từ trong câu có “If ... tomorrow” và dạng viết lại câu (Sentence Transformation) với “Unless”.',
@@ -133,8 +133,8 @@ DEEP_ENGLISH_56_LESSONS = {
             '• Cần DANH TỪ (N) khi đứng sau: mạo từ (a / an / the), tính từ sở hữu (my / his / her), hoặc sau cụm “a/an/the + tính từ” (ví dụ: a wise ______, the ______ between).\n'
             '• Cần TRẠNG TỪ (Adv, đuôi -ly) khi bổ nghĩa cho ĐỘNG TỪ THƯỜNG (listen carefully, speak fluently, write neatly).\n'
             '• Cần TÍNH TỪ (Adj) khi đứng trước danh từ (a careful student), hoặc đứng sau động từ nối / động từ tri giác: be, look, feel, seem, smell, taste, sound.\n'
-            'Quy tắc vàng: Động từ thường đi với TRẠNG TỪ (-ly); động từ nối & tri giác (be, smell, taste, feel, look) đi với TÍNH TỪ!\n'
-            'Vận dụng: Giải nhanh mọi câu Word Formation và trắc nghiệm chọn đúng dạng từ mà không cần đoán mò.',
+            'Trong “She looks happy”, “happy” tả cô ấy nên dùng tính từ. Trong “She looks carefully at the map”, “carefully” cho biết cô ấy nhìn bản đồ như thế nào nên dùng trạng từ.\n'
+            'Vận dụng: Khi chọn dạng từ, em tự hỏi từ đó đang tả người, vật hay cách thực hiện hành động.',
             'Ví dụ 1: “Please listen _______ to the instructions.” (CAREFUL)\n'
             '• Bước 1: Trước chỗ trống là động từ thường “listen” (nghe) → cần trạng từ chỉ cách nghe.\n'
             '• Bước 2: Thêm đuôi -ly vào “careful” → “carefully”.\n'
@@ -198,7 +198,7 @@ DEEP_ENGLISH_56_LESSONS = {
             'Đúng: Nhớ cặp động từ ngược chiều: absorb = hút vào (CO₂), release = nhả ra (oxygen).'
         ),
         (
-            'Chiến thuật nghe phân loại nhiều nhóm & Tránh bẫy nhiễu',
+            'Nghe từng nhóm và ghi đúng số lượng của nhóm đó',
             'Trong các bài nghe thực tế (như hướng dẫn phân loại rác 3 màu thùng), người nói sẽ đọc liên tiếp nhiều cặp “màu – vật” rất nhanh.\n'
             'Mẹo nghe không bị rối:\n'
             '• Bước 1: Đọc câu hỏi TRƯỚC khi bấm nghe (ví dụ: câu hỏi chỉ hỏi thùng BLUE bin).\n'
@@ -246,7 +246,7 @@ DEEP_ENGLISH_56_LESSONS = {
         ),
         (
             'Chiến thuật bài “Tất cả nhãn đều sai” & Bàn tròn đối diện',
-            'Hai dạng kinh điển hay gặp trong đề Ams & Archimedes:\n'
+            'Hai dạng câu hỏi em có thể gặp khi luyện đề:\n'
             'Dạng 1 — Tất cả nhãn đều SAI (All labels are wrong):\n'
             '• Bước 1: Luôn rút 1 vật từ túi dán nhãn “Mixed” (Hỗn hợp). Vì nhãn “Mixed” bị sai nên túi này KHÔNG THỂ chứa hỗn hợp — rút ra sách thì túi đó chứa TOÀN SÁCH (Only books)!\n'
             '• Bước 2: Xét túi dán nhãn “Toys” (Đồ chơi): nó không thể là “Only toys” (vì nhãn sai), cũng không thể là “Only books” (đã thuộc túi đầu) ⇒ nó BẮT BUỘC là “Mixed” (Books and toys)!\n'
@@ -282,7 +282,7 @@ DEEP_ENGLISH_56_LESSONS = {
         ),
         (
             'Cách liệt kê đủ trường hợp không sót, không trùng',
-            'Quy tắc vàng khi đếm trường hợp (Case Checking): Luôn liệt kê theo THỨ TỰ TĂNG DẦN (từ sớm đến muộn hoặc từ trái sang phải) và cố định lựa chọn đầu tiên trước!\n'
+            'Để đếm đủ trường hợp, em giữ nguyên lựa chọn đầu và lần lượt thử từng lựa chọn tiếp theo. Khi đã liệt kê hết, em mới đổi lựa chọn đầu.\n'
             'Hai tình huống hay gặp:\n'
             '• Chọn cặp KHÔNG phân biệt thứ tự (ví dụ chọn 2 ngày từ {Mon, Tue, Wed, Thu} sao cho không liền kề):\n'
             '  - Bắt đầu từ Mon: ghép với Wed, Thu (bỏ Tue vì liền kề) → Mon–Wed, Mon–Thu.\n'
@@ -442,23 +442,23 @@ DEEP_ENGLISH_56_LESSONS = {
             'Đúng: Trước khi chọn từ nối, tự hỏi: “Hai vế đi CÙNG CHIỀU (nhân–quả) hay NGƯỢC CHIỀU (tương phản)?”'
         ),
         (
-            'Quy tắc vàng ngữ pháp: Không dùng cặp đôi thừa & Dấu câu chuẩn',
-            'Người Việt hay dịch từng chữ “Mặc dù... nhưng...” hay “Bởi vì... nên...” sang tiếng Anh và tạo ra lỗi ngữ pháp kinh điển!\n'
-            'Quy tắc vàng (Cấm dùng đôi trong cùng một câu):\n'
-            '• KHÔNG viết: Although A, but B → ĐÚNG: Although A, B (hoặc A, but B).\n'
-            '• KHÔNG viết: Because A, so B → ĐÚNG: Because A, B (hoặc A, so B).\n'
+            'Nối hai ý bằng “although” hoặc “because”',
+            'Tiếng Việt có các cặp “mặc dù… nhưng…” và “bởi vì… nên…”. Trong tiếng Anh, em chọn một từ nối cho hai ý này.\n'
+            'Em thử so sánh hai cách viết sau.\n'
+            '• “Although it rained, we played.” và “It rained, but we played.” đều có nghĩa là trời mưa nhưng chúng em vẫn chơi.\n'
+            '• “Because it rained, we stayed home.” và “It rained, so we stayed home.” đều cho biết chúng em ở nhà vì trời mưa.\n'
             'Phân biệt cấu trúc sau từ nối:\n'
             '• Although / Even though / Because + Mệnh đề (S + V): “Although it rained, they played well.”\n'
             '• Despite / Because of + Cụm danh từ (không có động từ chia thì): “Despite the rain, they played well.”\n'
             'Phân biệt dấu câu:\n'
             '• Sau dấu phẩy ( , ____ ) dùng liên từ đơn: so, but.\n'
             '• Giữa chấm phẩy và phẩy ( ; ____ , ) dùng trạng từ nối: therefore, however.\n'
-            'Vận dụng: Loại ngay 3 đáp án sai ngữ pháp chỉ trong 5 giây ở dạng “Choose the correct sentence” và điền 1 từ.',
+            'Vận dụng: Khi điền từ nối, em đọc cả hai vế. Xác định chúng nêu nguyên nhân, kết quả hay hai ý tương phản, rồi kiểm tra cấu trúc sau chỗ trống.',
             'Ví dụ loại trừ câu sai:\n'
             '• “Although it rained, but they played well.” → SAI (thừa but).\n'
             '• “Because it rained, so they stayed home.” → SAI (thừa so).\n'
             '• “Despite it rained, they played well.” → SAI (sau Despite không dùng mệnh đề S + V).\n'
-            '• “Although it rained, they played well.” → ĐÚNG 100%!',
+            '• “Although it rained, they played well.” Hai ý tương phản đã được nối bằng “although” nên em không thêm “but”.',
             'Sai: Dịch theo tiếng Việt “Mặc dù trời mưa, nhưng họ chơi tốt” thành “Although it rained, but...”.\n'
             'Đúng: Trong tiếng Anh, chỉ giữ MỘT từ nối cho mỗi cặp hai mệnh đề (chọn Although thì bỏ but; chọn Because thì bỏ so).'
         ),
@@ -493,18 +493,16 @@ DEEP_ENGLISH_56_LESSONS = {
             '• Kết luận chắc chắn: Chim cánh cụt là chim → “No penguin has four legs” (Không con chim cánh cụt nào có 4 chân).\n'
             '• Chú ý: KHÔNG suy ngược thành “All birds are penguins” (vì còn gà, vịt, đại bàng!).',
             'Sai: Thấy “None of the blue folders contain exams” rồi kết luận “The folder is red” (đoán thêm màu đỏ dù đề không nói chỉ có 2 màu).\n'
-            'Đúng: Chỉ khẳng định điều suy ra chắc chắn 100%: “The folder is not blue” (không phải màu xanh dương).'
+            'Đúng: Điều em biết chắc từ đề là “The folder is not blue” (không phải màu xanh dương).'
         ),
         (
-            'Bẫy suy diễn ngược “If P then Q” & Khi nào chọn “Not enough information”',
-            'Đây là bẫy tư duy quan trọng bậc nhất lớp 6:\n'
-            'Quy tắc vàng: Từ “Nếu P thì Q” (If P, then Q), em KHÔNG ĐƯỢC tự suy ra “Nếu không P thì không Q”!\n'
-            'Minh họa dễ hiểu:\n'
-            '• Luật cho: “If it rains tomorrow, the picnic will move indoors.” (Nếu ngày mai trời mưa, buổi dã ngoại sẽ chuyển vào trong nhà.)\n'
-            '• Thực tế: Ngày mai trời NẮNG (không mưa).\n'
-            '• Suy luận đúng: Đề CHỈ nói chuyện gì xảy ra khi trời mưa, KHÔNG hề hứa trời nắng sẽ ở ngoài trời (lỡ trời quá nóng hoặc sân bị sửa thì sao?). Vì vậy đáp án đúng 100% là “Not enough information” (Chưa đủ thông tin)!\n'
-            'Ghi nhớ: Chỉ khẳng định chắc chắn khi điều kiện P thực sự xảy ra, HOẶC kết quả Q không xảy ra (nếu không chuyển vào trong nhà → chắc chắn không mưa).\n'
-            'Vận dụng: Tránh sập bẫy “đảo ngược mệnh đề” trong cả Tiếng Anh suy luận lẫn Toán logic lớp 6.',
+            '“If P, then Q” cho em biết điều gì?',
+            'Trong câu “If P, then Q”, P là điều kiện và Q là kết quả khi điều kiện ấy xảy ra.\n'
+            'Ví dụ: “If it rains tomorrow, the picnic will move indoors.” Nếu ngày mai trời mưa, buổi dã ngoại sẽ chuyển vào trong nhà.\n'
+            'Giả sử ngày mai trời không mưa. Có chắc buổi dã ngoại diễn ra ngoài trời không?\n'
+            'Câu tiếng Anh chỉ nói đến trường hợp trời mưa. Trời không mưa, các bạn vẫn có thể vào trong nhà vì sân đang sửa. Vì vậy em chọn “Not enough information” (Chưa đủ thông tin).\n'
+            'Nếu biết buổi dã ngoại vẫn diễn ra ngoài trời và mọi người làm đúng quy định, em suy ra trời không mưa. Nếu mưa, mọi người đã phải vào trong nhà.\n'
+            'Vận dụng: Khi câu bắt đầu bằng “If”, em kiểm tra xem điều kiện được nêu có thực sự xảy ra trong tình huống mới không.',
             'Ví dụ đối chiếu 2 trường hợp:\n'
             '• Luật 1 (ONLY): “Only students who attend Tuesday practice can play Saturday.” + An vắng Thứ Ba → thiếu điều kiện bắt buộc → chắc chắn KHÔNG được chơi (“no”).\n'
             '• Luật 2 (IF): “If it rains, picnic moves indoors.” + Trời nắng → không thể khẳng định chắc chắn → “Not enough information”.',
@@ -556,7 +554,7 @@ DEEP_ENGLISH_56_LESSONS = {
             '• Bước 3: Đổi động từ chính sang cột 3 (V3/ed), thêm “by + tác nhân” nếu cần.\n'
             'Bảng V3 bất quy tắc cần thuộc ngay:\n'
             '• make → made → made | speak → spoke → spoken | write → wrote → written | build → built → built | grow → grew → grown.\n'
-            'Vận dụng: Giải quyết gọn gàng 100% câu điền “was/were”, viết lại câu bị động và điền phân từ V3.',
+            'Vận dụng: Trong câu bị động ở quá khứ đơn, em chọn “was” hoặc “were” theo chủ ngữ mới, sau đó viết động từ chính ở dạng phân từ quá khứ (V3).',
             'Ví dụ 1 (Quá khứ số nhiều): “The windows _______ cleaned by the students yesterday.”\n'
             '• Bước 1: “yesterday” → Quá khứ đơn.\n'
             '• Bước 2: “The windows” có -s (số nhiều) → chọn “were”.\n'
@@ -621,14 +619,14 @@ DEEP_ENGLISH_56_LESSONS = {
             '• Cách làm bài hai đèn cùng nhấp nháy:\n'
             '  - Bước 1: Nghe và ghi ra nháp chu kỳ hai đèn (ví dụ đèn đỏ 2 giây, đèn xanh 3 giây).\n'
             '  - Bước 2: Tìm BCNN(2, 3) = 6 → cứ mỗi 6 giây hai đèn lại cùng chớp một lần.\n'
-            '  - Bước 3: Liệt kê các bội của 6 nằm trong khoảng đề hỏi (between 1 and 12 seconds → 6s và 12s; chú ý KHÔNG tính 0s vì đề hỏi từ 1 đến 12 giây!).\n'
+            '  - Bước 3: Liệt kê các bội của 6 nằm trong khoảng đề hỏi (from second 1 through second 12 → 6s và 12s; chú ý KHÔNG tính 0s vì đề hỏi từ 1 đến 12 giây!).\n'
             'Ghi nhớ: Khi làm bài nghe kết hợp toán, luôn ghi ngay con số và điều kiện cấm xuống giấy nháp để không quên.\n'
             'Vận dụng: Vận dụng mượt mà kiến thức Toán (BCNN, tổ hợp) vào môi trường song ngữ Tiếng Anh.',
             'Ví dụ bài nghe chọn 2 câu lạc bộ:\n'
             '• Lời thoại: Chọn 2 CLB từ 4 CLB {Chess, Coding, Drama, Dance}, cấm chọn cả Drama và Dance.\n'
             '• Bước 1: Tổng số cặp chọn 2 từ 4 CLB = 3 + 2 + 1 = 6 cặp.\n'
             '• Bước 2: Trừ đúng 1 cặp bị cấm là (Drama, Dance) → còn 6 − 1 = 5 cặp hợp lệ.',
-            'Sai: Ở bài đèn chớp “between 1 and 12 seconds”, chọn thiếu 12s (chỉ lấy 6s) hoặc liệt kê sai bội chung thành 4s, 8s, 12s.\n'
+            'Sai: Ở bài đèn chớp “from second 1 through second 12”, chọn thiếu 12s (chỉ lấy 6s) hoặc liệt kê sai bội chung thành 4s, 8s, 12s.\n'
             'Đúng: Kiểm tra từng mốc thời gian xem có chia hết cho CẢ HAI chu kỳ (2 và 3) không: 6 chia hết cho 2 và 3; 12 chia hết cho 2 và 3.'
         ),
     ],
@@ -645,8 +643,8 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T01/1', 'note': 'Phân biệt for + khoảng thời gian với since + mốc thời gian'}]
     ),
     'EN05T01-V1': (
-        'Bước 1: Câu hỏi hỏi trải nghiệm “Has Minh ever visited Da Nang?” (Minh đã từng đến Đà Nẵng chưa?).\n'
-        'Bước 2: Đối chiếu lời thoại: “Minh has visited Da Nang twice with his family” (đã đi 2 lần) — vế “never” là nói về Phú Quốc (bẫy nhiễu).\n'
+        'Bước 1: Đề yêu cầu tìm trải nghiệm “Has Minh ever visited Da Nang?” (Minh đã từng đến Đà Nẵng chưa?).\n'
+        'Bước 2: Đối chiếu lời thoại: “Minh has visited Da Nang twice with his family” (đã đi 2 lần) — vế “never” là nói về Phú Quốc.\n'
         'Bước 3: Vì Minh đã đến Đà Nẵng 2 lần nên đáp án là “yes”.\n'
         'Đáp án: yes.',
         [{'route': 'english-lesson/EN05T01/2', 'note': 'Kỹ năng nghe trải nghiệm và tránh bẫy ghép hai địa điểm'}, {'route': 'english-lesson/EN05T01/0', 'note': 'Nghĩa của ever / never trong Hiện tại hoàn thành'}]
@@ -658,7 +656,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T01/0', 'note': 'Vị trí và cách dùng yet ở cuối câu hỏi / phủ định'}]
     ),
     'EN05T01-T1': (
-        'Bước 1: Câu hỏi hỏi mốc năm bắt đầu: “Since what year has Ms. Hoa taught at this school?”.\n'
+        'Bước 1: Đề yêu cầu tìm mốc năm bắt đầu: “Since what year has Ms. Hoa taught at this school?”.\n'
         'Bước 2: Trong lời thoại có cụm “since twenty nineteen” (twenty = 20, nineteen = 19 → năm 2019).\n'
         'Đáp án: 2019.',
         [{'route': 'english-lesson/EN05T01/2', 'note': 'Mẹo nghe mốc năm sau “since”'}, {'route': 'english-lesson/EN05T01/1', 'note': 'Cách dùng since + năm cụ thể'}]
@@ -672,7 +670,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
     ),
     'EN05T01-R2': (
         'Bước 1: Nhìn cụm đứng sau chỗ trống: “he was six” (khi cậu ấy 6 tuổi) — đây là một mệnh đề chỉ MỐC thời gian bắt đầu.\n'
-        'Bước 2: Trước mốc thời gian hoặc mệnh đề Quá khứ đơn luôn dùng “since” (không dùng “for”).\n'
+        'Bước 2: “Since he was six” cho biết cậu ấy bắt đầu chơi đàn từ lúc sáu tuổi. Nếu muốn nói đã chơi được bao lâu, em dùng “for” và một khoảng thời gian.\n'
         'Đáp án: since.',
         [{'route': 'english-lesson/EN05T01/1', 'note': 'Quy tắc since + mốc thời gian / mệnh đề quá khứ'}]
     ),
@@ -685,7 +683,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T02/1', 'note': 'Công thức Câu điều kiện loại 1 (vế If chia Hiện tại đơn)'}]
     ),
     'EN05T02-V1': (
-        'Bước 1: Câu hỏi hỏi trường hợp sân ướt: “if the playground is wet”.\n'
+        'Bước 1: Đề yêu cầu tìm trường hợp sân ướt: “if the playground is wet”.\n'
         'Bước 2: Lời thoại chia 2 nhánh: sân khô (dry) → play football; sân ướt (wet) → “we will play board games indoors”.\n'
         'Bước 3: Ghép đúng nhánh “wet” → “play board games indoors”.\n'
         'Đáp án: play board games indoors.',
@@ -724,7 +722,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T03/1', 'note': 'Động từ thường đi với trạng từ (-ly)'}, {'route': 'english-lesson/EN05T03/2', 'note': 'Kiểm tra chính tả đuôi -lly ở carefully'}]
     ),
     'EN05T03-V1': (
-        'Bước 1: Câu hỏi hỏi tính từ miêu tả thư viện mới.\n'
+        'Bước 1: Đề yêu cầu tìm tính từ miêu tả thư viện mới.\n'
         'Bước 2: Lời thoại nêu trực tiếp: “Students love it because it is quiet and spacious” (yên tĩnh và rộng rãi).\n'
         'Đáp án: quiet and spacious.',
         [{'route': 'english-lesson/EN05T03/0', 'note': 'Từ vựng tính từ mô tả (quiet, spacious)'}]
@@ -774,7 +772,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T04/1', 'note': 'Phân biệt động từ ngược chiều absorb (hấp thụ) vs release (thải ra)'}, {'route': 'english-lesson/EN05T04/0', 'note': 'Từ vựng quang hợp (photosynthesis, oxygen)'}]
     ),
     'EN05T04-T1': (
-        'Bước 1: Câu hỏi hỏi dạng năng lượng do Mặt Trời (“the sun”) cung cấp.\n'
+        'Bước 1: Đề yêu cầu tìm dạng năng lượng do Mặt Trời (“the sun”) cung cấp.\n'
         'Bước 2: “Solar” có nghĩa là thuộc về Mặt Trời → “Solar energy” (năng lượng mặt trời); loại Wind (gió), Tidal (thủy triều), Nuclear (hạt nhân).\n'
         'Đáp án: Solar energy.',
         [{'route': 'english-lesson/EN05T04/0', 'note': 'Từ vựng các dạng năng lượng (solar, wind, tidal)'}]
@@ -902,7 +900,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T01/1', 'note': 'Cấu trúc phủ định Quá khứ đơn: didn’t + V nguyên mẫu'}]
     ),
     'EN06T01-T1': (
-        'Bước 1: Câu hỏi hỏi khi nào triển lãm MỞ CỬA (“open”).\n'
+        'Bước 1: Đề yêu cầu tìm khi nào triển lãm MỞ CỬA (“open”).\n'
         'Bước 2: Lời thoại nêu Friday là hạn nộp ảnh (bẫy), còn “The exhibition will officially open next Monday morning” → mở vào Thứ Hai tuần tới.\n'
         'Đáp án: next Monday.',
         [{'route': 'english-lesson/EN06T01/2', 'note': 'Ghép đúng động từ câu hỏi (open) với mốc thời gian tương ứng'}]
@@ -969,7 +967,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T03/1', 'note': 'Quy tắc cấm dùng cặp đôi Although…but / Because…so và dùng Despite'}]
     ),
     'EN06T03-V1': (
-        'Bước 1: Câu hỏi hỏi nguyên nhân buổi hòa nhạc chuyển vào trong nhà (“moved indoors”).\n'
+        'Bước 1: Đề yêu cầu tìm nguyên nhân buổi hòa nhạc chuyển vào trong nhà (“moved indoors”).\n'
         'Bước 2: Lời thoại nêu: “strong winds made the outdoor stage unsafe, so the school concert moved into the main hall” → do gió mạnh (because of strong winds).\n'
         'Đáp án: because of strong winds.',
         [{'route': 'english-lesson/EN06T03/2', 'note': 'Nghe bắt nguyên nhân đứng trước liên từ “so”'}]
@@ -1047,7 +1045,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T05/0', 'note': 'Nhận diện câu bị động “is made from”'}, {'route': 'english-lesson/EN06T05/1', 'note': 'Công thức bị động Hiện tại đơn (is/are + V3)'}]
     ),
     'EN06T05-V1': (
-        'Bước 1: Câu hỏi hỏi năm thư viện ĐƯỢC XÂY (“was ... built”).\n'
+        'Bước 1: Đề yêu cầu tìm năm thư viện ĐƯỢC XÂY (“was ... built”).\n'
         'Bước 2: Lời thoại có 2 mốc: “was built in nineteen eighty five” (1985) và “renovated in twenty ten” (2010 — năm sửa chữa, là bẫy).\n'
         'Đáp án: 1985.',
         [{'route': 'english-lesson/EN06T05/2', 'note': 'Bắt đúng năm gắn với động từ “built” và đọc năm 1985'}]
@@ -1066,7 +1064,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T05/1', 'note': '3 bước chuyển câu Chủ động → Bị động và bảng V3 (speak → spoken)'}]
     ),
     'EN06T05-R1': (
-        'Bước 1: Câu hỏi hỏi tác giả vẽ bức tranh tường (“Who painted...?”).\n'
+        'Bước 1: Đề yêu cầu tìm tác giả vẽ bức tranh tường (“Who painted...?”).\n'
         'Bước 2: Trong lời thoại bị động, người thực hiện hành động đứng ngay sau chữ “by”: “was designed and painted by Grade six students”.\n'
         'Đáp án: Grade 6 students.',
         [{'route': 'english-lesson/EN06T05/2', 'note': 'Tìm tác nhân thực hiện sau giới từ “by” trong bài nghe bị động'}]
@@ -1109,7 +1107,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
     'EN06T06-R1': (
         'Bước 1: Ghi chu kỳ từ lời thoại: đèn đỏ chớp mỗi 2 giây, đèn xanh mỗi 3 giây.\n'
         'Bước 2: Hai đèn cùng chớp tại các bội chung của 2 và 3. Vì BCNN(2, 3) = 6, hai đèn cùng chớp ở các mốc chia hết cho 6.\n'
-        'Bước 3: Trong khoảng từ 1 đến 12 giây (“between 1 and 12 seconds”), các mốc chia hết cho 6 là 6s và 12s.\n'
+        'Bước 3: Trong khoảng từ 1 đến 12 giây (“from second 1 through second 12”), các mốc chia hết cho 6 là 6s và 12s.\n'
         'Đáp án: 6s and 12s.',
         [{'route': 'english-lesson/EN06T06/2', 'note': 'Kết nối bài nghe chu kỳ với BCNN'}, {'route': 'learn/G06T04/1', 'note': 'Bài toán chu kỳ gặp lại bằng BCNN (Toán 6)'}]
     ),

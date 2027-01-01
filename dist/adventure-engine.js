@@ -56,7 +56,7 @@ export function evaluateAdventureTask(t,v) {
  if(t.empirical){
   if(v.log.length===0)return {ok:false,msg:'Chưa có dữ liệu. Hãy rút ít nhất một lượt trước khi tính tỉ số.'};
   const green=v.log.filter(c=>c==='X').length;
-  return v.green===green&&v.total===v.log.length?{ok:true,msg:`Đúng với nhật ký này: ${green}/${v.log.length} lượt xanh. Tỉ lệ đã quan sát không bảo đảm màu lượt tới.`}:{ok:false,msg:'Đối chiếu lại từng thẻ: tử là số xanh, mẫu là tổng lượt đã rút.'};
+  return v.green===green&&v.total===v.log.length?{ok:true,msg:`Đúng với nhật ký này: ${green}/${v.log.length} lượt xanh. Tỉ lệ đã quan sát không bảo đảm màu lượt tới.`}:{ok:false,msg:'Đếm tất cả các lượt để tìm mẫu số. Chỉ đếm các thẻ xanh để tìm tử số. Lượt nào rút thẻ vàng vẫn được tính vào tổng.'};
  }
  let ok=true;
  for(const [key,want] of Object.entries(t.expected)){
@@ -71,24 +71,45 @@ export function evaluateAdventureTask(t,v) {
  if(ok)return {ok:true,msg:'Khớp rồi! Hình và các dữ kiện đã cùng đáp ứng yêu cầu.'};
  if(t.kind==='bike'){
   const minutes=144/v.speed;
-  if(v.minutes===minutes)return {ok:false,mathCorrect:true,msg:'Em tính đúng thời gian với vận tốc này. Chuyến mô phỏng vẫn tới sau mốc 17:00; hãy thử phương án khác.'};
-  return {ok:false,msg:'Thời gian và vận tốc đang chọn chưa khớp với quãng đường 2,4 km. Kiểm tra đổi giờ sang phút.'};
+  if(v.minutes===minutes)return {ok:false,mathCorrect:true,msg:'Em tính đúng thời gian. Từ 16 giờ 45 đến 17 giờ có 15 phút. Muốn đến sớm hơn, em cần đi trong chưa đầy 15 phút.'};
+  return {ok:false,msg:'Lấy 2,4 km chia cho vận tốc để tìm thời gian tính bằng giờ. Nhân kết quả với 60 để đổi sang phút rồi so với thời gian em đã chọn.'};
  }
  if(t.selection==='sum'){
   const sum=v.selected.reduce((s,i)=>s+t.items[i],0);
-  return {ok:false,msg:`Lượng đang đặt ${sum} ${t.unit||''}: ${sum<t.target?'còn thiếu':sum>t.target?'đang thừa':'hãy kiểm tra số vật được dùng'}. Quan sát độ lệch trên hình rồi chỉnh lại.`};
+  const diff=Math.abs(t.target-sum),unit=t.unit||'';
+  const quantity=n=>unit==='phần tám kg'?`${n}/8 kg`:`${n.toLocaleString('vi-VN')} ${unit}`.trim();
+  if(!diff)return {ok:false,msg:`Đã đủ ${quantity(sum)}. Em đang dùng ${v.selected.length} thanh gỗ. Hãy ghép lại bằng đúng ${t.count} thanh.`};
+  return {ok:false,msg:`Em đã chọn ${quantity(sum)}, ${sum<t.target?'còn thiếu':'thừa'} ${quantity(diff)}. ${sum<t.target?'Thử thêm hoặc đổi sang phần lớn hơn.':'Thử bỏ bớt hoặc đổi sang phần nhỏ hơn.'}`};
  }
+ if(t.kind==='primes'){
+  const extra=v.selected.find(n=>!t.expected.selected.includes(n));
+  if(extra===1)return {ok:false,msg:'Số 1 chỉ có một ước dương là chính nó. Một số nguyên tố phải có đúng hai ước dương.'};
+  if(extra){
+   const divisor=t.items.find(n=>n>1&&extra%n===0);
+   return {ok:false,msg:`Xét thẻ ${extra}. Ta có ${extra} = ${divisor} × ${extra/divisor}. Ngoài 1 và chính nó, số này còn chia hết cho ${divisor}.`};
+  }
+  return {ok:false,msg:'Còn thiếu thẻ. Xem lại các số chưa chọn, bắt đầu từ 2. Số nào chỉ chia hết cho 1 và chính nó?'};
+ }
+ if(t.kind==='venn'){
+  const i=t.expected.regions.findIndex((region,j)=>region!==v.regions[j]);
+  return {ok:false,msg:`Tìm tên ${t.cards[i]} trong từng danh sách. Có tên ở cả hai đội thì đặt vào phần giao nhau. Không có ở đội nào thì đặt ngoài cả hai vòng.`};
+ }
+ if(t.selection==='count')return {ok:false,msg:t.kind==='world-count'?`Em đã nhặt ${v.selected.length} hạt. Nhìn trên cỏ xem còn hạt nào nhé.`:`Em đã chọn ${v.selected.length} trong ${t.total} lát. Mỗi phần tư chiếc bánh có mấy lát? Hãy lấy ba phần như vậy.`};
  const messages={
-  triangle:'Chân H chưa tạo đường vuông góc với đường chứa AB. Chiều cao có thể nằm ngoài đoạn đáy.',
+  triangle:'Từ C, nhìn thẳng xuống đường kẻ ngang qua A và B. Điểm H phải nằm ngay dưới C. Em có thể kéo H sang trái A.',
   symmetry:'Ảnh còn thiếu hoặc thừa ô. Đối chiếu từng ô gốc theo đúng kiểu gấp trục hoặc quay quanh tâm.',
-  venn:'Có thẻ chưa ở đúng vùng. Người thuộc cả hai đội chỉ đặt một lần ở vùng giao.',
   expression:'Vẫn còn nhóm chưa được tính. Kiểm tra các nhánh trong ngoặc trước.',
-  primes:'Bộ thẻ còn thiếu hoặc thừa số. Số nguyên tố có đúng hai ước dương; 1 không phải nguyên tố.',
   segment:'Hãy xem đủ ba cách: đoạn, tia và đường thẳng. Đường thẳng kéo dài cả hai phía.',
   box:'Kiểm tra mức mở hộp và những mặt cần chọn. Mặt bên khác với đáy và nắp.',
-  budget:'Số dư phải bằng quỹ trừ tổng chi. Khi thiếu tiền, vị trí nằm bên trái mốc 0.',
+  budget:'Đổi sang nghìn đồng rồi lấy 190 trừ 198. Quỹ ít hơn số đã chi nên em cần tìm một điểm bên trái số 0.',
  };
- return {ok:false,msg:messages[t.kind]||'Hình đang đặt chưa khớp dữ kiện mục tiêu. Kiểm tra từng nhãn, đơn vị và phần thiếu/thừa rồi thử lại.'};
+ if(messages[t.kind])return {ok:false,msg:messages[t.kind]};
+ const field=t.fields.find(f=>Object.hasOwn(t.expected,f.key)&&t.expected[f.key]!==v[f.key]);
+ if(field){
+  const value=field.labels?.[v[field.key]]??v[field.key];
+  return {ok:false,msg:`Xem lại ô “${field.label}”. Em đang chọn ${value}. Hãy so với hình hoặc mở gợi ý để thử lại.`};
+ }
+ return {ok:false,msg:'Em xem lại những phần đã chọn trên hình. Mở gợi ý để biết cần kiểm tra chỗ nào trước.'};
 }
 export function evaluateAdventureStage(stageId,st) {
  const stage=ADVENTURE_STAGES[stageId];
@@ -251,7 +272,7 @@ export function renderAdventureSession(grade,session,missionId){
   const next=chapters[m.chapter];
   return `<div class="adv-shell adv-theme-${m.theme}">${top}${warn}<section class="adv-victory-card"><span class="adv-entry-pill">HOÀN THÀNH CHƯƠNG ${m.chapter}</span>${renderMamPlantSvg(5)}<h1>Cây Mầm đã nở hoa!</h1><p>${esc(m.ending)}</p><p>${count}/${m.stages.length} chặng hoàn thành. Huy hiệu hành trình không quy đổi thành điểm hoặc chứng nhận thành thạo.</p><div class="adv-btn-row">${next?`<a class="button" href="${missionLink(next)}">Sang Chương ${next.chapter} →</a>`:`<strong>${esc(m.rewardBadge)}</strong>`}${advButton('Chơi lại chương','replay-mission')}</div><div class="adv-recap-grid">${m.stages.map(s=>`<a class="adv-recap-item" data-adv-lesson href="#${s.lessonRef}">${esc(s.title)} · Học kỹ hơn →</a>`).join('')}</div></section></div>`;
  }
- return `<div class="adv-shell adv-theme-${m.theme}">${top}${warn}${old?'<p class="adv-legacy-note">Huy hiệu Pilot cũ vẫn được giữ. Chương này có thêm bước mới để khám phá.</p>':''}<section class="adv-hud"><div class="adv-hud-text"><span class="adv-entry-pill">${m.badge}</span><h1>${m.title}</h1><p>${esc(m.heroLine)}</p><div class="adv-stage-tabs" aria-label="Các chặng">${m.stages.map((s,i)=>advButton(`${session.cleared[i]?'✓ ':''}Chặng ${i+1}`,'goto-stage',i,i===session.stageIndex)).join('')}</div></div>${renderMamPlantSvg(Math.round(count/m.stages.length*5))}</section>${renderMapSvg(m,session.cleared,session.stageIndex)}<aside class="adv-story-intro"><b>Chuyện đang xảy ra</b><p>${esc(m.intro)}</p></aside><section class="adv-stage-card"><div class="adv-dialogue-bar"><span class="adv-avatar">${stage.speaker==='An'?'🧒':['Nếp','Rêu'].includes(stage.speaker)?'🤖':'🧑'}</span><div><small class="adv-stage-kicker">Chặng ${session.stageIndex+1} · ${esc(stage.title)}</small><p class="adv-dialogue-text"><b>${stage.speaker}:</b> “${esc(stage.dialogue)}”</p></div></div><div class="adv-step-heading"><strong>Bước ${st.part+1}/${stage.tasks.length}</strong><p>${esc(t.prompt)}</p></div><div class="adv-interaction ${stepDone?'is-solved':''}" ${stepDone?'inert':''}>${renderAdventureScene(t,v)}</div><div class="adv-btn-row">${!stepDone?advButton('Kiểm tra bước này','check')+advButton('Đặt lại bước này','reset-stage'):st.part<stage.tasks.length-1?advButton('Sang bước tiếp theo →','next-part'):session.stageIndex<m.stages.length-1?advButton('Sang chặng tiếp theo →','next-stage'):''}${allDone?advButton('Nhận huy hiệu và xem cây nở hoa','show-victory'):''}</div>${session.feedback?`<div class="adv-feedback ${session.feedback.ok?'is-ok':'is-try'}" role="status" aria-live="polite"><p>${esc(session.feedback.msg)}</p></div>`:stepDone?'<p class="adv-feedback is-ok" role="status">✓ Bước này đã hoàn thành và được lưu.</p>':''}${session.cleared[session.stageIndex]?`<aside class="adv-story-after"><b>Chuyện tiếp theo…</b><p>${esc(stage.after)}</p></aside>`:''}<div class="adv-help">${advButton(st.hints[st.part]===0?'Gợi ý quan sát':st.hints[st.part]===1?'Gợi ý cách tính':'Mở lời giải đối chiếu','hint')}${st.hints[st.part]>0?`<p>${esc(stage.hints[0])}</p>`:''}${st.hints[st.part]>1?`<p>${esc(stage.hints[1])}</p>`:''}${st.hints[st.part]>2?`<div class="adv-solution"><b>Lời giải cả chặng</b><p>${esc(stage.solution)}</p></div>`:''}${st.hints[st.part]===2&&!st.tried[st.part]?'<small>Thử nộp bước này trước khi mở lời giải.</small>':''}</div><div class="adv-btn-row">${stage.lessonLinks.map(({id,label})=>`<a data-adv-lesson href="#topic/${id}/theory">Học kỹ hơn · ${esc(label)} →</a>`).join('')}</div></section></div>`;
+ return `<div class="adv-shell adv-theme-${m.theme}">${top}${warn}${old?'<p class="adv-legacy-note">Em vẫn giữ huy hiệu đã nhận ở bản thử nghiệm. Chương này có thêm bước mới để khám phá.</p>':''}<section class="adv-hud"><div class="adv-hud-text"><span class="adv-entry-pill">${m.badge}</span><h1>${m.title}</h1><p>${esc(m.heroLine)}</p><div class="adv-stage-tabs" aria-label="Các chặng">${m.stages.map((s,i)=>advButton(`${session.cleared[i]?'✓ ':''}Chặng ${i+1}`,'goto-stage',i,i===session.stageIndex)).join('')}</div></div>${renderMamPlantSvg(Math.round(count/m.stages.length*5))}</section>${renderMapSvg(m,session.cleared,session.stageIndex)}<aside class="adv-story-intro"><b>Chuyện đang xảy ra</b><p>${esc(m.intro)}</p></aside><section class="adv-stage-card"><div class="adv-dialogue-bar"><span class="adv-avatar">${stage.speaker==='An'?'🧒':['Nếp','Rêu'].includes(stage.speaker)?'🤖':'🧑'}</span><div><small class="adv-stage-kicker">Chặng ${session.stageIndex+1} · ${esc(stage.title)}</small><p class="adv-dialogue-text"><b>${stage.speaker}:</b> “${esc(stage.dialogue)}”</p></div></div><div class="adv-step-heading"><strong>Bước ${st.part+1}/${stage.tasks.length}</strong><p>${esc(t.prompt)}</p></div><div class="adv-interaction ${stepDone?'is-solved':''}" ${stepDone?'inert':''}>${renderAdventureScene(t,v)}</div><div class="adv-btn-row">${!stepDone?advButton('Kiểm tra bước này','check')+advButton('Đặt lại bước này','reset-stage'):st.part<stage.tasks.length-1?advButton('Sang bước tiếp theo →','next-part'):session.stageIndex<m.stages.length-1?advButton('Sang chặng tiếp theo →','next-stage'):''}${allDone?advButton('Nhận huy hiệu và xem cây nở hoa','show-victory'):''}</div>${session.feedback?`<div class="adv-feedback ${session.feedback.ok?'is-ok':'is-try'}" role="status" aria-live="polite"><p>${esc(session.feedback.msg)}</p></div>`:stepDone?'<p class="adv-feedback is-ok" role="status">✓ Bước này đã hoàn thành và được lưu.</p>':''}${session.cleared[session.stageIndex]?`<aside class="adv-story-after"><b>Chuyện tiếp theo…</b><p>${esc(stage.after)}</p></aside>`:''}<div class="adv-help">${advButton(st.hints[st.part]===0?'Gợi ý quan sát':st.hints[st.part]===1?'Gợi ý cách tính':'Mở lời giải đối chiếu','hint')}${st.hints[st.part]>0?`<p>${esc(stage.hints[0])}</p>`:''}${st.hints[st.part]>1?`<p>${esc(stage.hints[1])}</p>`:''}${st.hints[st.part]>2?`<div class="adv-solution"><b>Lời giải cả chặng</b><p>${esc(stage.solution)}</p></div>`:''}${st.hints[st.part]===2&&!st.tried[st.part]?'<small>Thử nộp bước này trước khi mở lời giải.</small>':''}</div><div class="adv-btn-row">${stage.lessonLinks.map(({id,label})=>`<a data-adv-lesson href="#topic/${id}/theory">Học kỹ hơn · ${esc(label)} →</a>`).join('')}</div></section></div>`;
 }
 
 let audioCtx = null;

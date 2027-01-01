@@ -97,7 +97,7 @@ def svg(row):
  else:
   body=line(100,320,720,320)+line(380,390,380,80)
   pts=' '.join(f'{380+x*55},{320-(x*x-2)*28}' for x in [i/10 for i in range(-25,26)])
-  body+=f'<polyline points="{pts}" fill="none" stroke="#6e974f" stroke-width="4"/>'+text(690,350,'x')+text(400,90,'y')+text(80,420,'Ví dụ y=x²−2: dùng cấu trúc, không đoán từ hình.',19)
+  body+=f'<polyline points="{pts}" fill="none" stroke="#6e974f" stroke-width="4"/>'+text(690,350,'x')+text(400,90,'y')+text(80,420,'y = x² − 2. Thay x = 0 để tìm tung độ đỉnh.',19)
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470"><rect width="800" height="470" rx="20" fill="#fbfcf6"/>{text(30,40,title,22)}{body}</svg>'
 
 def register(row,uid,tier,k,qid):
@@ -119,8 +119,8 @@ for grade,rows in sorted(catalog.items()):
   methodKeys=list(dict.fromkeys(bank[q]['method'] for q in qs));special='calculus' if grade>=11 and row['family'] in ['derivative','optimization','integral','asymptote','limit'] else 'algebra' if grade>=8 and row['family'] in ['linear','quadratic','factor','rational','polynomial','identity','quadsign','logarithm','exponential'] else 'coordinate' if row['family'] in ['vector','line','plane','line3d','coordinatecircle','conic'] else 'sample' if grade>=6 and row['family'] in ['probability','conditional','statistics','combinations','binomial'] else None
   if special:methodKeys.insert(0,special)
   image=ASSETS/(uid+'.svg');image.write_text(svg(row),encoding='utf-8')
-  units[uid]=dict(id=uid,grade=grade,number=position+1,lessons=[dict(title='Khái niệm và cách nhìn',body=clean(row['body']),example=clean(row['example']),trap=clean(row['trap'])),dict(title='Chọn cách giải',body=exampleQ['prompt'],example=exampleQ['solution'],trap=clean(row['trap'])),dict(title='Vận dụng và tự kiểm',body=clean('Thử số đơn giản hoặc một hình cụ thể,ghi điều kiện trước khi tính. Kết quả phải thỏa lại đề gốc. '+row['trap']),example=bank[qs[8]]['prompt']+' → '+bank[qs[8]]['solution'],trap='Đáp số đúng ở một câu chưa chứng minh hiểu mọi tình huống. Có thể diễn đạt cách làm bằng lời hoặc hình,không bắt viết dài.')],methods=methodKeys,image='assets/math-grades/'+image.name,imageAlt='Hình minh họa khái niệm,không phải dữ kiện câu hỏi: '+clean(row['title']),practice=qs,checks=[[register(row,uid,l,3+3*v+j,f'{uid}-K{v+1}-{j+1}') for j,l in enumerate(['C','C','C','V','V','N'])] for v in range(3)],recalls=[[register(row,uid,l,12+3*v+j,f'{uid}-R{v+1}-{j+1}') for j,l in enumerate(['C','V','C'])] for v in range(3)])
-  m=dict(id=uid,grade=grade,number=position+1,week=str(week) if week==end else f'{week}–{end}',end=end,title=row['title'],goal=clean(row['body']),prereq='Ôn tiền đề của topic trước;được mở mục này theo nền thực tế,không bắt hoàn thành mức khó.');mods.append(m);meta.append(m)
+  units[uid]=dict(id=uid,grade=grade,number=position+1,lessons=[dict(title='Khái niệm và cách nhìn',body=clean(row['body']),example=clean(row['example']),trap=clean(row['trap'])),dict(title='Chọn cách giải',body=exampleQ['prompt'],example=exampleQ['solution'],trap=clean(row['trap'])),dict(title='Vận dụng và tự kiểm',body=clean('Thử số đơn giản hoặc một hình cụ thể,ghi điều kiện trước khi tính. Kết quả phải thỏa lại đề gốc. '+row['trap']),example=bank[qs[8]]['prompt']+' → '+bank[qs[8]]['solution'],trap='Đáp số đúng ở một câu chưa chứng minh hiểu mọi tình huống. Có thể diễn đạt cách làm bằng lời hoặc hình,không bắt viết dài.')],methods=methodKeys,image='assets/math-grades/'+image.name,imageAlt='Minh họa cho bài '+clean(row['title']),practice=qs,checks=[[register(row,uid,l,3+3*v+j,f'{uid}-K{v+1}-{j+1}') for j,l in enumerate(['C','C','C','V','V','N'])] for v in range(3)],recalls=[[register(row,uid,l,12+3*v+j,f'{uid}-R{v+1}-{j+1}') for j,l in enumerate(['C','V','C'])] for v in range(3)])
+  m=dict(id=uid,grade=grade,number=position+1,week=str(week) if week==end else f'{week}–{end}',end=end,title=row['title'],goal=clean(row['body']),prereq='Em có thể học phần này ngay. Nếu thấy khó, hãy xem lại ví dụ ở chủ đề trước.');mods.append(m);meta.append(m)
  meta.sort(key=lambda m:m['number'])
  gids=[]
  for ri,w in enumerate([9,18,27,35]):
@@ -190,6 +190,8 @@ apply_deep_grade123(units, ASSETS, title_map)
 apply_deep_grade56(units, ASSETS, title_map)
 apply_deep_grade789(units, ASSETS, title_map)
 apply_deep_grade101112(units, ASSETS, title_map)
+from reading_figures import write_readings
+write_readings(units, ASSETS)
 repair_tiers(bank)
 add_workshops(units, bank)
 diversify_sets(units, reviews, bank)

@@ -648,7 +648,7 @@ GRADE8_LESSONS = {
             'Bước 1: ĐKXĐ: x² − x ≠ 0 ⇔ x(x − 1) ≠ 0 ⇔ x ≠ 0 và x ≠ 1.\n'
             'Bước 2: Phân tích tử và mẫu: A = [(x − 1)(x + 1)] / [x(x − 1)].\n'
             'Bước 3: Chia cả tử và mẫu cho (x − 1) ≠ 0: A = (x + 1)/x (với x ≠ 0, x ≠ 1).',
-            'Lỗi hay sai: Rút gọn thẳng số hạng trong tổng (ví dụ rút gọn (x + 2)/x thành 2 — SAI hoàn toàn, chỉ được rút gọn NHÂN TỬ chung!), hoặc quên giữ lại điều kiện x ≠ 1 sau khi rút gọn.'
+            'Chỉ chia cả tử và mẫu cho một nhân tử chung khác 0. Trong (x + 2)/x, em không thể gạch hai chữ x vì x chỉ là một số hạng của tổng ở tử. Trong ví dụ trên, sau khi rút gọn vẫn phải giữ x ≠ 0 và x ≠ 1 vì hai giá trị này làm mẫu ban đầu bằng 0.'
         ),
         (
             'Quy đồng mẫu thức & Cộng, trừ phân thức',
@@ -1282,7 +1282,7 @@ GRADE9_LESSONS = {
             'Định lí Viète: Nếu phương trình ax² + bx + c = 0 (a ≠ 0) CÓ NGHIỆM (tức Δ ≥ 0) thì tổng và tích hai nghiệm là:\n'
             '• S = x₁ + x₂ = −b / a\n'
             '• P = x₁ · x₂ = c / a\n'
-            'Hai mẹo nhẩm nghiệm siêu nhanh:\n'
+            'Hai cách nhẩm nghiệm có thể kiểm tra bằng phép thế:\n'
             '• Nếu a + b + c = 0 ⇒ x₁ = 1; x₂ = c / a.\n'
             '• Nếu a − b + c = 0 ⇒ x₁ = −1; x₂ = −c / a.',
             'Ví dụ: Không giải phương trình 2x² − 7x + 3 = 0, hãy tính S = x₁ + x₂, P = x₁x₂ và A = x₁² + x₂².\n'
@@ -1295,7 +1295,7 @@ GRADE9_LESSONS = {
             'Tìm hai số khi biết tổng S và tích P',
             'Định lí đảo Viète: Nếu hai số u, v có tổng u + v = S và tích u · v = P (với điều kiện S² − 4P ≥ 0) thì u và v là hai nghiệm của phương trình:\n'
             '• X² − SX + P = 0.\n'
-            'Ứng dụng cực mạnh trong bài toán tìm kích thước hình chữ nhật khi biết chu vi (suy ra nửa chu vi S) và diện tích (P).',
+            'Áp dụng vào bài toán tìm kích thước hình chữ nhật khi biết chu vi (suy ra nửa chu vi S) và diện tích (P).',
             'Ví dụ: Một khu vườn hình chữ nhật có chu vi 28 m và diện tích 48 m². Tìm hai kích thước của vườn.\n'
             'Bước 1: Nửa chu vi (tổng dài và rộng) S = 28 : 2 = 14 (m); tích P = 48 (m²).\n'
             'Bước 2: Hai kích thước là nghiệm của phương trình X² − 14X + 48 = 0.\n'
@@ -1664,7 +1664,7 @@ def custom_math_svg(uid, title):
             '<text x="562" y="318" font-family="Arial,sans-serif" font-size="16" fill="#1d4436">1 cạnh &amp; 2 góc KỀ cạnh</text>'
 
             '<rect x="35" y="365" width="730" height="72" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>'
-            '<text x="62" y="408" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#c85a32">Lưu ý: Phải viết ĐÚNG thứ tự đỉnh tương ứng (ΔABC = ΔDEF) và KHÔNG có trường hợp c.c.g!</text>'
+            '<text x="62" y="408" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#c85a32">Viết ΔABC = ΔDEF khi A ứng với D, B ứng với E và C ứng với F.</text>'
         )
         return _svg_wrap(title, body)
 

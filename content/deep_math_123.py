@@ -143,7 +143,7 @@ GRADE1_LESSONS = {
             'Bước 1: Tính từ trái sang phải: 10 − 4 = 6.\n'
             'Bước 2: Lấy 6 cộng tiếp 2: 6 + 2 = 8.\n'
             'Kết luận: 10 − 4 + 2 = 8.',
-            'Lỗi hay sai: Tính 4 + 2 = 6 trước rồi lấy 10 − 6 = 4 (sai hoàn toàn vì làm từ phải sang trái).'
+            'Trong 10 − 4 + 2, em bớt 4 trước rồi thêm 2. Nếu gộp 4 và 2 rồi bớt cả 6, em đã bớt cả phần cần thêm.'
         ),
     ],
     'G01T05': [
@@ -276,7 +276,7 @@ GRADE1_LESSONS = {
             'Ví dụ: Tính 12 − 7 và 16 − 9.\n'
             'Bước 1: 12 − 7 = 12 − 2 − 5 = 10 − 5 = 5.\n'
             'Bước 2: 16 − 9 = 16 − 6 − 3 = 10 − 3 = 7.',
-            'Lỗi hay sai: Lấy chữ số lớn trừ chữ số nhỏ bất chấp thứ tự (nhìn 12 − 7 lại tính 7 − 2 = 5 rồi viết thành 15 — sai hoàn toàn!).'
+            'Khi tính 16 − 9, em tách 9 thành 6 và 3. Bớt 6 để còn 10, rồi bớt tiếp 3 để còn 7. Em thử cộng lại 7 + 9 xem có được 16 không?'
         ),
         (
             'Bài toán bớt đi & So sánh hơn kém trong phạm vi 20',
@@ -696,7 +696,7 @@ GRADE2_LESSONS = {
             '• Muốn tìm SỐ BỊ TRỪ (đứng trước dấu −): lấy HIỆU CỘNG SỐ TRỪ.\n'
             '• Muốn tìm SỐ TRỪ (đứng sau dấu −): lấy SỐ BỊ TRỪ TRỪ ĐI HIỆU.',
             'Ví dụ: Tìm □ trong hai câu: (a) □ − 15 = 28 và (b) 50 − □ = 19.\n'
-            'Bước 1: Ở câu (a), □ là số bị trừ (số lớn nhất) → □ = 28 + 15 = 43.\n'
+            'Bước 1: Ở câu (a), □ là số bị trừ (đứng trước dấu trừ) → □ = 28 + 15 = 43.\n'
             'Bước 2: Ở câu (b), □ là số trừ → □ = 50 − 19 = 31.\n'
             'Kiểm tra: 43 − 15 = 28 và 50 − 31 = 19 (đều đúng!).',
             'Lỗi hay sai: Nhầm lẫn hai công thức nên lấy 28 − 15 = 13 cho câu (a). Hãy nhớ: số đứng TRƯỚC dấu trừ phải lớn hơn hiệu!'
@@ -947,9 +947,9 @@ GRADE3_LESSONS = {
         ),
         (
             'Làm tròn số đến hàng chục, trăm, nghìn, chục nghìn',
-            'Quy tắc làm tròn số 2 bước cực dễ:\n'
-            '• Bước 1: Khoanh tròn chữ số ở HÀNG CẦN LÀM TRÒN, rồi nhìn chữ số NGAY BÊN PHẢI nó.\n'
-            '• Bước 2: Nếu chữ số bên phải là 0, 1, 2, 3, 4 → GIỮ NGUYÊN hàng làm tròn (làm tròn xuống). Nếu là 5, 6, 7, 8, 9 → CỘNG THÊM 1 vào hàng làm tròn (làm tròn lên). Đổi tất cả các chữ số bên phải thành 0.',
+            'Muốn làm tròn, em cần nhìn hai chữ số đứng cạnh nhau.\n'
+            '• Bước 1: Khoanh chữ số ở hàng cần làm tròn. Nhìn chữ số ngay bên phải vòng tròn.\n'
+            '• Bước 2: Nếu chữ số vừa nhìn nhỏ hơn 5, giữ nguyên chữ số đã khoanh. Nếu là 5 hoặc lớn hơn, cộng thêm 1 vào hàng đã khoanh. Viết 0 vào tất cả các hàng bên phải.',
             'Ví dụ: Làm tròn số 34 567 đến hàng trăm và đến hàng nghìn.\n'
             'Bước 1 (đến hàng trăm): Chữ số hàng trăm là 5, bên phải là 6 (≥ 5) → làm tròn lên: 34 600.\n'
             'Bước 2 (đến hàng nghìn): Chữ số hàng nghìn là 4, bên phải là 5 (≥ 5) → làm tròn lên: 35 000.',
@@ -1030,7 +1030,7 @@ GRADE3_LESSONS = {
             'Phép chia hết và phép chia có dư',
             'Trong phép chia số tự nhiên:\n'
             '• Phép chia hết có số dư bằng 0.\n'
-            '• Phép chia có dư thỏa mãn 2 quy tắc vàng:\n'
+            '• Phép chia có dư thỏa mãn 2 quy tắc:\n'
             '  1) SỐ DƯ LUÔN BÉ HƠN SỐ CHIA (0 < số dư < số chia).\n'
             '  2) Số bị chia = Thương × Số chia + Số dư.',
             'Ví dụ: Thực hiện phép chia 29 : 4 và kiểm tra lại.\n'
@@ -1360,7 +1360,7 @@ GRADE3_LESSONS = {
             'Trong một hình tròn tâm O:\n'
             '• BÁN KÍNH (r): đoạn thẳng nối từ tâm O đến một điểm bất kỳ trên đường tròn. Mọi bán kính đều DÀI BẰNG NHAU.\n'
             '• ĐƯỜNG KÍNH (d): đoạn thẳng đi QUA TÂM O và nối hai điểm trên đường tròn.\n'
-            '• Công thức vàng: Đường kính gấp 2 lần bán kính (d = r × 2; r = d : 2).',
+            '• Công thức: Đường kính gấp 2 lần bán kính (d = r × 2; r = d : 2).',
             'Ví dụ: Một hình tròn tâm O có bán kính OA = 4 cm. Tính độ dài đường kính AB.\n'
             'Bước 1: Đường kính gấp 2 lần bán kính.\n'
             'Bước 2: AB = 4 × 2 = 8 (cm). (Lưu ý O chính là trung điểm của đường kính AB).',
@@ -1423,7 +1423,7 @@ def custom_math_svg(uid, title):
             '<text x="68" y="248" font-family="Arial,sans-serif" font-size="15" fill="#466357">4 cạnh bằng nhau</text>'
             '<rect x="235" y="102" width="155" height="96" fill="#f7efdd" stroke="#c85a32" stroke-width="3"/>'
             '<text x="246" y="226" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4436">Hình chữ nhật</text>'
-            '<text x="246" y="248" font-family="Arial,sans-serif" font-size="15" fill="#466357">2 dài, 2 ngắn</text>'
+            '<text x="246" y="248" font-family="Arial,sans-serif" font-size="15" fill="#466357">4 góc vuông</text>'
             '<polygon points="495,88 430,198 560,198" fill="#e2efd4" stroke="#2f664b" stroke-width="3"/>'
             '<text x="438" y="226" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4436">Hình tam giác</text>'
             '<text x="452" y="248" font-family="Arial,sans-serif" font-size="15" fill="#466357">3 cạnh, 3 góc</text>'
@@ -1612,6 +1612,8 @@ def custom_math_svg(uid, title):
         return _svg_wrap(title, body)
 
     if uid == 'G03T11':
+        import math
+        ticks = ''.join(f'<circle cx="{220+118*math.sin(i*math.pi/30):.2f}" cy="{240-118*math.cos(i*math.pi/30):.2f}" r="{3 if i%5==0 else 1.3}" fill="#477659"/>' for i in range(60))
         body = (
             # Clock with Roman numerals showing 6:42
             '<circle cx="220" cy="240" r="128" fill="#ffffff" stroke="#2f664b" stroke-width="4"/>'
@@ -1619,11 +1621,12 @@ def custom_math_svg(uid, title):
             '<text x="316" y="247" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1d4436">III</text>'
             '<text x="210" y="352" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#c85a32">VI</text>'
             '<text x="106" y="247" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1d4436">IX</text>'
-            '<text x="132" y="316" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#2f664b">VIII</text>'
-            '<text x="168" y="344" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#c85a32">VII</text>'
+            '<text x="118" y="300" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#2f664b">VIII</text>'
+            '<text x="158" y="338" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#c85a32">VII</text>'
+            + ticks +
             # Hour hand between 6 and 7, minute hand at 42 min (past VIII)
-            '<line x1="220" y1="240" x2="192" y2="306" stroke="#c85a32" stroke-width="6" stroke-linecap="round"/>'
-            '<line x1="220" y1="240" x2="128" y2="275" stroke="#2f664b" stroke-width="4" stroke-linecap="round"/>'
+            '<line x1="220" y1="240" x2="194" y2="307" stroke="#c85a32" stroke-width="6" stroke-linecap="round"/>'
+            '<line x1="220" y1="240" x2="127" y2="270" stroke="#2f664b" stroke-width="4" stroke-linecap="round"/>'
             '<circle cx="220" cy="240" r="7" fill="#1d4436"/>'
             '<text x="128" y="405" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1d4436">6 giờ 42 phút</text>'
             # Roman numeral rules card

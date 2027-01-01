@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
+import {reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
 import {allGrades} from './dist/all-grades-data.js';
 import {course} from './dist/course-data.js';
 import {answerCorrect,newState,makeDraft,submitDraft,validCourseState,unitEvidence} from './dist/course-core.js';
@@ -922,4 +922,73 @@ test('reader: each AI project has its own trial, self-check and answer',()=>{
   }
   assert.ok(g.projectCheck[1].endsWith('?'));
  }
+});
+
+
+test('all 283 diagrams pair a reading example with a distinct question and explanation',()=>{
+ const guides={...OVERVIEWS_G14,...OVERVIEWS_G79,...OVERVIEWS_G1012,...REASONING_RICH_ALL};
+ for(const u of [...Object.values(allGrades.units),...Object.values(englishCourse.units),...Object.values(course.units)])if(u.overview?.pilotLayout)guides[u.id]=u.overview;
+ assert.equal(Object.keys(guides).length,283);
+ for(const [id,g] of Object.entries(guides)){
+  assert.equal(g.check?.length,2,id);
+  const [question,reply]=g.check;
+  assert.ok(question.trim()&&reply.trim()&&g.imageWhy.trim(),id);
+  assert.notEqual(question,reply,id);assert.notEqual(g.imageWhy,reply,id);
+  assert.doesNotMatch(JSON.stringify(g),/ứng viên phản ví dụ vàng|90% các mệnh đề|hình biên/i,id);
+ }
+ const lesson=guides['LOG-6-1'];
+ assert.match(lesson.imageWhy,/bỏ qua 0/);assert.match(lesson.check[1],/1, 2 và 4/);
+ assert.deepEqual(lesson.comparisons.map(row=>row[1]),['Thử số 0','Thử số 1','Thử −2 và −3','Vẽ hai hình trên giấy ô vuông']);
+ const rectangles=lesson.comparisons[3][2];
+ for(const [width,height] of [[1,5],[2,4]]){
+  assert.ok(rectangles.includes(`${2*(width+height)} cm`));
+  assert.ok(rectangles.includes(`${width*height} cm²`));
+ }
+});
+
+test('all practice and review copies of the two simultaneous integer bounds retain both conditions',()=>{
+ const questions=Object.values(bank).filter(q=>q.family==='skill-G07T03-T');
+ assert.equal(questions.length,8);
+ const candidates=Array.from({length:15},(_,i)=>i-7).filter(x=>Math.abs(x-2)<=3&&Math.abs(x)<4);
+ assert.deepEqual(candidates,[-1,0,1,2,3]);
+ for(const q of questions){
+  assert.ok(q.prompt.includes('|x − 2| ≤ 3')&&q.prompt.includes('|x| < 4'),q.id);
+  assert.deepEqual(q.answers,[String(candidates.length)],q.id);
+  assert.ok(q.solution.includes('−1, 0, 1, 2, 3'),q.id);
+ }
+});
+
+test('review separates four statements without splitting decimal numbers, absolute values or altering marks',()=>{
+ const q=bank['EXIT12-TF-1'];const answers=q.answers.slice();
+ assert.equal(solutionText(q).split('\n').filter(line=>/^[abcd]\) /.test(line)).length,4);
+ const paper=OFFICIAL_PAPERS_UNI.find(x=>x.id==='UNI-THPT-2025');
+ const choice=paper.items[12],responses=[choice.options.find(option=>option!==choice.answers[0])];
+ const rows=reviewFields(choice,responses);
+ assert.equal(rows.length,4);assert.equal(rows[3].label,'Ý d');
+ assert.deepEqual(rows.map(r=>r.answer),['Đúng','Sai','Đúng','Đúng']);
+ assert.equal(answerCorrect(choice,responses),false);
+ assert.deepEqual(reviewFields(q,[]).map(row=>row.value),['','','','']);
+ assert.deepEqual(q.answers,answers);
+ assert.deepEqual(reviewFields({selfCheck:true},[]),[]);
+ const text='Với |x − 1| < 3.5, xét 2 | 4. '+ 'Ta kiểm tra lại bằng cách thay số. '.repeat(6);
+ const result=solutionText({id:'decimal',solution:text});
+ assert.ok(result.includes('|x − 1| < 3.5, xét 2 | 4.'));assert.equal(result.replaceAll('\n',' '),text);
+ assert.equal(reviewFields(bank['G01T02-V1'],['0','9'])[2].label,'Số lớn');
+});
+
+test('English 4 counts only paths that avoid (1,1) at every step',()=>{
+ const item=englishCourse.questions['EN04T06-T1'];
+ assert.match(item.prompt,/reach \(3,1\).*blocked square \(1,1\)/);
+ const validPaths=[];
+ function visit(x,y,steps){
+  if(x===1&&y===1)return;
+  if(x===3&&y===1)validPaths.push(steps);
+  if(x<3)visit(x+1,y,steps+'R');
+  if(y<1)visit(x,y+1,steps+'U');
+ }
+ visit(0,0,'');
+ assert.deepEqual(validPaths,['RRRU','RRUR']);
+ assert.ok(answerCorrect(item,[String(validPaths.length)]));
+ assert.equal(answerCorrect(item,['3']),false);
+ assert.match(item.solution,/bước 1 hoặc 2/);
 });

@@ -91,3 +91,29 @@ const essayMethods = {
 export function essayMethod(q) {
   return q.schoolExam && q.selfCheck ? essayMethods[q.id] || '' : '';
 }
+
+// Preserve equations, including decimal points, absolute values and divisibility bars.
+export function solutionText(q) {
+  const text = String(q.solution || '');
+  if (q.id.startsWith('EXIT12-TF-')) return text.replace(/ \| (?=[bcd]\) )/gu, '\n');
+  return text.split('\n').map(line => {
+    if (line.length < 145 || /^[•–-] /u.test(line)) return line;
+    return line.replace(/([.!?]) +(?=(?:Bước \d+|Vậy|Suy ra|Thay|Vì|Khi|Nếu|Ta có|Do đó|Từ đó|Sau đó|Đáp án|Kết luận|Cuối cùng|Áp dụng|Mặt khác|Trường hợp)\s|(?:Đáp án|Kết luận):)/gu, '$1\n');
+  }).join('\n');
+}
+
+// A four-part paper can store one choice (a sequence) or four separate answers.
+// These rows explain a submitted response only. Scoring is still per question.
+export function reviewFields(q, values) {
+  if (q.selfCheck) return [];
+  if (q.answers.length > 1) return q.answers.map((answer, i) => ({
+    label:q.labels?.[i] || `Ô ${i+1}`, answer, value:values[i] ?? ''
+  }));
+  const pattern = /^[ĐS](?:\s*-\s*[ĐS]){3}$/u;
+  if (!pattern.test(q.answers[0]) || !q.options?.every(option => pattern.test(option))) return [];
+  const selected = pattern.test(values[0]) ? values[0].split(/\s*-\s*/u) : [];
+  const word = code => code === 'Đ' ? 'Đúng' : code === 'S' ? 'Sai' : '';
+  return q.answers[0].split(/\s*-\s*/u).map((code,i) => ({
+    label:`Ý ${'abcd'[i]}`, answer:word(code), value:word(selected[i])
+  }));
+}

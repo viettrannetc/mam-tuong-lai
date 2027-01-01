@@ -148,3 +148,15 @@ test('adventure: legacy awards and academic storage survive reload and replay; m
   assert.ok(renderAdventureSession(6,s).includes('giữ nguyên bản cũ'));
  }
 }));
+
+
+test('adventure feedback points to a specific correction in the current attempt',()=>{
+ const tasks=Object.values(ADVENTURE_STAGES).flatMap(s=>s.tasks);
+ const feedback=(kind,v)=>evaluateAdventureTask(tasks.find(t=>t.kind===kind),v).msg;
+ assert.match(feedback('bridge',{selected:[0,1]}),/thiếu 50 cm/);
+ assert.match(feedback('bridge',{selected:[1,4]}),/thừa 20 cm/);
+ assert.match(feedback('primes',{selected:[1]}),/một ước/);
+ assert.match(feedback('primes',{selected:[2,9]}),/9 = 3 × 3/);
+ assert.match(feedback('venn',{regions:[1,1,1,2,0],card:0}),/Bình/);
+ assert.match(feedback('world-count',{selected:[2,4]}),/2 hạt/);
+});

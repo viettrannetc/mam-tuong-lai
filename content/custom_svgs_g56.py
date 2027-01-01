@@ -608,8 +608,8 @@ def custom_math_svg_extra(uid, title):
             '<text x="48" y="94" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Cộng &amp; Trừ số nguyên</text>'
             '<text x="48" y="124" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">• Cộng cùng dấu: cộng độ lớn, giữ dấu</text>'
             '<text x="62" y="146" font-family="Arial,sans-serif" font-size="14" fill="#466357">VD: (−4) + (−3) = −7</text>'
-            '<text x="48" y="174" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1e446b">• Cộng khác dấu: lớn − bé, theo dấu số lớn</text>'
-            '<text x="62" y="196" font-family="Arial,sans-serif" font-size="14" fill="#466357">VD: (−7) + 4 = −3</text>'
+            '<text x="48" y="174" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1e446b">• Trái dấu, giữ dấu của số xa 0 hơn.</text>'
+            '<text x="62" y="196" font-family="Arial,sans-serif" font-size="14" fill="#466357">(−7) + 4 = −(7 − 4) = −3. Hai số đối nhau có tổng 0.</text>'
             '<rect x="48" y="208" width="326" height="34" rx="8" fill="#ffffff" stroke="#477659" stroke-width="1.5"/>'
             '<text x="211" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4436">Trừ = Cộng số đối:  a − b = a + (−b)</text>'
             # Top-right: Multiply/Divide sign table
@@ -835,7 +835,7 @@ def custom_math_svg_extra(uid, title):
             '<text x="569" y="338" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#c85a32">Số ước lượng  ≈  N × P(A)</text>'
             '<text x="386" y="378" font-family="Arial,sans-serif" font-size="14" fill="#6f4b18">VD: 50 bóng có 2 hỏng ⇒ P = 2/50 = 0,04 (4%)</text>'
             '<text x="386" y="402" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4436">Lô 1 000 bóng ≈ 1 000 × 0,04 = 40 bóng hỏng</text>'
-            '<text x="386" y="428" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#a8431b">Lưu ý: Đây là con số DỰ BÁO, không chắc chắn 100%.</text>'
+            '<text x="386" y="428" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#a8431b">Kết quả thực tế có thể khác dự báo.</text>'
         )
         return _svg_wrap(title, body)
 

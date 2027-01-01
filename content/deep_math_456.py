@@ -65,7 +65,7 @@ GRADE5_LESSONS = {
             'Bước 1: Với 3/4, nhân cả tử và mẫu với 25 để có mẫu 100: 3/4 = 75/100 = 0,75.\n'
             'Bước 2: Với 7/100, mẫu có hai chữ số 0 nên phần thập phân có hai chữ số: 7/100 = 0,07.\n'
             'Bước 3: Ta có 0,75 = 0,750 = 0,7500 (nhưng 0,07 khác 0,7).',
-            'Lỗi hay sai: Bỏ nhầm chữ số 0 nằm GIỮA dấu phẩy và chữ số khác 0 (viết 0,07 = 0,7 là sai hoàn toàn; 0,7 lớn gấp 10 lần 0,07).'
+            'Lỗi hay sai: Bỏ nhầm chữ số 0 nằm GIỮA dấu phẩy và chữ số khác 0 (0,7 lớn gấp 10 lần 0,07).'
         ),
         (
             'Viết số đo độ dài, khối lượng dưới dạng số thập phân',
@@ -116,7 +116,7 @@ GRADE5_LESSONS = {
     'G05T04': [
         (
             'Đặt tính thẳng cột dấu phẩy khi cộng, trừ',
-            'Quy tắc vàng: Viết số này dưới số kia sao cho các chữ số cùng một hàng thẳng cột và HAI DẤU PHẨY THẲNG CỘT NHAU.\n'
+            'Quy tắc: Viết số này dưới số kia sao cho các chữ số cùng một hàng thẳng cột và HAI DẤU PHẨY THẲNG CỘT NHAU.\n'
             'Nếu một số có ít chữ số phần thập phân hơn (hoặc là số tự nhiên), viết thêm dấu phẩy và các chữ số 0 vào bên phải cho đều cột.\n'
             'Thực hiện cộng hoặc trừ như số tự nhiên, sau đó đặt dấu phẩy ở kết quả thẳng cột với các dấu phẩy trên.',
             'Ví dụ: Tính 12 − 4,75.\n'
@@ -602,7 +602,7 @@ GRADE6_LESSONS = {
             'Bước 1: Chia hai vế cho 2: 3ˣ⁺¹ = 54 : 2 = 27.\n'
             'Bước 2: Đưa 27 về cơ số 3: 27 = 3³.\n'
             'Bước 3: Suy ra x + 1 = 3 ⇒ x = 2. Kiểm tra: 2 × 3³ = 2 × 27 = 54 (đúng).',
-            'Lỗi hay sai: Nhân 2 × 3 thành 6ˣ⁺¹ = 54 (sai hoàn toàn vì lũy thừa phải tính trước phép nhân!).'
+            'Lỗi hay sai: Nhân 2 × 3 thành 6ˣ⁺¹ = 54 (em cần tính lũy thừa trước phép nhân).'
         ),
     ],
     'G06T03': [
@@ -777,7 +777,7 @@ GRADE6_LESSONS = {
             'Hai bài toán cơ bản về phân số',
             '• Bài toán 1 (Tìm giá trị phân số m/n của số a): lấy a × (m/n).\n'
             '• Bài toán 2 (Tìm một số biết m/n của nó bằng b): lấy b : (m/n) = b × (n/m).\n'
-            'Cách không bao giờ nhầm: Đọc xem số đã cho là TOÀN THỂ (dùng nhân) hay là MỘT PHẦN (dùng chia).',
+            'Nếu biết cả số lượng, em nhân với phân số để tìm phần cần lấy. Nếu đã biết phần đó, em chia cho phân số tương ứng để tìm lại cả số lượng.',
             'Ví dụ: Biết 3/5 quãng đường AB dài 24 km. Tính độ dài quãng đường AB.\n'
             'Bước 1: 24 km là một phần (3/5), cần tìm toàn thể AB → dùng phép chia.\n'
             'Bước 2: AB = 24 : 3/5 = 24 × 5/3 = 40 (km).\n'
@@ -846,7 +846,7 @@ GRADE6_LESSONS = {
         ),
         (
             'Bài toán lát gạch nền nhà & làm hàng rào thực tế',
-            'Quy trình 3 bước không bao giờ sai cho bài toán lát gạch:\n'
+            'Để tính số viên gạch, ta cần biết diện tích nền và diện tích một viên gạch.\n'
             '• Bước 1: Đổi chiều dài, chiều rộng căn phòng và cạnh viên gạch về CÙNG MỘT ĐƠN VỊ (thường đổi hết ra cm hoặc dm).\n'
             '• Bước 2: Tính diện tích nền phòng (S_nền) và diện tích 1 viên gạch (S_gạch).\n'
             '• Bước 3: Số viên gạch = S_nền : S_gạch. (Nếu hỏi tiền mua gạch: lấy Số viên × giá 1 viên).\n'
@@ -882,7 +882,7 @@ GRADE6_LESSONS = {
             'Ví dụ: Phân biệt tam giác đều và lục giác đều về tính đối xứng.\n'
             'Bước 1: Tam giác đều quay 180° thì đỉnh trên chúc xuống dưới → KHÔNG có tâm đối xứng (chỉ có 3 trục đối xứng).\n'
             'Bước 2: Lục giác đều quay 180° vẫn trùng khít → có CẢ tâm đối xứng VÀ 6 trục đối xứng.',
-            'Lỗi hay sai: Nghĩ hình nào có trục đối xứng thì chắc chắn có tâm đối xứng (tam giác đều và hình thang cân là phản ví dụ kinh điển!).'
+            'Lỗi hay sai: Nghĩ hình nào có trục đối xứng thì chắc chắn có tâm đối xứng (tam giác đều và hình thang cân là hai ví dụ).'
         ),
         (
             'Ứng dụng đối xứng trong thực tế & Chữ cái',
@@ -1243,7 +1243,7 @@ def custom_math_svg(uid, title):
             '<text x="48" y="230" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#1d4436">8 m</text>'
             '<text x="292" y="276" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#c85a32">Khuyết 4×3</text>'
             '<rect x="445" y="110" width="315" height="240" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>'
-            '<text x="468" y="148" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#1d4436">Hai cách tính diện tích</text>'
+            '<text x="468" y="148" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#1d4436">Diện tích và chu vi</text>'
             '<text x="468" y="188" font-family="Arial,sans-serif" font-size="18" fill="#2f664b">1) Trừ phần khuyết:</text>'
             '<text x="468" y="216" font-family="Arial,sans-serif" font-size="18" fill="#2f664b">   S = 12 × 8 − 4 × 3 = 84 m²</text>'
             '<text x="468" y="262" font-family="Arial,sans-serif" font-size="18" fill="#8a5a1e">2) Chu vi theo đường bao:</text>'

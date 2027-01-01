@@ -19,7 +19,7 @@ export const UNI_TRACKS_12 = [
   years: [2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007, 2006, 2005],
   coverage: [
    {status: 'full', label: '✓ Chấm tự động', topic: 'Tổ hợp – Xác suất, Nhị thức Newton, Diện tích hình phẳng hữu tỉ, Số phức mô-đun, GTNN/GTLN & tham số hữu tỉ', links: [{label: 'Toán 10 · Nhị thức Newton', route: 'topic/G10T11/theory'}, {label: 'Toán 12 · Ứng dụng Tích phân', route: 'topic/G12T10/theory'}]},
-   {status: 'partial', label: '◐ Tự luận Rubric 4 bước', topic: 'Khảo sát đồ thị, PT lượng giác, Hệ/BPT căn thức, Tích phân, Hình học không gian, Oxy/Oxyz & Bất đẳng thức', links: [{label: 'Toán 11 · PT Lượng giác', route: 'topic/G11T02/theory'}, {label: 'Toán 12 · Tích phân', route: 'topic/G12T09/theory'}]},
+   {status: 'partial', label: '◐ Tự luận có 4 bước tự chấm', topic: 'Khảo sát đồ thị, PT lượng giác, Hệ/BPT căn thức, Tích phân, Hình học không gian, Oxy/Oxyz & Bất đẳng thức', links: [{label: 'Toán 11 · PT Lượng giác', route: 'topic/G11T02/theory'}, {label: 'Toán 12 · Tích phân', route: 'topic/G12T09/theory'}]},
    {status: 'gap', label: '○ Ngoài phạm vi Mầm', topic: 'Môn Vật lý và Hóa học của tổ hợp Khối A', links: []},
   ],
  },
@@ -31,7 +31,7 @@ export const UNI_TRACKS_12 = [
   years: [2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007, 2006, 2005],
   coverage: [
    {status: 'full', label: '✓ Chấm tự động', topic: 'Phương trình tổ hợp C(n,k), Xác suất thực tế chọn mẫu, Cực trị & Nhị thức Newton, Số phức', links: [{label: 'Toán 10 · Tổ hợp & Xác suất', route: 'topic/G10T13/theory'}, {label: 'Toán 12 · Cực trị & Max–Min', route: 'topic/G12T02/theory'}]},
-   {status: 'partial', label: '◐ Tự luận Rubric 4 bước', topic: 'Khảo sát hàm số, PT lượng giác, Tích phân đổi biến/từng phần, Hình học không gian & Oxy/Oxyz', links: [{label: 'Toán 12 · Tích phân', route: 'topic/G12T09/theory'}]},
+   {status: 'partial', label: '◐ Tự luận có 4 bước tự chấm', topic: 'Khảo sát hàm số, PT lượng giác, Tích phân đổi biến/từng phần, Hình học không gian & Oxy/Oxyz', links: [{label: 'Toán 12 · Tích phân', route: 'topic/G12T09/theory'}]},
    {status: 'gap', label: '○ Ngoài phạm vi Mầm', topic: 'Môn Hóa học và Sinh học của tổ hợp Khối B', links: []},
   ],
  },
@@ -43,7 +43,7 @@ export const UNI_TRACKS_12 = [
   years: [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015],
   coverage: [
    {status: 'full', label: '✓ Phủ sát GDPT 2018', topic: 'Nguyên hàm–Tích phân, Oxyz, Mũ–Logarit, Cấp số, Xác suất có điều kiện/Bayes & Thống kê tứ phân vị ghép nhóm (2025)', links: [{label: 'Toán 12 · Oxyz & Đường thẳng', route: 'topic/G12T07/theory'}, {label: 'Toán 11 · Tứ phân vị ghép nhóm', route: 'topic/G11T14/theory'}]},
-   {status: 'partial', label: '◐ Tự luận Rubric 4 bước', topic: 'Câu Khảo sát đồ thị, Tích phân, Hình không gian & Bất đẳng thức tự luận các năm 2015–2016', links: [{label: 'Toán 12 · Khảo sát hàm số', route: 'topic/G12T04/theory'}]},
+   {status: 'partial', label: '◐ Tự luận có 4 bước tự chấm', topic: 'Câu Khảo sát đồ thị, Tích phân, Hình không gian & Bất đẳng thức tự luận các năm 2015–2016', links: [{label: 'Toán 12 · Khảo sát hàm số', route: 'topic/G12T04/theory'}]},
    {status: 'gap', label: '○ Lưu ý CT mới 2018', topic: 'Chuyên đề Số phức đã rút khỏi đề TN THPT từ năm 2025 (vẫn giữ đầy đủ trong đề 2009–2024 để tham khảo)', links: []},
   ],
  },

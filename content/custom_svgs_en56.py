@@ -227,7 +227,7 @@ def custom_english_svg(uid, title):
             '<text x="48" y="96" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Bảng loại trừ 3×3 (✓ Chọn / ✗ Loại)</text>'
             + ''.join(grid_svg) +
             '<rect x="50" y="314" width="332" height="114" rx="10" fill="#edf5e3"/>'
-            '<text x="64" y="340" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4436">Cách giải bảng loại trừ siêu nhanh:</text>'
+            '<text x="64" y="340" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4436">Cách đọc bảng loại trừ</text>'
             '<text x="64" y="366" font-family="Arial,sans-serif" font-size="13" fill="#2f664b">1) Đọc manh mối phủ định ("not Red") → điền ✗.</text>'
             '<text x="64" y="390" font-family="Arial,sans-serif" font-size="13" fill="#2f664b">2) Hàng/cột còn 1 ô trống → điền ✓ ngay.</text>'
             '<text x="64" y="414" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#c85a32">3) Có 1 dấu ✓ → gạch ✗ cả HÀNG và CỘT đó!</text>'

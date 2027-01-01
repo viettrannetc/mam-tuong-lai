@@ -7,8 +7,9 @@ export const OVERVIEWS_G1012 = {
   // =========================================================================
   'G10T01': {
     pilotLayout: true,
-    coreIdea: 'Mệnh đề, tập hợp và khoảng số thực là “ngôn ngữ chuẩn” của toàn bộ Toán THPT: mọi điều kiện xác định, tập nghiệm hay lập luận chứng minh đều phải diễn đạt không mập mờ. Trong đề TN THPT 2025 (đặc biệt câu Đúng/Sai) và ĐGNL, chỉ cần đảo sai một dấu ngoặc vuông/tròn hoặc phủ định nhầm lượng từ ∀/∃ là mất trọn điểm.',
-    imageWhy: 'Hình minh họa Mệnh đề, tập hợp và khoảng đặt biểu đồ Ven cạnh trục số để em nhìn thấy ngay phép giao, hợp, hiệu không phải ký hiệu trừu tượng mà là vùng chồng lấn và đoạn biên cụ thể.',
+    coreIdea: "Để xét một mệnh đề về tập hợp, hãy xác định phần tử nào thỏa từng điều kiện. Giao gồm những phần tử chung. Hợp gồm các phần tử có trong ít nhất một tập.",
+    imageWhy: "Vòng trái chứa 1, 2, 3. Vòng phải chứa 3, 4, 5. Số 3 nằm trong cả hai vòng nên giao chỉ gồm 3.",
+    check: ["Có bao nhiêu phần tử thuộc đúng một trong hai tập?", "Bỏ 3 vì thuộc cả hai. Còn 1, 2, 4, 5 nên có 4 phần tử."],
     applications: {
       math: [
         'Nền tảng viết tập xác định hàm số, kết hợp nghiệm hệ bất phương trình và đọc bảng biến thiên xuyên suốt lớp 10–12.',
@@ -43,8 +44,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T02': {
     pilotLayout: true,
-    coreIdea: 'Bất phương trình và hệ bất phương trình bậc nhất hai ẩn biến các ràng buộc thực tế (vốn, thời gian, nguyên liệu) thành một miền đa giác lồi trên mặt phẳng tọa độ. Đây là mô hình quy hoạch tuyến tính sơ cấp cực hay xuất hiện ở dạng bài toán thực tế trả lời ngắn trong đề TN THPT 2025 và ĐGNL.',
-    imageWhy: 'Hình minh họa Bất phương trình hai ẩn trực quan hóa cách các đường thẳng biên cắt nhau tạo thành miền đa giác nghiệm, giúp em thấy ngay vì sao giá trị tối ưu luôn rơi vào một đỉnh của đa giác.',
+    coreIdea: "Đường thẳng ứng với dấu bằng chia mặt phẳng thành hai nửa. Thử một điểm ngoài đường để chọn phía thỏa bất phương trình.",
+    imageWhy: "Phần tô giới hạn bởi x ≥ 0, y ≥ 0 và x + y ≤ 5. Các điểm trên cạnh cũng được nhận vì cả ba điều kiện đều cho phép bằng.",
+    check: ["Điểm (3, 3) có nằm trong miền được tô không?", "Hai tọa độ đều dương nhưng 3 + 3 = 6 lớn hơn 5. Điểm này nằm ngoài miền."],
     applications: {
       math: [
         'Trọng tâm bài toán thực tế tối ưu lợi nhuận/chi phí trong chương trình Toán 10 mới và câu trả lời ngắn TN THPT 2025.',
@@ -79,8 +81,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T03': {
     pilotLayout: true,
-    coreIdea: 'Hàm số mô tả quy luật phụ thuộc giữa hai đại lượng, còn hàm bậc hai y = ax² + bx + c là mô hình đường cong đơn giản nhưng quyền lực nhất nhờ dáng Parabol đối xứng. Thành thạo đỉnh Parabol, tính đơn điệu và bài toán tối ưu bậc hai giúp em xử lý gọn các câu hỏi ứng dụng thực tế ở cả lớp 10 lẫn đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Hàm số và hàm bậc hai hiển thị rõ đỉnh I(−b/2a; −Δ/4a), trục đối xứng và hướng bề lõm theo dấu hệ số a, giúp em đọc ngay cực trị và khoảng đồng biến – nghịch biến mà không cần thuộc máy móc.',
+    coreIdea: "Với hàm số bậc hai y = ax² + bx + c, dấu của a cho biết hướng mở của parabol. Đỉnh nằm trên trục đối xứng x = −b/(2a).",
+    imageWhy: "Tìm đường thẳng đứng qua đỉnh. Hai điểm trên parabol cách trục đó một khoảng bằng nhau thì có cùng tung độ.",
+    check: ["Với y = x² − 4x + 3, trục đối xứng ở đâu?", "Thay a = 1 và b = −4 vào công thức được x = 2. Thử x = 1 và x = 3 đều cho y = 0."],
     applications: {
       math: [
         'Cầu nối trực tiếp sang khảo sát hàm số bằng đạo hàm ở lớp 12 và giải bài toán GTLN – GTNN trên đoạn.',
@@ -115,8 +118,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T04': {
     pilotLayout: true,
-    coreIdea: 'Định lí dấu tam thức bậc hai giúp em xác định nhanh miền làm biểu thức ax² + bx + c dương hay âm chỉ từ dấu hệ số a và biệt thức Δ. Đây là công cụ cốt lõi để giải bất phương trình bậc hai, khống chế tham số m và giải phương trình chứa căn mà không bị sót hay dư nghiệm ngoại lai.',
-    imageWhy: 'Hình minh họa Dấu tam thức và bất phương trình bậc hai liên kết trực tiếp vị trí Parabol so với trục hoành Ox với quy tắc “trong trái – ngoài cùng”, biến việc xét dấu thành hình ảnh trực quan dễ nhớ.',
+    coreIdea: "Để xét dấu tam thức bậc hai, tìm các nghiệm thực rồi chia trục số thành khoảng. Trên mỗi khoảng, đồ thị ở trên trục hoành thì giá trị dương, ở dưới thì âm.",
+    imageWhy: "Đồ thị y = x² − 2 cắt trục hoành tại −√2 và √2. Giữa hai điểm ấy, đồ thị nằm dưới trục nên x² − 2 âm.",
+    check: ["Muốn giải x² − 2 ≤ 0 có giữ hai đầu mút không?", "Có. Tại x = −√2 và x = √2, biểu thức bằng 0. Nghiệm là đoạn [−√2, √2]."],
     applications: {
       math: [
         'Trực tiếp dùng để xét dấu đạo hàm y′ = ax² + bx + c của hàm bậc 3 và tìm tham số m để hàm đơn điệu trên R ở lớp 12.',
@@ -151,8 +155,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T05': {
     pilotLayout: true,
-    coreIdea: 'Mở rộng lượng giác cho góc tù từ 0° đến 180° cùng định lí Côsin và định lí Sin cho phép em “giải” bất kỳ tam giác thường nào — không còn bị bó hẹp trong tam giác vuông. Đây là bộ công cụ giải hình học phẳng, hình không gian lớp 11 và các bài toán đo đạc thực tế xuất hiện liên tục trong đề thi THPT.',
-    imageWhy: 'Hình minh họa Giá trị lượng giác và hệ thức tam giác đặt tam giác thường nội tiếp đường tròn (R) bên cạnh nửa đường tròn đơn vị, giúp em thấy ngay vì sao góc tù có cos âm còn sin vẫn dương.',
+    coreIdea: "Khi biết hai cạnh và góc xen giữa của một tam giác, dùng định lí côsin để tìm cạnh đối diện góc đó.",
+    imageWhy: "Hai cạnh dài 3 và 4 tạo góc 60°. Theo định lí côsin, bình phương cạnh đối diện là 3² + 4² − 2 × 3 × 4 × cos 60° = 13.",
+    check: ["Vì sao không cộng luôn 9 và 16 để lấy căn?", "Công thức đó chỉ đúng với góc xen giữa 90°. Ở đây cos 60° = 1/2 nên phải trừ 12 rồi mới lấy căn."],
     applications: {
       math: [
         'Nền tảng tính cạnh, góc, bán kính ngoại tiếp R và đường cao trong hình học không gian lớp 11–12.',
@@ -187,8 +192,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T06': {
     pilotLayout: true,
-    coreIdea: 'Vectơ gói gọn cả độ lớn lẫn phương hướng trong một đối tượng duy nhất, còn hệ tọa độ biến mọi phép toán hình học (cộng lực, vuông góc, tính góc) thành phép cộng – nhân đại số gọn gàng. Nắm chắc vectơ 2D ở lớp 10 là bàn đạp để em làm chủ hoàn toàn hình tọa độ Oxyz 3D lớp 12.',
-    imageWhy: 'Hình minh họa Vectơ và tích vô hướng cho thấy song song hai góc nhìn: quy tắc hình bình hành – mũi tên trên hình học và cặp tọa độ (x; y) trên hệ trục Oxy, giúp em chuyển đổi mượt mà giữa hai cách giải.',
+    coreIdea: "Vectơ ghi cả độ dài và hướng. Ghép đuôi vectơ sau vào đầu vectơ trước để tìm độ dời tổng cộng.",
+    imageWhy: "Đi từ A tới B rồi từ B tới C cho cùng độ dời như đi thẳng từ A tới C. Trong hình bình hành, vectơ BC bằng vectơ AD.",
+    check: ["Nếu đi từ A tới B rồi quay về A thì tổng hai vectơ bằng gì?", "Điểm đầu và cuối trùng nhau nên tổng bằng vectơ không. Quãng đường đã đi vẫn có thể lớn hơn 0."],
     applications: {
       math: [
         'Trực tiếp mở rộng thành hệ tọa độ Oxyz, tích vô hướng và phương trình mặt phẳng – đường thẳng lớp 12 (chiếm tỷ trọng lớn trong đề TN THPT).',
@@ -223,8 +229,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T07': {
     pilotLayout: true,
-    coreIdea: 'Phương trình đường thẳng chuyển toàn bộ quan hệ hình học phẳng — song song, cắt nhau, vuông góc, góc và khoảng cách — thành các công thức đại số siêu tốc. Hiểu rõ mối liên hệ giữa vectơ chỉ phương và vectơ pháp tuyến giúp em làm chủ hình giải tích Oxy và dễ dàng nâng cấp lên không gian Oxyz ở lớp 12.',
-    imageWhy: 'Hình minh họa Đường thẳng trong mặt phẳng tọa độ chỉ rõ vectơ chỉ phương nằm dọc theo đường thẳng còn vectơ pháp tuyến vuông góc với nó, cùng đoạn hạ vuông góc biểu diễn khoảng cách từ điểm đến đường.',
+    coreIdea: "Đường thẳng có phương trình ax + by + c = 0 với a, b không đồng thời bằng 0. Một điểm thuộc đường nếu tọa độ của nó làm phương trình đúng.",
+    imageWhy: "Giao điểm của hai đường phải thỏa cả hai phương trình. Giải hệ để tìm tọa độ rồi thay vào từng phương trình để kiểm tra.",
+    check: ["Điểm (1, 2) có thuộc cả x + y = 3 và x − y = 1 không?", "Phép cộng đúng nhưng 1 − 2 = −1, khác 1. Điểm đó không phải giao điểm."],
     applications: {
       math: [
         'Công cụ nền tảng cho chuyên đề đường tròn, tiếp tuyến, ba đường conic lớp 10 và hình giải tích Oxyz lớp 12.',
@@ -259,8 +266,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T08': {
     pilotLayout: true,
-    coreIdea: 'Phương trình đường tròn (x − a)² + (y − b)² = R² là biểu diễn đại số trực tiếp của định nghĩa “mọi điểm cách đều tâm một khoảng R”. Việc thành thạo đọc tâm – bán kính từ dạng khai triển và viết phương trình tiếp tuyến giúp em giải gọn nhiều câu hình tọa độ Oxy và dễ dàng chuyển sang phương trình mặt cầu Oxyz lớp 12.',
-    imageWhy: 'Hình minh họa Đường tròn tọa độ làm nổi bật tâm I(a; b), bán kính R và tính chất tiếp tuyến vuông góc với bán kính tại tiếp điểm (d(I, Δ) = R), giúp em nhớ ngay điều kiện tiếp xúc.',
+    coreIdea: "Đường tròn tâm I(a, b), bán kính r gồm các điểm cách I đúng r. Bình phương khoảng cách cho ta (x − a)² + (y − b)² = r².",
+    imageWhy: "Đoạn r nối tâm với một điểm trên đường tròn. Trong phương trình, vế phải bằng bình phương độ dài đoạn này.",
+    check: ["Đường tròn (x − 2)² + (y + 1)² = 9 có tâm và bán kính nào?", "Viết y + 1 = y − (−1). Tâm là (2, −1), bán kính là √9 = 3."],
     applications: {
       math: [
         'Bản tiền đề 2D hoàn chỉnh cho phương trình mặt cầu (x − a)² + (y − b)² + (z − c)² = R² trong Hình học Oxyz lớp 12.',
@@ -295,8 +303,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T09': {
     pilotLayout: true,
-    coreIdea: 'Elip, hypebol và parabol là ba đường Conic sinh ra khi cắt mặt nón bằng một mặt phẳng ở các góc nghiêng khác nhau, mỗi đường mang một tính chất hình học tiêu điểm đặc trưng. Nắm rõ phương trình chính tắc, tiêu cự và dấu liên hệ a, b, c giúp em phân biệt nhanh cả 3 đường trong đề trắc nghiệm và hiểu các ứng dụng thiên văn – kỹ thuật.',
-    imageWhy: 'Hình minh họa Elip, hypebol và parabol đặt ba đường cong cạnh nhau kèm vị trí tiêu điểm F₁, F₂ và các trục đối xứng, giúp em nhận diện ngay dấu cộng (+) của Elip và dấu trừ (−) của Hypebol.',
+    coreIdea: "Phân biệt ba đường bằng điều kiện về khoảng cách. Elip giữ tổng khoảng cách đến hai tiêu điểm, hypebol giữ trị tuyệt đối của hiệu, parabol xét một tiêu điểm và một đường chuẩn.",
+    imageWhy: "Ở hình elip, chọn điểm M trên đường rồi nối với hai tiêu điểm F₁ và F₂. Khi M di chuyển trên elip, tổng MF₁ + MF₂ giữ nguyên bằng 2a.",
+    check: ["Nếu tổng này là 10 và MF₁ là 4 thì MF₂ bằng bao nhiêu?", "Với elip ta lấy 10 − 4 = 6. Không cần biết vị trí cụ thể của M."],
     applications: {
       math: [
         'Hoàn thiện bức tranh hình học giải tích phẳng bậc hai lớp 10 và tạo trực giác cho mặt bậc hai ở đại học.',
@@ -331,8 +340,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T10': {
     pilotLayout: true,
-    coreIdea: 'Quy tắc cộng, quy tắc nhân cùng hoán vị (Pₙ), chỉnh hợp (Aₙᵏ) và tổ hợp (Cₙᵏ) là nghệ thuật đếm có hệ thống mà không bỏ sót hay đếm trùng. Đây là nền móng trực tiếp của mọi bài toán Xác suất lớp 10–12 và là phần phân loại quan trọng trong đề TN THPT cũng như ĐGNL.',
-    imageWhy: 'Hình minh họa Quy tắc đếm, chỉnh hợp và tổ hợp phân nhánh rõ hai câu hỏi quyết định: “Chia trường hợp (cộng) hay chia công đoạn (nhân)?” và “Có thứ tự (Aₙᵏ) hay không thứ tự (Cₙᵏ)?”.',
+    coreIdea: "Nếu một việc gồm nhiều bước và mỗi lựa chọn ở bước trước đều cho cùng số cách ở bước sau, hãy nhân các số cách. Khi chọn một nhóm, kiểm tra xem đổi thứ tự có tạo kết quả mới không.",
+    imageWhy: "Ba chiếc áo đều ghép được với từng chiếc trong hai chiếc quần. Mỗi hàng có 2 bộ, nên cả ba hàng có 3 × 2 = 6 bộ.",
+    check: ["Nếu một cặp áo và quần không được phép ghép thì còn mấy bộ?", "Danh sách có 6 bộ khác nhau. Loại đúng cặp bị cấm thì còn 5 bộ."],
     applications: {
       math: [
         'Trực tiếp dùng để tính số phần tử không gian mẫu n(Ω) và biến cố n(A) trong Xác suất cổ điển lớp 10 và Xác suất có điều kiện lớp 12.',
@@ -367,8 +377,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T11': {
     pilotLayout: true,
-    coreIdea: 'Nhị thức Newton mở rộng hằng đẳng thức bậc 2, bậc 3 lên lũy thừa bậc n bất kỳ với hệ số chính là các số tổ hợp Cₙᵏ từ tam giác Pascal. Thành thạo số hạng tổng quát T_{k+1} giúp em săn điểm nhanh các câu tìm hệ số xᵐ và tính tổng tổ hợp trong đề kiểm tra, ĐGNL và kỳ thi học sinh giỏi.',
-    imageWhy: 'Hình minh họa Nhị thức Newton gắn trực tiếp từng hàng của tam giác Pascal với các hệ số khai triển (a + b)ⁿ, giúp em thấy rõ tính đối xứng Cₙᵏ = Cₙ^{n−k} và quy luật giảm dần số mũ của a, tăng dần số mũ của b.',
+    coreIdea: "Trong khai triển (1 + x)ⁿ, hệ số của xᵏ đếm số cách chọn k thừa số để lấy x. Hàng đầu của tam giác hệ số ứng với n = 0.",
+    imageWhy: "Đọc hàng 1, 4, 6, 4, 1 từ trái qua phải. Các số đi với 1, x, x², x³, x⁴ nên hệ số của x² là 6.",
+    check: ["Vì sao hệ số ở giữa là 6?", "Chọn hai trong bốn thừa số để lấy x có 4 × 3 : 2 = 6 cách. Chia 2 vì đổi thứ tự chọn không tạo cặp mới."],
     applications: {
       math: [
         'Công cụ rút gọn nhanh các tổng tổ hợp lớn (như Cₙ⁰ + Cₙ¹ + ... + Cₙⁿ = 2ⁿ) bằng cách gán x = 1, x = −1 hoặc đạo hàm/tích phân lớp 12.',
@@ -403,8 +414,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T12': {
     pilotLayout: true,
-    coreIdea: 'Mọi phép đo trong thực tế đều có sai số, còn các số đặc trưng thống kê (trung bình, trung vị, tứ phân vị, phương sai, độ lệch chuẩn) giúp em tóm gọn cả một bảng dữ liệu dài thành vài con số biết nói. Đây là kiến thức trọng tâm của chương trình GDPT 2018 và là cầu nối trực tiếp sang thống kê mẫu ghép nhóm lớp 11–12.',
-    imageWhy: 'Hình minh họa Số gần đúng, trung bình và độ phân tán đặt hai tập dữ liệu có cùng số trung bình nhưng độ rộng phân tán khác hẳn nhau cạnh biểu đồ hộp (Box-plot), giúp em hiểu vì sao nhìn riêng số trung bình dễ bị đánh lừa.',
+    coreIdea: "Số trung bình mô tả mức chung. Khoảng biến thiên đo độ trải rộng bằng cách lấy giá trị lớn nhất trừ giá trị nhỏ nhất.",
+    imageWhy: "Coi độ cao bốn cột 2, 4, 3, 5 là bốn số đo. Trung bình bằng 14 : 4 = 3,5. Khoảng biến thiên bằng 5 − 2 = 3.",
+    check: ["Nếu cộng 1 vào từng số đo thì khoảng biến thiên đổi ra sao?", "Giá trị lớn nhất và nhỏ nhất cùng tăng 1. Hiệu mới là 6 − 3 = 3, không đổi."],
     applications: {
       math: [
         'Nền tảng trực tiếp cho Mẫu số liệu ghép nhóm (lớp 11) và Độ phân tán mẫu ghép nhóm (lớp 12) trong đề TN THPT 2025.',
@@ -439,8 +451,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T13': {
     pilotLayout: true,
-    coreIdea: 'Xác suất cổ điển định lượng khả năng xảy ra của một biến cố bằng tỷ số giữa số kết quả thuận lợi và tổng số kết quả đồng khả năng. Khi phối hợp nhuần nhuyễn kỹ thuật tổ hợp – chỉnh hợp và biến cố đối, em sẽ giải quyết gọn gàng cả bài toán lớp 10 lẫn các câu xác suất phân loại cao trong đề TN THPT.',
-    imageWhy: 'Hình minh họa Xác suất cổ điển mô phỏng không gian mẫu Ω như một khung chứa các kết quả đồng khả năng, trong đó vùng biến cố A và phần bù Ā lấp đầy Ω (P(A) + P(Ā) = 1), giúp em hình dung ngay chiến lược lấy 1 trừ đi phần bù.',
+    coreIdea: "Với các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia tổng số kết quả. Trước khi đếm, cần xác định một kết quả cụ thể là gì.",
+    imageWhy: "Gieo một con xúc xắc cân đối sáu mặt. Có sáu kết quả. Ba mặt 2, 4, 6 mang số chẵn nên xác suất ra số chẵn bằng 3/6.",
+    check: ["Xác suất vừa chẵn vừa lớn hơn 3 bằng bao nhiêu?", "Chỉ 4 và 6 thỏa cả hai điều kiện. Xác suất là 2/6 = 1/3."],
     applications: {
       math: [
         'Nền tảng bắt buộc cho Quy tắc cộng – nhân xác suất lớp 11 và Xác suất có điều kiện – Bayes lớp 12 trong đề TN THPT 2025.',
@@ -455,7 +468,7 @@ export const OVERVIEWS_G1012 = {
     },
     takeaways: [
       'Công thức cổ điển P(A) = n(A) / n(Ω) chỉ áp dụng khi không gian mẫu hữu hạn và các kết quả ĐỒNG KHẢ NĂNG; luôn có 0 ≤ P(A) ≤ 1.',
-      'Quy tắc vàng cho từ khóa “có ít nhất một...”: tính biến cố đối Ā (“không có phần tử nào...”) rồi lấy P(A) = 1 − P(Ā).',
+      'Quy tắc cho từ khóa “có ít nhất một...”: tính biến cố đối Ā (“không có phần tử nào...”) rồi lấy P(A) = 1 − P(Ā).',
       'Đồng bộ cách đếm giữa tử số n(A) và mẫu số n(Ω): nếu mẫu số dùng tổ hợp Cₙᵏ (không thứ tự) thì tử số cũng phải đếm không thứ tự; nếu mẫu số có thứ tự (Aₙᵏ hoặc quy tắc nhân) thì tử số cũng phải có thứ tự.',
       'Bẫy hay sai: coi tổng hai mặt xúc xắc từ 2 đến 12 là đồng khả năng (sai! Có 36 cặp kết quả đồng khả năng, tổng 7 có 6 cách còn tổng 2 chỉ có 1 cách).',
     ],
@@ -475,8 +488,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T14': {
     pilotLayout: true,
-    coreIdea: 'Miền xác định đặt ra “ranh giới hợp pháp” cho biến x trước mọi bước tính toán, còn kỹ năng đọc đồ thị giúp em nhìn ra ngay tập giá trị, khoảng đồng biến – nghịch biến và số nghiệm phương trình f(x) = m chỉ bằng một đường thẳng nằm ngang. Đây là kỹ năng xuyên suốt quyết định tốc độ làm đề trắc nghiệm lớp 10–12.',
-    imageWhy: 'Hình minh họa Miền xác định và đọc đồ thị hàm số chiếu trực tiếp đường cong xuống trục hoành Ox (tập xác định) và trục tung Oy (tập giá trị), cùng đường thẳng ngang y = m cắt đồ thị để đếm nghiệm tương giao.',
+    coreIdea: "Miền xác định gồm các giá trị x mà biểu thức tính được. Khi đọc đồ thị, xét xem tại mỗi x có điểm nào trên đồ thị không.",
+    imageWhy: "Đồ thị y = 1/x có hai nhánh. Tại x = 0 không có giá trị vì không thể chia cho 0. Mọi số thực khác 0 đều dùng được.",
+    check: ["Có nhận x = −2 không?", "Có. Mẫu khác 0 và y = 1/(−2) = −1/2. Miền xác định vẫn chứa các số âm."],
     applications: {
       math: [
         'Kỹ năng xương sống cho chương Khảo sát hàm số lớp 12: biện luận số nghiệm phương trình f(x) = m bằng tương giao đồ thị.',
@@ -511,8 +525,9 @@ export const OVERVIEWS_G1012 = {
 
   'G10T15': {
     pilotLayout: true,
-    coreIdea: 'Ngoài góc nhìn đồ thị hàm bậc hai, Parabol còn có định nghĩa hình học sâu sắc: tập hợp mọi điểm cách đều một tiêu điểm F và một đường chuẩn Δ. Chính tính chất phản xạ hội tụ mọi tia song song về tiêu điểm F làm nên giá trị kỹ thuật vượt trội của gương cầu parabol, ăng-ten chảo và đèn pha.',
-    imageWhy: 'Hình minh họa Parabol: tiêu điểm và đường chuẩn thể hiện rõ đoạn MF = MH (vuông góc đường chuẩn) cùng đường đi của chùm tia sáng song song trục đối xứng sau khi phản xạ đều đi qua đúng tiêu điểm F.',
+    coreIdea: "Parabol gồm những điểm cách đều một điểm cố định gọi là tiêu điểm và một đường thẳng cố định gọi là đường chuẩn.",
+    imageWhy: "Từ một điểm M trên đường cong, nối M với tiêu điểm F. Hạ đường vuông góc từ M xuống đường chuẩn tại H. Khi đó MF = MH.",
+    check: ["Tại sao phải hạ vuông góc?", "Khoảng cách từ một điểm đến một đường thẳng là độ dài đoạn vuông góc. Đo xiên sẽ cho đoạn dài hơn."],
     applications: {
       math: [
         'Hoàn thiện chuyên đề 3 đường Conic lớp 10 và giải quyết nhóm câu hỏi hình học tọa độ – bán kính qua tiêu MF = x_M + p/2.',
@@ -550,8 +565,9 @@ export const OVERVIEWS_G1012 = {
   // =========================================================================
   'G11T01': {
     pilotLayout: true,
-    coreIdea: 'Hàm số lượng giác mở rộng sin, cos, tan, cot ra toàn bộ trục số thực nhờ đơn vị Radian và đường tròn lượng giác, mô tả hoàn hảo mọi hiện tượng dao động tuần hoàn. Thuần thục công thức lượng giác và tính chẵn lẻ – tuần hoàn là chìa khóa cho phương trình lượng giác, đạo hàm – tích phân lớp 12 và Vật lý dao động điều hòa.',
-    imageWhy: 'Hình minh họa Hàm số lượng giác nối trực tiếp vòng quay trên đường tròn lượng giác với đồ thị sóng hình sin trải dài theo trục Ox, giúp em nhìn rõ chu kỳ 2π, biên độ [−1; 1] và tính đối xứng chẵn/lẻ.',
+    coreIdea: "Trên đường tròn lượng giác bán kính 1, hoành độ của điểm ứng với góc α là cos α và tung độ là sin α.",
+    imageWhy: "Chiếu điểm M xuống trục ngang để đọc cos α và sang trục đứng để đọc sin α. Dấu phụ thuộc vào phía của mỗi trục.",
+    check: ["Ở góc phần tư thứ hai, sin và cos có dấu gì?", "Điểm M ở bên trái trục tung và phía trên trục hoành. Vì thế cos âm, sin dương."],
     applications: {
       math: [
         'Nền tảng trực tiếp cho Phương trình lượng giác (G11T02), Đạo hàm lượng giác và Tích phân đổi biến lượng giác lớp 12.',
@@ -586,8 +602,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T02': {
     pilotLayout: true,
-    coreIdea: 'Khác với phương trình đại số chỉ có hữu hạn nghiệm, phương trình lượng giác thường cho vô số nghiệm lặp theo chu kỳ k2π hoặc kπ. Kỹ năng giải gọn họ nghiệm cơ bản, kết hợp điều kiện xác định và lọc nghiệm trên đoạn [a; b] là phần ghi điểm chắc chắn trong đề kiểm tra lớp 11 và câu trả lời ngắn TN THPT 2025.',
-    imageWhy: 'Hình minh họa Phương trình lượng giác biểu diễn giao điểm của đường thẳng đứng/ngang với đường tròn lượng giác, giúp em thấy ngay vì sao sin x = a và cos x = a cho 2 họ nghiệm đối xứng (trừ các điểm đặc biệt ±1, 0).',
+    coreIdea: "Nghiệm của sin x = a là các hoành độ nơi đồ thị sin gặp đường ngang y = a. Nhớ xét các chu kỳ tiếp theo nếu đề không giới hạn x.",
+    imageWhy: "Trên một chu kỳ từ 0 đến 2π, đường sin cắt trục hoành ở 0, π và 2π. Khoảng cách giữa hai nghiệm liên tiếp của sin x = 0 là π.",
+    check: ["Nếu chỉ xét 0 ≤ x < 2π thì có mấy nghiệm của sin x = 0?", "Chỉ nhận 0 và π. Giá trị 2π bị loại vì đầu phải dùng dấu nhỏ hơn."],
     applications: {
       math: [
         'Trực tiếp dùng để giải phương trình đạo hàm y′ = 0 của hàm lượng giác khi tìm cực trị và GTLN – GTNN lớp 12.',
@@ -622,8 +639,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T03': {
     pilotLayout: true,
-    coreIdea: 'Cấp số cộng (CSC) là dãy số tăng hoặc giảm đều theo một bước cố định (công sai d), giống như các bậc cầu thang cao bằng nhau. Chỉ với hai công thức số hạng tổng quát uₙ và tổng Sₙ, em có thể giải quyết nhanh hàng loạt bài toán xếp hàng, trả góp, tích lũy đều và câu trắc nghiệm chắc điểm trong đề TN THPT.',
-    imageWhy: 'Hình minh họa Cấp số cộng biểu diễn các số hạng như những cột bậc thang chênh đều nhau một đoạn d, đồng thời minh họa mẹo ghép cặp đầu–cuối (u₁ + uₙ) của Gauss để suy ra ngay công thức tổng Sₙ.',
+    coreIdea: "Cấp số cộng có hiệu giữa số hạng sau và số hạng trước không đổi. Từ số hạng đầu đến số hạng thứ n có n − 1 bước.",
+    imageWhy: "Dãy 1, 3, 5, 7 tăng 2 sau mỗi bước. Từ 1 tới 7 có ba bước nên số hạng thứ tư là 1 + 3 × 2 = 7.",
+    check: ["Số hạng thứ mười bằng bao nhiêu?", "Có 9 bước cộng thêm 2, nên số hạng thứ mười là 1 + 9 × 2 = 19."],
     applications: {
       math: [
         'Câu nhận biết – thông hiểu ăn điểm nhanh trong đề TN THPT và xuất hiện trong bài toán ứng dụng thực tế ở đề ĐGNL.',
@@ -658,8 +676,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T04': {
     pilotLayout: true,
-    coreIdea: 'Cấp số nhân (CSN) mô tả mọi quá trình tăng trưởng hoặc suy giảm theo tỷ lệ phần trăm không đổi qua từng kỳ (công bội q) — từ lãi suất kép ngân hàng, phân bào sinh học đến phóng xạ hạt nhân. Đặc biệt, tổng CSN lùi vô hạn (|q| < 1) mở ra cánh cửa đầu tiên dẫn vào khái niệm Giới hạn và chuỗi vô hạn.',
-    imageWhy: 'Hình minh họa Cấp số nhân cho thấy đường cong tăng vọt theo lũy thừa khi q > 1 và thu hẹp dần về 0 khi |q| < 1, đối lập rõ nét với bậc thang tuyến tính của Cấp số cộng.',
+    coreIdea: "Cấp số nhân được tạo bằng cách nhân mỗi số hạng với cùng một số gọi là công bội. Từ số hạng đầu đến số hạng thứ n có n − 1 lần nhân.",
+    imageWhy: "Dãy 1, 2, 4, 8 có công bội 2. Từ 1 tới 8 là ba lần nhân đôi nên số hạng thứ tư bằng 1 × 2³.",
+    check: ["Số hạng thứ sáu là bao nhiêu?", "Từ 8 nhân đôi hai lần được 16 rồi 32. Cũng có thể tính 1 × 2⁵ = 32."],
     applications: {
       math: [
         'Nền tảng trực tiếp cho Giới hạn dãy số (G11T05), Hàm số mũ – Logarit (G11T07–08) và bài toán lãi suất kép – trả góp TN THPT 2025.',
@@ -675,7 +694,7 @@ export const OVERVIEWS_G1012 = {
     takeaways: [
       'Định nghĩa: u_{n+1} = uₙ·q (∀n ≥ 1); tính chất ba số hạng liên tiếp a, b, c lập thành CSN ⇔ b² = a·c.',
       'Số hạng tổng quát: uₙ = u₁·q^{n−1}; tổng n số hạng đầu: Sₙ = u₁·(1 − qⁿ)/(1 − q) với q ≠ 1 (nếu q = 1 thì Sₙ = n·u₁).',
-      'Tổng cấp số nhân lùi vô hạn (|q| < 1): S = u₁ / (1 − q) — công cụ giải siêu nhanh bài toán bóng nảy, số thập phân vô hạn tuần hoàn và hình lồng nhau.',
+      'Tổng cấp số nhân lùi vô hạn (|q| < 1): S = u₁ / (1 − q) có thể dùng trong bài toán bóng nảy, số thập phân vô hạn tuần hoàn và hình lồng nhau.',
       'Bẫy hay sai: tăng trưởng r% mỗi kỳ có công bội q = 1 + r (KHÔNG phải q = r!), và khi giải q² = 4 quên xét cả hai trường hợp q = 2 và q = −2 nếu đề không cho CSN dương.',
     ],
     lifeQuestions: [
@@ -694,8 +713,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T05': {
     pilotLayout: true,
-    coreIdea: 'Giới hạn dãy số trả lời câu hỏi nền tảng của Giải tích: khi chỉ số n tiến ra vô cực, giá trị uₙ sẽ áp sát một con số xác định hay tăng vượt mọi biên độ? Thành thạo ba kỹ thuật cốt lõi — chia bậc cao nhất, nhân liên hợp và so sánh cơ số lũy thừa — giúp em chuyển thẳng sang giới hạn hàm số và đạo hàm cực kỳ nhẹ nhàng.',
-    imageWhy: 'Hình minh họa Giới hạn dãy số chấm các điểm (n; uₙ) chạy dọc sát vào đường tiệm cận ngang y = L, nhấn mạnh rằng dãy chỉ cần tiến gần L tùy ý chứ không bắt buộc phải chạm đúng L.',
+    coreIdea: "Giới hạn của dãy mô tả số mà các số hạng tiến tới khi chỉ số n tăng mãi. Dãy có thể tiến tới một số mà không bao giờ bằng số đó.",
+    imageWhy: "Với uₙ = 1/n, tăng n từ 10 lên 100 rồi 1 000 thì uₙ giảm từ 0,1 xuống 0,01 rồi 0,001. Khoảng cách tới 0 nhỏ dần.",
+    check: ["Có số nguyên dương n nào để 1/n = 0 không?", "Không. Mỗi số hạng đều dương. Tuy vậy, chỉ cần chọn n đủ lớn thì 1/n nhỏ hơn bất kỳ mức dương cho trước nào."],
     applications: {
       math: [
         'Bước đệm trực tiếp cho Giới hạn hàm số (G11T06), Đường tiệm cận đồ thị (G12T03) và định nghĩa Tích phân (tổng Riemann).',
@@ -724,14 +744,15 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Trong mô hình tính chu vi hình tròn bằng đa giác đều n cạnh nội tiếp: khi tăng số cạnh n → +∞, chu vi đa giác tiến tới giới hạn chính xác là gì?'},
       {place: 'school', q: 'Trong giờ Tin học, so sánh tốc độ tăng của n² và 2ⁿ khi n lớn: vì sao lim (n² / 2ⁿ) = 0 nghĩa là thuật toán O(2ⁿ) chậm hơn rất nhiều so với O(n²)?'},
       {place: 'school', q: 'Quan sát dãy uₙ = (−1)ⁿ nhảy qua lại giữa 1 và −1. Vì sao dãy này bị chặn nhưng KHÔNG có giới hạn?'},
-      {place: 'school', q: 'Khi gặp lim (3n² + 5n) / (6n² − 1), tập thói quen nhìn nhanh bậc cao nhất để nhẩm ngay kết quả 3/6 = 1/2 trong 2 giây trước khi trình bày tự luận.'},
+      {place: 'school', q: 'Với dãy (3n² + 5n)/(6n² − 1), chia cả tử và mẫu cho n². Khi n tăng đến vô hạn, 5/n và 1/n² tiến đến số nào? Vì sao giới hạn của dãy là 3/6 = 1/2?'},
     ],
   },
 
   'G11T06': {
     pilotLayout: true,
-    coreIdea: 'Giới hạn hàm số khảo sát hành vi của f(x) ngay sát điểm x₀ hoặc ở vô cực, là định nghĩa sinh ra cả Đạo hàm lẫn Đường tiệm cận. Tính liên tục đảm bảo đồ thị không bị đứt gãy, từ đó cho phép dùng định lí giá trị trung gian chứng minh phương trình chắc chắn có nghiệm mà không cần giải tường minh.',
-    imageWhy: 'Hình minh họa Giới hạn hàm số và liên tục so sánh trực diện đồ thị liền nét (liên tục) với đồ thị bị “thủng lỗ” hoặc “nhảy bậc” (gián đoạn), giúp em hiểu vì sao lim_{x→x₀} f(x) phải khớp cả hai phía trái – phải và bằng đúng f(x₀).',
+    coreIdea: "Muốn hàm liên tục tại một điểm, giá trị hàm ở đó phải tồn tại và bằng giới hạn của hàm khi x tiến tới điểm ấy.",
+    imageWhy: "Với y = 1/x, khi x tiến gần 0 từ bên phải thì y tăng không giới hạn. Từ bên trái, y âm và giảm không giới hạn. Hàm cũng không xác định tại 0.",
+    check: ["Chỉ gán thêm giá trị y = 0 tại x = 0 có làm hàm liên tục không?", "Không. Thay giá trị tại một điểm không thay đổi cách hai nhánh tiến tới điểm ấy."],
     applications: {
       math: [
         'Nền tảng trực tiếp cho định nghĩa Đạo hàm (G11T09) và tìm Đường tiệm cận đứng – ngang – xiên (G12T03) trong đề TN THPT.',
@@ -766,8 +787,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T07': {
     pilotLayout: true,
-    coreIdea: 'Lũy thừa với số mũ thực mở rộng phép nhân lặp lên mọi số thực α, tạo nên hàm số mũ y = aˣ tăng trưởng hoặc suy giảm theo tốc độ cực nhanh. Nắm vững điều kiện cơ số theo từng loại số mũ và dáng đồ thị theo a > 1 hay 0 < a < 1 giúp em tránh mọi bẫy tập xác định và làm chủ các bài toán lãi suất kép – tăng trưởng trong đề TN THPT.',
-    imageWhy: 'Hình minh họa Lũy thừa và hàm số mũ vẽ đối xứng hai nhánh đồ thị y = aˣ (a > 1 đi lên, 0 < a < 1 đi xuống) cùng đi qua điểm cố định (0; 1) và nằm hoàn toàn phía trên trục Ox.',
+    coreIdea: "Ở hàm mũ y = aˣ, biến nằm ở số mũ. Khi x tăng 1 thì giá trị hàm được nhân với a. Với a > 1, hàm tăng.",
+    imageWhy: "Đồ thị y = 2ˣ đi lên khi nhìn từ trái sang phải. Tại x = 0, 1, 2, giá trị lần lượt là 1, 2, 4.",
+    check: ["Khi x tăng từ 2 lên 4, y gấp mấy lần?", "Tăng hai bước nên nhân với 2 hai lần. Giá trị tăng từ 4 lên 16, tức gấp 4."],
     applications: {
       math: [
         'Nền tảng cho Logarit (G11T08), Bất phương trình mũ (G11T16), Đạo hàm (aˣ)′ = aˣ ln a và Nguyên hàm – Tích phân lớp 12.',
@@ -794,7 +816,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Định luật Moore từng dự đoán số bóng bán dẫn trên chip tăng gấp đôi mỗi 2 năm (2^{t/2}): vì sao tăng trưởng hàm mũ ban đầu trông chậm nhưng sau vài chục năm lại bùng nổ khủng khiếp?'},
       {place: 'road', q: 'Khi đi máy bay lên cao, áp suất khí quyển giảm theo hàm mũ theo độ cao h: vì sao càng lên cao không khí càng loãng nhanh rồi tiệm cận về 0?'},
       {place: 'road', q: 'So sánh hai phương án đầu tư: lãi đơn 10%/năm và lãi kép 8%/năm trong 20 năm — đường thẳng tuyến tính hay đường cong hàm mũ sẽ vượt lên xa hơn?'},
-      {place: 'school', q: 'Khi nhìn cùng lúc 3 đồ thị y = aˣ, y = bˣ, y = cˣ trên một hệ trục, mẹo siêu nhanh để so sánh a, b, c là kẻ đường thẳng đứng x = 1 cắt các đồ thị tại tung độ bằng chính cơ số!'},
+      {place: 'school', q: 'Khi nhìn cùng lúc 3 đồ thị y = aˣ, y = bˣ, y = cˣ trên một hệ trục, hãy thử thay x = 1. Ba tung độ bằng a, b, c. Giao điểm nào cao nhất thì cơ số đó lớn nhất.'},
       {place: 'school', q: 'Trong giờ Hóa/Vật lý hạt nhân, dùng công thức bán rã N(t) = N₀·2^{−t/T} tính tuổi một mẫu gỗ hóa thạch còn 25% lượng Carbon-14 ban đầu.'},
       {place: 'school', q: 'Thử giải thích vì sao hàm y = aˣ luôn dương với mọi x thực nên phương trình 2ˣ = −3 vô nghiệm ngay lập tức mà không cần biến đổi.'},
     ],
@@ -802,8 +824,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T08': {
     pilotLayout: true,
-    coreIdea: 'Logarit là phép toán ngược của lũy thừa: thay vì hỏi “a mũ x bằng mấy?”, logarit hỏi “cần nâng a lên lũy thừa mấy để được b?”. Chính khả năng biến phép nhân thành phép cộng và nén các đại lượng chênh lệch hàng tỷ lần về thang số nhỏ gọn khiến logarit xuất hiện khắp từ đề TN THPT đến độ pH, độ decibel âm thanh và thang động đất Richter.',
-    imageWhy: 'Hình minh họa Logarit và phương trình mũ–logarit đặt đồ thị y = log_a(x) đối xứng với y = aˣ qua đường phân giác y = x, giúp em nhớ ngay tập xác định (0; +∞), tiệm cận đứng Oy và điểm đi qua (1; 0).',
+    coreIdea: "Logarit trả lời câu hỏi phải nâng cơ số lên lũy thừa nào để được số đã cho. Cơ số dương khác 1 và số bên trong logarit phải dương.",
+    imageWhy: "Với y = log₂ x, ta có 2ʸ = x. Điểm x = 1 ứng với y = 0 vì 2⁰ = 1. Chỉ phần x > 0 có đồ thị.",
+    check: ["Vì sao log₂ 8 = 3?", "Vì 2 × 2 × 2 = 8, tức 2³ = 8. Số mũ cần tìm là 3."],
     applications: {
       math: [
         'Trọng tâm lớn trong đề TN THPT 2025: biến đổi biểu thức logarit, tập xác định, đạo hàm – nguyên hàm và phương trình mũ – logarit.',
@@ -838,8 +861,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T09': {
     pilotLayout: true,
-    coreIdea: 'Đạo hàm đo chính xác tốc độ biến thiên tức thời của một hàm số tại từng điểm, và về mặt hình học chính là hệ số góc của tiếp tuyến đồ thị tại điểm đó. Đây là “cánh cửa vàng” của Giải tích THPT: toàn bộ chương Khảo sát hàm số, Cực trị, GTLN – GTNN và Tích phân ở lớp 12 đều xoay quanh đạo hàm.',
-    imageWhy: 'Hình minh họa Đạo hàm và tiếp tuyến cho thấy cát tuyến đi qua hai điểm xoay dần thành tiếp tuyến khi khoảng cách Δx → 0, nối trực quan giới hạn Δy/Δx với độ dốc đường thẳng y − y₀ = f′(x₀)(x − x₀).',
+    coreIdea: "Đạo hàm tại một điểm cho biết tốc độ thay đổi tức thời. Trên đồ thị, đó là hệ số góc của tiếp tuyến tại điểm ấy khi đạo hàm tồn tại.",
+    imageWhy: "Tìm điểm tiếp xúc M₀. Tiếp tuyến đi qua M₀ và có hệ số góc f′(x₀). Cần cả hai dữ kiện để viết phương trình đường thẳng.",
+    check: ["Nếu f(x) = x² và x₀ = 2 thì hệ số góc bằng bao nhiêu?", "Ta có f′(x) = 2x, nên f′(2) = 4. Tiếp tuyến qua (2, 4) có phương trình y − 4 = 4(x − 2)."],
     applications: {
       math: [
         'Công cụ trung tâm của toàn bộ Giải tích lớp 12: xét tính đơn điệu, tìm cực trị, khảo sát hàm số và tính nguyên hàm ngược lại.',
@@ -874,8 +898,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T10': {
     pilotLayout: true,
-    coreIdea: 'Đạo hàm không chỉ là bài tập đại số: trong chuyển động, đạo hàm bậc nhất của quãng đường s(t) là vận tốc tức thời v(t) = s′(t), và đạo hàm bậc hai chính là gia tốc tức thời a(t) = v′(t) = s″(t). Khái niệm tốc độ biến thiên tức thời này xuất hiện liên tục trong bài toán thực tế của cả Toán lớp 11–12 lẫn Vật lý THPT.',
-    imageWhy: 'Hình minh họa Đạo hàm trong chuyển động đặt ba đồ thị s(t), v(t) và a(t) thẳng hàng theo cùng trục thời gian t, giúp em thấy ngay khi vật đạt đỉnh cao nhất (v = 0) hay đổi chiều chuyển động.',
+    coreIdea: "Khi s(t) là tọa độ theo thời gian, đạo hàm s′(t) là vận tốc. Đạo hàm của vận tốc cho gia tốc.",
+    imageWhy: "Vật chuyển động theo s(t) = t², tính bằng mét với t tính bằng giây. Lấy đạo hàm được v(t) = 2t. Tại giây thứ 3, vận tốc là 6 m/s.",
+    check: ["Vì sao 9 m không phải vận tốc tại t = 3?", "9 m là tọa độ s(3). Vận tốc phải lấy từ s′(3) và có đơn vị m/s."],
     applications: {
       math: [
         'Liên kết chặt chẽ với Tích phân tính quãng đường từ vận tốc lớp 12 (s = ∫v(t)dt) — cặp bài toán thực tế rất hay ra trong đề TN THPT 2025.',
@@ -910,8 +935,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T11': {
     pilotLayout: true,
-    coreIdea: 'Hình học không gian mở rộng tư duy từ mặt phẳng 2D lên không gian 3D, nơi hai đường thẳng không cắt nhau có thể song song hoặc chéo nhau. Nắm vững kỹ thuật tìm giao tuyến, giao điểm và chứng minh quan hệ song song là bước đệm bắt buộc để chinh phục Hình không gian vuông góc và Thể tích ở lớp 11–12.',
-    imageWhy: 'Hình minh họa Đường thẳng, mặt phẳng và song song dùng nét liền cho cạnh nhìn thấy và nét đứt cho cạnh bị khuất trên khối chóp/lăng trụ, giúp bộ não dựng đúng phối cảnh 3D trên mặt giấy 2D.',
+    coreIdea: "Hai đường thẳng trong không gian chỉ song song khi cùng nằm trong một mặt phẳng và không có điểm chung. Nếu không đồng phẳng, chúng chéo nhau.",
+    imageWhy: "Trên hình hộp, chọn một mặt rồi chỉ hai cạnh đối của mặt đó. Chúng nằm trong cùng mặt phẳng, cùng hướng và không cắt nhau.",
+    check: ["Hai cạnh không chung đỉnh có luôn song song không?", "Không. Chọn một cạnh đáy và một cạnh đứng không đi qua hai đầu cạnh đáy đó. Hai đường chứa chúng chéo nhau."],
     applications: {
       math: [
         'Nền móng trực tiếp cho chuyên đề Vuông góc – Góc – Khoảng cách (G11T12) và Hình giải tích Oxyz lớp 12.',
@@ -946,8 +972,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T12': {
     pilotLayout: true,
-    coreIdea: 'Quan hệ vuông góc là chìa khóa để đo đạc chính xác trong không gian 3D: từ xác định chiều cao khối chóp, góc giữa đường và mặt, góc nhị diện đến khoảng cách giữa hai đường thẳng chéo nhau. Đây là một trong những chuyên đề phân loại quan trọng nhất của kỳ thi TN THPT 2025 và ĐGNL.',
-    imageWhy: 'Hình minh họa Vuông góc, góc và khoảng cách không gian chỉ rõ đường cao SH hạ vuông góc xuống đáy (ABC) cùng hình chiếu AH, giúp em thấy ngay quy trình 3 bước xác định góc và khoảng cách.',
+    coreIdea: "Muốn đo góc giữa đường thẳng và mặt phẳng khi đường xiên cắt mặt phẳng, hãy tìm hình chiếu vuông góc của đường xiên lên mặt phẳng.",
+    imageWhy: "Hạ SH vuông góc với mặt phẳng tại H. Vì B nằm trên mặt phẳng nên HB là hình chiếu của SB. Góc cần tìm nằm giữa SB và HB.",
+    check: ["Nếu cần khoảng cách từ S tới mặt phẳng thì dùng đoạn nào?", "Dùng SH vì nó vuông góc với mặt phẳng. Độ dài đường xiên SB lớn hơn SH khi B khác H."],
     applications: {
       math: [
         'Trực tiếp chiếm 2–3 câu mức Vận dụng – Trả lời ngắn trong đề TN THPT 2025 (góc nhị diện, khoảng cách, thể tích khối chóp/lăng trụ).',
@@ -982,8 +1009,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T13': {
     pilotLayout: true,
-    coreIdea: 'Quy tắc cộng và quy tắc nhân xác suất giúp em tính xác suất của các biến cố phức hợp (A hợp B, A giao B) mà không cần liệt kê toàn bộ không gian mẫu khổng lồ. Hiểu rạch ròi sự khác biệt giữa hai biến cố xung khắc và hai biến cố độc lập là điều kiện tiên quyết trước khi học Xác suất có điều kiện và Bayes ở lớp 12.',
-    imageWhy: 'Hình minh họa Biến cố độc lập và quy tắc xác suất kết hợp sơ đồ Ven (cho quy tắc cộng trừ phần giao) với sơ đồ cây nhiều nhánh (cho quy tắc nhân chuỗi phép thử), giúp em không bao giờ nhầm lúc nào cộng, lúc nào nhân.',
+    coreIdea: "Hai biến cố độc lập khi biết kết quả của biến cố này không làm đổi khả năng xảy ra của biến cố kia. Khi đó xác suất cả hai xảy ra bằng tích hai xác suất.",
+    imageWhy: "Tung hai đồng xu cân đối độc lập. Có 4 cặp kết quả đồng khả năng. Chỉ một cặp có cả hai mặt ngửa nên xác suất bằng 1/4.",
+    check: ["Có ít nhất một mặt ngửa thì xác suất là bao nhiêu?", "Loại đúng một trường hợp là cả hai sấp. Còn 3 trong 4 trường hợp, xác suất 3/4."],
     applications: {
       math: [
         'Cầu nối trực tiếp lên Xác suất có điều kiện, Xác suất toàn phần và Định lí Bayes (G12T12) trong đề TN THPT 2025.',
@@ -1018,8 +1046,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T14': {
     pilotLayout: true,
-    coreIdea: 'Khi khảo sát hàng trăm hay hàng nghìn đối tượng, dữ liệu thực tế hiếm khi liệt kê từng số lẻ mà được gom thành bảng phân bố tần số ghép nhóm [aᵢ; aᵢ₊₁). Thành thạo cách ước lượng số trung bình, trung vị, tứ phân vị và mốt của mẫu ghép nhóm giúp em xử lý gọn các câu Thống kê mới trong đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Mẫu ghép nhóm và số đặc trưng gắn trực tiếp biểu đồ cột tần số (histogram) với công thức nội suy tuyến tính bên trong nhóm chứa trung vị/mốt, giúp em hiểu bản chất công thức thay vì học vẹt ký hiệu.',
+    coreIdea: "Khi dữ liệu được gom thành khoảng, có thể dùng trung điểm mỗi khoảng làm giá trị đại diện. Mỗi trung điểm được tính theo số quan sát của nhóm đó.",
+    imageWhy: "Nhóm từ 0 đến dưới 10 có 2 số, nhóm từ 10 đến dưới 20 có 3 số. Trung điểm là 5 và 15. Trung bình ước tính bằng (2 × 5 + 3 × 15) : 5 = 11.",
+    check: ["Vì sao không lấy trung bình của 5 và 15 luôn?", "Hai nhóm có số quan sát khác nhau. Giá trị 15 đại diện cho 3 số, còn 5 chỉ đại diện cho 2 số."],
     applications: {
       math: [
         'Trực tiếp nối tiếp sang Độ phân tán của mẫu ghép nhóm (G12T11: khoảng tứ phân vị, phương sai, độ lệch chuẩn) — chuyên đề chắc chắn có mặt trong đề TN THPT 2025.',
@@ -1048,14 +1077,15 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Nhìn bảng phân bổ độ tuổi người tập thể dục ở công viên buổi sáng: nhóm [50; 60) có tần số cao nhất, vậy Mốt M₀ chắc chắn nằm trong khoảng nào?'},
       {place: 'school', q: 'Mở phổ điểm môn Toán kỳ thi TN THPT năm trước chia theo từng khoảng 0,5 điểm: tập xác định nhanh nhóm chứa Trung vị và nhóm chứa Mốt.'},
       {place: 'school', q: 'Trong lớp 40 bạn, lập bảng ghép nhóm chiều cao theo bước 5 cm: dùng công thức nội suy tìm Q₁ và Q₃ để biết khoảng chiều cao của 50% bạn ở giữa lớp.'},
-      {place: 'school', q: 'Thử kiểm tra trên một bảng dữ liệu nhỏ: tại sao khi tất cả các nhóm có cùng độ rộng h, việc tính tần số tích lũy ở một cột phụ giúp tìm Q₁, Q₂, Q₃ không bao giờ nhầm nhóm?'},
+      {place: 'school', q: 'Ba nhóm liên tiếp có tần số 3, 6 và 3. Hãy cộng dồn từng hàng. Quan sát thứ 6 nằm trong nhóm nào? Cột cộng dồn giúp em tìm nhóm đó như thế nào?'},
     ],
   },
 
   'G11T15': {
     pilotLayout: true,
-    coreIdea: 'Các hàm số trong đề thi hiếm khi đứng một mình mà thường là tích, thương hoặc hàm hợp lồng nhiều lớp như √(x² + 1), sin(2x), e^{x²} hay ln(x² + 2x). Quy tắc đạo hàm tích, thương và đặc biệt là Quy tắc dây chuyền [f(u)]′ = f′(u)·u′ là kỹ năng tính toán bắt buộc để em giải trơn tru mọi bài toán khảo sát hàm số lớp 12.',
-    imageWhy: 'Hình minh họa Đạo hàm tích, thương và hàm hợp bóc tách hàm hợp như những lớp vỏ đồng tâm từ ngoài vào trong, giúp em nhớ mỗi lần “bóc một lớp” là phải nhân thêm đạo hàm u′ của lớp kế tiếp.',
+    coreIdea: "Khi đạo hàm một tích, lấy đạo hàm từng thừa số và giữ thừa số kia, rồi cộng hai phần. Với hàm hợp, còn phải nhân đạo hàm của hàm bên trong.",
+    imageWhy: "Viết (2x + 1)² dưới dạng u² với u = 2x + 1. Đạo hàm theo u được 2u, nhân tiếp với u′ = 2 được 4(2x + 1).",
+    check: ["Nếu quên đạo hàm bên trong thì thiếu gì?", "Kết quả 2(2x + 1) thiếu thừa số 2. Khai triển rồi lấy đạo hàm cũng cho 8x + 4."],
     applications: {
       math: [
         'Kỹ năng sống còn cho toàn bộ chương Đạo hàm – Khảo sát hàm số (G12T01–04) và phương pháp Đổi biến tích phân lớp 12.',
@@ -1078,7 +1108,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'home', q: 'Bơm khí vào quả bóng bay tròn sao cho bán kính r(t) tăng theo thời gian t: thể tích V(t) = (4/3)π[r(t)]³ là một hàm hợp — lấy đạo hàm theo t cho thấy tốc độ phồng V′(t) = 4πr²·r′(t)!'},
       {place: 'home', q: 'Một quán trà sữa tính doanh thu R(t) = P(t)·Q(t) (giá bán × số ly bán theo tháng): quy tắc đạo hàm tích cho thấy doanh thu tăng phụ thuộc cả tốc độ tăng giá lẫn tốc độ tăng lượng bán.'},
       {place: 'home', q: 'Khi thả một viên sỏi xuống mặt nước tạo vòng tròn sóng lan rộng bán kính r(t) = 2t (cm/s): diện tích vòng sóng S(t) = π[r(t)]² đang tăng nhanh cỡ nào sau 3 giây?'},
-      {place: 'home', q: 'Nhẩm nhanh đạo hàm của hàm phân thức y = (2x + 1)/(x − 3) bằng quy tắc nhân chéo (ad − bc)/(cx + d)² chỉ trong 3 giây.'},
+      {place: 'home', q: 'Với y = (2x + 1)/(x − 3), x ≠ 3, tử số của đạo hàm theo quy tắc thương là 2(x − 3) − (2x + 1). Vì sao hai hạng tử chứa x triệt tiêu? Mẫu số của đạo hàm là gì?'},
       {place: 'road', q: 'Tốc độ di chuyển phụ thuộc lượng xăng tiêu thụ, còn lượng xăng lại phụ thuộc thời gian: dùng quy tắc dây chuyền ds/dt = (ds/dg)·(dg/dt) để nối các tốc độ liên quan.'},
       {place: 'road', q: 'Quan sát bánh răng đồng hồ hay hộp số xe đạp nhiều tầng: tỉ số truyền giữa bánh đầu và bánh cuối chính là tích các tỉ số truyền từng cặp — hình ảnh cơ học của quy tắc dây chuyền!'},
       {place: 'road', q: 'Khi đo hiệu suất nhiên liệu E(t) = Quãng đường(t) / Lượng xăng(t), sự thay đổi hiệu suất theo thời gian tuân theo quy tắc đạo hàm nào?'},
@@ -1090,8 +1120,9 @@ export const OVERVIEWS_G1012 = {
 
   'G11T16': {
     pilotLayout: true,
-    coreIdea: 'Bất phương trình mũ và logarit tuân theo một nguyên tắc vàng duy nhất: so sánh cơ số với 1 để quyết định giữ nguyên hay đảo ngược chiều bất đẳng thức. Kết hợp chặt chẽ điều kiện xác định của logarit và kỹ thuật đặt ẩn phụ giúp em tránh hoàn toàn hai lỗi mất điểm phổ biến nhất trong đề thi THPT.',
-    imageWhy: 'Hình minh họa Bất phương trình mũ và logarit chia đôi bảng trực quan giữa hai nhánh a > 1 (mũi tên cùng chiều) và 0 < a < 1 (mũi tên đảo chiều), kèm biểu tượng cảnh báo đỏ cho miền đối số dương x > 0.',
+    coreIdea: "Trước khi so sánh hai lũy thừa cùng cơ số, hãy xét cơ số. Lớn hơn 1 thì giữ chiều, nằm giữa 0 và 1 thì đảo chiều bất đẳng thức giữa các số mũ.",
+    imageWhy: "Đồ thị y = 2ˣ đi lên vì 2 > 1. Đổi 8 thành 2³, ta thấy 2ˣ > 8 khi và chỉ khi x > 3.",
+    check: ["Nếu đổi thành (1/2)ˣ > (1/2)³ thì sao?", "Hàm mũ cơ số 1/2 giảm. Vì vậy muốn vế trái lớn hơn phải có x < 3."],
     applications: {
       math: [
         'Xuất hiện ổn định 1–2 câu ở đề TN THPT 2025 (từ mức nhận biết đến bài toán đếm số nghiệm nguyên của bất phương trình mũ – logarit).',
@@ -1129,8 +1160,9 @@ export const OVERVIEWS_G1012 = {
   // =========================================================================
   'G12T01': {
     pilotLayout: true,
-    coreIdea: 'Dấu của đạo hàm f′(x) quyết định trực tiếp xu hướng tăng hay giảm của hàm số trên từng khoảng, còn Bảng biến thiên chính là “tấm phim X-quang” thu gọn toàn bộ dáng điệu đồ thị. Nắm vững kỹ năng đọc đồ thị y = f′(x) và biện luận tham số m cho hàm bậc 3, hàm phân thức giúp em chinh phục ngay nhóm câu hỏi trọng tâm nhất đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Tính đơn điệu và bảng biến thiên đặt đồ thị y = f(x) thẳng hàng ngay dưới đồ thị đạo hàm y = f′(x), cho thấy vùng f′(x) nằm trên trục Ox ứng đúng với mũi tên đi lên và vùng dưới trục Ox ứng với mũi tên đi xuống.',
+    coreIdea: "Đọc dấu đạo hàm trên từng khoảng. Dấu dương cho biết hàm tăng, dấu âm cho biết hàm giảm. Chỗ đổi dấu giúp nhận ra cực trị.",
+    imageWhy: "Ở x = −1, dấu chuyển từ dương sang âm nên hàm đạt cực đại. Ở x = 1, dấu chuyển từ âm sang dương nên hàm đạt cực tiểu.",
+    check: ["Chỉ biết đạo hàm bằng 0 đã kết luận có cực trị được chưa?", "Chưa. Chẳng hạn y = x³ có đạo hàm bằng 0 tại 0 nhưng vẫn tăng khi đi qua 0."],
     applications: {
       math: [
         'Mở đầu và chiếm tỷ trọng lớn nhất trong chương Ứng dụng đạo hàm của đề TN THPT 2025 (câu nhận biết bảng biến thiên, câu Đúng/Sai và bài toán tham số m).',
@@ -1165,8 +1197,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T02': {
     pilotLayout: true,
-    coreIdea: 'Cực trị (cực đại, cực tiểu) phản ánh đỉnh và đáy cục bộ nơi đạo hàm đổi dấu, trong khi GTLN (Max) và GTNN (Min) là giá trị cao nhất và thấp nhất trên toàn miền đang xét. Phân biệt chính xác 3 khái niệm điểm cực trị (x₀), giá trị cực trị (y₀) và điểm cực trị đồ thị (x₀; y₀), cùng quy trình tìm Max – Min trên đoạn [a; b], là chìa khóa ăn điểm tuyệt đối cả câu dễ lẫn câu khó TN THPT 2025.',
-    imageWhy: 'Hình minh họa Cực trị và giá trị lớn nhất–nhỏ nhất đặt một ngọn núi nhấp nhô trên đoạn kín [a; b] để em thấy ngay: điểm cực đại cục bộ vẫn có thể thấp hơn đầu mút b, nên tìm Max – Min trên đoạn luôn phải so sánh cả điểm dừng lẫn hai đầu mút.',
+    coreIdea: "Cực trị so sánh với các điểm ở gần. Giá trị lớn nhất và nhỏ nhất phải so với toàn bộ miền đang xét, kể cả hai đầu nếu là đoạn đóng.",
+    imageWhy: "Với y = x² − 2, đỉnh tại x = 0 cho giá trị −2. Trên đoạn [−1, 2], hai đầu cho giá trị −1 và 2. So ba số để tìm giá trị lớn nhất và nhỏ nhất.",
+    check: ["Nếu đổi sang đoạn [1, 2] thì còn nhận −2 làm giá trị nhỏ nhất không?", "Không. Điểm x = 0 nằm ngoài đoạn mới. Hàm tăng trên [1, 2] nên giá trị nhỏ nhất là f(1) = −1."],
     applications: {
       math: [
         'Trực tiếp dẫn sang bài toán thực tế tối ưu hóa (G12T04) — dạng câu trả lời ngắn chắc chắn có trong đề TN THPT 2025.',
@@ -1192,7 +1225,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'home', q: 'Gấp một tấm bìa vuông cạnh 30 cm bằng cách cắt 4 góc vuông nhỏ cạnh x để làm hộp không nắp: dùng đạo hàm tìm x để thể tích hộp đạt Max.'},
       {place: 'road', q: 'Đi phượt qua ba ngọn đèo liên tiếp cao 400m, 950m và 600m: cả ba đỉnh đèo đều là điểm cực đại cục bộ, nhưng chỉ có đỉnh 950m là gì trên cả cung đường?'},
       {place: 'road', q: 'Một con đường dẫn từ chân núi (cao 100m) lên đỉnh dốc cao 500m rồi kết thúc ở trạm nghỉ cao 650m: GTLN của độ cao rơi vào cực đại ở giữa hay đầu mút cuối đường?'},
-      {place: 'road', q: 'Theo dõi biểu đồ giá xăng suốt 1 năm qua: phân biệt “tháng giá đạt đỉnh” (x_CĐ) với “mức giá cao nhất 26.000đ/lít” (y_CĐ) để không bao giờ nhầm khi đọc đề!'},
+      {place: 'road', q: 'Giả sử trên biểu đồ, giá xăng cao nhất vào tháng 6, ở mức 26.000 đồng/lít. Khi đề hỏi “tháng nào”, em đọc trục nào? Nếu đề hỏi “bao nhiêu tiền một lít” thì sao?'},
       {place: 'school', q: 'Trong đề thi thử TN THPT, đọc thật chậm câu hỏi: đề hỏi “Điểm cực tiểu của hàm số” (chọn x) hay “Giá trị cực tiểu” (chọn y) hay “Điểm cực tiểu của đồ thị” (chọn tọa độ (x; y))?'},
       {place: 'school', q: 'Với hàm số y = x + 4/x trên đoạn [1; 5]: nhẩm nhanh đạo hàm y′ = 1 − 4/x² = 0 ⇒ x = 2 ∈ (1; 5), rồi so sánh y(1) = 5, y(2) = 4, y(5) = 5,8 để thấy Min = 4 còn Max rơi vào biên x = 5!'},
       {place: 'school', q: 'Khi giải bài tìm Max – Min của biểu thức lượng giác phức tạp như sin²x + 2sin x + 3, em đặt ẩn phụ t = sin x với đoạn mới là [−1; 1] để đưa về hàm bậc hai siêu gọn.'},
@@ -1201,12 +1234,13 @@ export const OVERVIEWS_G1012 = {
 
   'G12T03': {
     pilotLayout: true,
-    coreIdea: 'Đường tiệm cận (đứng, ngang và tiệm cận xiên quay trở lại trọng tâm chương trình GDPT 2018) đóng vai trò là “bộ khung định hướng” cho đồ thị khi x tiến tới biên hoặc vô cực. Kết hợp tiệm cận, giao điểm trục tọa độ và dấu đạo hàm giúp em nhận diện chuẩn xác trong vài giây cả 3 họ đồ thị trọng tâm thi TN THPT 2025.',
-    imageWhy: 'Hình minh họa Tiệm cận và đồ thị hàm số vẽ rõ các đường nét đứt (tiệm cận đứng, ngang, xiên) làm khung đỡ cho hai nhánh đường cong bám sát dần, giúp em thấy ngay vì sao tiệm cận xiên y = ax + b xuất hiện ở hàm bậc 2/bậc 1.',
+    coreIdea: "Đường tiệm cận mô tả cách đồ thị tiến gần một đường thẳng. Xét riêng lúc x gần điểm bị loại và lúc x đi xa về hai phía.",
+    imageWhy: "Với y = 1/x, khi x tiến tới 0 từ phía phải, y tăng không giới hạn nên x = 0 là tiệm cận đứng. Khi x tiến tới vô cực, y tiến tới 0 nên y = 0 là tiệm cận ngang.",
+    check: ["Mẫu bằng 0 thì luôn có tiệm cận đứng, đúng không?", "Không. Với (x − 1)/(x − 1), khi x khác 1 giá trị luôn là 1. Giới hạn ở 1 hữu hạn nên không có tiệm cận đứng."],
     applications: {
       math: [
         'Trọng tâm mới cực hot của đề TN THPT 2025: tìm tiệm cận đứng, tiệm cận ngang và TIỆM CẬN XIÊN của hàm hữu tỉ (ax² + bx + c)/(mx + n).',
-        'Giúp nhận diện nhanh dấu hệ số a, b, c, d của đồ thị bậc 3, phân thức bậc 1/bậc 1 và bậc 2/bậc 1 trong 10 giây.',
+        'Khi đọc đồ thị, em thử xác định giao điểm với các trục và tìm các đường tiệm cận nếu có. Những dấu hiệu nào giúp em nhận ra dấu của từng hệ số?',
         'Cơ sở phân tích hành vi tiệm cận (Asymptotic Analysis) trong Giải tích toán học và Thuật toán Big-O.',
       ],
       realWorld: [
@@ -1229,7 +1263,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Một vận động viên nhảy dù bật dù ra: vận tốc rơi nhanh dần rồi bám sát một “vận tốc giới hạn” ổn định (khoảng 5 m/s) nhờ lực cản không khí — vận tốc đó là tiệm cận ngang của đồ thị v(t).'},
       {place: 'road', q: 'Nhìn công thức chi phí nhiên liệu xe theo giờ chạy có dạng f(v) = 0,2v + 1 + 40/v (v > 0). Khi chạy rất nhanh (v → +∞), 40/v → 0 nên đường cong bám sát tiệm cận xiên y = 0,2v + 1!'},
       {place: 'road', q: 'Trên đường cao tốc, nếu một tuyến tàu cao tốc tăng tốc càng gần vận tốc ánh sáng c trong thuyết tương đối, năng lượng cần thiết tiến tới +∞ — đường v = c là tiệm cận đứng tự nhiên.'},
-      {place: 'school', q: 'Khi làm bài hàm y = (x² + 2x + 3)/(x − 1), thử thực hiện phép chia đa thức được y = x + 3 + 6/(x − 1): em đọc ra ngay tiệm cận đứng x = 1 và tiệm cận xiên y = x + 3 trong 5 giây!'},
+      {place: 'school', q: 'Chia đa thức, em được (x² + 2x + 3)/(x − 1) = x + 3 + 6/(x − 1). Khi x gần 1, phân thức cuối thay đổi thế nào? Khi |x| tăng rất lớn, vì sao đồ thị lại gần đường y = x + 3?'},
       {place: 'school', q: 'Kiểm tra hàm y = √(x² + 1) / (x − 2): khi x → +∞ thì y → 1, nhưng khi x → −∞ thì √(x²) = −x nên y → −1 — hàm này có tới MẤY tiệm cận ngang?'},
       {place: 'school', q: 'Nhìn vào tâm đối xứng của đồ thị hàm bậc 2/bậc 1: đó luôn là giao điểm của hai đường nào?'},
     ],
@@ -1237,8 +1271,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T04': {
     pilotLayout: true,
-    coreIdea: 'Khảo sát và vẽ đồ thị tổng hợp toàn bộ kiến thức đạo hàm, cực trị, tiệm cận thành bức tranh hoàn chỉnh, còn mô hình hóa bài toán tối ưu bằng đạo hàm là phần ứng dụng đắt giá nhất của Giải tích 12. Trong cấu trúc đề TN THPT 2025, các câu trả lời ngắn về tối ưu hình học, đường đi ngắn nhất và tối ưu lợi nhuận doanh nghiệp gần như chắc chắn xuất hiện.',
-    imageWhy: 'Hình minh họa Khảo sát hàm số và bài thực tế nối sơ đồ 5 bước khảo sát với một mô hình tối ưu hóa thực tế (từ chọn ẩn x, đặt ràng buộc miền, lập hàm mục tiêu f(x) đến tìm cực trị trên đồ thị), cho thấy toán học trực tiếp giải quyết bài toán đời sống.',
+    coreIdea: "Đặt biến và giới hạn theo dữ kiện trước khi lập hàm cần tối ưu. Dùng đạo hàm để tìm điểm cần xét rồi kiểm tra kết quả theo đơn vị của đề.",
+    imageWhy: "Hình chữ nhật có chu vi 20 m. Gọi một cạnh là x thì cạnh kia dài 10 − x. Diện tích x(10 − x) bằng 25 − (x − 5)² nên lớn nhất khi x = 5.",
+    check: ["Nếu đáp án là 5 m thì đã trả lời câu hỏi diện tích lớn nhất chưa?", "Chưa. 5 m là độ dài cạnh. Diện tích lớn nhất bằng 5 × 5 = 25 m²."],
     applications: {
       math: [
         'Trọng tâm câu hỏi Trả lời ngắn và Đúng/Sai ứng dụng thực tế trong đề thi TN THPT 2025, ĐGNL và ĐGTD.',
@@ -1273,12 +1308,13 @@ export const OVERVIEWS_G1012 = {
 
   'G12T05': {
     pilotLayout: true,
-    coreIdea: 'Hệ tọa độ không gian Oxyz là phiên bản 3D tự nhiên của hệ Oxy, nơi mỗi điểm là bộ ba (x; y; z) và mọi bài toán hình không gian hóc búa đều có thể “đại số hóa” thành phép tính tọa độ. Ngoài tích vô hướng tính góc – vuông góc, tích có hướng [u⃗, v⃗] là vũ khí độc quyền của không gian 3D giúp tìm vectơ pháp tuyến, tính diện tích tam giác và thể tích khối tứ diện – hình hộp cực nhanh.',
-    imageWhy: 'Hình minh họa Vectơ và tọa độ không gian biểu diễn ba trục Ox, Oy, Oz đôi một vuông góc cùng quy tắc bàn tay phải cho tích có hướng [u⃗, v⃗] vuông góc với cả hai vectơ thành phần.',
+    coreIdea: "Vectơ trong không gian có ba thành phần theo các trục x, y, z. Muốn tìm vectơ từ A đến B, lấy tọa độ điểm cuối trừ tọa độ điểm đầu theo đúng thứ tự.",
+    imageWhy: "Đọc ba trục của hình trước. Ví dụ, đi từ A(1, 2, 3) đến B(4, 2, 1) làm x tăng 3, y không đổi và z giảm 2. Vectơ AB có tọa độ (3, 0, −2).",
+    check: ["Đổi chiều đi từ B về A thì sao?", "Mỗi thành phần đổi dấu. Vectơ BA có tọa độ (−3, 0, 2)."],
     applications: {
       math: [
         'Nền tảng cho toàn bộ chương Hình giải tích Oxyz (Mặt phẳng G12T06, Đường thẳng – Mặt cầu G12T07) chiếm tới ~20–25% đề TN THPT 2025.',
-        'Công cụ “tọa độ hóa” giải siêu tốc các bài toán góc và khoảng cách hình học không gian cổ điển trong đề thi trắc nghiệm.',
+        'Đặt hệ trục tọa độ theo các cạnh vuông góc. Khi đã biết tọa độ các đỉnh, em có thể tính góc hoặc khoảng cách bằng vectơ.',
         'Nền tảng của Đồ họa 3D, Robotics, Thị giác máy tính và Cơ học vật rắn ở bậc đại học.',
       ],
       realWorld: [
@@ -1309,8 +1345,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T06': {
     pilotLayout: true,
-    coreIdea: 'Mọi mặt phẳng trong không gian Oxyz đều được xác định gọn gàng bởi đúng một phương trình bậc nhất Ax + By + Cz + D = 0, trong đó bộ ba hệ số (A; B; C) chính là vectơ pháp tuyến chỉ hướng vuông góc của mặt phẳng. Từ phương trình này, các bài toán khoảng cách, song song, vuông góc và góc giữa hai mặt phẳng trở nên đơn giản như bấm máy.',
-    imageWhy: 'Hình minh họa Phương trình mặt phẳng làm nổi bật vectơ pháp tuyến n⃗ = (A; B; C) đâm vuông góc ra khỏi mặt phẳng (P) và đoạn vuông góc hạ từ điểm M₀ xuống (P) minh họa công thức khoảng cách d(M₀, (P)).',
+    coreIdea: "Một điểm và một vectơ pháp tuyến khác vectơ không xác định một mặt phẳng. Pháp tuyến là vectơ vuông góc với mặt phẳng.",
+    imageWhy: "Trên hình, n vuông góc với mặt phẳng qua M. Lấy tích vô hướng của n với vectơ nối M tới một điểm bất kỳ trên mặt phẳng, ta được 0.",
+    check: ["Mặt phẳng có pháp tuyến (0, 0, 1) và đi qua (1, 2, 3) có phương trình gì?", "Chỉ thành phần z còn lại trong tích vô hướng. Ta có z − 3 = 0, tức z = 3."],
     applications: {
       math: [
         'Phần ghi điểm chắc chắn trong đề TN THPT 2025 (viết phương trình mặt phẳng, tính khoảng cách, góc giữa hai mặt phẳng và câu ứng dụng thực tế Oxyz).',
@@ -1325,7 +1362,7 @@ export const OVERVIEWS_G1012 = {
     },
     takeaways: [
       'Phương trình mặt phẳng qua M₀(x₀; y₀; z₀) nhận n⃗ = (A; B; C) làm VTPT là A(x − x₀) + B(y − y₀) + C(z − z₀) = 0; nếu biết hai VTCP u⃗, v⃗ không cùng phương nằm trên (hoặc song song) mặt phẳng thì lấy n⃗ = [u⃗, v⃗].',
-      'Phương trình mặt phẳng theo đoạn chắn đi qua A(a; 0; 0), B(0; b; 0), C(0; 0; c) (abc ≠ 0): x/a + y/b + z/c = 1 — công thức viết siêu tốc chỉ trong 3 giây!',
+      'Phương trình mặt phẳng theo đoạn chắn đi qua A(a; 0; 0), B(0; b; 0), C(0; 0; c) (abc ≠ 0): x/a + y/b + z/c = 1. Thay tọa độ từng điểm A, B, C vào, em đều được vế trái bằng 1.',
       'Khoảng cách từ M(x₀; y₀; z₀) đến (P): Ax + By + Cz + D = 0 là d(M, (P)) = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²); khoảng cách hai mặt phẳng song song cùng VTPT (A; B; C) là |D₁ − D₂| / √(A² + B² + C²).',
       'Bẫy hay sai: dùng công thức |D₁ − D₂|/√(A² + B² + C²) cho hai mặt phẳng song song nhưng CHƯA đưa hệ số (A; B; C) của hai phương trình về bằng nhau (ví dụ x + 2y − z + 1 = 0 và 2x + 4y − 2z + 5 = 0)!',
     ],
@@ -1345,8 +1382,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T07': {
     pilotLayout: true,
-    coreIdea: 'Đường thẳng trong Oxyz (dạng tham số và chính tắc) mô tả quỹ đạo chuyển động thẳng 3D qua một điểm và vectơ chỉ phương, còn mặt cầu (x − a)² + (y − b)² + (z − c)² = R² mô tả vùng không gian cách tâm một khoảng R. Làm chủ các bài toán vị trí tương đối, góc và tương giao đường thẳng – mặt phẳng – mặt cầu giúp em hoàn thiện trọn bộ 100% mảng Oxyz đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Đường thẳng và mặt cầu thể hiện tia đường thẳng xuyên qua mặt cầu và mặt phẳng cắt mặt cầu theo đường tròn giao tuyến có r² + d² = R², giúp em liên tưởng ngay định lí Pythagore 3D quen thuộc.',
+    coreIdea: "Để tìm giao điểm của đường thẳng và mặt cầu, biểu diễn điểm trên đường theo tham số rồi thay vào phương trình mặt cầu.",
+    imageWhy: "Điểm M(t, 0, 0) chạy trên trục Ox. Mặt cầu tâm O bán kính 2 có phương trình x² + y² + z² = 4. Thay tọa độ M vào được t² = 4.",
+    check: ["Hai giao điểm có tọa độ nào?", "Ta có t = −2 hoặc t = 2. Thay lại được (−2, 0, 0) và (2, 0, 0)."],
     applications: {
       math: [
         'Chiếm 2–4 câu trong đề TN THPT 2025 (từ nhận biết VTCP/tâm-bán kính đến câu trả lời ngắn ứng dụng thực tế về radar, đường bay, tàu ngầm và mặt cầu).',
@@ -1381,8 +1419,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T08': {
     pilotLayout: true,
-    coreIdea: 'Nguyên hàm là bài toán ngược của đạo hàm: biết tốc độ biến thiên tức thời f(x), ta khôi phục lại hàm gốc F(x) + C sai khác nhau một hằng số tích phân C. Làm chủ bảng nguyên hàm cơ bản, quy tắc hàm hợp tuyến tính f(ax + b) (chia thêm 1/a) và điều kiện ban đầu F(x₀) = y₀ là bước mở màn trực tiếp cho toàn bộ chương Tích phân lớp 12.',
-    imageWhy: 'Hình minh họa Nguyên hàm vẽ một họ đường cong y = F(x) + C dịch chuyển tịnh tiến song song lên xuống dọc theo trục Oy (có cùng độ dốc tại mọi x), cho thấy chỉ khi biết thêm 1 điểm đi qua F(x₀) = y₀ mới khóa chặt được duy nhất một đường cong.',
+    coreIdea: "F là một nguyên hàm của f trên một khoảng nếu F′ = f trên khoảng đó. Cộng một hằng số vào F vẫn cho cùng đạo hàm.",
+    imageWhy: "Với f(x) = 2x, thử F(x) = x². Vì (x²)′ = 2x nên họ nguyên hàm là x² + C, trong đó C là hằng số.",
+    check: ["Nếu biết F(1) = 4 thì C bằng bao nhiêu?", "Thay x = 1 được 1 + C = 4 nên C = 3. Lấy đạo hàm của x² + 3 vẫn được 2x."],
     applications: {
       math: [
         'Cơ sở bắt buộc để tính mọi Tích phân xác định (G12T09) bằng công thức Newton–Leibniz và tính Diện tích – Thể tích (G12T10).',
@@ -1397,9 +1436,9 @@ export const OVERVIEWS_G1012 = {
     },
     takeaways: [
       'Bảng nguyên hàm cốt lõi: ∫x^α dx = x^{α+1}/(α+1) + C (α ≠ −1); ∫(1/x) dx = ln|x| + C; ∫eˣ dx = eˣ + C; ∫aˣ dx = aˣ/ln a + C; ∫cos x dx = sin x + C; ∫sin x dx = −cos x + C; ∫(1/cos²x) dx = tan x + C; ∫(1/sin²x) dx = −cot x + C.',
-      'Quy tắc vàng cho hàm hợp bậc nhất f(ax + b) (a ≠ 0): nếu ∫f(x)dx = F(x) + C thì ∫f(ax + b)dx = (1/a)·F(ax + b) + C (ví dụ ∫e^{3x+1} dx = (1/3)e^{3x+1} + C; ∫cos(2x) dx = (1/2)sin(2x) + C).',
+      'Quy tắc cho hàm hợp bậc nhất f(ax + b) (a ≠ 0): nếu ∫f(x)dx = F(x) + C thì ∫f(ax + b)dx = (1/a)·F(ax + b) + C (ví dụ ∫e^{3x+1} dx = (1/3)e^{3x+1} + C; ∫cos(2x) dx = (1/2)sin(2x) + C).',
       'Tìm một nguyên hàm thỏa điều kiện F(x₀) = y₀: tìm họ F(x) + C, thay x = x₀ giải tìm duy nhất hằng số C rồi viết lại hàm cụ thể.',
-      'Bẫy hay sai: nhầm dấu giữa đạo hàm và nguyên hàm của sin/cos (∫sin x dx = −cos x + C, có dấu TRỪ!), quên chia 1/a với f(ax + b), quên dấu giá trị tuyệt đối trong ln|x|, và thử ngược kết quả bằng cách lấy đạo hàm lại để chắc chắn 100%!',
+      'Bẫy hay sai: nhầm dấu giữa đạo hàm và nguyên hàm của sin/cos (∫sin x dx = −cos x + C, có dấu TRỪ!), quên chia 1/a với f(ax + b), quên dấu giá trị tuyệt đối trong ln|x|, và thử ngược kết quả bằng cách lấy đạo hàm lại để xem có thu được hàm ban đầu hay không.',
     ],
     lifeQuestions: [
       {place: 'home', q: 'Biết vòi nước chảy vào bể với tốc độ cố định 15 lít/phút và ban đầu bể đã có sẵn 40 lít nước: 40 lít ban đầu đóng vai trò chính là hằng số nào trong công thức nguyên hàm V(t) = 15t + C?'},
@@ -1409,7 +1448,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Xe máy đang đứng yên (v(0) = 0) tăng tốc đều với gia tốc a(t) = 2 m/s²: lấy nguyên hàm lần 1 ra vận tốc v(t) = 2t, lấy nguyên hàm lần 2 ra quãng đường s(t) = t² — đúng công thức Vật lý ½at²!'},
       {place: 'road', q: 'Hai chiếc xe cùng chạy với biểu đồ vận tốc y hệt nhau v(t), nhưng xe A xuất phát ở km số 0 còn xe B xuất phát ở km số 5: đồ thị quãng đường hai xe chính là hai nguyên hàm lệch nhau hằng số C = 5.'},
       {place: 'road', q: 'Khi đạp phanh giảm tốc đều a(t) = −4 m/s² từ tốc độ ban đầu 20 m/s: điều kiện v(0) = 20 giúp khóa chặt hằng số C trong v(t) = −4t + 20.'},
-      {place: 'school', q: 'Trong phòng thi trắc nghiệm gặp câu “Họ nguyên hàm của f(x) là...”, ngoài tính trực tiếp, em có thể đạo hàm ngược đáp án hoặc bấm d/dx trên máy tính để kiểm tra lại không bao giờ sai dấu sin/cos!'},
+      {place: 'school', q: 'Để kiểm tra một nguyên hàm, hãy lấy đạo hàm của nó và so với hàm ban đầu. Trong hai hàm cos x và −cos x, hàm nào có đạo hàm bằng sin x?'},
       {place: 'school', q: 'Xét hàm f(x) = 1/(2x − 1): khi tìm nguyên hàm phải viết (1/2)·ln|2x − 1| + C — tại sao dấu trị tuyệt đối cực kỳ quan trọng nếu đề hỏi giá trị F(0)?'},
       {place: 'school', q: 'Nếu biết hàm chi phí biên C′(x) = 3x² + 20 (nghìn đồng) và chi phí cố định ban đầu C(0) = 500, lập ngay hàm tổng chi phí C(x) để dự báo ngân sách CLB.'},
     ],
@@ -1417,8 +1456,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T09': {
     pilotLayout: true,
-    coreIdea: 'Tích phân xác định ∫_a^b f(x)dx tính tổng tích lũy liên tục của một đại lượng trên đoạn [a; b] và được tính gọn gàng bằng công thức Newton–Leibniz F(b) − F(a) mà không phụ thuộc hằng số C. Ngoài các bài toán tính chất – tách cận, ý nghĩa vật lý “tích phân vận tốc cho quãng đường” là dạng câu hỏi thực tế quen thuộc bậc nhất của đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Tích phân xác định chia vùng dưới đường cong y = f(x) thành vô số dải hình chữ nhật siêu mảnh rồi ghép lại thành một giá trị số chính xác F(b) − F(a), với vùng trên Ox mang dấu dương và vùng dưới Ox mang dấu âm.',
+    coreIdea: "Để tính tích phân xác định của một hàm liên tục, tìm một nguyên hàm rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới.",
+    imageWhy: "Hình tô dưới đường y = x từ 0 tới b với b dương là tam giác. Diện tích bằng b²/2. Tính nguyên hàm x²/2 tại b rồi trừ giá trị tại 0 cũng được b²/2.",
+    check: ["Nếu đổi thứ tự hai cận thì điều gì thay đổi?", "Phép trừ đảo chiều, nên tích phân bằng −b²/2. Diện tích hình vẫn là b²/2."],
     applications: {
       math: [
         'Cầu nối trực tiếp sang Ứng dụng tích phân tính Diện tích hình phẳng và Thể tích khối tròn xoay (G12T10).',
@@ -1447,14 +1487,15 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Nếu một người đi tới 5m rồi quay ngược lại 3m (vận tốc đổi dấu từ dương sang âm): phân biệt độ dời ∫v(t)dt = 2m với tổng quãng đường ∫|v(t)|dt = 8m.'},
       {place: 'school', q: 'Khi đề cho hàm f(x) chia hai nhánh tại x = 1 và yêu cầu tính ∫_0^3 f(x)dx: em phải tách thành tổng hai tích phân trên [0; 1] và [1; 3] trước khi tính.'},
       {place: 'school', q: 'Thử kiểm tra nhanh tích phân hàm lẻ trên đoạn đối xứng [−a; a], ví dụ ∫_{−2}^2 (x³ + sin x)dx: hai phần dương và âm triệt tiêu hoàn toàn nên kết quả bằng đúng 0!'},
-      {place: 'school', q: 'Khi luyện đề, tập sử dụng phím bấm tích phân trên máy tính cầm tay để kiểm chứng lại kết quả giải tay của ∫_a^b f(x)dx trong 5 giây.'},
+      {place: 'school', q: 'Sau khi tính ∫₀² x² dx bằng nguyên hàm, em thử tính lại trên máy tính. Kết quả 2,666… có phù hợp với phân số 8/3 không?'},
     ],
   },
 
   'G12T10': {
     pilotLayout: true,
-    coreIdea: 'Ứng dụng tích phân mở khóa khả năng tính chính xác diện tích mọi hình phẳng cong (cổng parabol, cánh hoa, logo) và thể tích mọi vật thể có thiết diện biến thiên hoặc khối tròn xoay (bình hoa, trống đồng, thùng rượu). Đây là một trong những nguồn cung cấp câu hỏi Trả lời ngắn thực tế phong phú và hấp dẫn nhất trong đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Diện tích và thể tích bằng tích phân cho thấy một hình phẳng quay quanh trục Ox tạo thành khối tròn xoay gồm vô số “đồng xu mỏng” có bán kính y = f(x) và diện tích mặt π[f(x)]², giải thích trực quan vì sao công thức thể tích có chữ π và bình phương y².',
+    coreIdea: "Diện tích giữa hai đồ thị được tính bằng cách cộng các dải có chiều cao là khoảng cách giữa chúng. Chiều cao này luôn không âm.",
+    imageWhy: "Từ a đến b, tại mỗi x lấy giá trị trên trừ giá trị dưới. Nếu hai đồ thị đổi vị trí, chia khoảng tại giao điểm hoặc dùng giá trị tuyệt đối của hiệu.",
+    check: ["Vì sao không lấy tích phân của hiệu rồi mới lấy giá trị tuyệt đối?", "Khi hai đồ thị đổi vị trí, phần dương và âm có thể triệt tiêu nhau. Diện tích từng phần đều phải được cộng vào."],
     applications: {
       math: [
         'Xuất hiện gần như chắc chắn ở dạng bài toán thực tế trả lời ngắn trong đề TN THPT 2025 (tính diện tích bồn hoa/cổng vòm, thể tích bình gốm/lều trại/thùng gỗ).',
@@ -1489,8 +1530,9 @@ export const OVERVIEWS_G1012 = {
 
   'G12T11': {
     pilotLayout: true,
-    coreIdea: 'Một mẫu số liệu ghép nhóm không chỉ cần biết mức trung bình (lớp 11) mà còn phải đo xem dữ liệu phân tán rộng hay tập trung sát nhau — đó là vai trò của khoảng biến thiên (R), khoảng tứ phân vị (Δ_Q), phương sai (s²) và độ lệch chuẩn (s). Đây là chuyên đề mới trọng tâm của chương trình lớp 12 GDPT 2018 và xuất hiện đều đặn trong đề TN THPT 2025.',
-    imageWhy: 'Hình minh họa Độ phân tán của mẫu ghép nhóm đặt hai biểu đồ cột (histogram) có cùng trung tâm cạnh nhau: một biểu đồ nhọn hẹp (độ lệch chuẩn nhỏ, đồng đều) và một biểu đồ bẹt trải rộng (độ lệch chuẩn lớn, phân hóa mạnh).',
+    coreIdea: "Với mẫu ghép nhóm, dùng giá trị đại diện của mỗi nhóm để ước tính mức phân tán. Phương sai là trung bình có trọng số của bình phương các độ lệch so với trung bình.",
+    imageWhy: "Hai nhóm có cùng tần số, trung điểm 5 và 15 nên trung bình là 10. Độ lệch là −5 và 5. Cả hai bình phương bằng 25 nên phương sai là 25.",
+    check: ["Độ lệch chuẩn bằng bao nhiêu?", "Lấy căn bậc hai số học của phương sai. Ta được √25 = 5, cùng đơn vị với số liệu ban đầu."],
     applications: {
       math: [
         'Xuất hiện trực tiếp trong đề TN THPT 2025 (câu Đúng/Sai và câu Trả lời ngắn tính Δ_Q, s², s từ bảng ghép nhóm).',
@@ -1525,12 +1567,13 @@ export const OVERVIEWS_G1012 = {
 
   'G12T12': {
     pilotLayout: true,
-    coreIdea: 'Xác suất có điều kiện P(A|B) cập nhật khả năng xảy ra của biến cố A khi đã biết chắc thông tin B xảy ra, còn công thức Xác suất toàn phần và Định lí Bayes cho phép “đảo ngược nguyên nhân từ kết quả quan sát”. Đây là chuyên đề hoàn toàn mới và cực kỳ nổi bật trong đề thi TN THPT 2025 (thường rơi vào câu Đúng/Sai và Trả lời ngắn phân loại cao).',
-    imageWhy: 'Hình minh họa Xác suất có điều kiện và Bayes dùng sơ đồ cây hai tầng (Nhánh nguyên nhân H₁, H₂ → Nhánh kết quả A), giúp em thấy ngay Xác suất toàn phần là cộng tất cả các đường dẫn tới A, còn Bayes là lấy nhánh mục tiêu chia cho tổng đó.',
+    coreIdea: "Khi đã biết một sản phẩm bị lỗi, chỉ xét các sản phẩm lỗi. Xác suất nó đến từ xưởng A bằng phần lỗi của A chia cho phần lỗi của cả hai xưởng.",
+    imageWhy: "Tưởng tượng 1 000 sản phẩm theo tỉ lệ trên cây. A làm 600 và có 600 × 0,02 = 12 sản phẩm lỗi. B làm 400 và có 400 × 0,05 = 20 sản phẩm lỗi. Tổng cộng có 32 sản phẩm lỗi.",
+    check: ["Biết sản phẩm được chọn ngẫu nhiên bị lỗi. Xác suất nó đến từ A là bao nhiêu?", "Trong 32 sản phẩm lỗi có 12 từ A nên xác suất là 12/32 = 3/8. Mẫu số là 32 vì đề đã cho biết sản phẩm bị lỗi."],
     applications: {
       math: [
         'Trọng tâm mới cực hot của đề TN THPT 2025: 1 câu Đúng/Sai và/hoặc 1 câu Trả lời ngắn về Xác suất có điều kiện, Xác suất toàn phần và Bayes.',
-        'Đỉnh cao của toàn bộ mạch Xác suất THPT (Lớp 10 cổ điển → Lớp 11 độc lập → Lớp 12 có điều kiện & Bayes).',
+        'Em có thể so sánh xác suất ban đầu với xác suất sau khi biết thêm một sự kiện đã xảy ra.',
         'Xương sống của Trí tuệ nhân tạo hiện đại: bộ lọc thư rác Naive Bayes, mạng Bayes (Bayesian Networks) và học máy suy luận xác suất.',
       ],
       realWorld: [
@@ -1555,7 +1598,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Cửa hàng nhập táo từ hai kho A (70% tổng hàng, 95% tươi) và kho B (30%, 80% tươi): mua ngẫu nhiên một quả thấy tươi, khả năng quả đó đến từ kho A tăng lên bao nhiêu phần trăm?'},
       {place: 'school', q: 'Trong lớp học, biết học sinh đạt điểm Giỏi Toán (biến cố B) làm thay đổi xác suất học sinh đó cũng Giỏi Lý (biến cố A): đó chính là khác biệt giữa P(A|B) và P(A).'},
       {place: 'school', q: 'Rút liên tiếp 2 lá bài KHÔNG hoàn lại từ bộ 52 lá: xác suất lá thứ hai là Át khi biết lá đầu đã là Át là 3/51 — đây là ví dụ kinh điển nhất của công thức nhân tổng quát P(A ∩ B) = P(A)·P(B|A).'},
-      {place: 'school', q: 'Một đề thi trắc nghiệm có 4 đáp án: xác suất học sinh hiểu bài là 0,7 (làm đúng 100%), không hiểu thì đoán bừa (đúng 0,25). Nếu học sinh làm ĐÚNG câu đó, dùng Bayes tính xác suất bạn ấy thực sự hiểu bài!'},
+      {place: 'school', q: 'Giả sử 70% học sinh hiểu bài và luôn trả lời đúng. Các bạn còn lại đoán đều trong 4 lựa chọn, chỉ một lựa chọn đúng. Nếu chọn ngẫu nhiên một bạn đã trả lời đúng, xác suất bạn ấy hiểu bài là bao nhiêu?'},
     ],
   },
 
@@ -1564,8 +1607,9 @@ export const OVERVIEWS_G1012 = {
   // =========================================================================
   'EN10T01': {
     pilotLayout: true,
-    coreIdea: 'Rút gọn mệnh đề quan hệ (Reduced Relative Clauses) giúp loại bỏ đại từ quan hệ và động từ thừa để biến câu dài rườm rà thành câu học thuật súc tích bằng V-ing (chủ động), V3/ed (bị động) hoặc to-V (sau the first/last/only). Đây là cấu trúc xuất hiện dày đặc trong đề TN THPT 2025 dạng điền tờ rơi/đoạn văn (Cloze), TOEIC Part 5 và IELTS Writing Band 6.5+.',
-    imageWhy: 'Minh họa chủ đề Reduced Relative Clauses trực quan hóa thao tác “cắt gọn” đại từ who/which/that cùng trợ động từ, đặt song song 3 nhánh V-ing, V3/ed và to-V để em phân biệt ngay chủ động với bị động trong 3 giây.',
+    coreIdea: "Khi rút gọn mệnh đề quan hệ, xác định danh từ phía trước thực hiện hay nhận hành động. Với hành động đang diễn ra ở thể chủ động, có thể dùng dạng -ing.",
+    imageWhy: "Trong students who are waiting, chính học sinh đang chờ. Bỏ who are, ta được students waiting. Cụm students invited lại chỉ những học sinh được mời.",
+    check: ["Rút gọn the books that were printed here thế nào?", "Dùng the books printed here. Sách là đối tượng được in nên giữ dạng quá khứ phân từ printed."],
     applications: {
       math: [
         'Xuất hiện hầu như năm nào cũng có trong đề TN THPT 2025 (câu Cloze điền cụm phân từ), ĐGNL và TOEIC Part 5.',
@@ -1600,8 +1644,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN10T02': {
     pilotLayout: true,
-    coreIdea: 'Phân tích lập luận và nhận diện lỗi suy luận (Argument, Bias & Evidence) rèn tư duy phản biện bằng tiếng Anh: phân biệt tương quan với nhân quả (correlation ≠ causation), phát hiện lệch mẫu khảo sát (sampling bias) và chỉ ra giả định ẩn (unstated assumptions). Đây là kỹ năng vàng để chinh phục SAT Reading, IELTS Reading/Writing và phần Tư duy đọc hiểu của đề ĐGNL.',
-    imageWhy: 'Minh họa chủ đề Argument, Bias & Evidence tách một lập luận thành 3 mảnh ghép rõ ràng: Tiền đề/Bằng chứng (Evidence) → Giả định ẩn (Assumption) → Kết luận (Conclusion), giúp em nhìn ra ngay lỗ hổng logic thay vì bị ngôn từ thuyết phục.',
+    coreIdea: "Xác định tác giả khảo sát ai rồi so với nhóm mà tác giả muốn kết luận. Nếu hai nhóm khác nhau, mẫu khảo sát có thể thiên lệch.",
+    imageWhy: "Chỉ hỏi người đến phòng tập về thói quen vận động rồi kết luận cho toàn thị trấn sẽ bỏ qua người không đến phòng tập.",
+    check: ["Tăng số người được hỏi trong cùng phòng tập có giải quyết được vấn đề không?", "Chưa. Dù mẫu lớn hơn, người không đến phòng tập vẫn vắng mặt. Cần chọn người từ nhiều nhóm trong thị trấn."],
     applications: {
       math: [
         'Trực tiếp áp dụng vào dạng câu Evaluate/Weaken/Strengthen Argument trong SAT, GMAT và phần Đọc hiểu tư duy logic ĐGNL.',
@@ -1636,13 +1681,14 @@ export const OVERVIEWS_G1012 = {
 
   'EN10T03': {
     pilotLayout: true,
-    coreIdea: 'Đọc thông báo và email công sở chuẩn TOEIC (Part 5 & Part 7) rèn tốc độ quét thông tin chính xác (skimming & scanning) trên các văn bản thực tế như lịch bảo trì, thông báo nhân sự, thư phản hồi khách hàng và hóa đơn. Song song đó, nắm chắc ngữ pháp từ loại và giới từ Part 5 giúp em ghi điểm nhanh cả bài thi TOEIC lẫn dạng bài đọc tờ rơi – thông báo mới của TN THPT 2025.',
-    imageWhy: 'Minh họa chủ đề TOEIC Office & Notice Reading làm nổi bật bố cục chuẩn của một email/thông báo (Subject – Date – Action Required – Deadline), giúp mắt em biết chính xác cần lia tới vùng nào trước để trả lời từng loại câu hỏi.',
+    coreIdea: "Khi đọc thông báo công việc, tìm người nhận, việc phải làm và hạn cuối. Phân biệt before với by.",
+    imageWhy: "Submit the form by Friday cho phép nộp trong ngày thứ Sáu nếu không có giờ cụ thể khác. Before Friday yêu cầu nộp sớm hơn ngày đó.",
+    check: ["Nếu thư ghi before Friday, nộp vào sáng thứ Sáu có kịp không?", "Không. Sáng thứ Sáu đã thuộc ngày thứ Sáu. Nộp vào thứ Năm sẽ thỏa điều kiện."],
     applications: {
       math: [
         'Trực tiếp đáp ứng dạng câu hỏi mới “Đọc thông báo/tờ rơi/quảng cáo” (Announcement/Leaflet Cloze) trong cấu trúc đề TN THPT 2025.',
         'Luyện kỹ năng cốt lõi cho TOEIC Reading 650–850+ (chuẩn đầu ra tiếng Anh bắt buộc của hầu hết các trường đại học Việt Nam).',
-        'Rèn phản xạ chọn từ loại (N/V/Adj/Adv) trong 10 giây không cần dịch hết cả câu dài.',
+        'Em nhìn các từ đứng cạnh chỗ trống để đoán từ loại cần điền. Chẳng hạn, trong “a ___ student”, từ mô tả học sinh thường là tính từ.',
       ],
       realWorld: [
         'Đọc nhanh email từ nhà trường, ban tổ chức cuộc thi, trung tâm tiếng Anh hoặc doanh nghiệp nước ngoài mà không bỏ sót hạn chót (deadline).',
@@ -1653,11 +1699,11 @@ export const OVERVIEWS_G1012 = {
     takeaways: [
       'Cấu trúc quét email/notice 3 giây: đọc dòng Subject (chủ đề chính) → dòng đầu tiên (mục đích viết thư) → tìm ngày giờ/địa điểm/số tiền/hạn chót → câu cuối cùng (yêu cầu hành động tiếp theo).',
       'Bộ từ vựng công sở tần suất cao: maintenance (bảo trì), relocate (chuyển địa điểm), reimburse (hoàn trả chi phí), mandatory (bắt buộc), inquire (hỏi thông tin), in advance (trước), effective immediately (có hiệu lực ngay).',
-      'Mẹo Part 5 siêu tốc theo vị trí từ loại: mạo từ (a/an/the) + [Adv] + [Adj] + [Noun]; đứng trước/sau động từ thường dùng trạng từ (-ly); sau giới từ (for, in, by, regarding) dùng Danh từ hoặc V-ing.',
+      'Ở Part 5, thử tìm danh từ chính trước khi điền chỗ trống. Một cụm từ có thể có dạng mạo từ (a/an/the) + [Adv] + [Adj] + [Noun]; đứng trước/sau động từ thường dùng trạng từ (-ly); sau giới từ (for, in, by, regarding) dùng Danh từ hoặc V-ing.',
       'Bẫy hay sai: chọn từ giống y hệt trong bài nhưng sai chi tiết ngày giờ (ví dụ thông báo ghi “rescheduled from Tuesday to Thursday” mà vẫn chọn Tuesday!), hoặc nhầm “notify” (thông báo cho ai) với “notice” (chú ý/bản thông báo).',
     ],
     lifeQuestions: [
-      {place: 'home', q: 'Mở hộp thư email của em chọn 1 thông báo tiếng Anh bất kỳ (từ Google, app học tập hay game). Đọc dòng Subject và câu đầu tiên để tóm tắt mục đích email trong 10 giây.'},
+      {place: 'home', q: 'Một email có tiêu đề “Class trip” và mở đầu bằng “Please return the permission form by Friday.” Em cần nộp gì và chậm nhất vào ngày nào?'},
       {place: 'home', q: 'Đọc phần chính sách bảo hành hoặc hướng dẫn sử dụng tiếng Anh của một thiết bị điện tử trong nhà. Tìm các từ khóa như “warranty”, “eligible”, “prior to”.'},
       {place: 'home', q: 'Thử viết một dòng Subject email bằng tiếng Anh thật ngắn gọn để xin đổi lịch học thêm với giáo viên (ví dụ: “Request to Reschedule Friday Class”).'},
       {place: 'home', q: 'Quan sát thông báo bảo trì ứng dụng (App Maintenance Notice): xác định chính xác khung giờ ngừng dịch vụ và hành động người dùng cần làm trước đó.'},
@@ -1672,8 +1718,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN10T04': {
     pilotLayout: true,
-    coreIdea: 'Động từ khuyết thiếu hoàn thành (Modal Perfects: must have, can’t have, might/may/could have, should have + V3/ed) cho phép em suy đoán mức độ chắc chắn về một sự việc ĐÃ xảy ra trong quá khứ dựa trên manh mối hiện tại, hoặc bày tỏ sự tiếc nuối/phê bình về việc đáng lẽ nên làm. Đây là điểm ngữ pháp B1+–B2 rất hay xuất hiện trong đề TN THPT, IELTS Speaking và viết lại câu.',
-    imageWhy: 'Minh họa chủ đề Modal Perfects sắp xếp các cấu trúc trên một “thang đo độ chắc chắn quá khứ” từ 100% khẳng định (must have V3) → 50% phỏng đoán (might/may/could have V3) → 0% phủ định chắc chắn (can’t/couldn’t have V3), tách riêng nhánh hối tiếc (should have V3).',
+    coreIdea: "Dùng động từ tình thái với have và quá khứ phân từ để suy đoán việc đã qua. Must have thể hiện suy đoán chắc chắn, might have là có thể và can’t have là không thể theo bằng chứng.",
+    imageWhy: "So sánh He might have left và He must have left. Cả hai cùng nói về việc rời đi trong quá khứ. Điều thay đổi là mức tin tưởng của người nói.",
+    check: ["Nếu bằng chứng chưa đủ chắc, em nên dùng must have hay might have?", "Dùng might have để giữ ý còn có khả năng khác."],
     applications: {
       math: [
         'Trực tiếp xuất hiện trong câu trắc nghiệm ngữ pháp, câu đồng nghĩa/viết lại câu (Sentence Transformation) của đề TN THPT và HSG Tiếng Anh.',
@@ -1708,8 +1755,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN10T05': {
     pilotLayout: true,
-    coreIdea: 'Nghe điền từ giới hạn (IELTS Listening Note Completion — Section 1 & 4) kiểm tra cùng lúc 3 kỹ năng: dự đoán từ loại trước khi băng chạy, nghe chính xác chính tả/số liệu và tỉnh táo vượt qua “bẫy tự sửa thông tin” (distractors) của người nói. Làm chủ dạng bài này giúp em đảm bảo điểm tối đa ở phần dễ ăn điểm nhất của bài thi IELTS Listening.',
-    imageWhy: 'Minh họa chủ đề IELTS Listening Note Completion mô phỏng một phiếu ghi chú có ô trống giới hạn từ (ONE WORD AND/OR A NUMBER) kèm mũi tên gạch bỏ thông tin nhiễu trước khi chốt đáp án cuối cùng.',
+    coreIdea: "Đọc giới hạn số từ và xác định chỗ trống hỏi thông tin nào trước khi nghe. Hai con số cùng xuất hiện có thể chỉ hai điều khác nhau.",
+    imageWhy: "Có 20 ghế nhưng mỗi buổi chỉ nhận 12 người. Cụm maximum group size hỏi số người được nhận, nên em chọn 12.",
+    check: ["Nếu ô trống hỏi number of chairs thì điền gì?", "Điền 20 vì chairs là ghế. Giới hạn người tham gia là thông tin khác."],
     applications: {
       math: [
         'Dạng bài chiếm tỷ trọng lớn nhất (thường 15–20/40 câu) trong kỳ thi IELTS Listening chuẩn quốc tế (xét tuyển thẳng/quy đổi điểm ĐH).',
@@ -1744,8 +1792,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN10T06': {
     pilotLayout: true,
-    coreIdea: 'Giải bài toán tổ hợp nhiều ràng buộc bằng tiếng Anh (Multi-Constraint Cases) kết hợp năng lực đọc hiểu chính xác các từ khóa điều kiện tiếng Anh (“at least”, “at most”, “no two adjacent”, “distinct”, “with/without replacement”) với tư duy đếm phần bù sắc bén. Đây là cầu nối trực tiếp cho học sinh THPT hướng tới SAT Math, AMC, Toán tiếng Anh và các học bổng STEM quốc tế.',
-    imageWhy: 'Minh họa chủ đề Multi-Constraint Cases đối chiếu sơ đồ tổng không gian trừ phần bù (Total − Unwanted) kèm bảng dịch chuẩn các từ khóa ràng buộc tiếng Anh sang ký hiệu toán học.',
+    coreIdea: "Khi chọn nhóm, xem đổi thứ tự có tạo nhóm mới không. Với at least one, có thể lấy toàn bộ số nhóm trừ nhóm không có người thuộc loại yêu cầu.",
+    imageWhy: "Từ 3 giáo viên và 3 học sinh, chọn 3 người không phân vai. Có 20 nhóm. Chỉ một nhóm toàn học sinh nên có 19 nhóm gồm ít nhất một giáo viên.",
+    check: ["Vì sao đổi chỗ hai người trong danh sách không tạo nhóm mới?", "Nhóm vẫn gồm đúng ba người cũ và không ai nhận vai trò riêng. Vì thế mỗi nhóm chỉ đếm một lần."],
     applications: {
       math: [
         'Trực tiếp rèn tư duy giải các câu Counting & Combinatorics trong kỳ thi SAT Math, AMC 10/12, A-Level và Olympic Toán tiếng Anh.',
@@ -1780,8 +1829,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T01': {
     pilotLayout: true,
-    coreIdea: 'True / False / Not Given (và Yes / No / Not Given) là dạng bài “khắc tinh” nổi tiếng nhất của IELTS Reading vì rất dễ đánh đồng điều bài đọc không nói tới (NOT GIVEN) với điều sai (FALSE). Nắm vững kỹ thuật đối chiếu từ khóa chủ chốt và kiểm tra tính trái ngược trực tiếp giúp em tăng vọt độ chính xác trong bài đọc học thuật chuẩn B2–C1.',
-    imageWhy: 'Minh họa chủ đề IELTS Reading — True / False / Not Given dùng 3 đèn tín hiệu đối chiếu: Xanh TRUE (paraphrase khớp 100% ý), Đỏ FALSE (mâu thuẫn trực tiếp với câu trong bài), và Xám NOT GIVEN (không đủ bằng chứng để khẳng định đúng hay sai).',
+    coreIdea: "So từng ý với bài đọc. True khi bài xác nhận, False khi bài nói điều trái lại và Not Given khi bài thiếu thông tin để kết luận.",
+    imageWhy: "The shop opens at nine cho biết giờ mở cửa. Nếu không còn thông tin khác, ta không biết cửa hàng đóng lúc mấy giờ.",
+    check: ["Với câu The shop closes at six, chọn False hay Not Given?", "Chọn Not Given vì bài không nêu giờ đóng cửa. Muốn chọn False phải có thông tin trái với câu đó."],
     applications: {
       math: [
         'Dạng câu hỏi gần như xuất hiện 100% trong mọi đề thi IELTS Reading Academic (thường chiếm 10–14/40 câu).',
@@ -1795,7 +1845,7 @@ export const OVERVIEWS_G1012 = {
       ],
     },
     takeaways: [
-      'Quy tắc vàng phân biệt FALSE vs NOT GIVEN: thử viết câu PHỦ ĐỊNH của phát biểu đề bài — nếu câu phủ định đó khớp rõ ràng với thông tin trong bài đọc thì đáp án là FALSE; nếu bài đọc không khẳng định cả câu gốc lẫn câu phủ định thì chắc chắn là NOT GIVEN!',
+      'Quy tắc phân biệt FALSE vs NOT GIVEN: thử viết câu PHỦ ĐỊNH của phát biểu đề bài — nếu câu phủ định đó khớp rõ ràng với thông tin trong bài đọc thì đáp án là FALSE; nếu bài đọc không khẳng định cả câu gốc lẫn câu phủ định thì chắc chắn là NOT GIVEN!',
       'Đọc câu hỏi theo thứ tự: các câu True/False/Not Given hầu như luôn xuất hiện THEO ĐÚNG THỨ TỰ từ trên xuống dưới trong bài đọc — định vị câu 1 và câu 3 sẽ khoanh vùng chính xác chỗ tìm câu 2.',
       'Chú ý “từ khóa bẫy” quyết định đúng sai: từ tuyệt đối (all, only, always, never, solely), so sánh (more than, the first, the most), và quan hệ nguyên nhân – kết quả (because, led to).',
       'Bẫy hay sai: đem kiến thức đời sống có sẵn ra để phán TRUE/FALSE (ví dụ biết chắc Trái Đất quay quanh Mặt Trời nhưng bài đọc không nhắc tới thì vẫn là NOT GIVEN!), hoặc thấy nhiều từ trùng khớp bề mặt là vội chọn TRUE dù ý bị đảo ngược.',
@@ -1816,8 +1866,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T02': {
     pilotLayout: true,
-    coreIdea: 'Phân biệt điều kiện cần và điều kiện đủ bằng tiếng Anh (“if” vs “only if”, “unless”, “all”, “most”, “some”) là kỹ năng logic ngôn ngữ sắc bén bậc nhất ở trình độ B2–C1. Chỉ cần đọc sai chiều mũi tên của “A only if B” (A ⇒ B, không phải B ⇒ A!) hay suy diễn nhầm từ “most” sang “all” là mất điểm ngay trong SAT, IELTS Reading và bài thi tư duy logic quốc tế.',
-    imageWhy: 'Minh họa chủ đề Necessary vs Sufficient Conditions vẽ mũi tên kéo theo (P ⇒ Q) đặt cạnh biểu đồ Ven cho “All / Most / Some / None”, giúp em chuyển ngay câu tiếng Anh khó nhằn thành quan hệ tập hợp không bao giờ nhầm chiều.',
+    coreIdea: "A only if B nghĩa là muốn có A thì bắt buộc có B. Kiểm tra chiều suy luận trước khi đổi vị trí hai điều kiện.",
+    imageWhy: "You can enter only if you have a pass đặt việc có thẻ làm điều kiện bắt buộc. Không có thẻ thì không được phép vào.",
+    check: ["Có thẻ đã đủ để chắc chắn được vào chưa?", "Chưa. Câu nêu điều kiện cần, có thể vẫn còn điều kiện khác. Chẳng hạn thẻ cần đúng ngày."],
     applications: {
       math: [
         'Trực tiếp nối kết Toán Logic mệnh đề (G10T01) với tiếng Anh học thuật trong đề SAT, GMAT, LSAT và ĐGNL.',
@@ -1852,12 +1903,13 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T03': {
     pilotLayout: true,
-    coreIdea: 'Mệnh đề phân từ (Participle Clauses: V-ing, V3/ed, Having + V3) giúp nối gọn hai hành động cùng chủ ngữ mà không cần lặp lại liên từ dài dòng, còn Câu chẻ (Cleft Sentences: It is/was... that/who...) giúp nhấn mạnh sắc bén đúng đối tượng muốn làm nổi bật. Đây là hai cấu trúc ăn điểm cao trong đề TN THPT 2025, thi HSG và IELTS Writing Band 7.0+.',
-    imageWhy: 'Minh họa chủ đề Participle Clauses & Cleft Sentences đặt sơ đồ kiểm tra “khớp chủ ngữ” (tránh lỗi dangling participle) bên cạnh khung nhấn mạnh “It was [Trọng tâm] that...” để em vừa viết sang vừa không mắc lỗi ngữ pháp kinh điển.',
+    coreIdea: "Khi dùng cụm phân từ đầu câu, kiểm tra chủ ngữ mệnh đề chính có thực hiện hành động đó không. Having done thường cho biết việc này hoàn tất trước việc sau.",
+    imageWhy: "Having checked the data, Lan wrote the report cho biết Lan vừa là người kiểm tra vừa là người viết. Việc kiểm tra xảy ra trước.",
+    check: ["Vì sao không viết Having checked the data, the report was ready?", "Chủ ngữ the report sẽ bị hiểu là người kiểm tra dữ liệu. Cần nêu người thực hiện, chẳng hạn Lan."],
     applications: {
       math: [
         'Xuất hiện thường xuyên trong đề TN THPT 2025 (câu kết hợp câu, câu Cloze cấu trúc ngữ pháp) và kỳ thi HSG Tiếng Anh lớp 11–12.',
-        'Là “vũ khí nâng band” trực tiếp cho tiêu chí Grammatical Range & Accuracy trong IELTS Writing Task 2 và Speaking Part 3.',
+        'Khi luyện nói hoặc viết, thử diễn đạt cùng một ý bằng hai cấu trúc. Kiểm tra xem chủ ngữ và thì của động từ có còn phù hợp không.',
         'Giúp đọc hiểu mượt mà các bài báo học thuật, văn bản nghị luận và sách giáo khoa đại học bằng tiếng Anh.',
       ],
       realWorld: [
@@ -1888,8 +1940,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T04': {
     pilotLayout: true,
-    coreIdea: 'Từ vựng học thuật và cụm từ cố định (Academic Vocabulary & Collocations trình độ B2) là yếu tố phân biệt rõ rệt nhất giữa mức giao tiếp cơ bản với mức điểm 8.5–9+ TN THPT và IELTS 6.5–7.5+. Học từ theo cụm đi kèm tự nhiên (như “pose a threat”, “address an issue”, “conduct research”) thay vì học từng từ rời rạc giúp em vừa làm nhanh câu Collocation trong đề thi vừa viết câu chuẩn bản ngữ.',
-    imageWhy: 'Minh họa chủ đề Academic Vocabulary & Collocations kết nối động từ – danh từ – tính từ như các mảnh ghép khóa khớp nhau (play + a vital role, exert + pressure, mitigate + impact), cho thấy vì sao không thể dịch từng chữ từ tiếng Việt sang tiếng Anh.',
+    coreIdea: "Từ học thuật thường đi thành cụm. Khi đọc, hãy ghi lại động từ đi kèm với danh từ và giới từ nối tới đối tượng.",
+    imageWhy: "Trong Floods pose a threat to crops, pose a threat nghĩa là gây ra mối đe dọa. To nối với crops, đối tượng bị đe dọa.",
+    check: ["Đổi crops thành coastal towns thì giữ giới từ nào?", "Giữ to. Ta có Floods pose a threat to coastal towns."],
     applications: {
       math: [
         'Chiếm phần điểm phân hóa cao (8+ đến 9.5+) trong đề TN THPT 2025 dạng Đọc điền đoạn văn (Cloze) và từ vựng theo ngữ cảnh.',
@@ -1924,8 +1977,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T05': {
     pilotLayout: true,
-    coreIdea: 'Nghe bài giảng học thuật (IELTS Listening Section 4) là thử thách tốc độ cao nhất trong bài nghe vì chỉ có một diễn giả nói liền mạch không ngắt quãng, sử dụng hàng loạt cách diễn đạt tương đương (Paraphrasing) thay vì lặp lại từ gốc trên đề. Thành thạo kỹ năng nhận diện từ chuyển ý (signposting) và dự đoán từ đồng nghĩa giúp em bắt trọn ý chính bài giảng B2–C1.',
-    imageWhy: 'Minh họa chủ đề Listening — Academic Lectures & Paraphrasing nối dàn ý bài giảng (Topic → Sub-points → Examples → Summary) với các mũi tên chuyển đổi từ khóa trên giấy sang cụm từ tương đương mà giảng viên thực sự nói.',
+    coreIdea: "Khi nghe bài giảng, so sánh ý thay vì chờ lặp đúng từ trong câu hỏi. Theo dõi chiều thay đổi và mức độ của nó.",
+    imageWhy: "Costs fell sharply và Costs dropped significantly đều mô tả chi phí giảm đáng kể. Rose lại cho biết chiều tăng.",
+    check: ["Có thể thay fell sharply bằng fell slightly không?", "Không. Cả hai đều nói giảm nhưng slightly chỉ giảm nhẹ, khác mức giảm mạnh trong bản gốc."],
     applications: {
       math: [
         'Trực tiếp chinh phục Section 4 (10 câu cuối khó nhất, quyết định ngưỡng Band 7.0–8.5) trong kỳ thi IELTS Listening.',
@@ -1946,13 +2000,13 @@ export const OVERVIEWS_G1012 = {
     ],
     lifeQuestions: [
       {place: 'home', q: 'Chọn 1 video TED-Ed dài 4 phút về chủ đề Khoa học hoặc Lịch sử em thích: nghe 1 lần không phụ đề và ghi lại ít nhất 3 từ chuyển ý (signposts) mà người thuyết minh dùng.'},
-      {place: 'home', q: 'Tập trò chơi Paraphrase nhanh trong 30 giây: đọc một cụm như “environmental damage”, “rapid population growth”, “lack of funding” rồi nghĩ ra ngay 2 cách diễn đạt tương đương.'},
+      {place: 'home', q: 'Cụm “environmental damage” có thể viết thành “harm to the environment”. Em thử diễn đạt “lack of funding” theo cách khác mà vẫn giữ ý thiếu kinh phí.'},
       {place: 'home', q: 'Khi xem video bài giảng tiếng Anh có phụ đề tiếng Anh, chú ý tốc độ nhấn giọng: diễn giả thường nhấn mạnh (stress) và nói chậm hơn chút xíu ngay tại từ khóa quan trọng (thường là đáp án!).'},
       {place: 'home', q: 'Tóm tắt lại 3 ý chính của một podcast hoặc video học thuật em vừa nghe bằng đúng 3 gạch đầu dòng tiếng Anh.'},
       {place: 'road', q: 'Nghe một đoạn audio tin tức khoa học (BBC Learning English / 6 Minute English) trên xe buýt: luyện kỹ năng nắm ý chính mà không hoảng hốt khi gặp 1–2 từ chuyên ngành lạ.'},
       {place: 'road', q: 'Tưởng tượng em đang thuyết minh ngắn về một di tích hoặc tòa nhà đi ngang qua: thử dùng 2 câu nối bài giảng chuẩn “First of all...” và “What is particularly interesting is...”.'},
       {place: 'road', q: 'Lắng nghe cách phát thanh viên đổi cách gọi cùng một sự vật để tránh lặp từ (ví dụ: “electric vehicles” → “zero-emission cars” → “these eco-friendly models”) — đó chính là Paraphrasing ngoài đời thực!'},
-      {place: 'school', q: 'Trong 45 giây chuẩn bị trước IELTS Listening Section 4, thay vì chỉ đọc lướt câu hỏi, hãy nhẩm ngay 1 từ đồng nghĩa cho các động từ/tính từ đứng ngay cạnh mỗi chỗ trống.'},
+      {place: 'school', q: 'Trước khi nghe, em thử đoán cách nói khác của từ gần chỗ trống. Chẳng hạn, nếu đề viết “reduce costs”, khi nghe “cut expenses” em có nhận ra đó là cùng một ý không?'},
       {place: 'school', q: 'Nếu lỡ trượt câu 34 trong Section 4, áp dụng kỷ luật “bỏ 1 giữ 6”: mắt lập tức nhảy xuống từ khóa định vị của câu 35 để không bị hiệu ứng domino mất trắng cả đoạn cuối.'},
       {place: 'school', q: 'Sau khi làm xong 1 bài Section 4, mở transcript (lời thoại) đối chiếu và lập bảng 2 cột: “Từ trên đề hỏi” ↔ “Cách băng đã Paraphrase” — làm 5 bài như vậy tai em sẽ nhạy lên rõ rệt!'},
     ],
@@ -1960,8 +2014,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN11T06': {
     pilotLayout: true,
-    coreIdea: 'Giải bài toán xác suất và phân tích trường hợp bằng tiếng Anh (Probability & Case Analysis in English) kết hợp bộ thuật ngữ xác suất chuẩn quốc tế (“mutually exclusive”, “independent”, “at least one”, “without replacement”, “complement”) với kỹ thuật chia trường hợp và sơ đồ cây. Đây là chủ đề cốt lõi trong SAT Math, AP Statistics, A-Level và các bài toán STEM song ngữ lớp 11.',
-    imageWhy: 'Minh họa chủ đề Probability & Case Analysis in English gắn nhãn song ngữ Anh–Việt lên sơ đồ cây xác suất và hai vòng tròn Ven, giúp em đối chiếu tức thì công thức P(A ∪ B), P(A ∩ B) và P(Aᶜ) = 1 − P(A) với câu chữ đề tiếng Anh.',
+    coreIdea: "Khi đề nói hai lần kiểm tra độc lập, có thể nhân xác suất của hai kết quả. Phân biệt both với at least one.",
+    imageWhy: "Mỗi lần kiểm tra có xác suất thành công 0,9. Nếu hai lần độc lập, xác suất cả hai cùng thành công là 0,9 × 0,9 = 0,81.",
+    check: ["Nếu đề hỏi at least one success, kết quả là bao nhiêu?", "Loại trường hợp cả hai cùng thất bại. Xác suất là 1 − 0,1 × 0,1 = 0,99."],
     applications: {
       math: [
         'Trực tiếp ôn luyện mảng Probability & Data Analysis trong SAT Math, AMC, AP Statistics và thi Toán bằng tiếng Anh.',
@@ -1996,8 +2051,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN12T01': {
     pilotLayout: true,
-    coreIdea: 'Kỹ năng suy luận (Inference), nhận diện thái độ tác giả (Author Tone) và đoán nghĩa từ học thuật theo ngữ cảnh là phần “chốt điểm 9+” trong cả đề TN THPT 2025 (bài đọc 8 câu & 10 câu) lẫn IELTS Reading. Thay vì chỉ tìm câu chữ có sẵn, em cần đọc được hàm ý ẩn sau cách tác giả chọn tính từ, động từ tình thái và phép tương phản.',
-    imageWhy: 'Minh họa chủ đề THPT & IELTS Reading Inference & Author Tone đặt “nhiệt kế sắc thái ngôn từ” (Positive / Objective / Cautious / Critical / Skeptical) cạnh kính lúp soi ngữ cảnh câu trước – câu sau, giúp em đọc vị đúng ý ngầm của tác giả.',
+    coreIdea: "Tìm từ nối để nhận ra tác giả đang bổ sung, nhượng bộ hay phản bác. Dùng bằng chứng ở cả hai vế trước khi suy ra thái độ.",
+    imageWhy: "While the plan saves time, it costs more nêu cả lợi ích lẫn bất lợi. Vế đầu nói tiết kiệm thời gian, vế sau nói tăng chi phí.",
+    check: ["Có đủ căn cứ để nói tác giả hoàn toàn ủng hộ kế hoạch không?", "Chưa. Câu cho thấy tác giả cân nhắc hai mặt. Không có lời khẳng định ủng hộ hoàn toàn."],
     applications: {
       math: [
         'Trực tiếp quyết định nhóm câu phân loại cao nhất trong đề TN THPT 2025: câu suy luận (“What can be inferred...?”, “Which best paraphrases...?”, “The author’s attitude is...”) và câu từ vựng đồng/trái nghĩa trong ngữ cảnh.',
@@ -2011,14 +2067,14 @@ export const OVERVIEWS_G1012 = {
       ],
     },
     takeaways: [
-      'Quy tắc vàng câu Suy luận (Inference): đáp án ĐÚNG phải là hệ quả logic BẮT BUỘC rút ra từ chi tiết trong bài (chỉ tiến thêm 1 bước nhỏ), KHÔNG phải điều phóng đại quá đà (too extreme) hay suy diễn ngoài bài!',
+      'Quy tắc câu Suy luận (Inference): đáp án ĐÚNG phải là hệ quả logic BẮT BUỘC rút ra từ chi tiết trong bài (chỉ tiến thêm 1 bước nhỏ), KHÔNG phải điều phóng đại quá đà (too extreme) hay suy diễn ngoài bài!',
       'Bộ từ vựng chỉ Thái độ tác giả (Author Tone) cực hay thi: objective/neutral (khách quan, chỉ đưa số liệu 2 chiều), cautious/reserved (thận trọng: “may”, “further research is needed”), critical/skeptical (phê bình/hoài nghi: “flawed”, “fails to”, “questionable”), optimistic/supportive (lạc quan/ủng hộ), satirical/ironic (châm biếm).',
       'Kỹ thuật đoán nghĩa từ trong ngữ cảnh (Vocabulary in Context): đọc trọn câu chứa từ + câu trước và câu sau; chú ý manh mối dấu phẩy/ngoặc đơn giải thích, ví dụ (“such as”), và tín hiệu trái ngược (“whereas”, “unlike”, “despite”).',
       'Bẫy hay sai: với câu hỏi “Which of the following is closest in meaning to X?”, chọn nghĩa phổ biến nhất trong từ điển mà KHÔNG thay thử vào câu kiểm tra xem có hợp ngữ cảnh của đoạn văn hay không!',
     ],
     lifeQuestions: [
       {place: 'home', q: 'Đọc một bài đánh giá (review) phim hoặc quán ăn bằng tiếng Anh: gạch chân 3 tính từ thể hiện thái độ người viết (ví dụ: “overrated”, “compelling”, “mediocre”) và gọi tên Tone của bài.'},
-      {place: 'home', q: 'Khi gặp 1 từ tiếng Anh mới toanh trong bài báo đang đọc ở nhà, khoan tra từ điển trong 15 giây: đoán từ loại, sắc thái tích cực/tiêu cực và nghĩa dựa vào từ nối xung quanh trước rồi mới kiểm tra!'},
+      {place: 'home', q: 'Khi gặp từ mới, em đọc cả câu trước và câu sau để đoán nghĩa. Từ nối nào cho thấy ý sau trái với ý trước? Tra từ điển để xem dự đoán của em có hợp ngữ cảnh không.'},
       {place: 'home', q: 'Phân biệt sắc thái của 3 câu khen: “It’s decent” (tạm ổn/hơi dè dặt), “It’s impressive” (ấn tượng tích cực), “It’s supposedly great” (nghi ngờ/mỉa mai).'},
       {place: 'home', q: 'Đọc tiêu đề một bài viết về AI trên mạng: tự phân loại giọng điệu của tác giả là “alarmist” (gây hoang mang), “optimistic” (lạc quan) hay “balanced/objective” (cân bằng).'},
       {place: 'road', q: 'Nghe một đoạn bình luận thể thao hoặc bản tin thời sự tiếng Anh ngắn: chú ý cách dùng từ “however”, “yet”, “admittedly” để nhận ra quan điểm thật sự mà bình luận viên nghiêng về.'},
@@ -2032,8 +2088,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN12T02': {
     pilotLayout: true,
-    coreIdea: 'Điền từ đoạn văn học thuật và Từ nối diễn ngôn (Academic Cloze & Discourse Markers) chiếm tỷ trọng lớn nhất trong cấu trúc đề TN THPT 2025 mới (từ bài điền quảng cáo/tờ rơi đến đoạn văn học thuật). Nắm chắc logic mạch văn qua 5 nhóm từ nối (tương phản, nguyên nhân–kết quả, bổ sung, điều kiện, nhượng bộ) cùng quy tắc dấu câu giúp em xử lý gọn và chính xác tuyệt đối.',
-    imageWhy: 'Minh họa chủ đề Academic Cloze & Discourse Markers vẽ bản đồ “biển chỉ đường mạch văn” phân biệt rành mạch 3 tầng ngữ pháp: Liên từ đẳng lập (but, so), Liên từ phụ thuộc (although, because + mệnh đề), Giới từ (despite, because of + danh từ) và Trạng từ nối (however, consequently + dấu chấm/chấm phẩy).',
+    coreIdea: "Chọn từ nối bằng cách xác định quan hệ giữa hai câu. Nevertheless báo hiệu điều sau khác với dự đoán từ điều trước. Therefore nêu kết quả.",
+    imageWhy: "The sample was small. Nevertheless, the results were useful. Từ nối cho thấy dù mẫu nhỏ, kết quả vẫn hữu ích.",
+    check: ["Vì sao thay bằng therefore có thể đổi nghĩa?", "Therefore khiến người đọc hiểu kết quả hữu ích là do mẫu nhỏ. Câu ban đầu chỉ nêu sự tương phản."],
     applications: {
       math: [
         'Trực tiếp giải quyết trọn vẹn phần Cloze Test (điền từ, cụm từ nối, mệnh đề) chiếm tới ~40–45% số câu trong đề TN THPT 2025.',
@@ -2060,7 +2117,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Quan sát một vấn đề giao thông (ví dụ: đường đang mở rộng → kẹt xe tạm thời → nhưng tương lai sẽ thông thoáng hơn): nối 3 ý đó bằng “Consequently” và “Nevertheless”.'},
       {place: 'road', q: 'Đọc bảng hướng dẫn/tờ rơi song ngữ: chú ý cách dùng “due to + Noun” (“Delayed due to weather conditions”) thay vì “because + S + V”.'},
       {place: 'road', q: 'So sánh hai phương tiện đi học (xe đạp vs xe buýt) trong 1 câu ghép có dùng “whereas” (trong khi đó) để nêu bật sự đối lập.'},
-      {place: 'school', q: 'Trong đề thi thử TN THPT 2025, mỗi khi thấy 4 đáp án là 4 từ nối (A. However / B. Although / C. Despite / D. Therefore), chỉ cần nhìn dấu phẩy và cấu trúc sau chỗ trống là loại ngay được ít nhất 2 đáp án trong 5 giây!'},
+      {place: 'school', q: 'So sánh “Although it rained, we went out” và “Despite the rain, we went out”. Sau từ nối nào là một cụm danh từ? Sau từ nào là cả một mệnh đề có chủ ngữ và động từ?'},
       {place: 'school', q: 'Tập phân biệt sắc thái “Moreover / Furthermore” (bổ sung luận điểm cùng chiều mạnh hơn) với “In contrast / Conversely” (đối lập trực tiếp hai đối tượng khác nhau).'},
       {place: 'school', q: 'Trong bài viết IELTS Writing Task 2, tự đặt quy tắc không dùng từ nối sáo rỗng ở đầu mọi câu — xen kẽ từ nối với đại từ quy chiếu (This trend, Such measures) để văn phong tự nhiên.'},
     ],
@@ -2068,8 +2125,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN12T03': {
     pilotLayout: true,
-    coreIdea: 'Thức giả định (Subjunctive: suggest/insist/vital that S + (should) + V nguyên mẫu) và Đảo ngữ nâng cao (Complex Inversion: Were/Had/Should...; Not only...; Hardly... when...; Only after...) là đỉnh cao ngữ pháp trang trọng trình độ B2–C1. Nắm vững hai mảng này giúp em săn trọn các câu ngữ pháp khó trong đề TN THPT, thi HSG, ĐGNL và tạo điểm nhấn ấn tượng trong bài luận học thuật.',
-    imageWhy: 'Minh họa chủ đề Subjunctive & Complex Inversion chia đôi bảng công thức: bên trái giữ nguyên động từ gốc V-inf (kể cả sau he/she/it và bị động “be V3”), bên phải đánh dấu mũi tên đảo trợ động từ lên trước chủ ngữ ngay sau trạng từ phủ định hoặc điều kiện lược “if”.',
+    coreIdea: "Trong câu điều kiện trang trọng, có thể đưa should lên đầu và bỏ if. Giữ động từ nguyên thể sau chủ ngữ.",
+    imageWhy: "If you should need help có thể viết Should you need help. Cả hai cùng diễn tả điều kiện nếu bạn cần giúp đỡ.",
+    check: ["Có thêm s vào need sau should he không?", "Không. Dùng Should he need help vì động từ sau should ở dạng nguyên thể."],
     applications: {
       math: [
         'Thường xuất hiện ở các câu phân loại ngữ pháp và viết lại câu đồng nghĩa trong đề TN THPT, ĐGNL và kỳ thi HSG cấp Tỉnh/Quốc gia.',
@@ -2098,14 +2156,15 @@ export const OVERVIEWS_G1012 = {
       {place: 'road', q: 'Vừa kịp nhìn thấy xe buýt từ xa thì xe đóng cửa chạy mất: thử tập nói 1 câu dùng “Little did I know that...” (Tôi nào có ngờ đâu...).'},
       {place: 'school', q: 'Nâng cấp câu nghị luận quen thuộc “Reading improves vocabulary and strengthens critical thinking” bằng đảo ngữ “Not only does reading improve vocabulary, but it also strengthens critical thinking.”'},
       {place: 'school', q: 'Ghi nhớ mẹo chống bẫy “Not until / Only after”. Viết dấu gạch dọc ngăn đôi câu — phần đầu đi với Not until giữ NGUYÊN trật tự, chỉ đảo trợ động từ ở vế SAU dấu phẩy (“Not until the bell rang did the students leave”).'},
-      {place: 'school', q: 'Trong câu trắc nghiệm “___ you need further assistance, please contact the front desk”, nhận diện ngay đây là đảo ngữ câu điều kiện loại 1 để chọn “Should” trong 2 giây!'},
+      {place: 'school', q: '“If you need further assistance” có thể viết thành “Should you need further assistance”. Trong câu “___ you need further assistance, please contact the front desk”, em điền từ nào để giữ nghĩa “nếu”?'},
     ],
   },
 
   'EN12T04': {
     pilotLayout: true,
-    coreIdea: 'IELTS Listening Section 2 (Map Labelling — dán nhãn bản đồ) và Section 3 (Multiple Choice — trắc nghiệm hội thoại học thuật 2–3 người) đòi hỏi khả năng định hướng không gian tức thời và theo dõi luồng đồng thuận – bất đồng giữa các sinh viên/giảng viên. Nắm vững ngôn ngữ chỉ phương hướng và chiến lược lọc bẫy đồng tình giả giúp em vượt qua hai dạng bài dễ mất điểm nhất trong IELTS Listening.',
-    imageWhy: 'Minh họa chủ đề IELTS Listening — Multiple Choice & Map Labelling ghép sơ đồ mặt bằng có la bàn 4 hướng (North/South/East/West) bên cạnh khung hội thoại phân tích tín hiệu đồng thuận (“Good point / Exactly”) vs bất đồng lịch sự (“I see what you mean, but...”).',
+    coreIdea: "Khi nghe hai người thảo luận, phân biệt ý tưởng ban đầu với điều cả hai chốt lại. Khi nghe chỉ đường, xác định điểm xuất phát và hướng nhìn.",
+    imageWhy: "Người nói gợi ý khảo sát rồi đổi sang phỏng vấn. Người còn lại đồng ý với phương án sau. Từ instead đánh dấu sự thay đổi.",
+    check: ["Câu hỏi What did they agree on? cần chọn phương án nào?", "Chọn interviews. Survey là đề xuất đầu tiên, còn phỏng vấn là phương án được đồng ý sau cùng."],
     applications: {
       math: [
         'Trực tiếp xử lý 2 dạng bài “khó nhằn” nhất ở IELTS Listening Section 2 & 3 (chìa khóa mở cửa Band 7.0–8.5+).',
@@ -2140,8 +2199,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN12T05': {
     pilotLayout: true,
-    coreIdea: 'Nghe thông báo công việc (TOEIC Part 4 — Short Talks) và Đọc đối chiếu hai văn bản kinh doanh (TOEIC Part 7 — Double Passages) luyện kỹ năng xử lý thông tin đa nguồn tốc độ cao dưới áp lực thời gian. Em sẽ biết cách kết nối dữ kiện chéo giữa email, lịch trình, hóa đơn và thông báo thoại — kỹ năng thiết yếu để đạt TOEIC 750–900+ và làm việc chuyên nghiệp.',
-    imageWhy: 'Minh họa chủ đề TOEIC Double-Context & Business Listening kết nối hai văn bản song song (ví dụ: Bảng giá dịch vụ + Email đặt hàng) bằng mũi tên “liên kết chéo” (cross-reference), cùng khung dự đoán 3 câu hỏi trước khi băng Part 4 bắt đầu.',
+    coreIdea: "Với hai nguồn thông tin, tìm chi tiết nối chúng như mã hàng và ngày mua. Kiểm tra cả thời hạn lẫn loại lỗi trước khi kết luận về bảo hành.",
+    imageWhy: "Phiếu ghi thời hạn 12 tháng cho lỗi phần cứng. Thư báo lỗi sau 8 tháng. Thời gian còn trong hạn, nhưng cần biết lỗi thuộc loại nào.",
+    check: ["Chỉ biết thiết bị được mua 8 tháng trước đã đủ để kết luận được bảo hành chưa?", "Chưa. Điều kiện thời gian đã thỏa, cần kiểm tra đó có phải lỗi phần cứng được bảo hành hay không."],
     applications: {
       math: [
         'Mở khóa phân khúc điểm cao TOEIC 750–900+ (miễn học phần tiếng Anh đại học, xét tuyển thẳng và lợi thế hồ sơ ứng tuyển).',
@@ -2156,8 +2216,8 @@ export const OVERVIEWS_G1012 = {
     },
     takeaways: [
       'Chiến thuật TOEIC Part 4 (3 câu/bài nói): đọc trước 3 câu hỏi để xác định (1) Người nói là ai / Đang ở đâu (câu đầu), (2) Chi tiết cụ thể / Vấn đề xảy ra (câu giữa), (3) Người nghe cần làm gì tiếp theo (câu cuối — thường rơi vào 2 câu kết bài nói!).',
-      'Với câu hỏi Graphic (biểu đồ/bản đồ/lịch trình) trong Part 4: nhìn cột thông tin KHÔNG xuất hiện trong đáp án A, B, C — băng sẽ đọc cột đó, em chỉ việc gióng sang cột kia để chốt đáp án siêu nhanh!',
-      'Chiến thuật Double Passage (Part 7): luôn có ít nhất 1–2 câu “liên kết chéo” bắt buộc ghép 1 dữ kiện ở văn bản 1 (như tên gói dịch vụ trong email) với 1 dữ kiện ở văn bản 2 (như giá tiền gói đó trong bảng biểu).',
+      'Với câu hỏi Graphic (biểu đồ/bản đồ/lịch trình) trong Part 4: nếu nghe tên chuyến tàu nhưng đề hỏi giờ đi, hãy tìm đúng hàng có tên chuyến đó rồi đọc cột giờ đi.',
+      'Khi đọc hai văn bản ở Part 7, câu trả lời có thể cần dữ kiện ở cả hai. Ví dụ, tìm tên gói dịch vụ khách chọn trong email rồi tra giá của đúng gói đó trong bảng.',
       'Bẫy hay sai: trả lời quá vội chỉ dựa trên văn bản 1 mà chưa kiểm tra xem văn bản 2 (gửi sau) có hủy, đổi lịch hay cập nhật giá mới không!',
     ],
     lifeQuestions: [
@@ -2167,7 +2227,7 @@ export const OVERVIEWS_G1012 = {
       {place: 'home', q: 'Làm quen với 5 thuật ngữ kinh doanh siêu tần suất trong TOEIC: invoice (hóa đơn), itinerary (lịch trình chuyến đi), shipment (lô hàng), agenda (chương trình họp), complimentary (miễn phí tặng kèm).'},
       {place: 'road', q: 'Nghe loa thông báo tại sân bay, siêu thị hoặc rạp chiếu phim (bản tiếng Anh): xác định ngay 3 ý chuẩn Part 4 — đối tượng nghe là ai, thông báo chuyện gì và yêu cầu làm gì tiếp theo.'},
       {place: 'road', q: 'Đối chiếu bảng giá vé xe buýt/tàu điện với thời gian em đi thực tế (giờ cao điểm vs giờ thường) để tính chính xác chi phí — giống hệt câu hỏi liên kết chéo trong Part 7!'},
-      {place: 'road', q: 'Đọc bảng khuyến mãi “20% off on orders over 500k — excludes sale items”: kiểm tra điều kiện loại trừ (“excludes”) để tránh bị sập bẫy khi tính tổng tiền.'},
+      {place: 'road', q: 'Biển ghi “20% off on orders over 500k — excludes sale items”. “Excludes” có nghĩa là loại trừ. Món hàng đã giảm giá có được giảm thêm 20% không?'},
       {place: 'school', q: 'Khi luyện đề TOEIC Part 4, tập thói quen giữ nhịp “đọc trước 3 câu hỏi tiếp theo ngay trong lúc máy đang đọc lời dẫn của 3 câu cũ” để luôn đi trước băng 1 bước.'},
       {place: 'school', q: 'Trong bài đọc Double Passage, đọc lướt tiêu đề và ngày gửi của CẢ HAI văn bản trước (mất 5 giây) để biết ngay mối quan hệ giữa chúng (Email đặt hàng + Hóa đơn? Quảng cáo tuyển dụng + Thư ứng tuyển?).'},
       {place: 'school', q: 'Với câu hỏi “What does the speaker imply when he says ‘...’?” trong Part 4, đọc kỹ câu ngay trước và ngay sau câu trích dẫn để hiểu ẩn ý từ chối, khen ngợi hay nhắc nhở.'},
@@ -2176,8 +2236,9 @@ export const OVERVIEWS_G1012 = {
 
   'EN12T06': {
     pilotLayout: true,
-    coreIdea: 'Giải bài toán xác suất có điều kiện (Conditional Probability & Bayes’ Theorem) và đếm hoán vị có ràng buộc bằng tiếng Anh kết nối trực tiếp hai thế mạnh lớn nhất của học sinh lớp 12: chương Xác suất Bayes mới của Toán 12 và năng lực đọc hiểu bài toán định lượng quốc tế (SAT, AP Statistics, ĐGNL, học bổng STEM). Làm chủ chiều điều kiện “given that” và bảng 2×2 giúp em không bao giờ nhầm P(A|B) với P(B|A).',
-    imageWhy: 'Minh họa chủ đề Quantitative & Conditional Probability in English đặt song song bảng tần số 2×2 (Contingency Table) và sơ đồ cây Bayes có nhãn tiếng Anh (“Given B”, “False Positive”, “Posterior”), giúp em chuyển câu chữ tiếng Anh thành tỷ số chính xác tức thì.',
+    coreIdea: "Trong câu hỏi xác suất, given that giới hạn nhóm đang xét. Đếm toàn bộ nhóm đó trước rồi đếm số người đồng thời thỏa yêu cầu.",
+    imageWhy: "Có 30 bạn học Kinh tế và 12 bạn học cả Kinh tế lẫn Luật. Biết một bạn được chọn ngẫu nhiên trong nhóm Kinh tế, xác suất bạn đó học Luật là 12/30.",
+    check: ["Đổi thành given that the student studies Law có giữ mẫu số 30 không?", "Không thể mặc định như vậy. Lúc này cần tổng số bạn học Luật. Số 12 vẫn là số bạn học cả hai môn."],
     applications: {
       math: [
         'Đồng bộ trực tiếp với chuyên đề Xác suất có điều kiện và Công thức Bayes lớp 12 (G12T12) trong đề TN THPT 2025.',

@@ -11,8 +11,7 @@ const wrapSvg = (title, body) => {
 
 export const REASONING_RICH_OTHER = {
  'LOG-1-0': {
-  coreIdea:
-   'Một dãy dài trông có vẻ nhiều hình, nhưng thực ra chỉ là một “nhóm ngắn” lặp đi lặp lại đều đặn. Thay vì đoán mò từng hình lẻ, con chỉ cần đóng khung đúng 1 nhịp lặp ngắn nhất rồi đọc nối tiếp từng vòng — nền tảng đầu tiên của tư duy quy luật và bài toán chu kỳ sau này.',
+  coreIdea: 'Tìm một nhóm hình lặp lại. Đọc trọn nhóm, rồi đọc lại từ đầu nhóm ấy.',
   svg: wrapSvg('Đóng khung nhóm lặp ngắn nhất rồi đọc thêm vòng mới',
    '<rect x="30" y="64" width="740" height="142" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Nhóm lặp 2 hình — Đỏ (tròn), Xanh (tam giác)</text>' +
@@ -44,8 +43,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="614" y="316" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7c4d14">= 6 hạt đỏ!</text>' +
    '<text x="52" y="360" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">Mẹo: Vạch gạch đứng ngăn từng nhóm giống hệt nhau rồi mới đếm.</text>'
   ),
-  imageWhy:
-   'Khung nét đứt khoanh đúng 1 nhóm lặp ngắn nhất. Nhìn theo từng khung giúp con thấy ngay 8 hạt gồm 2 khung đủ (6 hạt) và 2 hạt đầu của khung thứ 3, nên đếm số hạt đỏ cực nhanh và không nhầm.',
+  imageWhy: 'Chỉ vào hình tròn đỏ rồi đến tam giác xanh. Hai hình này lặp lại. Hết hai nhóm là hết bốn hình.',
+  check: ['Hình thứ sáu là hình gì?', 'Hình thứ năm là tròn đỏ. Hình tiếp theo trong cùng nhóm là tam giác xanh.'],
   applications: {
    math: [
     'Nhận diện quy luật màu sắc, hình dạng, nhịp số ở Toán lớp 1–2.',
@@ -114,8 +113,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-1-1': {
-  coreIdea:
-   'Khi biết TẤT CẢ có bao nhiêu món và nhìn thấy một phần bên ngoài, con không cần mở nắp hộp vẫn tìm chính xác phần đang bị che giấu: chỉ cần đếm tiếp từ phần nhìn thấy cho tới tổng số, hoặc lấy tổng trừ phần thấy. Đây là cánh cửa đầu tiên của tư duy tìm ẩn số.',
+  coreIdea: 'Em biết có tất cả bao nhiêu viên bi. Đếm thêm từ số viên nhìn thấy để tìm số viên bị che.',
   svg: wrapSvg('Biết Tổng và Phần nhìn thấy → Suy ra Phần bị che',
    '<rect x="30" y="64" width="740" height="156" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Tất cả có 7 viên bi — nhìn thấy 5 viên bên ngoài</text>' +
@@ -144,8 +142,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="578" y="328" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">3 + 2 + 5 = 10 ✓</text>' +
    '<text x="52" y="368" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a4a12">⚠ Luôn cộng gộp hết các món nhìn thấy trước khi trừ khỏi Tổng!</text>'
   ),
-  imageWhy:
-   'Khung nét đứt màu cam tượng trưng cho phần bị che khuất. Khi đếm nối tiếp “6, 7” sau 5 viên nhìn thấy, con nhìn trực quan ngay được số viên giấu trong cốc là 2 mà không sợ nhầm dấu cộng/trừ.',
+  imageWhy: 'Có 7 viên bi. Em thấy 5 viên. Giơ thêm một ngón khi nói “sáu”, thêm một ngón khi nói “bảy”. Hai ngón chỉ 2 viên trong cốc.',
+  check: ['Nếu em thấy 6 trong 7 viên thì còn mấy viên bị che?', 'Đếm thêm một tiếng “bảy” là đủ. Có 1 viên bị che.'],
   applications: {
    math: [
     'Giải nhanh các phép tính điền số còn thiếu dạng 5 + ? = 7 hoặc ? + 4 = 9.',
@@ -160,7 +158,7 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Sơ đồ Tách – Gộp: Tổng = Nhìn thấy + Bị che',
     body:
-     'Mọi bài “tìm phần bị che” đều tuân theo một quy tắc vàng duy nhất: Tổng số luôn bằng Phần nhìn thấy gộp với Phần bị che.\n' +
+     'Có hai phần, phần em nhìn thấy và phần bị che. Gộp cả hai phần, em được tổng số đồ vật.\n' +
      '• Cách 1 (Đếm tiếp bằng ngón tay): Nắm tay đọc số nhìn thấy, rồi giơ từng ngón đếm tiếp cho tới khi chạm Tổng số.\n' +
      '• Cách 2 (Làm phép trừ): Phần bị che = Tổng − Phần nhìn thấy.\n' +
      '• Bước cuối (Bắt buộc): Cộng ngược lại (Thấy + Bị che) xem có khớp Tổng không.',
@@ -209,8 +207,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-2-0': {
-  coreIdea:
-   'Khi đề giấu số ban đầu và chỉ kể lại các hành động thêm, bớt để ra số cuối cùng, đừng đoán bừa! Hãy tua ngược cuốn phim từ CUỐI về ĐẦU: hành động nào lúc xuôi là “thêm (+)” thì tua ngược thành “bớt (−)”, còn “bớt (−)” tua ngược thành “thêm (+)”.',
+  coreIdea: 'Muốn tìm số ban đầu, em làm ngược việc cuối cùng trước. Đã thêm thì bớt đi. Đã bớt thì thêm lại.',
   svg: wrapSvg('Tua ngược băng phim từ cuối về đầu: + đổi −, − đổi +',
    '<rect x="30" y="64" width="740" height="148" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Bớt 5 rồi thêm 2 thì được 12. Ban đầu có bao nhiêu?</text>' +
@@ -238,8 +235,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="546" y="325" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#2f664b">22 + 6 − 10 = 18 ✓</text>' +
    '<text x="52" y="366" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a4a12">⚠ Nhớ đảo CẢ THỨ TỰ (làm việc cuối trước) LẪN PHÉP TÍNH (+ thành −, − thành +)!</text>'
   ),
-  imageWhy:
-   'Mũi tên xanh ở hàng trên là chuyện xảy ra theo chiều xuôi; mũi tên cam ở hàng dưới là con đường quay ngược từ ô 12 về ô đầu. Nhìn sơ đồ hai chiều giúp con không bao giờ đổi nhầm thứ tự phép tính.',
+  imageWhy: 'Bắt đầu ở 12, đi theo mũi tên ngược. Bớt 2 còn 10. Thêm lại 5 được 15. Đi xuôi từ 15 để kiểm tra.',
+  check: ['Tại sao em bớt 2 trước?', 'Lần cuối bạn đã thêm 2 để được 12. Bớt 2 đưa em về đúng lúc trước khi thêm.'],
   applications: {
    math: [
     'Giải nhanh các bài toán tìm x (số hạng chưa biết, số bị trừ chưa biết) ở Toán lớp 2–3.',
@@ -306,8 +303,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-2-1': {
-  coreIdea:
-   'Khi phải chọn 1 món từ nhóm này ghép với 1 món từ nhóm kia, nếu liệt kê lung tung sẽ rất dễ bị thiếu hoặc đếm trùng. Bí quyết là “khóa chặt” từng món ở nhóm thứ nhất rồi ghép lần lượt hết mọi món hợp lệ ở nhóm thứ hai bằng sơ đồ nhánh cây.',
+  coreIdea: 'Giữ nguyên một chiếc áo và lần lượt ghép với từng chiếc quần. Xong rồi mới đổi áo.',
   svg: wrapSvg('Khóa từng lựa chọn nhóm đầu → Nối nhánh sang nhóm sau',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: 2 áo × 2 quần = 4 bộ</text>' +
@@ -340,8 +336,8 @@ export const REASONING_RICH_OTHER = {
    '<rect x="428" y="332" width="318" height="36" rx="8" fill="#244d3e"/>' +
    '<text x="478" y="356" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Tổng cộng: 1 + 2 + 2 = 5 cặp ✓</text>'
   ),
-  imageWhy:
-   'Bên trái là sơ đồ nhánh cây khi mọi món đều ghép được với nhau (2 + 2 = 4). Bên phải cho thấy sức mạnh của việc xét từng xe một: khi Xe Đỏ có luật riêng, tách từng dòng cộng 1 + 2 + 2 = 5 cực kỳ rõ ràng.',
+  imageWhy: 'Từ áo đỏ có hai đường, mỗi đường dẫn tới một chiếc quần. Áo xanh cũng ghép được hai bộ. Tất cả có 2 + 2 = 4 bộ.',
+  check: ['Có thêm một chiếc áo vàng thì thêm được mấy bộ?', 'Áo vàng ghép với quần đen hoặc quần trắng. Có thêm 2 bộ, tất cả là 6 bộ.'],
   applications: {
    math: [
     'Bước khởi đầu trực quan của Quy tắc nhân và Quy tắc cộng trong Tổ hợp.',
@@ -407,8 +403,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-3-0': {
-  coreIdea:
-   'Đếm từng ô lẻ trên một hình lớn vừa chậm vừa dễ nhảy cóc sai số. Người giỏi đếm hình luôn dùng 2 chiến thuật thông minh: (1) Cắt hình thành các mảng chữ nhật gọn gàng không chồng lên nhau để cộng; hoặc (2) Đếm trọn khung lớn bên ngoài rồi TRỪ đi phần bị khoét lỗ bên trong.',
+  coreIdea: 'Khi một hình bị khuyết, em có thể đếm cả khung rồi trừ đi phần thiếu.',
   svg: wrapSvg('Hai chiến thuật đếm nhanh: Cắt mảng rời & Bù trừ lỗ khuyết',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Cách 1: Khung đầy − Lỗ khuyết</text>' +
@@ -448,8 +443,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="318" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">Bù trừ: 5×5 − 3×3 = 25 − 9 = 16 ô</text>' +
    '<text x="442" y="346" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">Tách mảng: 5 + 5 + 3 + 3 = 16 ô ✓</text>'
   ),
-  imageWhy:
-   'Hình bên trái minh họa kỹ thuật “đếm cả khung đầy rồi trừ ô ✗”. Hình bên phải giải quyết bẫy kinh điển của khung viền 5×5: lấy cả khung 25 ô trừ ruột trắng 3×3 = 9 ô, hoặc tách 2 cạnh dài 5 ô + 2 cạnh giữa 3 ô để không đếm đúp 4 ô góc.',
+  imageWhy: 'Nhìn khung có 3 hàng, mỗi hàng 4 ô. Khung đầy có 12 ô. Hai dấu gạch chéo chỉ 2 ô bị bỏ đi nên còn 10 ô.',
+  check: ['Nếu khung này chỉ thiếu một ô thì còn mấy ô?', 'Vẫn có 12 chỗ. Bớt 1 ô thì còn 12 − 1 = 11 ô.'],
   applications: {
    math: [
     'Tính diện tích hình chữ L, hình chữ U, hình có lỗ trống ở Toán lớp 3–5.',
@@ -470,13 +465,13 @@ export const REASONING_RICH_OTHER = {
      '• Nguyên tắc tối thượng: Mỗi ô chỉ được thuộc ĐÚNG 1 mảng (không sót, không đếm 2 lần).',
     example:
      'Sân đủ 4 hàng, mỗi hàng 6 ô, bỏ trống 3 ô.\n' +
-     '• Dùng Bù trừ siêu nhanh: 4 × 6 − 3 = 24 − 3 = 21 ô lát gạch.',
+     '• Lấy tổng số ô trừ đi các ô trống. 4 × 6 − 3 = 24 − 3 = 21 ô lát gạch.',
     trap:
      'Sai: Cắt hình chữ L mà để ô góc nằm trong cả thanh ngang lẫn thanh dọc.\n' +
      'Đúng: Vẽ 1 nét cắt dứt khoát tách hẳn thành 2 hình chữ nhật rời nhau.',
    },
    {
-    title: 'Ví dụ mẫu kinh điển: Khung viền 5×5 tránh bẫy 4 ô góc',
+    title: 'Đếm các ô trên viền bảng 5 × 5 sao cho mỗi góc chỉ được tính một lần',
     body:
      'Bài “tô các ô sát mép khung vuông” là bài rất hay bẫy học sinh lớp 3–4. Hãy xem cả hai cách giải đều cho chung một kết quả đẹp:',
     example:
@@ -517,8 +512,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-3-1': {
-  coreIdea:
-   'Khi bài toán có nhiều trường hợp xảy ra, đoán ngẫu nhiên rất dễ bỏ sót đáp án. Kỹ năng “Xét các khả năng theo thứ tự” giúp em chọn một đại lượng dẫn đường, chạy lần lượt từ bé đến lớn (hoặc lớn về bé) và kiểm từng khả năng bằng điều kiện đề bài.',
+  coreIdea: 'Thay đổi từng lựa chọn theo thứ tự. Chỉ giữ cách nào đúng cả số đồng lẫn tổng điểm.',
   svg: wrapSvg('Chạy thử theo thứ tự → Lọc đúng khả năng thỏa điều kiện',
    '<rect x="30" y="64" width="365" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 3 đồng (1đ hoặc 2đ) có tổng = 5đ</text>' +
@@ -550,11 +544,11 @@ export const REASONING_RICH_OTHER = {
    '<rect x="434" y="322" width="316" height="42" rx="10" fill="#f7efdd" stroke="#b3823d" stroke-width="2"/>' +
    '<text x="466" y="348" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#7c4d14">Tổng kết: đúng 2 cặp (1,4) &amp; (2,3)</text>'
   ),
-  imageWhy:
-   'Bên trái lập bảng thử có trật tự từ 3 xuống 0 giúp thấy ngay không bỏ sót khả năng nào. Bên phải dùng mẹo “viết số nhỏ đứng trước” để cặp (1,4) không bị đếm trùng thêm lần nữa thành (4,1).',
+  imageWhy: 'Mỗi dòng dùng đúng 3 đồng. Hai đồng loại 2 điểm và một đồng loại 1 điểm cho 2 + 2 + 1 = 5 điểm.',
+  check: ['Ba đồng loại 2 điểm có được không?', 'Ba đồng đủ về số lượng nhưng cho 6 điểm, nhiều hơn 5 điểm nên phải loại.'],
   applications: {
    math: [
-    'Nền tảng cho kỹ thuật “Liệt kê có hệ thống” (Systematic Listing) — vũ khí quan trọng trong Toán tư duy và thi Kangaroo.',
+    'Nền tảng cho kỹ thuật “Liệt kê có hệ thống” (Systematic Listing) để tránh đếm hai lần hoặc bỏ sót một trường hợp.',
     'Giải các bài tìm số thỏa nhiều điều kiện đồng thời (chẵn/lẻ, chia hết, lớn hơn/nhỏ hơn).',
    ],
    realWorld: [
@@ -616,8 +610,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-0': {
-  coreIdea:
-   'Khi bài toán kể một chuỗi biến đổi nhiều bước (gấp đôi, bớt đi, bán đi 1/3 rồi thêm vào…) và chỉ cho kết quả CUỐI CÙNG, đừng đặt ẩn phức tạp! Hãy vẽ sơ đồ mũi tên từng bước rồi đi ngược từ cuối về đầu: cộng ↔ trừ, nhân ↔ chia, “bớt 1/3” thì phần còn lại ứng với 2/3. Kỹ năng này là “chìa khóa vàng” tốc độ cho Toán lớp 4 và đề thi chọn lọc.',
+  coreIdea: 'Ghi kết quả cuối. Lần lượt làm ngược từng phép tính để trở về số ban đầu.',
   svg: wrapSvg('Sơ đồ xuôi – ngược 2 dạng chuẩn: Phép tính & Phân số',
    '<rect x="30" y="64" width="740" height="146" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Một số gấp đôi rồi bớt 3 thì được 15. Tìm số ban đầu</text>' +
@@ -645,12 +638,12 @@ export const REASONING_RICH_OTHER = {
    '<text x="428" y="348" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8a3f15">• Lúc đầu (3 phần): 8 × 3 = 24 cái ✓</text>' +
    '<text x="52" y="354" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#9a4a12">⚠ 16 cái là 2/3 (phần CÒN LẠI), KHÔNG phải 1/3!</text>'
   ),
-  imageWhy:
-   'Phần trên minh họa sơ đồ đảo phép tính (×2 ↔ :2, −3 ↔ +3). Phần dưới vẽ thanh 3 phần bằng nhau để mắt thấy ngay: bán 1/3 nghĩa là còn 2/3, và 11 + 5 = 16 chính là giá trị của 2 phần còn lại.',
+  imageWhy: 'Từ 15, cộng trả 3 được 18. Vì đã gấp đôi nên chia 18 cho 2 được 9. Thử lại bằng 9 × 2 − 3 = 15.',
+  check: ['Vì sao không chia 15 cho 2 ngay?', 'Số bị bớt 3 mới là số đã gấp đôi. Phải tìm lại số đó trước, tức 15 + 3 = 18.'],
   applications: {
    math: [
     'Giải nhanh các bài toán tìm số, bài toán phân số nhiều bước và bài toán chuyển động tiến–lùi trên trục số.',
-    'Trực tiếp tạo tốc độ giải nhẩm siêu nhanh cho đề thi Ams, Archimedes, IMAS và vòng Tăng tốc Olympia.',
+    'Giúp em nhận ra những phép tính có thể làm nhẩm trong đề thi Ams, Archimedes, IMAS và vòng Tăng tốc Olympia.',
    ],
    realWorld: [
     'Kiểm kê tồn kho cuối ngày để đối chiếu số hàng nhập đầu ngày tại cửa hàng.',
@@ -714,8 +707,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-1': {
-  coreIdea:
-   'Khi ghép sát nhiều hình vuông hoặc hình chữ nhật lại với nhau, DIỆN TÍCH chỉ việc cộng lại, nhưng CHU VI thì KHÔNG ĐƯỢC cộng chu vi cũ! Vì mỗi cặp cạnh ghép sát sẽ “lặn” vào bên trong hình, biến mất khỏi đường bao ngoài. Hiểu rõ “cạnh chung bị ẩn” giúp giải hình ghép cực nhanh.',
+  coreIdea: 'Diện tích đo phần được phủ. Chu vi chỉ đo đường bao bên ngoài. Khi ghép hai hình sát nhau, cạnh chung nằm bên trong.',
   svg: wrapSvg('Ghép hình: Diện tích cộng thẳng, Chu vi phải trừ cạnh ẩn!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Ghép 2 hình vuông cạnh 3 cm</text>' +
@@ -747,8 +739,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="326" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#2f664b">S = 5 × 5 = 25 cm² ✓</text>' +
    '<text x="426" y="366" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#9a4a12">Mẹo: Ghép k vuông 1 hàng → bao ngoài = 2k + 2 cạnh!</text>'
   ),
-  imageWhy:
-   'Đường nét đứt màu cam ở giữa không nằm trên viền ngoài nên bị mất khỏi chu vi (mất 2 lần độ dài cạnh ghép, một của hình trái và một của hình phải). Đếm số đoạn cạnh bao ngoài giúp giải bài ngược cực gọn.',
+  imageWhy: 'Hai hình vuông cạnh 3 cm ghép thành hình chữ nhật dài 6 cm, rộng 3 cm. Đi một vòng bên ngoài được 6 + 3 + 6 + 3 = 18 cm.',
+  check: ['Vì sao cộng hai chu vi lại thừa 6 cm?', 'Mỗi hình đã tính cạnh ghép dài 3 cm một lần. Khi ghép, cả hai đoạn đó đều nằm bên trong. Ta bỏ 3 + 3 = 6 cm.'],
   applications: {
    math: [
     'Giải nhanh các bài ghép hình vuông, cắt hình chữ nhật thành nhiều hình vuông bằng nhau ở Toán lớp 4–5.',
@@ -814,8 +806,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-2': {
-  coreIdea:
-   'Khi một dãy hình lớn dần theo quy luật (dãy hình vuông bằng que diêm, dãy tam giác, bậc thang…), đừng vẽ hết rồi ngồi đếm từng que! Hãy tách riêng “Hình đầu tiên” và đếm xem “Mỗi hình tiếp theo thêm đúng mấy phần mới”. Từ đó em ra công thức tính tức thì cho hình thứ 10 hay thứ 100.',
+  coreIdea: 'Đếm riêng hình đầu. Sau đó tìm xem mỗi lần nối thêm một hình cần thêm bao nhiêu que.',
   svg: wrapSvg('Tách “Hình 1” + “Phần thêm mới mỗi bước” → Công thức tức thì',
    '<rect x="30" y="64" width="740" height="150" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1d4436">Ví dụ 1: Dãy hình vuông bằng que — hình đầu 4 que, mỗi hình sau +3 que</text>' +
@@ -852,8 +843,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="366" y="326" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">4 tam giác sau: mỗi hình thêm 2 que → 4 × 2 = 8</text>' +
    '<text x="366" y="350" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#244d3e">Tổng 5 tam giác: 3 + 8 = 11 que ✓</text>'
   ),
-  imageWhy:
-   'Màu sắc phân biệt rõ hình ban đầu (xanh đậm) với phần thêm mới ở từng bước (cam và xanh dương). Cách nhìn “1 que mở đầu + mỗi hình một chữ C (3 que)” giúp giải bài ngược 31 que trong đúng 1 phép tính!',
+  imageWhy: 'Hình vuông đầu dùng 4 que. Hình vuông tiếp theo dùng chung một cạnh với hình trước nên chỉ cần 3 que mới.',
+  check: ['Xếp ba hình vuông liền nhau thành một hàng cần mấy que?', 'Có hai lần nối thêm. Vậy cần 4 + 3 + 3 = 10 que.'],
   applications: {
    math: [
     'Tìm công thức tổng quát của dãy hình trực quan (Visual Patterns) và dãy số cách đều.',
@@ -917,11 +908,10 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-3': {
-  coreIdea:
-   'Khi đếm số cách lập số hoặc chọn cặp có ràng buộc, liệt kê ngẫu hứng rất dễ thiếu hoặc lặp. Chiến thuật “Chia trường hợp để đếm đủ” chọn đúng 1 vị trí để khóa cố định trước (ưu tiên vị trí có điều kiện như hàng đơn vị chẵn), đếm gọn từng trường hợp rời nhau rồi cộng lại.',
+  coreIdea: 'Đếm các số theo từng nhóm có cùng chữ số hàng chục. Trong mỗi nhóm, thử hết các chữ số hàng đơn vị được phép dùng.',
   svg: wrapSvg('Khóa 1 vị trí quan trọng trước → Tách trường hợp rời nhau rồi cộng',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
-   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Số 2 cs khác nhau từ {2, 4, 6}</text>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Số có hai chữ số khác nhau từ {2, 4, 6}</text>' +
    '<rect x="48" y="112" width="318" height="58" rx="10" fill="#ffffff" stroke="#477659" stroke-width="1.5"/>' +
    '<text x="64" y="136" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4436">TH1 — Khóa hàng chục = 2</text>' +
    '<text x="64" y="158" font-family="Arial,sans-serif" font-size="14" fill="#2f664b">Đơn vị ∈ {4, 6} → 24, 26  (2 số)</text>' +
@@ -947,8 +937,8 @@ export const REASONING_RICH_OTHER = {
    '<rect x="426" y="320" width="322" height="44" rx="10" fill="#f7efdd" stroke="#b3823d" stroke-width="2"/>' +
    '<text x="476" y="348" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7c4d14">Tổng cộng: 3 + 3 = 6 số ✓</text>'
   ),
-  imageWhy:
-   'Bên trái khóa hàng chục lần lượt 2, 4, 6 để chia thành 3 nhóm rời nhau hoàn toàn. Bên phải minh họa nguyên tắc vàng: gặp chữ “số chẵn”, phải khóa hàng đơn vị (2 hoặc 4) trước rồi mới chọn hàng chục!',
+  imageWhy: 'Với 2, 4, 6 và hai chữ số khác nhau, hàng chục là 2 thì chỉ ghép được 24 và 26. Làm tương tự khi hàng chục là 4 hoặc 6.',
+  check: ['Vì sao không có số 22 trong nhóm đầu?', '22 dùng chữ số 2 hai lần. Đề yêu cầu hai chữ số khác nhau.'],
   applications: {
    math: [
     'Nền tảng cốt lõi của Toán Tổ hợp lớp 4–5 (lập số, chọn cặp, đếm đường đi).',
@@ -1015,8 +1005,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-4': {
-  coreIdea:
-   'Trong các bài toán trinh thám logic, manh mối thường được giấu dưới dạng phủ định (“không phải…”) hoặc so sánh (“lớn hơn…”). Đừng giữ tất cả trong đầu! Hãy viết danh sách ứng viên hoặc kẻ bảng, xử lý manh mối CHẮC CHẮN NHẤT trước để gạch bỏ cái sai từng bước cho đến khi còn đúng 1 đáp án.',
+  coreIdea: 'Ghi các số có thể chọn. Sau mỗi điều kiện, gạch đi những số không phù hợp.',
   svg: wrapSvg('Kỹ thuật thám tử lớp 4: Phễu lọc số & Trục thứ tự',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 10 &lt; n &lt; 20, chia hết 3 và 4</text>' +
@@ -1050,8 +1039,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="692" y="308" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1d4436">Mai</text>' +
    '<text x="700" y="330" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4436">6</text>'
   ),
-  imageWhy:
-   'Bên trái lọc bằng manh mối “chia hết cho 4” trước (chỉ còn 2 ứng viên 12, 16) nhanh hơn nhiều so với kiểm từng số từ 11 đến 19. Bên phải chốt ngay người đứng đầu trục thứ tự (Mai = 6) để phần còn lại tự lộ diện.',
+  imageWhy: 'Giữa 10 và 20, chỉ có 12 và 16 chia hết cho 4. Kiểm tra tiếp phép chia cho 3 thì còn 12.',
+  check: ['Vì sao em gạch số 16?', '16 chia cho 3 được 5 và dư 1. Đề yêu cầu chia hết cho cả 3 và 4.'],
   applications: {
    math: [
     'Giải các bài tìm số theo tính chất chia hết, bài xếp thứ tự và bài suy luận logic lớp 4–5.',
@@ -1117,11 +1106,10 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-5': {
-  coreIdea:
-   'Đây là dạng bài “đặc sản” của đề thi chất lượng cao Hà Nội – Amsterdam và Archimedes: nhân vật cho đi “một phần mấy SỐ CÒN LẠI rồi thêm k món” lặp qua 2–3 lượt liên tiếp! Bí quyết giải cực gọn là tách từng lượt thành một chặng, ghi rõ “lượng còn lại sau mỗi lượt”, rồi đi ngược từ lượt cuối cùng trở về ban đầu.',
+  coreIdea: 'Sau mỗi lần cho thẻ, số thẻ còn lại thay đổi. Hãy ghi riêng số thẻ trước và sau từng lần cho.',
   svg: wrapSvg('Suy ngược đa chặng kiểu Ams & Archimedes (Tách từng lượt!)',
    '<rect x="30" y="64" width="740" height="108" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
-   '<text x="48" y="90" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Đề chuẩn Ams: Minh cho Tuấn 1/2 + 2 thẻ; rồi cho Hùng 1/2 còn lại + 1 thẻ → còn 5 thẻ</text>' +
+   '<text x="48" y="90" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ: Minh cho Tuấn 1/2 + 2 thẻ; rồi cho Hùng 1/2 còn lại + 1 thẻ → còn 5 thẻ</text>' +
    '<rect x="48" y="106" width="142" height="50" rx="10" fill="#244d3e"/>' +
    '<text x="72" y="137" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Đầu = 28</text>' +
    '<text x="198" y="126" font-family="Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2f664b">Lượt 1: −1/2 rồi −2</text>' +
@@ -1147,12 +1135,12 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="328" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#244d3e">14 × 2 = 28 thẻ ✓</text>' +
    '<text x="424" y="362" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#2f664b">Thử xuôi: 28→(−14−2)=12→(−6−1)=5 ✓</text>'
   ),
-  imageWhy:
-   'Sơ đồ chia bài toán dài thành 2 hộp gỡ ngược tách biệt (Lượt 2 trước, Lượt 1 sau). Ở mỗi hộp, quy trình giống hệt nhau: cộng trả phần lẻ trước → quy đổi phân số còn lại → nhân ra lượng đầu lượt.',
+  imageWhy: 'Cuối cùng còn 5 thẻ. Cộng trả 1 rồi gấp đôi được 12 thẻ trước lần cho thứ hai. Cộng trả 2 rồi gấp đôi được 28 thẻ ban đầu.',
+  check: ['Kiểm tra 28 thẻ bằng cách đi xuôi thế nào?', 'Lần đầu Minh cho 14 + 2 = 16 thẻ, còn 12. Lần sau cho 6 + 1 = 7 thẻ, còn đúng 5.'],
   applications: {
    math: [
     'Tủ bài trọng tâm trong đề thi vào lớp 6 Ams, Archimedes, Ngôi Sao, Cầu Giấy và Lương Thế Vinh.',
-    'Giúp giải siêu nhanh không cần lập phương trình đại số phức tạp ở cả Toán lớp 4–5 lẫn thi Olympia.',
+    'Giúp em giải bằng sơ đồ thay cho phương trình ở cả Toán lớp 4–5 lẫn thi Olympia.',
    ],
    realWorld: [
     'Truy ngược số lượng hàng hóa, nguyên liệu hoặc ngân sách qua nhiều đợt phân bổ nối tiếp.',
@@ -1163,7 +1151,7 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Công thức bóc từng lượt cho dạng “cho a/b rồi thêm/bớt k”',
     body:
-     'Sai lầm kinh điển ở dạng Ams–Archimedes là gộp 2 lượt vào làm một (ví dụ cộng 1/2 + 1/2 = 1!). Nhớ rằng mỗi lượt có ĐƠN VỊ GỐC KHÁC NHAU (“1/2 số còn lại” nhỏ hơn nhiều so với “1/2 số ban đầu”!).\n' +
+     'Nếu lượt sau tính trên phần còn lại, em không thể cộng ngay hai phân số (ví dụ cộng 1/2 + 1/2 = 1!). Nhớ rằng mỗi lượt có ĐƠN VỊ GỐC KHÁC NHAU (“1/2 số còn lại” nhỏ hơn nhiều so với “1/2 số ban đầu”!).\n' +
      '• Bước 1: Chia đề bài thành từng lượt rõ ràng: [Đầu] → Lượt 1 → [Sau L1] → Lượt 2 → [Cuối].\n' +
      '• Bước 2: Đứng ở [Cuối], gỡ Lượt 2 bằng đúng 2 thao tác: (a) Đảo phần lẻ (+k nếu đã cho thêm k, −k nếu đã nhận thêm k); (b) Quy đổi phần còn lại = 1 − a/b để tìm [Sau L1].\n' +
      '• Bước 3: Lặp y hệt để gỡ Lượt 1 từ [Sau L1] về [Đầu], rồi chạy xuôi kiểm tra.',
@@ -1215,12 +1203,11 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-6': {
-  coreIdea:
-   'Ở các bài đếm nâng cao kiểu Ams & Archimedes, các điều kiện thường “va chạm” nhau (ví dụ: vừa phải khác chữ số 0 ở hàng chục, vừa phải chẵn hoặc chia hết cho 5 ở hàng đơn vị!). Nếu nhân gộp sẽ sai ngay. Vũ khí chuẩn là TÁCH RIÊNG trường hợp chữ số 0 ra khỏi các chữ số khác, hoặc chạy cố định theo đại lượng lớn nhất rồi cộng các trường hợp rời nhau.',
-  svg: wrapSvg('Tách riêng chữ số 0 & Chạy theo đại lượng lớn nhất (Ams/Archi)',
+  coreIdea: 'Muốn lập số chẵn, em chọn chữ số hàng đơn vị trước. Nhớ rằng hàng chục của số có hai chữ số phải khác 0.',
+  svg: wrapSvg('Chọn chữ số nào trước để đếm đủ các trường hợp?',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
-   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Số chẵn 2 cs ≠ nhau từ {0,2,5,7}</text>' +
-   '<text x="48" y="114" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#c85a32">Bẫy số 0: Phải tách ĐUÔI 0 riêng với ĐUÔI 2!</text>' +
+   '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Lập số chẵn có hai chữ số khác nhau</text>' +
+   '<text x="48" y="114" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#c85a32">Dùng 0, 2, 5, 7. Chữ số cuối là 0 hoặc 2.</text>' +
    '<rect x="48" y="130" width="318" height="84" rx="10" fill="#ffffff" stroke="#2f664b" stroke-width="2"/>' +
    '<text x="64" y="156" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#1d4436">TH1 — Hàng đơn vị = 0  ( _ 0 )</text>' +
    '<text x="64" y="180" font-family="Arial,sans-serif" font-size="13.5" fill="#2f664b">Số 0 đã dùng → Chục chọn cả {2, 5, 7}</text>' +
@@ -1232,7 +1219,7 @@ export const REASONING_RICH_OTHER = {
    '<rect x="48" y="324" width="318" height="40" rx="10" fill="#244d3e"/>' +
    '<text x="86" y="349" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Tổng cộng: 3 + 2 = 5 số ✓</text>' +
    '<rect x="405" y="64" width="365" height="316" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
-   '<text x="424" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 2: Đổi 20k dùng tờ 5k và tờ 2k</text>' +
+   '<text x="424" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Đổi 20 000 đồng thành tờ 5 000 và 2 000</text>' +
    '<text x="424" y="114" font-family="Arial,sans-serif" font-size="13" fill="#466357">Cố định số tờ lớn nhất (tờ 5k) chạy từ 4 về 0:</text>' +
    '<rect x="426" y="130" width="322" height="36" rx="8" fill="#e2efd4" stroke="#477659"/>' +
    '<text x="440" y="153" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1d4436">• 4 tờ 5k (=20k) + 0 tờ 2k → Nhận ✓</text>' +
@@ -1247,8 +1234,8 @@ export const REASONING_RICH_OTHER = {
    '<rect x="426" y="338" width="322" height="30" rx="8" fill="#f7efdd" stroke="#b3823d"/>' +
    '<text x="488" y="358" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">Tổng cộng: đúng 3 cách đổi ✓</text>'
   ),
-  imageWhy:
-   'Bên trái chỉ rõ vì sao KHÔNG ĐƯỢC nhân gộp khi tập chữ số có số 0: đuôi 0 cho 3 lựa chọn hàng chục, còn đuôi 2 chỉ còn 2 lựa chọn! Bên phải minh họa mẹo “chạy theo mệnh giá lớn nhất (5k)” để đếm đủ cách đổi tiền chỉ trong 5 dòng.',
+  imageWhy: 'Với các thẻ 0, 2, 5, 7, nếu tận cùng bằng 0 thì hàng chục có 3 cách chọn. Nếu tận cùng bằng 2 thì chỉ còn 5 hoặc 7 làm hàng chục.',
+  check: ['Tại sao không đếm 02 cùng với 52 và 72?', '02 có giá trị bằng 2. Đó là số có một chữ số nên không thỏa đề.'],
   applications: {
    math: [
     'Giải trọn vẹn các câu tổ hợp đếm số có chữ số 0, đếm số chia hết cho 2/5, và bài đổi tiền trong đề Ams & Archimedes.',
@@ -1296,7 +1283,7 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Đọc kỹ ngoặc đề bài “(có thể chỉ dùng một loại)” và nhớ hàng đơn vị ĐƯỢC bằng 0 (số 60 hợp lệ!).',
    },
    {
-    title: 'Dùng tính chẵn – lẻ để nhảy cóc siêu nhanh',
+    title: 'Dùng tính chẵn lẻ để loại những cách không thể xảy ra',
     body:
      'Ở bài đổi 20 nghìn bằng tờ 5k và 2k, nhận xét cực hay giúp làm tốc độ Olympia:\n' +
      '• Tổng 20 là số CHẴN, mà tiền 2k bao nhiêu tờ cũng CHẴN → phần tiền 5k bắt buộc phải CHẴN → số tờ 5k chỉ có thể là 0, 2, 4 (bỏ qua luôn 1 và 3!).\n' +
@@ -1319,8 +1306,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-7-0': {
-  coreIdea:
-   'Trong thực tế và Toán THCS, không phải cứ “càng nhiều càng đắt” là tỉ lệ thuận! Chỉ khi TỈ SỐ y/x không đổi (không có phí cố định cộng thêm) mới là tỉ lệ thuận; chỉ khi TÍCH x·y không đổi mới là tỉ lệ nghịch. Kiểm tra nhanh đại lượng bất biến trên 2 cặp số giúp em tránh bẫy cực nhạy ở Toán 7, thi vào 10 và ĐGNL.',
+  coreIdea: 'Kiểm tra xem khi một đại lượng thay đổi, thương hay tích của hai đại lượng được giữ nguyên. Hãy đọc điều kiện về giá, quãng đường và phí cố định trước.',
   svg: wrapSvg('Nhận diện 3 quan hệ: Tỉ lệ thuận · Tỉ lệ nghịch · Có phí cố định',
    '<rect x="28" y="64" width="238" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="44" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">1. Tỉ lệ THUẬN</text>' +
@@ -1359,8 +1345,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="562" y="318" font-family="Arial,sans-serif" font-size="13.5" fill="#ffffff">Tiền 42k ≠ 22k × 3!</text>' +
    '<text x="562" y="344" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#f7efdd">y = 12 + 5x ⚠</text>'
   ),
-  imageWhy:
-   'Ba cột đặt cạnh nhau giúp phân biệt tức thì: tỉ lệ thuận giữ nguyên thương y/x, tỉ lệ nghịch giữ nguyên tích x·y, còn hễ có “phí cố định” thì khi x tăng gấp 3, y KHÔNG tăng gấp 3 mà phải tính theo công thức y = b + a·x.',
+  imageWhy: 'Gạo có giá 15 nghìn đồng mỗi ki-lô-gam. Cả 45 : 3 và 90 : 6 đều bằng 15. Khi có thêm phí giao hàng cố định, thương giữa tổng tiền và số ki-lô-gam sẽ thay đổi.',
+  check: ['Nếu phí giao mỗi đơn là 10 nghìn, mua gấp đôi từ 3 kg lên 6 kg có làm tổng tiền gấp đôi không?', 'Tiền tính theo nghìn đồng là 45 + 10 = 55 và 90 + 10 = 100. Vì 100 khác 2 × 55 nên tổng tiền không tỉ lệ thuận với khối lượng.'],
   applications: {
    math: [
     'Giải nhanh các bài đại lượng tỉ lệ thuận, tỉ lệ nghịch, năng suất công việc và chuyển động Toán 7–9.',
@@ -1425,8 +1411,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-7-1': {
-  coreIdea:
-   'Trung bình cộng là con số “cào bằng” khiến ta rất dễ bị đánh lừa khi ghép hai nhóm có sĩ số khác nhau. Chìa khóa giải mọi bài trung bình cộng là ĐỔI TRUNG BÌNH THÀNH TỔNG (Tổng = Trung bình × Số lượng), hoặc dùng tư duy “cân bằng phần thừa – thiếu quanh mức trung bình” để nhẩm siêu tốc cho thi vào 10 và Olympia.',
+  coreIdea: 'Số trung bình cho biết nếu chia đều thì mỗi lượt nhận bao nhiêu. Nhân số trung bình với số lượt để tìm tổng.',
   svg: wrapSvg('Đổi Trung bình → Tổng & Cân bằng phần thừa–thiếu quanh mốc TB',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 5 lượt chạy TB 8 phút</text>' +
@@ -1454,11 +1439,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="244" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#7c4d14">Tổng cả 5 bạn = 24 + 12 = 36 điểm</text>' +
    '<text x="442" y="274" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#244d3e">TB chung = 36 : 5 = 7,2 điểm ✓</text>' +
    '<rect x="426" y="308" width="320" height="54" rx="10" fill="#fff3e6" stroke="#c85a32" stroke-width="1.5"/>' +
-   '<text x="442" y="331" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#c85a32">⚠ Bẫy kinh điển: (8 + 6) : 2 = 7 (SAI!)</text>' +
+   '<text x="442" y="331" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#c85a32">Vì sao (8 + 6) : 2 = 7 chưa đúng?</text>' +
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">Nhóm 8đ đông hơn (3 &gt; 2) nên TB kéo về phía 8!</text>'
   ),
-  imageWhy:
-   'Bên trái cho thấy hai góc nhìn bổ trợ nhau: đổi TB ra tổng (8×5 = 40) và cân bằng thừa–thiếu (4 lượt thiếu 1 phút nên lượt 5 phải bù +1). Bên phải vạch trần bẫy trung bình có trọng số khi hai nhóm có số lượng khác nhau.',
+  imageWhy: 'Năm lượt chạy trung bình 8 phút nên tổng là 40 phút. Bốn lượt đầu mất 31 phút. Lượt cuối mất 40 − 31 = 9 phút.',
+  check: ['Vì sao không lấy 8 trừ 31?', '8 là số phút trung bình một lượt, còn 31 là tổng bốn lượt. Phải lấy tổng cả năm lượt trừ tổng bốn lượt.'],
   applications: {
    math: [
     'Giải nhanh các bài toán thống kê, điểm trung bình có hệ số, trung bình cộng khi thêm/bớt phần tử ở Toán 7–9.',
@@ -1526,8 +1511,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-8-0': {
-  coreIdea:
-   'Giải bài toán bằng cách lập phương trình thực chất là kỹ năng “dịch tiếng Việt sang ngôn ngữ đại số”: chọn 1 ẩn gọn nhất kèm đơn vị rõ ràng, viết HAI biểu thức khác nhau cùng mô tả MỘT đại lượng rồi đặt chúng bằng nhau. Thành thạo kỹ năng này là chìa khóa ăn trọn điểm câu Toán thực tế trong đề thi vào lớp 10.',
+  coreIdea: 'Gọi lượng chưa biết là x. Viết hai cách diễn tả cùng một lượng rồi đặt dấu bằng giữa hai biểu thức.',
   svg: wrapSvg('Dịch bài toán thực tế thành phương trình: 2 biểu thức = 1 đại lượng',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Cán cân phương trình 3x + 2 = 17</text>' +
@@ -1559,8 +1543,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="328" font-family="Arial,sans-serif" font-size="13.5" fill="#2f664b">• Đi &lt; 6 km → Gói B rẻ hơn (phí nền thấp)</text>' +
    '<text x="442" y="350" font-family="Arial,sans-serif" font-size="13.5" fill="#2f664b">• Đi &gt; 6 km → Gói A rẻ hơn (đơn giá/km thấp)</text>'
   ),
-  imageWhy:
-   'Bên trái minh họa trực giác cán cân của phương trình bậc nhất: làm gì vế trái thì làm y hệt vế phải. Bên phải cho thấy sức mạnh của điểm hòa vốn x = 6 km: giải 1 phương trình giúp quyết định ngay gói thuê xe nào lợi hơn cho mọi quãng đường.',
+  imageWhy: 'Ba túi như nhau và 2 viên lẻ có tất cả 17 viên. Bớt 2 viên lẻ còn 15 viên. Chia đều cho 3 túi, mỗi túi có 5 viên.',
+  check: ['Nếu mỗi túi có 6 viên thì có khớp đề không?', 'Thay 6 vào được 3 × 6 + 2 = 20, lớn hơn 17. Vậy 6 không phù hợp.'],
   applications: {
    math: [
     'Giải toàn bộ các dạng bài toán có lời văn (chuyển động, năng suất, phần trăm, tài chính) ở Toán 8–9 và thi vào 10.',
@@ -1626,8 +1610,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-8-1': {
-  coreIdea:
-   'Muốn biết biểu thức A lớn hơn hay nhỏ hơn B với MỌI giá trị x (chứ không chỉ thử vài số lẻ), hãy xét HIỆU A − B rồi rút gọn! Nếu A − B > 0 thì chắc chắn A > B; nếu A − B đưa được về bình phương cộng số dương (như x² + 9 ≥ 9) thì em chứng minh được bất đẳng thức và tìm ngay giá trị nhỏ nhất — kỹ năng cốt lõi của đại số lớp 8–9 và thi vào 10 Chuyên.',
+  coreIdea: 'Muốn so sánh hai biểu thức, hãy lấy biểu thức thứ nhất trừ biểu thức thứ hai rồi xét dấu của hiệu.',
   svg: wrapSvg('Xét hiệu A − B để so sánh tổng quát & tìm cực trị bằng bình phương',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: So sánh (x + 1)² và x² (với x &gt; 0)</text>' +
@@ -1660,12 +1643,12 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="324" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#244d3e">GTNN = 9 khi và chỉ khi x = 0 ✓</text>' +
    '<text x="442" y="348" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">(Kiểm tra: x = 0 thuộc miền x nguyên không âm!)</text>'
   ),
-  imageWhy:
-   'Hình vuông bên trái cho thấy hiệu (x+1)² − x² chính là dải chữ L màu cam gồm hai dải x và ô góc 1 (= 2x + 1). Bên phải cho thấy phép rút gọn hiệu biến một biểu thức cồng kềnh thành x² + 9 ≥ 9 cực kỳ sáng tỏ.',
+  imageWhy: 'Khi x dương, hình vuông cạnh x + 1 có thêm hai dải diện tích x và một ô diện tích 1 so với hình cạnh x. Hiệu là 2x + 1, luôn dương khi x dương.',
+  check: ['Nếu bỏ điều kiện x dương, kết luận có luôn đúng không?', 'Thử x = −1. Khi đó (x + 1)² = 0 còn x² = 1, nên thứ tự đã đảo.'],
   applications: {
    math: [
     'Chứng minh bất đẳng thức cơ bản (a² + b² ≥ 2ab vì a² + b² − 2ab = (a − b)² ≥ 0) và tìm GTNN/GTLN lớp 8–9.',
-    'Vũ khí thiết yếu cho câu phân loại điểm 9–10 trong đề thi vào lớp 10 và đề thi Học sinh giỏi Toán.',
+    'Có thể dùng cách này khi gặp bài tìm giá trị lớn nhất hoặc nhỏ nhất trong đề thi vào lớp 10 và đề thi Học sinh giỏi Toán.',
    ],
    realWorld: [
     'So sánh biên lợi nhuận hoặc chi phí tăng thêm khi mở rộng kích thước sản phẩm/diện tích thêm 1 đơn vị.',
@@ -1723,13 +1706,12 @@ export const REASONING_RICH_OTHER = {
    {place: 'road', q: 'So sánh 2 cách giảm giá: giảm thẳng 20% một lần so với giảm 10% rồi giảm tiếp 10% trên giá mới — xét hiệu (0,9×0,9 − 0,8)x xem cách nào rẻ hơn?'},
    {place: 'road', q: 'Cùng chu vi 40 m, so sánh diện tích hình vuông cạnh 10 m và hình chữ nhật cạnh (10 + d) × (10 − d): lập hiệu 10² − (100 − d²) = d² ≥ 0 rút ra kết luận gì?'},
    {place: 'school', q: 'Vì sao hiệu (3x + 7) − 3x không hề phụ thuộc vào việc em thay x bằng 5 hay 500?'},
-   {place: 'school', q: 'Tính nhẩm siêu tốc 102² − 100² bằng hằng đẳng thức hiệu 2 bình phương mà không cần đặt tính nhân!'},
+   {place: 'school', q: 'Tính nhẩm 102² − 100² bằng hằng đẳng thức hiệu 2 bình phương mà không cần đặt tính nhân!'},
   ],
  },
 
  'LOG-9-0': {
-  coreIdea:
-   'Nhiều bài toán có tới 2 đại lượng chưa biết cùng lúc và 2 manh mối độc lập. Mỗi manh mối là một phương trình (một đường thẳng) cắt lọc vô số cặp số; giao điểm thỏa đồng thời CẢ HAI điều kiện chính là nghiệm duy nhất của hệ phương trình.',
+  coreIdea: 'Dùng một phương trình cho số vé và một phương trình cho số tiền. Cặp số cần tìm phải thỏa cả hai.',
   svg: wrapSvg('Giao hai điều kiện bằng Hệ phương trình: 2 ẩn ↔ 2 ràng buộc độc lập',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 10 vé (20k &amp; 30k), tổng 240k</text>' +
@@ -1737,7 +1719,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="64" y="132" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1d4436">Điều kiện 1 (Số lượng):  x + y = 10</text>' +
    '<text x="64" y="156" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">Điều kiện 2 (Tổng tiền): 20x + 30y = 240</text>' +
    '<rect x="48" y="184" width="318" height="96" rx="10" fill="#fff3e6" stroke="#c85a32" stroke-width="1.5"/>' +
-   '<text x="64" y="210" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a3f15">Khử ẩn x (cộng đại số siêu gọn):</text>' +
+   '<text x="64" y="210" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a3f15">Khử ẩn x bằng phép trừ</text>' +
    '<text x="64" y="234" font-family="Arial,sans-serif" font-size="13.5" fill="#1d4436">• Rút gọn PT(2): 2x + 3y = 24</text>' +
    '<text x="64" y="256" font-family="Arial,sans-serif" font-size="13.5" fill="#1d4436">• Trừ 2×PT(1) (2x + 2y = 20):  y = 4</text>' +
    '<text x="64" y="274" font-family="Arial,sans-serif" font-size="13.5" fill="#1d4436">• Suy ra: x = 10 − 4 = 6</text>' +
@@ -1745,7 +1727,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="64" y="321" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Chốt: 6 vé 20k và 4 vé 30k ✓</text>' +
    '<text x="64" y="346" font-family="Arial,sans-serif" font-size="13.5" fill="#d9ecc4">Kiểm: 6+4=10 vé; 6×20+4×30 = 240k!</text>' +
    '<rect x="405" y="64" width="365" height="316" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
-   '<text x="424" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 2: Số ab có tổng cs = 9; ba − ab = 27</text>' +
+   '<text x="424" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 2: Số ab có tổng chữ số = 9; ba − ab = 27</text>' +
    '<rect x="426" y="110" width="322" height="58" rx="10" fill="#e6eef7" stroke="#4c74a0" stroke-width="1.5"/>' +
    '<text x="442" y="134" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1e446b">Nhớ cấu tạo số thập phân (a, b ∈ {1..9}):</text>' +
    '<text x="442" y="156" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1e446b">ab = 10a + b   và   ba = 10b + a</text>' +
@@ -1758,8 +1740,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="326" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#244d3e">Số ban đầu: 36 ✓ (đảo: 63 − 36 = 27)</text>' +
    '<text x="442" y="350" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">Cẩn thận: Hỏi số CŨ (36) chứ không phải 63!</text>'
   ),
-  imageWhy:
-   'Mỗi bài toán gồm 2 điều kiện tách bạch nhau (số lượng + tổng tiền; hoặc tổng chữ số + hiệu khi đảo số). Khi đặt 2 phương trình thẳng hàng rồi cộng/trừ vế theo vế, 1 ẩn biến mất ngay lập tức.',
+  imageWhy: 'Gọi x và y là số vé giá 20 và 30 nghìn đồng. Nếu cả 10 vé đều giá 20 nghìn thì hết 200 nghìn. Phần chênh 40 nghìn ứng với 4 vé đắt hơn, nên có 6 vé giá thấp.',
+  check: ['Năm vé mỗi loại có được không?', 'Đủ 10 vé nhưng tổng tiền là 5 × 20 + 5 × 30 = 250 nghìn đồng, khác 240 nghìn đồng.'],
   applications: {
    math: [
     'Giải toàn bộ các bài toán thực tế lập hệ phương trình (hỗn hợp, vé, số có 2 chữ số, năng suất chung–riêng) trong đề thi vào lớp 10.',
@@ -1799,8 +1781,8 @@ export const REASONING_RICH_OTHER = {
      '• Cộng PT(1) và PT(2): 2b = 12 ⇒ b = 6 ⇒ a = 3 (thỏa ĐK).\n' +
      '• Kết luận: Số cũ là 36.',
     trap:
-     'Sai: Quên ngoặc khi trừ: 10b + a − 10a + b = 27 → ra 11b − 9a = 27 (sai hoàn toàn!).\n' +
-     'Đúng: Luôn viết ngoặc rõ ràng: (10b + a) − (10a + b) = 9(b − a).',
+     'Khi trừ cả số 10a + b, em cần trừ cả 10a và b. Nếu viết −10a + b, em đã cộng thêm b.\n' +
+     'Giữ ngoặc rồi đổi dấu từng số hạng. Ta có (10b + a) − (10a + b) = 10b + a − 10a − b = 9(b − a).',
    },
    {
     title: 'Kiểm tra dấu hiệu nhận diện & Mẹo kiểm nhanh bằng giả thiết tạm',
@@ -1827,8 +1809,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-9-1': {
-  coreIdea:
-   'Trong đại số lớp 9–10, phép bình phương hai vế hoặc nhân khử mẫu chỉ là phép suy ra MỘT CHIỀU (⇒), không phải tương đương (⇔) — nó có thể sinh ra “nghiệm ngoại lai” (nghiệm giả làm mẫu bằng 0 hoặc làm căn bậc hai bằng số âm!). Luật sắt sống còn là: ĐẶT ĐIỀU KIỆN TRƯỚC KHI BIẾN ĐỔI và THỬ LẠI NGHIỆM VÀO PHƯƠNG TRÌNH GỐC.',
+  coreIdea: 'Khi hai vế bằng nhau, bình phương của chúng bằng nhau. Chiều ngược lại cần kiểm tra dấu vì hai số đối nhau cũng có cùng bình phương.',
   svg: wrapSvg('Bẫy nghiệm ngoại lai khi bình phương / bỏ mẫu: ĐK trước → Thử lại sau!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Giải phương trình √x = x − 2</text>' +
@@ -1856,8 +1837,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="318" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#244d3e">✓ x = 2 thỏa mãn (√4 = 2)</text>' +
    '<text x="442" y="346" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7c4d14">Kết luận: Chỉ có ĐÚNG 1 nghiệm thực!</text>'
   ),
-  imageWhy:
-   'Cả hai ví dụ đều minh họa vì sao phép bình phương đánh lừa ta bằng một nghiệm âm/nhỏ giả tạo: (−1)² = 1² = 1 nên sau khi bình phương, phương trình không còn phân biệt được vế phải là +1 hay −1. Điều kiện B ≥ 0 và thử lại trực tiếp giúp chặt đứt hoàn toàn nghiệm ngoại lai.',
+  imageWhy: 'Trong √x = x − 2, vế trái không âm nên x ≥ 2. Bình phương cho hai giá trị cần xét là 1 và 4. Chỉ 4 thỏa điều kiện và √4 = 4 − 2.',
+  check: ['Thay x = 1 vào phương trình ban đầu thì thấy gì?', 'Vế trái bằng 1 và vế phải bằng −1. Hai bình phương bằng nhau nhưng chính hai vế lại khác nhau.'],
   applications: {
    math: [
     'Giải chính xác phương trình chứa căn thức (√A = B), phương trình chứa ẩn ở mẫu và câu rút gọn biểu thức thi vào lớp 10.',
@@ -1894,7 +1875,7 @@ export const REASONING_RICH_OTHER = {
      '  √(x + 2) = x  ⇔  { x ≥ 0  và  x + 2 = x² }\n' +
      '  ⇔  { x ≥ 0  và  x² − x − 2 = 0 }\n' +
      '  ⇔  { x ≥ 0  và  (x = 2 hoặc x = −1) }  ⇔  x = 2.\n\n' +
-     '• Cách 2 (Phép suy ra + Thử lại — siêu nhanh cho trắc nghiệm):\n' +
+     '• Cách 2 (Bình phương rồi thử lại từng nghiệm):\n' +
      '  Bình phương ⇒ x + 2 = x² ⇒ x = 2 hoặc x = −1.\n' +
      '  Thay vào phương trình gốc:\n' +
      '  – Với x = 2: VT = √4 = 2 = VP (Nhận!).\n' +
@@ -1928,9 +1909,8 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-10-0': {
-  coreIdea:
-   'Khi bài toán đếm chứa cụm từ “ít nhất một…”, “có không quá…”, hay “không cùng…”, đếm trực tiếp thường phải chia tới 3–5 trường hợp rất dài và dễ sót. Tư duy “Đếm qua biến cố đối” (Complementary Counting) lật ngược bài toán: đếm TOÀN BỘ kết quả rồi TRỪ đúng 1 nhóm vi phạm! Đây là vũ khí số 1 cho Tổ hợp–Xác suất lớp 10–11, đề thi THPT và ĐGNL.',
-  svg: wrapSvg('Đếm qua biến cố đối: Hợp lệ = Toàn bộ − Phần vi phạm (Ít nhất 1 ↔ Không có)',
+  coreIdea: 'Khi đề hỏi “ít nhất một”, có thể đếm tất cả rồi trừ đi những trường hợp không có lần nào.',
+  svg: wrapSvg('Đếm bằng cách lấy tổng số trường hợp trừ số trường hợp bị loại',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Xâu 4 bit có ÍT NHẤT 1 số 0</text>' +
    '<rect x="52" y="114" width="310" height="148" rx="14" fill="#ffffff" stroke="#2f664b" stroke-width="2"/>' +
@@ -1961,8 +1941,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="328" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#244d3e">35 − 1 = 34 nhóm hợp lệ ✓</text>' +
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#466357">(Đếm trực tiếp được 12 + 18 + 4 = 34.)</text>'
   ),
-  imageWhy:
-   'Sơ đồ hộp Ω bên trái cho thấy tập cần đếm A và phần đối Ā cắt đôi không gian thành hai mảnh không giao nhau. Nhờ đó ở Ví dụ 2, thay vì tính 3 trường hợp (1 nữ, 2 nữ, 3 nữ), ta chỉ cần 1 phép trừ C(7,3) − C(3,3) = 34.',
+  imageWhy: 'Một dãy bốn vị trí, mỗi vị trí điền 0 hoặc 1, có 2⁴ = 16 cách. Chỉ dãy 1111 không có số 0. Vậy có 15 dãy chứa ít nhất một số 0.',
+  check: ['Nếu đổi thành “đúng một số 0” thì còn bao nhiêu dãy?', 'Chọn một trong bốn vị trí để đặt 0. Các vị trí khác buộc là 1, nên có 4 dãy.'],
   applications: {
    math: [
     'Xử lý gọn gàng các bài đếm và xác suất có cụm từ “ít nhất một”, “không có hai… đứng cạnh nhau”, “có đủ cả hai màu” ở Toán 10–11.',
@@ -2013,7 +1993,7 @@ export const REASONING_RICH_OTHER = {
      '• Ví dụ: Chọn 3 người từ 4 nữ 3 nam sao cho có “đúng 1 nữ” → chỉ có 1 trường hợp nên đếm thẳng C(4,1)·C(3,2) = 12 (đừng đi đường vòng!).\n' +
      '• Nhưng hỏi “ít nhất 1 nữ” (3 trường hợp) hay “ít nhất 1 số 0 trong xâu 4 bit” (4 trường hợp) → phần đối chỉ có đúng 1 trường hợp, dùng biến cố đối thắng tuyệt đối!',
     example:
-     'Có mấy xâu nhị phân dài 2 (cho phép bắt đầu bằng 0)? 2 × 2 = 4 xâu (00, 01, 10, 11). Đếm thẳng siêu nhanh!',
+     'Có mấy xâu nhị phân dài 2 (cho phép bắt đầu bằng 0)? 2 × 2 = 4 xâu (00, 01, 10, 11). Mỗi vị trí có hai lựa chọn.',
     trap:
      'Sai: Tính nhầm số xâu nhị phân dài 4 là 4 × 2 = 8 thay vì 2⁴ = 16.\n' +
      'Đúng: Mỗi vị trí có 2 cách chọn độc lập → 4 vị trí là 2 × 2 × 2 × 2 = 2⁴ = 16.',
@@ -2030,8 +2010,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-10-1': {
-  coreIdea:
-   'Muốn tìm giá trị lớn nhất hoặc nhỏ nhất của một biểu thức bậc hai ax² + bx + c, bước một là đưa về dạng đỉnh a(x − h)² + k. Nhưng BẪY LỚN NHẤT của đề thi lớp 10, thi THPT và ĐGNL nằm ở “miền cho phép”: nếu đỉnh h rơi NGOÀI đoạn [p, q] thì cực trị KHÔNG đạt ở đỉnh mà bắt buộc đạt tại một trong hai ĐẦU MÚT biên!',
+  coreIdea: 'Khi tìm giá trị lớn nhất hoặc nhỏ nhất trên một đoạn, hãy kiểm tra đỉnh parabol có nằm trong đoạn hay không rồi xét cả hai đầu đoạn.',
   svg: wrapSvg('Tìm cực trị bậc hai trên miền [p, q]: Luôn kiểm đỉnh h có ∈ [p, q]!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: GTNN của f(x) = (x − 5)² trên [0, 3]</text>' +
@@ -2067,8 +2046,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="328" font-family="Arial,sans-serif" font-size="14" fill="#1d4436">• Đỉnh x = 5 ∈ (0; 10) → Thỏa miền!</text>' +
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#244d3e">→ S_max = 50 m² (kích thước 5 m × 10 m) ✓</text>'
   ),
-  imageWhy:
-   'Đồ thị bên trái cho thấy phần đường cong màu xanh đậm trên [0, 3] dừng lại trước khi chạm đáy parabol tại x = 5, nên GTNN là f(3) = 4. Hình bên phải minh họa bài toán thực tế tối ưu diện tích vườn dựa tường: đỉnh x = 5 nằm trọn trong (0; 10) nên đạt S_max = 50 m².',
+  imageWhy: 'Đồ thị y = (x − 5)² có đỉnh tại x = 5, ngoài đoạn từ 0 đến 3. Trong đoạn này, 3 gần 5 nhất nên cho giá trị nhỏ nhất là (3 − 5)² = 4.',
+  check: ['Nếu đổi đoạn thành [0, 6] thì kết quả thay đổi thế nào?', 'Lúc này 5 nằm trong đoạn. Bình phương nhỏ nhất bằng 0 khi x = 5.'],
   applications: {
    math: [
     'Tìm GTLN, GTNN của hàm số bậc hai trên đoạn [p, q] và giải các bài toán tối ưu hình học–kinh tế lớp 10.',
@@ -2134,8 +2113,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-11-0': {
-  coreIdea:
-   'Mọi quá trình tăng trưởng hay suy giảm theo thời gian (gửi tiết kiệm, phân rã phóng xạ, số cây sinh trưởng, trả góp ngân hàng) đều được mô tả bởi một QUY LUẬT CHUYỂN BƯỚC từ trạng thái n sang trạng thái (n + 1). Chỉ cần phân biệt đúng 3 kiểu bước: cộng hằng số (CSC), nhân hằng số (CSN), hay hỗn hợp (vừa nhân vừa cộng) và kiểm thật kỹ chỉ số bắt đầu (u₀ hay u₁)!',
+  coreIdea: 'So sánh từng cặp số hạng liên tiếp. Cấp số cộng có hiệu cố định. Với các số hạng khác 0, cấp số nhân có tỉ số cố định.',
   svg: wrapSvg('Nhận diện 3 quy luật chuyển bước: Cộng đều · Nhân đều · Hỗn hợp',
    '<rect x="28" y="64" width="238" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="44" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">1. Hiệu cố định (CSC)</text>' +
@@ -2175,8 +2153,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="562" y="314" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">10 cây trồng cuối T1 CŨNG</text>' +
    '<text x="562" y="336" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">tăng thêm 10% ở T2 (+1 cây)!</text>'
   ),
-  imageWhy:
-   'Ba cột tách rõ 3 mô hình dãy số cốt lõi lớp 11. Điểm cần đặc biệt chú ý là chỉ số đầu: “Ngày 1 → Ngày 4” chỉ nhảy 3 bước (mũ 3), còn “Ban đầu (t=0) → Sau 3 giờ” cũng nhảy 3 bước (mũ 3), và ở mô hình hỗn hợp thì phần cộng thêm tháng trước sẽ sinh lãi tiếp ở tháng sau!',
+  imageWhy: 'Từ 7 đến 10, 13, 16, mỗi lần tăng 3. Đi từ số hạng đầu đến số hạng thứ tư chỉ cần 3 lần cộng.',
+  check: ['Theo quy luật cộng 3, số hạng thứ năm là bao nhiêu?', 'Có 4 bước từ vị trí 1 tới vị trí 5. Kết quả là 7 + 4 × 3 = 19.'],
   applications: {
    math: [
     'Giải toàn bộ các bài toán Cấp số cộng, Cấp số nhân, lãi kép và truy hồi thực tế trong đề thi THPT Quốc gia & ĐGNL.',
@@ -2241,8 +2219,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-11-1': {
-  coreIdea:
-   'Khi một thí nghiệm xảy ra qua nhiều bước hoặc nhiều thiết bị độc lập, đừng cố đoán một công thức duy nhất! Hãy vẽ SƠ ĐỒ CÂY XÁC SUẤT theo đúng trình tự thời gian: đi DỌC CÙNG MỘT NHÁNH thì NHÂN các xác suất (quy tắc nhân cho biến cố độc lập), còn gom NHIỀU NHÁNH LOẠI TRỪ NHAU thì CỘNG các xác suất (quy tắc cộng)!',
+  coreIdea: 'Một đường đi trên sơ đồ cây mô tả một chuỗi kết quả. Nhân các xác suất có điều kiện dọc đường đi, rồi cộng các đường phù hợp và không trùng nhau.',
   svg: wrapSvg('Sơ đồ cây xác suất: Dọc một nhánh → NHÂN · Nhiều nhánh rời → CỘNG',
    '<rect x="30" y="64" width="435" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 2 lượt độc lập P(trúng) = 1/3 và 1/2</text>' +
@@ -2284,8 +2261,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="514" y="324" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#c85a32">⚠ Bẫy: 1 − (1/5)×(1/4) = 19/20</text>' +
    '<text x="514" y="346" font-family="Arial,sans-serif" font-size="12.5" fill="#8a3f15">Đó là “ít nhất 1 máy chạy”, KHÔNG phải “cả 2”!</text>'
   ),
-  imageWhy:
-   'Cây xác suất bên trái thể hiện đủ 4 nhánh kết quả (tổng xác suất 1/6 + 1/6 + 2/6 + 2/6 = 1), giúp nhìn thấy ngay “trúng đúng 1 lượt” gồm 2 nhánh xanh đậm (TK và KT) chứ không chỉ 1 nhánh! Bên phải nhắc phân biệt “cả hai cùng hoạt động” với “ít nhất một máy hoạt động”.',
+  imageWhy: 'Với hai lượt độc lập, trúng đúng một lần có hai cách. Trúng rồi trượt có xác suất (1/3) × (1/2) = 1/6. Trượt rồi trúng có xác suất (2/3) × (1/2) = 1/3. Tổng là 1/2.',
+  check: ['Vì sao không tính thêm nhánh trúng cả hai lượt?', 'Đề yêu cầu đúng một lần trúng. Nhánh trúng cả hai chỉ được tính thêm nếu đề hỏi ít nhất một lần.'],
   applications: {
    math: [
     'Luyện quy tắc cộng, quy tắc nhân xác suất và cách phân biệt biến cố độc lập với biến cố xung khắc ở lớp 11–12.',
@@ -2313,7 +2290,7 @@ export const REASONING_RICH_OTHER = {
      'Đúng: Hai biến cố xảy ra ĐỒNG THỜI (lần 1 Ngửa VÀ lần 2 Ngửa) phải NHÂN: 1/2 × 1/2 = 1/4.',
    },
    {
-    title: 'Ví dụ mẫu phân biệt 4 câu hỏi kinh điển trên cùng 2 máy độc lập',
+    title: 'Phân biệt bốn câu hỏi về hai máy hoạt động độc lập',
     body:
      'Cùng một đề bài “Máy 1 hỏng 1/5, Máy 2 hỏng 1/4”, chỉ đổi vài chữ là ra 4 nhánh cây hoàn toàn khác nhau — hãy nhìn bảng đối chiếu này:',
     example:
@@ -2350,8 +2327,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-12-0': {
-  coreIdea:
-   'Trong bài toán tối ưu thực tế lớp 12 (thiết kế hộp, tối đa lợi nhuận, tối thiểu vật liệu), đạo hàm f\'(x) = 0 chỉ mới là MỘT NỬA câu chuyện! Bước quyết định đúng–sai nằm ở MIỀN KHẢ THI [a, b]: luôn kiểm tra điểm dừng có thuộc miền hay không, so sánh với hai đầu biên, và nếu biến bắt buộc là số nguyên (số sản phẩm, số chuyến) thì kiểm hai số nguyên kề cận điểm dừng!',
+  coreIdea: 'Từ kích thước thật, xác định miền giá trị có thể dùng. Sau đó tìm điểm đạo hàm bằng 0, điểm đạo hàm không tồn tại và xét cả biên của miền.',
   svg: wrapSvg('Tối ưu bằng đạo hàm có ràng buộc: Miền khả thi → Điểm dừng & Biên',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: Cắt 4 góc vuông cạnh x từ tấm 12×12</text>' +
@@ -2387,8 +2363,8 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="312" font-family="Arial,sans-serif" font-size="13.5" fill="#1d4436">• Trên [4, 8]: f\'(x) &lt; 0 (hàm giảm dần)</text>' +
    '<text x="442" y="338" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8a3f15">• max = f(4) = 6×4 − 16 = 8  (tại biên!) ✓</text>'
   ),
-  imageWhy:
-   'Bên trái minh họa bài toán gấp hộp kinh điển: điều kiện hình học 12 − 2x > 0 lập tức loại nghiệm x = 6 của V\'(x) = 0, giữ lại đúng cực đại x = 2 cm. Bên phải nhấn mạnh cùng một hàm 6x − x² nhưng đổi miền từ [0, 5] sang [4, 8] thì cực đại nhảy từ điểm dừng x = 3 ra ngay biên x = 4!',
+  imageWhy: 'Cắt hình vuông cạnh x ở mỗi góc tấm bìa cạnh 12. Đáy hộp còn cạnh 12 − 2x nên 0 < x < 6. Trong hai nghiệm của đạo hàm chỉ x = 2 thuộc miền. Thể tích tăng trước 2 rồi giảm sau 2.',
+  check: ['Vì sao x = 6 không tạo được hộp?', 'Khi đó cạnh đáy bằng 12 − 2 × 6 = 0. Hộp không còn đáy có diện tích dương.'],
   applications: {
    math: [
     'Chinh phục câu Toán thực tế ứng dụng đạo hàm (tối ưu thể tích, chi phí, lợi nhuận, quãng đường ngắn nhất) trong đề Tốt nghiệp THPT & ĐGNL.',
@@ -2419,7 +2395,7 @@ export const REASONING_RICH_OTHER = {
    {
     title: 'Ví dụ mẫu thiết kế hộp không nắp (cắt 4 góc vuông cạnh x)',
     body:
-     'Đây là bài toán tối ưu hình học kinh điển xuất hiện lặp lại dưới nhiều biến thể trong đề thi THPT và ĐGNL:',
+     'Khi tìm giá trị lớn nhất hoặc nhỏ nhất trong bài hình học, em cần biết đại lượng nào có thể thay đổi.',
     example:
      'Ví dụ: Từ tấm bìa vuông cạnh 12 cm, cắt 4 hình vuông cạnh x (cm) ở 4 góc rồi gấp thành hộp không nắp. Tìm x để thể tích lớn nhất.\n' +
      '• Bước 1 (Miền khả thi): Cạnh đáy còn lại là (12 − 2x) > 0 và x > 0 ⇒ 0 < x < 6.\n' +
@@ -2455,8 +2431,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-12-1': {
-  coreIdea:
-   'Khi ta nhận thêm MỘT THÔNG TIN MỚI (“biết rằng sản phẩm bị lỗi”, “biết rằng vé đã đổi ngày”), toàn bộ vũ trụ xác suất lập tức THU HẸP xuống đúng nhóm thỏa điều kiện đó! Đây chính là bản chất của Xác suất có điều kiện P(A|B) và Công thức Bayes lớp 12. Thay vì học thuộc lòng công thức dễ rối, hãy quy về “Bảng số lượng 100 hoặc 1000 đối tượng” — mắt nhìn là ra ngay đáp số!',
+  coreIdea: 'Khi đề cho biết một điều đã xảy ra, hãy giới hạn việc đếm trong nhóm thỏa thông tin ấy. Trong nhóm đó, đếm tiếp các trường hợp cần tìm.',
   svg: wrapSvg('Đổi góc nhìn với Xác suất có điều kiện & Bayes: Thu hẹp mẫu số!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
    '<text x="48" y="92" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#1d4436">Ví dụ 1: 60 vé online (6 đổi), 40 quầy (4 đổi)</text>' +
@@ -2494,11 +2469,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="332" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#244d3e">P(B | Lỗi) = 8 / 16 = 1/2 = 50% ✓</text>' +
    '<text x="442" y="354" font-family="Arial,sans-serif" font-size="12.5" fill="#8a3f15">B làm ít (20%) nhưng tỉ lệ lỗi gấp 4 → gánh 50% lỗi!</text>'
   ),
-  imageWhy:
-   'Cột màu cam ở bảng bên trái minh họa trực quan thao tác “thu hẹp mẫu số”: khi đã biết vé thuộc nhóm đổi ngày, ta quên luôn 90 vé còn lại và chỉ chia trên 10 vé đổi (6/10). Bên phải dùng “Mẹo quy về 1000 sản phẩm” biến công thức Bayes đáng sợ thành phép chia 8/(8+8) = 1/2 siêu rõ ràng.',
+  imageWhy: 'Biết vé đã đổi, ta chỉ xét 6 + 4 = 10 vé đã đổi. Có 6 vé mua trực tuyến trong số đó. Nếu chọn ngẫu nhiên đều, xác suất cần tìm là 6/10.',
+  check: ['Nếu biết vé mua trực tuyến và hỏi khả năng đã đổi thì sao?', 'Nhóm được xét lúc này là 60 vé mua trực tuyến. Có 6 vé đã đổi nên xác suất là 6/60 = 1/10.'],
   applications: {
    math: [
-    'Giải siêu nhanh và không bao giờ nhầm chiều điều kiện P(A|B) vs P(B|A) ở Chương Xác suất có điều kiện & Công thức Bayes lớp 12 (CT GDPT 2018).',
+    'Phân biệt P(A|B) với P(B|A) bằng cách xác định biến cố đã biết ở Chương Xác suất có điều kiện & Công thức Bayes lớp 12 (CT GDPT 2018).',
     'Chuyên đề trọng tâm mới rất hay xuất hiện ở dạng Đúng/Sai và Trả lời ngắn của đề Tốt nghiệp THPT & ĐGNL.',
    ],
    realWorld: [

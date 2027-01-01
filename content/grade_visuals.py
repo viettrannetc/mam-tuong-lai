@@ -54,8 +54,8 @@ def specific_visual(row):
   else:
    body=line(80,260,730,260)+line(130,410,130,70)
    if f=='trig':body+=curve([(130+x*90,260-100*math.sin(x)) for x in [i*math.pi/60 for i in range(121)]])+text(260,405,'Ví dụ y=sin x, x theo radian',20)
-   elif f=='exponential':body+=curve([(130+x*100,260-20*(2**x)) for x in [i/20 for i in range(61)]])+text(290,400,'Ví dụ y=2^x',20)
-   else:body+=curve([(130+x*100,260-70*math.log(x,2)) for x in [i/20 for i in range(5,101)]])+text(280,400,'Ví dụ y=log2(x), x>0',20)
+   elif f=='exponential':body+=curve([(130+x*100,260-20*(2**x)) for x in [i/20 for i in range(61)]])+text(290,400,'y = 2ˣ',20)
+   else:body+=curve([(130+x*100,260-70*math.log(x,2)) for x in [i/20 for i in range(5,101)]])+text(280,400,'y = log₂ x với x > 0',20)
  elif f in ['vector','line3d','plane']:
   if f=='plane':body='<polygon points="150,240 450,120 690,230 390,360" fill="#e1edcf" stroke="#537b59"/>'+line(410,240,410,70)+text(430,100,'n')+text(480,330,'(P)')+text(80,420,'Pháp tuyến vuông góc với mặt phẳng.',20)
   else:body=line(300,320,680,320)+line(300,320,110,410)+line(300,320,300,70)+line(300,320,545,160,'#b68546')+text(690,325,'x')+text(80,420,'y')+text(310,80,'z')+text(540,140,'u')+text(370,410,'Tọa độ biểu diễn độ dời.',19)

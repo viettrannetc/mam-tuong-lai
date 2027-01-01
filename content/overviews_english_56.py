@@ -3,18 +3,9 @@
 ENGLISH56_OVERVIEWS = {
     'EN05T01': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Thì Hiện tại hoàn thành (Present Perfect) giống như một “cây cầu thời gian” nối quá khứ với hiện tại, '
-            'giúp em kể những trải nghiệm mình từng làm (đã đến Đà Nẵng hai lần, chưa từng đi Sa Pa) hoặc những việc bắt đầu '
-            'từ trước mà nay vẫn còn tiếp diễn. Chỉ cần nắm chắc công thức have/has + V3/ed và phân biệt rõ since (mốc) '
-            'với for (khoảng), em sẽ viết và nghe tiếng Anh tự nhiên hơn hẳn.'
-        ),
-        'imageWhy': (
-            'Nhìn trục thời gian quá khứ → hiện tại ở nửa trên của hình: mũi tên kéo liền mạch từ điểm bắt đầu đến “NOW” '
-            'giúp em thấy rõ Present Perfect không chốt chết trong quá khứ mà vẫn chạm tới hiện tại. '
-            'Bảng so sánh since (mốc thời gian như 2019, Monday, he was six) đặt cạnh for (khoảng thời gian như 5 years, two weeks) '
-            'giúp em liếc mắt một giây là chọn đúng từ nối mà không bao giờ nhầm năm cụ thể thành khoảng thời gian.'
-        ),
+        'coreIdea': 'Dùng hiện tại hoàn thành để kể trải nghiệm tới hiện tại hoặc việc bắt đầu trong quá khứ và còn tiếp diễn. Ghép have hoặc has với dạng quá khứ phân từ của động từ.',
+        'imageWhy': 'Trên đường thời gian, since chỉ mốc bắt đầu như since Monday. For chỉ độ dài của khoảng thời gian như for two weeks.',
+        'check': ['Chọn since hay for trong I have lived here … three years?', 'Chọn for vì three years là khoảng thời gian. Nếu nêu năm bắt đầu mới dùng since.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 5–6–7: Đây là thì mở đầu cho ngữ pháp nâng cao, xuất hiện dày đặc trong bài chia động từ, chọn câu đúng và viết lại câu.',
@@ -86,16 +77,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN05T02': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Câu điều kiện loại 1 và các liên từ (if, unless, because, because of, although) là “bộ khớp nối tư duy” '
-            'giúp em nói lên kế hoạch, dự đoán tình huống tương lai và giải thích lý do mạch lạc bằng tiếng Anh. '
-            'Khi hiểu rõ vế If luôn giữ Hiện tại đơn và biết đổi mượt giữa If...not với Unless, em sẽ làm chủ trọn vẹn dạng viết lại câu rất hay thi.'
-        ),
-        'imageWhy': (
-            'Sơ đồ nhánh điều kiện trên hình tách rõ hai nửa: nhánh “If + Hiện tại đơn” dẫn mũi tên sang kết quả “will / won’t + V”, '
-            'nhắc em bằng thị giác rằng chữ “will” chỉ đứng ở nhánh kết quả chứ không bao giờ chui vào nhánh If. '
-            'Khung mũi tên hai chiều “If...not ↔ Unless” bên cạnh cho thấy ngay cách gộp chữ If và phủ định thành một chữ Unless duy nhất để không bị lặp phủ định.'
-        ),
+        'coreIdea': 'Khi nói về điều có thể xảy ra, em có thể dùng if với hiện tại đơn ở phần điều kiện và will với động từ nguyên thể ở phần kết quả.',
+        'imageWhy': 'Đọc từ If it rains tomorrow đến we will stay at home. Phần đầu nói điều kiện trời mưa. Phần sau cho biết cả nhà sẽ ở nhà nếu điều ấy xảy ra.',
+        'check': ['Trong If she … early, we will leave, em điền arrive hay arrives?', 'Điền arrives. Vế if dùng hiện tại đơn và she đi với arrives.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 5–6–7: Nền tảng để học tiếp Câu điều kiện loại 2, loại 3 và các bài nối câu phức (Complex Sentences).',
@@ -167,17 +151,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN05T03': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Mỗi gốc từ tiếng Anh giống như một “gia đình từ” (Word Family) gồm 4 thành viên: Danh từ, Động từ, Tính từ và Trạng từ, '
-            'mỗi thành viên đảm nhận một vị trí cố định trong câu. Khi biết soi “hàng xóm” đứng trước và sau chỗ trống, '
-            'em không cần đoán mò mà sẽ biến đổi đúng gốc từ nhanh chóng và chính xác.'
-        ),
-        'imageWhy': (
-            'Bảng 4 từ loại Noun · Verb · Adj · Adv trên hình lấy ngay họ từ mẫu care / careful / carefully để em thấy rõ '
-            'chỉ cần đổi đuôi là cùng một gốc từ đã đổi hẳn vai trò trong câu. '
-            'Sơ đồ vị trí đi kèm chỉ thẳng “chỗ đứng ruột” của từng loại (sau a/an/the cần Danh từ, sau động từ thường cần Trạng từ -ly, '
-            'còn sau be/smell/look cần Tính từ) để em nhìn một lần là nhớ trọn quy tắc làm bài Word Formation.'
-        ),
+        'coreIdea': 'Nhìn vị trí trống trong câu để biết cần danh từ, động từ, tính từ hay trạng từ. Sau đó chọn dạng phù hợp của từ gốc.',
+        'imageWhy': 'Từ care có thể thành careful để tả người cẩn thận và carefully để tả cách một người làm việc. So sánh a careful driver với drive carefully.',
+        'check': ['Chọn careful hay carefully cho She drives …?', 'Dùng carefully vì từ cần điền nói cô ấy lái xe như thế nào.'],
         'applications': {
             'math': [
                 'Đề thi vào lớp 6 CLC (Trần Đại Nghĩa, Ams, Archimedes, Nguyễn Tất Thành): Dạng Word Formation (cho từ trong ngoặc) gần như năm nào cũng chiếm điểm quan trọng.',
@@ -195,7 +171,7 @@ ENGLISH56_OVERVIEWS = {
         'takeaways': [
             'Học từ theo gia đình (Word Family): care → careful → carefully; differ → different → difference; decide → decision; help → helpful → helpfulness; fluent → fluently.',
             'Nhận diện vị trí Danh từ (N): đứng sau mạo từ (a/an/the), tính từ sở hữu (my/his/her) hoặc sau cụm “a/an/the + tính từ” (a wise decision, the difference between).',
-            'Quy tắc vàng động từ: Động từ THƯỜNG đi với TRẠNG TỪ -ly (listen carefully, speak fluently); động từ nối & giác quan (be, look, feel, seem, smell, taste, sound) đi với TÍNH TỪ (smells delicious).',
+            'Quy tắc động từ: Động từ THƯỜNG đi với TRẠNG TỪ -ly (listen carefully, speak fluently); động từ nối & giác quan (be, look, feel, seem, smell, taste, sound) đi với TÍNH TỪ (smells delicious).',
             'Kiểm chính tả & nghe Paraphrase: Tính từ tận cùng “-l” thêm “-ly” có HAI chữ l (carefully); khi nghe chú ý nối cùng gốc từ giữa lời thoại (helpful) và đáp án (helpfulness).',
         ],
         'methods': [
@@ -249,16 +225,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN05T04': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Chủ đề này mở ra cánh cửa đọc hiểu Khoa học Tự nhiên và Đời sống hoàn toàn bằng tiếng Anh — đúng phong cách đề khảo sát '
-            'vào lớp 6 trường Trần Đại Nghĩa và các chương trình song ngữ. Em sẽ thấy kiến thức khoa học tiểu học rất quen thuộc '
-            '(quang hợp, dinh dưỡng, năng lượng, phân loại rác), chỉ cần nắm từ khóa gốc và quy trình 3 bước là giải cực nhanh.'
-        ),
-        'imageWhy': (
-            'Sơ đồ quy trình 3 bước trên hình giống như một “kính lúp đọc hiểu”: Bước 1 đọc câu hỏi trước để biết cần tìm gì, '
-            'Bước 2 quét đúng từ khóa khoa học (như photosynthesis, solar, skeleton, blue bin) thay vì dịch từng chữ, '
-            'và Bước 3 khoanh tròn các từ đảo nghĩa như NOT / EXCEPT để không bao giờ chọn ngược đáp án.'
-        ),
+        'coreIdea': 'Đọc câu hỏi để biết thông tin cần tìm, rồi quay lại đoạn văn tìm bằng chứng. Một từ giống hệt chưa đủ để chọn đáp án.',
+        'imageWhy': 'Đi theo ba bước trong hình. Gạch từ hỏi, tìm câu liên quan rồi kiểm tra xem đề có từ phủ định như NOT hay EXCEPT không.',
+        'check': ['Nếu bài chỉ nói some birds, em có thể kết luận all birds không?', 'Chưa đủ căn cứ. Some birds chỉ nói một số con chim. Để kết luận về tất cả, cần thêm thông tin.'],
         'applications': {
             'math': [
                 'Đề khảo sát vào lớp 6 Trần Đại Nghĩa & các trường song ngữ: Rất nhiều câu hỏi tích hợp Khoa học, Địa lý, Môi trường viết bằng tiếng Anh ngắn gọn.',
@@ -293,7 +262,7 @@ ENGLISH56_OVERVIEWS = {
             },
             {
                 'title': 'Bắt cặp động từ ngược chiều & lọc bẫy kiến thức gần giống',
-                'signal': 'Câu hỏi hỏi quá trình khoa học (hấp thụ vs thải ra) hoặc phân loại thực vật vs động vật.',
+                'signal': 'Đề yêu cầu tìm quá trình khoa học (hấp thụ vs thải ra) hoặc phân loại thực vật vs động vật.',
                 'steps': [
                     'Bước 1: Khoanh tròn động từ chỉ chiều trong câu hỏi (absorb = hút vào vs release = nhả ra).',
                     'Bước 2: Kiểm tra gốc từ tiếng Anh để đoán nghĩa nhanh: “plant-based” = từ cây cối (plant); “solar” = mặt trời (sol).',
@@ -323,24 +292,16 @@ ENGLISH56_OVERVIEWS = {
             {'place': 'road', 'q': 'Thấy các thùng rác phân loại ở công viên hoặc siêu thị, em đọc thử xem trên thùng có chữ tiếng Anh nào như “Recycle”, “Paper”, “Plastic” hay “Organic / Food waste” không.'},
             {'place': 'road', 'q': 'Nếu trời vừa mưa xong hoặc thấy người ta hứng nước mưa tưới cây, em nhớ ngay cụm từ “rainwater harvesting” và thử hỏi: nước mưa đó có “for drinking” không hay “not for drinking”?'},
             {'place': 'school', 'q': 'Trong tiết Khoa học ở trường, mỗi khi học một khái niệm quen thuộc (bộ xương, quang hợp, năng lượng gió), em thử ghi thêm từ khóa tiếng Anh ngay bên lề vở.'},
-            {'place': 'school', 'q': 'Cùng bạn cùng bàn chơi trò “Bắt từ ngược chiều”: một bạn hô “absorb” hoặc “release”, bạn kia đáp thật nhanh “carbon dioxide” hay “oxygen” trong 3 giây!'},
+            {'place': 'school', 'q': 'Khi quang hợp, cây hấp thụ khí nào và thải ra khí nào? Em dùng “absorb” (hấp thụ) và “release” (thải ra) để hoàn thành câu “Plants ___ carbon dioxide and ___ oxygen during photosynthesis.”'},
             {'place': 'school', 'q': 'Quan sát các biển nhắc nhở tiết kiệm điện nước hoặc phân loại rác trong sân trường và thử viết lại 1 câu khẩu hiệu ngắn bằng tiếng Anh có từ “recycle” hoặc “save energy”.'},
         ],
     },
 
     'EN05T05': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Toán Logic tiếng Anh (kiểu đề Ams & Archimedes) không đánh đố ngữ pháp rắc rối mà kiểm tra khả năng đọc chính xác '
-            'từng từ khóa ràng buộc như before, after, opposite, even number hay “all labels are wrong”. '
-            'Khi biết chuyển manh mối tiếng Anh thành bảng loại trừ ✓ / ✗ và mũi tên thứ tự trên giấy nháp, em sẽ gỡ rối mọi câu đố một cách cực kỳ thú vị.'
-        ),
-        'imageWhy': (
-            'Nửa trái của hình vẽ sẵn bảng lưới loại trừ ✓ / ✗: hễ chốt được 1 ô ✓ thì gạch ✗ cả hàng lẫn cột, '
-            'và hễ một hộp bị gạch ✗ hết hai vật thì vật cuối cùng lập tức lộ diện. '
-            'Nửa phải minh họa chuỗi mũi tên thứ tự A > B > C (tương ứng A finishes before B, B before C), giúp em thấy ngay '
-            'chỉ cần vẽ vài nét mũi tên là biết chính xác ai về nhất, nhì, ba mà không bao giờ bị rối khi nhẩm trong đầu.'
-        ),
+        'coreIdea': 'Khi mỗi bạn nhận một màu khác nhau, em đánh dấu điều chắc chắn trước. Mỗi màu đã có người nhận thì loại khỏi các bạn còn lại.',
+        'imageWhy': 'Đọc theo hàng để biết từng bạn nhận màu nào. Ô có dấu chọn ở hàng An và cột Blue cho biết An nhận màu xanh dương.',
+        'check': ['Vì sao không thể chọn Blue thêm cho Bình?', 'Mỗi màu chỉ dùng một lần. Cột Blue đã có dấu chọn cho An nên ô tương ứng của Bình phải bị loại.'],
         'applications': {
             'math': [
                 'Đề thi vào lớp 6 chất lượng cao (Hà Nội – Amsterdam, Archimedes, Ngôi Sao): Bài toán suy luận loại trừ, xếp thứ tự, bàn tròn và nhãn dán sai là dạng điểm cao rất quen thuộc.',
@@ -412,17 +373,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN05T06': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Chủ đề này kết hợp kỹ năng đọc – nghe bảng lịch trình tiếng Anh (giờ mở cửa, lịch câu lạc bộ, đổi cổng sân bay) '
-            'với tư duy liệt kê đầy đủ mọi trường hợp hợp lệ mà không bị sót hay đếm trùng. '
-            'Chỉ cần nắm chắc các cụm điều kiện như BOTH, two days in a row, earlier than và thứ tự liệt kê từ sớm đến muộn, em sẽ xử lý gọn mọi bài toán lịch trình.'
-        ),
-        'imageWhy': (
-            'Bảng lịch trình tuần (Mon–Fri) ở nửa trên của hình giúp em nhìn ra ngay ngày chung “BOTH” giữa hai câu lạc bộ '
-            'và dễ dàng tránh chọn hai ngày dính liền nhau (“two days in a row”). '
-            'Danh sách liệt kê có thứ tự ở nửa dưới cho thấy cách cố định phần tử đầu rồi ghép dần từ trái sang phải, '
-            'nhờ đó đếm đúng đủ số trường hợp mà không bao giờ bỏ sót hay đếm lặp cặp (Mon–Wed) với (Wed–Mon).'
-        ),
+        'coreIdea': 'Xếp lịch bằng cách ghi các mốc đã biết, sau đó dùng before và after để thu hẹp những ngày còn lại.',
+        'imageWhy': 'Trong hàng lịch, English nằm ở Tuesday, Art ở Wednesday và Music ở Thursday. Vậy English trước Art và Music sau Art.',
+        'check': ['Music is before Art có khớp lịch không?', 'Không. Thứ Năm sau thứ Tư, nên câu phù hợp là Music is after Art.'],
         'applications': {
             'math': [
                 'Đề khảo sát vào lớp 6 & AEIS Singapore: Dạng đọc thời khóa biểu, tính tổng thời lượng mở cửa và đếm số cách xếp lịch hợp lệ xuất hiện rất thường xuyên.',
@@ -494,16 +447,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN06T01': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Lớp 6 là lúc em ghép 4 thì nền tảng (Hiện tại đơn, Hiện tại tiếp diễn, Quá khứ đơn, Tương lai) thành một bức tranh '
-            'thời gian hoàn chỉnh thay vì học rời rạc từng thì. Khi biết nhìn “tấm biển chỉ thời gian” (Time Markers) và hiểu cấu trúc '
-            'While + Quá khứ tiếp diễn cho hai hành động xen ngang, em sẽ chia động từ và nghe phân biệt mốc thời gian cực kỳ chắc tay.'
-        ),
-        'imageWhy': (
-            'Bản đồ 4 thì trên hình xếp thẳng hàng từ Quá khứ → Hiện tại → Tương lai, gắn ngay dưới mỗi ô các từ dấu hiệu quen thuộc '
-            '(yesterday/ago · every day · right now/this week · dark clouds/next Monday) để em chỉ cần nhìn dấu hiệu là chốt đúng thì. '
-            'Mũi tên sóng dài cắt ngang mũi tên ngắn minh họa ngay cấu trúc “While + was/were + V-ing, V2/ed” (đang đọc sách thì điện thoại reo) giúp em hiểu bản chất chỉ trong một ánh nhìn.'
-        ),
+        'coreIdea': 'Xác định việc được kể là thói quen, việc đã qua hay dự định sắp tới. Sau đó chọn thì và kiểm tra dạng động từ theo chủ ngữ.',
+        'imageWhy': 'So sánh She walks to school every morning với She walked to school yesterday. Every morning gợi thói quen. Yesterday chỉ một ngày đã qua.',
+        'check': ['Nếu thay yesterday bằng every morning để kể thói quen hiện tại thì dùng gì?', 'Dùng walks vì chủ ngữ she đi với động từ thêm s ở hiện tại đơn.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7 (Global Success / Friends Plus / i-Learn Smart World): 4 thì cơ bản và động từ bất quy tắc là xương sống của mọi đề kiểm tra giữa kỳ và học kỳ.',
@@ -555,7 +501,7 @@ ENGLISH56_OVERVIEWS = {
                     'Bước 2: Khi nghe, tự chia nháp làm 2 cột cho 2 mốc thời gian để thông tin không trộn vào nhau.',
                     'Bước 3: Chỉ lấy đáp án nằm ở cột khớp đúng câu hỏi.',
                 ],
-                'example': 'Băng: “Hand in photos by Friday. Exhibition will open next Monday.” → Câu hỏi hỏi “open” → chốt “next Monday”.',
+                'example': 'Băng: “Hand in photos by Friday. Exhibition will open next Monday.” → Đề yêu cầu tìm “open” → chốt “next Monday”.',
                 'limit': 'Mốc xuất hiện đầu tiên trong bài nghe (như “Last week” hay “Friday”) thường là mồi bẫy — luôn nghe hết câu trước khi chọn.',
             },
         ],
@@ -575,17 +521,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN06T02': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Biển báo, nội quy và tin nhắn ngắn (đúng chuẩn Cambridge KET Reading Part 1) viết rất cô đọng nhưng câu chữ nào cũng '
-            'chứa điều kiện cực kỳ quan trọng. Học xong chủ đề này, em sẽ biết giải mã nhanh người gửi muốn báo điều gì, tính chính xác '
-            'giờ xe hay phí trễ hạn từ thông báo, và miễn nhiễm với bẫy “trùng từ khóa” (Word-spotting).'
-        ),
-        'imageWhy': (
-            'Khung giải mã 3 ô trên hình (Ai gửi? Mục đích chính? Quy định/giờ cụ thể?) biến mọi tấm biển báo hay tin nhắn dài dòng '
-            'thành 3 mẩu thông tin rõ như ban ngày. '
-            'Dấu cảnh báo “Tránh bẫy trùng từ khóa” ngay bên cạnh nhắc em đừng thấy chữ quen lặp lại mà khoanh vội, '
-            'mà hãy so nghĩa cả câu (như “NO FOOD OR DRINKS” đồng nghĩa với “must not eat or drink”).'
-        ),
+        'coreIdea': 'Khi đọc thông báo, hãy tìm ai cần làm gì, trước thời điểm nào và có điều kiện gì kèm theo.',
+        'imageWhy': 'Thông báo thư viện yêu cầu trả sách before 5 p.m. on Friday. Before nghĩa là trước, nên hạn trả là trước 5 giờ chiều thứ Sáu.',
+        'check': ['Trả sách đúng 5 giờ chiều có thỏa từ before không?', 'Không. Đúng 5 giờ không còn là trước 5 giờ. Trả lúc 4 giờ 55 phút cùng ngày thì kịp.'],
         'applications': {
             'math': [
                 'Kỳ thi Cambridge A2 Key (KET) Part 1: Toàn bộ phần mở đầu bài Đọc đều là giải mã biển báo, nhãn sản phẩm, email và tin nhắn ngắn — chiếm điểm chắc ăn nhất nếu nắm mẹo.',
@@ -657,16 +595,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN06T03': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Liên từ (because, so, therefore, although, despite, however) giống như những “cây cầu logic” giúp em nối hai ý rời rạc '
-            'thành câu văn mạch lạc, sắc sảo ở trình độ lớp 6. Nắm vững chiều quan hệ (nguyên nhân–kết quả hay tương phản), '
-            'dấu câu đi kèm và bỏ hẳn thói quen dịch từng chữ “Mặc dù... nhưng...” sẽ giúp em nâng điểm rõ rệt ở cả bài ngữ pháp lẫn bài viết.'
-        ),
-        'imageWhy': (
-            'Hình cây cầu liên từ chia rõ 3 nhịp đường: Nguyên nhân (because / because of), Kết quả (, so / ; therefore,) và '
-            'Tương phản (Although / Despite / ; however,) đặt kèm luôn dấu câu và loại cụm từ theo sau (S + V hay cụm danh từ). '
-            'Biển cảnh báo đỏ gạch chéo cặp “Although...but” và “Because...so” ở góc hình giúp em ghi nhớ suốt đời quy tắc chỉ dùng MỘT liên từ cho hai mệnh đề.'
-        ),
+        'coreIdea': 'Because giới thiệu nguyên nhân bằng một mệnh đề có chủ ngữ và động từ. Because of có thể đi với một cụm danh từ. So dẫn đến kết quả.',
+        'imageWhy': 'Trong We stayed inside because it rained, it rained là nguyên nhân. Đổi thành because of the rain vẫn giữ ý trời mưa.',
+        'check': ['Điền because hay because of trước the heavy rain?', 'Chọn because of vì the heavy rain là cụm danh từ. Với it rained thì dùng because.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7–8: Liên từ và mệnh đề trạng ngữ chỉ nguyên nhân – nhượng bộ là trọng tâm ra đề trong các bài kiểm tra viết lại câu và chọn câu đúng.',
@@ -700,15 +631,15 @@ ENGLISH56_OVERVIEWS = {
                 'limit': 'Đừng dùng “however” cho câu nhân–quả chỉ vì thấy có dấu chấm phẩy — phải khớp CẢ chiều nghĩa lẫn dấu câu!',
             },
             {
-                'title': 'Quét 2 lỗi kinh điển trong 5 giây: Cặp đôi thừa & Sai cấu trúc sau từ nối',
+                'title': 'Kiểm tra hai lỗi thường gặp khi dùng từ nối',
                 'signal': 'Làm dạng “Choose the correct sentence” (Chọn câu đúng ngữ pháp) hoặc viết lại câu với Despite / Because of.',
                 'steps': [
                     'Bước 1: Loại ngay mọi đáp án có cặp đôi thừa “Although ... but” hoặc “Because ... so”.',
                     'Bước 2: Kiểm tra phía sau Despite / Because of — nếu thấy cả Chủ ngữ + Động từ chia thì (“Despite it rained”) thì loại ngay.',
-                    'Bước 3: Kiểm dấu câu: `, so` / `, but` khác với `; therefore,` / `; however,`.',
+                    'Bước 3: Em thử đọc hai cách nối câu. “It rained, so we stayed home.” và “It rained. Therefore, we stayed home.”',
                 ],
                 'example': 'Loại “Although it rained, but they played well” (thừa but) và “Despite it rained” (sai cấu trúc) → Chọn “Although it rained, they played well.”',
-                'limit': 'Thói quen dịch từ tiếng Việt “Mặc dù... nhưng...” là nguyên nhân số 1 gây sai câu này — hãy kiểm lại mỗi câu chỉ còn đúng 1 liên từ.',
+                'limit': 'Trong tiếng Việt em có thể nói “Mặc dù trời mưa nhưng chúng em vẫn đi”. Khi nối hai ý ấy bằng “although” trong tiếng Anh, em bỏ “but”.',
             },
             {
                 'title': 'Nghe bắt nguyên nhân trước “so” và kết quả thật sau “Even though”',
@@ -731,27 +662,20 @@ ENGLISH56_OVERVIEWS = {
             {'place': 'road', 'q': 'Nếu thấy một chiếc xe hoặc ai đó đổi đường đi vì kẹt xe, em tập nối 2 ý bằng “, so” trong đầu (“The road was crowded, so we took another way”).'},
             {'place': 'road', 'q': 'Quan sát một điều thú vị ngược kỳ vọng trên phố (ví dụ: quán nhỏ nhưng rất đông khách) rồi đặt ngay 1 câu với “Although” hoặc “Even though”!'},
             {'place': 'school', 'q': 'Trước khi nộp bài viết tiếng Anh trên lớp, em tự rà 1 lượt như “cảnh sát liên từ”: gạch bỏ ngay nếu thấy câu nào lỡ có cặp “Although...but” hoặc “Because...so”.'},
-            {'place': 'school', 'q': 'Đố bạn cùng bàn chọn nhanh trong 3 giây: chỗ trống nằm giữa dấu chấm phẩy và dấu phẩy “; _______,” nối nguyên nhân–kết quả thì điền “so” hay “therefore”?'},
+            {'place': 'school', 'q': '“It rained heavily. Therefore, we stayed home.” Từ “therefore” báo hiệu kết quả. Nếu nối hai ý bằng “so”, em sẽ viết “It rained heavily, so we stayed home.” Điều gì thay đổi ở dấu câu?'},
             {'place': 'school', 'q': 'Khi thảo luận nhóm ở lớp, em thử dùng 1 câu nối có “however” hoặc “therefore” để chuyển ý cho bài thuyết trình tiếng Anh nghe thật chuyên nghiệp.'},
         ],
     },
 
     'EN06T04': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Chủ đề này rèn cho em “đôi mắt suy luận sắc bén” khi đọc các từ lượng hóa tưởng nhỏ mà cực kỳ quyền lực như All, Every, '
-            'None, Only và câu điều kiện logic If P → Q. Em sẽ biết phân biệt điều chắc chắn đúng với điều chưa đủ thông tin, '
-            'đồng thời nối thẳng kiến thức Biểu đồ Ven (Tập hợp Toán 6) sang giải bài khảo sát bằng tiếng Anh.'
-        ),
-        'imageWhy': (
-            'Sơ đồ vòng tròn Ven ở nửa trên của hình giúp em nhìn thấy bằng mắt phần giao nhau “both” — vì sao khi cộng hai nhóm '
-            'lại phải trừ đi phần chung đã bị đếm 2 lần, và vì sao “All penguins are birds” vẽ vòng chim cánh cụt nằm gọn trong vòng loài chim chứ không suy ngược lại. '
-            'Bảng lượng từ All / None / Only đặt cạnh cảnh báo mũi tên một chiều “If P → Q” giúp em tránh bẫy suy ngược và biết chính xác lúc nào phải chọn “Not enough information”.'
-        ),
+        'coreIdea': 'Phân biệt all, some và none bằng cách hỏi có bao nhiêu thành viên của nhóm đầu thuộc nhóm sau. Với only, em cần xác định ai được phép làm việc gì.',
+        'imageWhy': 'Ở hình All P are Q, toàn bộ vòng P nằm trong Q. Một điểm thuộc P chắc chắn thuộc Q. Một điểm trong Q có thể nằm ngoài P.',
+        'check': ['Only members may enter. Biết Lan được phép vào thì suy ra gì?', 'Lan phải là thành viên. Quy định không nói rằng mọi thành viên đều chắc chắn được phép vào.'],
         'applications': {
             'math': [
                 'Toán Lớp 6 (Chương Tập hợp & Biểu đồ Ven): Kết nối trực tiếp công thức |A ∪ B| = |A| + |B| − |A ∩ B| sang môi trường song ngữ tiếng Anh.',
-                'Đề thi Toán – Tiếng Anh tư duy quốc tế (SASMO, IKMC, Toán học trẻ) & Học sinh giỏi lớp 6: Dạng câu hỏi “Which statement MUST be true?” và “Not enough information” là vũ khí phân loại học sinh xuất sắc.',
+                'Đề thi Toán – Tiếng Anh tư duy quốc tế (SASMO, IKMC, Toán học trẻ) & Học sinh giỏi lớp 6: Dạng câu hỏi “Which statement MUST be true?” và “Not enough information” đòi hỏi em phân biệt điều chắc chắn đúng với điều chưa đủ dữ kiện.',
                 'Đọc hiểu suy luận (Inference) Cambridge KET/PET & IELTS sau này: Phân biệt cực chuẩn giữa thông tin chắc chắn suy ra được (True/False) với thông tin không đủ căn cứ (Not stated / Not enough information).',
                 'Tư duy Lập trình & Logic hình thức: Hiểu đúng phép suy diễn một chiều (If P then Q), phủ định và điều kiện cần (Only if).',
             ],
@@ -774,7 +698,7 @@ ENGLISH56_OVERVIEWS = {
                 'signal': 'Đề có các từ “All”, “Every”, “None of”, “No”, “Only” và hỏi “Which statement MUST be true?”.',
                 'steps': [
                     'Bước 1: Với “All A are B”, vẽ vòng tròn nhỏ A nằm lọt trong vòng tròn lớn B; với “No B is C”, vẽ vòng C tách rời hoàn toàn vòng B.',
-                    'Bước 2: Nhìn hình để chốt điều đúng 100% (vòng A nằm trong B và rời C ⇒ “No A is C”).',
+                    'Bước 2: Vòng A nằm trọn trong B và không chạm vào C. Vậy không có phần tử nào vừa thuộc A vừa thuộc C. Ta nói “No A is C”.',
                     'Bước 3: Loại mọi đáp án suy ngược (“All B are A”) hoặc tự đoán thêm chi tiết đề không nói (“is red”).',
                 ],
                 'example': '“All penguins are birds” + “No bird has four legs” ⇒ “No penguin has four legs” (không suy ngược thành “All birds are penguins”).',
@@ -819,16 +743,9 @@ ENGLISH56_OVERVIEWS = {
 
     'EN06T05': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Câu bị động (Passive Voice) giúp em chuyển góc nhìn từ “ai làm” sang “vật gì ĐƯỢC / BỊ làm ra sao” — cực kỳ hữu ích '
-            'khi giới thiệu nguồn gốc đồ vật (giấy được làm từ gỗ), lịch sử công trình (thư viện được xây năm 1985) hay tác giả tác phẩm. '
-            'Chỉ cần thuộc công thức be + V3/ed và quy trình 3 bước đổi Chủ động → Bị động, em sẽ nắm trọn một trong những chuyên đề quan trọng nhất của tiếng Anh THCS.'
-        ),
-        'imageWhy': (
-            'Sơ đồ mũi tên chéo trên hình minh họa trực tiếp đường đi của từng thành phần khi đổi từ Câu chủ động sang Câu bị động: '
-            'Tân ngữ (Object) bước lên làm chủ ngữ mới, động từ chính biến thành “be + V3”, còn chủ ngữ cũ lùi ra sau chữ “by”. '
-            'Nhờ nhìn rõ 3 mũi tên chuyển chỗ đó, em sẽ không bao giờ quên chia động từ “be” theo đúng thì/số ít–nhiều hoặc quên đổi động từ sang cột 3 (V3).'
-        ),
+        'coreIdea': 'Câu bị động đưa đối tượng nhận hành động lên đầu câu. Dùng động từ be đúng thì rồi đến quá khứ phân từ.',
+        'imageWhy': 'Trong The chef cooks the meal, người nấu là đầu bếp. Đưa món ăn lên trước được The meal is cooked by the chef. Người thực hiện vẫn là đầu bếp.',
+        'check': ['Nếu có nhiều món, dùng is hay are trong The meals … cooked?', 'Dùng are vì chủ ngữ mới the meals ở số nhiều. Từ cooked giữ nguyên.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7–8–9: Câu bị động là một trong những chuyên đề ngữ pháp cốt lõi nhất cấp THCS, xuất hiện trong mọi đề kiểm tra học kỳ và đề thi vào lớp 10.',
@@ -893,23 +810,16 @@ ENGLISH56_OVERVIEWS = {
             {'place': 'road', 'q': 'Thấy một bức tranh tường, tấm áp phích đẹp hoặc bức tượng ngoài công viên, em đặt câu hỏi tiếng Anh bằng bị động: “Who was this painted / designed by?”.'},
             {'place': 'road', 'q': 'Khi đi qua một cánh đồng, chợ trái cây hoặc tiệm bánh trên đường, em thử đặt 1 câu bị động hiện tại đơn dùng “is grown” hoặc “are sold” (“Fresh fruit is sold here”).'},
             {'place': 'school', 'q': 'Nhìn bảng trang trí lớp hoặc bức tranh tường ở hành lang trường. Em nói 1 câu tiếng Anh giới thiệu “This poster was designed by Grade 6 students”.'},
-            {'place': 'school', 'q': 'Chơi trò “Đổi nhanh 3 bước” với bạn cùng bàn: bạn đọc 1 câu chủ động ngắn (“Minh cleaned the board”), em đổi ngay sang bị động (“The board was cleaned by Minh”) trong 5 giây!'},
+            {'place': 'school', 'q': 'Bạn em đọc “Minh cleaned the board”. Em đưa “the board” lên đầu để kể về chiếc bảng. Vì sao câu mới là “The board was cleaned by Minh” mà không dùng “were”?'},
             {'place': 'school', 'q': 'Tự kiểm tra 5 động từ bất quy tắc V3 ruột (make–made, speak–spoken, write–written, build–built, grow–grown) rồi dùng 2 từ để viết câu bị động vào sổ tay tiếng Anh.'},
         ],
     },
 
     'EN06T06': {
         'pilotLayout': True,
-        'coreIdea': (
-            'Đây là chủ đề “song kiếm hợp bích” giữa Tiếng Anh và Toán tư duy lớp 6: em vừa đọc hiểu chuẩn xác các điều kiện tổ hợp '
-            'viết bằng tiếng Anh (A before B, play each other once, vowel, even digit, flash together), vừa chọn đúng 1 trong 4 quy tắc đếm '
-            'để ra kết quả chính xác 100% mà không bao giờ bị đếm sót hay đếm trùng.'
-        ),
-        'imageWhy': (
-            'Sơ đồ 4 quy tắc đếm bằng tiếng Anh trên hình đặt 4 công cụ mạnh nhất ngay cạnh nhau: Liệt kê có thứ tự (A before B), '
-            'Quy tắc nhân (mã 1 nguyên âm × 1 số chẵn), Bắt cặp vòng tròn n × (n − 1) : 2 (4 đội đấu vòng tròn 6 trận), và Chu kỳ BCNN '
-            '(hai đèn cùng nhấp nháy mỗi 6 giây). Chỉ cần nhận diện đúng từ khóa tiếng Anh trong đề, em đối chiếu sang đúng 1 trong 4 ô là giải gọn ngay.'
-        ),
+        'coreIdea': 'Khi đếm, xem đề yêu cầu thực hiện liên tiếp nhiều lựa chọn hay chọn một trong các nhóm không trùng nhau. Điều này quyết định dùng nhân hay cộng.',
+        'imageWhy': 'Có 3 áo và 4 quần. Mỗi áo ghép được với 4 quần nên có 4 + 4 + 4 = 12 bộ. Cụm one shirt and one pair of trousers yêu cầu chọn cả hai.',
+        'check': ['Nếu chỉ được chọn một món, áo hoặc quần, thì có mấy cách?', 'Có 3 cách chọn áo và 4 cách chọn quần. Hai nhóm tách nhau nên cộng được 7 cách.'],
         'applications': {
             'math': [
                 'Toán Lớp 6 (Bội chung nhỏ nhất – BCNN & Xác suất – Tổ hợp): Vận dụng trực tiếp kiến thức BCNN(2, 3) = 6 và tư duy đếm không gian mẫu vào bài toán song ngữ.',
@@ -927,8 +837,8 @@ ENGLISH56_OVERVIEWS = {
         'takeaways': [
             'Dịch chuẩn từ khóa điều kiện: “A before B” = A đứng trước B (không cần sát nhau, tính cả ACB); “vowel” = A, E, I, O, U; “even digit” = 0, 2, 4, 6, 8; “neither first nor last” = bỏ hạng 1 và hạng cuối.',
             '4 quy tắc đếm vàng: (1) Liệt kê có thứ tự · (2) Quy tắc nhân (chọn liên tiếp) · (3) Đếm cặp giải đấu n × (n − 1) : 2 · (4) Tổng trừ phần bị cấm (biến cố đối).',
-            'Bài nghe chu kỳ “flash together”: Ghi nhanh chu kỳ hai đèn, tìm BCNN (ví dụ BCNN(2, 3) = 6) rồi liệt kê các bội chung nằm ĐÚNG trong khoảng đề hỏi (between 1 and 12 → 6s và 12s, không tính 0s).',
-            'Tự kiểm tra khi số nhỏ: Với các bài ra kết quả ≤ 6 (như mật khẩu 2 × 2 = 4 hay 3 thứ tự ABC, ACB, CAB), liệt kê nhanh toàn bộ ra nháp để chắc chắn đúng 100%.',
+            'Bài nghe chu kỳ “flash together”: Ghi nhanh chu kỳ hai đèn, tìm BCNN (ví dụ BCNN(2, 3) = 6) rồi liệt kê các bội chung nằm ĐÚNG trong khoảng đề hỏi (from second 1 through second 12 → 6s và 12s, không tính 0s).',
+            'Khi có ít trường hợp, em có thể viết từng trường hợp ra giấy để kiểm tra. Chẳng hạn, nếu A phải đứng trước B thì trong ba chữ A, B, C chỉ có ba cách xếp là ABC, ACB và CAB.',
         ],
         'methods': [
             {
@@ -959,10 +869,10 @@ ENGLISH56_OVERVIEWS = {
                 'steps': [
                     'Bước 1: Ghi ngay hai chu kỳ ra nháp khi nghe (2s và 3s).',
                     'Bước 2: Tìm BCNN của hai chu kỳ (BCNN(2, 3) = 6 → cứ mỗi 6 giây cùng chớp 1 lần).',
-                    'Bước 3: Liệt kê các bội của BCNN nằm đúng trong khoảng đề hỏi (“between 1 and 12 seconds” → 6s và 12s).',
+                    'Bước 3: Liệt kê các bội của BCNN nằm đúng trong khoảng đề hỏi (“from second 1 through second 12” → 6s và 12s).',
                 ],
                 'example': 'Đèn đỏ mỗi 2s, đèn xanh mỗi 3s → BCNN(2, 3) = 6 → trong khoảng 1–12 giây cùng chớp lúc 6s và 12s.',
-                'limit': 'Nhớ đọc kỹ khoảng thời gian: “between 1 and 12 seconds” KHÔNG tính mốc 0s và KHÔNG được bỏ sót mốc biên 12s!',
+                'limit': 'Nhớ đọc kỹ khoảng thời gian: “from second 1 through second 12” nghĩa là bắt đầu từ giây thứ 1 và tính cả giây thứ 12.',
             },
         ],
         'lifeQuestions': [

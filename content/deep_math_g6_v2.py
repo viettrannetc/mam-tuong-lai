@@ -70,7 +70,7 @@ GRADE6_LESSONS_V2 = {
         (
             'Thứ tự thực hiện phép tính có lũy thừa và ba loại ngoặc',
             'Hiểu trực quan: Lũy thừa có “quyền ưu tiên cao nhất” so với nhân/chia và cộng/trừ — giống như khách VIP đi trước! Nếu có nhiều lớp ngoặc lồng nhau thì bóc từng lớp từ trong ra ngoài: ( ) → [ ] → { }.\n'
-            'Quy tắc vàng (không có ngoặc): Lũy thừa → Nhân và chia (trái sang phải) → Cộng và trừ.\n'
+            'Khi không có dấu ngoặc: Lũy thừa → Nhân và chia (trái sang phải) → Cộng và trừ.\n'
             '• Mẹo trình bày sạch: Mỗi dòng chỉ thu gọn 1 lớp phép tính, giữ nguyên phần còn lại để không bao giờ quên dấu hay nhân nhầm.\n'
             'Vận dụng: Tính chính xác mọi biểu thức hỗn hợp có lũy thừa, phép nhân và ngoặc ở Toán 6.',
             'Ví dụ: Tính 120 − [50 − (7 − 3)² × 2].\n'
@@ -167,7 +167,7 @@ GRADE6_LESSONS_V2 = {
             '• Bước 1: Phân tích mỗi số ra thừa số nguyên tố.\n'
             '• Bước 2: Chọn tất cả thừa số nguyên tố CHUNG VÀ RIÊNG.\n'
             '• Bước 3: Lập tích các thừa số đó, mỗi thừa số lấy với số mũ LỚN NHẤT.\n'
-            'Công thức vàng liên hệ: Với mọi cặp số nguyên dương a, b, ta luôn có: a × b = ƯCLN(a, b) × BCNN(a, b).\n'
+            'Mối liên hệ giữa ƯCLN và BCNN: Với mọi cặp số nguyên dương a, b, ta luôn có: a × b = ƯCLN(a, b) × BCNN(a, b).\n'
             'Vận dụng: Tìm mẫu số chung nhỏ nhất khi quy đồng phân số, tìm lần trùng chu kỳ và tìm số còn lại khi biết ƯCLN, BCNN.',
             'Ví dụ 1 (Tìm BCNN): 12 = 2² × 3 và 18 = 2 × 3² → Chọn 2² và 3² ⇒ BCNN(12, 18) = 4 × 9 = 36.\n'
             'Ví dụ 2 (Dùng tính chất tích): Biết ƯCLN(a, b) = 6, BCNN(a, b) = 72 và a = 18. Tìm b.\n'
@@ -178,15 +178,15 @@ GRADE6_LESSONS_V2 = {
         ),
         (
             'Phân biệt bài toán thực tế dùng ƯCLN hay BCNN',
-            'Hiểu trực quan: Để không bao giờ nhầm khi gặp bài toán có lời văn, em chỉ cần tự hỏi “Kết quả cần tìm NHỎ HƠN hay LỚN HƠN các số đề cho?”!\n'
-            '• Dùng ƯCLN (kết quả ≤ số đề cho): Chia đồ vật (bút, vở, kẹo) đều vào NHIỀU NHẤT bao nhiêu phần quà/nhóm không dư; hoặc cắt tấm bìa thành các ô vuông cạnh LỚN NHẤT.\n'
-            '• Dùng BCNN (kết quả ≥ số đề cho): Hai đèn chớp / hai xe buýt / hai bạn trực nhật theo chu kỳ khác nhau, hỏi sau ít nhất bao lâu LẠI CÙNG GẶP NHAU; hoặc tìm số học sinh xếp hàng vừa đủ nhiều loại hàng.\n'
-            'Vận dụng: Nhận diện trong 5 giây bài toán lời văn cần gọi ƯCLN hay BCNN.',
+            'Hiểu trực quan: Số nào phải chia hết cho số nào? Hãy thử đặt tên cho số cần tìm rồi viết một phép chia.\n'
+            '• Chia quà thành các phần giống nhau và dùng hết mọi thứ. Số bút và số vở đều phải chia hết cho số phần. Muốn chia được nhiều phần nhất, em tìm ước chung lớn nhất (ƯCLN).\n'
+            '• Hai đèn bắt đầu chớp cùng lúc. Thời gian chờ đến lần cùng chớp tiếp theo phải chia hết cho chu kỳ của từng đèn. Muốn tìm thời gian chờ ngắn nhất, em tìm bội chung nhỏ nhất (BCNN).\n'
+            'Vận dụng: Thử với 4 và 8. ƯCLN là 4 vì cả hai số đều chia hết cho 4. BCNN là 8 vì 8 chia hết cho cả 4 và 8. Kết quả có thể bằng một số đã cho.',
             'Ví dụ đối chiếu:\n'
             '• Bài A (Chia quà): Có 24 bút và 36 vở, chia đều vào nhiều nhất mấy phần? → Cả 24 và 36 đều phải chia hết cho số phần. Ta cần ước chung lớn nhất → dùng ƯCLN(24, 36) = 12 phần.\n'
-            '• Bài B (Chu kỳ): Hai đèn chớp mỗi 15 giây và 20 giây, cùng chớp lúc 0 giây. Sau ít nhất mấy giây lại cùng chớp? → Số giây lớn hơn 20 và chia hết cho 15, 20 → dùng BCNN(15, 20) = 60 giây.',
-            'Sai: Thấy chữ “nhiều nhất” ở bài chia quà liền nhầm sang BCNN (hoặc thấy “nhỏ nhất” ở bài chu kỳ lại nhầm sang ƯCLN).\n'
-            'Đúng: Chia NHỎ đồ ra thành nhóm → ƯCLN; Gặp LẠI sau các vòng lặp → BCNN.'
+            '• Bài B (Chu kỳ): Hai đèn chớp mỗi 15 giây và 20 giây, cùng chớp lúc 0 giây. Sau ít nhất mấy giây lại cùng chớp? → Đèn thứ nhất chớp ở giây 15, 30, 45, 60. Đèn thứ hai chớp ở giây 20, 40, 60. Mốc chung đầu tiên sau khi bật là giây 60. Vậy BCNN(15, 20) = 60.',
+            'Sai: Thấy “nhiều nhất” nên chọn bội chung lớn nhất. Các bội chung dương còn tăng mãi, nên không có bội chung lớn nhất.\n'
+            'Đúng: Kiểm tra bằng phép chia. Với 12 phần quà, mỗi phần có 24 : 12 = 2 bút và 36 : 12 = 3 vở. Sau 60 giây, hai đèn đã đi hết 60 : 15 = 4 và 60 : 20 = 3 chu kỳ.'
         ),
     ],
     'G06T05': [
@@ -194,7 +194,7 @@ GRADE6_LESSONS_V2 = {
             'Tập hợp số nguyên Z & Biểu diễn trên trục số',
             'Hiểu trực quan: Hãy tưởng tượng nhiệt kế mùa đông (0°C là mốc đóng băng, dưới 0°C là −1°C, −2°C, −5°C...) hoặc tầng hầm tòa nhà (tầng trệt là 0, hầm B1 là −1, hầm B2 là −2). Tập hợp số nguyên Z gồm số nguyên âm, số 0 và số nguyên dương!\n'
             '• Ký hiệu: Z = {..., −3; −2; −1; 0; 1; 2; 3; ...}.\n'
-            'Quy tắc vàng trên trục số nằm ngang: Số nằm BÊN PHẢI luôn LỚN HƠN số nằm BÊN TRÁI!\n'
+            'Quy tắc trên trục số nằm ngang: Số nằm BÊN PHẢI luôn LỚN HƠN số nằm BÊN TRÁI!\n'
             '• Mọi số nguyên âm đều nhỏ hơn 0 và nhỏ hơn mọi số nguyên dương.\n'
             '• Giữa hai số nguyên âm, số nào có phần số tự nhiên LỚN hơn lại nằm xa về bên trái hơn nên NHỎ hơn (ví dụ −7 < −3 vì −7°C lạnh hơn −3°C).\n'
             'Vận dụng: So sánh nhiệt độ, độ cao/độ sâu dưới mực nước biển và sắp xếp dãy số nguyên.',
@@ -240,21 +240,21 @@ GRADE6_LESSONS_V2 = {
             'Hiểu trực quan: Hãy coi số DƯƠNG là “tiền có” (hoặc bước đi sang phải) và số ÂM là “tiền nợ” (hoặc bước đi sang trái)! Nợ 5 nghìn + nợ thêm 3 nghìn = nợ 8 nghìn (−8). Nợ 7 nghìn nhưng có 3 nghìn trả bớt = vẫn còn nợ 4 nghìn (−4)!\n'
             'Công thức:\n'
             '• Cộng cùng dấu: Cộng hai phần số tự nhiên rồi giữ nguyên dấu chung.\n'
-            '• Cộng khác dấu: Lấy phần số tự nhiên LỚN trừ phần NHỎ rồi giữ dấu của số có phần tự nhiên LỚN hơn.\n'
+            '• Cộng khác dấu: So khoảng cách của mỗi số đến 0. Lấy khoảng cách lớn trừ khoảng cách nhỏ và giữ dấu của số xa 0 hơn. Nếu hai số cách đều 0 thì tổng bằng 0.\n'
             '• Phép trừ số nguyên: Đổi thành cộng với số đối: a − b = a + (−b); đặc biệt trừ đi số âm thành CỘNG: a − (−b) = a + b!\n'
             'Vận dụng: Tính thay đổi nhiệt độ, độ cao/sâu và cộng trừ nhanh mọi số nguyên.',
             'Ví dụ: Tính −9 + 4 và 5 − (−7).\n'
-            'Bước 1: −9 + 4 là hai số trái dấu: lấy 9 − 4 = 5; vì 9 > 4 (phần âm lớn hơn) nên giữ dấu âm → −5.\n'
+            'Bước 1: −9 + 4 là hai số trái dấu: lấy 9 − 4 = 5; vì −9 xa 0 hơn 4 nên tổng là −5.\n'
             'Bước 2: 5 − (−7) = 5 + 7 = 12 (trừ đi số âm thành cộng).\n'
             'Ví dụ thực tế: Nhiệt độ −3°C tăng thêm 8°C → (−3) + 8 = +5°C.',
             'Sai: Tính −9 + 4 = −13 (cộng hai phần số thay vì trừ!) hoặc tính 5 − (−7) = −2.\n'
-            'Đúng: Khác dấu thì TRỪ phần số rồi lấy dấu anh lớn hơn; hai dấu trừ cạnh nhau “− (−b)” biến thành dấu cộng “+ b”.'
+            'Đúng: Khi cộng hai số trái dấu, hãy so khoảng cách tới 0. Khi trừ một số âm, hai dấu trừ cạnh nhau “− (−b)” biến thành dấu cộng “+ b”.'
         ),
         (
             'Quy tắc dấu ngoặc & Tìm x bằng Chuyển vế đổi dấu',
             'Hiểu trực quan: Dấu “+” đứng trước ngoặc giống như “cửa kính trong suốt” (mở ngoặc mọi dấu bên trong giữ nguyên). Dấu “−” đứng trước ngoặc giống như “gương đảo ngược” (mở ngoặc phải ĐỔI DẤU tất cả mọi số hạng bên trong)!\n'
             '• Bỏ ngoặc có dấu “−” đằng trước: −(a − b + c) = −a + b − c.\n'
-            'Quy tắc vàng Chuyển vế (Tìm x): Khi chuyển một số hạng từ vế này sang vế kia của dấu “=”, BẮT BUỘC phải ĐỔI DẤU số hạng đó (“+” thành “−”, “−” thành “+”)!\n'
+            'Chuyển vế khi tìm x: Khi chuyển một số hạng từ vế này sang vế kia của dấu “=”, BẮT BUỘC phải ĐỔI DẤU số hạng đó (“+” thành “−”, “−” thành “+”)!\n'
             '• Mẹo kiểm tra 100% đúng: Tìm ra x xong, thay ngay vào phương trình ban đầu xem vế trái có bằng vế phải không.\n'
             'Vận dụng: Rút gọn nhanh tổng đại số nhiều ngoặc và giải mọi bài tìm số nguyên x.',
             'Ví dụ 1 (Tìm x chuyển vế): Tìm số nguyên x biết x − 5 = −12.\n'
@@ -268,7 +268,7 @@ GRADE6_LESSONS_V2 = {
         (
             'Nhân, chia số nguyên & Quy tắc dấu',
             'Hiểu trực quan: Nhân với số âm giống như “quay ngược hướng”. Quay ngược 1 lần (dương × âm) ra hướng âm; quay ngược 2 lần (âm × âm) lại quay về hướng dương!\n'
-            'Quy tắc vàng về dấu (dùng chung cho cả NHÂN và CHIA):\n'
+            'Quy tắc về dấu (dùng chung cho cả NHÂN và CHIA):\n'
             '• CÙNG DẤU → Kết quả DƯƠNG: (+) × (+) = (+); (−) × (−) = (+).\n'
             '• KHÁC DẤU → Kết quả ÂM: (+) × (−) = (−); (−) × (+) = (−).\n'
             '• Tích nhiều thừa số (khác 0): Đếm số thừa số ÂM — số thừa số âm CHẴN thì tích dương, LẺ thì tích âm!\n'
@@ -488,7 +488,7 @@ GRADE6_LESSONS_V2 = {
         (
             'Trung điểm của đoạn thẳng & Công thức tọa độ trên trục số',
             'Hiểu trực quan: Trung điểm M của sợi dây AB là điểm CHÍNH GIỮA chia sợi dây thành hai phần dài bằng nhau! Nếu chỉ biết MA = MB mà M không nằm trên đoạn AB (ví dụ M nằm ở đỉnh phía trên tạo thành tam giác cân) thì M KHÔNG phải trung điểm!\n'
-            'Quy tắc vàng — ĐỦ HAI ĐIỀU KIỆN để M là trung điểm đoạn thẳng AB:\n'
+            'Điểm M là trung điểm của đoạn thẳng AB khi thỏa cả hai điều kiện sau:\n'
             '• Điều kiện 1: M nằm giữa A và B (thuộc đoạn AB, tức AM + MB = AB).\n'
             '• Điều kiện 2: M cách đều hai đầu mút (MA = MB = AB : 2).\n'
             'Công thức tọa độ trung điểm trên trục số:\n'
@@ -599,7 +599,7 @@ GRADE6_LESSONS_V2 = {
             'Công thức Xác suất thực nghiệm (Tần số tương đối) & Gộp hai đợt thử',
             'Hiểu trực quan: Xác suất thực nghiệm (còn gọi là TẦN SỐ TƯƠNG ĐỐI) đo xem sự kiện A xảy ra bao nhiêu phần trong tổng số lần đã thử nghiệm!\n'
             'Công thức: Xác suất thực nghiệm = k / n (trong đó k là số lần sự kiện xảy ra, n là tổng số lần thử nghiệm; rút gọn về phân số tối giản).\n'
-            '• Quy tắc vàng khi GỘP HAI ĐỢT THỬ NGHIỆM (nhóm 1 thử n₁ lần ra k₁ lần; nhóm 2 thử n₂ lần ra k₂ lần):\n'
+            '• Quy tắc khi GỘP HAI ĐỢT THỬ NGHIỆM (nhóm 1 thử n₁ lần ra k₁ lần; nhóm 2 thử n₂ lần ra k₂ lần):\n'
             'Công thức gộp: P_gộp = (k₁ + k₂) / (n₁ + n₂) (cộng tổng số lần xảy ra chia cho TỔNG số lần thử của cả hai nhóm!).\n'
             'Vận dụng: Tính chuẩn xác tần số tương đối của một đợt và của nhiều đợt khảo sát gộp lại.',
             'Ví dụ (Gộp hai nhóm): Nhóm 1 tung xu 15 lần ra 4 mặt ngửa; Nhóm 2 tung 25 lần ra 12 mặt ngửa. Tính tần số tương đối sau khi gộp.\n'

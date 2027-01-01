@@ -18,7 +18,7 @@ export const OFFICIAL_SCHOOLS_910 = [
   country: 'VN',
   school: 'THPT Phổ thông Năng khiếu (ĐHQG TP.HCM)',
   city: 'TP. Hồ Chí Minh',
-  badge: 'CHUYÊN ĐHQG · TỰ LUẬN ĐỈNH CAO',
+  badge: 'CHUYÊN ĐHQG · TỰ LUẬN NÂNG CAO',
   statusNote: 'Trường công bố PDF đề thi chính thức hằng năm trên ptnk.edu.vn. Bộ đề đầy đủ 8 câu/ý gồm Đại số, Phương trình – Hệ PT, Số học, Tổ hợp bàn cờ, Hình học phẳng (Rubric) và Bất đẳng thức.',
   realFormat: 'Toán không chuyên (120 phút) + Toán chuyên (150 phút, 5 bài tự luận: Đại số/Hệ phương trình, Bất đẳng thức, Số học, Hình học phẳng, Tổ hợp/Trò chơi).',
   coverageSummary: 'Mầm phủ phần nền Đại số, Số học và Tư duy tổ hợp/bất biến (từ Toán 6–9 + 4 kỹ năng Nền Chuyên 10 ở Lớp 6). Các câu hình học phẳng chuyên sâu & chứng minh số học dùng chế độ Tự giải ra giấy và đối chiếu Rubric.',

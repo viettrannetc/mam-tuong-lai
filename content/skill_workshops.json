@@ -87,7 +87,7 @@
     "Cung đo bằng đơn vị độ dài còn hình quạt đo bằng đơn vị diện tích.",
     "Hình quạt bán kính 8 cm và góc ở tâm 135° có diện tích bằng kπ cm². Tìm k.",
     "24",
-    "135/360 = 3/8. Lấy 3/8 của 64π được 24π."
+    "Góc 135° chiếm 135/360 = 3/8 vòng tròn. Cả hình tròn có diện tích π × 8² = 64π cm². Diện tích hình quạt bằng 3/8 × 64π = 24π cm², vậy hệ số k là 24."
   ],
   [
     "G10T09",
@@ -117,6 +117,6 @@
     "Điều kiện F(0) không nhất thiết bằng hằng số C vì e⁰=1.",
     "Cho F′(x)=6e^(3x) và F(0)=7. Nếu viết F(x)=2e^(3x)+C thì C bằng bao nhiêu?",
     "5",
-    "Thế x=0 được 2+C=7, nên C=5."
+    "Tại x = 0, ta có e⁰ = 1 nên F(0) = 2 × 1 + C. Theo đề, F(0) = 7. Trừ 2 ở cả hai vế, ta được C = 5."
   ]
 ]

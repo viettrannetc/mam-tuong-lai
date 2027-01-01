@@ -349,7 +349,7 @@ GRADE4_DEEP = {
     'M03': [
         (
             'Thứ tự thực hiện phép tính trong biểu thức có ngoặc',
-            'Ba quy tắc vàng khi tính giá trị biểu thức số:\n'
+            'Ba quy tắc khi tính giá trị biểu thức số:\n'
             '1. Có dấu ngoặc ( ): Tính TRONG NGOẶC TRƯỚC.\n'
             '2. Có cộng, trừ, nhân, chia: Làm NHÂN, CHIA TRƯỚC; CỘNG, TRỪ SAU.\n'
             '3. Chỉ có cộng và trừ (hoặc chỉ có nhân và chia): Tính lần lượt từ TRÁI sang PHẢI.',
@@ -357,7 +357,7 @@ GRADE4_DEEP = {
             'Bước 1 (Trong ngoặc): 15 − 11 = 4 → còn 120 − 20 × 4.\n'
             'Bước 2 (Nhân trước): 20 × 4 = 80 → còn 120 − 80.\n'
             'Bước 3 (Trừ sau): 120 − 80 = 40.',
-            'Lỗi hay sai: Tính 120 − 20 = 100 trước rồi mới nhân 4 thành 400 — sai hoàn toàn thứ tự phép tính!'
+            'Trong 120 − 20 × 4, em tìm giá trị của 20 × 4 trước. Ta bớt 80 khỏi 120 nên còn 40. Muốn trừ trước, đề phải có ngoặc như (120 − 20) × 4.'
         ),
         (
             'Biểu thức chứa chữ (1 chữ, 2 chữ, 3 chữ)',
@@ -564,7 +564,7 @@ GRADE4_DEEP = {
     'M14': [
         (
             'Đọc dãy số liệu, bảng thống kê & biểu đồ cột',
-            'Cách đọc biểu đồ cột chính xác trong 3 giây:\n'
+            'Khi đọc biểu đồ cột, em làm theo thứ tự sau.\n'
             '• Nhìn trục ngang (tên các nhóm: lớp, ngày, loại sách...).\n'
             '• Nhìn trục đứng (số lượng và đơn vị; chú ý mỗi vạch cách nhau 1, 2, 5 hay 10 đơn vị!).\n'
             '• Đọc số ghi ngay trên đỉnh mỗi cột để tìm cột cao nhất (nhiều nhất), thấp nhất (ít nhất) và hiệu giữa hai cột.',
@@ -660,7 +660,7 @@ GRADE4_DEEP = {
             'Ví dụ: Tìm số thích hợp điền vào dấu ?:  3/5 = ?/20.\n'
             'Bước 1: Mẫu số tăng từ 5 lên 20, tức là đã nhân với 4 (vì 20 : 5 = 4).\n'
             'Bước 2: Nhân tử số với 4: ? = 3 × 4 = 12. Vậy 3/5 = 12/20.',
-            'Lỗi hay sai: Thấy 5 tăng lên 20 là cộng thêm 15 nên lấy tử 3 + 15 = 18 (sai hoàn toàn!).'
+            'Từ 5 đến 20, em nhân với 4. Hãy nhân cả tử với 4 để được 12/20. Nếu cùng cộng 15, em được 18/20, lớn hơn 12/20 nên phân số đã thay đổi.'
         ),
     ],
     'M17': [
@@ -693,7 +693,7 @@ GRADE4_DEEP = {
             'Ví dụ: So sánh 7/8 và 9/7.\n'
             'Bước 1: Vì 7 < 8 nên 7/8 < 1.\n'
             'Bước 2: Vì 9 > 7 nên 9/7 > 1.\n'
-            'Bước 3: Suy ra 7/8 < 1 < 9/7, tức là 7/8 < 9/7 (xong trong 2 giây!).',
+            'Bước 3: Vì 7/8 < 1 và 9/7 > 1 nên 7/8 < 9/7.',
             'Lỗi hay sai: Cắm đầu quy đồng mẫu lớn mà không để ý một phân số bé hơn 1, một phân số lớn hơn 1.'
         ),
     ],
@@ -725,7 +725,7 @@ GRADE4_DEEP = {
             'Ví dụ: Kho có 45 tấn gạo. Hai ngày lần lượt xuất 1/5 và 2/5 số gạo ban đầu. Một bạn tính còn 18 tấn. Em thử cộng ngược để kiểm tra.\n'
             'Bước 1: Ngày đầu xuất: 45 × 1/5 = 9 (tấn).\n'
             'Bước 2: Ngày sau xuất: 45 × 2/5 = 18 (tấn).\n'
-            'Bước 3: Cộng ngược: 9 + 18 + 18 (còn lại) = 45 tấn (khớp 100%!).',
+            'Bước 3: Em cộng số đã dùng với số còn lại để kiểm tra. Ta có 9 + 18 + 18 = 45 tấn, đúng bằng số lúc đầu.',
             'Lỗi hay sai: Không kiểm tra tổng các phần, nên không phát hiện ra mình đã tính dư hoặc thiếu.'
         ),
     ],
@@ -756,7 +756,7 @@ GRADE4_DEEP = {
             'Hiểu đúng về sự ngẫu nhiên: Dữ liệu cũ không ép kết quả lần tới',
             'Với đồng xu hay xúc xắc bình thường, mỗi lần tung là hoàn toàn độc lập:\n'
             '• Dù 3 lần trước đều ra mặt Ngửa, lần thứ 4 vẫn CÓ THỂ ra Ngửa hoặc Sấp (không hề "chắc chắn phải ra Sấp"!).\n'
-            '• Thống kê giúp mô tả những gì đã xảy ra, không phải lời tiên tri chắc chắn 100% cho lượt tiếp theo.',
+            '• Thống kê giúp mô tả những gì đã xảy ra, nên chưa cho biết chắc điều gì sẽ xảy ra ở lượt tiếp theo.',
             'Ví dụ: Nam tung đồng xu 4 lần liên tiếp đều ra mặt Sấp. Lần thứ 5 Nam nói: "Chắc chắn lần này ra Ngửa!". Nam nói đúng hay sai?\n'
             'Bước 1: Đồng xu vẫn có đủ 2 mặt Sấp và Ngửa ở lần tung thứ 5.\n'
             'Bước 2: Nam nói SAI — lần thứ 5 chỉ là "có thể" ra Ngửa (và cũng có thể lại ra Sấp).',
@@ -822,7 +822,7 @@ def custom_grade4_svg(uid):
             '<line x1="455" y1="255" x2="725" y2="255" stroke="#2f664b" stroke-width="3.5"/>'
             '<line x1="590" y1="155" x2="590" y2="255" stroke="#c85a32" stroke-width="2.5" stroke-dasharray="6 5"/>'
             '<text x="455" y="378" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#1d4436">Song song (không bao giờ cắt nhau)</text>'
-            '<text x="105" y="425" font-family="Arial,sans-serif" font-size="18" fill="#466357">Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song nhau.</text>'
+            '<text x="105" y="425" font-family="Arial,sans-serif" font-size="18" fill="#466357">Trên mặt giấy, hai đường khác nhau cùng vuông góc với d thì song song.</text>'
         ))
     if uid == 'M13':
         return _svg4('Hình bình hành & Hình thoi', (

@@ -149,7 +149,7 @@ GRADE5_LESSONS_V2 = {
         (
             'Đặt tính thẳng cột dấu phẩy khi cộng, trừ',
             'Hiểu trực quan: Khi cộng tiền, ta phải cộng hàng nghìn với hàng nghìn, trăm đồng với trăm đồng — dấu phẩy chính là “vạch ranh giới” giữa đồng nguyên và phần lẻ! Nếu đặt lệch dấu phẩy là cộng nhầm hàng phần mười vào hàng phần trăm ngay.\n'
-            'Quy tắc vàng: Đặt tính sao cho HAI DẤU PHẨY THẲNG CỘT NHAU. Số nào thiếu chữ số phần thập phân (hoặc là số tự nhiên như 12) thì viết thêm dấu phẩy và chữ số 0 vào bên phải (12 = 12,00) cho đều cột.\n'
+            'Quy tắc: Đặt tính sao cho HAI DẤU PHẨY THẲNG CỘT NHAU. Số nào thiếu chữ số phần thập phân (hoặc là số tự nhiên như 12) thì viết thêm dấu phẩy và chữ số 0 vào bên phải (12 = 12,00) cho đều cột.\n'
             '• Cộng/trừ từng cột từ phải sang trái như số tự nhiên, rồi hạ dấu phẩy thẳng cột xuống kết quả.\n'
             'Vận dụng: Tính chính xác tổng chi phí, tiền thừa, hiệu độ dài/khối lượng trong bài tập và đời sống.',
             'Ví dụ: Tính 12 − 4,75 và 1,65 + 0,4.\n'
@@ -182,7 +182,7 @@ GRADE5_LESSONS_V2 = {
             'Bước 2: Nước còn lại: 2,5 − 0,8 = 1,7 (lít).\n'
             'Kiểm tra ngược: 1,7 + 0,8 = 2,5 lít (đúng); ước lượng 2,5 trừ gần 1 còn khoảng 1,5 → 1,7 rất hợp lý.',
             'Sai: Trừ nhẩm 2,5 − 0,8 ra 2,3 hoặc 1,3 vì quên nhớ 1 từ hàng đơn vị.\n'
-            'Đúng: Viết thẳng dấu phẩy và thử cộng ngược lại (1,7 + 0,8 = 2,5) để chắc chắn 100%.'
+            'Đúng: Viết thẳng dấu phẩy và thử cộng ngược lại (1,7 + 0,8 = 2,5) để kiểm tra phép trừ.'
         ),
     ],
     'G05T05': [
@@ -313,7 +313,7 @@ GRADE5_LESSONS_V2 = {
             'Hiểu trực quan: Ngoài Tổng – Tỉ và Hiệu – Tỉ cơ bản, tỉ số còn xuất hiện trong 3 dạng vận dụng rất hay thi:\n'
             '• Dạng 1 (Thêm/bớt 1 đại lượng): Tìm lượng ban đầu của từng chất theo tỉ số, rồi cộng/trừ đúng lượng vừa thêm vào chất đó (chất không thêm giữ nguyên!).\n'
             '• Dạng 2 (Đếm cặp số nguyên dương có tỉ số a : b và tổng < M): Rút gọn tỉ số a : b về tối giản (ví dụ 2 : 3, tổng tối thiểu 5), rồi nhân cả hai số lần lượt với k = 1, 2, 3... cho đến trước khi tổng đạt M.\n'
-            '• Dạng 3 (Rút về đơn vị & Tổng ngày công — tỉ lệ nghịch): Khi số người tăng gấp đôi (cùng năng suất), thời gian làm xong giảm một nửa! Cách tính không bao giờ nhầm: Tổng ngày công = Số người × Số ngày → Số ngày mới = Tổng ngày công : Số người mới.\n'
+            '• Khi mỗi người làm được lượng việc như nhau mỗi ngày, lấy số người nhân số ngày để tính tổng số ngày công. Ví dụ, 4 người làm trong 3 ngày cần 4 × 3 = 12 ngày công. Cùng việc ấy, nếu có 6 người thì cần 12 : 6 = 2 ngày.\n'
             'Vận dụng: Xử lý trọn vẹn các bài hỗn hợp nước–siro, bài đếm cặp theo tỉ số và bài toán năng suất/công việc.',
             'Ví dụ 1 (Đếm cặp theo tỉ số): Có bao nhiêu cặp số nguyên dương tỉ số 2 : 3 có tổng nhỏ hơn 25?\n'
             '• Tỉ số tối giản là 2 : 3 (tổng = 5). Nhân lần lượt với k = 1, 2, 3, 4:\n'
@@ -404,7 +404,7 @@ GRADE5_LESSONS_V2 = {
         (
             'Tỉ số diện tích, Chung đáy & Trừ các tam giác bao quanh',
             'Hiểu trực quan: Diện tích tam giác tỉ lệ thuận với đáy (khi giữ nguyên chiều cao) và tỉ lệ thuận với chiều cao (khi giữ nguyên đáy).\n'
-            '3 kỹ thuật nâng cao cực mạnh cho Lớp 5:\n'
+            'Ba cách so sánh diện tích tam giác:\n'
             '• Quy tắc 1 (Tỉ số diện tích): Giữ nguyên chiều cao, đáy gấp k lần ⇒ diện tích gấp k lần (ví dụ đáy tăng gấp đôi → diện tích tăng gấp đôi!). Tương tự khi chung đáy, tỉ số diện tích bằng tỉ số hai chiều cao.\n'
             '• Hai tam giác có chung đáy a và chiều cao lần lượt là h₁, h₂.\n• Tổng diện tích là S₁ + S₂ = a × (h₁ + h₂) : 2.\n• Để tìm đáy, tính a = 2 × (S₁ + S₂) : (h₁ + h₂).\n'
             '• Khi khó đo đáy và chiều cao của tam giác DMN, em thử tính phần bao quanh.\n• Nếu ba tam giác vuông ở góc cùng với DMN ghép kín hình vuông ABCD, hãy tính diện tích từng tam giác vuông.\n• Lấy diện tích hình vuông trừ tổng diện tích ba tam giác đó.\n'
@@ -503,8 +503,8 @@ GRADE5_LESSONS_V2 = {
             'Bước 2: Diện tích hình tròn trong: 4 × 4 × 3,14 = 16 × 3,14 = 50,24 (cm²).\n'
             'Bước 3: Diện tích phần vành: 113,04 − 50,24 = 62,8 (cm²).\n'
             '(Cách gọn: (6 × 6 − 4 × 4) × 3,14 = (36 − 16) × 3,14 = 20 × 3,14 = 62,8 cm².)',
-            'Sai: Tính diện tích hình vành khăn bằng (R − r) × (R − r) × 3,14 = 2 × 2 × 3,14 = 12,56 cm² (SAI HOÀN TOÀN!).\n'
-            'Đúng: Phải lấy bình phương trừ bình phương (R × R − r × r) × 3,14, tức S_ngoài − S_trong.'
+            'Sai: Dùng 6 − 4 = 2 cm làm bán kính rồi tính 2 × 2 × 3,14. Số 2 cm là bề rộng của vành. Phép tính ấy cho diện tích một hình tròn nhỏ khác.\n'
+            'Đúng: Để tìm diện tích vành, em lấy diện tích hình tròn lớn trừ diện tích hình tròn nhỏ ở giữa. Kết quả là 113,04 − 50,24 = 62,8 cm².'
         ),
     ],
     'G05T12': [

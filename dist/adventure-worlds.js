@@ -146,7 +146,7 @@ export const WORLD_CHAPTERS = {
             "Giữ số 6 rồi đếm thêm 3.",
             "Đếm thêm một lần cho mỗi chú ong mới đến."
           ],
-          "solution": "6 + 3 = 9. Đếm tiếp từ 6: 7, 8, 9.",
+          "solution": "Mỗi chú ong cần một chỗ. Bắt đầu từ 6 rồi đếm thêm 3 lần, em được 7, 8, 9. Cần tất cả 9 chỗ đậu.",
           "after": "Đàn ong đậu yên. An trông thấy một giỏ táo dưới gốc cây.",
           "tasks": [
             {
@@ -197,7 +197,7 @@ export const WORLD_CHAPTERS = {
             "Che 4 quả rồi đếm phần chưa che.",
             "Đếm cả số táo còn lại và số táo Nếp đã lấy. Có đủ 9 quả không?"
           ],
-          "solution": "9 − 4 = 5; kiểm 5 + 4 = 9.",
+          "solution": "Trong 9 quả táo, Nếp lấy đi 4 quả nên còn 9 − 4 = 5 quả. Thử đặt lại 4 quả, em thấy 5 + 4 = 9 quả như ban đầu.",
           "after": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
           "tasks": [
             {
@@ -331,7 +331,7 @@ export const WORLD_CHAPTERS = {
             "Cứ đủ 10 que thì bó lại.",
             "Đếm số que chưa đủ để buộc thêm một bó."
           ],
-          "solution": "14 = 1 chục + 4 đơn vị.",
+          "solution": "Lấy 10 que trong 14 que để buộc thành một bó. Còn lại 14 − 10 = 4 que, chưa đủ bó tiếp. Vậy có 1 bó và 4 que lẻ.",
           "after": "An cầm bó que, còn Nếp đi tìm sỏi.",
           "tasks": [
             {
@@ -389,7 +389,7 @@ export const WORLD_CHAPTERS = {
             "8 còn thiếu 2 để thành 10.",
             "Lấy vài viên trong 5 viên để đủ 10 rồi đếm tiếp."
           ],
-          "solution": "Tách 5 = 2 + 3; 8 + 2 = 10, thêm 3 được 13.",
+          "solution": "An có 8 viên sỏi. Lấy 2 trong 5 viên của Nếp để ghép cho đủ 10 viên. Còn 3 viên nữa, nên cả hai có 10 + 3 = 13 viên sỏi.",
           "after": "Biển hết lung lay. Nếp mở túi táo mời các bạn.",
           "tasks": [
             {
@@ -440,7 +440,7 @@ export const WORLD_CHAPTERS = {
             "Tách 5 thành 3 và 2.",
             "Bớt 3 quả trước cho còn 10. Em còn phải bớt mấy quả nữa?"
           ],
-          "solution": "13 − 3 = 10, còn bớt 2 nên 13 − 5 = 8.",
+          "solution": "Tặng 3 quả trước, Nếp còn 10 quả. Để tặng đủ 5 quả, Nếp tặng thêm 2 quả. Trong túi còn 10 − 2 = 8 quả táo.",
           "after": "Biển đã đứng vững. Hai bạn chia nhau mang táo về nhà.",
           "tasks": [
             {
@@ -515,7 +515,7 @@ export const WORLD_CHAPTERS = {
             "Đọc chục trước, đơn vị sau.",
             "Trong số 47, chữ số nào đứng ở hàng chục?"
           ],
-          "solution": "47 = 4 chục + 7 đơn vị.",
+          "solution": "Đọc 47 là bốn mươi bảy. Bốn mươi là 4 chục. Bảy là 7 đơn vị. Em điền 4 vào ô chục và 7 vào ô đơn vị.",
           "after": "An gắn số lên biển. Nếp đẩy hai thùng lá tới.",
           "tasks": [
             {
@@ -573,7 +573,7 @@ export const WORLD_CHAPTERS = {
             "Cộng các chục với nhau, các đơn vị với nhau.",
             "Đếm riêng số lá lẻ rồi đếm số bó chục."
           ],
-          "solution": "4 + 5 = 9 đơn vị, 3 + 2 = 5 chục: tổng 59.",
+          "solution": "Gộp 4 lá lẻ với 5 lá lẻ được 9 lá. Gộp 3 chục với 2 chục được 5 chục. Vậy cả hai thùng có 59 chiếc lá.",
           "after": "Lá đã phủ kín gốc. An tìm dây buộc lá cờ lên cổng.",
           "tasks": [
             {
@@ -632,7 +632,7 @@ export const WORLD_CHAPTERS = {
             "Đọc số ở đầu dây khi đầu kia trùng vạch 0.",
             "Mỗi khoảng giữa hai vạch liên tiếp dài 1 cm."
           ],
-          "solution": "Điểm đầu ở 0, điểm cuối ở 7: dây dài 7 cm.",
+          "solution": "Từ vạch 0 đến vạch 1 là 1 cm. Đếm đến vạch 7 có 7 khoảng như vậy, nên sợi dây dài 7 cm.",
           "after": "Lá cờ đã bay trên cổng. Chỉ còn hẹn giờ tưới cây nữa thôi.",
           "tasks": [
             {
@@ -765,7 +765,7 @@ export const WORLD_CHAPTERS = {
             "Đừng bỏ số 0 giữa.",
             "Số này có 3 trăm, không có chục nào và còn 6 đơn vị."
           ],
-          "solution": "306 = 300 + 0 + 6. Hàng chục bằng 0 vẫn cần ghi.",
+          "solution": "Đọc 306 là ba trăm linh sáu. Số này có 3 trăm, 0 chục và 6 đơn vị. Viết cả số 0 ở giữa để giữ đúng hàng cho chữ số 3.",
           "after": "Nếp tìm đúng toa khi xe hàng vừa tới.",
           "tasks": [
             {
@@ -948,7 +948,7 @@ export const WORLD_CHAPTERS = {
             "Đếm mỗi toa là một nhóm.",
             "Cộng 2 cho mỗi toa, đủ 6 toa thì dừng."
           ],
-          "solution": "6 nhóm, mỗi nhóm 2: 6 × 2 = 12 ghế.",
+          "solution": "Mỗi toa cần 2 ghế. Đếm thêm 2 cho mỗi toa, em được 2, 4, 6, 8, 10, 12. Vậy 6 toa cần 12 ghế.",
           "after": "Khách đã có chỗ ngồi. Trời tối dần, Nếp đi bật đèn.",
           "tasks": [
             {
@@ -998,7 +998,7 @@ export const WORLD_CHAPTERS = {
             "Đếm cách 5 theo số toa.",
             "Hai toa có 10 đèn. Có mấy cặp toa như thế?"
           ],
-          "solution": "8 × 5 = 40 đèn; hai nhóm 5 có thể ghép thành 10.",
+          "solution": "Ghép mỗi hai toa thành một cặp. Mỗi cặp có 5 + 5 = 10 đèn. Có 4 cặp nên cả tàu có 4 × 10 = 40 đèn.",
           "after": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
           "tasks": [
             {
@@ -1073,7 +1073,7 @@ export const WORLD_CHAPTERS = {
             "Hai đội phải nhận bằng nhau.",
             "Nếu gộp phần của hai đội lại, em phải có đúng 12 chiếc bánh."
           ],
-          "solution": "12 : 2 = 6 bánh mỗi đội. Kiểm 2 × 6 = 12.",
+          "solution": "Chia đều 12 bánh cho 2 đội, mỗi đội được 12 : 2 = 6 bánh. Gộp lại thì 6 + 6 = 12 bánh, vừa đủ.",
           "after": "Ăn bánh xong, hai đội giúp Nếp đóng hộp quà.",
           "tasks": [
             {
@@ -1124,7 +1124,7 @@ export const WORLD_CHAPTERS = {
             "Tìm số nhóm 5 trong 35.",
             "Lấy số hộp em chọn nhân với 5. Có đủ 35 viên không?"
           ],
-          "solution": "35 : 5 = 7 hộp. Kiểm 7 × 5 = 35.",
+          "solution": "Mỗi hộp đựng 5 viên. Đếm xem có bao nhiêu nhóm 5 trong 35, ta lấy 35 : 5 = 7. Nếp dùng hết 7 hộp.",
           "after": "Bình cất các hộp bi rồi mở sổ kiểm vé.",
           "tasks": [
             {
@@ -1175,7 +1175,7 @@ export const WORLD_CHAPTERS = {
             "Dùng phép tính ngược.",
             "Điền số còn thiếu vào phép cộng □ + 17 = 42."
           ],
-          "solution": "Số hạng thiếu bằng tổng trừ số đã biết: 42 − 17 = 25.",
+          "solution": "Trong 42 vé cả ngày có 17 vé bán buổi chiều. Bớt 17 vé ấy đi, ta được 42 − 17 = 25 vé bán buổi sáng.",
           "after": "Đủ vé rồi! Bình ra xem đoạn ray mới.",
           "tasks": [
             {
@@ -1226,7 +1226,7 @@ export const WORLD_CHAPTERS = {
             "Đổi cùng đơn vị rồi cộng.",
             "Mỗi mét bằng 100 cm. Đổi đoạn dài hơn ra xăng-ti-mét trước."
           ],
-          "solution": "2 m = 200 cm; tổng 200 + 30 = 230 cm.",
+          "solution": "Mỗi mét có 100 cm nên 2 m là 200 cm. Cả hai đoạn ray đã cùng đơn vị, ta cộng 200 + 30 = 230 cm.",
           "after": "Đường ray đã nối xong. Nếp mang nước tới cho cả đội.",
           "tasks": [
             {
@@ -1277,7 +1277,7 @@ export const WORLD_CHAPTERS = {
             "Đây là dung tích, cùng đơn vị lít.",
             "Số lít đã dùng cộng với số lít còn lại phải bằng 5."
           ],
-          "solution": "5 − 2 = 3 lít. Không cộng số lít với số kg của các kiện hàng.",
+          "solution": "Trong can có 5 lít. Mỗi lần dùng 1 lít thì lượng nước bớt đi 1 lít. Dùng 2 lít, trong can còn 5 − 2 = 3 lít nước.",
           "after": "Hai đội đã nhận đủ bánh. Nếp cất can nước lên tàu để dùng dọc đường.",
           "tasks": [
             {
@@ -1351,7 +1351,7 @@ export const WORLD_CHAPTERS = {
             "Một giờ có 60 phút.",
             "Sau nửa giờ, kim phút đi được nửa vòng."
           ],
-          "solution": "8 giờ 15 phút + 30 phút = 8 giờ 45 phút.",
+          "solution": "Giữ kim giờ trong khoảng từ 8 đến 9. Sau 30 phút, kim phút đi nửa vòng từ số 3 đến số 9. Lúc đó là 8 giờ 45 phút.",
           "after": "Nếp treo đồng hồ cạnh chỗ gắn biển chỉ đường.",
           "tasks": [
             {
@@ -1408,7 +1408,7 @@ export const WORLD_CHAPTERS = {
             "Đếm các cạnh đi quanh ngoài.",
             "Đi một vòng quanh mỗi hình và đếm các cạnh."
           ],
-          "solution": "Chữ nhật là tứ giác có 4 cạnh; đường chéo không là cạnh đường bao.",
+          "solution": "Dùng ngón tay đi một vòng theo viền tấm biển. Hình chữ nhật có 4 cạnh thẳng. Đường chéo nằm bên trong nên em không đếm đường đó.",
           "after": "Mũi tên trên biển dẫn tới toa chở táo.",
           "tasks": [
             {
@@ -1467,7 +1467,7 @@ export const WORLD_CHAPTERS = {
             "Đọc chú giải trước khi đếm.",
             "Đếm thêm 2 mỗi lần em chỉ vào một hình."
           ],
-          "solution": "4 hình × 2 quả/hình = 8 quả.",
+          "solution": "Mỗi hình thay cho 2 quả táo. Bảng có 4 hình, nên số táo thật là 2 + 2 + 2 + 2 = 8 quả.",
           "after": "Bình đặt giỏ táo cạnh hộp thẻ trò chơi.",
           "tasks": [
             {
@@ -1601,7 +1601,7 @@ export const WORLD_CHAPTERS = {
             "Xem hàng trăm, không làm tròn từng chữ số.",
             "Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn."
           ],
-          "solution": "34.567 làm tròn đến nghìn là 35.000 vì hàng trăm là 5.",
+          "solution": "Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Ô hỏi số nghìn nên em nhập 35.",
           "after": "Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.",
           "tasks": [
             {
@@ -1652,7 +1652,7 @@ export const WORLD_CHAPTERS = {
             "Chia phép nhân thành phần quen thuộc.",
             "Có thể tính số kiện trên 5 xe rồi cộng số kiện trên 2 xe nữa."
           ],
-          "solution": "7 × 8 = 56; có thể tách 7 × (5 + 3) = 35 + 21.",
+          "solution": "Mỗi xe có 8 kiện. Tính 5 kiện mỗi xe trước được 7 × 5 = 35 kiện. Còn 3 kiện mỗi xe, tức 7 × 3 = 21 kiện. Tất cả là 35 + 21 = 56 kiện.",
           "after": "Các kiện đã vào kho. Bình lấy tem để gửi thư báo tin.",
           "tasks": [
             {
@@ -1702,7 +1702,7 @@ export const WORLD_CHAPTERS = {
             "Tách theo hàng rồi cộng.",
             "Tính riêng 4 lần 100, 4 lần 20 và 4 lần 3 rồi cộng lại."
           ],
-          "solution": "123 × 4 = 100 × 4 + 20 × 4 + 3 × 4 = 492.",
+          "solution": "Mỗi tập có 1 trăm, 2 chục và 3 con tem lẻ. Bốn tập có 400 + 80 + 12 = 492 con tem.",
           "after": "Tem đã đủ. Giờ đến lượt các bạn lên xe.",
           "tasks": [
             {
@@ -1756,7 +1756,7 @@ export const WORLD_CHAPTERS = {
             "Mọi bạn đều phải có chỗ ngồi.",
             "Nếu còn bạn chưa có chỗ thì phải thêm một xe, dù xe đó chưa đầy."
           ],
-          "solution": "29 : 4 = 7 dư 1; cần thêm 1 xe cho bạn còn lại, tổng 8 xe.",
+          "solution": "Xếp đủ 4 bạn mỗi xe thì 7 xe chỉ chở được 28 bạn. Bạn thứ 29 vẫn cần một chỗ, nên phải thêm 1 xe. Cần ít nhất 8 xe.",
           "after": "Chiếc xe cuối đã đón đủ người. Các đội tập trung nhận hàng.",
           "tasks": [
             {
@@ -1807,7 +1807,7 @@ export const WORLD_CHAPTERS = {
             "Ngoặc đổi cách nhóm phép tính.",
             "Trong phép tính 24 : (2 + 4), số trong ngoặc cho biết điều gì?"
           ],
-          "solution": "Tính ngoặc 2 + 4 = 6 trước, rồi 24 : 6 = 4.",
+          "solution": "Phải tính cả các đội ở bến và ở trại. Có 2 + 4 = 6 đội. Chia đều 24 kiện cho 6 đội, mỗi đội nhận 24 : 6 = 4 kiện.",
           "after": "Cả người và hàng đều đã có xe. Từng đội nhận phần việc của mình.",
           "tasks": [
             {
@@ -1885,7 +1885,7 @@ export const WORLD_CHAPTERS = {
             "Tìm giá một sổ trước.",
             "Chia số tiền cho 3 rồi nhân giá một quyển với 5."
           ],
-          "solution": "Một sổ 21 : 3 = 7 nghìn; 5 sổ 7 × 5 = 35 nghìn.",
+          "solution": "Ba quyển sổ giá như nhau nên một quyển giá 21 : 3 = 7 nghìn đồng. Mua 5 quyển hết 7 × 5 = 35 nghìn đồng.",
           "after": "An tìm thấy trong túi sổ một gói huy hiệu dành cho các đội.",
           "tasks": [
             {
@@ -1936,7 +1936,7 @@ export const WORLD_CHAPTERS = {
             "Mẫu số nói số phần bằng nhau.",
             "Chia đều 20 huy hiệu thành 4 nhóm rồi lấy một nhóm."
           ],
-          "solution": "Chia 20 thành 4 phần bằng nhau, mỗi phần 5 huy hiệu.",
+          "solution": "Một phần tư nghĩa là chia đều thành 4 phần rồi lấy 1 phần. Mỗi phần có 20 : 4 = 5 huy hiệu. Đội mang bản đồ nhận 5 huy hiệu.",
           "after": "Đội đeo huy hiệu dẫn mọi người đến khu cắm trại.",
           "tasks": [
             {
@@ -1987,7 +1987,7 @@ export const WORLD_CHAPTERS = {
             "Đi quanh đủ bốn cạnh.",
             "Có hai cạnh dài 6 m và hai cạnh dài 4 m."
           ],
-          "solution": "Chu vi = (6 + 4) × 2 = 20 m.",
+          "solution": "Dây rào đi dọc hai cạnh dài và hai cạnh rộng. Cộng bốn cạnh được 6 + 4 + 6 + 4 = 20 m dây.",
           "after": "Hàng rào đã xong. Bình xách những tấm thảm vào lều.",
           "tasks": [
             {
@@ -2038,12 +2038,12 @@ export const WORLD_CHAPTERS = {
             "Đếm hàng nhân số ô mỗi hàng.",
             "Xếp 3 hàng, mỗi hàng có số tấm bằng chiều dài tính theo mét."
           ],
-          "solution": "8 hàng theo chiều dài, 3 theo chiều rộng: 8 × 3 = 24 m².",
+          "solution": "Xếp 8 tấm thảm vuông thành một hàng dọc theo chiều dài. Cần 3 hàng như thế để phủ hết chiều rộng. Số thảm cần dùng là 8 × 3 = 24 tấm.",
           "after": "Lều đã sẵn sàng. An cân kiện hàng còn lại ở cửa lều.",
           "tasks": [
             {
               "kind": "world-rectangle",
-              "prompt": "Sàn lều hình chữ nhật dài 8 m, rộng 3 m. Cần bao nhiêu tấm thảm, mỗi tấm rộng 1 m², để phủ kín sàn?",
+              "prompt": "Sàn lều hình chữ nhật dài 8 m, rộng 3 m. Cần bao nhiêu tấm thảm hình vuông cạnh 1 m để phủ kín sàn mà không chồng lên nhau?",
               "fields": [
                 {
                   "key": "n",
@@ -2089,7 +2089,7 @@ export const WORLD_CHAPTERS = {
             "Không đổi 50 g thành 500 g.",
             "Đổi 2 kg ra gam rồi cộng thêm 50 g."
           ],
-          "solution": "2 kg = 2.000 g; thêm 50 g thành 2.050 g.",
+          "solution": "Mỗi ki-lô-gam bằng 1.000 g. Đổi 2 kg thành 2.000 g rồi cộng thêm 50 g. Trên nhãn cần ghi 2.050 g.",
           "after": "Thảm đã trải kín sàn lều, kiện hàng cuối cũng đã có nhãn mới.",
           "tasks": [
             {
@@ -2163,7 +2163,7 @@ export const WORLD_CHAPTERS = {
             "Đổi qua giờ tròn khi phút đủ 60.",
             "Từ 8 giờ 45 phút đến 9 giờ là bao lâu? Sau đó còn đi mấy phút nữa?"
           ],
-          "solution": "15 phút tới 9 giờ, thêm 15 phút thành 9:15.",
+          "solution": "Từ 8 giờ 45 phút đến 9 giờ là 15 phút. Xe đi 30 phút nên còn đi thêm 15 phút nữa. Xe tới trạm lúc 9 giờ 15 phút.",
           "after": "Đúng lúc cả đoàn dừng xe ăn trưa, Bình mở túi tiền.",
           "tasks": [
             {
@@ -2220,7 +2220,7 @@ export const WORLD_CHAPTERS = {
             "Tính tiền mua trước rồi trừ.",
             "Trừ giá của cả 3 suất khỏi số tiền ban đầu."
           ],
-          "solution": "Mua hết 3 × 8 = 24 nghìn, còn 50 − 24 = 26 nghìn.",
+          "solution": "Ba suất ăn hết 3 × 8 = 24 nghìn đồng. Lấy số tiền mang theo trừ số đã trả, An còn 50 − 24 = 26 nghìn đồng.",
           "after": "Gấp sổ chi tiêu lại, An giúp Bình kiểm tra bản vẽ lều.",
           "tasks": [
             {
@@ -2273,7 +2273,7 @@ export const WORLD_CHAPTERS = {
             "Góc vuông bằng một phần tư vòng.",
             "Một vòng tròn có 360°. Chia đều một vòng thành 4 góc."
           ],
-          "solution": "Góc vuông có số đo 90°. Đặt đỉnh và một cạnh êke trùng hai cạnh cần kiểm.",
+          "solution": "Đặt đỉnh góc vuông của êke vào đỉnh góc cần đo. Cho một cạnh của góc vuông trùng với một cạnh của góc trên hình. Khi hai cạnh còn lại cũng trùng nhau, góc trên hình bằng 90°.",
           "after": "Bản vẽ đã khớp. Ngoài sân, ba nhóm mang chai về điểm tập kết.",
           "tasks": [
             {
@@ -2322,7 +2322,7 @@ export const WORLD_CHAPTERS = {
             "Đọc số trên từng cột.",
             "Cộng số chai của ba nhóm. Sau đó lấy số chai nhóm cuối trừ số chai nhóm đầu."
           ],
-          "solution": "Tổng 8 + 10 + 12 = 30; nhóm cuối hơn nhóm đầu 12 − 8 = 4.",
+          "solution": "Cộng cả 3 nhóm được 8 + 10 + 12 = 30 chai. Để tìm số chai nhiều hơn, chỉ so nhóm cuối với nhóm đầu. Hiệu là 12 − 8 = 4 chai.",
           "after": "Chú đưa thư nhận được tin báo. Bản đồ đã tới trại, kèm một trang nhật ký cho đoàn sau.",
           "tasks": [
             {
@@ -2410,7 +2410,7 @@ export const WORLD_CHAPTERS = {
             "Số dư không được lớn hơn hoặc bằng số chia.",
             "Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư."
           ],
-          "solution": "58 = 7 × 8 + 2, số dư 2 nhỏ hơn số chia 7.",
+          "solution": "Tám thùng đầy chứa 8 × 7 = 56 món. Còn 58 − 56 = 2 món, chưa đủ xếp đầy thùng thứ chín. Vậy có 8 thùng đầy và dư 2 món.",
           "after": "Nếp đánh dấu thùng cuối rồi đọc mã kho.",
           "tasks": [
             {
@@ -2468,7 +2468,7 @@ export const WORLD_CHAPTERS = {
             "Đếm hàng từ phải sang trái.",
             "Đếm từ hàng đơn vị đến vị trí của chữ số 3 rồi nhân 3 với giá trị một đơn vị của hàng đó."
           ],
-          "solution": "Chữ số 3 ở hàng chục nghìn, có giá trị 30.000.",
+          "solution": "Đếm từ bên phải, chữ số 3 đứng ở vị trí thứ năm, tức hàng chục nghìn. Giá trị của chữ số ấy là 3 × 10.000 = 30.000.",
           "after": "Cửa kho mở ra, để lộ bảng điều khiển máy nâng.",
           "tasks": [
             {
@@ -2621,7 +2621,7 @@ export const WORLD_CHAPTERS = {
             "Giữ nguyên 35 kg sau khi đổi tấn.",
             "Đổi mỗi tấn thành 1.000 kg rồi cộng thêm 35 kg."
           ],
-          "solution": "1 tấn = 1.000 kg; 2 tấn 35 kg = 2.035 kg.",
+          "solution": "Đổi 2 tấn thành 2 × 1.000 = 2.000 kg. Phần 35 kg đã đúng đơn vị, ta cộng thêm một lần. Cân chỉ 2.035 kg.",
           "after": "Góc buồm đã mở, kiện hàng đầu tiên cũng vừa lên tàu.",
           "tasks": [
             {
@@ -2749,7 +2749,7 @@ export const WORLD_CHAPTERS = {
             "Tách 36 thành 30 và 6.",
             "Tính số món trong 30 kiện và 6 kiện rồi cộng lại."
           ],
-          "solution": "24 × 36 = 24 × 30 + 24 × 6 = 720 + 144 = 864.",
+          "solution": "Tách 36 kiện thành 30 kiện và 6 kiện. Hai nhóm có 24 × 30 = 720 món và 24 × 6 = 144 món. Cả bến nhận 720 + 144 = 864 món.",
           "after": "An lấy các thùng rỗng ra để chia hàng.",
           "tasks": [
             {
@@ -2800,7 +2800,7 @@ export const WORLD_CHAPTERS = {
             "Ước lượng 864 gần 24 × 36.",
             "Nhân số món trong mỗi thùng với 24 rồi so với 864. Nếu chia hết, ghi số dư là 0."
           ],
-          "solution": "864 : 24 = 36, dư 0; kiểm 24 × 36 = 864.",
+          "solution": "Xếp 30 món vào mỗi thùng trước thì dùng 24 × 30 = 720 món. Còn 144 món, mỗi thùng thêm 144 : 24 = 6 món. Mỗi thùng có 36 món và không còn dư.",
           "after": "Máy đóng thùng chạy xong, Nếp mang ba giỏ quả tới.",
           "tasks": [
             {
@@ -2858,7 +2858,7 @@ export const WORLD_CHAPTERS = {
             "Tổng chia số giỏ, không lấy trung bình hai đầu nếu chưa kiểm.",
             "Tổng số quả giữ nguyên dù ta chuyển quả giữa các giỏ."
           ],
-          "solution": "Tổng 36 quả; chia đều 3 giỏ thì mỗi giỏ 12 quả.",
+          "solution": "Gộp ba giỏ được 8 + 12 + 16 = 36 quả. Chia lại thành 3 phần bằng nhau, mỗi giỏ có 36 : 3 = 12 quả.",
           "after": "Mỗi đội nhận một giỏ rồi cùng ghé quầy bán hộp.",
           "tasks": [
             {
@@ -2912,7 +2912,7 @@ export const WORLD_CHAPTERS = {
             "Rút về một hộp trước.",
             "Tính giá một hộp trước, sau đó nhân với số hộp cần mua."
           ],
-          "solution": "Một hộp 28 : 4 = 7 nghìn; 7 hộp giá 49 nghìn.",
+          "solution": "Tìm giá một hộp trước. Mỗi hộp giá 28 : 4 = 7 nghìn đồng. Vậy 7 hộp giá 7 × 7 = 49 nghìn đồng.",
           "after": "Những hộp linh kiện cuối cùng đã được xếp gọn bên cạnh máy nâng.",
           "tasks": [
             {
@@ -2987,7 +2987,7 @@ export const WORLD_CHAPTERS = {
             "Đổi diện tích dùng hệ số 100 mỗi bậc.",
             "Một hình vuông cạnh 1 m gồm 10 hàng, mỗi hàng 10 ô vuông cạnh 1 dm."
           ],
-          "solution": "1 m² = 100 dm² nên 3 m² = 300 dm².",
+          "solution": "Hình vuông cạnh 1 m có mỗi cạnh dài 10 dm. Bên trong có 10 × 10 = 100 ô vuông diện tích 1 dm². Vậy 3 m² bằng 3 × 100 = 300 dm².",
           "after": "Nếp trải vải dọc theo hai thanh của khung.",
           "tasks": [
             {
@@ -3100,7 +3100,7 @@ export const WORLD_CHAPTERS = {
             "Hai đường chéo khác với hai cạnh.",
             "Hình thoi chiếm một nửa hình chữ nhật có hai kích thước bằng hai đường chéo ấy."
           ],
-          "solution": "Diện tích hình thoi = 6 × 8 : 2 = 24 m².",
+          "solution": "Diện tích hình thoi bằng nửa tích hai đường chéo. Nhân 6 với 8 rồi chia đôi, ta được 6 × 8 : 2 = 24 m² vải.",
           "after": "Vải đã cắt xong. Ba bến lần lượt báo số kiện gửi đến.",
           "tasks": [
             {
@@ -3150,7 +3150,7 @@ export const WORLD_CHAPTERS = {
             "Đọc đơn vị kiện ở các cột.",
             "Để tìm chênh lệch, lấy số lớn nhất trừ số nhỏ nhất trong ba số đã cho."
           ],
-          "solution": "Tổng 45; lớn nhất 18, nhỏ nhất 12, chênh 6.",
+          "solution": "Ba bến nhận tất cả 12 + 18 + 15 = 45 kiện. Bến nhận nhiều nhất có 18 kiện, ít nhất có 12 kiện. Hai bến chênh nhau 18 − 12 = 6 kiện.",
           "after": "Mảnh vải hình thoi vừa khít khung. Từ ba bến, các kiện hàng cũng đã về đủ.",
           "tasks": [
             {
@@ -3235,7 +3235,7 @@ export const WORLD_CHAPTERS = {
             "Mẫu đếm toàn bộ số phần; tử đếm số phần lấy.",
             "Mẫu số đếm tất cả các phần bằng nhau. Tử số đếm các phần được tô."
           ],
-          "solution": "Có 8 phần bằng nhau, lấy 3 phần: phân số 3/8.",
+          "solution": "Mẫu số 8 cho biết dải giấy được chia thành 8 phần bằng nhau. Tử số 3 cho biết đã tô 3 phần. Phần đã tô là 3/8 dải giấy.",
           "after": "Bình ghép dải giấy với một dải có vạch chia khác.",
           "tasks": [
             {
@@ -3293,7 +3293,7 @@ export const WORLD_CHAPTERS = {
             "Một phần tư bằng hai phần tám.",
             "Từ 4 phần thành 8 phần, mỗi phần cũ được tách thành mấy phần mới?"
           ],
-          "solution": "Nhân cả tử và mẫu của 3/4 với 2 được 6/8.",
+          "solution": "Chia đôi mỗi phần tư, cả dải có 8 phần bằng nhau. Ba phần tư ban đầu trở thành 3 × 2 = 6 phần tám. Em điền 6.",
           "after": "Các vạch đã trùng nhau. An quay sang xem hai bình nước.",
           "tasks": [
             {
@@ -3343,7 +3343,7 @@ export const WORLD_CHAPTERS = {
             "Các phần đang cùng kích thước.",
             "Mỗi phần tám lớn như nhau. Chỉ cần so số phần ở hai bình."
           ],
-          "solution": "Cùng mẫu 8, tử 3 < 5 nên 3/8 < 5/8.",
+          "solution": "Hai bình cùng dung tích và đều được chia thành 8 phần bằng nhau. Lấy 3 phần thì ít hơn lấy 5 phần, nên 3/8 < 5/8.",
           "after": "Nếp đặt bình đã chọn cạnh hai phần nước dự trữ.",
           "tasks": [
             {
@@ -3399,7 +3399,7 @@ export const WORLD_CHAPTERS = {
             "Không cộng hai mẫu.",
             "Mỗi phần vẫn bằng 1/7 bình. Hãy cộng số phần đã có và số phần mới rót."
           ],
-          "solution": "Cộng tử, giữ mẫu: 2/7 + 3/7 = 5/7.",
+          "solution": "Mỗi phần vẫn là một phần bảy của bình. Có 2 phần, rót thêm 3 phần được 5 phần. Vậy 2/7 + 3/7 = 5/7 bình.",
           "after": "Các vạch trên bản đồ nối liền nhau. Đường đến hải đăng đã hiện ra.",
           "tasks": [
             {
@@ -3473,7 +3473,7 @@ export const WORLD_CHAPTERS = {
             "Nhân tử với tử, mẫu với mẫu rồi rút gọn.",
             "Chia phần 2/3 thành 4 phần bằng nhau rồi lấy 3 phần."
           ],
-          "solution": "3/4 × 2/3 = 6/12 = 1/2.",
+          "solution": "Chia bản đồ thành 3 phần bằng nhau rồi chia mỗi phần thành 4 ô. Biển chiếm 2 trong 3 phần, tức 8 trong 12 ô. Lấy 3/4 của 8 ô là 6 ô, bằng 6/12 = 1/2 bản đồ.",
           "after": "Đã thấy vị trí hải đăng. Cả nhóm chuẩn bị nước cho hành trình.",
           "tasks": [
             {
@@ -3531,7 +3531,7 @@ export const WORLD_CHAPTERS = {
             "Chia phân số bằng nhân nghịch đảo số chia khác 0.",
             "Chia lượng nước đang có cho dung tích một ca, cùng tính theo bình."
           ],
-          "solution": "3/4 : 1/2 = 3/4 × 2/1 = 3/2. Thương có thể lớn hơn 1.",
+          "solution": "Một ca đầy chứa 1/2 bình, tức 2/4 bình. Rót một ca xong còn 1/4 bình, vừa đủ nửa ca nữa. Tổng cộng được 1 ca rưỡi, viết là 3/2 ca.",
           "after": "An cất ca vào túi. Nếp kiểm tra bể nước trên tàu.",
           "tasks": [
             {
@@ -3588,7 +3588,7 @@ export const WORLD_CHAPTERS = {
             "Lần hai lấy một phần tư của lượng còn lại, không phải ban đầu.",
             "Sau lần đầu, trừ lượng đã dùng khỏi 24 lít rồi mới tính một phần tư."
           ],
-          "solution": "Lần đầu dùng 8, còn 16. Lần hai dùng 16 : 4 = 4, còn 12 lít.",
+          "solution": "Lần đầu dùng 24 : 3 = 8 lít, còn 24 − 8 = 16 lít. Lần sau chỉ tính trên 16 lít còn lại nên dùng 16 : 4 = 4 lít. Bể còn 16 − 4 = 12 lít.",
           "after": "Tàu đã tới chân tháp. Bình bật máy thử đèn.",
           "tasks": [
             {
@@ -3638,7 +3638,7 @@ export const WORLD_CHAPTERS = {
             "Mẫu là tổng lượt, không phải số lượt màu khác.",
             "Lấy số lần thấy đèn xanh làm tử số, tổng số lần thử làm mẫu số. Rút gọn cả hai cùng một số."
           ],
-          "solution": "12/20 = 3/5 số lượt đã quan sát. Không thể từ đây khẳng định màu lượt tới.",
+          "solution": "Có 12 lần sáng xanh trong 20 lần thử. Chia cả tử và mẫu của 12/20 cho 4 được 3/5. Tỉ số này mô tả các lần đã thử, chưa cho biết màu ở lần sau.",
           "after": "Đèn xanh lóe lên trên sa bàn. Nếp đặt bản đồ đã ghép bên cạnh nhật ký thử đèn.",
           "tasks": [
             {
@@ -3726,7 +3726,7 @@ export const WORLD_CHAPTERS = {
             "Đưa về cùng mẫu trước khi cộng.",
             "Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả."
           ],
-          "solution": "−2/3 + 1/6 = −4/6 + 1/6 = −3/6 = −1/2.",
+          "solution": "Đổi −2/3 thành −4/6 để cả hai thay đổi cùng mẫu. Tổng là (−4 + 1)/6 = −3/6. Chia cả tử và mẫu cho 3 được −1/2, tức mức pin giảm nửa đơn vị.",
           "after": "Pin đủ để bật đèn soi ô vuông trên bàn thiết kế.",
           "tasks": [
             {
@@ -3784,7 +3784,7 @@ export const WORLD_CHAPTERS = {
             "Tìm số không âm có bình phương bằng 49.",
             "Tìm số dương mà khi nhân với chính nó em được 49."
           ],
-          "solution": "Cạnh không âm bằng √49 = 7 cm. Căn bậc hai số học không là ±7.",
+          "solution": "Diện tích hình vuông bằng cạnh nhân với chính nó. Vì 7 × 7 = 49 và độ dài phải dương, cạnh của ô vuông là 7 cm.",
           "after": "Thước đã đặt đúng. Trên thước xuất hiện một tín hiệu bên trái số 0.",
           "tasks": [
             {
@@ -3835,7 +3835,7 @@ export const WORLD_CHAPTERS = {
             "Khoảng cách không mang dấu hướng.",
             "Khoảng cách giữa hai điểm được tính bằng giá trị tuyệt đối của hiệu hai tọa độ."
           ],
-          "solution": "Khoảng cách bằng |−7| = 7, luôn không âm.",
+          "solution": "Trên trục số, đi từ −7 đến 0 mất 7 bước, mỗi bước một đơn vị. Dấu trừ cho biết vị trí ở bên trái. Khoảng cách là |−7| = 7 đơn vị.",
           "after": "Đội khảo sát tìm thấy túi mẫu ngay tại điểm phát tín hiệu.",
           "tasks": [
             {
@@ -3885,7 +3885,7 @@ export const WORLD_CHAPTERS = {
             "Tỉ số hai đội khác tỉ số một đội với tổng.",
             "Tính số mẫu trong một phần bằng cách chia 40 cho tổng 2 + 3."
           ],
-          "solution": "Tổng 5 phần, mỗi phần 8. Hai đội có 16 và 24 mẫu.",
+          "solution": "Chia 40 mẫu thành 2 + 3 = 5 phần bằng nhau. Mỗi phần có 40 : 5 = 8 mẫu. Đội A nhận 2 × 8 = 16 mẫu, đội B nhận 3 × 8 = 24 mẫu.",
           "after": "Hai đội đã nhận mẫu. Bình xem lại lịch trực vì có người xin nghỉ.",
           "tasks": [
             {
@@ -3946,7 +3946,7 @@ export const WORLD_CHAPTERS = {
             "Số người và thời gian tỉ lệ nghịch nếu công việc và năng suất giữ nguyên.",
             "Tổng số ngày công không đổi. Hãy chia 12 × 6 cho số người hiện có."
           ],
-          "solution": "Khối lượng cố định: 12 × 6 = 72 người-ngày. 8 người cần 72 : 8 = 9 ngày.",
+          "solution": "Mỗi người làm một ngày được tính là một ngày công. Việc này cần 12 × 6 = 72 ngày công. Với cùng năng suất, 8 người cần 72 : 8 = 9 ngày.",
           "after": "Đèn báo pin đã sáng. Mỗi đội nhận đủ mẫu và biết mình có bao nhiêu ngày làm việc.",
           "tasks": [
             {
@@ -4021,7 +4021,7 @@ export const WORLD_CHAPTERS = {
             "Thay cùng một giá trị x vào mọi chỗ.",
             "Thay cả hai chữ x bằng 3 rồi thực hiện phép bình phương trước."
           ],
-          "solution": "P(3) = 18 − 9 + 1 = 10.",
+          "solution": "Thay cả hai chữ x trong đa thức bằng 3. Tính bình phương trước, ta được P(3) = 2 × 9 − 3 × 3 + 1 = 18 − 9 + 1 = 10.",
           "after": "Thanh đầu tiên ra khỏi máy. Rêu căn nó song song với thanh thứ hai.",
           "tasks": [
             {
@@ -4078,7 +4078,7 @@ export const WORLD_CHAPTERS = {
             "Điều kiện song song là cần thiết.",
             "Tìm hai góc ở cùng vị trí tại hai giao điểm. Số đo của chúng có quan hệ gì?"
           ],
-          "solution": "Hai góc đồng vị bằng nhau khi hai đường thẳng song song: 65°.",
+          "solution": "Hai góc đồng vị nằm ở cùng vị trí tại hai giao điểm. Vì hai đường bị cắt song song nên hai góc ấy bằng nhau. Góc cần tìm cũng bằng 65°.",
           "after": "Hai thanh ray đã thẳng hàng. An đưa lên hai khung tam giác.",
           "tasks": [
             {
@@ -4128,12 +4128,12 @@ export const WORLD_CHAPTERS = {
             "Đối chiếu đủ ba cặp cạnh.",
             "Em đã biết độ dài của cả ba cặp cạnh tương ứng."
           ],
-          "solution": "Ba cặp cạnh tương ứng bằng nhau bảo đảm hai tam giác bằng nhau theo c.c.c. Một cạnh hay một góc riêng lẻ chưa đủ.",
+          "solution": "Ba cặp cạnh tương ứng bằng nhau bảo đảm hai tam giác bằng nhau theo c.c.c. Ở đây, c.c.c. là viết tắt của cạnh, cạnh, cạnh.",
           "after": "Hai khung đã khớp. Còn phải chỉnh góc ở chân mái.",
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Cả hai khung tam giác đều có ba cạnh dài 3, 4 và 5 đơn vị. Dùng trường hợp nào để kết luận hai tam giác bằng nhau từ các số đo này?",
+              "prompt": "Mỗi khung có dạng một tam giác với các cạnh dài 3, 4 và 5 đơn vị. Dùng trường hợp nào để kết luận hai tam giác bằng nhau từ các số đo này?",
               "fields": [
                 {
                   "key": "n",
@@ -4188,7 +4188,7 @@ export const WORLD_CHAPTERS = {
             "Dùng tổng ba góc và hai góc đáy bằng nhau.",
             "Trừ góc ở đỉnh khỏi 180° rồi chia đều phần còn lại cho hai góc đáy."
           ],
-          "solution": "Hai góc đáy bằng nhau, tổng 180 − 40 = 140°, mỗi góc 70°.",
+          "solution": "Hai góc ở đáy có tổng là 180° − 40° = 140°. Tam giác cân tại A nên hai góc ấy bằng nhau. Mỗi góc bằng 140° : 2 = 70°.",
           "after": "Hai giá đỡ khớp nhau. Rêu đặt máy đo lên khung, hướng về phía kho.",
           "tasks": [
             {
@@ -4262,7 +4262,7 @@ export const WORLD_CHAPTERS = {
             "Bất đẳng thức là nghiêm; 8 tạo hình suy biến.",
             "Nếu cạnh thứ ba bằng tổng hai cạnh kia thì cả ba cùng nằm trên một đường thẳng."
           ],
-          "solution": "Bất đẳng thức tam giác: 2 < cạnh thứ ba < 8. Số nguyên lớn nhất là 7.",
+          "solution": "Cạnh thứ ba phải lớn hơn hiệu 5 − 3 = 2 và nhỏ hơn tổng 5 + 3 = 8. Nếu dài đúng 8 thì ba thanh nằm thẳng hàng. Số nguyên lớn nhất thỏa mãn là 7.",
           "after": "Khung đã chắc. Bình đưa thước vào đo kho vật tư.",
           "tasks": [
             {
@@ -4315,7 +4315,7 @@ export const WORLD_CHAPTERS = {
             "Đổi cùng đơn vị trước khi nhân.",
             "Tính diện tích sàn kho rồi nhân với chiều cao."
           ],
-          "solution": "Thể tích hộp = dài × rộng × cao = 60 m³.",
+          "solution": "Sàn kho có diện tích 5 × 4 = 20 m². Chiều cao 3 m nên thể tích kho bằng diện tích sàn nhân chiều cao, tức 20 × 3 = 60 m³.",
           "after": "Rêu mở sổ nhận mẫu từ ba trạm.",
           "tasks": [
             {
@@ -4369,7 +4369,7 @@ export const WORLD_CHAPTERS = {
             "Phân biệt số liệu thiếu với số 0.",
             "Tổng dùng số liệu cả ba trạm. Độ chênh chỉ dùng số liệu hai trạm đầu."
           ],
-          "solution": "Tổng 45, chênh 18 − 12 = 6 mẫu.",
+          "solution": "Ba trạm gửi 12 + 18 + 15 = 45 mẫu. So riêng hai trạm đầu, trạm thứ hai gửi nhiều hơn trạm thứ nhất 18 − 12 = 6 mẫu.",
           "after": "Các túi mẫu đã vào kho. An lấy thẻ ra để chọn lượt kiểm tra.",
           "tasks": [
             {
@@ -4430,7 +4430,7 @@ export const WORLD_CHAPTERS = {
             "Đếm kết quả thuận lợi và toàn bộ kết quả.",
             "Đếm các số chia hết cho 2 rồi chia cho tổng số thẻ."
           ],
-          "solution": "Ba thẻ chẵn 2,4,6 trong sáu thẻ đồng khả năng: 3/6 = 1/2.",
+          "solution": "Mỗi thẻ có cùng cơ hội được rút. Trong 6 thẻ có 3 thẻ mang số chẵn là 2, 4 và 6. Xác suất cần tìm bằng 3/6 = 1/2.",
           "after": "Trạm đã hoạt động. Rêu cất thẻ rút mẫu cùng bản ghi số liệu vào ngăn kéo cho ca sau.",
           "tasks": [
             {
@@ -4518,7 +4518,7 @@ export const WORLD_CHAPTERS = {
             "Cùng phần biến mới gộp hệ số.",
             "Hai đơn thức có cùng phần biến nên em chỉ cộng các hệ số."
           ],
-          "solution": "Hai đơn thức đồng dạng: cộng hệ số 2 + 3 = 5, giữ x²y.",
+          "solution": "Cả hai hạng tử đều có phần biến x²y. Cộng hai hệ số, ta có (2 + 3)x²y = 5x²y. Ô hỏi hệ số nên em nhập 5.",
           "after": "Rêu ghép hai nhãn thành một rồi mở bản vẽ tấm nền vuông.",
           "tasks": [
             {
@@ -4571,7 +4571,7 @@ export const WORLD_CHAPTERS = {
             "Có hai hình chữ nhật 3x, không chỉ một.",
             "Hai hình chữ nhật kích thước x và 3 tạo thành hạng tử chứa x."
           ],
-          "solution": "(x + 3)² = x² + 2 × 3 × x + 3² = x² + 6x + 9.",
+          "solution": "Nhân (x + 3) với chính nó, ta được x² + 3x + 3x + 9 = x² + 6x + 9. So với x² + bx + c, ta có b = 6 và c = 9.",
           "after": "Tấm nền đã đủ diện tích. An lấy khuôn cắt hai thanh nẹp.",
           "tasks": [
             {
@@ -4629,7 +4629,7 @@ export const WORLD_CHAPTERS = {
             "Nhận hiệu hai bình phương.",
             "Trong hiệu hai bình phương, a² bằng số bị trừ khỏi x²."
           ],
-          "solution": "x² − 9 = x² − 3² = (x − 3)(x + 3).",
+          "solution": "Viết 9 thành 3² để nhận ra hiệu hai bình phương. Ta có x² − 3² = (x − 3)(x + 3). Vì đề yêu cầu a dương nên a = 3.",
           "after": "Bình gắn nhãn lên thanh nẹp rồi tra bảng tỉ lệ.",
           "tasks": [
             {
@@ -4679,7 +4679,7 @@ export const WORLD_CHAPTERS = {
             "Kiểm mẫu trước khi rút gọn.",
             "Tìm nghiệm của x − 1 = 0 trước khi khử nhân tử chung."
           ],
-          "solution": "x²−1=(x−1)(x+1); với x≠1, rút gọn được x+1. Rút gọn không xóa điều kiện gốc.",
+          "solution": "Mẫu x − 1 bằng 0 khi x = 1 nên phải loại giá trị này. Với x khác 1, chia (x − 1)(x + 1) cho x − 1 được x + 1. Vậy k = 1 và vẫn phải loại x = 1.",
           "after": "Bảng tỉ lệ đã rõ. Đến lượt kiểm tra cân linh kiện.",
           "tasks": [
             {
@@ -4739,7 +4739,7 @@ export const WORLD_CHAPTERS = {
             "Bớt 5 ở hai vế rồi chia 3.",
             "Bớt 5 ở hai vế rồi chia cả hai vế cho 3."
           ],
-          "solution": "3x = 12 nên x = 4; kiểm 3×4+5=17.",
+          "solution": "Bớt 5 ở cả hai bên cân, ta có 3x = 17 − 5 = 12. Chia đều hai bên cho 3 được x = 4. Thử lại, 3 × 4 + 5 = 17.",
           "after": "Từng linh kiện đã có nhãn. Chiếc cân báo hai bên vừa bằng nhau.",
           "tasks": [
             {
@@ -4815,7 +4815,7 @@ export const WORLD_CHAPTERS = {
             "Tách phí chung khỏi tiền vé.",
             "Trừ phí chung khỏi tổng tiền trước khi chia cho giá một vé."
           ],
-          "solution": "12x+5=53, x=4. Số vé nguyên và không âm, hợp bối cảnh.",
+          "solution": "Trừ phí chung một lần, tiền mua vé là 53 − 5 = 48 nghìn đồng. Mỗi vé giá 12 nghìn đồng nên cả nhóm mua 48 : 12 = 4 vé.",
           "after": "Khách lên cầu. An đánh dấu hai điểm đầu tuyến trên bản đồ.",
           "tasks": [
             {
@@ -4866,7 +4866,7 @@ export const WORLD_CHAPTERS = {
             "Đọc tung độ gốc, rồi lấy độ tăng y chia độ tăng x.",
             "Thay x = 0 để tìm b. Dùng điểm còn lại để tìm m."
           ],
-          "solution": "Tại x=0 có b=1. Từ hai điểm, m=(5−1)/(2−0)=2. Đường là y=2x+1.",
+          "solution": "Thay (0; 1) vào y = mx + b được b = 1. Thay (2; 5) vào, ta có 5 = 2m + 1 nên m = 2. Đường thẳng cần tìm là y = 2x + 1.",
           "after": "Đường tim cầu đã khớp. Rêu mang dây tới viền tấm nền.",
           "tasks": [
             {
@@ -4929,7 +4929,7 @@ export const WORLD_CHAPTERS = {
             "Đi theo đường bao, không theo đường chéo.",
             "Mỗi cạnh đều có một cạnh đối diện dài bằng nó."
           ],
-          "solution": "Hai cặp cạnh đối bằng nhau: chu vi 2×(6+4)=20 m.",
+          "solution": "Hai cạnh đối của hình bình hành bằng nhau. Đi trọn một vòng tấm nền, em đi qua hai cạnh dài 6 m và hai cạnh dài 4 m. Chu vi là 2 × (6 + 4) = 20 m.",
           "after": "Dây viền đã cắt xong. Bên cạnh còn một tấm biển cần sơn.",
           "tasks": [
             {
@@ -4980,7 +4980,7 @@ export const WORLD_CHAPTERS = {
             "Không nhầm đại lượng đo mặt với đường bao.",
             "Nhân hai kích thước để tính diện tích. Cộng độ dài bốn cạnh để tính chu vi."
           ],
-          "solution": "Diện tích 8×3=24 m²; chu vi 2×(8+3)=22 m.",
+          "solution": "Sơn cả mặt biển nên tính diện tích 8 × 3 = 24 m². Dây chỉ chạy quanh mép nên tính chu vi 2 × (8 + 3) = 22 m.",
           "after": "Biển được treo ở lối lên cầu. Bình đo nốt thanh chống xiên.",
           "tasks": [
             {
@@ -5039,7 +5039,7 @@ export const WORLD_CHAPTERS = {
             "Chỉ dùng Pythagore khi đã có góc vuông.",
             "Cộng bình phương hai cạnh góc vuông rồi lấy căn bậc hai của tổng."
           ],
-          "solution": "Theo Pythagore, cạnh huyền²=9+16=25, cạnh huyền=5 m.",
+          "solution": "Theo định lí Pythagore, bình phương cạnh huyền là 3² + 4² = 25. Lấy căn bậc hai số học, em được cạnh huyền dài 5 m.",
           "after": "Tuyến cầu đã nối hai bờ. Tấm nền cuối cùng vừa khít khoảng trống.",
           "tasks": [
             {
@@ -5117,7 +5117,7 @@ export const WORLD_CHAPTERS = {
             "Cả hai đầu thanh phải là trung điểm.",
             "Đường trung bình của tam giác bằng một nửa cạnh song song với nó."
           ],
-          "solution": "Đường trung bình song song đáy và bằng nửa đáy: 5 m.",
+          "solution": "Đoạn nối trung điểm hai cạnh của tam giác là đường trung bình. Độ dài của đoạn này bằng một nửa độ dài đáy, tức 10 : 2 = 5 m.",
           "after": "Giằng đã lắp xong. An đặt bản vẽ nhỏ cạnh cánh buồm thật.",
           "tasks": [
             {
@@ -5167,7 +5167,7 @@ export const WORLD_CHAPTERS = {
             "Dùng cùng một tỉ số cho các cạnh tương ứng.",
             "Dùng cùng tỉ số phóng to 6 : 3 cho cả hai cặp cạnh."
           ],
-          "solution": "Tỉ số phóng lớn 6/3=2; cạnh tương ứng 4×2=8.",
+          "solution": "Từ hình nhỏ sang hình lớn, cạnh 3 tăng lên 6 nên mọi cạnh tương ứng đều gấp 6 : 3 = 2 lần. Cạnh cần tìm dài 4 × 2 = 8 đơn vị.",
           "after": "Cánh buồm đã căng. Rêu nâng mái trạm lên khỏi mặt bàn.",
           "tasks": [
             {
@@ -5222,7 +5222,7 @@ export const WORLD_CHAPTERS = {
             "Đáy vuông có diện tích 6².",
             "Thể tích hình chóp bằng một phần ba tích của diện tích đáy và chiều cao."
           ],
-          "solution": "V = diện tích đáy × cao : 3 = 36×4:3=48 m³. Chiều cao khác đường sinh.",
+          "solution": "Mặt đáy hình vuông có diện tích 6 × 6 = 36 m². Thể tích khối chóp bằng một phần ba tích diện tích đáy và chiều cao, tức 36 × 4 : 3 = 48 m³.",
           "after": "Mái đã vào vị trí. Bình bật quạt để thử cảm biến.",
           "tasks": [
             {
@@ -5276,7 +5276,7 @@ export const WORLD_CHAPTERS = {
             "Mẫu là toàn bộ số lượt.",
             "Chia số lần thành công cho tổng số lần thử rồi rút gọn."
           ],
-          "solution": "18/30 = 3/5; mô tả 30 lượt đã ghi, không bảo đảm mọi lượt sau.",
+          "solution": "Có 18 lần hoạt động đúng trong 30 lần thử. Chia cả tử và mẫu của 18/30 cho 6 được 3/5. Kết quả này chỉ mô tả 30 lần đã ghi.",
           "after": "Mái trạm đứng vững trên sa bàn. Rêu gửi kèm số lần thử thành công để đội sau đối chiếu.",
           "tasks": [
             {
@@ -5364,7 +5364,7 @@ export const WORLD_CHAPTERS = {
             "Giao điểm phải thuộc cả hai đường.",
             "Cộng hai phương trình để khử y rồi thay x vào một trong hai phương trình."
           ],
-          "solution": "Cộng hai phương trình: 2x=6 → x=3; y=5−3=2. Kiểm cả hai phương trình.",
+          "solution": "Cộng hai phương trình để y và −y triệt tiêu. Ta có 2x = 6 nên x = 3. Thay vào x + y = 5 được y = 2. Thử lại 3 − 2 = 1 nên giao điểm là (3; 2).",
           "after": "Hai máy đã chia tải. Tiếp theo là van giới hạn áp suất.",
           "tasks": [
             {
@@ -5422,7 +5422,7 @@ export const WORLD_CHAPTERS = {
             "Chia số âm làm đổi chiều bất đẳng thức.",
             "Khi chia hai vế cho số âm, em phải đổi chiều bất phương trình."
           ],
-          "solution": "Chia hai vế cho −2 phải đổi chiều: x>−3. Mốc −3 không thuộc nghiệm.",
+          "solution": "Chia hai vế của −2x < 6 cho −2, ta phải đổi chiều bất đẳng thức. Kết quả là x > −3. Đánh dấu −3 rồi chọn phía bên phải, bỏ chính điểm −3.",
           "after": "Van mở. Một số đo trên thước vẫn còn ở dạng căn.",
           "tasks": [
             {
@@ -5486,7 +5486,7 @@ export const WORLD_CHAPTERS = {
             "Tách một thừa số là số chính phương.",
             "Tách 72 thành tích của 2 và một số chính phương."
           ],
-          "solution": "72=36×2 nên √72=6√2.",
+          "solution": "Tìm thừa số chính phương lớn nhất của 72. Vì 72 = 36 × 2 nên √72 = √36 × √2 = 6√2. Hệ số cần điền là 6.",
           "after": "An đánh dấu vạch vừa tìm được. Bình nhận tọa độ tiếp theo.",
           "tasks": [
             {
@@ -5588,7 +5588,7 @@ export const WORLD_CHAPTERS = {
             "Bình phương số âm trước khi nhân 2.",
             "Thay x bằng (−2), bình phương cả số trong ngoặc rồi nhân với 2."
           ],
-          "solution": "y=2×(−2)²=8. Hai điểm tại x=−2 và x=2 có cùng tung độ.",
+          "solution": "Thay x = −2 vào y = 2x². Bình phương cả số âm trước, ta có (−2)² = 4. Vậy y = 2 × 4 = 8.",
           "after": "Đèn báo tải chuyển sang màu xanh. Màn hình vẽ lại được đoạn đầu của đường bay.",
           "tasks": [
             {
@@ -5669,7 +5669,7 @@ export const WORLD_CHAPTERS = {
             "Tìm hai số có tổng 5, tích 6 rồi kiểm lại.",
             "Tìm hai số có tổng bằng 5 và tích bằng 6."
           ],
-          "solution": "x²−5x+6=(x−2)(x−3). Nghiệm 2,3 có tổng 5 và tích 6.",
+          "solution": "Tìm hai số có tổng 5 và tích 6, đó là 2 và 3. Viết lại phương trình thành (x − 2)(x − 3) = 0. Một trong hai thừa số phải bằng 0 nên hai nghiệm là 2 và 3.",
           "after": "Cả hai đèn đều sáng. Quầy vé có thể mở cửa rồi.",
           "tasks": [
             {
@@ -5733,7 +5733,7 @@ export const WORLD_CHAPTERS = {
             "Kiểm cả số lượng lẫn tiền.",
             "Gọi số vé mỗi loại là x và y. Lập một phương trình theo số vé và một phương trình theo số tiền."
           ],
-          "solution": "x+y=10,20x+30y=240. Trừ 20(x+y)=200 được 10y=40, y=4,x=6.",
+          "solution": "Nếu cả 10 vé đều giá 20 nghìn thì chỉ thu được 200 nghìn đồng. Số tiền thực thu nhiều hơn 40 nghìn. Mỗi vé 30 nghìn tạo thêm 10 nghìn, nên có 4 vé loại 30 nghìn và 6 vé loại 20 nghìn.",
           "after": "Khách đã xuống bến. Bình kiểm tra độ nghiêng của dây neo.",
           "tasks": [
             {
@@ -5795,7 +5795,7 @@ export const WORLD_CHAPTERS = {
             "Cạnh huyền dài nhất, đối diện góc vuông.",
             "Lấy độ dài cạnh đối diện góc α chia cho độ dài cạnh huyền."
           ],
-          "solution": "sin α = đối/huyền = 3/5. Chọn góc trước khi gọi đối và kề.",
+          "solution": "Cạnh huyền là cạnh dài nhất, dài 5 đơn vị. Cạnh đối diện góc α dài 3 đơn vị. Chia độ dài cạnh đối cho độ dài cạnh huyền được sin α = 3/5.",
           "after": "Bình đã biết độ nghiêng. An đo dây căng ngang vành tròn của bến.",
           "tasks": [
             {
@@ -5858,7 +5858,7 @@ export const WORLD_CHAPTERS = {
             "Tính nửa dây bằng Pythagore rồi nhân 2.",
             "Đường vuông góc từ tâm chia đôi dây. Dùng định lí Pythagore để tìm nửa dây rồi nhân đôi."
           ],
-          "solution": "Đường vuông góc từ tâm chia đôi dây. Nửa dây=√(25−9)=4, cả dây=8 m.",
+          "solution": "Đường vuông góc từ tâm đến dây chia dây thành hai phần bằng nhau. Mỗi nửa dây là cạnh góc vuông dài √(5² − 3²) = 4 m. Cả dây dài 2 × 4 = 8 m.",
           "after": "Hai đèn đã vào vị trí. Dây neo căng vừa đủ để giữ tàu ở bến.",
           "tasks": [
             {
@@ -5933,7 +5933,7 @@ export const WORLD_CHAPTERS = {
             "Kiểm hai góc cùng chắn đúng một cung.",
             "Góc nội tiếp và góc ở tâm cùng chắn cung nhỏ AB. So sánh số đo của chúng."
           ],
-          "solution": "Góc nội tiếp ACB chắn cùng cung nhỏ AB nên bằng nửa góc ở tâm: 50°.",
+          "solution": "Điểm C nằm trên cung lớn nên góc ACB chắn cung nhỏ AB. Góc nội tiếp bằng nửa góc ở tâm cùng chắn cung ấy, tức 100° : 2 = 50°.",
           "after": "Hai đèn đã lọt vào tầm nhìn. An quay bánh xe gắn đèn kế tiếp.",
           "tasks": [
             {
@@ -5984,7 +5984,7 @@ export const WORLD_CHAPTERS = {
             "Góc ở tâm khác góc trong đa giác.",
             "Một vòng quay 360° được chia thành 6 góc bằng nhau."
           ],
-          "solution": "Sáu khoảng đỉnh bằng nhau quanh tâm: 360°:6=60°.",
+          "solution": "Một vòng quay 360° đưa đỉnh trở lại chỗ cũ. Sáu đỉnh chia vòng quay thành 6 góc bằng nhau nên từ một đỉnh đến đỉnh kế tiếp cần quay 360° : 6 = 60°.",
           "after": "Vành đèn đã khớp nhau. Bình mở bản vẽ bồn chứa ở cầu cảng.",
           "tasks": [
             {
@@ -6033,7 +6033,7 @@ export const WORLD_CHAPTERS = {
             "Bán kính phải bình phương.",
             "Nhân diện tích đáy tròn với chiều cao rồi lấy hệ số của π."
           ],
-          "solution": "V = πr²h = π×9×5 =45π m³. Không thay π nếu đề yêu cầu hệ số của π.",
+          "solution": "Diện tích đáy là π × 3² = 9π m². Nhân với chiều cao 5 m được thể tích 45π m³. Đề hỏi hệ số của π nên em nhập 45.",
           "after": "An ghi thể tích lên bồn rồi mở nhật ký chạy thử.",
           "tasks": [
             {
@@ -6087,7 +6087,7 @@ export const WORLD_CHAPTERS = {
             "Tần số là số lần, tần số tương đối là tỉ lệ.",
             "Tần số là số lượt đèn đỏ. Chia số đó cho 40 rồi nhân với 100 để tìm phần trăm."
           ],
-          "solution": "Tần số 14; tần số tương đối 14/40=0,35=35%.",
+          "solution": "Tần số là số lượt quan sát thấy đèn đỏ, tức 14 lượt. Chia 14 cho tổng số 40 lượt rồi đổi sang phần trăm, ta được tần số tương đối là 35%.",
           "after": "Dải đèn quanh cảng đã sáng trở lại. Trong sổ, Bình ghi riêng số lần đèn đỏ và tỉ lệ của chúng.",
           "tasks": [
             {
@@ -6178,7 +6178,7 @@ export const WORLD_CHAPTERS = {
             "Giao là thỏa đồng thời cả hai điều kiện.",
             "Đầu mút trái phải thuộc cả hai đoạn. Chọn số lớn hơn trong hai đầu trái rồi xét hai đầu phải."
           ],
-          "solution": "Điểm thuộc cả hai đoạn phải ≥3 và ≤5. Giao là [3;5], có lấy hai đầu.",
+          "solution": "Một số thuộc cả hai đoạn phải từ 3 trở lên và không quá 5. Cả 3 và 5 đều thuộc hai đoạn nên phần chung là [3; 5].",
           "after": "Hai đội đã thống nhất điểm hẹn. Bình mở bản đồ vùng bay.",
           "tasks": [
             {
@@ -6245,7 +6245,7 @@ export const WORLD_CHAPTERS = {
             "Đường biên được lấy; cố định x trước.",
             "Thay 2 vào x, trừ 2 ở cả hai vế và kiểm tra xem dấu bằng có được phép không."
           ],
-          "solution": "Thay x=2: y≤3. Giá trị lớn nhất là 3 và được lấy vì dấu ≤.",
+          "solution": "Thay x = 2 vào x + y ≤ 5 được 2 + y ≤ 5. Trừ 2 ở cả hai vế ta có y ≤ 3. Giá trị y = 3 thỏa dấu bằng nên đây là giá trị lớn nhất.",
           "after": "Máy bay chạm biên vùng cho phép rồi đổi hướng theo một parabol.",
           "tasks": [
             {
@@ -6296,7 +6296,7 @@ export const WORLD_CHAPTERS = {
             "Có thể hoàn thành bình phương.",
             "Viết biểu thức dưới dạng bình phương của một hiệu cộng với một hằng số."
           ],
-          "solution": "y=(x−2)²−1 nên đỉnh (2;−1), trục x=2, mở lên.",
+          "solution": "Thêm rồi bớt 1 để viết y = x² − 4x + 4 − 1 = (x − 2)² − 1. Bình phương nhỏ nhất bằng 0 khi x = 2. Lúc đó y = −1, nên đỉnh là (2; −1).",
           "after": "An đánh dấu đỉnh parabol và bật lớp bản đồ an toàn.",
           "tasks": [
             {
@@ -6360,7 +6360,7 @@ export const WORLD_CHAPTERS = {
             "Lập dấu ở ba khoảng trước khi chọn.",
             "Tích âm khi hai thừa số trái dấu. Xét dấu ở hai phía của mỗi nghiệm."
           ],
-          "solution": "Tam thức hệ số đầu dương: âm giữa hai nghiệm, nên 2<x<5. Không lấy 2,5 vì dấu <.",
+          "solution": "Tích âm khi hai thừa số trái dấu. Vì x − 2 lớn hơn x − 5 nên cần x − 2 > 0 và x − 5 < 0. Vậy 2 < x < 5. Tại 2 hoặc 5, tích bằng 0 nên bỏ cả hai đầu mút.",
           "after": "Vùng bay đã rõ. Bình nối hai trạm để đo khoảng cách.",
           "tasks": [
             {
@@ -6419,7 +6419,7 @@ export const WORLD_CHAPTERS = {
             "Góc không vuông nên không tự dùng Pythagore.",
             "Dùng định lí côsin cho cạnh đối diện góc 60°. Đề hỏi AB² nên không cần lấy căn."
           ],
-          "solution": "Định lí cos: c²=9+25−2×3×5×1/2=19. Cạnh c=√19 km.",
+          "solution": "Hai cạnh đã biết kẹp góc 60°, nên dùng định lí côsin. Ta có AB² = 3² + 5² − 2 × 3 × 5 × cos 60° = 34 − 15 = 19 km². Đề hỏi AB² nên dừng ở 19.",
           "after": "Hai bản đồ đã khớp vùng hẹn. Khoảng cách giữa các trạm cũng được ghi lên bản vẽ.",
           "tasks": [
             {
@@ -6497,7 +6497,7 @@ export const WORLD_CHAPTERS = {
             "Nhân tọa độ tương ứng rồi cộng.",
             "Nhân các hoành độ với nhau, nhân các tung độ với nhau rồi cộng hai tích."
           ],
-          "solution": "u·v=2×4+3×(−1)=5. Đây là một số, không phải vectơ.",
+          "solution": "Nhân các tọa độ cùng vị trí rồi cộng hai tích. Ta được u · v = 2 × 4 + 3 × (−1) = 8 − 3 = 5. Tích vô hướng là một số.",
           "after": "Rêu đưa hai hướng lên bản đồ rồi đánh dấu một tuyến phố.",
           "tasks": [
             {
@@ -6553,7 +6553,7 @@ export const WORLD_CHAPTERS = {
             "Pháp tuyến khác vectơ chỉ phương.",
             "Hai hệ số của x và y cho một vectơ pháp tuyến. Điểm thuộc đường thẳng khi vế trái bằng 0."
           ],
-          "solution": "Pháp tuyến (2;1) lấy từ hệ số x,y. Thế (1;3) được 0 nên điểm thuộc đường.",
+          "solution": "Hai hệ số của x và y cho một vectơ pháp tuyến (2; 1), vì thế k = 1. Thay điểm (1; 3) vào vế trái được 2 × 1 + 3 − 5 = 0. Điểm ấy nằm trên đường thẳng.",
           "after": "Điểm đặt trạm đã được xác nhận. An mở vòng phủ sóng.",
           "tasks": [
             {
@@ -6616,7 +6616,7 @@ export const WORLD_CHAPTERS = {
             "Đọc dấu trong các ngoặc.",
             "So với (x − a)² + (y − b)² = R². Chú ý dấu của tung độ tâm."
           ],
-          "solution": "Tâm (2;−3), bán kính √25=5. Số 25 là bình phương bán kính.",
+          "solution": "Viết y + 3 thành y − (−3). So với (x − a)² + (y − b)² = r², ta được tâm (2; −3) và bán kính r = √25 = 5.",
           "after": "Máy thu bắt được tín hiệu từ một quỹ đạo hình elip.",
           "tasks": [
             {
@@ -6685,7 +6685,7 @@ export const WORLD_CHAPTERS = {
             "Elip dùng hiệu hai bình phương bán trục.",
             "Lấy bình phương bán trục lớn trừ bình phương bán trục nhỏ để tìm c²."
           ],
-          "solution": "c²=a²−b²=25−9=16, c=4. Hai tiêu điểm (−4;0),(4;0).",
+          "solution": "Bình phương hai bán trục là 25 và 9. Với elip này, c² bằng hiệu hai số đó nên c² = 25 − 9 = 16. Do c > 0, ta lấy c = 4.",
           "after": "Đường bay đã rõ. Giờ cần cử hai bạn trực máy.",
           "tasks": [
             {
@@ -6735,7 +6735,7 @@ export const WORLD_CHAPTERS = {
             "Đổi vai có tạo phương án mới không?",
             "Đổi vai hai người trong một cặp tạo ra cách phân công mới nhưng không tạo ra cặp mới."
           ],
-          "solution": "Không phân vai: C(5,2)=10. Phân vai khác nhau: 5×4=20.",
+          "solution": "Có 5 cách chọn trưởng nhóm và 4 cách chọn phó nhóm, tức 20 cách phân vai. Nếu chỉ chọn một cặp, đổi chỗ hai bạn vẫn là cùng một cặp. Chia 20 cho 2 được 10 cặp.",
           "after": "Máy bay đã trở lại vùng phủ sóng. Đội điều hướng cũng đã có danh sách phân công.",
           "tasks": [
             {
@@ -6818,7 +6818,7 @@ export const WORLD_CHAPTERS = {
             "Số mũ x cho biết số thừa số chọn x.",
             "Đếm số cách chọn x từ đúng hai trong bốn thừa số."
           ],
-          "solution": "Chọn 2 trong 4 thừa số để lấy x: C(4,2)=6. Hạng là 6x².",
+          "solution": "Viết (1 + x)⁴ thành tích bốn thừa số. Để được x², ta lấy x từ hai thừa số và lấy 1 từ hai thừa số còn lại. Có 4 × 3 : 2 = 6 cách chọn nên hệ số là 6.",
           "after": "Mã đúng. Ba số đo đầu tiên xuất hiện trên màn hình.",
           "tasks": [
             {
@@ -6875,7 +6875,7 @@ export const WORLD_CHAPTERS = {
             "Ở đây chia n=3, không chia n−1.",
             "Tính từng độ lệch so với trung bình, bình phương rồi lấy trung bình ba bình phương đó."
           ],
-          "solution": "Trung bình 4. Phương sai=[(2−4)²+(4−4)²+(6−4)²]/3=8/3.",
+          "solution": "Trung bình là (2 + 4 + 6)/3 = 4. Ba độ lệch so với 4 là −2, 0 và 2. Bình phương rồi lấy trung bình được phương sai (4 + 0 + 4)/3 = 8/3.",
           "after": "Rêu lưu kết quả đo rồi mở chương trình thử ngẫu nhiên.",
           "tasks": [
             {
@@ -6944,7 +6944,7 @@ export const WORLD_CHAPTERS = {
             "Đếm cặp có thứ tự, không coi số mặt ngửa 0,1,2 là đồng khả năng.",
             "Liệt kê bốn cặp mặt theo thứ tự đồng thứ nhất và đồng thứ hai."
           ],
-          "solution": "Không gian mẫu NN,NS,SN,SS đồng khả năng. NS,SN thuận lợi: 2/4=1/2.",
+          "solution": "Kí hiệu N là ngửa, S là sấp. Có 4 kết quả cùng khả năng là NN, NS, SN và SS. Chỉ NS và SN có đúng một mặt ngửa. Xác suất bằng 2/4 = 1/2.",
           "after": "Chương trình thử đã chạy xong. An kiểm tra hai cảm biến.",
           "tasks": [
             {
@@ -7005,7 +7005,7 @@ export const WORLD_CHAPTERS = {
             "Điều kiện mẫu và căn được kiểm từ biểu thức gốc.",
             "Mẫu của f phải khác 0. Biểu thức trong căn của g phải lớn hơn hoặc bằng 0."
           ],
-          "solution": "f cần x≠2. g cần x−3≥0 nên x≥3, có lấy 3.",
+          "solution": "Mẫu của f bằng 0 khi x = 2 nên f không xác định tại 2. Với g, số dưới căn phải không âm. Từ x − 3 ≥ 0 suy ra x ≥ 3, vậy 3 là giá trị nhỏ nhất.",
           "after": "Cảm biến hoạt động trở lại. Chỉ còn chỉnh gương thu tín hiệu.",
           "tasks": [
             {
@@ -7063,7 +7063,7 @@ export const WORLD_CHAPTERS = {
             "Phân biệt 2p, p và p/2.",
             "So với dạng y² = 4fx. Tiêu điểm có hoành độ f, đường chuẩn có phương trình x = −f."
           ],
-          "solution": "2p=8 nên p=4. F(p/2;0)=(2;0), đường chuẩn x=−2.",
+          "solution": "So y² = 8x với y² = 2px được 2p = 8, tức p = 4. Tiêu điểm có hoành độ p/2 = 2. Đường chuẩn là x = −p/2 = −2, nên a = −2.",
           "after": "Rêu in bản đồ có đủ vị trí ăng ten, giới hạn cảm biến và chú thích cho từng phép đo.",
           "tasks": [
             {
@@ -7147,7 +7147,7 @@ export const WORLD_CHAPTERS = {
             "180° tương ứng π radian.",
             "Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°."
           ],
-          "solution": "30° × π/180° = π/6 radian. sin(π/6)=1/2.",
+          "solution": "Vì 180° bằng π rađian nên 30° bằng 30π/180 = π/6 rađian. Phân số 1/6 đã tối giản, do đó n = 1 và d = 6.",
           "after": "Bình xoay vòng đến vạch mới. Máy bắt đầu đếm những lần tín hiệu bằng 0.",
           "tasks": [
             {
@@ -7204,7 +7204,7 @@ export const WORLD_CHAPTERS = {
             "Đừng bỏ hai đầu đoạn.",
             "Các nghiệm là bội nguyên của π. Đếm các bội nằm trong đoạn đã cho."
           ],
-          "solution": "Nghiệm x=kπ. Trong đoạn kín có 0,π,2π: ba nghiệm, gồm cả hai đầu.",
+          "solution": "Sin bằng 0 tại các bội nguyên của π. Trong đoạn từ 0 đến 2π có ba giá trị là 0, π và 2π. Hai đầu mút đều được tính nên có 3 nghiệm.",
           "after": "Các mốc thời gian hiện rõ. Dãy đèn thứ nhất nhấp nháy.",
           "tasks": [
             {
@@ -7254,7 +7254,7 @@ export const WORLD_CHAPTERS = {
             "Từ số đầu tới số thứ năm có 4 khoảng.",
             "Từ tầng 1 đến tầng 5 có bốn lần tăng. Dùng số đầu và số cuối để tính tổng."
           ],
-          "solution": "u₅=3+4×4=19; S₅=5×(3+19)/2=55.",
+          "solution": "Từ tầng 1 lên tầng 5 có 4 lần tăng, mỗi lần thêm 4 bóng. Tầng 5 có 3 + 4 × 4 = 19 bóng. Số bóng trung bình mỗi tầng là (3 + 19)/2 = 11 nên cả 5 tầng có 55 bóng.",
           "after": "Dãy đèn đầu đã sáng. Rêu bật dãy đèn phân nhánh.",
           "tasks": [
             {
@@ -7313,7 +7313,7 @@ export const WORLD_CHAPTERS = {
             "Mỗi bước nhân cùng hệ số, không cộng 3.",
             "Từ nhịp đầu tới nhịp thứ tư, cần nhân với công bội mấy lần?"
           ],
-          "solution": "u₄=2×3^(4−1)=54.",
+          "solution": "Mỗi nhịp có số đèn gấp 3 lần nhịp trước. Từ nhịp 1 đến nhịp 4 có ba lần nhân với 3. Dãy số đèn là 2, 6, 18, 54 nên nhịp thứ 4 có 54 đèn.",
           "after": "Vòng quay và hai dãy đèn đã cùng khởi động đúng nhịp.",
           "tasks": [
             {
@@ -7388,7 +7388,7 @@ export const WORLD_CHAPTERS = {
             "So bậc cao nhất, không thay vô cực như một số.",
             "Chia cả tử và mẫu cho n rồi xét các số hạng chứa 1/n."
           ],
-          "solution": "Chia tử mẫu cho n: (3+1/n)/(2+5/n) → 3/2. Không cần dãy đạt đúng giới hạn.",
+          "solution": "Chia cả tử và mẫu cho n, ta được (3 + 1/n)/(2 + 5/n). Khi n tăng mãi, 1/n và 5/n đều tiến về 0. Mẫu tiến về 2 khác 0 nên giới hạn của thương là 3/2.",
           "after": "Màn hình ổn định nhưng đồ thị vẫn thiếu một điểm.",
           "tasks": [
             {
@@ -7452,7 +7452,7 @@ export const WORLD_CHAPTERS = {
             "Giới hạn xét lân cận, khác thay thẳng vào biểu thức 0/0.",
             "Phân tích tử số thành tích. Khi x ≠ 2, có thể khử nhân tử chung trước khi lấy giới hạn."
           ],
-          "solution": "Với x≠2, biểu thức bằng x+2, giới hạn là 4. Biểu thức gốc chưa xác định tại 2; định nghĩa thêm f(2)=4 mới lấp điểm khuyết.",
+          "solution": "Với x ≠ 2, ta có x² − 4 = (x − 2)(x + 2). Chia cho x − 2 được x + 2, tiến về 4 khi x tiến tới 2. Để hàm liên tục, gán f(2) = 4.",
           "after": "Khoảng trống trên đường tín hiệu đã biến mất. Bình bật bộ khuếch đại.",
           "tasks": [
             {
@@ -7510,7 +7510,7 @@ export const WORLD_CHAPTERS = {
             "Đưa về cùng cơ số.",
             "Viết 16 thành một lũy thừa của 2 rồi so sánh các số mũ."
           ],
-          "solution": "16=2⁴ nên x+1=4, x=3.",
+          "solution": "Viết 16 thành 2⁴. Hai lũy thừa cùng cơ số 2 bằng nhau khi các số mũ bằng nhau. Vậy x + 1 = 4, suy ra x = 3.",
           "after": "Máy đã đạt mức yêu cầu. An đọc lệnh trên cổng logarit.",
           "tasks": [
             {
@@ -7561,7 +7561,7 @@ export const WORLD_CHAPTERS = {
             "Logarit yêu cầu đối số dương.",
             "Viết x − 1 dưới dạng lũy thừa cơ số 2 rồi kiểm tra điều kiện của x."
           ],
-          "solution": "x−1=2³=8 nên x=9; kiểm 9>1 hợp miền.",
+          "solution": "Theo định nghĩa lôgarit, log₂(x − 1) = 3 có nghĩa là x − 1 = 2³. Cộng 1 vào hai vế được x = 9. Giá trị này thỏa điều kiện x > 1.",
           "after": "Điểm bị khuyết đã được nối lại. Màn hình đài quan sát hiện rõ đường chuyển động.",
           "tasks": [
             {
@@ -7637,7 +7637,7 @@ export const WORLD_CHAPTERS = {
             "Tiếp tuyến phải có đúng độ dốc và đi qua điểm tiếp xúc.",
             "Hệ số góc là f′(3). Thay tọa độ tiếp điểm vào phương trình tiếp tuyến để tìm b."
           ],
-          "solution": "f′(3)=6, điểm tiếp xúc (3;9); y=6(x−3)+9=6x−9.",
+          "solution": "Đạo hàm của x² là 2x. Tại x = 3, hệ số góc bằng 6 và điểm tiếp xúc là (3; 9). Thế vào y = 6x + b được 9 = 18 + b, nên m = 6 và b = −9.",
           "after": "Trên đồ thị xuất hiện một tiếp tuyến. Bình chuyển sang xem chuyển động của xe.",
           "tasks": [
             {
@@ -7702,7 +7702,7 @@ export const WORLD_CHAPTERS = {
             "Vận tốc âm chỉ hướng, tốc độ không âm.",
             "Vận tốc là đạo hàm của s theo t. Tốc độ là giá trị tuyệt đối của vận tốc."
           ],
-          "solution": "v=s′=2t−4 nên v(1)=−2. Tốc độ=|v|=2.",
+          "solution": "Lấy đạo hàm của vị trí theo thời gian được v(t) = 2t − 4. Thay t = 1 được vận tốc −2. Dấu âm cho biết xe đi ngược chiều dương. Tốc độ là |−2| = 2.",
           "after": "Xe dừng ở kho. Rêu kéo bản vẽ khung máy xuống.",
           "tasks": [
             {
@@ -7767,7 +7767,7 @@ export const WORLD_CHAPTERS = {
             "Xem cả quan hệ mặt phẳng, không chỉ nét vẽ.",
             "Xét xem hai đường có cùng nằm trong một mặt phẳng hay không."
           ],
-          "solution": "AB và C′C không song song, không cắt, không đồng phẳng nên chéo nhau. Hình phối cảnh không tự cho phép kết luận góc thật.",
+          "solution": "AB nằm trong mặt đáy ABCD. Đường C′C chỉ gặp mặt đáy tại C, mà C không thuộc AB. Hai đường không cắt nhau và cũng không song song, nên chúng chéo nhau.",
           "after": "Bình đánh dấu hai thanh lên bản vẽ rồi đo đường chéo của kho.",
           "tasks": [
             {
@@ -7821,7 +7821,7 @@ export const WORLD_CHAPTERS = {
             "Dùng Pythagore hai lần hoặc cộng bình phương ba cạnh vuông góc.",
             "Tìm đường chéo đáy rồi dùng định lí Pythagore với chiều cao của kho."
           ],
-          "solution": "Đường chéo=√(9+16+144)=√169=13 m.",
+          "solution": "Đường chéo mặt đáy dài √(3² + 4²) = 5 m. Đường chéo này và chiều cao 12 m là hai cạnh góc vuông của một tam giác vuông. Đường chéo không gian dài √(5² + 12²) = 13 m.",
           "after": "Hướng xe và kích thước khung đã khớp với bản vẽ. Máy thu bắt đầu gửi về số liệu.",
           "tasks": [
             {
@@ -7900,7 +7900,7 @@ export const WORLD_CHAPTERS = {
             "Nhân xác suất khi đã biết độc lập.",
             "Vì hai lần tung độc lập, hãy nhân xác suất ngửa của từng đồng xu."
           ],
-          "solution": "Độc lập nên P(NN)=1/2×1/2=1/4. Độc lập không đồng nghĩa xung khắc.",
+          "solution": "Mỗi đồng xu có xác suất ngửa bằng 1/2. Vì hai lần xuất hiện mặt ngửa độc lập, ta nhân hai xác suất. Xác suất cả hai đồng đều ngửa bằng 1/2 × 1/2 = 1/4.",
           "after": "Hai kênh đều phản hồi. An mở bảng số liệu phân nhóm.",
           "tasks": [
             {
@@ -7961,7 +7961,7 @@ export const WORLD_CHAPTERS = {
             "Trung điểm phải có trọng số là tần số.",
             "Mỗi trung điểm được tính số lần bằng tần số của nhóm. Chia tổng có trọng số cho tổng tần số."
           ],
-          "solution": "Trung bình xấp xỉ (5×2+15×3)/5=11. Dùng trung điểm nên là ước lượng.",
+          "solution": "Thay mỗi giá trị bằng trung điểm nhóm của nó, ta có hai số 5 và ba số 15. Tổng ước lượng là 5 × 2 + 15 × 3 = 55. Chia cho 5 quan sát được trung bình xấp xỉ 11.",
           "after": "Rêu ghi chú đây là giá trị ước lượng rồi mở đồ thị khuếch đại.",
           "tasks": [
             {
@@ -8017,7 +8017,7 @@ export const WORLD_CHAPTERS = {
             "Đừng quên đạo hàm bên trong bằng 3.",
             "Lấy đạo hàm của bình phương rồi nhân với đạo hàm của biểu thức trong ngoặc."
           ],
-          "solution": "Đạo hàm hàm hợp f′(x)=2(3x+1)×3. Tại 1 được 24.",
+          "solution": "Đặt u = 3x + 1. Đạo hàm của u² theo x là 2u × u′, trong đó u′ = 3. Thay x = 1 được u = 4 nên f′(1) = 2 × 4 × 3 = 24.",
           "after": "Đồ thị đã có độ dốc đúng. Bình chuyển máy sang chế độ giảm tín hiệu.",
           "tasks": [
             {
@@ -8074,7 +8074,7 @@ export const WORLD_CHAPTERS = {
             "Hàm mũ cơ số nhỏ hơn 1 giảm.",
             "Viết 1 thành lũy thừa có cùng cơ số và dùng tính nghịch biến của hàm mũ."
           ],
-          "solution": "Cơ số 1/2 nằm giữa 0 và 1 nên hàm giảm. (1/2)^0=1, vì vậy nghiệm x<0.",
+          "solution": "Viết 1 thành (1/2)⁰. Vì cơ số 1/2 nằm giữa 0 và 1 nên hàm số giảm. Muốn giá trị lớn hơn tại 0, số mũ phải nhỏ hơn 0. Chọn phía trái mốc 0 và bỏ chính mốc này.",
           "after": "Kim đồng hồ trở về đúng nhịp. Trên tháp, hai dãy đèn sáng lên theo hiệu lệnh của đài.",
           "tasks": [
             {
@@ -8164,7 +8164,7 @@ export const WORLD_CHAPTERS = {
             "Nghiệm đạo hàm chỉ là mốc; phải xét dấu hai bên.",
             "Tính đạo hàm rồi đặt nhân tử chung để đưa phương trình về hiệu hai bình phương."
           ],
-          "solution": "f′=3x²−3=3(x−1)(x+1). Tăng trên (−∞;−1),(1;+∞), giảm trên (−1;1).",
+          "solution": "Lấy đạo hàm được f′(x) = 3x² − 3. Đặt bằng 0 rồi chia hai vế cho 3, ta có x² = 1. Cả −1 và 1 đều có bình phương bằng 1. Nhập −1 trước rồi đến 1.",
           "after": "Bảng điều khiển đã có các mốc. An chuyển sang xem giới hạn vận hành.",
           "tasks": [
             {
@@ -8229,7 +8229,7 @@ export const WORLD_CHAPTERS = {
             "Đừng quên hai đầu đoạn.",
             "So sánh giá trị hàm số tại điểm dừng trong đoạn và tại cả hai đầu mút."
           ],
-          "solution": "Điểm dừng x=2 cho 1; hai đầu cho f(0)=5, f(5)=10. Min 1, max 10.",
+          "solution": "Bình phương (x − 2)² nhỏ nhất bằng 0 khi x = 2 nên giá trị nhỏ nhất của hàm là 1. Trên đoạn đã cho, 5 cách 2 xa nhất. Giá trị lớn nhất là f(5) = 3² + 1 = 10.",
           "after": "Phạm vi hoạt động đã rõ. Rêu phát hiện một chỗ đứt trên đồ thị tín hiệu.",
           "tasks": [
             {
@@ -8355,7 +8355,7 @@ export const WORLD_CHAPTERS = {
             "Cực đại phải thuộc miền kích thước dương.",
             "Từ nửa chu vi, biểu diễn cạnh kia theo x rồi tìm đỉnh của parabol diện tích."
           ],
-          "solution": "Cạnh kia 20−x; S=x(20−x), 0<x<20. S′=20−2x=0 tại 10, cho cực đại 100 m².",
+          "solution": "Nửa chu vi là 20 m nên cạnh kia dài 20 − x. Diện tích x(20 − x) = 100 − (x − 10)² không thể vượt quá 100. Dấu bằng xảy ra khi x = 10 m. Khi đó diện tích lớn nhất là 100 m².",
           "after": "Vùng đặt trạm và khu vườn đã được đánh dấu trên bản đồ. Đội khảo sát bắt đầu định vị trong không gian.",
           "tasks": [
             {
@@ -8438,7 +8438,7 @@ export const WORLD_CHAPTERS = {
             "Bình phương đủ ba tọa độ.",
             "Lấy căn bậc hai của tổng bình phương ba tọa độ."
           ],
-          "solution": "|u|=√(4+9+36)=7.",
+          "solution": "Bình phương độ dài vectơ bằng tổng bình phương ba tọa độ. Ta có |u|² = 2² + 3² + 6² = 49. Độ dài không âm nên |u| = 7.",
           "after": "An vẽ đường nối kho với trạm. Một mặt phẳng giới hạn hiện trên màn hình.",
           "tasks": [
             {
@@ -8492,7 +8492,7 @@ export const WORLD_CHAPTERS = {
             "Chia trị tuyệt đối biểu thức cho độ dài pháp tuyến.",
             "Thay tọa độ O vào vế trái, lấy giá trị tuyệt đối rồi chia cho độ dài vectơ pháp tuyến."
           ],
-          "solution": "d=|−9|/√(1+4+4)=9/3=3. Pháp tuyến (1;2;2) khác vectơ 0.",
+          "solution": "Thay tọa độ (0; 0; 0) vào vế trái của phương trình mặt phẳng rồi lấy giá trị tuyệt đối, ta được 9. Chia cho độ dài vectơ pháp tuyến (1; 2; 2), ta có d = 9/√(1 + 4 + 4) = 3.",
           "after": "Bình ghi khoảng cách an toàn rồi cho máy bay chạy thử.",
           "tasks": [
             {
@@ -8546,7 +8546,7 @@ export const WORLD_CHAPTERS = {
             "Dùng cùng tham số t=2 cho cả ba tọa độ.",
             "Tính từng tọa độ của 2u rồi cộng với tọa độ tương ứng của A."
           ],
-          "solution": "M=(1+4;2+0;3−2)=(5;2;1).",
+          "solution": "Trong hai đơn vị thời gian, độ dịch chuyển là 2u = (4; 0; −2). Cộng từng tọa độ với A, ta được M = (1 + 4; 2 + 0; 3 − 2) = (5; 2; 1).",
           "after": "Máy bay chuyển về bản ghi đầu tiên. An tìm hằng số còn thiếu.",
           "tasks": [
             {
@@ -8621,7 +8621,7 @@ export const WORLD_CHAPTERS = {
             "Hằng số cần điều kiện ban đầu để xác định.",
             "Thay x = 1 vào công thức của F rồi dùng số đo đã biết."
           ],
-          "solution": "Nguyên hàm F=x²+C. Thế 1: 1+C=3 nên C=2.",
+          "solution": "Vì đạo hàm của hằng số bằng 0, ta cần dùng điều kiện F(1) để tìm C. Thay x = 1 được 1² + C = 3. Trừ 1 ở hai vế ta có C = 2.",
           "after": "Máy bay đã tới trạm. Từ số đo ban đầu, Bình khôi phục được công thức lưu dữ liệu.",
           "tasks": [
             {
@@ -8696,7 +8696,7 @@ export const WORLD_CHAPTERS = {
             "Lấy giá trị nguyên hàm cận trên trừ cận dưới.",
             "Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới."
           ],
-          "solution": "Một nguyên hàm là x³; kết quả [x³]₀²=8. Các cột xấp xỉ không thay lời giải chính xác.",
+          "solution": "Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8.",
           "after": "Sổ điện đã ghi đủ. Rêu mang tới bản vẽ bộ phận quay của trạm.",
           "tasks": [
             {
@@ -8758,7 +8758,7 @@ export const WORLD_CHAPTERS = {
             "Thể tích tròn xoay bình phương hàm bán kính.",
             "Diện tích dùng tích phân của x. Khi quay, mỗi lát cắt là hình tròn bán kính x nên cần tích phân của x² để tìm k."
           ],
-          "solution": "S=∫₀² x dx=2. V=π∫₀² x² dx=8π/3. Diện tích không được âm.",
+          "solution": "Trên [0; 2], x không âm nên diện tích là ∫₀² x dx = [x²/2]₀² = 2. Khi quay quanh Ox, mỗi lát cắt có bán kính x và diện tích πx². Thể tích là π∫₀² x² dx = 8π/3, nên k = 8/3.",
           "after": "Bộ phận quay đã khớp. Bình nhận số đo thử từ hai nhóm linh kiện.",
           "tasks": [
             {
@@ -8827,7 +8827,7 @@ export const WORLD_CHAPTERS = {
             "Tần số phải có trong cả tổng và mẫu số.",
             "Tính trung bình có trọng số trước. Sau đó lấy trung bình có trọng số của các bình phương độ lệch."
           ],
-          "solution": "Trung bình 10. Phương sai=(25×2+25×2)/4=25; độ lệch chuẩn 5. Dùng trung điểm nên là ước lượng.",
+          "solution": "Dùng trung điểm, ta được bốn giá trị 5, 5, 15, 15. Trung bình là 40/4 = 10. Mỗi giá trị cách 10 đúng 5 đơn vị, nên trung bình các bình phương độ lệch bằng 5² = 25. Đây là phương sai ước lượng.",
           "after": "Độ phân tán đã được ghi lại. Một linh kiện lỗi cần được truy về đúng xưởng.",
           "tasks": [
             {
@@ -8891,7 +8891,7 @@ export const WORLD_CHAPTERS = {
             "Đảo điều kiện phải chia cho xác suất lỗi của cả hai nhóm.",
             "Tính xác suất vừa thuộc A vừa lỗi rồi chia cho xác suất bị lỗi từ cả hai xưởng."
           ],
-          "solution": "P(lỗi)=0,6×0,02+0,4×0,05=0,032. P(A|lỗi)=0,012/0,032=3/8. Với mô hình 1.000 sản phẩm: A lỗi 12, B lỗi 20, tổng lỗi 32.",
+          "solution": "Hình dung 1.000 linh kiện. Xưởng A làm 600 chiếc, có 600 × 2% = 12 chiếc lỗi. Xưởng B làm 400 chiếc, có 400 × 5% = 20 chiếc lỗi. Trong 32 chiếc lỗi có 12 chiếc từ A nên xác suất cần tìm là 12/32 = 3/8.",
           "after": "Đèn sáng dọc các tuyến phố. Rêu gửi đội bảo trì kết quả kiểm tra cùng thông tin về lô linh kiện cần xem lại.",
           "tasks": [
             {

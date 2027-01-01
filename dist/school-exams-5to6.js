@@ -55,7 +55,7 @@ export const OFFICIAL_SCHOOLS_56 = [
   badge: 'CLC CÔNG LẬP TOP ĐẦU',
   statusNote: 'Tuyển sinh lớp 6 hằng năm bằng bài đánh giá năng lực 3 môn: Toán, Tiếng Việt, Tiếng Anh. Đã nhập 5 đề chính thức (2020, 2021, 2023, 2024, 2025).',
   realFormat: 'Môn Toán 45 phút: Trắc nghiệm / điền đáp số tốc độ cao (đổi đơn vị, chuyển động 2 chặng, tính tuổi, thể tích, biểu đồ) + 2 bài Tự luận phân hóa (tỉ số nhiều nhóm, số học chia hết/chẵn lẻ).',
-  coverageSummary: 'Mầm phủ khoảng 85% toàn bộ dạng Toán & Tiếng Anh của THCS Cầu Giấy nhờ 14 topic Toán 5 + 7 kỹ năng Tư duy + 6 chủ đề Anh 5.',
+  coverageSummary: 'Mầm phủ khoảng 85% toàn bộ dạng Toán & Tiếng Anh của THCS Cầu Giấy nhờ 14 chủ đề Toán 5 + 7 kỹ năng Tư duy + 6 chủ đề Anh 5.',
   years: [2026, 2025, 2024, 2023, 2022, 2021, 2020],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Hỗn số, Đơn vị ha/m², Thể tích hộp chữ nhật, Chuyển động nhiều chặng, Toán tuổi', links: [{label: 'Toán 5 · Đơn vị S & V', route: 'topic/G05T06/theory'}, {label: 'Toán 5 · Chuyển động', route: 'topic/G05T13/theory'}, {label: 'Toán 5 · Hộp chữ nhật', route: 'topic/G05T12/theory'}]},
@@ -103,7 +103,7 @@ export const OFFICIAL_SCHOOLS_56 = [
   badge: 'TOÁN TƯ DUY & HỌC BỔNG',
   statusNote: 'Thi khảo sát chất lượng & học bổng vào lớp 6 phong cách Toán tư duy chuẩn quốc tế (AMC/SASMO).',
   realFormat: 'Đề Toán cơ bản + Toán nâng cao (chuyên Toán) 60–90 phút gồm điền đáp số và tự luận tư duy mạnh (số học, tổ hợp, suy ngược, hình phẳng), kèm bài Tiếng Anh.',
-  coverageSummary: 'Mầm đã tích hợp 7 kỹ năng Tư duy chuẩn Ams/Archimedes ở Lớp 5 và 14 topic Toán 5–6; đã nhập 3 đề Toán chính thức & công bố Archimedes 2022, 2023, 2024.',
+  coverageSummary: 'Mầm đã tích hợp 7 kỹ năng Tư duy chuẩn Ams/Archimedes ở Lớp 5 và 14 chủ đề Toán 5–6; đã nhập 3 đề Toán chính thức & công bố Archimedes 2022, 2023, 2024.',
   years: [2026, 2025, 2024, 2023, 2022],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: '7 kỹ năng Tư duy Ams & Archimedes (Lần ngược, 3D, Chia trường hợp, Loại trừ)', links: [{label: 'Tư duy · Suy ngược %', route: 'reasoning/5/5'}, {label: 'Tư duy · Chia trường hợp', route: 'reasoning/5/6'}]},
@@ -206,7 +206,7 @@ export const OFFICIAL_SCHOOLS_56 = [
   badge: 'SỞ GD NSW CÔNG BỐ',
   statusNote: 'Kỳ thi vào lớp 7 các trường công lập tinh hoa bang NSW (như James Ruse Agricultural High School). Sở GD NSW công bố đề mẫu chính thức từ 2021–2025.',
   realFormat: 'Thi trên máy tính 4 phần: Reading (40p), Mathematical Reasoning (40p · 35 câu), Thinking Skills (40p · 40 câu logic/suy luận), Writing (30p).',
-  coverageSummary: 'Cấu trúc Mathematical Reasoning & Thinking Skills khớp cực mạnh với 7 kỹ năng Tư duy Toán + 2 chủ đề Logic/Quantifiers tiếng Anh của Mầm!',
+  coverageSummary: 'Để ôn phần suy luận, em có thể thử các bài tư duy Toán và các bài tiếng Anh về từ chỉ số lượng như “all”, “some” và “none”.',
   years: [2025, 2024, 2023, 2022, 2021],
   coverage: [
    {status: 'full', label: '✓ Đã phủ mạnh', topic: 'Thinking Skills (All/None/Only, Venn, Phản ví dụ, Loại trừ) & Mathematical Reasoning', links: [{label: 'Anh 6 · Quantifiers & Logic', route: 'english-unit/EN06T04/theory'}, {label: 'Tư duy · Phản ví dụ', route: 'reasoning/6/1'}]},
@@ -647,7 +647,7 @@ export const OFFICIAL_PAPERS_56 = [
     options: ['0,08%', '125%', '0,8%', '8%'],
     answers: ['0,8%'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: Tỉ số phần trăm = (8 : 1000) × 100% = 8/10% = 0,8%.\nĐáp án: 0,8%.',
+    solution: 'Bước 1: Có 8 sản phẩm lỗi trong tổng số 1 000 sản phẩm đã kiểm tra.\nBước 2: Tỉ lệ lỗi là 8/1 000 = 0,008. Nhân với 100 để đổi sang phần trăm, ta được 0,8%.\nĐáp án: 0,8%.',
     refs: [{route: 'learn/G05T08/0', note: 'Tính tỉ số phần trăm của hai số'}],
    },
    {
@@ -2060,7 +2060,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[St Paul’s Girls’ School 11+ · Q1b-2] Billie also needs 55 minutes to roast potatoes to be ready at exactly 6:00 pm. At what time should she put the potatoes in the oven? (Format: 5:05 pm)',
     answers: ['5:05 pm|5:05pm|17:05'],
     labels: ['Start time for potatoes'],
-    solution: 'Bước 1: Lùi 55 phút từ 6:00 pm: 60 − 55 = 5 ⇒ 5:05 pm (hay 17:05).\nĐáp số: 5:05 pm.',
+    solution: 'Bước 1: Cần biết lúc bắt đầu nên đếm lùi từ 6 giờ chiều.\nBước 2: Lùi một giờ là 5 giờ chiều. Vì chỉ cần lùi 55 phút, ta cộng lại 5 phút và được 5 giờ 05 phút chiều, tức 17:05.\nĐáp số: 5:05 pm.',
     refs: [{route: 'learn/G05T13/0', note: 'Tính lùi số đo thời gian'}],
    },
    {
@@ -2125,7 +2125,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[MGS 11+ 2017 · Q2] Work out: 825 − 573.',
     answers: ['252'],
     labels: ['Result'],
-    solution: 'Bước 1: Tính nhẩm 825 − 500 = 325; 325 − 73 = 252.\nĐáp số: 252.',
+    solution: 'Bước 1: Tách 573 thành 500 + 73.\nBước 2: Trừ 500 trước được 825 − 500 = 325. Trừ tiếp 73 được 325 − 73 = 252. Thử lại bằng phép cộng 252 + 573 = 825.\nĐáp số: 252.',
     refs: [{route: 'learn/G05T01/2', note: 'Phép trừ số tự nhiên chính xác'}],
    },
    {
@@ -2135,7 +2135,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[MGS 11+ 2017 · Q3] Work out: 2047 − 23.',
     answers: ['2024'],
     labels: ['Result'],
-    solution: 'Bước 1: 47 − 23 = 24 ⇒ 2047 − 23 = 2024.\nĐáp số: 2024.',
+    solution: 'Bước 1: Tách 2 047 thành 2 000 và 47.\nBước 2: Lấy 47 − 23 = 24 rồi cộng lại 2 000. Kết quả là 2 024.\nĐáp số: 2024.',
     refs: [{route: 'learn/G05T01/2', note: 'Tính nhanh phép trừ số tự nhiên'}],
    },
    {
@@ -2155,7 +2155,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[MGS 11+ 2017 · Q6] Work out: 0.03 × 3200.',
     answers: ['96'],
     labels: ['Result'],
-    solution: 'Bước 1: Chuyển 0,03 × 3200 = (0,03 × 100) × (3200 : 100) = 3 × 32 = 96.\nĐáp số: 96.',
+    solution: 'Bước 1: Số 0.03 trong đề là 0,03, tức 3/100.\nBước 2: Một phần trăm của 3 200 là 32. Ba phần trăm của 3 200 là 3 × 32 = 96.\nĐáp số: 96.',
     refs: [{route: 'learn/G05T05/0', note: 'Nhân nhẩm số thập phân bằng cách dịch dấu phẩy với 100'}],
    },
    {
@@ -2443,7 +2443,7 @@ export const OFFICIAL_PAPERS_56 = [
     options: ['5 cm', '6 cm', '7 cm', '8 cm'],
     answers: ['7 cm'],
     labels: ['Chọn đáp án đúng'],
-    solution: 'Bước 1: Chiều cao = Thể tích : Diện tích đáy = 336 : 48 = 7 cm.\nĐáp án: 7 cm.',
+    solution: 'Bước 1: Thể tích hộp bằng diện tích đáy nhân chiều cao.\nBước 2: Muốn tìm chiều cao, lấy thể tích chia cho diện tích đáy. Ta được 336 : 48 = 7 cm.\nĐáp án: 7 cm.',
     refs: [{route: 'learn/G05T12/1', note: 'Tìm kích thước còn thiếu từ thể tích hình hộp chữ nhật'}],
    },
    {
@@ -2518,7 +2518,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[Đề chính thức Cầu Giấy 2021 · Câu 1] Tính giá trị biểu thức: 4,2 × (13/9) + 4,2 × (5/9).',
     answers: ['8.4|8,4|42/5'],
     labels: ['Kết quả'],
-    solution: 'Bước 1: Đặt 4,2 chung: 4,2 × (13/9 + 5/9) = 4,2 × (18/9) = 4,2 × 2 = 8,4.\nĐáp số: 8,4.',
+    solution: 'Bước 1: Cả hai tích cùng có thừa số 4,2.\nBước 2: Cộng hai phân số cùng mẫu trước, ta có 13/9 + 5/9 = 18/9 = 2. Nhân lại với 4,2 được 8,4.\nĐáp số: 8,4.',
     refs: [{route: 'learn/G05T05/2', note: 'Tính thuận tiện kết hợp số thập phân và phân số'}],
    },
    {
@@ -2528,7 +2528,7 @@ export const OFFICIAL_PAPERS_56 = [
     prompt: '[Đề chính thức Cầu Giấy 2021 · Câu 2] 3 ha gấp 75 m² bao nhiêu lần?',
     answers: ['400'],
     labels: ['Số lần'],
-    solution: 'Bước 1: Đổi 3 ha = 30 000 m².\nBước 2: Số lần gấp = 30 000 : 75 = 400 lần.\nĐáp số: 400.',
+    solution: 'Bước 1: Muốn biết gấp mấy lần, em cần hai diện tích cùng đơn vị.\nBước 2: Vì 1 ha = 10 000 m² nên 3 ha = 30 000 m². Lấy diện tích lớn chia diện tích nhỏ, ta có 30 000 : 75 = 400 lần.\nĐáp số: 400.',
     refs: [{route: 'learn/G05T06/0', note: 'Đổi đơn vị héc-ta (1 ha = 10 000 m²)'}],
    },
    {
@@ -2699,7 +2699,7 @@ export const OFFICIAL_PAPERS_56 = [
     options: ['6', '8', '12', '18', '24'],
     answers: ['24'],
     labels: ['Choose the correct answer'],
-    solution: 'Bước 1: Số cốc đường = 2 × 3 = 6 cốc.\nBước 2: Số cốc nước = 4 × 6 = 24 cốc.\nĐáp án: 24.',
+    solution: 'Bước 1: Lượng đường gấp đôi lượng nước chanh, nên cần 2 × 3 = 6 cốc đường.\nBước 2: Lượng nước gấp 4 lần lượng đường vừa tìm, nên cần 4 × 6 = 24 cốc nước.\nĐáp án: 24.',
     refs: [{route: 'learn/G05T07/0', note: 'Tính đại lượng theo chuỗi tỉ số gấp nhiều lần'}],
    },
    {

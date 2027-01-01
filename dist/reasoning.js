@@ -1,3 +1,4 @@
+import {visualGuide} from './visual-guide.js';
 import {skillsByGrade} from './reasoning-data.js';
 import {REASONING_RICH_G56} from './reasoning-rich-g56.js';
 import {REASONING_RICH_OTHER} from './reasoning-rich-all.js';
@@ -101,31 +102,31 @@ export function reasoningPage(grade, rawSlot, attempts = []) {
   const slot = Number(rawSlot);
   const skill = rawSlot !== undefined && skills[slot];
   const backLink = '<a class="back-link" href="#year">← Lộ trình Toán</a>';
-  const section = '<div class="section-heading"><span class="eyebrow">BÀI HỌC THÊM TƯ DUY · NGOÀI CHƯƠNG TRÌNH BỘ GD&amp;ĐT · LỚP ' + grade + '</span>';
+  const section = '<div class="section-heading"><span class="eyebrow">TƯ DUY · LỚP ' + grade + '</span>';
   if (!skill) {
     const ordered = skills.map((s, i) => ({s, i, week: introWeeks[i] || 35})).sort((a, b) => a.week - b.week);
-    return backLink + section + '<h1>' + courseTitle + '</h1><p>Mục tiêu: rèn cách phân tích đề, lập luận ngược, chia trường hợp và tự kiểm tra để giải tốt các bài toán khó và đề thi chuyên (tự chọn, không bắt buộc).</p></div>' +
+    return backLink + section + '<h1>' + courseTitle + '</h1><p>Chọn một cách nghĩ em muốn thử. Đọc ví dụ rồi giải thích bằng lời của em trước khi làm bài.</p></div>' +
       ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${esc(s.name)}</h2><p>${esc(s.signal)}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
   }
   const rich = REASONING_RICH_ALL[skill.id];
   if (rich) {
     const tierCodes = ['c', 'v', 'n', 't'];
     const tierDescs = [
-      'Khởi động làm quen đúng cách nghĩ của kỹ năng này',
+      'Làm quen với một bước đầu tiên',
       'Kết hợp 2–3 bước biến đổi hoặc ràng buộc thực tế',
-      'Mức phân hóa cao (dạng hay gặp ở đề chọn lọc)',
-      'Thử sức bài khó — tự chọn thêm, không bắt buộc',
+      'Tự chọn cách giải và kiểm tra từng điều kiện',
+      'Thử thêm một bài khó khi em đã sẵn sàng',
     ];
     const valueSection = `<section class="year-panel pilot-value-section">
-      <div class="pilot-section-head"><div><span class="eyebrow">TỔNG QUAN KỸ NĂNG TƯ DUY</span><h2>Giá trị của cách nghĩ này</h2></div><span class="logic-sub-pill">Mở rộng tự chọn</span></div>
-      <div class="pilot-core-idea"><h3>💡 Ý chính</h3><p>${esc(rich.coreIdea)}</p></div>
-      <div class="pilot-visual-grid"><div class="pilot-visual-wrap">${rich.svg}</div><div class="pilot-image-why"><span class="pill">SƠ ĐỒ TRỰC QUAN &amp; LIÊN HỆ Ý CHÍNH</span><h3>Vì sao sơ đồ này giúp em hiểu cách nghĩ?</h3><p>${esc(rich.imageWhy)}</p></div></div>
+      <div class="pilot-section-head"><div><span class="eyebrow">TỔNG QUAN KỸ NĂNG TƯ DUY</span><h2>Thử một ví dụ</h2></div><span class="logic-sub-pill">Mở rộng tự chọn</span></div>
+      <div class="pilot-core-idea"><h3>Ý chính</h3><p>${esc(rich.coreIdea)}</p></div>
+   ${visualGuide(skill.id,rich)}
       <div class="pilot-apply-wrap"><h3>🚀 Áp dụng vào đâu?</h3><div class="pilot-apply-grid"><article class="pilot-apply-card pilot-apply-math"><h4>📐 Trong Toán học</h4><ul>${rich.applications.math.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article><article class="pilot-apply-card pilot-apply-real"><h4>🌍 Ứng dụng thực tế</h4><ul>${rich.applications.realWorld.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article></div></div>
     </section>`;
-    const lessonsSection = `<section class="pilot-lessons-section"><div class="pilot-section-head"><div><span class="eyebrow">HƯỚNG DẪN CHI TIẾT (${rich.lessons.length} PHẦN)</span><h2>Nắm chắc cách nghĩ &amp; Ví dụ mẫu</h2></div><p class="small">Bấm từng thanh ngang để mở rộng hoặc thu gọn.</p></div><div class="lesson-accordion-list">${rich.lessons.map((l, i) => `<details class="lesson-accordion" ${i === 0 ? 'open' : ''}><summary class="lesson-accordion-bar"><span class="lesson-num-pill">PHẦN ${i + 1}</span><div class="lesson-bar-main"><h3>${esc(l.title)}</h3><p>${esc(l.body.split('\n')[0].replace(/^Hiểu trực quan:\s*/, ''))}</p></div><span class="lesson-bar-status"><span class="lesson-open-lbl">Mở xem ⌄</span><span class="lesson-close-lbl">Thu gọn ⌃</span></span></summary><div class="lesson-accordion-body"><div class="lesson-body-block"><h4>1. Nguyên tắc &amp; Cách hiểu</h4><div class="theory-prose">${fmtProse(l.body)}</div></div><div class="lesson-body-block"><h4>2. Ví dụ mẫu từng bước</h4><div class="course-worked">${fmtProse(l.example)}</div></div><div class="theory-trap"><h4>⚠ Lỗi hay sai &amp; Cách tránh</h4>${fmtProse(l.trap)}</div></div></details>`).join('')}</div></section>`;
+    const lessonsSection = `<section class="pilot-lessons-section"><div class="pilot-section-head"><div><span class="eyebrow">HƯỚNG DẪN CHI TIẾT (${rich.lessons.length} PHẦN)</span><h2>Từng bước và ví dụ</h2></div><p class="small">Chọn tên một phần để đọc.</p></div><div class="lesson-accordion-list">${rich.lessons.map((l, i) => `<details class="lesson-accordion" ${i === 0 ? 'open' : ''}><summary class="lesson-accordion-bar"><span class="lesson-num-pill">PHẦN ${i + 1}</span><div class="lesson-bar-main"><h3>${esc(l.title)}</h3><p>${esc(l.body.split('\n')[0].replace(/^Hiểu trực quan:\s*/, ''))}</p></div><span class="lesson-bar-status"><span class="lesson-open-lbl">Mở xem ⌄</span><span class="lesson-close-lbl">Thu gọn ⌃</span></span></summary><div class="lesson-accordion-body"><div class="lesson-body-block"><h4>1. Nguyên tắc &amp; Cách hiểu</h4><div class="theory-prose">${fmtProse(l.body)}</div></div><div class="lesson-body-block"><h4>2. Ví dụ mẫu từng bước</h4><div class="course-worked">${fmtProse(l.example)}</div></div><div class="theory-trap"><h4>Chỗ dễ nhầm</h4>${fmtProse(l.trap)}</div></div></details>`).join('')}</div></section>`;
     const groups = [['home', '🏠 Trong nhà'], ['road', '🚶 Trên đường đi học'], ['school', '🏫 Ở trường']].map(([key, label]) => ({key, label, items: rich.lifeQuestions.filter(x => x.place === key)})).filter(g => g.items.length);
     let qIdx = 0;
-    const lifeSection = `<section class="year-panel pilot-life-section"><span class="eyebrow">VẬN DỤNG THỰC TẾ MỖI NGÀY</span><h2>🌱 Hãy thử áp dụng trong cuộc sống xung quanh em</h2><p class="small" style="margin:-4px 0 14px">Thử dùng chính cách nghĩ này cho vài tình huống quanh em để thấy tư duy Toán thật sống động!</p><div class="life-groups-grid">${groups.map(g => `<article class="life-group-card life-${g.key}"><h3>${g.label}</h3><ol class="life-q-list" start="${qIdx + 1}">${g.items.map(it => { qIdx++; return `<li>${esc(it.q)}</li>`; }).join('')}</ol></article>`).join('')}</div></section>`;
+    const lifeSection = `<section class="year-panel pilot-life-section"><span class="eyebrow">VẬN DỤNG THỰC TẾ MỖI NGÀY</span><h2>Thử ở nhà và ở trường</h2><p class="small" style="margin:-4px 0 14px">Chọn một câu. Nói cách làm của em và kiểm tra lại bằng một ví dụ.</p><div class="life-groups-grid">${groups.map(g => `<article class="life-group-card life-${g.key}"><h3>${g.label}</h3><ol class="life-q-list" start="${qIdx + 1}">${g.items.map(it => { qIdx++; return `<li>${esc(it.q)}</li>`; }).join('')}</ol></article>`).join('')}</div></section>`;
     const practiceSection = `<section class="pilot-practice-section"><div class="pilot-section-head"><div><span class="eyebrow">THỰC HÀNH 4 MỨC · CÓ GỢI Ý &amp; LỜI GIẢI CHI TIẾT</span><h2>Em tự làm (${levels.length} mức)</h2></div></div><div class="tier-accordion-list">${levels.map((lv, i) => {
       const qid = `${skill.id}-${i}`;
       const item = skill.items[i];

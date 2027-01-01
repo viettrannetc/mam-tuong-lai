@@ -519,7 +519,7 @@ GRADE10_LESSONS = {
         (
             'Biến cố đối & Quy tắc tính nhanh xác suất "có ít nhất một"',
             'Biến cố đối của A (ký hiệu Ā) là biến cố "A KHÔNG xảy ra".\n'
-            '• Công thức vàng: P(A) + P(Ā) = 1 ⇒ P(A) = 1 − P(Ā).\n'
+            '• Công thức: P(A) + P(Ā) = 1 ⇒ P(A) = 1 − P(Ā).\n'
             'Khi đề bài hỏi xác suất "có ít nhất 1 sản phẩm lỗi", "có ít nhất 1 bi xanh", "có ít nhất 1 mặt ngửa", hãy lập ngay biến cố đối Ā ("KHÔNG có cái nào") để tính chỉ trong 1 bước.',
             'Ví dụ: Hộp có 5 bi đỏ và 4 bi xanh. Rút ngẫu nhiên 3 bi. Tính xác suất rút được ÍT NHẤT 1 bi xanh.\n'
             'Bước 1: Không gian mẫu: n(Ω) = C₉³ = 84.\n'
@@ -768,7 +768,7 @@ GRADE11_LESSONS = {
             'Tổng cấp số nhân lùi vô hạn & Ứng dụng tăng trưởng/quãng đường',
             'CSN có công bội thỏa |q| < 1 gọi là CSN LÙI VÔ HẠN.\n'
             '• Tổng vô hạn: S = u₁ + u₂ + u₃ + ... = u₁ / (1 − q) (vì qⁿ → 0 khi n → +∞).\n'
-            'Ứng dụng kinh điển: Đổi số thập phân vô hạn tuần hoàn sang phân số, tính tổng quãng đường quả bóng nảy giảm dần, tổng diện tích các hình đồng dạng lồng nhau.',
+            'Ứng dụng: Đổi số thập phân vô hạn tuần hoàn sang phân số, tính tổng quãng đường quả bóng nảy giảm dần, tổng diện tích các hình đồng dạng lồng nhau.',
             'Ví dụ: Một quả bóng thả rơi từ độ cao 4 m; mỗi lần chạm đất lại nảy lên bằng 1/2 độ cao trước đó. Tính tổng quãng đường bóng đi được cho đến khi dừng hẳn.\n'
             'Bước 1: Quãng đường rơi lần đầu là 4 m. Sau đó mỗi nhịp bóng vừa nảy lên vừa rơi xuống tạo quãng đường: 2·(2) = 4 m; 2·(1) = 2 m; 2·(0,5) = 1 m; ...\n'
             'Bước 2: Phần sau là CSN lùi vô hạn với u₁ = 4, q = 1/2 ⇒ S_sau = 4 / (1 − 1/2) = 8 m.\n'
@@ -800,7 +800,7 @@ GRADE11_LESSONS = {
             '  [(n² + 4n) − n²] / [√(n² + 4n) + n] = 4n / [√(n² + 4n) + n].\n'
             'Bước 2: Chia cả tử và mẫu cho n (đưa n vào trong căn thành n²): 4 / [√(1 + 4/n) + 1].\n'
             'Bước 3: Khi n → +∞: 4 / (√1 + 1) = 4 / 2 = 2.',
-            'Lỗi hay sai: Viết lim[√(n² + 4n) − n] = lim(√n² − n) = 0 (sai hoàn toàn vì bỏ rơi hạng tử 4n gây lệch kết quả từ 2 xuống 0!).'
+            'Nếu bỏ 4n dưới căn, em sẽ nhận được 0. Hãy nhân với biểu thức liên hợp trước. Khi đó tử số còn 4n, chia cả tử và mẫu cho n thì giới hạn là 4/(1 + 1) = 2.'
         ),
         (
             'Giới hạn dãy chứa lũy thừa aⁿ & Giới hạn vô cực',
@@ -1051,7 +1051,7 @@ GRADE11_LESSONS = {
         (
             'Đường thẳng vuông góc với mặt phẳng & Hai mặt phẳng vuông góc',
             '• Điều kiện chứng minh d ⊥ (P): d vuông góc với HAI ĐƯỜNG THẲNG CẮT NHAU a, b nằm trong (P).\n'
-            '• Hệ quả cực mạnh: Nếu d ⊥ (P) thì d vuông góc với MỌI đường thẳng nằm trong (P).\n'
+            '• Hệ quả: Nếu d ⊥ (P) thì d vuông góc với MỌI đường thẳng nằm trong (P).\n'
             '• Định lí ba đường vuông góc: Cho a ⊂ (P), đường xiên d có hình chiếu d′ trên (P): a ⊥ d ⇔ a ⊥ d′.\n'
             '• Hai mặt phẳng vuông góc: (P) ⊥ (Q) khi (P) chứa 1 đường thẳng vuông góc với (Q).',
             'Ví dụ: Cho hình chóp S.ABC có SA ⊥ (ABC) và tam giác ABC vuông tại B. Chứng minh BC ⊥ (SAB).\n'
@@ -1178,7 +1178,7 @@ GRADE11_LESSONS = {
             'Bước 1: Dùng công thức nhanh cho phân thức (a=2, b=1, c=1, d=−3):\n'
             '  y′ = [2·(−3) − 1·1] / (x − 3)² = −7 / (x − 3)².\n'
             'Bước 2: Dùng quy tắc tích cho y = x²·eˣ: y′ = (x²)′·eˣ + x²·(eˣ)′ = 2x·eˣ + x²·eˣ = (x² + 2x)eˣ.',
-            'Lỗi hay sai: Viết (u·v)′ = u′·v′ (sai hoàn toàn!), hoặc viết nhầm dấu cộng ở tử số trong công thức đạo hàm thương (u/v)′.'
+            'Với tích, em lấy đạo hàm từng thừa số và giữ nguyên thừa số kia rồi cộng hai kết quả. Ta có (uv)′ = u′v + uv′. Với thương, tử số là u′v − uv′ và mẫu số là v², với v ≠ 0.'
         ),
         (
             'Đạo hàm hàm hợp — Quy tắc dây chuyền [f(u)]′ = f′(u)·u′',
@@ -1283,7 +1283,7 @@ GRADE12_LESSONS = {
         ),
         (
             'Bài toán tham số m để hàm bậc 3 và phân thức đơn điệu trên R hoặc khoảng',
-            'Hai công thức tham số m kinh điển trong đề thi THPT:\n'
+            'Hai công thức liên quan đến tham số m trong đề thi THPT:\n'
             '• Hàm bậc 3 y = ax³ + bx² + cx + d (a ≠ 0) ĐỒNG BIẾN trên R ⇔ y′ = 3ax² + 2bx + c ≥ 0 ∀x ∈ R ⇔ a > 0 và Δ′_(y′) = b² − 3ac ≤ 0.\n'
             '  (Nghịch biến trên R ⇔ a < 0 và b² − 3ac ≤ 0).\n'
             '• Với y = (ax + b)/(cx + d) và c ≠ 0, loại x = −d/c rồi xét từng khoảng xác định.\n• Đạo hàm có mẫu là một bình phương dương. Dấu của đạo hàm là dấu của ad − bc.\n• Nếu ad − bc dương, hàm đồng biến trên từng khoảng. Nếu âm, hàm nghịch biến trên từng khoảng. Nếu bằng 0, hàm có giá trị không đổi trên tập xác định.',
@@ -1451,7 +1451,7 @@ GRADE12_LESSONS = {
             'Tích có hướng của u⃗ = (x₁; y₁; z₁) và v⃗ = (x₂; y₂; z₂) là MỘT VECTƠ vuông góc với cả u⃗ và v⃗:\n'
             '• [u⃗, v⃗] = (y₁z₂ − z₁y₂;  z₁x₂ − x₁z₂;  x₁y₂ − y₁x₂).\n'
             '  (Mẹo nhớ: che cột 1 tính định thức → che cột 2 tính rồi ĐỔI DẤU → che cột 3 tính).\n'
-            'Ba ứng dụng siêu tốc của tích có hướng:\n'
+            'Ba ứng dụng của tích có hướng:\n'
             '1) Tìm VTPT của mặt phẳng chứa 2 vectơ không cùng phương: n⃗ = [u⃗, v⃗].\n'
             '2) Diện tích tam giác ABC: S_ABC = (1/2)|[AB⃗, AC⃗]|.\n'
             '3) Thể tích tứ diện ABCD: V_ABCD = (1/6)|[AB⃗, AC⃗]·AD⃗| (đồng phẳng ⇔ tích hỗn tạp = 0).',
@@ -1528,7 +1528,7 @@ GRADE12_LESSONS = {
             'Bước 1: Đọc vectơ pháp tuyến n_P⃗ = (1; 1; 0).\n'
             'Bước 2: Dùng công thức SIN: sin φ = |1·1 + 0·1 + 1·0| / (√2 · √2) = 1/2.\n'
             'Bước 3: Suy ra góc φ = 30°.',
-            'Lỗi hay sai: Dùng COS thay cho SIN khi tính góc giữa đường thẳng và mặt phẳng (ra 60° thay vì 30° — lỗi mất điểm kinh điển thi THPT!).'
+            'Lỗi hay sai: Dùng COS thay cho SIN khi tính góc giữa đường thẳng và mặt phẳng (ra 60° thay vì 30°).'
         ),
         (
             'Phương trình mặt cầu & Tương giao đường thẳng – mặt phẳng – mặt cầu',
@@ -1613,7 +1613,7 @@ GRADE12_LESSONS = {
             'Bước 1: Giải x − 1 = 0 ⇒ x = 1 ∈ (0; 3). Tách cận tại 1.\n'
             'Bước 2: Trên [0; 1], x − 1 ≤ 0 nên |x − 1| = 1 − x; trên [1; 3], x − 1 ≥ 0 nên |x − 1| = x − 1.\n'
             'Bước 3: I = ∫_0^1 (1 − x)dx + ∫_1^3 (x − 1)dx = [x − x²/2]|_0^1 + [x²/2 − x]|_1^3 = 1/2 + (3/2 − (−1/2)) = 1/2 + 2 = 5/2.',
-            'Lỗi hay sai: Bỏ thẳng dấu trị tuyệt đối rồi tính |∫_0^3 (x − 1)dx| = |3/2| = 3/2 (sai hoàn toàn vì phần âm và phần dương triệt tiêu nhau!).'
+            'Trên đoạn từ 0 đến 1, đồ thị nằm dưới trục hoành. Nếu tính tích phân trước rồi lấy trị tuyệt đối, phần này bị trừ đi. Tách tại x = 1 và cộng hai diện tích, em được 1/2 + 2 = 5/2.'
         ),
         (
             'Ý nghĩa vật lý của Tích phân (Quãng đường từ vận tốc)',
@@ -1624,7 +1624,7 @@ GRADE12_LESSONS = {
             'Ví dụ: Một ô tô đang chạy vận tốc 15 m/s thì tăng tốc với vận tốc v(t) = 15 + 2t (m/s). Tính quãng đường xe đi được trong 5 giây đầu tăng tốc.\n'
             'Bước 1: Vì v(t) = 15 + 2t > 0 trên [0; 5] nên quãng đường S = ∫_0^5 (15 + 2t)dt.\n'
             'Bước 2: Tính nguyên hàm [15t + t²]|_0^5 = (15·5 + 25) − 0 = 100 (m).',
-            'Xe dừng sau 5 giây và đứng yên trong 3 giây sau. Dù đề hỏi quãng đường trong 8 giây, em chỉ dùng công thức vận tốc khi phanh từ giây 0 đến giây 5.'
+            'Em kiểm tra lại bằng vận tốc trung bình. Xe tăng tốc đều từ 15 m/s đến 15 + 2 × 5 = 25 m/s. Vận tốc trung bình là (15 + 25) : 2 = 20 m/s. Trong 5 giây, xe đi được 20 × 5 = 100 m. Nếu vận tốc đổi dấu, em cần tách khoảng ở chỗ đổi dấu để tính tích phân của |v(t)|.'
         ),
     ],
     'G12T10': [
@@ -1634,7 +1634,7 @@ GRADE12_LESSONS = {
             '  S = ∫_a^b |f(x)|dx.\n'
             '• Diện tích hình phẳng giới hạn bởi HAI đồ thị y = f(x), y = g(x) và x = a, x = b:\n'
             '  S = ∫_a^b |f(x) − g(x)|dx.\n'
-            'Quy trình không bao giờ sai: Nếu đề chưa cho sẵn cận a, b thì giải phương trình hoành độ giao điểm f(x) = g(x) để tìm các cận; nếu có nghiệm xen giữa thì tách tích phân để bỏ trị tuyệt đối.',
+            'Khi miền được giới hạn bởi hai đồ thị, giải f(x) = g(x) để tìm hoành độ các giao điểm. Trong đoạn cần tính, tách ở những điểm mà f(x) − g(x) đổi dấu. Trên mỗi đoạn nhỏ, lấy hàm ở trên trừ hàm ở dưới rồi tính tích phân.',
             'Ví dụ: Tính diện tích hình phẳng giới hạn bởi parabol y = x² và đường thẳng y = 2x.\n'
             'Bước 1: Giải phương trình hoành độ giao điểm: x² = 2x ⇔ x(x − 2) = 0 ⇔ x = 0 hoặc x = 2.\n'
             'Bước 2: Trên [0; 2], ta có 2x ≥ x² nên |2x − x²| = 2x − x².\n'
@@ -1718,24 +1718,24 @@ GRADE12_LESSONS = {
         ),
         (
             'Công thức Xác suất toàn phần',
-            'Khi không gian mẫu được chia thành 2 nhóm rời nhau B và B̄ (ví dụ 2 phân xưởng A và B, hoặc nam và nữ, hoặc bệnh và khỏe):\n'
+            'Chia sản phẩm thành hai nhóm theo nơi sản xuất. Gọi B là nhóm từ xưởng I và B̄ là nhóm từ xưởng II. Muốn tìm xác suất A là sản phẩm bị lỗi, cộng xác suất nhận được sản phẩm lỗi từ từng xưởng.\n'
             '• P(A) = P(B)·P(A|B) + P(B̄)·P(A|B̄).\n'
-            'Cách làm không bao giờ sai: Vẽ SƠ ĐỒ CÂY 2 tầng (tầng 1 chia nhóm B, B̄; tầng 2 chia A, Ā) hoặc lập BẢNG 2×2 theo 1 000 phần tử giả định rồi cộng các nhánh dẫn đến A.',
+            'Trên sơ đồ cây, tách hai xưởng ở tầng đầu. Từ mỗi xưởng, vẽ một nhánh lỗi và một nhánh đạt. Nhân dọc theo từng đường đi đến sản phẩm lỗi, rồi cộng hai kết quả.',
             'Ví dụ: Phân xưởng I sản xuất 60% sản phẩm với tỉ lệ lỗi 2%; phân xưởng II sản xuất 40% sản phẩm với tỉ lệ lỗi 3%. Lấy ngẫu nhiên 1 sản phẩm, tính xác suất nó bị lỗi.\n'
             'Bước 1: Đặt B = "do xưởng I làm" ⇒ P(B) = 0,6; P(B̄) = 0,4. Đặt A = "sản phẩm bị lỗi" ⇒ P(A|B) = 0,02; P(A|B̄) = 0,03.\n'
             'Bước 2: Áp dụng công thức xác suất toàn phần:\n'
-            '  P(A) = 0,6 × 0,02 + 0,4 × 0,03 = 0,012 + 0,012 = 0,024 (tức 2,4%).',
+            '  P(A) = 0,6 × 0,02 + 0,4 × 0,03 = 0,012 + 0,012 = 0,024 (tức 2,4%).\nNếu có 1 000 sản phẩm đúng theo các tỉ lệ trên, xưởng I có 600 × 2% = 12 sản phẩm lỗi. Xưởng II có 400 × 3% = 12 sản phẩm lỗi. Tính chung là 24 trong 1 000 sản phẩm.',
             'Lỗi hay sai: Cộng thẳng 2% + 3% = 5% hoặc lấy trung bình cộng (2% + 3%)/2 = 2,5% mà quên trọng số 60% và 40% của hai phân xưởng!'
         ),
         (
             'Công thức Bayes — Đảo ngược điều kiện từ kết quả quan sát',
             'Công thức Bayes giúp trả lời câu hỏi NGƯỢC: "Đã thấy kết quả A xảy ra, vậy xác suất nguyên nhân đến từ nhóm B là bao nhiêu?"\n'
             '• P(B|A) = [ P(B) · P(A|B) ] / P(A) = [ P(B)·P(A|B) ] / [ P(B)·P(A|B) + P(B̄)·P(A|B̄) ].\n'
-            'Mẹo nhớ siêu dễ: "Xác suất của nhánh B thuận lợi chia cho TỔNG xác suất tất cả các nhánh dẫn tới A".',
+            'Vì đã biết A xảy ra, ta chỉ xét những trường hợp thuộc A. Mẫu số là xác suất của cả nhóm A và phải lớn hơn 0. Tử số là xác suất vừa thuộc A vừa thuộc nhóm cần tìm.',
             'Ví dụ: Xưởng I làm 60% sản phẩm, xưởng II làm 40%. Tỉ lệ lỗi tương ứng là 2% và 3%. Chọn ngẫu nhiên một sản phẩm và thấy nó bị lỗi. Xác suất sản phẩm này đến từ xưởng II là bao nhiêu?\n'
             'Bước 1: Gọi A là biến cố sản phẩm bị lỗi, B là biến cố sản phẩm do xưởng I làm. Xưởng II ứng với B̄. Tính từ cả hai xưởng, P(A) = 0,6 × 0,02 + 0,4 × 0,03 = 0,024.\n'
             'Bước 2: Nhánh từ xưởng II bị lỗi: P(B̄)·P(A|B̄) = 0,4 × 0,03 = 0,012.\n'
-            'Bước 3: Theo Bayes: P(B̄|A) = 0,012 / 0,024 = 0,5 (50%).',
+            'Bước 3: P(B̄|A) = 0,012 / 0,024 = 0,5 (50%). Hình dung 24 sản phẩm lỗi ở ví dụ trước. Trong đó có 12 sản phẩm từ xưởng II, tức 12/24 = 1/2.',
             'Lỗi hay sai: Lấy luôn P(A|B̄) = 0,03 làm đáp số cho P(B̄|A), hoặc chia nhầm mẫu số cho P(B̄) thay vì P(A).'
         ),
     ],
@@ -1812,7 +1812,7 @@ def custom_math_svg(uid, title):
             '<text x="438" y="294" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4436">• Vuông góc: u⃗ ⊥ v⃗ ⇔ u⃗ · v⃗ = 0</text>'
             '<text x="438" y="336" font-family="Arial,sans-serif" font-size="16" fill="#466357">Chú ý: Tích vô hướng là MỘT SỐ THỰC</text>'
             '<rect x="45" y="394" width="710" height="48" rx="12" fill="#1d4436"/>'
-            '<text x="92" y="425" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Quy tắc trừ chung gốc: OB⃗ − OA⃗ = AB⃗  (lấy tọa độ ĐIỂM CUỐI trừ ĐIỂM ĐẦU)</text>'
+            '<text x="92" y="425" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">OB⃗ − OA⃗ = AB⃗. Lấy từng tọa độ của B trừ tọa độ tương ứng của A.</text>'
         )
         return _svg_wrap(title, body)
 
@@ -1958,7 +1958,7 @@ def custom_math_svg(uid, title):
             '<text x="515" y="340" font-family="Arial,sans-serif" font-size="16" fill="#2f664b">• Chóp: V = (1/3) · B · h</text>'
             '<text x="515" y="368" font-family="Arial,sans-serif" font-size="16" fill="#2f664b">• Lăng trụ: V = B · h</text>'
             '<rect x="75" y="408" width="690" height="44" rx="12" fill="#1d4436"/>'
-            '<text x="122" y="436" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Muốn chứng minh d ⊥ (P): chỉ ra d vuông góc với HAI đường CẮT NHAU trong (P)</text>'
+            '<text x="122" y="436" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Nếu d vuông góc với hai đường cắt nhau trong (P) thì d ⊥ (P).</text>'
         )
         return _svg_wrap(title, body)
 
@@ -2074,7 +2074,7 @@ def custom_math_svg(uid, title):
             '<text x="478" y="346" font-family="Arial,sans-serif" font-size="16" fill="#c85a32">• Diện tích luôn ≥ 0 (nhớ dấu |...|)</text>'
             '<text x="478" y="372" font-family="Arial,sans-serif" font-size="16" fill="#2f664b">• Thiết diện S(x): V = ∫_a^b S(x)dx</text>'
             '<rect x="65" y="408" width="700" height="44" rx="12" fill="#1d4436"/>'
-            '<text x="122" y="437" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Tích phân xác định là MỘT CON SỐ (không có + C); diện tích phải đặt trị tuyệt đối!</text>'
+            '<text x="122" y="437" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Khi tính diện tích giữa đồ thị và trục Ox, lấy tích phân của |f(x)|.</text>'
         )
         return _svg_wrap(title, body)
 
