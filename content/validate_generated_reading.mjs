@@ -68,11 +68,13 @@ function inspectIllustration(q,stats){
   let m;
   if(s.startsWith('Mỗi quyển vở có cùng một giá.')){
     const [a,cost,b]=s.match(/\d+/g).map(Number);
+    const unit=s.includes('nghìn đồng')?'nghìn đồng':'đồng';
     const total=Number(q.answers[0]);
     assert.ok(Number.isInteger(cost/a)&&a*total===cost*b&&answerCorrect(q,[String(total)]),q.id);
     assert.equal(html.match(/<rect /gu)?.length,a+b,q.id);
-    assert.ok(html.includes(`${b} quyển hết ? nghìn đồng`)&&!html.includes(`giá ${cost/a} nghìn đồng`),q.id);
-    assert.ok(worked.includes(`${b} quyển hết ${total} nghìn đồng`),q.id);
+    assert.ok(html.includes(`${b} quyển hết ? ${unit}`)&&!html.includes(`giá ${cost/a} ${unit}`),q.id);
+    assert.equal(html.includes('nghìn đồng'),unit==='nghìn đồng',q.id);
+    assert.ok(worked.includes(`${b} quyển hết ${total} ${unit}`),q.id);
   }
   if(s.startsWith('Cô có ')&&s.includes('chiếc bút. Cô muốn chia hết')){
     const [a,b]=s.match(/\d+/g).map(Number);

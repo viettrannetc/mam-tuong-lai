@@ -6,6 +6,9 @@ export function questionAudio(q) {
   if (q.listeningOnly) return audio;
   const normal=s=>s.normalize('NFC').replace(/\s+/gu,' ').trim();
   const passage=normal(audio);
+  // A missing word may also appear in a list of suggested choices.
+  const key=s=>normal(s).toLowerCase().replace(/[.!?]+$/u,'');
+  if(q.answers?.some(a=>String(a).split('|').some(v=>key(v)===key(passage))))return '';
   return [q.passage,promptParts(q).text].some(s=>s && normal(s).includes(passage)) ? audio : '';
 }
 

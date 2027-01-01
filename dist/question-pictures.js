@@ -355,8 +355,8 @@ function colourGroups(counts,names,caption){
  const rows=counts.map((n,i)=>{
   const y=23+42*i,white=names[i]==='Trắng';
   const fill=white?'#fff':names[i]==='Tím'?'#8657bc':colors[i][1];
-  const step=n===10?24:27;
-  return label(31,y+5,names[i])+range(n).map(j=>`<circle cx="${76+step*j}" cy="${y}" r="10" fill="${fill}" stroke="${white?'#435d58':'none'}"/>`).join('');
+  const step=Math.min(27,Math.floor(222/Math.max(1,n-1)));
+  return label(31,y+5,names[i])+range(n).map(j=>`<circle cx="${76+step*j}" cy="${y}" r="${Math.min(10,(step-2)/2)}" fill="${fill}" stroke="${white?'#435d58':'none'}"/>`).join('');
  }).join('');
  return figure('groups',drawing(counts.map((n,i)=>names[i]+' '+n).join(', '),rows,42*counts.length+4),caption);
 }
@@ -531,15 +531,91 @@ function oddTable(){
  return figure('zigzag',drawing('Từ cột A sang D, hàng 1 có 1, 3, 5, 7. Hàng 2 có 15, 13, 11, 9. Hàng 3 có 17, 19, 21, 23.',columns+rows,180),
   'Theo chiều mũi tên, sau 7 em viết 9 ngay bên dưới. Sau 15 em viết 17 ngay bên dưới rồi lại đi sang phải.');
 }
-function notebookPrices(first,cost,second,worked){
+function notebookPrices(first,cost,second,worked,unit,tender=0){
  const price=cost/first;
  const row=(n,y,name,total)=>label(36,y+17,name)+range(n).map(i=>{
   const x=72+i*18;
   return `<rect x="${x}" y="${y}" width="14" height="22" rx="2" fill="#e3f2eb"/>`+path(`M${x+3} ${y+2}v18M${x+6} ${y+6}h6`);
- }).join('')+label(155,y+45,`${n} quyển hết ${total} nghìn đồng`);
- const alt=`Lan mua ${first} quyển hết ${cost} nghìn đồng. Minh mua ${second} quyển.`;
- return figure('notebooks',drawing(alt,row(first,7,'Lan',cost)+row(second,69,'Minh',worked?price*second:'?'),126),
-  worked?`Mỗi quyển đều có giá ${cost} : ${first} = ${price} nghìn đồng.`:'Mỗi hình là một quyển vở. Giá mỗi quyển ở hai hàng đều như nhau.');
+ }).join('')+label(155,y+45,`${n} quyển hết ${total} ${unit}`);
+ const change=tender?label(155,141,`Minh đưa ${tender} đồng`):'';
+ const alt=`Lan mua ${first} quyển hết ${cost} ${unit}. Minh mua ${second} quyển.`;
+ return figure('notebooks',drawing(alt,row(first,7,'Lan',cost)+row(second,69,'Minh',worked?price*second:'?')+change,tender?153:126),
+  worked?`Mỗi quyển đều có giá ${cost} : ${first} = ${price} ${unit}.`:'Mỗi hình là một quyển vở. Giá mỗi quyển ở hai hàng đều như nhau.');
+}
+// Each preview shows only what the reader has at the start. The worked
+// diagram is rendered inside the answer panel after submission.
+function packObjects(total,capacity,bus,worked,division=false){
+ const full=Math.floor(total/capacity),rem=total%capacity;
+ const clusters=worked?Math.ceil(total/capacity):0;
+ const dot=(x,y,filled)=>`<circle cx="${x}" cy="${y}" r="5" fill="${filled?'#1b6250':'#fff'}" stroke="${filled?'none':'#6b8c80'}"/>`;
+ const space=capacity*14+16,perRow=Math.floor(302/space);
+ const unit=bus?'hành khách':division?'chấm':'viên bi',container=bus?'xe':division?'nhóm':'túi';
+ const group=(x,y,count)=>`<g transform="translate(${x} ${y})"><rect width="${space-6}" height="26" rx="7" fill="#fff1ce"/>`+
+   range(capacity).map(i=>dot(12+i*14,13,i<count)).join('')+(bus?path(`M9 27v4h7v-4M${space-22} 27v4h7v-4`):'')+'</g>';
+ if(!worked){
+  const rows=Math.ceil(total/15),y=rows*17+47;
+  const dots=range(total).map(i=>dot(155-9*(Math.min(15,total)-1)+18*(i%15),37+Math.floor(i/15)*17,true)).join('');
+  const desc=bus?`Một xe chở tối đa ${capacity} khách`:division?`Một nhóm có ${capacity} chấm`:`Mỗi túi đầy có ${capacity} viên`;
+  return figure(division?'division':'packing',drawing(`${total} ${unit}. ${desc}.`,label(155,18,`${total} ${unit}`)+dots+label(155,y+4,desc)+group((316-space)/2,y+15,0),y+54),
+   division?'Em khoanh các chấm xanh thành từng nhóm theo mẫu bên dưới. Chấm nào còn lẻ thì để riêng.':bus?'Mỗi chấm xanh là một hành khách. Mỗi vòng tròn trống là một chỗ ngồi trên xe mẫu.':'Mỗi chấm xanh là một viên bi. Hàng vòng tròn trống cho thấy sức chứa của một túi.');
+ }
+ const illustrated=range(clusters).map(i=>{
+  const x=5+i%perRow*space,y=6+Math.floor(i/perRow)*40;
+  return !bus&&i===full?range(rem).map(j=>dot(x+12+j*14,y+13,true)).join(''):group(x,y,Math.min(total-i*capacity,capacity));
+ }).join('');
+ const text=bus&&rem?`${full} xe đầy chỗ. Còn ${rem} người nên cần thêm một xe, dù xe này chưa đầy.`:
+  `${full} ${container} đầy. ${rem?`Còn ${rem} ${unit} chưa đủ một ${container}.`:`Vừa hết ${total} ${unit}.`}`;
+ return figure(division?'division':'packing',drawing(text,illustrated,Math.ceil(clusters/perRow)*40+6),text);
+}
+function ladder(length,foot,worked){
+ const height=worked?`${Math.sqrt(length*length-foot*foot)} m`:'? m';
+ const rails=`<g transform="translate(84 22) rotate(53.130102)"><rect x="0" y="-7" width="180" height="14" rx="3" fill="#ffedbf"/>`+range(9).map(i=>path(`M${18+i*18} -7v14`)).join('')+'</g>';
+ return figure('ladder',drawing(`Thang dài ${length} m. Chân thang cách tường ${foot} m. Tường và mặt đất tạo góc vuông.`,
+  path('M84 7V166H257M85 151h14v15')+rails+label(44,86,'Tường')+label(44,108,height)+label(181,78,length+' m')+label(138,189,foot+' m')+label(239,189,'Mặt đất'),201),
+  'Đầu trên chạm tường, chân thang chạm đất. Cạnh nằm nghiêng là chiếc thang. Ô vuông nhỏ đánh dấu góc giữa tường và mặt đất.');
+}
+function chord(radius,distance,worked){
+ const span=worked?Math.sqrt(radius**2-distance**2):'?';
+ return figure('chord',drawing(`Tâm O, bán kính OA dài ${radius} cm. H nằm trên dây AB. OH dài ${distance} cm và vuông góc với AB.`,
+  '<circle cx="155" cy="112" r="100" fill="#eff8f2"/>'+path('M75 52H235M75 52L155 112M155 52V112M155 64h12V52')+
+  '<circle cx="155" cy="112" r="3"/>'+label(60,49,'A')+label(250,49,'B')+label(155,43,'H')+label(155,132,'O')+
+  label(101,110,`${radius} cm`)+label(197,84,`${distance} cm`)+label(155,173,worked?`AH = HB = ${span} cm`:'AB = ? cm'),222),
+  'Đường nối hai điểm A và B là dây cung. Đoạn OH cho biết khoảng cách từ tâm O đến dây AB.');
+}
+function sequenceGaps(first,n,last,worked){
+ const delta=(last-first)/(n-1),step=272/(n-1);
+ const marks=range(n).map(i=>{
+  const x=19+i*step,term=worked||i===0||i===n-1?first+i*delta:'?';
+  return label(x,22,i+1)+`<circle cx="${x}" cy="44" r="4" fill="#185740"/>`+label(x,70,term);
+ }).join('');
+ return figure('sequence',drawing(`Số hạng đầu là ${first}. Vị trí thứ ${n} có giá trị ${last}.`,path('M19 44H291')+marks,82),
+  worked?`Từ vị trí 1 đến vị trí ${n} có ${n-1} khoảng. Mỗi bước tăng thêm ${delta}.`:'Hàng trên ghi vị trí. Hàng dưới ghi giá trị. Em đi từ chấm đầu đến chấm cuối, mỗi lần sang chấm kế tiếp là một bước.');
+}
+function factories(a,b,worked){
+ const result=worked?label(78,147,`${6*a} lỗi / 600`)+label(232,147,`${4*b} lỗi / 400`):'';
+ return figure('factories',drawing(`A làm 60% tổng số sản phẩm, trong đó ${a}% lỗi. B làm 40% tổng số sản phẩm, trong đó ${b}% lỗi.`,
+  label(155,20,worked?'Giả sử có 1 000 sản phẩm':'Toàn bộ sản phẩm')+path('M155 26v11H78v12M155 37h77v12')+
+  [a,b].map((rate,i)=>`<rect x="${9+154*i}" y="49" width="138" height="72" rx="9" fill="${i?'#fff1cd':'#dcf0e7'}"/>`+
+   label(78+154*i,70,i?'Xưởng B':'Xưởng A')+label(78+154*i,91,i?'Làm 40%':'Làm 60%')+label(78+154*i,112,`${rate}% bị lỗi`)).join('')+result,worked?158:131),
+  'Tỉ lệ làm ra sản phẩm tính trên cả hai xưởng. Tỉ lệ bị lỗi của mỗi xưởng chỉ tính trên những sản phẩm do chính xưởng đó làm.');
+}
+function englishCases(s,worked){
+ if(s.startsWith('A flag has a top stripe and a bottom stripe.')){
+  const flag=`<rect x="82" y="8" width="146" height="44" fill="#fff"/><rect x="82" y="52" width="146" height="44" fill="#fff"/>`+label(155,35,'Top')+label(155,79,'Bottom');
+  return figure('flag',drawing('A flag with two stripes, top and bottom. Choose red, blue or green.',flag+
+   ['red','blue','green'].map((v,i)=>`<circle cx="${41+i*92}" cy="119" r="9" fill="${['#bd3543','#1863b3','#198356'][i]}" stroke="none"/>`+label(73+i*92,124,v)).join(''),137),
+   worked?'Nếu sọc trên màu đỏ, sọc dưới có thể màu xanh dương hoặc xanh lá. Đổi màu sọc trên rồi thử tiếp.':'Chọn màu cho sọc trên và sọc dưới. Hai sọc cần có màu khác nhau.');
+ }
+ if(s.startsWith('There are three boxes numbered 1, 2 and 3.'))return figure('boxes',drawing('Box 1, Box 2, Box 3. One coin, one key, one ring.',
+  ['ring','key','coin'].map((v,i)=>`<rect x="${11+100*i}" y="34" width="88" height="54" rx="6" fill="#ffedc9"/>`+label(55+i*100,22,'Box '+(i+1))+label(55+i*100,67,worked?v:'?')).join(''),99),
+  worked?'Box 2 chỉ có thể chứa chìa khóa. Đồng xu nằm ở Box 3, nên chiếc nhẫn ở Box 1.':'Có ba vật là một đồng xu, một chìa khóa và một chiếc nhẫn. Mỗi hộp chứa đúng một vật.');
+ if(s.startsWith('Roll a red die and a blue die.'))return dice();
+ if(s.startsWith('Flip a gold coin and a silver coin.'))return splitRows([['Gold','Heads / Tails'],['Silver','Heads / Tails']], 'Ghi mặt của đồng vàng trước rồi ghi mặt của đồng bạc. Mỗi lần tung cho một cặp kết quả.');
+ if(s.startsWith('An, Bình and Chi each sit on a different chair'))return figure('chairs',drawing('Five chairs in one row. An, Bình and Chi each need a seat.',range(5).map(i=>{
+  const x=15+i*58;
+  return `<rect x="${x}" y="14" width="44" height="36" rx="7" fill="${worked&&i%2===0?'#ffd17c':'white'}"/>`+path(`M${x+4} 51v14M${x+40} 51v14`)+label(x+22,39,i+1);
+ }).join(''),75),worked?'Chỉ có thể dùng ghế 1, 3 và 5. Đổi người ngồi trên các ghế đó sẽ tạo ra cách ngồi khác.':'Có năm ghế liên tiếp. Hai bạn ngồi cạnh nhau nếu số ghế của họ hơn kém nhau 1.');
+ return '';
 }
 // Use anchored wording for families reused by the curriculum, quick quizzes
 // and generated papers. Interpolate only bounded numbers and static labels.
@@ -552,12 +628,33 @@ export function questionPicture(q,worked=false){
  if(/^A robot starts at A1 and can only move RIGHT or UP, one square at a time/.test(q.prompt))return paths(false,worked);
  if(/^Start at \(0,0\). Move one square RIGHT or UP at a time/.test(q.prompt))return paths(true,worked);
  if(q.prompt?.startsWith('Sign: “BUSES EVERY 15 MINUTES FROM 7:00.” Minh arrives at 7:20.'))return flow(['7:00','7:15',worked?'7:30':'?'],'Mỗi mũi tên ứng với 15 phút chờ. Minh tới sau chuyến 7:15.');
- if(q.image||q.englishCourse)return '';
+ if(q.englishCourse)return englishCases(q.prompt||'',worked);
+ if(q.image)return '';
  if(q.reasoning)return logic(q.id,worked);
  const s=q.prompt||'';
  let m;
+ if((m=s.match(/^Tính (\d{1,2}) : ([2-9])\. Viết thương vào ô đầu và số dư vào ô sau\./u)))return packObjects(+m[1],+m[2],false,worked,true);
+ if((m=s.match(/^Em có ba thẻ ghi số (\d{1,2}), (\d{1,2}) và (\d{1,2})\. Đặt mỗi thẻ vào một ô trong phép tính □ \+ □ × □\./u))){
+  const cards=m.slice(1).map(Number);
+  const tiles=cards.map((n,i)=>`<rect x="${44+86*i}" y="5" width="48" height="48" rx="7" fill="#ffedbf"/>`+label(68+86*i,34,n)+`<rect x="${44+86*i}" y="77" width="48" height="42" rx="6" fill="white" stroke-dasharray="5 3"/>`+label(68+86*i,104,worked?n:'?')).join('');
+  return figure('three-cards',drawing(`Ba thẻ ${cards.join(', ')}. Hàng dưới có ba ô, dấu cộng rồi dấu nhân.`,tiles+label(111,105,'+')+label(197,105,'×'),128),worked?'Đây là một cách đặt ba thẻ. Em thử đổi thẻ đứng trước dấu cộng rồi so sánh kết quả.':'Mỗi thẻ đặt vào đúng một ô. Em có thể thử nhiều cách xếp khác nhau trên giấy.');
+ }
+ if((m=s.match(/^Có (\d{1,2}) hành khách\. Mỗi xe chở được nhiều nhất ([2-9]) hành khách\./u)))return packObjects(+m[1],+m[2],true,worked);
+ if((m=s.match(/^Có (\d{1,2}) viên bi\. Mỗi túi đầy đựng đúng ([2-9]) viên\./u)))return packObjects(+m[1],+m[2],false,worked);
+ if((m=s.match(/^Hộp có (\d{1,2}) viên bi đỏ và (\d{1,2}) viên bi xanh\. Các viên bi chỉ khác nhau về màu\./u))&&Math.max(+m[1],+m[2])<=16){
+  const reduced=worked&&s.includes('giữ viên đó ở ngoài hộp');
+  return colourGroups([+m[1]-Number(reduced),+m[2]],['Đỏ','Xanh'],reduced?'Nếu lần đầu rút được bi đỏ, đây là số bi còn trong hộp trước lần rút thứ hai.':'Mỗi chấm biểu diễn một viên bi trong hộp trước khi rút.');
+ }
+ if((m=s.match(/^Một chiếc thang dài (\d+) m tựa vào tường\. Chân thang cách tường (\d+) m\./u))&&+m[1]*3===+m[2]*5)return ladder(+m[1],+m[2],worked);
+ if((m=s.match(/^Đường tròn tâm O có bán kính (\d+) cm\. Dây AB cách tâm O một đoạn (\d+) cm\./u))&&+m[1]*3===+m[2]*5)return chord(+m[1],+m[2],worked);
+ if((m=s.match(/^Một cấp số cộng có số hạng đầu là (\d+)\. Số hạng thứ (\d+) bằng (\d+)\./u))&&+m[2]>=3&&+m[2]<=12)return sequenceGaps(+m[1],+m[2],+m[3],worked);
+ if(s.startsWith('Xưởng A làm 60% số sản phẩm, xưởng B làm 40%.')){
+  const rates=[...s.matchAll(/(\d+)%/g)].map(m=>+m[1]);
+  if(rates.length===4)return factories(rates[2],rates[3],worked);
+ }
+ if((m=s.match(/^Mỗi quyển vở có cùng một giá\. Lan mua ([2-9]|10) quyển hết (\d{2,5}) (nghìn đồng|đồng)\. Minh mua ([5-9]|1[0-3]) quyển\./u)))return notebookPrices(+m[1],+m[2],+m[4],worked,m[3]);
+ if((m=s.match(/^Các quyển vở đều có cùng giá\. Lan mua 4 quyển hết (\d+) đồng\. Minh mua 7 quyển và đưa cho người bán (\d+) đồng\./u)))return notebookPrices(4,+m[1],7,worked,'đồng',+m[2]);
  if(q.mathBankExam){
-  if((m=s.match(/^Mỗi quyển vở có cùng một giá\. Lan mua ([3-7]) quyển hết (\d{2,3}) nghìn đồng\. Minh mua ([5-9]|1[0-3]) quyển\./u)))return notebookPrices(+m[1],+m[2],+m[3],worked);
   if((m=s.match(/^Cô có (\d+) quyển vở và (\d+) chiếc bút\. Cô muốn chia hết/u)))return splitRows([['Vở',`${m[1]} quyển`],['Bút',`${m[2]} chiếc`],['Số phần','?']],'Cùng một số phần thưởng cho cả hai hàng. Chia xong phải hết cả vở lẫn bút.');
   if((m=s.match(/^Một nhóm (\d+) người thợ làm xong một công việc trong (\d+) ngày\..*ngay từ đầu có (\d+) người/u)))return splitRows([[`${m[1]} người`,`${m[2]} ngày`],[`${m[3]} người`,'? ngày']],'Hai hàng là hai cách làm cùng một công việc. Cả hai nhóm đều bắt đầu từ lúc chưa làm gì.');
   if((m=s.match(/^Hộp có (10|[5-9]) viên bi đỏ, (10|[5-9]) viên bi xanh và (10|[5-9]) viên bi vàng\.[\s\S]*em cũng có ([3-5]) viên cùng màu\?$/u)))return marbleBox(m.slice(1,4).map(Number),+m[4],worked);
@@ -570,7 +667,7 @@ export function questionPicture(q,worked=false){
  if((m=s.match(/^Chia (\d{1,2}) chấm vào hai ô/))&&+m[1]<=12)return splitRows([['Cần chia','● '.repeat(+m[1])],['Ô trái','? chấm'],['Ô phải','? chấm']],'Em thử chia sao cho cả hai ô đều có chấm.');
  if((m=s.match(/^Xếp (\d{1,2}) ô vuông cạnh 1 đơn vị sát nhau thành một hàng/))&&+m[1]<=14)return joined(+m[1],'Lần ngón tay quanh đường bao của cả hàng.');
  if(s.startsWith('Một tam giác có bao nhiêu cạnh'))return figure('triangle',drawing('Một hình tam giác','<path d="M50 102 148 13 260 102Z"/>'),'Em đặt ngón tay ở một góc rồi đi dọc mép hình cho đến khi về chỗ cũ.');
- if((m=s.match(/^Có (\d) hình vuông rời nhau\./)))return figure('squares',drawing(`${m[1]} hình vuông không chạm nhau.`,range(+m[1]).map(i=>`<rect x="${10+290*i/m[1]}" y="12" width="${Math.min(74,244/m[1])}" height="${Math.min(74,244/m[1])}"/>`).join(''),98),'Đếm các cạnh của từng hình riêng.');
+ if((m=s.match(/^Có ([1-9]|10) hình vuông rời nhau\./)))return figure('squares',drawing(`${m[1]} hình vuông không chạm nhau.`,range(+m[1]).map(i=>`<rect x="${10+290*i/m[1]}" y="12" width="${Math.min(74,244/m[1])}" height="${Math.min(74,244/m[1])}"/>`).join(''),98),'Đếm các cạnh của từng hình riêng.');
  if((m=s.match(/^An bắt đầu đọc sách lúc (\d+) giờ\. An đọc (\d+) phút rồi vẽ tranh thêm (\d+) phút/)))return flow([`${m[1]} giờ`,`Đọc ${m[2]} phút`,`Vẽ ${m[3]} phút`],'Em cần tìm tổng thời gian của hai việc.');
  if((m=s.match(/^Lan có một số nhãn vở\. Lần đầu Lan cho em một nửa số nhãn\. Lần sau Lan cho em thêm (\d+) nhãn\. Sau cả hai lần, Lan còn (\d+) nhãn/)))return flow(['? nhãn','Cho một nửa',`Cho ${m[1]} nhãn`,`Còn ${m[2]} nhãn`],'Đi ngược từ ô cuối. Trước lần cho thứ hai, Lan còn đúng một nửa số nhãn ban đầu.');
  if((m=s.match(/^Buổi sáng cửa hàng bán 1\/([345]) số gạo ban đầu\. Buổi chiều cửa hàng bán thêm (\d+) kg\. Cuối ngày còn (\d+) kg/)))return grid(1,+m[1],(r,c)=>c===0,`Chia số gạo ban đầu thành ${m[1]} phần bằng nhau. Phần vàng đã bán lúc sáng. Các phần trắng gồm ${m[2]} kg bán lúc chiều và ${m[3]} kg còn lại.`);

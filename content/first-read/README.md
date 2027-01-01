@@ -56,6 +56,12 @@ Trong `take-cards.json`, mỗi lượt gồm câu hỏi bằng chữ và hai câ
 
 `python content/first-read/check_take_cards.py` kiểm tra dữ kiện, các phép cộng ghép thẻ và cấu trúc của 26 cặp lời kể. Kiểm thử trình duyệt trong `qa_visual_reading.py` còn kiểm tra cả hai thứ tự lấy, từng thẻ lấy thêm, số thẻ hai bên và thời điểm mở lời giải.
 
+## Chọn đúng tiêu đề cho hoạt động ghép thẻ
+
+`card-headings.json` lưu hai lần chạy bằng `qwen3.5:4b` cho 12 câu của sáu bộ thẻ, mỗi câu có hai hồ sơ. Từng lượt giữ nguyên câu hỏi, hồ sơ và hạt giống ngẫu nhiên. Lần đầu chương trình gửi kèm câu hỏi về bốc bi ở đầu trang. Lần sau chương trình dùng đúng tên hoạt động đang mở là “Thử ghép thẻ số”.
+
+Trong 24 lời kể ban đầu, 8 lời nhắc sang bi hoặc màu. Sau khi đổi tiêu đề, cả 24 lời đều bám vào thẻ. Ở lượt 24, Mai chuyển từ đòi bốc thêm bi sang ghép thẻ 3 với 5 để được 8. Tuy vậy, ở lượt 23 Nam đếm sáu thẻ thành năm và tự thêm một thẻ số 10. Ở lượt 47, cả hai tìm được tổng lớn nhất là 9 nhưng vẫn cho rằng thiếu dữ kiện. Đây là những điểm cần xem lại, dù hai bạn đều để trống ô báo vướng.
+
 ## Đọc truyện theo thứ tự
 
 `first_read_questions.mjs` giữ riêng lời thoại, đoạn chuyển cảnh và câu hỏi. Mỗi lượt đọc lời thoại được xem phần mở đầu chương và đoạn chuyển cảnh ngay trước đó nếu có. Ví dụ, ở chặng đầu lớp 1, phần mở đầu cho biết Mướp là mèo và Nếp là robot. Khi chỉ đọc câu An gọi Mướp, Nam từng không biết đó là ai. Khi có đoạn mở đầu, cả hai đều kể lại được việc An và Nếp nhặt bảy hạt giống vào giỏ để mang đi gieo. Hai lời kể này chưa nói rõ Mướp là ai, nên cần hỏi riêng nếu muốn kiểm tra việc nhận diện nhân vật.

@@ -113,6 +113,10 @@ WALK = r'''async grade=>{
    const cards=$('.card-practice',guide);
    if(cards){
      open(cards);
+     // This activity switches from marbles to cards. Use the active heading
+     // so that the earlier question is not asked again with every move.
+     const lessonTitle=title;
+     title=txt($('summary',cards));check(title.includes('thẻ'),'card activity heading');
      const firstPrompt=txt($('[data-card-prompt]',cards)), seen=new Set();
      do{
        const prompt=$('[data-card-prompt]',cards);
@@ -138,7 +142,7 @@ WALK = r'''async grade=>{
        }else add('check',$('[data-no-pair]',take));
        $('[data-card-next]',cards).click();
      }while(txt($('[data-card-prompt]',cards))!==firstPrompt);
-     check(seen.size===6,'card sets');$('summary',cards).click();
+     check(seen.size===6,'card sets');$('summary',cards).click();title=lessonTitle;
    }
    for(const cmp of all('.claim-example',guide)){
      check(!cmp.open,'comparison revealed');add('counterexample',$('summary',cmp));

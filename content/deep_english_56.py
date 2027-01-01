@@ -467,10 +467,10 @@ DEEP_ENGLISH_56_LESSONS = {
             '  → “Even though” (= Although) báo hiệu dù có sự cố, kết quả ở vế sau vẫn thành công (finished on time → yes).\n'
             'Vận dụng: Bắt chính xác nguyên nhân và kết quả thật trong bài nghe ẩn lời thoại lớp 6.',
             'Ví dụ phân tích câu hỏi tương phản:\n'
-            '• “_______ the box was light, it held a valuable medal.”\n'
-            '• Vế 1: chiếc hộp nhẹ (thường tưởng bên trong chẳng có gì quý); Vế 2: chứa huy chương quý giá → hai vế TƯƠNG PHẢN → điền “Although”.',
+            '• “_______ the box looked empty, it held a heavy medal.”\n'
+            '• Chiếc hộp trông có vẻ rỗng. Thật bất ngờ, bên trong lại có một huy chương nặng. Điền “Although” để nối hai ý trái với dự đoán.',
             'Sai: Chỉ nghe chữ “broken motor” (hỏng động cơ) rồi vội đoán đội không hoàn thành kịp mà bỏ qua vế sau của “Even though”.\n'
-            'Đúng: Gặp “Even though / Although” trong bài nghe, kết quả thật LUÔN nằm ở vế thứ hai.'
+            'Đúng: Nghe cả câu để biết đội có hoàn thành kịp không. “Although” và “Even though” có thể đứng ở đầu câu hoặc ở giữa câu.'
         ),
     ],
     'EN06T04': [
@@ -641,9 +641,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T01/2', 'note': 'Kỹ năng nghe trải nghiệm và tránh bẫy ghép hai địa điểm'}, {'route': 'english-lesson/EN05T01/0', 'note': 'Nghĩa của ever / never trong Hiện tại hoàn thành'}]
     ),
     'EN05T01-N1': (
-        'Bước 1: Đây là câu HỎI ở thì Hiện tại hoàn thành (“Have you finished...?”) và chỗ trống nằm ở CUỐI câu.\n'
-        'Bước 2: Trạng từ đứng cuối câu hỏi Hiện tại hoàn thành để hỏi “đã xong chưa” là “yet”.\n'
-        'Đáp án: yet.',
+        'Em muốn hỏi “Bạn làm xong dự án khoa học chưa?”. Trong câu này, “yet” đứng cuối câu hỏi. “Still” thường đứng trước động từ chính, như trong “Are you still working on it?”.',
         [{'route': 'english-lesson/EN05T01/0', 'note': 'Vị trí và cách dùng yet ở cuối câu hỏi / phủ định'}]
     ),
     'EN05T01-T1': (
@@ -818,9 +816,7 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN05T05/1', 'note': 'Sơ đồ mũi tên xếp thứ tự (before / after)'}]
     ),
     'EN05T05-R2': (
-        'Bước 1: Xử lý manh mối mạnh nhất trước: “Box 2 does not hold the ring or the coin” → loại ring và coin khỏi Box 2 ⇒ Box 2 bắt buộc chứa KEY.\n'
-        'Bước 2: Manh mối còn lại: “The coin is not in Box 1”. Vì coin không ở Box 1 và Box 2 đã có key, nên coin chắc chắn ở Box 3.\n'
-        'Đáp án: 3.',
+        'Hộp 2 không có nhẫn và cũng không có đồng xu, nên nó chứa chìa khóa. Đồng xu không nằm trong hộp 1. Hộp 2 đã có chìa khóa, vậy hộp 3 chứa đồng xu.',
         [{'route': 'english-lesson/EN05T05/1', 'note': 'Bảng loại trừ 3×3: chọn manh mối loại nhiều khả năng nhất trước'}]
     ),
 
@@ -976,15 +972,11 @@ DEEP_ENGLISH_56_QUESTIONS = {
         [{'route': 'english-lesson/EN06T03/2', 'note': 'Kết quả thực nằm ở vế sau của Even though'}]
     ),
     'EN06T03-R1': (
-        'Bước 1: Xét hai vế: “the box was light” (chiếc hộp nhẹ) vs “it held a valuable medal” (chứa chiếc huy chương quý giá) → hai ý TƯƠNG PHẢN.\n'
-        'Bước 2: Chọn liên từ chỉ sự tương phản đứng đầu câu: “Although”.\n'
-        'Đáp án: Although.',
+        '“The box looked empty” nghĩa là chiếc hộp trông có vẻ rỗng. Nhưng bên trong lại có một huy chương nặng. Chọn “Although” (mặc dù) vì điều này trái với dự đoán. “Because” dùng để nêu nguyên nhân.',
         [{'route': 'english-lesson/EN06T03/0', 'note': 'Chọn liên từ theo quan hệ tương phản (Although) vs nguyên nhân (Because)'}]
     ),
     'EN06T03-R2': (
-        'Bước 1: Xét hai vế: lỡ chuyến tàu (nguyên nhân) → bắt taxi thay thế (kết quả).\n'
-        'Bước 2: Chỗ trống đứng ngay sau dấu phẩy ( , _______ ) → dùng liên từ chỉ kết quả “so”.\n'
-        'Đáp án: so.',
+        'Bạn ấy lỡ tàu nên phải đi taxi. Chọn “so” để nối việc lỡ tàu với kết quả là đi taxi. “But” sẽ diễn tả ý trái ngược.',
         [{'route': 'english-lesson/EN06T03/1', 'note': 'Dấu phẩy + so để nối vế kết quả'}]
     ),
 

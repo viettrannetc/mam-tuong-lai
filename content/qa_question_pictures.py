@@ -89,6 +89,7 @@ READ = r"""async () => {
   check(shown,'no visible drawing '+key);reader.querySelector('[data-reading-start]').click();
  }
  check(kinds.has('notebooks')&&samples.has('TDN23-B3A')&&samples.has('TDN23-B3B'),'missing exam figures');
+ for(const kind of ['ladder','chord','sequence','factories','packing','division','three-cards','boxes','flag','chairs'])check(kinds.has(kind),'missing '+kind);
  check(grades.size===12,'grade coverage');return {forms,reviewed,grades:[...grades].sort((a,b)=>a-b),kinds:[...kinds],overflow};
 }"""
 

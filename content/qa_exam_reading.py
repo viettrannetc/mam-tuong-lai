@@ -86,7 +86,7 @@ READ = r'''async () => {
      }
     }
     await start('solve/G01T02-C1');if(!$('.course-prompt').textContent.includes('<, >')||!$('[data-option-val="<"]'))throw Error('comparison');
-    for(const [id,clip] of [['EN01T01-C1','green'],['EN01T01-N1','a yellow book'],['EN03T01-C1','Listen! Mia is singing a song.']]){
+    for(const [id,clip] of [['EN03T03-R2','between'],['EN01T01-C1','green'],['EN01T01-N1','a yellow book'],['EN03T01-C1','Listen! Mia is singing a song.']]){
      await start('solve/'+id);
      if($('#course-form [data-speak]')||$('#course-form [data-speak-text]'))throw Error('early answer playback '+id);
      await submit();

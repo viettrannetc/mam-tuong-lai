@@ -12,16 +12,66 @@ def q(prompt,answers,solution,method='diagram',labels=None,verify=None):
  return {'prompt':prompt,'answers':[str(x) for x in answers],'labels':labels or (['Kết quả'] if len(answers)==1 else [f'Kết quả {i+1}' for i in range(len(answers))]),'solution':solution,'method':method,'verify':verify}
 def frac(x):return str(F(x))
 METHODS={
- 'diagram':{'title':'Vẽ sơ đồ, gọi đúng đại lượng','signal':'Có phần–toàn bộ, nhiều hơn/ít hơn, gấp/chia đều hoặc chu vi.','steps':['Ghi mỗi đoạn đại diện cho lượng gì và đơn vị.','Đặt dữ kiện lên sơ đồ, không vẽ phần chưa biết như đã biết.','Viết phép tính từ quan hệ, rồi thay kết quả vào đề.'],'example':'Hai ngăn có 96 sách, trên hơn dưới 18: bỏ phần hơn 18, còn 78 chia hai. Dưới 39, trên 57.','limit':'Không lấy độ dài vẽ trên màn hình để đo, trừ khi đề cho phép. Sơ đồ là quan hệ, không nhất thiết theo tỉ lệ.'},
- 'place':{'title':'Tách theo hàng, so từ trái sang phải','signal':'Đọc số, chữ số bị che, so sánh hoặc làm tròn.','steps':['Xác định hàng/lớp của từng chữ số.','So số chữ số, rồi so từ hàng cao nhất.','Khi làm tròn, nhìn chữ số ngay bên phải hàng cần làm tròn.'],'example':'4 398 200 làm tròn đến trăm nghìn: nhìn hàng chục nghìn là 9, được 4 400 000.','limit':'Giá trị chữ số 4 có thể là 4 hoặc 4 000 000; cần biết vị trí.'},
- 'group':{'title':'Tách–ghép để tính gọn','signal':'Có số gần tròn chục/trăm hoặc nhân/chia có thể phân tích.','steps':['Tìm cặp thuận tiện hoặc một số gần tròn.','Đổi cách nhóm chỉ khi tính chất phép tính cho phép.','Tính phần bù và ước lượng kiểm tra.'],'example':'25 × 48 = 25 × 4 × 12 = 100 × 12 = 1 200. Không phải cộng 25 tới 48 lần.','limit':'Không tùy ý đổi chỗ trong phép trừ/chia. 18 − (8 − 3) khác (18 − 8) − 3.'},
- 'reverse':{'title':'Đi ngược từ kết quả cuối','signal':'Đề cho trạng thái cuối sau một chuỗi thêm, bớt, nhân, chia hoặc chuyển.','steps':['Viết thứ tự các thay đổi bằng mũi tên.','Bắt đầu từ cuối, đảo thứ tự và đảo phép tính.','Chạy xuôi lại để kiểm tra.'],'example':'Nghĩ một số, nhân 3 rồi cộng 7 được 40: 40 − 7 = 33; 33 : 3 = 11.','limit':'Đảo cả thứ tự, không chỉ đổi dấu. Chuyển giữa hai hộp giữ tổng nhưng đổi cả hai hộp.'},
- 'table':{'title':'Lập bảng, xét trường hợp có hệ thống','signal':'Có nhiều khả năng hoặc cần tìm tất cả, biết tổng/tích hay nhiều điều kiện.','steps':['Chọn một đại lượng tăng đều; ghi các khả năng không lặp.','Tính đại lượng còn lại và loại theo điều kiện.','Nói rõ khi nào đã xét hết.'],'example':'Chiều rộng và chiều dài tính bằng mét đều là số nguyên dương. Tổng là 12 m và chiều rộng phải bé hơn chiều dài. Lấy 12 trừ chiều rộng để tìm chiều dài. Các cặp (rộng, dài) là (1, 11), (2, 10), (3, 9), (4, 8), (5, 7). Dừng vì rộng 6 m thì dài cũng 6 m. Tăng chiều rộng nữa thì nó sẽ lớn hơn chiều dài.','limit':'Một ví dụ đúng chưa chứng minh đó là đáp án duy nhất. Bảng lớn quá thì dùng điều kiện để thu hẹp trước.'},
- 'pattern':{'title':'Tìm quy luật rồi kiểm lại','signal':'Dãy số, mẫu hình, lịch lặp hoặc quy trình có cấu trúc.','steps':['Thử hiệu hai số kề nhau, nhóm hoặc quy tắc đề đã cho.','Kiểm quy tắc trên mọi bước đã biết.','Dùng quy tắc dự kiến; nếu đề không đủ điều kiện, không nói đó là quy luật duy nhất.'],'example':'Đề quy định mỗi bước cộng số chẵn tiếp theo: 2, 4, 8, 14, 22. Các hiệu là 2,4,6,8; tiếp theo cộng 10 được 32.','limit':'Chỉ nhìn vài số thường có nhiều cách điền. Trong bài tự làm Mầm ghi rõ quy tắc khi cần một đáp án duy nhất.'},
- 'unit':{'title':'Rút về một đơn vị','signal':'Nhiều món giống nhau có cùng giá/năng suất, hỏi số lượng khác.','steps':['Kiểm điều kiện giá/năng suất không đổi.','Chia để tìm một món hoặc một phần.','Nhân với số phần cần tìm và kiểm đơn vị.'],'example':'4 vở giá 28 000đ, cùng loại cùng giá: 1 vở 7 000đ; 6 vở 42 000đ.','limit':'Không áp dụng nếu có giảm giá theo gói hoặc tốc độ thay đổi mà chưa xử lý điều kiện đó.'},
- 'common':{'title':'Đưa về cùng đơn vị / cùng mẫu','signal':'Đổi đơn vị đo, so sánh hoặc cộng trừ các phần có cách chia khác nhau.','steps':['Chọn cùng đơn vị hoặc cùng mẫu số.','Đổi giá trị tương đương, không đổi lượng.','Tính và kiểm độ lớn của kết quả.'],'example':'1/2 + 1/4 = 2/4 + 1/4 = 3/4. Không cộng mẫu số.','limit':'Chỉ cộng các phần cùng một toàn thể hoặc đã xác định rõ cùng đơn vị.'},
- 'measure':{'title':'Đọc hình, đo và ghép phần','signal':'Góc, đường thẳng, chu vi, diện tích hoặc hình ghép.','steps':['Đánh dấu dữ kiện trên hình, phân biệt độ dài và diện tích.','Dùng thước/êke khi đo thực; hình không theo tỉ lệ thì dùng số ghi trên hình.','Tách hình hoặc theo đường bao; kiểm đơn vị kết quả.'],'example':'Khuyết một góc hình chữ nhật không thể chỉ lấy diện tích để đoán chu vi: phải lần theo đường bao.','limit':'Ảnh nghiêng hoặc hình thu nhỏ không cho số đo thực. Cạnh xiên không tự động vuông góc.'},
- 'data':{'title':'Đọc dữ liệu, kiểm điều có thể kết luận','signal':'Bảng, biểu đồ, trung bình hoặc kết quả trò chơi.','steps':['Đọc tên đại lượng, nhãn và giá trị mỗi vạch.','Tách dữ kiện quan sát được với điều dự đoán.','Tính từ số liệu, không từ cảm giác nhìn cột.'],'example':'Ba ngày đọc 12,18,15 trang: tổng 45, trung bình 15; không có nghĩa ngày nào cũng đọc 15.','limit':'Kết quả đã xảy ra không đảm bảo lượt ngẫu nhiên tiếp theo. Không suy rộng cả lớp từ một nhóm khi chưa đủ dữ liệu.'}
+ 'diagram':{
+  'title':'Vẽ sơ đồ để nhìn rõ các phần',
+  'signal':'Đề cho biết tổng, phần hơn hoặc các phần bằng nhau. Em có thể dùng đoạn thẳng để biểu diễn từng phần.',
+  'steps':['Ghi tên và đơn vị bên cạnh mỗi đoạn thẳng.','Đánh dấu những phần bằng nhau. Ghi số đã biết và đặt dấu hỏi ở chỗ cần tìm.','Viết phép tính theo sơ đồ rồi thay kết quả vào đề để kiểm tra.'],
+  'example':'Hai ngăn tủ có tất cả 96 quyển sách. Ngăn trên nhiều hơn ngăn dưới 18 quyển. Vẽ đoạn trên dài hơn đoạn dưới một phần ghi 18. Bớt phần hơn, hai đoạn còn lại bằng nhau. Ngăn dưới có (96 − 18) : 2 = 39 quyển. Ngăn trên có 39 + 18 = 57 quyển.',
+  'limit':'Sơ đồ giúp em thấy phần nào hơn, phần nào bằng nhau. Hãy dùng số liệu của đề để tính vì hình vẽ có thể không đúng tỉ lệ.'},
+ 'place':{
+  'title':'Xác định hàng của từng chữ số',
+  'signal':'Em cần đọc số, tìm chữ số bị che, so sánh hai số tự nhiên hoặc làm tròn một số.',
+  'steps':['Đếm từ phải sang trái để xác định hàng đơn vị, hàng chục, hàng trăm và các hàng tiếp theo.','Khi so sánh hai số có cùng số chữ số, em so từng cặp từ trái sang phải đến khi gặp hai chữ số khác nhau.','Khi làm tròn, nhìn chữ số ngay bên phải hàng cần làm tròn. Nếu chữ số đó từ 5 trở lên, em tăng thêm một ở hàng cần làm tròn. Thay các chữ số bên phải bằng 0.'],
+  'example':'Làm tròn 4 398 200 đến hàng trăm nghìn. Bên phải chữ số 3 ở hàng trăm nghìn là chữ số 9. Vì 9 lớn hơn 5, em tăng 3 lên 4 rồi thay năm chữ số bên phải bằng 0. Kết quả là 4 400 000.',
+  'limit':'Trong số 4 000 004, chữ số 4 bên trái có giá trị 4 000 000, còn chữ số 4 bên phải có giá trị 4.'},
+ 'group':{
+  'title':'Tách và ghép số để tính gọn',
+  'signal':'Trong phép cộng hoặc phép nhân, em thấy những số có thể ghép thành số tròn chục, tròn trăm.',
+  'steps':['Tìm hai số cộng hoặc nhân với nhau dễ tính.','Nếu cần, tách một số thành một tổng hoặc một tích.','Tính từng nhóm rồi ghép kết quả lại. Kiểm tra xem em có bỏ sót số nào không.'],
+  'example':'Tính 25 × 48. Vì 25 × 4 = 100 nên em tách 48 thành 4 × 12. Khi đó 25 × 48 = (25 × 4) × 12 = 100 × 12 = 1 200.',
+  'limit':'Với phép trừ, đổi chỗ dấu ngoặc có thể làm thay đổi kết quả. Chẳng hạn, 18 − (8 − 3) = 13 còn (18 − 8) − 3 = 7.'},
+ 'reverse':{
+  'title':'Tìm số ban đầu bằng cách làm ngược',
+  'signal':'Em biết kết quả cuối cùng và biết người ta đã làm gì với số ban đầu.',
+  'steps':['Ghi các việc theo đúng thứ tự đã làm.','Bắt đầu từ kết quả cuối. Làm ngược việc cuối cùng trước, rồi lùi dần về đầu.','Lấy số vừa tìm được làm lại từng bước theo đề. Kết quả có khớp không?'],
+  'example':'Mai nhân một số với 3 rồi cộng 7 thì được 40. Trước khi cộng 7, Mai có 40 − 7 = 33. Số ban đầu là 33 : 3 = 11. Thử lại, 11 × 3 + 7 = 40.',
+  'limit':'Khi chuyển bi từ hộp A sang hộp B, số bi ở cả hai hộp đều thay đổi. Muốn quay lại lúc đầu, em phải chuyển đúng số bi đó từ B về A.'},
+ 'table':{
+  'title':'Lập bảng để tìm đủ các cách',
+  'signal':'Đề yêu cầu tìm tất cả các cách hoặc chọn cách lớn nhất, nhỏ nhất trong nhiều khả năng.',
+  'steps':['Chọn một số để thử lần lượt từ bé đến lớn.','Mỗi lần thử, ghi một dòng. Tính số còn lại rồi đối chiếu với từng điều kiện.','Đếm các dòng thỏa mãn và giải thích vì sao có thể dừng ở đó.'],
+  'example':'Chiều dài và chiều rộng một mảnh vườn cộng lại bằng 12 m. Số đo mỗi cạnh theo mét là số tự nhiên khác 0. Chiều rộng bé hơn chiều dài. Thử chiều rộng từ 1 m rồi lấy 12 m trừ đi chiều rộng. Các cặp (rộng, dài) là (1, 11), (2, 10), (3, 9), (4, 8), (5, 7). Dừng ở đây vì nếu rộng 6 m thì dài cũng 6 m. Tăng chiều rộng nữa thì nó sẽ lớn hơn chiều dài.',
+  'limit':'Tìm được một cách đúng rồi, em vẫn cần kiểm tra xem còn cách nào khác không.'},
+ 'pattern':{
+  'title':'Tìm quy luật rồi kiểm tra lại',
+  'signal':'Em thấy một dãy số hoặc một nhóm hình thay đổi theo từng bước.',
+  'steps':['So hai số liền nhau hoặc hai nhóm hình liên tiếp. Điều gì thay đổi?','Thử quy luật vừa tìm ở từng bước đã biết.','Dùng đúng quy tắc đề cho để viết tiếp.'],
+  'example':'Bắt đầu ở số 2. Mỗi lần cộng thêm một số chẵn, lần lượt là 2, 4, 6, 8, 10. Em được dãy 2, 4, 8, 14, 22, 32. Từ 22 đến 32, em cộng thêm 10.',
+  'limit':'Nếu đề chỉ cho vài số đầu mà chưa nêu quy tắc, có thể có nhiều cách viết tiếp.'},
+ 'unit':{
+  'title':'Tìm giá một món rồi tính tiền nhiều món',
+  'signal':'Các món có cùng giá. Em biết tổng tiền của một số món và muốn tính tiền cho số lượng khác.',
+  'steps':['Kiểm tra xem mỗi món có cùng giá hay không.','Lấy tổng số tiền chia cho số món đã mua để tìm giá một món.','Nhân giá một món với số món cần mua. Kiểm tra đơn vị tiền.'],
+  'example':'Các quyển vở có cùng giá. Mua 4 quyển hết 28 000 đồng. Một quyển giá 28 000 : 4 = 7 000 đồng. Mua 6 quyển hết 7 000 × 6 = 42 000 đồng.',
+  'limit':'Nếu mua cả gói được giảm giá, em phải so giá mua theo gói với giá mua lẻ.'},
+ 'common':{
+  'title':'Đổi về cùng đơn vị hoặc cùng mẫu số',
+  'signal':'Em cần cộng, trừ hoặc so sánh hai số đo khác đơn vị hay hai phân số khác mẫu số.',
+  'steps':['Chọn đơn vị đo chung hoặc mẫu số chung.','Đổi cách viết sao cho giá trị vẫn giữ nguyên.','Cộng, trừ hoặc so sánh rồi kiểm tra kết quả.'],
+  'example':'Muốn cộng 1/2 và 1/4, em chia mỗi nửa thành hai phần bằng nhau. Như vậy 1/2 bằng 2/4. Cộng thêm 1/4 được 2/4 + 1/4 = 3/4.',
+  'limit':'Cùng là một nửa nhưng nửa chiếc bánh to có thể nhiều hơn nửa chiếc bánh nhỏ. Em cần biết mỗi phân số chỉ phần của chiếc bánh nào.'},
+ 'measure':{
+  'title':'Đọc hình và chọn cách đo',
+  'signal':'Đề hỏi về góc, độ dài, chu vi, diện tích hoặc hình ghép.',
+  'steps':['Đọc số đo ghi trên hình và xem đề cần tìm gì.','Để tính chu vi, lần theo đường bao. Để tính diện tích, xem phần nào cần phủ kín.','Độ dài và chu vi dùng đơn vị như cm. Diện tích dùng đơn vị như cm².'],
+  'example':'Một hình chữ nhật dài 8 cm, rộng 5 cm. Muốn viền quanh hình, cần đoạn dây dài (8 + 5) × 2 = 26 cm. Muốn phủ kín hình bằng các ô vuông 1 cm², cần 8 × 5 = 40 ô.',
+  'limit':'Nếu hình chỉ để minh họa, dùng số đo ghi trong đề. Chỉ đo trực tiếp khi đề yêu cầu.'},
+ 'data':{
+  'title':'Đọc bảng và biểu đồ',
+  'signal':'Đề cho bảng, biểu đồ, số trung bình hoặc kết quả nhiều lượt chơi.',
+  'steps':['Đọc tên từng hàng, từng cột và đơn vị tính.','Xem một ô hoặc một hình trên biểu đồ ứng với bao nhiêu vật.','Lấy đúng số liệu cần dùng rồi tính. Kiểm tra lại tên nhóm và đơn vị của kết quả.'],
+  'example':'Ba ngày liền, An lần lượt đọc 12, 18 và 15 trang. Tổng cộng An đọc 12 + 18 + 15 = 45 trang. Trung bình mỗi ngày An đọc 45 : 3 = 15 trang. Ngày đầu An chỉ đọc 12 trang.',
+  'limit':'Bảng kết quả cho biết những lượt đã chơi. Nếu lần nào em cũng bỏ bi lại vào hộp có đủ hai màu, các lượt trước không cho biết chắc lần tới em sẽ rút được màu nào.'}
 }
 
 unit(1,[('Ôn tính và chia đều','Đọc đề để biết cần gộp, bớt, nhóm bằng nhau hay chia đều. Làm nhân/chia trước cộng/trừ khi không có ngoặc.','36 + 4 × 5 = 36 + 20 = 56. 24 bút chia đều 6 hộp: 24 : 6 = 4 bút/hộp.','Không làm từ trái sang phải bất kể phép tính.'),('Đo và đọc tình huống','Độ dài đo bằng cm/m; chu vi là đường bao, diện tích là phần phủ bên trong.','Hình chữ nhật 8 cm × 5 cm: P = (8 + 5) × 2 = 26 cm; S = 8 × 5 = 40 cm².','26 cm và 40 cm² mô tả hai đại lượng khác nhau.'),('Tự chọn điểm cần ôn','Nếu chưa chắc, thử ví dụ nhỏ, vẽ nhóm hoặc kiểm bằng phép ngược. Không cần làm nhanh ngay.','5 hộp × 6 bút = 30; kiểm 30 : 5 = 6.','Một lượt sai không có nghĩa phải học lại toàn bộ lớp 3.')],['diagram','group'], 'operations')
@@ -63,12 +113,37 @@ def register(n,tier,k,qid):
   name=qid+'.svg';(assets/name).write_text(picture,encoding='utf-8');item['image']='assets/grade4-course/'+name;item['imageAlt']='Hình minh họa đúng dữ kiện của câu: '+item['prompt']
  questions[qid]=item
  return qid
+# Match the final diagrams, including the replacements made by apply_deep_grade4.
+OVERVIEW_ALT={
+ 'M01':'Trong 36 + 4 × 5, nhân 4 với 5 rồi cộng 36. Hình bên dưới chia đều 24 vật thành 6 nhóm.',
+ 'M02':'Bảng hàng của số 4 305 617. Chữ số 3 ở hàng trăm nghìn, có giá trị 300 000.',
+ 'M03':'Ba dòng lần lượt là 8 + 3 × 4, 8 + 12 và 20. Nhân trước rồi cộng.',
+ 'M04':'Bốn góc từ trái sang phải là góc nhọn, góc vuông, góc tù và góc bẹt.',
+ 'M05':'Một tấn bằng 10 tạ, bằng 1 000 kg. Một giờ bằng 60 phút. Một phút bằng 60 giây.',
+ 'M06':'Hai đoạn biểu diễn 50 và 34. Tổng là 84. Bớt phần hơn 16 ở đoạn dài thì hai đoạn bằng nhau.',
+ 'M07':'Tách 246 × 23 thành 246 × 20 và 246 × 3. Cộng hai tích được 5 658.',
+ 'M08':'875 = 24 × 36 + 11. Khi chia 875 cho 24, thương là 36 và số dư 11 nhỏ hơn số chia 24.',
+ 'M09':'Ba ngày đọc 12, 18 và 15 trang. Chia đều 45 trang cho 3 ngày thì mỗi ngày được 15 trang.',
+ 'M10':'Bốn quyển vở hết 28 000 đồng. Một quyển giá 7 000 đồng. Sáu quyển hết 42 000 đồng.',
+ 'M11':'Hình chữ nhật dài 8 cm, rộng 5 cm, có diện tích 40 cm². Bên cạnh là hình vuông cạnh a.',
+ 'M12':'Bên trái là hai đường thẳng cắt nhau tạo góc vuông. Bên phải là hai đường thẳng song song.',
+ 'M13':'Hình bình hành có hai cặp cạnh đối bằng nhau. Hình thoi có bốn cạnh bằng nhau và hai đường chéo vuông góc.',
+ 'M14':'Biểu đồ số sách đã đọc. Nhóm A đọc 8 quyển, B đọc 12 quyển, C đọc 10 quyển và D đọc 14 quyển.',
+ 'M15':'Dải giấy có 8 ô bằng nhau, trong đó 3 ô được tô màu.',
+ 'M16':'Ba dải dài bằng nhau. Phần tô màu của từng dải lần lượt là 1/2, 2/4 và 4/8. Ba phần tô dài bằng nhau.',
+ 'M17':'Hai dải đều có 8 ô bằng nhau. Dải trên tô 6 ô, tức 3/4 dải. Dải dưới tô 5 ô, tức 5/8 dải.',
+ 'M18':'Ba dải lần lượt tô 3/8, 2/8 và 5/8. Dải cuối cho thấy tổng hai phần đã tô.',
+ 'M19':'Hình có 3 cột và 4 hàng. Trong 3 hàng đã tô, 2 cột được tô đậm. Có 6 ô đậm trong 12 ô.',
+ 'M20':'Dải giấy chia thành 8 phần bằng nhau. Phần tô màu chiếm 3/4 dải, gồm 6 nhóm, mỗi nhóm 1/8 dải.',
+ 'M21':'Hình chữ nhật dài 8 cm và rộng 5 cm. Đường bao dài 26 cm, diện tích là 40 cm².',
+ 'M22':'Trong 10 lượt chơi có 6 lượt đỏ, 4 lượt xanh. Chưa biết màu của lượt sau.'
+}
 for uid,u in units.items():
  n=int(uid[1:]);u['practice']=[register(n,t,k,f'{uid}-{t}{k+1}') for t in levels for k in range(3)]
  u['checks']=[[register(n,t,3+3*v+i,f'{uid}-K{v+1}-{i+1}') for i,t in enumerate(['C','C','C','V','V','N'])] for v in range(3)]
  u['recalls']=[[register(n,t,12+3*v+i,f'{uid}-R{v+1}-{i+1}') for i,t in enumerate(['C','V','C'])] for v in range(3)]
  svgname=f'{uid}.svg';(assets/svgname).write_text(visual(u['visual']),encoding='utf-8');u['image']='assets/grade4-course/'+svgname
- u['imageAlt']={'M02':'Bảng vị trí các chữ số trong số 4 305 617','M04':'Minh họa góc 60 độ nhọn,90 độ vuông,120 độ tù','M14':'Biểu đồ: A8,B12,C10,D14 quyển sách'}.get(uid,'Sơ đồ ví dụ: '+u['lessons'][0]['example'])
+ u['imageAlt']=OVERVIEW_ALT[uid]
 reviews=[{'id':'R1','week':9,'title':'Ôn lại & thử sức 01','units':list(range(1,7)),'minutes':35}, {'id':'R2','week':18,'title':'Ôn lại & thử sức 02','units':[2,3,5,6,7,8,9,10,11],'minutes':40}, {'id':'R3','week':27,'title':'Ôn lại & thử sức 03','units':[3,5,9,11,12,13,14,15,16,17],'minutes':40}, {'id':'R4','week':34,'title':'Ôn đúng chỗ cần nhớ','units':list(range(1,23)),'minutes':20}, {'id':'R5','week':35,'title':'Nhìn lại cả hành trình','units':[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22],'minutes':45}]
 for ri,r in enumerate(reviews):
  ids=[]

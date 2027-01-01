@@ -768,6 +768,8 @@ test('reading: keep completed sentences and vocabulary keys out of the first att
  assert.equal(audio('EN01T01-N1'),'');
  assert.equal(audio('EN01T01-R2'),'');
  assert.equal(audio('EN03T01-C1'),'');
+ assert.equal(audio('EN03T03-R2'),'');
+ assert.equal(questionAudio({prompt:'Pick one: yellow or red.',answers:['blue|red'],listen:'red'}),'');
  assert.equal(audio('EN01T02-C1'),'seven');
  assert.equal(audio('EN01T01-V1'),courseItems['EN01T01-V1'].listen);
  const fresh={};
@@ -1209,4 +1211,85 @@ test('TĐN 2023 shows the odd-number table in each question without solving it',
   assert.deepEqual(cells.filter(x=>/^\d+$/u.test(x)).map(Number),rows.slice(0,3).flat());
   assert.equal(html,questionPicture({...item,answers:[],solution:''}));
  }
+});
+
+test('pictures use the actual objects, empty seats and equal steps before revealing the calculation',()=>{
+ const seen={};
+ for(const q of Object.values(allGrades.questions)){
+  const s=q.prompt, numbers=(s.match(/\d+/gu)||[]).map(Number);
+  const [a,b,c,d]=numbers;
+  let kind;
+  if(/^Có \d+ hành khách\. Mỗi xe|^Có \d+ viên bi\. Mỗi túi đầy/u.test(s))kind='packing';
+  else if(/^Tính \d+ : \d+\. Viết thương vào ô đầu/u.test(s))kind='division';
+  else if(s.startsWith('Em có ba thẻ ghi số'))kind='three-cards';
+  else if(s.startsWith('Một chiếc thang dài'))kind='ladder';
+  else if(/^Đường tròn tâm O có bán kính \d+ cm\. Dây AB/u.test(s))kind='chord';
+  else if(/^Một cấp số cộng có số hạng đầu là \d+\. Số hạng thứ/u.test(s))kind='sequence';
+  else if(s.startsWith('Xưởng A làm 60%'))kind='factories';
+  else if(s.includes('Các viên bi chỉ khác nhau về màu.'))kind='groups';
+  else continue;
+  seen[kind]=(seen[kind]||0)+1;
+  const before=questionPicture(q),after=questionPicture(q,true);
+  assert.ok(before.includes(`data-sketch="${kind}"`),q.id);
+  assert.equal(before,questionPicture({...q,answers:null,solution:''}),q.id);
+  const count=(html,rx)=>Array.from(html.matchAll(rx)).length;
+  const answer=Number(q.answers[0]);
+  const fraction=(num,den)=>{const [x,y=1]=q.answers[0].split('/').map(Number);assert.equal(x*den,num*y,q.id)};
+  if(kind==='packing'||kind==='division'){
+   assert.equal(count(before,/<circle [^>]+fill="#1b6250"/gu),a,q.id);
+   assert.equal(count(before,/<circle [^>]+fill="#fff"/gu),b,q.id);
+   assert.equal(count(after,/<circle [^>]+fill="#1b6250"/gu),a,q.id);
+   if(s.includes('hành khách')){
+    assert.ok(answer*b>=a&&(answer-1)*b<a,q.id);
+    assert.equal(count(after,/<circle [^>]+fill="#fff"/gu),answer*b-a,q.id);
+   }else{
+    assert.deepEqual(q.answers.map(Number),[Math.floor(a/b),a%b],q.id);
+    assert.equal(count(after,/<rect /gu),answer,q.id);
+   }
+  }else if(kind==='three-cards'){
+   assert.equal(count(before,/>\?<\/text>/gu),3,q.id);
+   assert.equal(answer,Math.max(a+b*c,b+a*c,c+a*b),q.id);
+  }else if(kind==='groups'){
+   const twice=s.includes('giữ viên đó ở ngoài hộp');
+   assert.equal(count(before,/<circle /gu),a+b,q.id);
+   assert.equal(count(after,/<circle /gu),a+b-Number(twice),q.id);
+   if(twice)fraction(a*(a-1),(a+b)*(a+b-1));else fraction(a,a+b);
+  }else if(kind==='ladder'||kind==='chord'){
+   assert.equal(a*a,b*b+(kind==='chord'?answer/2:answer)**2,q.id);
+   assert.ok(before.includes('?')&&!after.includes('?'),q.id);
+  }else if(kind==='sequence'){
+   assert.equal(count(before,/<circle /gu),b,q.id);
+   assert.equal(count(before,/>\?<\/text>/gu),b-2,q.id);
+   assert.equal(a+answer*(b-1),c,q.id);
+  }else if(kind==='factories'){
+   const fromA=a*c/10,fromB=b*d/10;
+   assert.ok(!before.includes('lỗi /')&&after.includes(`${fromA} lỗi / 600`)&&after.includes(`${fromB} lỗi / 400`),q.id);
+   if(s.includes('kì vọng'))assert.equal(answer,fromA+fromB,q.id);
+   else if(s.includes('kiểm tra thấy'))fraction(fromA,fromA+fromB);
+   else fraction(fromA+fromB,1000);
+  }
+ }
+ for(const k of ['packing','division','three-cards','groups','ladder','chord','sequence','factories'])assert.ok(seen[k]>0,k);
+});
+
+test('English puzzles spell out order and keep solved diagrams out of the attempt',()=>{
+ const b=englishCourse.questions;
+ const check=(id,n)=>assert.ok(answerCorrect(b[id],[String(n)]),id);
+ const cases=[['EN03T06-R2','flag'],['EN05T05-R2','boxes'],['EN07T06-T1','groups'],['EN08T06-T1','dice'],['EN09T06-V1','chairs']];
+ for(const [id,kind] of cases){
+  const q=b[id],html=questionPicture(q);
+  assert.ok(html.includes(`data-sketch="${kind}"`),id);
+  assert.equal(html,questionPicture({...q,answers:[],solution:''}),id);
+ }
+ assert.doesNotMatch(questionPicture(b['EN05T05-R2']),/>coin<|>key<|>ring</u);
+ assert.match(questionPicture(b['EN05T05-R2'],true),/>ring<.*>key<.*>coin</u);
+ assert.doesNotMatch(questionPicture(b['EN09T06-V1']),/#ffd17c/u);
+ assert.equal((questionPicture(b['EN09T06-V1'],true).match(/#ffd17c/gu)||[]).length,3);
+ const ways=(values,predicate)=>values.flatMap(x=>values.map(y=>[x,y])).filter(([x,y])=>predicate(x,y)).length;
+ check('EN03T06-R2',ways(['red','blue','green'],(x,y)=>x!==y));
+ check('EN07T06-T1',ways(['H','T'],(x,y)=>x==='H'||y==='H'));
+ check('EN08T06-T1',ways([1,2,3,4,5,6],(x,y)=>x+y===7));
+ const pos=[1,2,3,4,5];
+ check('EN09T06-V1',pos.reduce((n,z)=>n+ways(pos,(x,y)=>Math.min(Math.abs(x-y),Math.abs(x-z),Math.abs(y-z))>1),0));
+ check('EN12T06-R1',pos.reduce((n,z)=>n+ways(pos,(x,y)=>z!==1&&new Set([x,y,z]).size===3),0));
 });
