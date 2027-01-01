@@ -56,11 +56,17 @@ Trong `take-cards.json`, mỗi lượt gồm câu hỏi bằng chữ và hai câ
 
 `python content/first-read/check_take_cards.py` kiểm tra dữ kiện, các phép cộng ghép thẻ và cấu trúc của 26 cặp lời kể. Kiểm thử trình duyệt trong `qa_visual_reading.py` còn kiểm tra cả hai thứ tự lấy, từng thẻ lấy thêm, số thẻ hai bên và thời điểm mở lời giải.
 
+## Đọc truyện theo thứ tự
+
+`first_read_questions.mjs` giữ riêng lời thoại, đoạn chuyển cảnh và câu hỏi. Mỗi lượt đọc lời thoại được xem phần mở đầu chương và đoạn chuyển cảnh ngay trước đó nếu có. Ví dụ, ở chặng đầu lớp 1, phần mở đầu cho biết Mướp là mèo và Nếp là robot. Khi chỉ đọc câu An gọi Mướp, Nam từng không biết đó là ai. Khi có đoạn mở đầu, cả hai đều kể lại được việc An và Nếp nhặt bảy hạt giống vào giỏ để mang đi gieo. Hai lời kể này chưa nói rõ Mướp là ai, nên cần hỏi riêng nếu muốn kiểm tra việc nhận diện nhân vật.
+
+Trong 428 đoạn truyện, 39 đoạn mở đầu không nhận ngữ cảnh trước đó. 389 đoạn còn lại được nối với văn bản đã hiện. Lượt tự làm nhiệm vụ vẫn giữ riêng dữ kiện và các lựa chọn của đề. Phần chấm lưu đáp án và lời giải ở tệp khác.
+
 ## Phạm vi kiểm tra ngày 01/01/2027
 
 `qa_first_read.py` thu 15.844 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
 
-`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.751 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Năm bài chuyên sâu có hình nhận thêm phần mô tả, gồm cả ba cân thăng bằng ở bài 6. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
+`first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.784 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Năm bài chuyên sâu có hình nhận thêm phần mô tả, gồm cả ba cân thăng bằng ở bài 6. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
 
 | Nội dung | Lượt xuất hiện |
 |---|---:|

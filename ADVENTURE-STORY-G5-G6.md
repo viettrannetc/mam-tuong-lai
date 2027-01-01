@@ -88,7 +88,7 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.4 Thử chuyến xe về nhà — G05T13 — `g5-bike`
 
-- **Thoại:** An: “Mây đen kéo tới rồi! Mình thử chạy xe trên sa bàn để xem có về kịp trước mưa không nhé.”
+- **Thoại:** An: “Mây đen kéo tới rồi! Mình thử cho xe chạy trên mô hình để xem đi với vận tốc nào thì về kịp trước mưa nhé.”
 - **Thao tác:** Chọn 6, 8 hoặc 12 km/giờ; đặt thẻ phút 24, 18 hoặc 12 ứng với chính vận tốc đó, rồi chạy mô phỏng đồng hồ. Không hiển thị thời gian kết quả trước khi nộp.
 - **Phản hồi:** Đúng phép tính thì xe và kim phút chạy cùng nhau; sau đó mới xét trước mưa. 6 và 8 vẫn được ghi nhận tính đúng nhưng cần đổi phương án để hoàn thành mục tiêu. Không khuyến khích trẻ tăng tốc ngoài đời; có mái trú và người lớn đi cùng trong truyện.
 - **G1/G2:** “Kiểm tra đơn vị giờ và phút.” / “t = s : v; đổi số giờ sang phút bằng nhân 60.”
@@ -222,7 +222,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.3 Cân cổ và thanh hiệu chỉnh — G06T07 — `g6-scale`
 
-- **Thoại:** Bình: “Tớ đặt hai viên pha lê lên cân rồi. Cậu giúp tớ chọn quả cân và xem mức năng lượng thay đổi thế nào nhé.”
+- **Thoại:** Bình: “Hai viên pha lê đang ở cùng một đĩa cân. Mình cân chúng trước, rồi xem máy đã dùng và nạp lại bao nhiêu năng lượng nhé.”
 - **Thao tác:** Cân thật dùng khối lượng dương 3/4 và 1/2 kg; đặt quả cân để cân bằng. Sau đó chuyển sang thanh năng lượng có mốc 0, ghép biến thiên −3/4 và +1/2, đọc điểm kết thúc bằng cách đặt thẻ phân số.
 - **Phản hồi:** Cân nghiêng theo khối lượng thật; thanh năng lượng đi trái khi giảm, phải khi tăng. Không đặt “quả cân âm” vào cân cơ học. Mẫu số bằng 0 bị chặn với lời giải thích ngắn.
 - **G1/G2:** “Chia thanh theo cùng đơn vị phần tư.” / “1/2 = 2/4; cộng số có dấu sau khi quy đồng.”
@@ -266,7 +266,7 @@ Nhiệm vụ đề xuất `ADV-G6-STATION`. Bản đồ: Cửa trạm → Bảng
 - **G1/G2:** “Số mũ đếm số thừa số bằng nhau.” / “Tính ngoặc trong, lũy thừa rồi thực hiện nhân chia trước cộng trừ trong từng nhóm.”
 - **Đối chiếu:** 2³ = 8; (5−3)=2; [8−2]=6; {3+6}=9; 2×9=18. Chấp nhận tính 2³ trước (5−3) vì hai nhánh độc lập; không ép một trình tự duy nhất không cần thiết.
 
-#### 6.2.3 Cặp tín hiệu qua mực nước — G06T05 — `g6-station-depth`
+#### 6.2.3 Đầu đo cách mặt nước bao xa? — G06T05 — `g6-station-depth`
 
 - **Thoại:** Bình: “Rêu vừa thả đầu đo xuống nước. Mình lấy mặt nước làm mốc để đọc vị trí của nó nhé.”
 - **Thao tác:** Thước thẳng đứng từ −12 đến +12 m; chọn điểm +4 đối xứng với −4 qua mốc nước. Đưa hai thẻ −12, −4 lên trục ngang tăng sang phải để so thứ tự; đo khoảng cách từ −12 tới 0.
@@ -320,7 +320,7 @@ Nhiệm vụ đề xuất `ADV-G6-CITY`. Bản đồ: Bàn quy hoạch → Sân 
 - **G1/G2:** “Khoảng đường từ 2 tới 10 dài bao nhiêu?” / “Chia đôi độ dài AB rồi cộng kết quả với số chỉ mốc A.”
 - **Đối chiếu:** AB = 8 km; AM = MB = 4 km; M ở mốc 6 km. Tia AB bắt đầu A, qua B và tiếp tục sau B; đoạn AB không kéo dài qua hai đầu.
 
-#### 6.3.4 Biểu đồ vật liệu hai ngày — G06T13 — `g6-city-chart`
+#### 6.3.4 Ba đội trồng cây trong hai ngày — G06T13 — `g6-city-chart`
 
 - **Thoại:** An: “Nhìn cột cao nhất chưa đủ đâu. Tớ muốn biết đội nào trồng thêm được nhiều cây nhất so với hôm trước.”
 - **Thao tác:** Ngày 1: A=12, B=18, C=9 cây; ngày 2: A=18, B=21, C=18. Dựng cột kép có nhãn ngày và đơn vị cây; ghép thêm biểu đồ tranh ngày 2, mỗi biểu tượng = 3 cây. Kéo thanh nối hai cột để đo độ tăng, rồi gắn cờ đội cần tìm.

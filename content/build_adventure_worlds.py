@@ -33,14 +33,14 @@ def add(g, number, title, prompt, kind, fields, solution, hint, *, dialogue, gui
 
 # Grade 1: the story starts with visible objects rather than text-heavy equations.
 add(1,1,'Bảy hạt giống thất lạc','Có 7 hạt trên cỏ. Em bấm vào từng hạt để nhặt hết vào giỏ nhé.', 'count', [],'Đếm mỗi hạt đúng một lần: có 7 hạt. Số cuối cùng khi đếm cho biết tổng số hạt.','Hạt đã nhặt có dấu kiểm; đừng đếm lại.',count=7,total=7,
-    dialogue='Mướp ơi, ngồi yên nào! Tớ nhặt đến đâu, cậu lại khều hạt lăn đi đến đấy.',
+    dialogue='Mướp ơi, đừng khều hạt nữa nhé! Để tớ nhặt hết hạt vào giỏ nào.',
     guide='Nhìn lại cả chiếc giỏ và bãi cỏ. Nếu trên cỏ còn hạt, hãy nhặt nốt nhé.',
     after='An đem giỏ hạt đến chỗ hai luống hoa.')
 add(1,2,'Hai luống hoa','Luống của An có 7 bông. Luống của Bình có 5 bông. Em chọn dấu <, > hoặc = giữa 7 và 5.','compare',[N('Dấu so sánh',1,'sign(7-5)',lo=-1,hi=1,labels={-1:'<',0:'=',1:'>'})],'Ghép 5 cặp, luống An còn thừa 2 bông nên 7 > 5.','Ghép một bông bên này với một bông bên kia.',a=7,b=5,
-    dialogue='Tớ muốn tặng mỗi bạn một đôi hoa, mỗi luống hái một bông.',
+    dialogue='Tớ hái một bông ở luống của An và một bông ở luống của Bình để ghép thành một đôi. Luống nào còn thừa hoa nhỉ?',
     guide='Bên nào còn thừa hoa sau khi ghép đôi?',
     after='Vừa lúc ấy, mấy chú ong bay tới tìm hoa.')
-add(1,3,'Đón thêm ong nhỏ','Đã có 6 chú ong. Thêm 3 chú bay đến. Cả đàn cần mấy chỗ đậu?','objects',[N('Chỗ đậu',9,'6+3')],'Mỗi chú ong cần một chỗ. Bắt đầu từ 6 rồi đếm thêm 3 lần, em được 7, 8, 9. Cần tất cả 9 chỗ đậu.','Giữ số 6 rồi đếm thêm 3.',a=6,b=3,mode='add',
+add(1,3,'Đón thêm ong nhỏ','Có 6 chú ong trên cành. Thêm 3 chú bay đến. Mỗi chú cần một chỗ đậu. Cả đàn cần mấy chỗ đậu?','objects',[N('Chỗ đậu',9,'6+3')],'Mỗi chú ong cần một chỗ. Bắt đầu từ 6 rồi đếm thêm 3 lần, em được 7, 8, 9. Cần tất cả 9 chỗ đậu.','Giữ số 6 rồi đếm thêm 3.',a=6,b=3,mode='add',
     dialogue='Mỗi chú ong cần một chỗ đậu riêng đấy!',
     guide='Đếm thêm một lần cho mỗi chú ong mới đến.',
     after='Đàn ong đậu yên. An trông thấy một giỏ táo dưới gốc cây.')
@@ -59,7 +59,7 @@ add(1,7,'Sỏi chèn chân biển','An nhặt được 8 viên sỏi. Nếp mang
     dialogue='Chân biển còn lung lay. Mình chèn thêm sỏi nhé!',
     guide='Lấy vài viên trong 5 viên để đủ 10 rồi đếm tiếp.',
     after='Biển hết lung lay. Nếp mở túi táo mời các bạn.')
-add(1,8,'Đường về qua mốc mười','Nếp có 13 quả táo. Nếp tặng các bạn 5 quả. Nếp còn mấy quả?','objects',[N('Quả còn lại',8,'13-5')],'Tặng 3 quả trước, Nếp còn 10 quả. Để tặng đủ 5 quả, Nếp tặng thêm 2 quả. Trong túi còn 10 − 2 = 8 quả táo.','Tách 5 thành 3 và 2.',a=13,b=5,mode='take',
+add(1,8,'Nếp chia táo cho các bạn','Nếp có 13 quả táo. Nếp tặng các bạn 5 quả. Nếp còn mấy quả?','objects',[N('Quả còn lại',8,'13-5')],'Tặng 3 quả trước, Nếp còn 10 quả. Để tặng đủ 5 quả, Nếp tặng thêm 2 quả. Trong túi còn 10 − 2 = 8 quả táo.','Tách 5 thành 3 và 2.',a=13,b=5,mode='take',
     dialogue='Mướp cứ nhìn theo túi táo của tớ kìa!',
     guide='Bớt 3 quả trước cho còn 10. Em còn phải bớt mấy quả nữa?')
 add(1,9,'Địa chỉ vườn 47','Vườn ở nhà số 47. Số 47 có mấy chục và mấy đơn vị?','place',[field('a','Chục',4,'floor(47/10)',lo=0,hi=9),field('b','Đơn vị',7,'Mod(47,10)',lo=0,hi=9)],'Đọc 47 là bốn mươi bảy. Bốn mươi là 4 chục. Bảy là 7 đơn vị. Em điền 4 vào ô chục và 7 vào ô đơn vị.','Đọc chục trước, đơn vị sau.',target=47,base=10,
@@ -83,7 +83,7 @@ add(2,1,'Mã toa 306','Toa của Bình mang số 306. Em điền chữ số hàn
     dialogue='Số toa trong sổ bị nhòe rồi. May quá, tớ vẫn đọc được số trên thành toa!',
     guide='Số này có 3 trăm, không có chục nào và còn 6 đơn vị.',
     after='Nếp tìm đúng toa khi xe hàng vừa tới.')
-add(2,2,'Hai toa hàng gặp nhau','Trên tàu có 47 thùng quà. Bình chuyển thêm 28 thùng lên tàu. Bây giờ tàu có bao nhiêu thùng?','place',[field('a','Chục',7,'floor((47+28)/10)',hi=9),field('b','Đơn vị',5,'Mod(47+28,10)',hi=9)],'7 + 8 = 15: ghi 5 đơn vị, nhớ 1 chục; 4 + 2 + 1 = 7 chục. Tổng 75.','Nhớ cộng chục vừa đổi.',target=75,source='47 + 28',base=10,
+add(2,2,'Chuyển quà lên tàu','Trên tàu có 47 thùng quà. Bình chuyển thêm 28 thùng lên tàu. Bây giờ tàu có bao nhiêu thùng?','place',[field('a','Chục',7,'floor((47+28)/10)',hi=9),field('b','Đơn vị',5,'Mod(47+28,10)',hi=9)],'7 + 8 = 15: ghi 5 đơn vị, nhớ 1 chục; 4 + 2 + 1 = 7 chục. Tổng 75.','Nhớ cộng chục vừa đổi.',target=75,source='47 + 28',base=10,
     dialogue='Đếm cả số thùng trên xe vừa đến nữa nhé.',
     guide='Khi cộng các đơn vị, em có đủ 10 để đổi lấy một chục không?',
     after='Tàu đến bến nhỏ. Một nhóm bạn đã đợi sẵn để nhận quà.')
@@ -106,7 +106,7 @@ add(2,7,'Hộp bi năm viên','Nếp xếp 35 viên bi vào các hộp. Mỗi h�
     dialogue='Mỗi hộp chỉ vừa một hàng bi thôi.',
     guide='Lấy số hộp em chọn nhân với 5. Có đủ 35 viên không?',
     after='Bình cất các hộp bi rồi mở sổ kiểm vé.')
-add(2,8,'Vé còn thiếu','Buổi chiều bán được 17 vé. Cả ngày bán được 42 vé. Buổi sáng bán được bao nhiêu vé?','balance',[field('x','Số còn thiếu',25,'42-17')],'Trong 42 vé cả ngày có 17 vé bán buổi chiều. Bớt 17 vé ấy đi, ta được 42 − 17 = 25 vé bán buổi sáng.','Dùng phép tính ngược.',a=1,b=17,rhs=42,
+add(2,8,'Vé còn thiếu','Ga chỉ bán vé vào buổi sáng và buổi chiều. Cả ngày ga bán được 42 vé, trong đó có 17 vé bán vào buổi chiều. Buổi sáng ga bán được bao nhiêu vé?','balance',[field('x','Số còn thiếu',25,'42-17')],'Trong 42 vé cả ngày có 17 vé bán buổi chiều. Bớt 17 vé ấy đi, ta được 42 − 17 = 25 vé bán buổi sáng.','Dùng phép tính ngược.',a=1,b=17,rhs=42,
     dialogue='Ô bị nhòe là số vé bán buổi sáng.',
     guide='Điền số còn thiếu vào phép cộng □ + 17 = 42.',
     after='Đủ vé rồi! Bình ra xem đoạn ray mới.')
@@ -125,7 +125,7 @@ add(2,12,'Tấm biển bốn cạnh','Trong các tấm biển, em chọn tấm c
     dialogue='Biển đón khách có bốn cạnh thẳng. Nó nằm ở đâu nhỉ?',
     guide='Đi một vòng quanh mỗi hình và đếm các cạnh.',
     after='Mũi tên trên biển dẫn tới toa chở táo.')
-add(2,13,'Bảng táo trong toa','Trên bảng có 4 hình quả táo. Mỗi hình chỉ 2 quả táo thật. Toa tàu chở mấy quả táo?','pictograph',[N('Số quả',8,'4*2')],'Mỗi hình thay cho 2 quả táo. Bảng có 4 hình, nên số táo thật là 2 + 2 + 2 + 2 = 8 quả.','Đọc chú giải trước khi đếm.',icons=4,scale=2,
+add(2,13,'Bảng táo trong toa','Trên bảng có 4 hình quả táo. Mỗi hình thay cho 2 quả táo thật trên tàu. Toa tàu chở mấy quả táo?','pictograph',[N('Số quả',8,'4*2')],'Mỗi hình thay cho 2 quả táo. Bảng có 4 hình, nên số táo thật là 2 + 2 + 2 + 2 = 8 quả.','Đọc chú giải trước khi đếm.',icons=4,scale=2,
     dialogue='Một hình trên bảng thay cho cả đôi táo đấy!',
     guide='Đếm thêm 2 mỗi lần em chỉ vào một hình.',
     after='Bình đặt giỏ táo cạnh hộp thẻ trò chơi.')
@@ -134,8 +134,8 @@ add(2,14,'Hộp thẻ một màu','Hộp chỉ có 5 thẻ đỏ. Nếu rút m�
     guide='Muốn rút được thẻ xanh thì trong hộp phải có gì?')
 
 # Grade 3: travelling post office and field camp.
-add(3,1,'Đường đến trại dài bao xa?','Làm tròn quãng đường 34.567 m đến hàng nghìn mét. Biết 1.000 m bằng 1 km, em điền bao nhiêu ki-lô-mét lên biển?','digits',[N('Khoảng cách trên biển (km)',35,'floor((34567+500)/1000)',hi=60)],'Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Vì 35.000 m bằng 35 km nên em nhập 35.','Xem hàng trăm, không làm tròn từng chữ số.',target=35000,source='34.567 → hàng nghìn',multiplier=1000,
-    dialogue='Từ đây đến trại còn 34.567 mét. Trên biển chỉ đường, người ta ghi khoảng cách theo ki-lô-mét, không ghi lẻ từng mét.',
+add(3,1,'Đường đến trại dài bao xa?','Từ bưu điện đến trại dài 34 567 m. Em làm tròn đến hàng nghìn mét rồi đổi ra ki-lô-mét. Biết 1 km bằng 1 000 m, em ghi số nào lên biển chỉ đường?','digits',[N('Khoảng cách trên biển (km)',35,'floor((34567+500)/1000)',hi=60)],'Trong 34 567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35 000 m. Vì 35 000 m bằng 35 km nên em nhập 35.','Xem hàng trăm, không làm tròn từng chữ số.',target=35000,source='34 567 → hàng nghìn',multiplier=1000,
+    dialogue='Biển chỉ đường còn trống. Chú đưa thư nhờ tớ ghi số ki-lô-mét gần đúng từ đây đến trại.',
     guide='Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn.',
     after='Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.')
 add(3,2,'Bảy xe tám kiện','Có 7 xe chở hàng. Mỗi xe chở 8 kiện. Cả đoàn chở bao nhiêu kiện hàng?','groups',[N('Kiện hàng',56,'7*8')],'Mỗi xe có 8 kiện. Tính 5 kiện mỗi xe trước được 7 × 5 = 35 kiện. Còn 3 kiện mỗi xe, tức 7 × 3 = 21 kiện. Tất cả là 35 + 21 = 56 kiện.','Chia phép nhân thành phần quen thuộc.',groups=7,each=8,
@@ -150,10 +150,10 @@ add(3,4,'Xe cho tất cả các bạn','Có 29 bạn đi trại. Mỗi xe chở 
     dialogue='Đừng để bạn cuối hàng phải đứng lại ở bến nhé!',
     guide='Nếu còn bạn chưa có chỗ thì phải thêm một xe, dù xe đó chưa đầy.',
     after='Chiếc xe cuối đã đón đủ người. Các đội tập trung nhận hàng.')
-add(3,5,'Cổng có ngoặc','Chia đều 24 kiện cho 2 đội ở bến và 4 đội ở trại. Mỗi đội nhận bao nhiêu kiện?','machine',[N('Kiện mỗi đội',4,'24/(2+4)')],'Phải tính cả các đội ở bến và ở trại. Có 2 + 4 = 6 đội. Chia đều 24 kiện cho 6 đội, mỗi đội nhận 24 : 6 = 4 kiện.','Ngoặc đổi cách nhóm phép tính.',tokens=['2+4','24 : …'],source='24 : (2 + 4)',
+add(3,5,'Cổng có ngoặc','Có 2 đội ở bến và 4 đội ở trại. Chú đưa thư chia 24 kiện hàng cho tất cả các đội, đội nào cũng nhận như nhau. Mỗi đội nhận mấy kiện?','machine',[N('Kiện mỗi đội',4,'24/(2+4)')],'Phải tính cả các đội ở bến và ở trại. Có 2 + 4 = 6 đội. Chia đều 24 kiện cho 6 đội, mỗi đội nhận 24 : 6 = 4 kiện.','Ngoặc đổi cách nhóm phép tính.',tokens=['2+4','24 : …'],source='24 : (2 + 4)',
     dialogue='Hai đội ở bến và bốn đội ở trại đều nhận phần như nhau.',
     guide='Trong phép tính 24 : (2 + 4), số trong ngoặc cho biết điều gì?')
-add(3,6,'Mua sổ cho trạm','Mua 3 quyển sổ hết 21 nghìn đồng. Với cùng giá bán, mua 5 quyển hết bao nhiêu nghìn đồng?','groups',[N('Giá 5 sổ (nghìn đồng)',35,'21/3*5',hi=60)],'Ba quyển sổ giá như nhau nên một quyển giá 21 : 3 = 7 nghìn đồng. Mua 5 quyển hết 7 × 5 = 35 nghìn đồng.','Tìm giá một sổ trước.',groups=5,each=7,source='3 sổ: 21 nghìn; mua 5 sổ',
+add(3,6,'Mua sổ cho trạm','Các quyển sổ đều có cùng giá. An mua 3 quyển hết 21 nghìn đồng. Bình muốn mua 5 quyển. Bình cần trả bao nhiêu nghìn đồng?','groups',[N('Giá 5 sổ (nghìn đồng)',35,'21/3*5',hi=60)],'Ba quyển sổ giá như nhau nên một quyển giá 21 : 3 = 7 nghìn đồng. Mua 5 quyển hết 7 × 5 = 35 nghìn đồng.','Tìm giá một sổ trước.',groups=5,each=7,source='3 sổ: 21 nghìn; mua 5 sổ',
     dialogue='Mỗi đội muốn có một quyển sổ để ghi đường đi.',
     guide='Chia số tiền cho 3 rồi nhân giá một quyển với 5.',
     after='An tìm thấy trong túi sổ một gói huy hiệu dành cho các đội.')
@@ -190,7 +190,7 @@ add(3,14,'Ba nhóm thu gom','Ba nhóm lần lượt thu được 8, 10 và 12 ch
 
 # Grade 4: five chapters, covering all 22 original M01..M22 topics.
 add(4,1,'Đóng thùng có dư','Có 58 món đồ. Mỗi thùng đầy chứa 7 món. Xếp được bao nhiêu thùng đầy và còn dư mấy món?','division',[field('q','Thùng đầy',8,'floor(58/7)'),field('r','Vật dư',2,'Mod(58,7)',hi=6)],'Tám thùng đầy chứa 8 × 7 = 56 món. Còn 58 − 56 = 2 món, chưa đủ xếp đầy thùng thứ chín. Vậy có 8 thùng đầy và dư 2 món.','Số dư không được lớn hơn hoặc bằng số chia.',total=58,divisor=7,
-    dialogue='Mỗi thùng phải có đủ 7 món đồ mới được đóng nắp. Tớ cần biết có mấy thùng đóng được nắp và mấy món còn ở ngoài.',
+    dialogue='Mỗi thùng vừa đủ 7 món. Tớ sẽ đóng nắp từng thùng đầy, cậu đếm giúp tớ số món còn ở ngoài nhé.',
     guide='Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư.',
     after='Nếp đánh dấu thùng cuối rồi đọc mã kho.')
 add(4,2,'Mã kho một triệu','Trong mã kho 1.234.567, chữ số 3 có giá trị bao nhiêu?','digits',[N('Giá trị chữ số 3',30000,'3*10**4',hi=90000)],'Đếm từ bên phải, chữ số 3 đứng ở vị trí thứ năm, tức hàng chục nghìn. Giá trị của chữ số ấy là 3 × 10.000 = 30.000.','Đếm hàng từ phải sang trái.',target=30000,source='1.234.567 · chữ số 3',
@@ -243,14 +243,14 @@ add(4,14,'Nhật ký bến cảng','Ba bến lần lượt nhận 12, 18 và 15 
     dialogue='Tớ muốn biết bến nào cần thêm người dỡ hàng.',
     guide='Để tìm chênh lệch, lấy số lớn nhất trừ số nhỏ nhất trong ba số đã cho.')
 add(4,15,'Ba phần trong tám','Dải giấy được chia thành 8 phần bằng nhau, trong đó 3 phần được tô màu. Viết phân số chỉ phần đã tô.','fraction',[field('n','Tử số',3,'3',hi=8),field('d','Mẫu số',8,'8',lo=1,hi=12)],'Mẫu số 8 cho biết dải giấy được chia thành 8 phần bằng nhau. Tử số 3 cho biết đã tô 3 phần. Phần đã tô là 3/8 dải giấy.','Mẫu đếm toàn bộ số phần; tử đếm số phần lấy.',source='Lấy 3 trong 8 phần',denominator=8,
-    dialogue='Những ô tô màu trên dải giấy đánh dấu đoạn đường đã đi.',
+    dialogue='Bình đã tô một số ô trên dải giấy. Phần được tô cho biết mình đã đi được bao nhiêu phần đường.',
     guide='Mẫu số đếm tất cả các phần bằng nhau. Tử số đếm các phần được tô.',
     after='Bình ghép dải giấy với một dải có vạch chia khác.')
-add(4,16,'Cùng lượng hai cách chia','Một đoạn đường chiếm 3/4 dải giấy. Nếu chia dải giấy thành 8 phần bằng nhau, đoạn đường đó chiếm mấy phần?','fraction',[N('Tử số trên mẫu 8',6,'3*8/4',hi=8)],'Chia đôi mỗi phần tư, cả dải có 8 phần bằng nhau. Ba phần tư ban đầu trở thành 3 × 2 = 6 phần tám. Em điền 6.','Một phần tư bằng hai phần tám.',source='3/4 = ?/8',denominator=8,
+add(4,16,'Hai cách chia cùng một quãng đường','Một đoạn đường chiếm 3/4 dải giấy. Nếu chia dải giấy thành 8 phần bằng nhau, đoạn đường đó chiếm mấy phần?','fraction',[N('Tử số trên mẫu 8',6,'3*8/4',hi=8)],'Chia đôi mỗi phần tư, cả dải có 8 phần bằng nhau. Ba phần tư ban đầu trở thành 3 × 2 = 6 phần tám. Em điền 6.','Một phần tư bằng hai phần tám.',source='3/4 = ?/8',denominator=8,
     dialogue='Hai bản đồ cùng một tuyến nhưng chia vạch khác nhau.',
     guide='Từ 4 phần thành 8 phần, mỗi phần cũ được tách thành mấy phần mới?',
     after='Các vạch đã trùng nhau. An quay sang xem hai bình nước.')
-add(4,17,'So hai bình chia phần','Hai bình có cùng dung tích, lần lượt chứa 3/8 và 5/8 bình nước. Chọn dấu <, > hoặc = giữa hai phân số theo thứ tự trên.','fractionCompare',[N('3/8 … 5/8',-1,'sign(Rational(3,8)-Rational(5,8))',lo=-1,hi=1,labels={-1:'<',0:'=',1:'>'})],'Hai bình cùng dung tích và đều được chia thành 8 phần bằng nhau. Lấy 3 phần thì ít hơn lấy 5 phần, nên 3/8 < 5/8.','Các phần đang cùng kích thước.',a=3,b=5,d=8,
+add(4,17,'Bình nào nhiều nước hơn?','Hai bình có cùng dung tích, lần lượt chứa 3/8 và 5/8 bình nước. Chọn dấu <, > hoặc = giữa hai phân số theo thứ tự trên.','fractionCompare',[N('3/8 … 5/8',-1,'sign(Rational(3,8)-Rational(5,8))',lo=-1,hi=1,labels={-1:'<',0:'=',1:'>'})],'Hai bình cùng dung tích và đều được chia thành 8 phần bằng nhau. Lấy 3 phần thì ít hơn lấy 5 phần, nên 3/8 < 5/8.','Các phần đang cùng kích thước.',a=3,b=5,d=8,
     dialogue='Mình lấy bình nhiều nước hơn cho chuyến đi nhé.',
     guide='Mỗi phần tám lớn như nhau. Chỉ cần so số phần ở hai bình.',
     after='Nếp đặt bình đã chọn cạnh hai phần nước dự trữ.')
@@ -275,7 +275,7 @@ add(4,22,'Bảng thử thẻ tín hiệu','Trong 20 lần thử đèn, có 12 l�
 
 # Secondary and upper-secondary authored rows follow below.
 add(7,1,'Sau khi sạc, mức pin thay đổi bao nhiêu?','Pin giảm 2/3 đơn vị rồi tăng 1/6 đơn vị. So với lúc xuất phát, mức pin thay đổi bao nhiêu đơn vị? Viết phân số tối giản, dùng dấu âm nếu mức pin giảm.','fraction',[field('n','Tử số',-1,'numer(-Rational(2,3)+Rational(1,6))',lo=-12,hi=12),field('d','Mẫu số',2,'denom(-Rational(2,3)+Rational(1,6))',lo=1,hi=12)],'Đổi −2/3 thành −4/6 để cả hai thay đổi cùng mẫu. Tổng là (−4 + 1)/6 = −3/6. Chia cả tử và mẫu cho 3 được −1/2, tức mức pin giảm nửa đơn vị.','Đưa về cùng mẫu trước khi cộng.',source='−2/3 + 1/6',signed=True,
-    dialogue='Lúc xe chạy, pin mất điện. Lúc dừng, pin được sạc thêm. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?',
+    dialogue='Xe chạy thì pin vơi đi. Khi xe dừng, mình sạc thêm pin. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?',
     guide='Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả.',
     after='Pin đủ để bật đèn soi ô vuông trên bàn thiết kế.')
 add(7,2,'Thước căn bậc hai','Một ô vuông trên bản vẽ có diện tích 49 cm². Cạnh của ô dài bao nhiêu xăng-ti-mét?','rectangle',[N('Cạnh (cm)',7,'sqrt(49)',hi=15)],'Diện tích hình vuông bằng cạnh nhân với chính nó. Vì 7 × 7 = 49 và độ dài phải dương, cạnh của ô vuông là 7 cm.','Tìm số không âm có bình phương bằng 49.',width=7,height=7,measure='squareRoot',
@@ -286,11 +286,11 @@ add(7,3,'Khoảng cách tới trạm gốc','Tín hiệu nằm ở điểm −7 
     dialogue='Máy ghi vị trí có dấu, còn tớ cần biết cách mốc bao xa.',
     guide='Khoảng cách giữa hai điểm được tính bằng giá trị tuyệt đối của hiệu hai tọa độ.',
     after='Đội khảo sát tìm thấy túi mẫu ngay tại điểm phát tín hiệu.')
-add(7,4,'Hai đội cùng tỉ lệ','Chia 40 mẫu cho hai đội A và B sao cho tỉ số số mẫu của A và B là 2 : 3. Mỗi đội nhận bao nhiêu mẫu?','ratio',[field('a','Đội A',16,'40*Rational(2,5)'),field('b','Đội B',24,'40*Rational(3,5)')],'Chia 40 mẫu thành 2 + 3 = 5 phần bằng nhau. Mỗi phần có 40 : 5 = 8 mẫu. Đội A nhận 2 × 8 = 16 mẫu, đội B nhận 3 × 8 = 24 mẫu.','Tỉ số hai đội khác tỉ số một đội với tổng.',parts=[2,3],total=40,
+add(7,4,'Chia mẫu cho hai đội','Chia 40 mẫu cho hai đội A và B sao cho tỉ số số mẫu của A và B là 2 : 3. Mỗi đội nhận bao nhiêu mẫu?','ratio',[field('a','Đội A',16,'40*Rational(2,5)'),field('b','Đội B',24,'40*Rational(3,5)')],'Chia 40 mẫu thành 2 + 3 = 5 phần bằng nhau. Mỗi phần có 40 : 5 = 8 mẫu. Đội A nhận 2 × 8 = 16 mẫu, đội B nhận 3 × 8 = 24 mẫu.','Tỉ số hai đội khác tỉ số một đội với tổng.',parts=[2,3],total=40,
     dialogue='Đội B có nhiều người hơn nên sẽ nhận phần lớn hơn.',
     guide='Tính số mẫu trong một phần bằng cách chia 40 cho tổng 2 + 3.',
     after='Hai đội đã nhận mẫu. Bình xem lại lịch trực vì có người xin nghỉ.')
-add(7,5,'Chuyến xe thay số đội','12 người làm xong công việc trong 6 ngày. Nếu chỉ có 8 người với cùng năng suất mỗi người, họ cần bao nhiêu ngày để làm xong?','inverse',[N('Ngày cần',9,'12*6/8')],'Mỗi người làm một ngày được tính là một ngày công. Việc này cần 12 × 6 = 72 ngày công. Với cùng năng suất, 8 người cần 72 : 8 = 9 ngày.','Số người và thời gian tỉ lệ nghịch nếu công việc và năng suất giữ nguyên.',people=12,days=6,newPeople=8,
+add(7,5,'Đội ít người cần mấy ngày?','Một đội 12 người làm xong việc trong 6 ngày. Mỗi người làm được cùng một lượng việc mỗi ngày. Nếu chỉ có 8 người làm từ đầu, họ cần mấy ngày để xong việc?','inverse',[N('Ngày cần',9,'12*6/8')],'Mỗi người làm một ngày được tính là một ngày công. Việc này cần 12 × 6 = 72 ngày công. Với cùng năng suất, 8 người cần 72 : 8 = 9 ngày.','Số người và thời gian tỉ lệ nghịch nếu công việc và năng suất giữ nguyên.',people=12,days=6,newPeople=8,
     dialogue='Nếu ít người hơn, mình phải dành thêm thời gian cho công việc này.',
     guide='Tổng số ngày công không đổi. Hãy chia 12 × 6 cho số người hiện có.')
 add(7,6,'Máy tính đa thức','Bộ điều khiển dùng đa thức P(x) = 2x² − 3x + 1. Tính P(3).','graph',[N('P(3)',10,'2*3**2-3*3+1',hi=25)],'Thay cả hai chữ x trong đa thức bằng 3. Tính bình phương trước, ta được P(3) = 2 × 9 − 3 × 3 + 1 = 18 − 9 + 1 = 10.','Thay cùng một giá trị x vào mọi chỗ.',curve='quadratic',coeff=[2,-3,1],at=3,range=4,query='value',
@@ -300,7 +300,7 @@ add(7,6,'Máy tính đa thức','Bộ điều khiển dùng đa thức P(x) = 2x
 add(7,7,'Hai đường ray song song','Một đường thẳng cắt hai đường thẳng song song. Một góc tạo thành có số đo 65°. Góc đồng vị với nó có số đo bao nhiêu độ?','angle',[N('Góc đồng vị (độ)',65,'65',hi=180)],'Hai góc đồng vị nằm ở cùng vị trí tại hai giao điểm. Vì hai đường bị cắt song song nên hai góc ấy bằng nhau. Góc cần tìm cũng bằng 65°.','Điều kiện song song là cần thiết.',given=65,parallel=True,
     dialogue='Thanh ngang cắt cả hai thanh ray song song.',
     guide='Tìm hai góc ở cùng vị trí tại hai giao điểm. Số đo của chúng có quan hệ gì?',
-    after='Hai thanh ray đã thẳng hàng. An đưa lên hai khung tam giác.')
+    after='Hai thanh ray đã song song với nhau. An đưa lên hai khung tam giác.')
 add(7,8,'Hai khung sườn bằng nhau','Mỗi khung có dạng một tam giác với các cạnh dài 3, 4 và 5 đơn vị. Dùng trường hợp nào để kết luận hai tam giác bằng nhau từ các số đo này?','triangle',[N('Tiêu chuẩn',1,'1',lo=1,hi=3,labels={1:'Cạnh – cạnh – cạnh',2:'Chỉ một cạnh bằng nhau',3:'Chỉ một góc bằng nhau'})],'Ba cặp cạnh tương ứng bằng nhau bảo đảm hai tam giác bằng nhau theo c.c.c. Ở đây, c.c.c. là viết tắt của cạnh, cạnh, cạnh.','Đối chiếu đủ ba cặp cạnh.',sides=[3,4,5],pair=True,
     dialogue='Tớ chỉ đo được các cạnh, chưa đo được góc nào.',
     guide='Em đã biết độ dài của cả ba cặp cạnh tương ứng.',
@@ -324,7 +324,7 @@ add(7,13,'Hộp thẻ số công bằng','Có 6 thẻ giống nhau, đánh số 
     dialogue='Mỗi thẻ ứng với một lượt kiểm tra. Mình thử rút ngẫu nhiên nhé.',
     guide='Đếm các số chia hết cho 2 rồi chia cho tổng số thẻ.')
 
-add(8,1,'Gộp các ô cùng loại','Thu gọn 2x²y + 3x²y. Hệ số của x²y trong kết quả là bao nhiêu?','algebraTiles',[N('Hệ số',5,'2+3',hi=10)],'Cả hai hạng tử đều có phần biến x²y. Cộng hai hệ số, ta có (2 + 3)x²y = 5x²y. Ô hỏi hệ số nên em nhập 5.','Cùng phần biến mới gộp hệ số.',terms=[2,3],symbol='x²y',
+add(8,1,'Gộp hai dòng ghi cùng loại ốc','Thu gọn 2x²y + 3x²y. Hệ số của x²y trong kết quả là bao nhiêu?','algebraTiles',[N('Hệ số',5,'2+3',hi=10)],'Cả hai hạng tử đều có phần biến x²y. Cộng hai hệ số, ta có (2 + 3)x²y = 5x²y. Ô hỏi hệ số nên em nhập 5.','Cùng phần biến mới gộp hệ số.',terms=[2,3],symbol='x²y',
     dialogue='Trên bản vẽ, x²y là mã của một loại ốc vít. Tớ muốn gộp hai dòng ghi cùng loại ốc này thành một dòng.',
     guide='Hai đơn thức có cùng phần biến nên em chỉ cộng các hệ số.',
     after='Rêu ghép hai nhãn thành một rồi mở bản vẽ tấm nền vuông.')
@@ -333,7 +333,7 @@ add(8,2,'Tấm nền bình phương','Khai triển (x + 3)² thành x² + bx + c
     guide='Hai hình chữ nhật kích thước x và 3 tạo thành hạng tử chứa x.',
     after='Tấm nền đã đủ diện tích. An lấy khuôn cắt hai thanh nẹp.')
 add(8,3,'Cắt gọn tấm ván','Viết x² − 9 dưới dạng (x − a)(x + a), với a > 0. Tìm a.','algebraTiles',[N('a',3,'sqrt(9)',hi=10)],'Viết 9 thành 3² để nhận ra hiệu hai bình phương. Ta có x² − 3² = (x − 3)(x + 3). Vì đề yêu cầu a dương nên a = 3.','Nhận hiệu hai bình phương.',difference=9,symbol='x',
-    dialogue='Hai thanh nẹp lệch nhau cùng một đoạn so với chiều dài x.',
+    dialogue='Một thanh nẹp ngắn hơn x, một thanh dài hơn x. Tớ biết tích hai độ dài là x² − 9. Mỗi thanh chênh bao nhiêu so với x nhỉ?',
     guide='Trong hiệu hai bình phương, a² bằng số bị trừ khỏi x².',
     after='Bình gắn nhãn lên thanh nẹp rồi tra bảng tỉ lệ.')
 add(8,4,'Cổng phân thức','Rút gọn (x² − 1)/(x − 1) thành x + k. Tìm k và giá trị x bị loại trong biểu thức ban đầu.','balance',[field('x','k trong x+k',1,'1',hi=5),field('excluded','Giá trị x bị loại',1,'1',hi=5)],'Mẫu x − 1 bằng 0 khi x = 1 nên phải loại giá trị này. Với x khác 1, chia (x − 1)(x + 1) cho x − 1 được x + 1. Vậy k = 1 và vẫn phải loại x = 1.','Kiểm mẫu trước khi rút gọn.',source='(x²−1)/(x−1) = x+k, x≠…',a=1,b=0,rhs=1,
@@ -366,7 +366,7 @@ add(8,11,'Thanh nối trung điểm','Buồm hình tam giác có đáy dài 10 m
     dialogue='Hai đầu thanh giằng được gắn vào trung điểm của hai cạnh bên cánh buồm. Mình cần biết thanh dài bao nhiêu.',
     guide='Đường trung bình của tam giác bằng một nửa cạnh song song với nó.',
     after='Giằng đã lắp xong. An đặt bản vẽ nhỏ cạnh cánh buồm thật.')
-add(8,12,'Phóng lớn bản vẽ','Hai tam giác đồng dạng. Cạnh dài 3 ở hình nhỏ ứng với cạnh dài 6 ở hình lớn. Cạnh dài 4 ở hình nhỏ ứng với cạnh dài bao nhiêu ở hình lớn?','triangle',[N('Cạnh tương ứng mới',8,'4*6/3',hi=15)],'Từ hình nhỏ sang hình lớn, cạnh 3 tăng lên 6 nên mọi cạnh tương ứng đều gấp 6 : 3 = 2 lần. Cạnh cần tìm dài 4 × 2 = 8 đơn vị.','Dùng cùng một tỉ số cho các cạnh tương ứng.',sides=[3,4,5],pair=True,scale=2,
+add(8,12,'Phóng lớn bản vẽ','Hai tam giác đồng dạng. Một cạnh dài 3 cm ở hình nhỏ ứng với cạnh dài 6 cm ở hình lớn. Vậy cạnh dài 4 cm ở hình nhỏ ứng với cạnh dài bao nhiêu xăng-ti-mét ở hình lớn?','triangle',[N('Cạnh tương ứng mới',8,'4*6/3',hi=15)],'Từ hình nhỏ sang hình lớn, cạnh 3 tăng lên 6 nên mọi cạnh tương ứng đều gấp 6 : 3 = 2 lần. Cạnh cần tìm dài 4 × 2 = 8 đơn vị.','Dùng cùng một tỉ số cho các cạnh tương ứng.',sides=[3,4,5],pair=True,scale=2,
     dialogue='Tớ muốn phóng to cánh buồm mà vẫn giữ nguyên hình dạng.',
     guide='Dùng cùng tỉ số phóng to 6 : 3 cho cả hai cặp cạnh.',
     after='Cánh buồm đã căng. Rêu nâng mái trạm lên khỏi mặt bàn.')
@@ -378,7 +378,7 @@ add(8,14,'Thử cảm biến có nhật ký','Trong 30 lần thử, cảm biến
     dialogue='Mình ghi kết quả từng lần bật quạt để lần sau còn so sánh.',
     guide='Chia số lần thành công cho tổng số lần thử rồi rút gọn.')
 
-add(9,1,'Hai máy chia tải','Cặp số (x, y) phải thỏa mãn cả x + y = 5 và x − y = 1. Tìm giao điểm của hai đường thẳng này. Nhập x trước, rồi nhập y.','graph',[field('x','x',3,'(5+1)/2',lo=-5,hi=8),field('y','y',2,'(5-1)/2',lo=-5,hi=8)],'Cộng hai phương trình để y và −y triệt tiêu. Ta có 2x = 6 nên x = 3. Thay vào x + y = 5 được y = 2. Thử lại 3 − 2 = 1 nên giao điểm là (3; 2).','Giao điểm phải thuộc cả hai đường.',curve='system',range=6,
+add(9,1,'Mỗi máy nâng bao nhiêu tấn?','Hai máy cùng nâng 5 tấn hàng. Máy thứ nhất nâng nhiều hơn máy thứ hai 1 tấn. Gọi số tấn mỗi máy nâng là x và y. Tìm giao điểm của hai đường thẳng x + y = 5 và x − y = 1. Nhập x trước, rồi nhập y.','graph',[field('x','x',3,'(5+1)/2',lo=-5,hi=8),field('y','y',2,'(5-1)/2',lo=-5,hi=8)],'Cộng hai phương trình để y và −y triệt tiêu. Ta có 2x = 6 nên x = 3. Thay vào x + y = 5 được y = 2. Thử lại 3 − 2 = 1 nên giao điểm là (3; 2).','Giao điểm phải thuộc cả hai đường.',curve='system',range=6,
     dialogue='Hai máy cùng nâng 5 tấn hàng. Máy thứ nhất nâng nhiều hơn máy thứ hai 1 tấn. Gọi số tấn mỗi máy nâng lần lượt là x và y.',
     guide='Cộng hai phương trình để khử y rồi thay x vào một trong hai phương trình.',
     after='Hai máy đã chia tải. Tiếp theo là van giới hạn áp suất.')
@@ -397,7 +397,7 @@ add(9,4,'Khối lập phương có dấu','Tọa độ cần tìm là số có l
 add(9,5,'Quỹ đạo đối xứng','Tín hiệu nằm trên đồ thị y = 2x² và có hoành độ x = −2. Tung độ của tín hiệu bằng bao nhiêu?','graph',[N('Tung độ',8,'2*(-2)**2',hi=20)],'Thay x = −2 vào y = 2x². Bình phương cả số âm trước, ta có (−2)² = 4. Vậy y = 2 × 4 = 8.','Bình phương số âm trước khi nhân 2.',curve='quadratic',coeff=[2,0,0],at=-2,range=3,query='value',
     dialogue='Máy đã nhận hoành độ, chỉ còn thiếu độ cao trên đồ thị.',
     guide='Thay x bằng (−2), bình phương cả số trong ngoặc rồi nhân với 2.')
-add(9,6,'Hai khóa nghiệm','Giải phương trình x² − 5x + 6 = 0. Nhập hai nghiệm theo thứ tự từ nhỏ đến lớn.','graph',[field('a','Nghiệm nhỏ',2,'2',lo=-5,hi=8),field('b','Nghiệm lớn',3,'3',lo=-5,hi=8)],'Tìm hai số có tổng 5 và tích 6, đó là 2 và 3. Viết lại phương trình thành (x − 2)(x − 3) = 0. Một trong hai thừa số phải bằng 0 nên hai nghiệm là 2 và 3.','Tìm hai số có tổng 5, tích 6 rồi kiểm lại.',curve='quadratic',coeff=[1,-5,6],roots=True,range=5,
+add(9,6,'Hai điểm đặt đèn','Giải phương trình x² − 5x + 6 = 0. Nhập hai nghiệm theo thứ tự từ nhỏ đến lớn.','graph',[field('a','Nghiệm nhỏ',2,'2',lo=-5,hi=8),field('b','Nghiệm lớn',3,'3',lo=-5,hi=8)],'Tìm hai số có tổng 5 và tích 6, đó là 2 và 3. Viết lại phương trình thành (x − 2)(x − 3) = 0. Một trong hai thừa số phải bằng 0 nên hai nghiệm là 2 và 3.','Tìm hai số có tổng 5, tích 6 rồi kiểm lại.',curve='quadratic',coeff=[1,-5,6],roots=True,range=5,
     dialogue='Hai đèn chỉ đường nằm ở những điểm đường bay cắt trục hoành.',
     guide='Tìm hai số có tổng bằng 5 và tích bằng 6.',
     after='Cả hai đèn đều sáng. Quầy vé có thể mở cửa rồi.')
@@ -451,7 +451,7 @@ add(10,6,'Hai vectơ điều hướng','Cho hai vectơ u = (2; 3) và v = (4; �
     dialogue='Bộ điều hướng cần so sánh hai hướng di chuyển.',
     guide='Nhân các hoành độ với nhau, nhân các tung độ với nhau rồi cộng hai tích.',
     after='Rêu đưa hai hướng lên bản đồ rồi đánh dấu một tuyến phố.')
-add(10,7,'Pháp tuyến tuyến phố','Tuyến phố có phương trình 2x + y − 5 = 0. Tìm k để (2; k) là vectơ pháp tuyến. Sau đó tính vế trái tại (1; 3).','graph',[field('n','k của pháp tuyến',1,'1',lo=-4,hi=4),field('value','2·1+3−5',0,'2*1+3-5',lo=-5,hi=5)],'Hai hệ số của x và y cho một vectơ pháp tuyến (2; 1), vì thế k = 1. Thay điểm (1; 3) vào vế trái được 2 × 1 + 3 − 5 = 0. Điểm ấy nằm trên đường thẳng.','Pháp tuyến khác vectơ chỉ phương.',curve='line',coeff=[-2,5],at=1,range=6,
+add(10,7,'Đường thẳng biểu diễn con phố','Tuyến phố có phương trình 2x + y − 5 = 0. Tìm k để (2; k) là vectơ pháp tuyến. Sau đó tính vế trái tại (1; 3).','graph',[field('n','k của pháp tuyến',1,'1',lo=-4,hi=4),field('value','2·1+3−5',0,'2*1+3-5',lo=-5,hi=5)],'Hai hệ số của x và y cho một vectơ pháp tuyến (2; 1), vì thế k = 1. Thay điểm (1; 3) vào vế trái được 2 × 1 + 3 − 5 = 0. Điểm ấy nằm trên đường thẳng.','Pháp tuyến khác vectơ chỉ phương.',curve='line',coeff=[-2,5],at=1,range=6,
     dialogue='Tớ muốn kiểm tra xem trạm ở điểm này có nằm trên tuyến phố không.',
     guide='Hai hệ số của x và y cho một vectơ pháp tuyến. Điểm thuộc đường thẳng khi vế trái bằng 0.',
     after='Điểm đặt trạm đã được xác nhận. An mở vòng phủ sóng.')
@@ -489,9 +489,9 @@ add(10,15,'Gương parabol','Gương có dạng parabol y² = 8x. Tìm hoành đ
 add(11,1,'Vòng quay đổi đơn vị','Đổi góc 30° sang rađian dưới dạng nπ/d, trong đó n/d là phân số tối giản. Tìm n và d.','trig',[field('n','Tử của hệ số π',1,'numer(Rational(30,180))',hi=12),field('d','Mẫu của hệ số π',6,'denom(Rational(30,180))',lo=1,hi=12)],'Vì 180° bằng π rađian nên 30° bằng 30π/180 = π/6 rađian. Phân số 1/6 đã tối giản, do đó n = 1 và d = 6.','180° tương ứng π radian.',angle=30,
     dialogue='Vạch trên vòng quay ghi góc bằng độ. Máy điều khiển lại dùng rađian. Mình cần viết cùng một góc theo đơn vị máy yêu cầu.',
     guide='Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°.',
-    after='Bình xoay vòng đến vạch mới. Máy bắt đầu đếm những lần tín hiệu bằng 0.')
+    after='Bình đã nhập góc 30° theo đơn vị máy yêu cầu. Bây giờ nhóm cho vòng quay chạy một vòng trọn vẹn từ góc 0 để quan sát tín hiệu.')
 add(11,2,'Những lần tín hiệu về 0','Phương trình sin x = 0 có bao nhiêu nghiệm trên đoạn [0; 2π], tính cả hai đầu mút?','trig',[N('Số nghiệm',3,'3',hi=8)],'Sin bằng 0 tại các bội nguyên của π. Trong đoạn từ 0 đến 2π có ba giá trị là 0, π và 2π. Hai đầu mút đều được tính nên có 3 nghiệm.','Đừng bỏ hai đầu đoạn.',angle=0,roots=True,
-    dialogue='Đừng bỏ sót tín hiệu ở thời điểm bắt đầu hay kết thúc nhé.',
+    dialogue='Màn hình hiện giá trị sin của góc quay. Mình ghi lại lúc màn hình hiện số 0, kể cả lúc bắt đầu và lúc kết thúc nhé.',
     guide='Các nghiệm là bội nguyên của π. Đếm các bội nằm trong đoạn đã cho.',
     after='Các mốc thời gian hiện rõ. Dãy đèn thứ nhất nhấp nháy.')
 add(11,3,'Các tầng đèn tăng đều','Số bóng đèn ở mỗi tầng tạo thành cấp số cộng có u₁ = 3, công sai d = 4. Tính số bóng ở tầng 5 và tổng số bóng của 5 tầng đầu.','sequence',[N('u₅',19,'3+(5-1)*4',hi=40),field('sum','S₅',55,'5*(3+19)/2',hi=80)],'Từ tầng 1 lên tầng 5 có 4 lần tăng, mỗi lần thêm 4 bóng. Tầng 5 có 3 + 4 × 4 = 19 bóng. Số bóng trung bình mỗi tầng là (3 + 19)/2 = 11 nên cả 5 tầng có 55 bóng.','Từ số đầu tới số thứ năm có 4 khoảng.',first=3,difference=4,count=5,
@@ -502,7 +502,7 @@ add(11,4,'Nhánh robot nhân ba','Số đèn sáng qua từng nhịp tạo thàn
     dialogue='Dãy đèn này tách nhánh sau mỗi nhịp.',
     guide='Từ nhịp đầu tới nhịp thứ tư, cần nhân với công bội mấy lần?')
 add(11,5,'Tín hiệu tiến gần','Cho uₙ = (3n + 1)/(2n + 5). Tính giới hạn của uₙ khi n tiến tới dương vô cùng. Viết kết quả dưới dạng phân số tối giản.','limit',[field('n','Tử số giới hạn',3,'numer(Rational(3,2))',hi=8),field('d','Mẫu số giới hạn',2,'denom(Rational(3,2))',lo=1,hi=8)],'Chia cả tử và mẫu cho n, ta được (3 + 1/n)/(2 + 5/n). Khi n tăng mãi, 1/n và 5/n đều tiến về 0. Mẫu tiến về 2 khác 0 nên giới hạn của thương là 3/2.','So bậc cao nhất, không thay vô cực như một số.',numerator=[3,1],denominator=[2,5],
-    dialogue='Máy đo dao động lúc đầu rồi dần ổn định.',
+    dialogue='Khi số thứ tự lần đo tăng lên, số trên màn hình tiến gần đến giá trị nào nhỉ?',
     guide='Chia cả tử và mẫu cho n rồi xét các số hạng chứa 1/n.',
     after='Màn hình ổn định nhưng đồ thị vẫn thiếu một điểm.')
 add(11,6,'Điểm khuyết của đường truyền','Với x ≠ 2, cho f(x) = (x² − 4)/(x − 2). Tính giới hạn khi x tiến tới 2 để chọn giá trị f(2) sao cho hàm số liên tục.','graph',[N('Giá trị bổ sung tại 2',4,'2+2',hi=10)],'Với x ≠ 2, ta có x² − 4 = (x − 2)(x + 2). Chia cho x − 2 được x + 2, tiến về 4 khi x tiến tới 2. Để hàm liên tục, gán f(2) = 4.','Giới hạn xét lân cận, khác thay thẳng vào biểu thức 0/0.',curve='line',coeff=[1,2],hole=[2,4],range=5,
@@ -551,7 +551,7 @@ add(12,1,'Bảng điều khiển biến thiên','Cho f(x) = x³ − 3x. Giải p
     dialogue='Tớ muốn biết khi nào giá trị trên màn hình tăng, khi nào giảm. Trước khi lập bảng biến thiên, mình tìm những vị trí mà đạo hàm bằng 0 nhé.',
     guide='Tính đạo hàm rồi đặt nhân tử chung để đưa phương trình về hiệu hai bình phương.',
     after='Bảng điều khiển đã có các mốc. An chuyển sang xem giới hạn vận hành.')
-add(12,2,'So cả hai đầu đường','Tìm giá trị nhỏ nhất và giá trị lớn nhất của f(x) = (x − 2)² + 1 trên đoạn [0; 5].','graph',[field('min','Giá trị nhỏ nhất',1,'(2-2)**2+1'),field('max','Giá trị lớn nhất',10,'(5-2)**2+1')],'Bình phương (x − 2)² nhỏ nhất bằng 0 khi x = 2 nên giá trị nhỏ nhất của hàm là 1. Trên đoạn đã cho, 5 cách 2 xa nhất. Giá trị lớn nhất là f(5) = 3² + 1 = 10.','Đừng quên hai đầu đoạn.',curve='quadratic',coeff=[1,-4,5],interval=[0,5],query='extrema',range=5,
+add(12,2,'Giá trị lớn nhất và nhỏ nhất trên một đoạn','Tìm giá trị nhỏ nhất và giá trị lớn nhất của f(x) = (x − 2)² + 1 trên đoạn [0; 5].','graph',[field('min','Giá trị nhỏ nhất',1,'(2-2)**2+1'),field('max','Giá trị lớn nhất',10,'(5-2)**2+1')],'Bình phương (x − 2)² nhỏ nhất bằng 0 khi x = 2 nên giá trị nhỏ nhất của hàm là 1. Trên đoạn đã cho, 5 cách 2 xa nhất. Giá trị lớn nhất là f(5) = 3² + 1 = 10.','Đừng quên hai đầu đoạn.',curve='quadratic',coeff=[1,-4,5],interval=[0,5],query='extrema',range=5,
     dialogue='Bộ điều khiển chỉ hoạt động trên đoạn được đánh dấu.',
     guide='So sánh giá trị hàm số tại điểm dừng trong đoạn và tại cả hai đầu mút.',
     after='Phạm vi hoạt động đã rõ. Rêu phát hiện một chỗ đứt trên đồ thị tín hiệu.')
@@ -570,14 +570,14 @@ add(12,6,'Khoảng cách tới mặt phẳng','Trong hệ tọa độ Oxyz, tín
     dialogue='Máy bay xuất phát ở O. Mình cần biết khoảng cách ngắn nhất tới mặt phẳng này.',
     guide='Thay tọa độ O vào vế trái, lấy giá trị tuyệt đối rồi chia cho độ dài vectơ pháp tuyến.',
     after='Bình ghi khoảng cách an toàn rồi cho máy bay chạy thử.')
-add(12,7,'Drone theo tham số','Máy bay xuất phát từ A = (1; 2; 3) và chuyển động theo vectơ u = (2; 0; −1). Tìm tọa độ M = A + tu khi t = 2.','space',[field('x','Mₓ',5,'1+2*2',lo=-10,hi=10),field('y','Mᵧ',2,'2+2*0',lo=-10,hi=10),field('z','M𝓏',1,'3+2*(-1)',lo=-10,hi=10)],'Trong hai đơn vị thời gian, độ dịch chuyển là 2u = (4; 0; −2). Cộng từng tọa độ với A, ta được M = (1 + 4; 2 + 0; 3 − 2) = (5; 2; 1).','Dùng cùng tham số t=2 cho cả ba tọa độ.',point=[1,2,3],direction=[2,0,-1],parameter=2,
+add(12,7,'Vị trí máy bay theo thời gian','Máy bay xuất phát từ A = (1; 2; 3) và chuyển động theo vectơ u = (2; 0; −1). Tìm tọa độ M = A + tu khi t = 2.','space',[field('x','Mₓ',5,'1+2*2',lo=-10,hi=10),field('y','Mᵧ',2,'2+2*0',lo=-10,hi=10),field('z','M𝓏',1,'3+2*(-1)',lo=-10,hi=10)],'Trong hai đơn vị thời gian, độ dịch chuyển là 2u = (4; 0; −2). Cộng từng tọa độ với A, ta được M = (1 + 4; 2 + 0; 3 − 2) = (5; 2; 1).','Dùng cùng tham số t=2 cho cả ba tọa độ.',point=[1,2,3],direction=[2,0,-1],parameter=2,
     dialogue='Tớ sẽ đánh dấu vị trí máy bay sau hai đơn vị thời gian.',
     guide='Tính từng tọa độ của 2u rồi cộng với tọa độ tương ứng của A.',
     after='Máy bay chuyển về bản ghi đầu tiên. An tìm hằng số còn thiếu.')
-add(12,8,'Lắp nguyên hàm','Biết F′(x) = 2x và F(1) = 3. Viết F(x) = x² + C. Tìm hằng số C.','integral',[field('c','Hằng số C',2,'3-1**2',lo=-5,hi=8)],'Vì đạo hàm của hằng số bằng 0, ta cần dùng điều kiện F(1) để tìm C. Thay x = 1 được 1² + C = 3. Trừ 1 ở hai vế ta có C = 2.','Hằng số cần điều kiện ban đầu để xác định.',power=1,coefficient=2,antiderivative=True,
+add(12,8,'Khôi phục công thức từ đạo hàm','Biết F′(x) = 2x và F(1) = 3. Viết F(x) = x² + C. Tìm hằng số C.','integral',[field('c','Hằng số C',2,'3-1**2',lo=-5,hi=8)],'Vì đạo hàm của hằng số bằng 0, ta cần dùng điều kiện F(1) để tìm C. Thay x = 1 được 1² + C = 3. Trừ 1 ở hai vế ta có C = 2.','Hằng số cần điều kiện ban đầu để xác định.',power=1,coefficient=2,antiderivative=True,
     dialogue='Mình chỉ còn tốc độ thay đổi và một giá trị đo được của tín hiệu.',
     guide='Thay x = 1 vào công thức của F rồi dùng số đo đã biết.')
-add(12,9,'Tổng tích lũy qua trạm','Công suất tại thời điểm x là 3x². Tính tích phân của 3x² từ 0 đến 2. Em có thể thay đổi số dải để quan sát hình.','integral',[N('Tích phân chính xác',8,'2**3-0**3',hi=20),field('panels','Số dải quan sát',4,'4',lo=2,hi=16)],'Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8.','Lấy giá trị nguyên hàm cận trên trừ cận dưới.',power=2,coefficient=3,lower=0,upper=2,explore=['panels'],
+add(12,9,'Trạm dùng bao nhiêu điện trong hai giờ?','Sau x giờ, công suất của trạm là 3x² kW. Tính điện năng trạm dùng trong hai giờ đầu, tính bằng kWh. Em cần tính tích phân của 3x² từ 0 đến 2. Thử đổi số dải trên hình để quan sát.','integral',[N('Điện năng (kWh)',8,'2**3-0**3',hi=20),field('panels','Số dải quan sát',4,'4',lo=2,hi=16)],'Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8. Vậy trong hai giờ đầu, trạm dùng 8 kWh điện.','Lấy giá trị nguyên hàm cận trên trừ cận dưới.',power=2,coefficient=3,lower=0,upper=2,explore=['panels'],
     dialogue='Mỗi dải trên đồ thị cho biết gần đúng điện năng trong một khoảng thời gian ngắn. Tớ cần tính chính xác tổng điện năng trong cả hai giờ.',
     guide='Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới.',
     after='Sổ điện đã ghi đủ. Rêu mang tới bản vẽ bộ phận quay của trạm.')
@@ -589,7 +589,7 @@ add(12,11,'Phương sai phép đo ghép nhóm','Hai nhóm có trung điểm 5 v�
     dialogue='Mình cần so sánh độ phân tán của các số đo từ xưởng.',
     guide='Tính trung bình có trọng số trước. Sau đó lấy trung bình có trọng số của các bình phương độ lệch.',
     after='Độ phân tán đã được ghi lại. Một linh kiện lỗi cần được truy về đúng xưởng.')
-add(12,12,'Truy dấu lô lỗi','Xưởng A sản xuất 60% số linh kiện, xưởng B sản xuất 40%. Tỉ lệ lỗi tương ứng là 2% và 5%. Chọn ngẫu nhiên một linh kiện và thấy nó bị lỗi. Tính xác suất linh kiện đó do A sản xuất, dưới dạng phân số tối giản.','probability',[field('n','Tử số',3,'numer((Rational(60,100)*Rational(2,100))/(Rational(60,100)*Rational(2,100)+Rational(40,100)*Rational(5,100)))'),field('d','Mẫu số',8,'denom((Rational(60,100)*Rational(2,100))/(Rational(60,100)*Rational(2,100)+Rational(40,100)*Rational(5,100)))',lo=1,hi=20)],'Hình dung 1.000 linh kiện. Xưởng A làm 600 chiếc, có 600 × 2% = 12 chiếc lỗi. Xưởng B làm 400 chiếc, có 400 × 5% = 20 chiếc lỗi. Trong 32 chiếc lỗi có 12 chiếc từ A nên xác suất cần tìm là 12/32 = 3/8.','Đảo điều kiện phải chia cho xác suất lỗi của cả hai nhóm.',counts=[12,20],source='Trong 1.000: A lỗi 12 · B lỗi 20',bayes=True,
+add(12,12,'Linh kiện lỗi đến từ xưởng nào?','Xưởng A sản xuất 60% số linh kiện, xưởng B sản xuất 40%. Tỉ lệ lỗi tương ứng là 2% và 5%. Chọn ngẫu nhiên một linh kiện và thấy nó bị lỗi. Tính xác suất linh kiện đó do A sản xuất, dưới dạng phân số tối giản.','probability',[field('n','Tử số',3,'numer((Rational(60,100)*Rational(2,100))/(Rational(60,100)*Rational(2,100)+Rational(40,100)*Rational(5,100)))'),field('d','Mẫu số',8,'denom((Rational(60,100)*Rational(2,100))/(Rational(60,100)*Rational(2,100)+Rational(40,100)*Rational(5,100)))',lo=1,hi=20)],'Hình dung 1.000 linh kiện. Xưởng A làm 600 chiếc, có 600 × 2% = 12 chiếc lỗi. Xưởng B làm 400 chiếc, có 400 × 5% = 20 chiếc lỗi. Trong 32 chiếc lỗi có 12 chiếc từ A nên xác suất cần tìm là 12/32 = 3/8.','Đảo điều kiện phải chia cho xác suất lỗi của cả hai nhóm.',counts=[12,20],source='Trong 1.000: A lỗi 12 · B lỗi 20',bayes=True,
     dialogue='Khi đã biết linh kiện bị lỗi, mình cần xét riêng những linh kiện lỗi.',
     guide='Tính xác suất vừa thuộc A vừa lỗi rồi chia cho xác suất bị lỗi từ cả hai xưởng.')
 
@@ -598,8 +598,8 @@ WORLDS = {
     1: ('Khu vườn của những hạt giống', 'An & Nếp', [
         ('Giỏ hạt bị đổ',
          'Mèo Mướp nhảy lên xe. Giỏ hạt giống đổ xuống cỏ. An và robot Nếp phải nhặt hết hạt cho vào giỏ rồi mới mang ra vườn gieo.',
-         'Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.'),
-        ('Qua bến mười',
+         'Giỏ hạt đã đầy. Nếp cất táo vào túi. Bỗng một cơn gió làm tấm biển ở cổng vườn nghiêng hẳn đi.'),
+        ('Dựng biển ở cổng vườn',
          'Gió xoay tấm biển ở cổng vườn. An nhặt được mấy que tre để dựng biển. Nếp chạy đi tìm sỏi chèn chân biển.',
          'Biển đã đứng vững. Hai bạn chia nhau mang táo về nhà.'),
         ('Hẹn ngày vườn nở',
@@ -608,10 +608,10 @@ WORLDS = {
     ]),
     2: ('Chuyến tàu quà tặng', 'Bình & Nếp', [
         ('Khôi phục sổ toa',
-         'Cuốn sổ ở nhà ga rơi xuống vũng nước. Bình và robot Nếp phải ghi lại số hiệu từng toa tàu và số kiện hàng trên toa trước khi tàu chạy.',
-         'Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.'),
+         'Nước làm nhòe cuốn sổ ở nhà ga. Bình đọc số ghi trên từng toa tàu. Robot Nếp đếm số thùng quà trên toa để cả hai cùng ghi lại vào sổ.',
+         'Đèn trên các toa cùng sáng. Qua cửa sổ, Bình thấy hai đội bốc hàng ở bến tiếp theo.'),
         ('Chia hàng ở bến',
-         'Tàu dừng ở bến nhỏ. Hai đội chờ nhận bánh, còn Bình phải kiểm vé và đo đoạn đường ray vừa nối.',
+         'Tàu dừng ở bến tiếp theo. Bình mang bánh mời hai đội bốc hàng. Sau đó, bạn còn phải kiểm vé và đo đoạn đường ray vừa nối.',
          'Hai đội đã nhận đủ bánh. Nếp cất can nước lên tàu để dùng dọc đường.'),
         ('Vé tới ngày hội',
          'Tàu sắp chạy chuyến cuối. Nếp lo giờ khởi hành, còn Bình chuẩn bị biển chỉ đường và trò bốc thẻ ở ngày hội.',
@@ -630,7 +630,7 @@ WORLDS = {
     ]),
     4: ('Hải trình bản đồ sao', 'An, Bình & Nếp', [
         ('Bến vật tư',
-         'Một cơn gió thổi tung bản đồ sao ở triển lãm. An và Bình cùng Nếp thu dọn vật tư, chuẩn bị căng lại buồm cho con tàu mô hình.',
+         'Một cơn gió thổi tung bản đồ sao ở triển lãm. An và Bình cùng robot Nếp thu dọn vật tư, chuẩn bị căng lại buồm cho con tàu mô hình.',
          'Góc buồm đã mở, kiện hàng đầu tiên cũng vừa lên tàu.'),
         ('Máy nâng và hàng hóa',
          'Máy nâng báo sai số thùng. Nếp nhờ hai bạn kiểm lại sổ kho, chia hàng và tính tiền mua các hộp đựng linh kiện.',
@@ -647,7 +647,7 @@ WORLDS = {
     ]),
     7: ('Đoàn khảo sát thung lũng', 'An, Bình & Rêu', [
         ('Pin và vật tư',
-         'Trạm quan sát trong thung lũng vừa tắt đèn. Rêu phát hiện đồng hồ pin ghi cả số âm. An và Bình phải tính lại mức pin và chia việc để kịp dựng trạm.',
+         'Trạm quan sát trong thung lũng vừa tắt đèn. Robot Rêu thấy màn hình ghi cả lượng pin đã dùng và lượng pin vừa sạc. An và Bình phải tính lại mức pin và chia việc để kịp dựng trạm.',
          'Đèn báo pin đã sáng. Mỗi đội nhận đủ mẫu và biết mình có bao nhiêu ngày làm việc.'),
         ('Khung trạm khảo sát',
          'Đội khảo sát đã tới chân dốc. Muốn lắp khung trạm, cả nhóm cần đọc thông số của máy và ráp đúng hai giá đỡ hình tam giác.',
@@ -680,7 +680,7 @@ WORLDS = {
     ]),
     10: ('Trung tâm bản đồ quỹ đạo', 'An, Bình & Rêu', [
         ('Miền an toàn và đường bay',
-         'Hai bản đồ bay đánh dấu vùng hẹn khác nhau. Rêu nhờ An và Bình tìm phần chung rồi thử xem đường bay nào nằm trong vùng cho phép.',
+         'Hai đội cần gặp nhau trên cùng một con đường. Bản đồ của mỗi đội chỉ cho phép họ đi trên một đoạn. Rêu nhờ An và Bình tìm chỗ cả hai đội đều đến được trước khi thử đường bay.',
          'Hai bản đồ đã khớp vùng hẹn. Khoảng cách giữa các trạm cũng được ghi lên bản vẽ.'),
         ('Hệ tọa độ điều hướng',
          'Một máy bay thử nghiệm vừa mất tín hiệu. Muốn tìm lại nó, cả nhóm phải đưa tuyến phố, vùng phủ sóng và quỹ đạo lên cùng hệ tọa độ.',
@@ -705,7 +705,7 @@ WORLDS = {
     ]),
     12: ('Mạng lưới thành phố tương lai', 'An, Bình & Rêu', [
         ('Chọn phương án tối ưu',
-         'Thành phố mô hình sắp được thắp sáng. An và Bình cần chọn vị trí vận hành ổn định cho trạm phát và dành đủ đất cho vườn cây.',
+         'Để thắp sáng thành phố mô hình, An và Bình phải kiểm tra tín hiệu của trạm điều khiển đèn. Sau đó, hai bạn sẽ tính cách rào khu vườn sao cho có nhiều đất trồng cây nhất.',
          'Vùng đặt trạm và khu vườn đã được đánh dấu trên bản đồ. Đội khảo sát bắt đầu định vị trong không gian.'),
         ('Định vị trong không gian',
          'Rêu gửi về tọa độ của máy bay và bản vẽ mặt phẳng giới hạn. Cả nhóm phải kiểm đường bay trước khi khôi phục bản ghi đầu tiên của trạm.',

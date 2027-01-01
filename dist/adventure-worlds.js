@@ -12,7 +12,7 @@ export const WORLD_CHAPTERS = {
       "characters": "An & Nếp",
       "intro": "Mèo Mướp nhảy lên xe. Giỏ hạt giống đổ xuống cỏ. An và robot Nếp phải nhặt hết hạt cho vào giỏ rồi mới mang ra vườn gieo.",
       "heroLine": "Khu vườn của những hạt giống · Đồng hành cùng An & Nếp.",
-      "ending": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
+      "ending": "Giỏ hạt đã đầy. Nếp cất táo vào túi. Bỗng một cơn gió làm tấm biển ở cổng vườn nghiêng hẳn đi.",
       "rewardBadge": "Người hoàn thành hành trình Khu vườn của những hạt giống",
       "badge": "LỚP 1 · CHƯƠNG 1 · 4 CHẶNG",
       "stops": [
@@ -33,7 +33,7 @@ export const WORLD_CHAPTERS = {
             "G01T01"
           ],
           "speaker": "An",
-          "dialogue": "Mướp ơi, ngồi yên nào! Tớ nhặt đến đâu, cậu lại khều hạt lăn đi đến đấy.",
+          "dialogue": "Mướp ơi, đừng khều hạt nữa nhé! Để tớ nhặt hết hạt vào giỏ nào.",
           "hints": [
             "Hạt đã nhặt có dấu kiểm; đừng đếm lại.",
             "Nhìn lại cả chiếc giỏ và bãi cỏ. Nếu trên cỏ còn hạt, hãy nhặt nốt nhé."
@@ -86,7 +86,7 @@ export const WORLD_CHAPTERS = {
             "G01T02"
           ],
           "speaker": "Nếp",
-          "dialogue": "Tớ muốn tặng mỗi bạn một đôi hoa, mỗi luống hái một bông.",
+          "dialogue": "Tớ hái một bông ở luống của An và một bông ở luống của Bình để ghép thành một đôi. Luống nào còn thừa hoa nhỉ?",
           "hints": [
             "Ghép một bông bên này với một bông bên kia.",
             "Bên nào còn thừa hoa sau khi ghép đôi?"
@@ -151,7 +151,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-objects",
-              "prompt": "Đã có 6 chú ong. Thêm 3 chú bay đến. Cả đàn cần mấy chỗ đậu?",
+              "prompt": "Có 6 chú ong trên cành. Thêm 3 chú bay đến. Mỗi chú cần một chỗ đậu. Cả đàn cần mấy chỗ đậu?",
               "fields": [
                 {
                   "key": "n",
@@ -198,7 +198,7 @@ export const WORLD_CHAPTERS = {
             "Đếm cả số táo còn lại và số táo Nếp đã lấy. Có đủ 9 quả không?"
           ],
           "solution": "Trong 9 quả táo, Nếp lấy đi 4 quả nên còn 9 − 4 = 5 quả. Thử đặt lại 4 quả, em thấy 5 + 4 = 9 quả như ban đầu.",
-          "after": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
+          "after": "Giỏ hạt đã đầy. Nếp cất táo vào túi. Bỗng một cơn gió làm tấm biển ở cổng vườn nghiêng hẳn đi.",
           "tasks": [
             {
               "kind": "world-objects",
@@ -239,7 +239,7 @@ export const WORLD_CHAPTERS = {
       "id": "ADV-G1-C2",
       "grade": 1,
       "chapter": 2,
-      "title": "Qua bến mười",
+      "title": "Dựng biển ở cổng vườn",
       "worldTitle": "Khu vườn của những hạt giống",
       "theme": "world",
       "version": 2,
@@ -430,7 +430,7 @@ export const WORLD_CHAPTERS = {
           "grade": 1,
           "chapter": 2,
           "number": 4,
-          "title": "Đường về qua mốc mười",
+          "title": "Nếp chia táo cho các bạn",
           "topics": [
             "G01T08"
           ],
@@ -736,9 +736,9 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Cuốn sổ ở nhà ga rơi xuống vũng nước. Bình và robot Nếp phải ghi lại số hiệu từng toa tàu và số kiện hàng trên toa trước khi tàu chạy.",
+      "intro": "Nước làm nhòe cuốn sổ ở nhà ga. Bình đọc số ghi trên từng toa tàu. Robot Nếp đếm số thùng quà trên toa để cả hai cùng ghi lại vào sổ.",
       "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
-      "ending": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
+      "ending": "Đèn trên các toa cùng sáng. Qua cửa sổ, Bình thấy hai đội bốc hàng ở bến tiếp theo.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
       "badge": "LỚP 2 · CHƯƠNG 1 · 5 CHẶNG",
       "stops": [
@@ -820,7 +820,7 @@ export const WORLD_CHAPTERS = {
           "grade": 2,
           "chapter": 1,
           "number": 2,
-          "title": "Hai toa hàng gặp nhau",
+          "title": "Chuyển quà lên tàu",
           "topics": [
             "G02T02"
           ],
@@ -999,7 +999,7 @@ export const WORLD_CHAPTERS = {
             "Hai toa có 10 đèn. Có mấy cặp toa như thế?"
           ],
           "solution": "Ghép mỗi hai toa thành một cặp. Mỗi cặp có 5 + 5 = 10 đèn. Có 4 cặp nên cả tàu có 4 × 10 = 40 đèn.",
-          "after": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
+          "after": "Đèn trên các toa cùng sáng. Qua cửa sổ, Bình thấy hai đội bốc hàng ở bến tiếp theo.",
           "tasks": [
             {
               "kind": "world-groups",
@@ -1044,7 +1044,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Tàu dừng ở bến nhỏ. Hai đội chờ nhận bánh, còn Bình phải kiểm vé và đo đoạn đường ray vừa nối.",
+      "intro": "Tàu dừng ở bến tiếp theo. Bình mang bánh mời hai đội bốc hàng. Sau đó, bạn còn phải kiểm vé và đo đoạn đường ray vừa nối.",
       "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
       "ending": "Hai đội đã nhận đủ bánh. Nếp cất can nước lên tàu để dùng dọc đường.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
@@ -1180,7 +1180,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-balance",
-              "prompt": "Buổi chiều bán được 17 vé. Cả ngày bán được 42 vé. Buổi sáng bán được bao nhiêu vé?",
+              "prompt": "Ga chỉ bán vé vào buổi sáng và buổi chiều. Cả ngày ga bán được 42 vé, trong đó có 17 vé bán vào buổi chiều. Buổi sáng ga bán được bao nhiêu vé?",
               "fields": [
                 {
                   "key": "x",
@@ -1472,7 +1472,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-pictograph",
-              "prompt": "Trên bảng có 4 hình quả táo. Mỗi hình chỉ 2 quả táo thật. Toa tàu chở mấy quả táo?",
+              "prompt": "Trên bảng có 4 hình quả táo. Mỗi hình thay cho 2 quả táo thật trên tàu. Toa tàu chở mấy quả táo?",
               "fields": [
                 {
                   "key": "n",
@@ -1596,17 +1596,17 @@ export const WORLD_CHAPTERS = {
             "G03T01"
           ],
           "speaker": "An",
-          "dialogue": "Từ đây đến trại còn 34.567 mét. Trên biển chỉ đường, người ta ghi khoảng cách theo ki-lô-mét, không ghi lẻ từng mét.",
+          "dialogue": "Biển chỉ đường còn trống. Chú đưa thư nhờ tớ ghi số ki-lô-mét gần đúng từ đây đến trại.",
           "hints": [
             "Xem hàng trăm, không làm tròn từng chữ số.",
             "Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn."
           ],
-          "solution": "Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Vì 35.000 m bằng 35 km nên em nhập 35.",
+          "solution": "Trong 34 567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35 000 m. Vì 35 000 m bằng 35 km nên em nhập 35.",
           "after": "Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Làm tròn quãng đường 34.567 m đến hàng nghìn mét. Biết 1.000 m bằng 1 km, em điền bao nhiêu ki-lô-mét lên biển?",
+              "prompt": "Từ bưu điện đến trại dài 34 567 m. Em làm tròn đến hàng nghìn mét rồi đổi ra ki-lô-mét. Biết 1 km bằng 1 000 m, em ghi số nào lên biển chỉ đường?",
               "fields": [
                 {
                   "key": "n",
@@ -1621,7 +1621,7 @@ export const WORLD_CHAPTERS = {
               },
               "scene": {
                 "target": 35000,
-                "source": "34.567 → hàng nghìn",
+                "source": "34 567 → hàng nghìn",
                 "multiplier": 1000
               }
             }
@@ -1812,7 +1812,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-machine",
-              "prompt": "Chia đều 24 kiện cho 2 đội ở bến và 4 đội ở trại. Mỗi đội nhận bao nhiêu kiện?",
+              "prompt": "Có 2 đội ở bến và 4 đội ở trại. Chú đưa thư chia 24 kiện hàng cho tất cả các đội, đội nào cũng nhận như nhau. Mỗi đội nhận mấy kiện?",
               "fields": [
                 {
                   "key": "n",
@@ -1890,7 +1890,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-groups",
-              "prompt": "Mua 3 quyển sổ hết 21 nghìn đồng. Với cùng giá bán, mua 5 quyển hết bao nhiêu nghìn đồng?",
+              "prompt": "Các quyển sổ đều có cùng giá. An mua 3 quyển hết 21 nghìn đồng. Bình muốn mua 5 quyển. Bình cần trả bao nhiêu nghìn đồng?",
               "fields": [
                 {
                   "key": "n",
@@ -2381,7 +2381,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Nếp",
-      "intro": "Một cơn gió thổi tung bản đồ sao ở triển lãm. An và Bình cùng Nếp thu dọn vật tư, chuẩn bị căng lại buồm cho con tàu mô hình.",
+      "intro": "Một cơn gió thổi tung bản đồ sao ở triển lãm. An và Bình cùng robot Nếp thu dọn vật tư, chuẩn bị căng lại buồm cho con tàu mô hình.",
       "heroLine": "Hải trình bản đồ sao · Đồng hành cùng An, Bình & Nếp.",
       "ending": "Góc buồm đã mở, kiện hàng đầu tiên cũng vừa lên tàu.",
       "rewardBadge": "Người hoàn thành hành trình Hải trình bản đồ sao",
@@ -2405,7 +2405,7 @@ export const WORLD_CHAPTERS = {
             "M01"
           ],
           "speaker": "An",
-          "dialogue": "Mỗi thùng phải có đủ 7 món đồ mới được đóng nắp. Tớ cần biết có mấy thùng đóng được nắp và mấy món còn ở ngoài.",
+          "dialogue": "Mỗi thùng vừa đủ 7 món. Tớ sẽ đóng nắp từng thùng đầy, cậu đếm giúp tớ số món còn ở ngoài nhé.",
           "hints": [
             "Số dư không được lớn hơn hoặc bằng số chia.",
             "Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư."
@@ -3230,7 +3230,7 @@ export const WORLD_CHAPTERS = {
             "M15"
           ],
           "speaker": "An",
-          "dialogue": "Những ô tô màu trên dải giấy đánh dấu đoạn đường đã đi.",
+          "dialogue": "Bình đã tô một số ô trên dải giấy. Phần được tô cho biết mình đã đi được bao nhiêu phần đường.",
           "hints": [
             "Mẫu đếm toàn bộ số phần; tử đếm số phần lấy.",
             "Mẫu số đếm tất cả các phần bằng nhau. Tử số đếm các phần được tô."
@@ -3283,7 +3283,7 @@ export const WORLD_CHAPTERS = {
           "grade": 4,
           "chapter": 4,
           "number": 2,
-          "title": "Cùng lượng hai cách chia",
+          "title": "Hai cách chia cùng một quãng đường",
           "topics": [
             "M16"
           ],
@@ -3333,7 +3333,7 @@ export const WORLD_CHAPTERS = {
           "grade": 4,
           "chapter": 4,
           "number": 3,
-          "title": "So hai bình chia phần",
+          "title": "Bình nào nhiều nước hơn?",
           "topics": [
             "M17"
           ],
@@ -3697,7 +3697,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Trạm quan sát trong thung lũng vừa tắt đèn. Rêu phát hiện đồng hồ pin ghi cả số âm. An và Bình phải tính lại mức pin và chia việc để kịp dựng trạm.",
+      "intro": "Trạm quan sát trong thung lũng vừa tắt đèn. Robot Rêu thấy màn hình ghi cả lượng pin đã dùng và lượng pin vừa sạc. An và Bình phải tính lại mức pin và chia việc để kịp dựng trạm.",
       "heroLine": "Đoàn khảo sát thung lũng · Đồng hành cùng An, Bình & Rêu.",
       "ending": "Đèn báo pin đã sáng. Mỗi đội nhận đủ mẫu và biết mình có bao nhiêu ngày làm việc.",
       "rewardBadge": "Người hoàn thành hành trình Đoàn khảo sát thung lũng",
@@ -3721,7 +3721,7 @@ export const WORLD_CHAPTERS = {
             "G07T01"
           ],
           "speaker": "An",
-          "dialogue": "Lúc xe chạy, pin mất điện. Lúc dừng, pin được sạc thêm. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?",
+          "dialogue": "Xe chạy thì pin vơi đi. Khi xe dừng, mình sạc thêm pin. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?",
           "hints": [
             "Đưa về cùng mẫu trước khi cộng.",
             "Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả."
@@ -3875,7 +3875,7 @@ export const WORLD_CHAPTERS = {
           "grade": 7,
           "chapter": 1,
           "number": 4,
-          "title": "Hai đội cùng tỉ lệ",
+          "title": "Chia mẫu cho hai đội",
           "topics": [
             "G07T04"
           ],
@@ -3936,7 +3936,7 @@ export const WORLD_CHAPTERS = {
           "grade": 7,
           "chapter": 1,
           "number": 5,
-          "title": "Chuyến xe thay số đội",
+          "title": "Đội ít người cần mấy ngày?",
           "topics": [
             "G07T05"
           ],
@@ -3951,7 +3951,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-inverse",
-              "prompt": "12 người làm xong công việc trong 6 ngày. Nếu chỉ có 8 người với cùng năng suất mỗi người, họ cần bao nhiêu ngày để làm xong?",
+              "prompt": "Một đội 12 người làm xong việc trong 6 ngày. Mỗi người làm được cùng một lượng việc mỗi ngày. Nếu chỉ có 8 người làm từ đầu, họ cần mấy ngày để xong việc?",
               "fields": [
                 {
                   "key": "n",
@@ -4079,7 +4079,7 @@ export const WORLD_CHAPTERS = {
             "Tìm hai góc ở cùng vị trí tại hai giao điểm. Số đo của chúng có quan hệ gì?"
           ],
           "solution": "Hai góc đồng vị nằm ở cùng vị trí tại hai giao điểm. Vì hai đường bị cắt song song nên hai góc ấy bằng nhau. Góc cần tìm cũng bằng 65°.",
-          "after": "Hai thanh ray đã thẳng hàng. An đưa lên hai khung tam giác.",
+          "after": "Hai thanh ray đã song song với nhau. An đưa lên hai khung tam giác.",
           "tasks": [
             {
               "kind": "world-angle",
@@ -4508,7 +4508,7 @@ export const WORLD_CHAPTERS = {
           "grade": 8,
           "chapter": 1,
           "number": 1,
-          "title": "Gộp các ô cùng loại",
+          "title": "Gộp hai dòng ghi cùng loại ốc",
           "topics": [
             "G08T01"
           ],
@@ -4624,7 +4624,7 @@ export const WORLD_CHAPTERS = {
             "G08T03"
           ],
           "speaker": "An",
-          "dialogue": "Hai thanh nẹp lệch nhau cùng một đoạn so với chiều dài x.",
+          "dialogue": "Một thanh nẹp ngắn hơn x, một thanh dài hơn x. Tớ biết tích hai độ dài là x² − 9. Mỗi thanh chênh bao nhiêu so với x nhỉ?",
           "hints": [
             "Nhận hiệu hai bình phương.",
             "Trong hiệu hai bình phương, a² bằng số bị trừ khỏi x²."
@@ -5172,7 +5172,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-triangle",
-              "prompt": "Hai tam giác đồng dạng. Cạnh dài 3 ở hình nhỏ ứng với cạnh dài 6 ở hình lớn. Cạnh dài 4 ở hình nhỏ ứng với cạnh dài bao nhiêu ở hình lớn?",
+              "prompt": "Hai tam giác đồng dạng. Một cạnh dài 3 cm ở hình nhỏ ứng với cạnh dài 6 cm ở hình lớn. Vậy cạnh dài 4 cm ở hình nhỏ ứng với cạnh dài bao nhiêu xăng-ti-mét ở hình lớn?",
               "fields": [
                 {
                   "key": "n",
@@ -5354,7 +5354,7 @@ export const WORLD_CHAPTERS = {
           "grade": 9,
           "chapter": 1,
           "number": 1,
-          "title": "Hai máy chia tải",
+          "title": "Mỗi máy nâng bao nhiêu tấn?",
           "topics": [
             "G09T01"
           ],
@@ -5369,7 +5369,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Cặp số (x, y) phải thỏa mãn cả x + y = 5 và x − y = 1. Tìm giao điểm của hai đường thẳng này. Nhập x trước, rồi nhập y.",
+              "prompt": "Hai máy cùng nâng 5 tấn hàng. Máy thứ nhất nâng nhiều hơn máy thứ hai 1 tấn. Gọi số tấn mỗi máy nâng là x và y. Tìm giao điểm của hai đường thẳng x + y = 5 và x − y = 1. Nhập x trước, rồi nhập y.",
               "fields": [
                 {
                   "key": "x",
@@ -5659,7 +5659,7 @@ export const WORLD_CHAPTERS = {
           "grade": 9,
           "chapter": 2,
           "number": 1,
-          "title": "Hai khóa nghiệm",
+          "title": "Hai điểm đặt đèn",
           "topics": [
             "G09T06"
           ],
@@ -6149,7 +6149,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Hai bản đồ bay đánh dấu vùng hẹn khác nhau. Rêu nhờ An và Bình tìm phần chung rồi thử xem đường bay nào nằm trong vùng cho phép.",
+      "intro": "Hai đội cần gặp nhau trên cùng một con đường. Bản đồ của mỗi đội chỉ cho phép họ đi trên một đoạn. Rêu nhờ An và Bình tìm chỗ cả hai đội đều đến được trước khi thử đường bay.",
       "heroLine": "Trung tâm bản đồ quỹ đạo · Đồng hành cùng An, Bình & Rêu.",
       "ending": "Hai bản đồ đã khớp vùng hẹn. Khoảng cách giữa các trạm cũng được ghi lên bản vẽ.",
       "rewardBadge": "Người hoàn thành hành trình Trung tâm bản đồ quỹ đạo",
@@ -6543,7 +6543,7 @@ export const WORLD_CHAPTERS = {
           "grade": 10,
           "chapter": 2,
           "number": 2,
-          "title": "Pháp tuyến tuyến phố",
+          "title": "Đường thẳng biểu diễn con phố",
           "topics": [
             "G10T07"
           ],
@@ -7148,7 +7148,7 @@ export const WORLD_CHAPTERS = {
             "Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°."
           ],
           "solution": "Vì 180° bằng π rađian nên 30° bằng 30π/180 = π/6 rađian. Phân số 1/6 đã tối giản, do đó n = 1 và d = 6.",
-          "after": "Bình xoay vòng đến vạch mới. Máy bắt đầu đếm những lần tín hiệu bằng 0.",
+          "after": "Bình đã nhập góc 30° theo đơn vị máy yêu cầu. Bây giờ nhóm cho vòng quay chạy một vòng trọn vẹn từ góc 0 để quan sát tín hiệu.",
           "tasks": [
             {
               "kind": "world-trig",
@@ -7199,7 +7199,7 @@ export const WORLD_CHAPTERS = {
             "G11T02"
           ],
           "speaker": "Bình",
-          "dialogue": "Đừng bỏ sót tín hiệu ở thời điểm bắt đầu hay kết thúc nhé.",
+          "dialogue": "Màn hình hiện giá trị sin của góc quay. Mình ghi lại lúc màn hình hiện số 0, kể cả lúc bắt đầu và lúc kết thúc nhé.",
           "hints": [
             "Đừng bỏ hai đầu đoạn.",
             "Các nghiệm là bội nguyên của π. Đếm các bội nằm trong đoạn đã cho."
@@ -7383,7 +7383,7 @@ export const WORLD_CHAPTERS = {
             "G11T05"
           ],
           "speaker": "An",
-          "dialogue": "Máy đo dao động lúc đầu rồi dần ổn định.",
+          "dialogue": "Khi số thứ tự lần đo tăng lên, số trên màn hình tiến gần đến giá trị nào nhỉ?",
           "hints": [
             "So bậc cao nhất, không thay vô cực như một số.",
             "Chia cả tử và mẫu cho n rồi xét các số hạng chứa 1/n."
@@ -8136,7 +8136,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An, Bình & Rêu",
-      "intro": "Thành phố mô hình sắp được thắp sáng. An và Bình cần chọn vị trí vận hành ổn định cho trạm phát và dành đủ đất cho vườn cây.",
+      "intro": "Để thắp sáng thành phố mô hình, An và Bình phải kiểm tra tín hiệu của trạm điều khiển đèn. Sau đó, hai bạn sẽ tính cách rào khu vườn sao cho có nhiều đất trồng cây nhất.",
       "heroLine": "Mạng lưới thành phố tương lai · Đồng hành cùng An, Bình & Rêu.",
       "ending": "Vùng đặt trạm và khu vườn đã được đánh dấu trên bản đồ. Đội khảo sát bắt đầu định vị trong không gian.",
       "rewardBadge": "Người hoàn thành hành trình Mạng lưới thành phố tương lai",
@@ -8219,7 +8219,7 @@ export const WORLD_CHAPTERS = {
           "grade": 12,
           "chapter": 1,
           "number": 2,
-          "title": "So cả hai đầu đường",
+          "title": "Giá trị lớn nhất và nhỏ nhất trên một đoạn",
           "topics": [
             "G12T02"
           ],
@@ -8536,7 +8536,7 @@ export const WORLD_CHAPTERS = {
           "grade": 12,
           "chapter": 2,
           "number": 3,
-          "title": "Drone theo tham số",
+          "title": "Vị trí máy bay theo thời gian",
           "topics": [
             "G12T07"
           ],
@@ -8611,7 +8611,7 @@ export const WORLD_CHAPTERS = {
           "grade": 12,
           "chapter": 2,
           "number": 4,
-          "title": "Lắp nguyên hàm",
+          "title": "Khôi phục công thức từ đạo hàm",
           "topics": [
             "G12T08"
           ],
@@ -8686,7 +8686,7 @@ export const WORLD_CHAPTERS = {
           "grade": 12,
           "chapter": 3,
           "number": 1,
-          "title": "Tổng tích lũy qua trạm",
+          "title": "Trạm dùng bao nhiêu điện trong hai giờ?",
           "topics": [
             "G12T09"
           ],
@@ -8696,16 +8696,16 @@ export const WORLD_CHAPTERS = {
             "Lấy giá trị nguyên hàm cận trên trừ cận dưới.",
             "Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới."
           ],
-          "solution": "Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8.",
+          "solution": "Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8. Vậy trong hai giờ đầu, trạm dùng 8 kWh điện.",
           "after": "Sổ điện đã ghi đủ. Rêu mang tới bản vẽ bộ phận quay của trạm.",
           "tasks": [
             {
               "kind": "world-integral",
-              "prompt": "Công suất tại thời điểm x là 3x². Tính tích phân của 3x² từ 0 đến 2. Em có thể thay đổi số dải để quan sát hình.",
+              "prompt": "Sau x giờ, công suất của trạm là 3x² kW. Tính điện năng trạm dùng trong hai giờ đầu, tính bằng kWh. Em cần tính tích phân của 3x² từ 0 đến 2. Thử đổi số dải trên hình để quan sát.",
               "fields": [
                 {
                   "key": "n",
-                  "label": "Tích phân chính xác",
+                  "label": "Điện năng (kWh)",
                   "min": 0,
                   "max": 20,
                   "step": 1
@@ -8881,7 +8881,7 @@ export const WORLD_CHAPTERS = {
           "grade": 12,
           "chapter": 3,
           "number": 4,
-          "title": "Truy dấu lô lỗi",
+          "title": "Linh kiện lỗi đến từ xưởng nào?",
           "topics": [
             "G12T12"
           ],

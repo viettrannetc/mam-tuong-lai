@@ -61,7 +61,7 @@ export const ADVENTURE_STORY = {
       "G05T13"
     ],
     "speaker": "An",
-    "dialogue": "Mây đen kéo tới rồi! Mình thử chạy xe trên sa bàn để xem có về kịp trước mưa không nhé.",
+    "dialogue": "Mây đen kéo tới rồi! Mình thử cho xe chạy trên mô hình để xem đi với vận tốc nào thì về kịp trước mưa nhé.",
     "hints": [
       "Kiểm tra đơn vị giờ và phút.",
       "t = s : v; đổi số giờ sang phút bằng nhân 60."
@@ -302,7 +302,7 @@ export const ADVENTURE_STORY = {
       "G06T07"
     ],
     "speaker": "Bình",
-    "dialogue": "Tớ đặt hai viên pha lê lên cân rồi. Cậu giúp tớ chọn quả cân và xem mức năng lượng thay đổi thế nào nhé.",
+    "dialogue": "Hai viên pha lê đang ở cùng một đĩa cân. Mình cân chúng trước, rồi xem máy đã dùng và nạp lại bao nhiêu năng lượng nhé.",
     "hints": [
       "Chia thanh theo cùng đơn vị phần tư.",
       "1/2 = 2/4; cộng số có dấu sau khi quy đồng."
@@ -382,7 +382,7 @@ export const ADVENTURE_STORY = {
     "grade": 6,
     "chapter": 2,
     "number": 3,
-    "title": "Cặp tín hiệu qua mực nước",
+    "title": "Đầu đo cách mặt nước bao xa?",
     "topics": [
       "G06T05"
     ],
@@ -484,7 +484,7 @@ export const ADVENTURE_STORY = {
     "grade": 6,
     "chapter": 3,
     "number": 4,
-    "title": "Biểu đồ vật liệu hai ngày",
+    "title": "Ba đội trồng cây trong hai ngày",
     "topics": [
       "G06T13"
     ],

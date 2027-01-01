@@ -32,9 +32,9 @@ function put(pool,map,item){
   if(!map.has(s)){map.set(s,pool.length);pool.push(item)}
   return map.get(s);
 }
-function add(bank,id,grade,body,ref){
+function add(bank,id,grade,body,ref,context=''){
   assert.ok(body?.trim() && grade>=1 && grade<=12,`${bank} ${id} ${grade}`);
-  const idx=put(inputs,unique,{grade,body:body.trim().normalize('NFC')});
+  const idx=put(inputs,unique,{grade,body:body.trim().normalize('NFC'),...(context?{context:context.trim().normalize('NFC')}:{})});
   const answer=put(references,keys,ref);
   occurrences.push([bank,id,idx,answer]);totals[bank]=(totals[bank]||0)+1;
 }
@@ -79,12 +79,17 @@ assert.ok(chapters.length>=39 && new Set(chapters.map(m=>m.id)).size===chapters.
 for(const m of chapters){
   assert.ok(m.intro && m.ending && m.stages.length,m.id);
   add('story',m.id+'/intro',m.grade,m.intro,{});
+  // A reader can see the introduction and the preceding transition. Do not
+  // append the answer to a mission, a future event or the expected input.
+  let previous='';
   for(const stage of m.stages){
     assert.ok(!visited.has(stage.id) && stage.grade===m.grade && stage.chapter===m.chapter,stage.id);
     assert.ok(stage.speaker && stage.dialogue && stage.after && stage.tasks.length,stage.id);
     visited.add(stage.id);
     const speech=`${stage.speaker} nói “${stage.dialogue}”`;
-    add('story',stage.id+'/dialogue',m.grade,[stage.title,speech].join('\n'),{});
+    const lead=[m.intro,previous].filter(Boolean).join('\n');
+    const dialogue=[stage.title,speech].join('\n');
+    add('story',stage.id+'/dialogue',m.grade,dialogue,{},lead);
     stage.tasks.forEach((t,i)=>{
       const key=`${stage.id}/${i}`;
       assert.ok(!taskKeys.has(key)&&t.prompt,key);
@@ -95,14 +100,25 @@ for(const m of chapters){
       const visible=[stage.title,speech,t.prompt,items.length?'Các thẻ: '+items.join(' · '):'',fields.length?'Ô trả lời: '+fields.join(' | '):''];
       add('mission',key,m.grade,visible.filter(Boolean).join('\n'),{expected:t.expected,solution:stage.solution});
     });
-    add('story',stage.id+'/after',m.grade,stage.after,{});
+    add('story',stage.id+'/after',m.grade,stage.after,{},dialogue);
+    previous=stage.after;
   }
-  add('story',m.id+'/ending',m.grade,m.ending,{});
+  add('story',m.id+'/ending',m.grade,m.ending,{},previous===m.ending?m.intro:previous);
 }
 assert.deepEqual([...visited].sort(),Object.keys(ADVENTURE_STAGES).sort());
 assert.ok(visited.size>=175 && taskKeys.size>=209);
 assert.equal(totals.mission,taskKeys.size);
 assert.equal(totals.story,2*(chapters.length+visited.size));
+const storyById=new Map(occurrences.filter(([kind])=>kind==='story').map(([,id,idx])=>[id,inputs[idx]]));
+for(const m of chapters){
+  assert.ok(!storyById.get(m.id+'/intro').context);
+  m.stages.forEach((stage,i)=>{
+    const item=storyById.get(stage.id+'/dialogue');
+    assert.equal(item.context,i?m.intro+'\n'+m.stages[i-1].after:m.intro,stage.id);
+    assert.equal(storyById.get(stage.id+'/after').context,item.body,stage.id);
+  });
+}
+for(const [kind,id,idx] of occurrences)if(kind!=='story')assert.ok(!inputs[idx].context,id);
 function paper(kind,key,collection,exam,g){
   assert.ok(exam.ids.length,key);
   for(const [i,id] of exam.ids.entries()){

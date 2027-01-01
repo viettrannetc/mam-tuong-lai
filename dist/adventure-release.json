@@ -1,5 +1,5 @@
 {
-  "id": "mam-adventure-1-12-2027-01-01-clear-exams",
+  "id": "mam-adventure-1-12-2027-01-01-clear-story",
   "grades": 12,
   "topics": 173,
   "chapters": 39,
@@ -9,13 +9,13 @@
   "math_checks": 279,
   "assets": {
     "adventure-engine.js": "2b627646965d47400eef59378bf7916edbe17ebf73e3b2063edb1a4a2c3b85d6",
-    "adventure-content.js": "971a9d08e1c02252f6905d5a0d61c9197b4d6add3b7232385918c7efe84f839e",
+    "adventure-content.js": "7612ae10b56ed5ef8baf2dea1feee3366c2a74152e8f417284f82650ba6d1d15",
     "adventure-scenes.js": "d062a134d17fcb7b92772c2d61346de343a2984e0f83c2ee6b09ca27ee71a77a",
-    "adventure-worlds.js": "240461fd1aceb3e17edd96d448de19d170dcab2636bf843d20c2d8afa0210651",
+    "adventure-worlds.js": "8f6eb16ff268ece25046e7cbabcbe795a7ab80d1529ab37545ca2975f32b0140",
     "adventure-world-scenes.js": "cd0449421e70aab7eb5052cb085c0c33a1b6560c7e5d62089dd35396cfb15e8a",
     "course-app.js": "b3c9352082792a2aa965d67f3468958f4e80fd48759280f0a61d96d0dcd6e6f4",
     "adventure.css": "4db2b00001e250f066b73340898eabbf5a9b231144867d158f603aa3500d09bc",
-    "adventure-story.js": "29a2ec21370716fde3ed330cdf602b64574eff6d4c7b094387b3118536a94ed9",
+    "adventure-story.js": "bb304d2485e3e9f121aa7efcb3796a9c972f8705c4a928ba4fe428a0f9660d0f",
     "year.css": "1d303b0168f656351aa44dbf841eae0ae6be8b6d36b7a9bdee89be40f6e31a14",
     "question-reading.js": "fba9fbb6fee38ede8c7c4b01a78e2490e736fec4c5f867ae6470f2f102b8836a",
     "course-data.js": "1b9be23f7be4550c8922a545b26868d34d9703eb5278f26d6a8ebe88787a656e",
