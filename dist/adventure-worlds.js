@@ -10,7 +10,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "An & Nếp",
-      "intro": "Mướp nhảy lên xe làm giỏ hạt lăn xuống cỏ. An và Nếp phải nhặt đủ hạt trước khi đem ra luống.",
+      "intro": "Mèo Mướp nhảy lên xe. Giỏ hạt giống đổ xuống cỏ. An và robot Nếp phải nhặt hết hạt cho vào giỏ rồi mới mang ra vườn gieo.",
       "heroLine": "Khu vườn của những hạt giống · Đồng hành cùng An & Nếp.",
       "ending": "Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.",
       "rewardBadge": "Người hoàn thành hành trình Khu vườn của những hạt giống",
@@ -33,7 +33,7 @@ export const WORLD_CHAPTERS = {
             "G01T01"
           ],
           "speaker": "An",
-          "dialogue": "Mướp ơi, đừng lấy chân khều hạt nữa!",
+          "dialogue": "Mướp ơi, ngồi yên nào! Tớ nhặt đến đâu, cậu lại khều hạt lăn đi đến đấy.",
           "hints": [
             "Hạt đã nhặt có dấu kiểm; đừng đếm lại.",
             "Nhìn lại cả chiếc giỏ và bãi cỏ. Nếu trên cỏ còn hạt, hãy nhặt nốt nhé."
@@ -736,7 +736,7 @@ export const WORLD_CHAPTERS = {
       "theme": "world",
       "version": 2,
       "characters": "Bình & Nếp",
-      "intro": "Sổ ghi hàng bị rơi xuống vũng nước. Trước khi tàu quà tặng rời ga, Bình và Nếp cần điền lại số toa và số hàng.",
+      "intro": "Cuốn sổ ở nhà ga rơi xuống vũng nước. Bình và robot Nếp phải ghi lại số hiệu từng toa tàu và số kiện hàng trên toa trước khi tàu chạy.",
       "heroLine": "Chuyến tàu quà tặng · Đồng hành cùng Bình & Nếp.",
       "ending": "Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.",
       "rewardBadge": "Người hoàn thành hành trình Chuyến tàu quà tặng",
@@ -760,7 +760,7 @@ export const WORLD_CHAPTERS = {
             "G02T01"
           ],
           "speaker": "Bình",
-          "dialogue": "Nước làm nhòe mất một chữ số trên biển toa rồi!",
+          "dialogue": "Số toa trong sổ bị nhòe rồi. May quá, tớ vẫn đọc được số trên thành toa!",
           "hints": [
             "Đừng bỏ số 0 giữa.",
             "Số này có 3 trăm, không có chục nào và còn 6 đơn vị."
@@ -1591,26 +1591,26 @@ export const WORLD_CHAPTERS = {
           "grade": 3,
           "chapter": 1,
           "number": 1,
-          "title": "Cột mốc 34.567",
+          "title": "Đường đến trại dài bao xa?",
           "topics": [
             "G03T01"
           ],
           "speaker": "An",
-          "dialogue": "Biển chỉ đường chỉ đủ chỗ ghi số nghìn thôi.",
+          "dialogue": "Từ đây đến trại còn 34.567 mét. Trên biển chỉ đường, người ta ghi khoảng cách theo ki-lô-mét, không ghi lẻ từng mét.",
           "hints": [
             "Xem hàng trăm, không làm tròn từng chữ số.",
             "Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn."
           ],
-          "solution": "Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Ô hỏi số nghìn nên em nhập 35.",
+          "solution": "Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Vì 35.000 m bằng 35 km nên em nhập 35.",
           "after": "Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.",
           "tasks": [
             {
               "kind": "world-digits",
-              "prompt": "Làm tròn 34.567 đến hàng nghìn. Em nhập số nghìn của kết quả để in lên biển.",
+              "prompt": "Làm tròn quãng đường 34.567 m đến hàng nghìn mét. Biết 1.000 m bằng 1 km, em điền bao nhiêu ki-lô-mét lên biển?",
               "fields": [
                 {
                   "key": "n",
-                  "label": "Số nghìn trên biển",
+                  "label": "Khoảng cách trên biển (km)",
                   "min": 0,
                   "max": 60,
                   "step": 1
@@ -2405,7 +2405,7 @@ export const WORLD_CHAPTERS = {
             "M01"
           ],
           "speaker": "An",
-          "dialogue": "Tớ muốn biết còn món nào chưa đủ một thùng.",
+          "dialogue": "Mỗi thùng phải có đủ 7 món đồ mới được đóng nắp. Tớ cần biết có mấy thùng đóng được nắp và mấy món còn ở ngoài.",
           "hints": [
             "Số dư không được lớn hơn hoặc bằng số chia.",
             "Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư."
@@ -3716,12 +3716,12 @@ export const WORLD_CHAPTERS = {
           "grade": 7,
           "chapter": 1,
           "number": 1,
-          "title": "Pin có lượng hữu tỉ",
+          "title": "Sau khi sạc, mức pin thay đổi bao nhiêu?",
           "topics": [
             "G07T01"
           ],
           "speaker": "An",
-          "dialogue": "Pin vừa mất bớt điện rồi lại được sạc. Mình tính thay đổi chung nhé.",
+          "dialogue": "Lúc xe chạy, pin mất điện. Lúc dừng, pin được sạc thêm. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?",
           "hints": [
             "Đưa về cùng mẫu trước khi cộng.",
             "Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả."
@@ -3731,7 +3731,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-fraction",
-              "prompt": "Mức pin thay đổi lần lượt −2/3 và +1/6 đơn vị. Tính tổng hai thay đổi dưới dạng phân số tối giản.",
+              "prompt": "Pin giảm 2/3 đơn vị rồi tăng 1/6 đơn vị. So với lúc xuất phát, mức pin thay đổi bao nhiêu đơn vị? Viết phân số tối giản, dùng dấu âm nếu mức pin giảm.",
               "fields": [
                 {
                   "key": "n",
@@ -4257,7 +4257,7 @@ export const WORLD_CHAPTERS = {
             "G07T10"
           ],
           "speaker": "Bình",
-          "dialogue": "Thanh cuối phải đủ ngắn để ba thanh ghép được thành tam giác.",
+          "dialogue": "Nếu thanh cuối quá dài hoặc quá ngắn thì ba thanh không khép thành tam giác được.",
           "hints": [
             "Bất đẳng thức là nghiêm; 8 tạo hình suy biến.",
             "Nếu cạnh thứ ba bằng tổng hai cạnh kia thì cả ba cùng nằm trên một đường thẳng."
@@ -4513,7 +4513,7 @@ export const WORLD_CHAPTERS = {
             "G08T01"
           ],
           "speaker": "An",
-          "dialogue": "Hai lô ốc vít có cùng mã trên bản vẽ.",
+          "dialogue": "Trên bản vẽ, x²y là mã của một loại ốc vít. Tớ muốn gộp hai dòng ghi cùng loại ốc này thành một dòng.",
           "hints": [
             "Cùng phần biến mới gộp hệ số.",
             "Hai đơn thức có cùng phần biến nên em chỉ cộng các hệ số."
@@ -5112,7 +5112,7 @@ export const WORLD_CHAPTERS = {
             "G08T11"
           ],
           "speaker": "An",
-          "dialogue": "Thanh giằng nối đúng giữa hai mép buồm.",
+          "dialogue": "Hai đầu thanh giằng được gắn vào trung điểm của hai cạnh bên cánh buồm. Mình cần biết thanh dài bao nhiêu.",
           "hints": [
             "Cả hai đầu thanh phải là trung điểm.",
             "Đường trung bình của tam giác bằng một nửa cạnh song song với nó."
@@ -5359,7 +5359,7 @@ export const WORLD_CHAPTERS = {
             "G09T01"
           ],
           "speaker": "An",
-          "dialogue": "Tớ cần biết mỗi máy đang gánh bao nhiêu phần tải.",
+          "dialogue": "Hai máy cùng nâng 5 tấn hàng. Máy thứ nhất nâng nhiều hơn máy thứ hai 1 tấn. Gọi số tấn mỗi máy nâng lần lượt là x và y.",
           "hints": [
             "Giao điểm phải thuộc cả hai đường.",
             "Cộng hai phương trình để khử y rồi thay x vào một trong hai phương trình."
@@ -5369,7 +5369,7 @@ export const WORLD_CHAPTERS = {
           "tasks": [
             {
               "kind": "world-graph",
-              "prompt": "Tìm tọa độ giao điểm của hai đường thẳng x + y = 5 và x − y = 1. Nhập x trước, y sau.",
+              "prompt": "Cặp số (x, y) phải thỏa mãn cả x + y = 5 và x − y = 1. Tìm giao điểm của hai đường thẳng này. Nhập x trước, rồi nhập y.",
               "fields": [
                 {
                   "key": "x",
@@ -6173,7 +6173,7 @@ export const WORLD_CHAPTERS = {
             "G10T01"
           ],
           "speaker": "An",
-          "dialogue": "Cả hai đội phải gặp nhau ở một điểm mà hai bản đồ đều cho phép.",
+          "dialogue": "Đội thứ nhất được đi từ mốc 1 đến mốc 5. Đội thứ hai được đi từ mốc 3 đến mốc 7 trên cùng con đường. Đoạn nào cả hai đội đều đến được?",
           "hints": [
             "Giao là thỏa đồng thời cả hai điều kiện.",
             "Đầu mút trái phải thuộc cả hai đoạn. Chọn số lớn hơn trong hai đầu trái rồi xét hai đầu phải."
@@ -7142,7 +7142,7 @@ export const WORLD_CHAPTERS = {
             "G11T01"
           ],
           "speaker": "An",
-          "dialogue": "Vòng quay ghi độ, còn máy điều khiển nhận rađian.",
+          "dialogue": "Vạch trên vòng quay ghi góc bằng độ. Máy điều khiển lại dùng rađian. Mình cần viết cùng một góc theo đơn vị máy yêu cầu.",
           "hints": [
             "180° tương ứng π radian.",
             "Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°."
@@ -8159,7 +8159,7 @@ export const WORLD_CHAPTERS = {
             "G12T01"
           ],
           "speaker": "An",
-          "dialogue": "Mình cần tìm các mốc chia khoảng trên bảng biến thiên.",
+          "dialogue": "Tớ muốn biết khi nào giá trị trên màn hình tăng, khi nào giảm. Trước khi lập bảng biến thiên, mình tìm những vị trí mà đạo hàm bằng 0 nhé.",
           "hints": [
             "Nghiệm đạo hàm chỉ là mốc; phải xét dấu hai bên.",
             "Tính đạo hàm rồi đặt nhân tử chung để đưa phương trình về hiệu hai bình phương."
@@ -8691,7 +8691,7 @@ export const WORLD_CHAPTERS = {
             "G12T09"
           ],
           "speaker": "An",
-          "dialogue": "Các dải trên hình chỉ giúp ước lượng. Sổ điện cần kết quả chính xác.",
+          "dialogue": "Mỗi dải trên đồ thị cho biết gần đúng điện năng trong một khoảng thời gian ngắn. Tớ cần tính chính xác tổng điện năng trong cả hai giờ.",
           "hints": [
             "Lấy giá trị nguyên hàm cận trên trừ cận dưới.",
             "Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới."

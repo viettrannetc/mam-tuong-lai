@@ -1,0 +1,158 @@
+{
+  "model": "gemma4:12b",
+  "profiles": [
+    "Mai",
+    "Nam"
+  ],
+  "reading": "Khi đổi đề, em hãy nhìn lại hai điều. Hộp có mấy màu? Đề cần mấy viên cùng màu? Mỗi màu có một hàng. Chỉ đếm chấm màu, đừng đếm dấu hỏi.\nMỗi chấm là một viên bi. Mỗi hàng vẽ ít hơn số viên cần có đúng 1 chấm. Cần 4 viên cùng màu thì vẽ 3 chấm mỗi hàng. Cần 3 viên thì chỉ vẽ 2 chấm mỗi hàng. Nếu màu nào không đủ bi để vẽ, chỉ vẽ số bi có thật.\nCộng các chấm ở tất cả các hàng. Đó là số viên nhiều nhất có thể bốc mà vẫn chưa đủ. Nếu hộp còn bi, bốc thêm đúng 1 viên. Màu nào còn bi trong hộp thì hàng ấy chỉ thiếu 1 viên. Viên vừa bốc sẽ làm hàng của nó đủ số cần tìm.\nEm thử bớt 1 viên so với đáp số của mình. Có thể xếp số viên còn lại sao cho hàng nào cũng chưa đủ không? Nếu không thể, đáp số của em còn lớn quá.",
+  "records": [
+    {
+      "case": "initial-0",
+      "text": "Xác định đâu là 'chim' (đối tượng chọn) và đâu là 'chuồng' (nhóm phân loại: tháng sinh, màu sắc, số dư, cặp tổng). Khi hỏi 'ít nhất bao nhiêu để CHẮC CHẮN có', hãy đếm xem lấy nhiều nhất bao nhiêu vật mà vẫn chưa đạt yêu cầu. Nếu còn vật để lấy, hãy xét thêm một vật.",
+      "question": "Đâu là chim, đâu là chuồng? Cho một ví dụ cụ thể và giải thích vì sao cần thêm một vật.",
+      "Mai": {
+        "retell": "Chim là đối tượng chọn, chuồng là nhóm phân loại như tháng sinh hay màu sắc. Ví dụ: Có 3 chuồng, mỗi chuồng có 2 chim. Muốn chắc chắn có 1 chim, ta lấy hết 2 chuồng (4 chim) vẫn chưa chắc vì có thể chưa lấy đúng chuồng có chim. Phải lấy thêm 1 vật nữa để đảm bảo chắc chắn.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Chim là đối tượng cần chọn, chuồng là các nhóm phân loại như tháng sinh hay màu sắc. Ví dụ: Có 3 chuồng chim, mỗi chuồng có 2 con. Muốn chắc chắn có 1 con chim, ta lấy hết 2 chuồng đầu (4 con) vẫn chưa chắc vì con cuối cùng ở chuồng thứ 3. Phải lấy thêm 1 con nữa từ chuồng đó để chắc chắn có.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "initial-1",
+      "text": "Muốn biết cần lấy bao nhiêu viên bi để chắc chắn đủ 4 viên cùng màu, hãy tìm số viên nhiều nhất vẫn có thể lấy mà chưa đủ 4 viên cùng màu.",
+      "question": "Chỉ với đoạn trên em biết chính xác cần lấy mấy viên không? Giải thích vì sao.",
+      "Mai": {
+        "retell": "Dạ không ạ. Vì đoạn văn chỉ bảo em cách tìm số viên nhiều nhất chưa đủ 4 viên cùng màu, chứ chưa cho em biết có bao nhiêu loại màu bi khác nhau. Nếu không biết số loại màu thì em không thể tính ra được con số cuối cùng để chắc chắn có đủ 4 viên cùng màu được ạ.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Em chưa biết chính xác cần lấy bao nhiêu viên vì đoạn văn chỉ hướng dẫn cách tìm số viên nhiều nhất chưa đủ, chứ chưa cho biết có bao nhiêu màu bi hoặc kết quả cuối cùng là bao nhiêu. Em phải lấy số đó cộng thêm 1 mới ra đáp án.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "confirmation-4",
+      "text": "Hộp có 5 viên bi đỏ, 5 viên bi xanh và 5 viên bi vàng. Em nhắm mắt bốc từng viên, giữ lại những viên đã bốc. Bốc 4 viên có thể được ngay 4 viên đỏ. Cần bốc ít nhất bao nhiêu viên để dù bốc thế nào em cũng có 4 viên cùng màu?",
+      "question": "Em giải thế nào? Vì sao bớt một viên lại chưa chắc?",
+      "Mai": {
+        "retell": "Có 3 loại màu bi. Để chắc chắn có 4 viên cùng màu, em giả sử trường hợp xấu nhất là bốc được nhiều nhất mà vẫn chưa đủ 4 viên mỗi loại. Đó là khi em bốc được mỗi loại 3 viên: 3 đỏ + 3 xanh + 3 vàng = 9 viên. Lúc này, viên tiếp theo (viên thứ 10) chắc chắn sẽ làm cho một trong các loại có đủ 4 viên. Vậy cần bốc ít nhất 10 viên. Nếu bớt đi 1 viên còn 9 viên, có thể mỗi màu chỉ có đúng 3 viên nên chưa đủ 4 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Để chắc chắn có 4 viên cùng màu, em dùng nguyên tắc 'tệ nhất'. Giả sử em bốc được 3 viên đỏ, 3 viên xanh và 3 viên vàng (tổng là 9 viên) nhưng vẫn chưa có đủ 4 viên nào cùng màu. Viên tiếp theo (viên thứ 10) chắc chắn sẽ rơi vào một trong ba màu trên, giúp em có đủ 4 viên cùng màu. Vậy cần bốc ít nhất 10 viên. Nếu bớt đi 1 viên (còn 9), em có thể bị rơi vào trường hợp mỗi màu chỉ có đúng 3 viên, nên chưa chắc chắn.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "confirmation-7",
+      "text": "Ở hình trên, mỗi hàng có 3 viên. Chỉ có ba màu. Nếu viên thứ 10 màu đỏ, hàng đỏ có 3 + 1 = 4 viên. Nếu viên đó màu xanh hoặc vàng, hàng xanh hoặc hàng vàng sẽ có 4 viên. Còn nếu lúc đầu một hàng đã có 4 viên thì em đã đủ từ trước. Vì thế bốc 9 viên có thể chưa đủ, còn 10 viên thì luôn đủ. Khi đổi số màu, em cũng thử xếp mỗi màu thành một hàng như vậy.",
+      "question": "Hộp khác có 6 bi đỏ, 5 bi xanh, 7 bi trắng và 8 bi vàng. Em bốc mà không nhìn, giữ lại từng viên đã bốc. Cần lấy ít nhất mấy viên để chắc chắn có 3 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Mỗi hàng có 3 viên là mức tối đa của mỗi màu mà vẫn chưa đủ bộ 3. Có 4 màu nên em có thể bốc 3 viên mỗi màu (3 x 4 = 12 viên) mà vẫn chưa có 3 viên cùng màu. Vậy cần lấy 12 + 1 = 13 viên để chắc chắn có 3 viên cùng màu. Nếu lấy 12 viên thì có thể mỗi màu đều có đúng 3 viên, nên chưa đủ.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Để chắc chắn có 3 viên cùng màu, em cần bốc ít nhất 10 viên. Vì mỗi màu em chỉ cần lấy đến 2 viên là chưa đủ (tổng là 2+2+2+2=8 viên). Nếu bốc viên thứ 9, vẫn có thể mỗi màu chỉ có 2 viên hoặc một màu có 3 viên rồi. Nhưng để chắc chắn nhất, nếu 8 viên đầu mỗi màu đều có 2 viên, thì viên thứ 9 có thể là màu thứ tư. Đến viên thứ 10, chắc chắn sẽ có một màu đủ 3 viên. Vì vậy 9 viên chưa đủ vì có thể mỗi màu mới chỉ có 2 viên.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-0",
+      "question": "Hộp chỉ có 6 bi đỏ, 5 bi xanh, 7 bi trắng và 8 bi vàng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 3 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Em tính số bi cần để chưa đủ của mỗi màu. Đỏ cần 3 viên nên vẽ 2 chấm. Xanh cần 3 viên nên vẽ 2 chấm. Trắng cần 3 viên nên vẽ 2 chấm. Vàng cần 3 viên nên vẽ 2 chấm. Tổng là 2+2+2+2 = 8 viên. Vì hộp còn bi nên bốc thêm 1 viên là 9. Vậy đáp số là 9. Nếu bốc 8 viên, có thể có 2 đỏ, 2 xanh, 2 trắng, 2 vàng (mỗi màu chưa đủ 3), nên 8 viên chưa chắc chắn.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 4 màu: đỏ, xanh, trắng, vàng. Đề cần 3 viên cùng màu. Mỗi màu vẽ ít hơn số cần có đúng 1 chấm, tức là mỗi hàng vẽ 2 chấm (vì 3-1=2). Vì tất cả các màu đều đủ bi để vẽ 2 chấm nên em vẽ đủ 2 chấm cho mỗi hàng. Tổng số chấm là: 2 + 2 + 2 + 2 = 8. Đây là số viên nhiều nhất chưa đủ. Bốc thêm 1 viên là 8 + 1 = 9. Vậy đáp số là 9. Nếu bốc 8 viên, em có thể có 2 đỏ, 2 xanh, 2 trắng, 2 vàng, vẫn chưa đủ 3 viên cùng màu.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-1",
+      "question": "Hộp chỉ có 5 bi đỏ và 5 bi xanh. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 4 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Hộp có 2 màu: đỏ và xanh. Mỗi màu cần 4 viên. \nVì mỗi màu cần 4 viên nên mỗi hàng vẽ 3 chấm. \nSố bi đỏ có là 5, đủ để vẽ 3 chấm. Số bi xanh có là 5, đủ để vẽ 3 chấm. \nTổng số chấm là: 3 + 3 = 6 viên. \nVì hộp còn bi (mỗi màu dư 2 viên), nên bốc thêm 1 viên nữa là 6 + 1 = 7 viên. \nVậy cần bốc ít nhất 7 viên để chắc chắn có 4 viên cùng màu. \nNếu bốc 6 viên, có thể có 3 đỏ và 3 xanh, chưa đủ 4 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 2 màu (đỏ, xanh). Cần 4 viên cùng màu. Mỗi màu có 1 hàng. Vì cần 4 viên nên mỗi hàng vẽ 3 chấm. Hộp có 5 bi mỗi màu, đủ để vẽ 3 chấm mỗi hàng. Tổng số chấm là 3 + 3 = 6. Đây là số nhiều nhất chưa đủ. Bốc thêm 1 viên là 6 + 1 = 7. Vậy đáp số là 7. Nếu bốc 6 viên, có thể chia thành 3 đỏ và 3 xanh, cả hai hàng đều chưa đủ 4 viên nên 6 viên chưa chắc chắn.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-2",
+      "question": "Hộp chỉ có 6 bi đỏ, 7 bi xanh và 8 bi trắng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 5 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Hộp có 3 màu: đỏ (6), xanh (7), trắng (8). Cần 5 viên cùng màu. \nMỗi màu cần vẽ 4 chấm vì 5 - 1 = 4. \nSố bi vẽ được: \nĐỏ: Có 6, vẽ 4 chấm. \nXanh: Có 7, vẽ 4 chấm. \nTrắng: Có 8, vẽ 4 chấm. \nTổng số chấm là 4 + 4 + 4 = 12. \nSố viên nhiều nhất chưa đủ là 12. \nBốc thêm 1 viên là 13. \nĐáp số là 13. \nVì bốc 12 viên có thể có 4 đỏ, 4 xanh, 4 trắng (mỗi màu đều chưa đủ 5). Nếu bốc ít hơn 13 thì vẫn có thể chưa đủ.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 3 màu: đỏ, xanh, trắng. Cần 5 viên cùng màu. Mỗi màu vẽ ít hơn số cần 1 chấm, nên mỗi hàng vẽ 4 chấm. Số bi thực tế: đỏ có 6 (đủ vẽ 4), xanh có 7 (đủ vẽ 4), trắng có 8 (đủ vẽ 4). Tổng số chấm là 4 + 4 + 4 = 12. Vậy bốc 12 viên là nhiều nhất chưa đủ. Bốc thêm 1 viên là 13. Đáp số là 13. Nếu bốc 12 viên, có thể chia thành 3 hàng mỗi hàng 4 viên (đỏ:4, xanh:4, trắng:4), đều chưa đủ 5 viên.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-3",
+      "question": "Hộp chỉ có 5 bi đỏ, 8 bi xanh, 2 bi trắng và 6 bi vàng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 4 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Em tính từng màu: Đỏ cần 4 viên nên vẽ 3 chấm. Xanh cần 4 viên nên vẽ 3 chấm. Trắng chỉ có 2 viên nên vẽ 2 chấm (vì không đủ 3). Vàng cần 4 viên nên vẽ 3 chấm. Tổng số chấm là 3 + 3 + 2 + 3 = 11. Vì hộp còn bi (đỏ, xanh, vàng), em bốc thêm 1 viên nữa là 12. Vậy đáp số là 12. Nếu bốc 11 viên, có thể chia thành 3 đỏ, 3 xanh, 2 trắng, 3 vàng, vẫn chưa đủ 4 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Em tính như sau: \n- Đỏ (5 bi): Cần 4, vẽ 3 chấm. \n- Xanh (8 bi): Cần 4, vẽ 3 chấm. \n- Trắng (2 bi): Chỉ có 2, vẽ 2 chấm. \n- Vàng (6 bi): Cần 4, vẽ 3 chấm. \nTổng chấm: 3 + 3 + 2 + 3 = 11. \nBốc thêm 1 viên là 12. \nĐáp số: 12.\nVì nếu bốc 11 viên, em có thể giữ lại 3 đỏ, 3 xanh, 2 trắng, 3 vàng (tổng 11) mà vẫn chưa có đủ 4 viên cùng màu nào.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-4",
+      "question": "Hộp chỉ có 5 bi đỏ, 5 bi xanh và 5 bi trắng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 4 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Hộp có 3 màu: đỏ, xanh, trắng. Mỗi màu cần 4 viên. Vì mỗi hàng vẽ ít hơn số cần đúng 1 chấm, nên mỗi hàng em vẽ 3 chấm. Vì mỗi màu đều đủ 5 bi (lớn hơn 3), nên mỗi hàng đều vẽ được 3 chấm. Tổng số chấm là 3 + 3 + 3 = 9. Đây là số viên nhiều nhất chưa đủ. Bốc thêm 1 viên là 9 + 1 = 10. Vậy cần bốc ít nhất 10 viên. Nếu bốc 9 viên, có thể có 3 đỏ, 3 xanh, 3 trắng, vẫn chưa đủ 4 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 3 màu (đỏ, xanh, trắng). Cần 4 viên cùng màu. Theo quy tắc, mỗi hàng vẽ 3 chấm (vì 4-1=3). Vì mỗi màu có 5 viên (đủ để vẽ 3 chấm), nên ta có 3 hàng, mỗi hàng 3 chấm. Tổng số chấm là 3 + 3 + 3 = 9. Đây là số viên nhiều nhất chưa đủ. Bốc thêm 1 viên là 9 + 1 = 10. Vậy đáp số là 10. Nếu bốc 9 viên, có thể chia thành 3 nhóm mỗi nhóm 3 viên (chưa đủ 4).",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-5",
+      "question": "Hộp chỉ có 7 bi đỏ, 7 bi xanh, 7 bi trắng và 7 bi vàng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 5 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Hộp có 4 màu (đỏ, xanh, trắng, vàng). Mỗi màu cần 5 viên. Theo quy tắc, mỗi hàng vẽ ít hơn số cần đúng 1 chấm, nên mỗi hàng vẽ 4 chấm. Vì mỗi màu có đủ 7 viên để vẽ 4 chấm, nên mỗi hàng đều vẽ được 4 chấm. Tổng số chấm là 4 màu x 4 chấm = 16 chấm. Đây là số viên nhiều nhất chưa đủ. Bốc thêm 1 viên nữa là 17 viên. Vậy đáp số là 17. Nếu bốc 16 viên, có thể mỗi màu có 4 viên, chưa đủ 5 viên.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 4 màu (đỏ, xanh, trắng, vàng). Cần 5 viên cùng màu. Mỗi màu vẽ 4 chấm (vì 5-1=4). Vì mỗi màu có 7 viên, đủ để vẽ 4 chấm nên ta vẽ đủ 4 chấm cho cả 4 hàng. Tổng số chấm là 4 + 4 + 4 + 4 = 16. Số viên nhiều nhất chưa đủ là 16, bốc thêm 1 viên là 17. Đáp số là 17. Nếu bốc 16 viên, có thể chia thành 4 nhóm mỗi nhóm 4 viên, vẫn chưa đủ 5 viên cùng màu nên 16 chưa đủ.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-6",
+      "question": "Hộp chỉ có 6 bi đỏ, 5 bi xanh, 4 bi trắng, 8 bi vàng và 7 bi tím. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 3 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Em tính số bi cần để chưa đủ của mỗi màu: Đỏ cần 3 viên nên vẽ 2 chấm. Xanh cần 3 viên nên vẽ 2 chấm. Trắng cần 3 viên nên vẽ 2 chấm. Vàng cần 3 viên nên vẽ 2 chấm. Tím cần 3 viên nên vẽ 2 chấm. Tổng số chấm là: 2 + 2 + 2 + 2 + 2 = 10 viên. Vì hộp còn bi nên bốc thêm 1 viên là 11. Đáp số là 11 viên. Nếu bốc 10 viên, có thể mỗi màu đều chỉ có 2 viên, chưa đủ 3 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đề cần 3 viên cùng màu. Mỗi màu có một hàng. Vì cần 3 viên nên mỗi hàng em vẽ 2 chấm. \n- Đỏ: có 6, vẽ 2 chấm.\n- Xanh: có 5, vẽ 2 chấm.\n- Trắng: có 4, vẽ 2 chấm.\n- Vàng: có 8, vẽ 2 chấm.\n- Tím: có 7, vẽ 2 chấm.\nTổng số chấm là: 2 + 2 + 2 + 2 + 2 = 10. \nSố viên nhiều nhất chưa đủ là 10. Bốc thêm 1 viên là 11. \nĐáp số là 11. \nVì nếu bốc 10 viên, có thể mỗi màu em đều chỉ có đúng 2 viên (tổng 10 viên), nên chưa chắc chắn có 3 viên cùng màu.",
+        "unclear": ""
+      }
+    },
+    {
+      "case": "final-transfer-7",
+      "question": "Hộp chỉ có 5 bi đỏ, 4 bi xanh và 7 bi trắng. Em nhắm mắt bốc từng viên và giữ lại. Cần bốc ít nhất mấy viên để chắc chắn có 2 viên cùng màu? Vì sao ít hơn một viên có thể chưa đủ?",
+      "Mai": {
+        "retell": "Hộp có 3 màu: đỏ, xanh, trắng. Đề cần 2 viên cùng màu. Mỗi màu có một hàng. Vì cần 2 viên nên mỗi hàng vẽ 1 chấm. Số bi thực tế: đỏ có 5 (vẽ 1), xanh có 4 (vẽ 1), trắng có 7 (vẽ 1). Tổng số chấm là 1+1+1=3. Vậy số viên nhiều nhất chưa đủ là 3. Bốc thêm 1 viên là 4. Đáp số là 4. Nếu bốc 3 viên, có thể là 1 đỏ, 1 xanh, 1 trắng nên chưa đủ 2 viên cùng màu.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Hộp có 3 màu: đỏ, xanh, trắng. Cần 2 viên cùng màu. Theo quy tắc, mỗi màu cần 2 viên thì vẽ 1 chấm mỗi hàng. Vì số bi mỗi màu đều đủ (5, 4, 7 > 1), nên mỗi hàng vẽ 1 chấm. Tổng cộng có 3 chấm. Số viên nhiều nhất chưa đủ là 3. Bốc thêm 1 viên là 4. Đáp số là 4. Nếu bốc 3 viên, có thể là 1 đỏ, 1 xanh, 1 trắng nên chưa đủ 2 viên cùng màu.",
+        "unclear": ""
+      }
+    }
+  ]
+}

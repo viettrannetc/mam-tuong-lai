@@ -34,7 +34,14 @@ READ = r'''async ({grade,reader})=>{
   const img=get('img');if(img) await img.decode();
   const svg=logic?get('svg').outerHTML:await (await fetch(img.src)).text();
   const core=document.querySelector('.pilot-core-idea p').innerText.trim(),why=text('.pilot-image-why p');
-  const ask=text('.figure-check p'), details=get('.figure-check details');
+  const ask=[...guide.querySelectorAll('.figure-check > p')].map(p=>p.innerText.trim()).join(' '), details=get('.figure-check details');
+  const checkArt=get('.figure-check > svg');
+  if(['G01T03','G01T04','G01T07','LOG-6-3'].includes(id)){
+   if(!checkArt||checkArt.getBoundingClientRect().width>checkArt.parentNode.clientWidth)fail('missing or clipped question picture');
+   const count=checkArt.querySelectorAll('circle,ellipse').length;
+   if(count!==({G01T03:9,G01T04:10,G01T07:15,'LOG-6-3':10})[id])fail('wrong number of objects');
+   if(id==='G01T07'&&(checkArt.querySelectorAll('[stroke-dasharray]').length!==1||!ask.includes('còn mấy quả')))fail('tray or question missing');
+  }
   if(!core||!why||!ask||details.open||details.querySelector('p').checkVisibility())fail('question or disclosure '+JSON.stringify({core,why,ask,html:details.outerHTML}));
   const reveal=()=>{details.querySelector('summary').click();if(!details.open)fail('cannot open');return text('.figure-check details p')};
   let reply=reader==='Nam'?reveal():'';

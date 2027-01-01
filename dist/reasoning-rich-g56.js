@@ -6,6 +6,7 @@ const wrapSvg = (title, body) =>
 
 export const REASONING_RICH_G56 = {
  'LOG-5-0': {
+  opening: 'Ghi số trang từ 1 đến 9, em dùng 9 chữ số. Đến trang 10, riêng số trang đó đã cần mấy chữ số? Từ trang nào em phải đổi cách đếm?',
   coreIdea: 'Khi đếm chữ số để ghi số trang, em chia các trang thành nhóm theo số chữ số dùng trên mỗi trang.',
   svg: wrapSvg('Tách đoạn ngay tại điểm đổi quy luật',
    '<rect x="30" y="64" width="740" height="145" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -107,6 +108,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-1': {
+  opening: 'Trên bàn có ba hộp đỏ, xanh và vàng. Hộp có quà không màu đỏ. Hộp xanh rỗng. Em loại từng hộp theo hai lời gợi ý ấy thì còn hộp nào?',
   coreIdea: 'Mỗi điều kiện giúp em loại bớt một số lựa chọn. Giữ lại lựa chọn thỏa tất cả các điều kiện.',
   svg: wrapSvg('Kỹ thuật thám tử: Lọc danh sách & Bảng loại trừ ✓ / ✗',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -211,6 +213,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-2': {
+  opening: 'Buổi sáng cửa hàng bán một nửa số vở. Buổi chiều bán một nửa số còn lại. Buổi chiều bán một nửa số vở ban đầu hay một nửa số vở sau buổi sáng?',
   coreIdea: 'Ghi rõ mỗi phân số chỉ phần nào của số ban đầu. Khi tính ngược, em cần tìm lại lượng còn lại sau lần cho đi.',
   svg: wrapSvg('Tua ngược cuộn băng: Xuôi đọc đề — Ngược tìm số ban đầu',
    // Top row: Forward flow
@@ -334,6 +337,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-3': {
+  opening: 'Em ghép hai khối lập phương giống nhau, áp sát trọn một mặt của khối này vào một mặt của khối kia. Có mấy mặt bị che ở chỗ ghép?',
   coreIdea: 'Một chỗ hai khối lập phương áp trọn mặt vào nhau che mất hai mặt nhỏ, mỗi khối một mặt.',
   svg: wrapSvg('Nhìn xuyên hình 3D: Đếm mặt lộ ra & mặt bị che khi ghép khối',
    '<rect x="28" y="62" width="355" height="320" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -432,6 +436,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-4': {
+  opening: 'Em xếp một hình vuông gồm 4 hàng, mỗi hàng 4 ô. Muốn thêm một hàng và một cột để được hình vuông có 5 ô mỗi cạnh, ô ở góc mới có được đếm hai lần không?',
   coreIdea: 'Muốn biết một hình lớn thêm bao nhiêu ô, hãy chỉ đếm những ô vừa thêm vào.',
   svg: wrapSvg('Nhìn phần mới thêm vào thay vì đếm lại từ đầu',
    '<rect x="28" y="64" width="350" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -531,6 +536,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-5': {
+  opening: 'Một chiếc áo giảm 20% rồi có giá 160 000 đồng. Nếu giá cũ là 100 phần bằng nhau thì 160 000 đồng ứng với bao nhiêu phần?',
   coreIdea: 'Phân biệt phần thay đổi theo tỉ lệ với số lít thêm hoặc bớt. Khi tính ngược, xử lý thay đổi cuối cùng trước.',
   svg: wrapSvg('Suy ngược với Phần trăm & Bảng trạng thái 3 nhóm (Tổng không đổi)',
    '<rect x="28" y="64" width="356" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -640,6 +646,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-5-6': {
+  opening: 'Dùng ba thẻ 1, 2, 3 để ghép số có ba chữ số, mỗi thẻ dùng một lần. Em giữ thẻ 1 ở đầu rồi đổi chỗ hai thẻ còn lại. Em được những số nào?',
   coreIdea: 'Chia các số cần đếm thành những nhóm riêng. Mỗi số chỉ được thuộc một nhóm.',
   svg: wrapSvg('Cây chia trường hợp: Đếm đủ — Không sót — Không trùng',
    '<rect x="28" y="64" width="744" height="316" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
@@ -729,6 +736,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-0': {
+  opening: 'Hai chuông vừa cùng reo. Từ bây giờ, chuông A cứ 4 phút reo một lần, chuông B cứ 6 phút reo một lần. Lần tới hai chuông cùng reo là sau bao nhiêu phút?',
   coreIdea: 'Để tìm lần trùng tiếp theo của hai việc lặp đều, hãy viết thời điểm xảy ra từng việc. Nếu cùng bắt đầu, khoảng cách giữa hai lần trùng là bội chung nhỏ nhất của hai chu kỳ.',
   svg: wrapSvg('Khi nào hai việc cùng xảy ra?',
    '<rect x="28" y="64" width="744" height="150" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -755,7 +763,7 @@ export const REASONING_RICH_G56 = {
    '<text x="64" y="356" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a441a">Phút 14, cả hai cùng đến. Đợi thêm 18 phút, cả hai lại cùng đến vào phút 32.</text>'
   ),
   imageWhy: 'Hai chuông cùng reo lúc đầu. Chuông thứ nhất reo lại sau 4, 8, 12 phút. Chuông thứ hai reo lại sau 6, 12 phút. Mốc chung đầu tiên sau lúc bắt đầu là phút 12.',
-  check: ['Nếu một chuông bắt đầu muộn hơn thì làm thế nào?', 'Ghi đúng mốc đầu của từng dãy. Với 2, 8, 14 và 5, 14 thì lần trùng đầu tiên là phút 14. Không thể mặc định cả hai cùng bắt đầu ở phút 0.'],
+  check: ['Ở một bến khác, xe A đến lần đầu vào phút 1, sau đó cứ 4 phút lại đến. Xe B đến lần đầu vào phút 3, sau đó cứ 6 phút lại đến. Lần đầu hai xe cùng đến bến là phút thứ mấy?', 'Xe A đến vào các phút 1, 5, 9. Xe B đến vào các phút 3, 9. Số đầu tiên có ở cả hai dãy là 9. Vậy hai xe cùng đến bến lần đầu ở phút thứ 9.'],
   applications: {
    math: ['Bội của 4 là những số đếm được khi em đếm thêm 4 từ 0. Tìm lần reo chung cũng là tìm một số vừa là bội của 4 vừa là bội của 6.', 'Nếu xe chỉ bắt đầu đến ở phút 2, hãy trừ 2 trước khi kiểm tra số phút đã trôi qua.'],
    realWorld: ['Tìm ngày hai bạn cùng trực nhật bằng cách đánh dấu từng lịch trên một tờ lịch chung.', 'Trên một dây hạt, tìm hạt tiếp theo có cùng cả màu và hình với hạt ban đầu.'],
@@ -791,6 +799,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-1': {
+  opening: 'Bạn An thử 3, 5 và 7 rồi nói “Mọi số nguyên tố đều lẻ”. Em thử thêm số 2. Số 2 có phải số nguyên tố không? Nó là số chẵn hay số lẻ?',
   coreIdea: '“Mọi” nghĩa là không có ngoại lệ. Muốn chỉ ra câu nói sai, em cần tìm một trường hợp thuộc đúng nhóm đang xét nhưng lại không có tính chất mà câu nói khẳng định. Trường hợp ấy gọi là phản ví dụ.',
   svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 342" role="img" aria-label="0 chẵn nhưng không phải số nguyên tố. 3 là số nguyên tố lẻ. Chỉ có 2 vừa nguyên tố vừa chẵn.">
     <rect width="600" height="342" rx="16" fill="#fbfcf6"/>
@@ -805,7 +814,7 @@ export const REASONING_RICH_G56 = {
      <g fill="white"><text x="66" y="298" font-weight="700">2</text><text x="244" y="298">Có, ước là 1 và 2</text><text x="481" y="298" font-weight="700">Không, 2 chẵn</text></g>
     </g></svg>`,
   imageWhy: 'Đọc từng hàng từ trái sang phải. Số nguyên tố phải lớn hơn 1 và chỉ có hai ước dương. Vì vậy, em bỏ qua 0 dù 0 chẵn. Số 3 đúng với lời khẳng định. Đến 2 thì khác. Số 2 là số nguyên tố và chia hết cho 2 nên câu “mọi số nguyên tố đều lẻ” sai.',
-  check: ['Số 4 cũng chẵn. Vì sao em không thể dùng 4 để bác bỏ câu trên?', 'Số 4 có ba ước dương là 1, 2 và 4. Nó không thuộc nhóm số nguyên tố nên ta dừng ở cột thứ hai.'],
+  check: ['An muốn dùng số 4 để bác bỏ câu “Mọi số nguyên tố đều lẻ”. Trước hết, em tìm các ước dương của 4. Số 4 có phải là số nguyên tố không? An có dùng số 4 được không?', 'Số 4 có ba ước dương là 1, 2 và 4. Số nguyên tố chỉ có hai ước dương nên 4 không phải số nguyên tố. Dù 4 chẵn, An vẫn không dùng được 4. Muốn bác bỏ câu này, An cần một số vừa nguyên tố vừa chẵn, chẳng hạn số 2.'],
   applications: {
    math: ['Khi nghe “mọi số lẻ đều là số nguyên tố”, thử 9. Số 9 lẻ nhưng chia hết cho 3 nên câu ấy sai.', 'Nếu mới thử 3, 5 và 7, em chỉ biết câu nói đúng với ba số ấy. Muốn kết luận cho cả nhóm, em phải giải thích được tất cả các trường hợp.'],
    realWorld: ['Bạn nói “Mọi xe hai bánh đều có động cơ”. Một chiếc xe đạp thường có hai bánh và chạy bằng sức người. Chiếc xe ấy đủ để bác bỏ lời bạn.', 'Một con chim cánh cụt không biết bay. Chỉ cần thế là em biết câu “Chim nào cũng biết bay” sai.'],
@@ -847,6 +856,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-2': {
+  opening: 'Em có 36 viên gạch vuông bằng nhau. Em xếp được một hình vuông gồm 6 hàng, mỗi hàng 6 viên. Nếu có 37 viên và phải dùng hết, em còn xếp được hình vuông như thế không?',
   coreIdea: 'Số chính phương là bình phương của một số nguyên. Khi tách một số nguyên dương thành thừa số nguyên tố, em có thể ghép các thừa số giống nhau thành cặp để kiểm tra.',
   svg: wrapSvg('Nền Chuyên 10 · Số chính phương & Nghiệm nguyên sơ cấp',
    '<rect x="30" y="64" width="355" height="156" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
@@ -944,101 +954,64 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-3': {
-  coreIdea: 'Muốn biết cần lấy bao nhiêu viên bi để chắc chắn đủ 4 viên cùng màu, hãy tìm số viên nhiều nhất vẫn có thể lấy mà chưa đủ 4 viên cùng màu.',
-  svg: wrapSvg('Nguyên lý Dirichlet · Xét tình huống chưa đủ số cần tìm + 1',
-   '<rect x="30" y="64" width="740" height="154" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
-   '<text x="50" y="92" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">Hộp có 5 bi mỗi màu đỏ, xanh, vàng. Lấy ít nhất mấy viên để chắc chắn có 4 viên cùng màu?</text>' +
-   '<rect x="52" y="112" width="160" height="86" rx="10" fill="#fdeaea" stroke="#c04747" stroke-width="1.8"/>' +
-   '<text x="86" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8b2222">Nhóm đỏ</text>' +
-   '<text x="82" y="168" font-family="Arial,sans-serif" font-size="22" fill="#c04747">● ● ●</text>' +
-   '<text x="80" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#7a2c2c">Tối đa 3 viên</text>' +
-   '<rect x="232" y="112" width="160" height="86" rx="10" fill="#e6f1fb" stroke="#3b78b0" stroke-width="1.8"/>' +
-   '<text x="260" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4d7a">Nhóm xanh</text>' +
-   '<text x="262" y="168" font-family="Arial,sans-serif" font-size="22" fill="#2f6ea8">● ● ●</text>' +
-   '<text x="260" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#1d4d7a">Tối đa 3 viên</text>' +
-   '<rect x="412" y="112" width="160" height="86" rx="10" fill="#fdf6dc" stroke="#b9861f" stroke-width="1.8"/>' +
-   '<text x="440" y="138" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7d5610">Nhóm vàng</text>' +
-   '<text x="442" y="168" font-family="Arial,sans-serif" font-size="22" fill="#c7911c">● ● ●</text>' +
-   '<text x="440" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#7d5610">Tối đa 3 viên</text>' +
-   '<rect x="594" y="112" width="156" height="86" rx="10" fill="#244d3e"/>' +
-   '<text x="612" y="142" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#d9ecc4">Thêm 1 viên</text>' +
-   '<text x="612" y="168" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">9 + 1 = 10</text>' +
-   '<text x="612" y="188" font-family="Arial,sans-serif" font-size="12.5" fill="#cbe4d3">Chắc chắn 4 cùng màu</text>' +
-   '<rect x="30" y="238" width="740" height="144" rx="14" fill="#ffffff" stroke="#c8dac0" stroke-width="2"/>' +
-   '<text x="50" y="268" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173e34">3 kiểu “Chuồng” hay gặp nhất trong đề Chuyên 10 &amp; AMC 10:</text>' +
-   '<text x="50" y="300" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">1. Chuồng theo SỐ DƯ: chia cho k có đúng k chuồng số dư (0, 1, …, k−1) ⇒ chọn k+1 số chắc chắn có hiệu ⋮ k.</text>' +
-   '<text x="50" y="328" font-family="Arial,sans-serif" font-size="14.5" fill="#1f4638">2. Chuồng theo CẶP TỔNG: ghép (1,20), (2,19)... thành 10 chuồng ⇒ chọn 11 số chắc chắn trúng 1 cặp tổng 21.</text>' +
-   '<text x="50" y="356" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#8b4212">Mỗi màu có thể góp 3 viên. Lấy thêm 1 viên thì một màu sẽ có 4 viên.</text>'
-  ),
-  imageWhy: 'Hộp có 5 viên mỗi màu. Có thể lấy 3 đỏ, 3 xanh, 3 vàng, tổng cộng 9 viên mà vẫn chưa có 4 viên cùng màu. Viên thứ 10 phải thuộc một trong ba màu ấy.',
-  check: ['Nếu chỉ có hai màu và mỗi màu có đủ bi thì cần lấy mấy viên?', 'Vẫn có thể lấy 3 viên mỗi màu, tức 6 viên. Viên thứ 7 buộc một màu đạt 4 viên.'],
+  coreIdea: 'Cùng bốc 9 viên, bạn An được 4 đỏ, 3 xanh và 2 vàng. An đã có 4 viên cùng màu. Em được 3 đỏ, 3 xanh và 3 vàng. Em vẫn thiếu 1 viên ở mỗi màu. Nếu bốc thêm đúng 1 viên, em có thể gặp màu nào ngoài ba màu ấy không?',
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 246" role="img" aria-label="Có 3 viên đỏ, 3 viên xanh và 3 viên vàng. Mỗi hàng còn thiếu đúng 1 viên để đủ 4 viên cùng màu. Chỉ bốc thêm một viên và đặt vào hàng cùng màu với nó.">
+    <rect width="360" height="246" rx="15" fill="#fbfcf6"/>
+    <g font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#153e32">
+    <text x="18" y="26">Một lần bốc được 9 viên</text>
+    ${[['Đỏ','#c3363c'],['Xanh','#2567b1'],['Vàng','#e9ae11']].map(([name,color],i)=>`<g transform="translate(0 ${58+53*i})">
+     <rect x="12" y="-23" width="336" height="46" rx="11" fill="#fff" stroke="#cadbcf"/>
+     <text x="24" y="6">${name}</text>
+     ${[110,156,202].map(x=>`<circle cx="${x}" cy="0" r="15" fill="${color}"/><circle cx="${x-5}" cy="-5" r="4" fill="white" opacity=".7"/>`).join('')}
+     <circle cx="272" cy="0" r="15" fill="none" stroke="${color}" stroke-width="2" stroke-dasharray="4 3"/>
+     <text x="272" y="6" text-anchor="middle">?</text></g>`).join('')}
+    <text x="18" y="213">Bốc 1 viên nữa, đặt vào đúng hàng.</text>
+    <text x="18" y="234" font-size="14">Chỉ một hàng nhận thêm viên thứ tư.</text></g></svg>`,
+  imageWhy: 'Ở hình trên, mỗi hàng có 3 viên. Chỉ có ba màu. Nếu viên thứ 10 màu đỏ, hàng đỏ có 3 + 1 = 4 viên. Nếu viên đó màu xanh hoặc vàng, hàng xanh hoặc hàng vàng sẽ có 4 viên. Còn nếu lúc đầu một hàng đã có 4 viên thì em đã đủ từ trước. Vì thế bốc 9 viên có thể chưa đủ, còn 10 viên thì luôn đủ. Khi đổi đề, em đếm lại số màu và xem đề cần mấy viên cùng màu. Cần 4 viên thì mỗi hàng 3 viên còn thiếu 1. Nếu chỉ cần 3 viên, mỗi hàng 2 viên là đã thiếu đúng 1.',
+  check: ['Một hộp khác chỉ có hai màu bi, gồm 5 viên đỏ và 5 viên xanh. Em nhắm mắt bốc từng viên và giữ lại. Em có thể bốc nhiều nhất mấy viên mà cả đỏ lẫn xanh đều chưa đủ 4 viên? Vậy bốc ít nhất mấy viên thì chắc chắn có 4 viên cùng màu?', 'Có thể bốc 3 đỏ và 3 xanh mà vẫn chưa đủ 4 viên cùng màu. Khi ấy viên thứ 7 dù đỏ hay xanh cũng làm cho một màu đủ 4 viên. Vậy cần 7 viên.'],
   applications: {
    math: [
-    'Giải thẳng các bài Tổ hợp & Số học chia hết trong đề Chuyên 10 (PTNK, KHTN, Sư phạm, Hà Nội) và AMC 10 / SMO Junior.',
-    'Khẳng định sự tồn tại chắc chắn mà không cần liệt kê hết hàng triệu khả năng.',
+    'Cách đếm này gọi là nguyên lý Dirichlet. Hãy tưởng tượng mỗi viên bi là một con chim. Mỗi hàng màu là một chuồng. Bi đỏ vào hàng đỏ, bi xanh vào hàng xanh, bi vàng vào hàng vàng.',
+    'Có 4 con chim bay vào 3 chuồng. Nếu mỗi chuồng chỉ có 1 con, em mới đếm được 3 con. Con thứ tư vào chuồng nào cũng sẽ ở cùng một con khác. Nếu trước đó đã có hai con chung chuồng thì điều cần tìm đã xảy ra rồi.',
+      'Có thể xếp số theo số dư. Chia cho 7 chỉ có 7 số dư, từ 0 đến 6. Ví dụ, 9 = 7 + 2 và 23 = 21 + 2 nên 9 và 23 ở cùng nhóm. Khi lấy 23 trừ 9, hai phần dư bằng 2 trừ nhau hết. Hiệu 14 chia hết cho 7.',
    ],
    realWorld: [
-    'Lý do định lý nén dữ liệu: không tồn tại phần mềm nén không mất dữ liệu nào nén nhỏ được MỌI file (vì số file nhỏ hơn ít hơn số file gốc!).',
-    'Quản lý kho hàng, bốc tất trong bóng tối và dự báo trùng lịch sinh nhật trong lớp học.',
+    'Mỗi bạn sinh vào đúng một tháng. Xếp các bạn theo tháng sinh thì mỗi bạn là một “con chim”, mỗi tháng là một “chuồng”.',
+    'Nếu lớp có 13 bạn thì ít nhất hai bạn sinh cùng tháng. Vì cả năm chỉ có 12 tháng, mỗi tháng một bạn thì mới xếp được 12 bạn.',
    ],
   },
   lessons: [
    {
-    title: 'Vì sao cần lấy thêm một vật?',
-    body:
-     '“Chắc chắn” nghĩa là dù các vật được lấy ra theo thứ tự nào, em cũng đạt yêu cầu.\n' +
-     '• Bước 1: Trong mỗi nhóm, em lấy được nhiều nhất bao nhiêu vật mà vẫn chưa đủ số cần tìm?\n' +
-     '• Bước 2: Cộng số vật vừa tìm ở tất cả các nhóm.\n' +
-     '• Bước 3: Nếu còn vật để lấy, hãy xét thêm một vật. Nó thuộc nhóm nào thì nhóm đó sẽ đủ số cần tìm.',
-    example:
-     'Ví dụ: Hộp có 7 bút đỏ, 9 bút xanh, 4 bút tím. Cần lấy ít nhất bao nhiêu bút để chắc chắn có 5 bút cùng màu?\n' +
-     '• Chưa đủ 5 bút cùng màu khi lấy 4 đỏ + 4 xanh + 4 tím = 12 bút (chưa màu nào đủ 5).\n' +
-     '• Bút thứ 13 chắc chắn chỉ có thể là đỏ hoặc xanh ⇒ đạt 5 bút cùng màu!\n' +
-     '• Đáp số: 13 bút.',
-    trap:
-     'Sai: Giả sử mỗi màu có 10 chiếc dù thực tế màu tím chỉ có 2 chiếc.\n' +
-     'Nếu cần 5 bút cùng màu nhưng chỉ có 2 bút tím, em chỉ được cộng 2 bút tím vào tổng. Hộp không có đủ 4 bút tím để lấy.',
+    title: 'Vì sao bốc 9 viên có khi đủ, có khi chưa?',
+    body: 'Hộp có 5 bi đỏ, 5 bi xanh, 5 bi vàng. Em bốc từng viên mà không nhìn và không bỏ lại. Em muốn có 4 viên cùng màu.\nNếu bốc được 4 đỏ, 3 xanh, 2 vàng thì 9 viên đã đủ. Nhưng nếu bốc được 3 đỏ, 3 xanh, 3 vàng thì 9 viên vẫn chưa đủ.\nNếu chưa có 4 viên cùng màu thì mỗi màu có nhiều nhất 3 viên. Ba màu có nhiều nhất 3 + 3 + 3 = 9 viên. Bốc thêm 1 viên nữa là 10 viên thì chắc chắn đủ.\nKhi đổi đề, em hãy nhìn lại hai điều. Hộp có mấy màu? Đề cần mấy viên cùng màu? Mỗi màu có một hàng. Chỉ đếm chấm màu, đừng đếm dấu hỏi.\nMỗi chấm là một viên bi. Mỗi hàng vẽ ít hơn số viên cần có đúng 1 chấm. Cần 4 viên cùng màu thì vẽ 3 chấm mỗi hàng. Cần 3 viên thì chỉ vẽ 2 chấm mỗi hàng. Nếu màu nào không đủ bi để vẽ, chỉ vẽ số bi có thật.\nCộng các chấm ở tất cả các hàng. Đó là số viên nhiều nhất có thể bốc mà vẫn chưa đủ. Nếu hộp còn bi, bốc thêm đúng 1 viên. Màu nào còn bi trong hộp thì hàng ấy chỉ thiếu 1 viên. Viên vừa bốc sẽ làm hàng của nó đủ số cần tìm.\nEm thử bớt 1 viên so với đáp số của mình. Có thể xếp số viên còn lại sao cho hàng nào cũng chưa đủ không? Nếu không thể, đáp số của em còn lớn quá.',
+    example: 'Hộp có 7 bút đỏ, 9 bút xanh và 2 bút tím. Em nhắm mắt lấy từng chiếc và giữ lại. Tính số bút nhiều nhất có thể lấy mà vẫn chưa có 5 chiếc cùng màu. Vậy phải lấy ít nhất bao nhiêu chiếc để chắc chắn có 5 chiếc cùng màu?\nEm có thể lấy 4 đỏ, 4 xanh và cả 2 bút tím. Tổng cộng 10 chiếc mà chưa có màu nào đủ 5.\nMuốn lấy thêm, em chỉ còn bút đỏ hoặc xanh. Chiếc thứ 11 làm cho một trong hai màu ấy đủ 5 chiếc. Vậy cần 11 chiếc.',
+    trap: 'Đừng cộng 4 bút tím chỉ vì mỗi màu được lấy tối đa 4 chiếc. Hộp chỉ có 2 chiếc tím. Nếu không có màu nào đủ 5 chiếc ngay từ đầu, lấy hết hộp cũng không đạt yêu cầu.',
    },
    {
-    title: 'Cách tự tạo “Chuồng” cho bài Toán Số học (Sáng tạo kiểu Chuyên 10)',
-    body:
-     'Bài khó sẽ KHÔNG cho sẵn màu sắc hay tháng sinh — em phải tự thiết kế các “chuồng” sao cho 2 số rơi vào cùng 1 chuồng thì tự động thỏa yêu cầu đề!\n' +
-     '• Cần hiệu 2 số chia hết cho k → tạo k chuồng là k số dư khi chia cho k.\n' +
-     '• Cần tổng 2 số bằng S → ghép thành các chuồng cặp đôi (a, S − a).\n' +
-     '• Cần 2 bạn có cùng số bạn quen → chia chuồng theo số người quen có thể (0 đến n − 1).',
-    example:
-     'Ví dụ: Từ 1 đến 20, chọn ít nhất mấy số để chắc chắn có 2 số tổng bằng 21?\n' +
-     '• Thiết kế 10 chuồng: {1,20}, {2,19}, {3,18}, ..., {10,11}.\n' +
-     '• Để tránh chọn cả hai số trong một cặp, em chỉ chọn một số ở mỗi cặp. Như vậy chọn được nhiều nhất 10 số.\n' +
-     '• Số thứ 11 bắt buộc rơi vào 1 trong 10 chuồng đã chọn ⇒ tạo thành cặp tổng 21!',
-    trap:
-     'Sai: Đếm nhầm số cặp tổng 21 là 20 cặp vì tính lặp (1,20) và (20,1).\n' +
-     'Đúng: Mỗi cặp chứa 2 số khác nhau nên 20 số chỉ chia thành 20 : 2 = 10 chuồng.',
+    title: 'Hai thẻ nào cộng lại bằng 8? Thẻ nào đứng riêng?',
+    body: 'Trên bàn có 8 thẻ ghi 1, 2, 3, 4, 5, 6, 7, 8. Mỗi số chỉ có trên một thẻ. Trước hết, em xếp hai thẻ thành một đôi nếu hai số trên thẻ cộng lại bằng 8. Thẻ nào không ghép được, em đặt riêng.\nNhìn thẻ 8 trước. Nó cần thẻ 0 để ghép thành 8. Không có thẻ 0 nên đặt thẻ 8 riêng một hàng. Em vẫn được lấy thẻ này.\nTiếp theo là thẻ 4. Vì 4 + 4 = 8 nên muốn ghép với thẻ 4, em cần thêm một thẻ 4 nữa. Trên bàn chỉ có một thẻ 4, nên đặt nó vào một hàng riêng khác.\nVậy có hai thẻ đứng riêng là 8 và 4. Sáu thẻ còn lại ghép thành ba hàng đôi. Đó là (1, 7), (2, 6) và (3, 5). Em kiểm tra xem mỗi số từ 1 đến 8 đã xuất hiện đúng một lần chưa.\nBây giờ em lấy từng thẻ và giữ lại. Lấy ít nhất mấy thẻ thì chắc chắn có hai thẻ cộng lại bằng 8?\nĐếm thẻ trước. Ba hàng đôi có 6 thẻ. Thêm hai thẻ đứng riêng là 6 + 2 = 8 thẻ. Đếm hàng sau. Có 3 hàng đôi và 2 hàng đơn, tức là 5 hàng.\nLấy cả hai thẻ đứng riêng là 8 và 4. Ở mỗi hàng đôi, em chỉ lấy thẻ bên trái. Đó là 1, 2 và 3. Em đã lấy 5 thẻ mà vẫn chưa có hai thẻ cộng lại bằng 8.\nTrên bàn chỉ còn 7, 6 và 5. Lấy 7 thì ghép với 1, lấy 6 thì ghép với 2, lấy 5 thì ghép với 3.\nDù em chọn theo thứ tự nào, nếu lấy 6 thẻ trong 5 hàng, phải có một hàng bị lấy cả hai thẻ. Hai thẻ ấy có tổng bằng 8. Vậy 5 thẻ có thể chưa đủ, còn 6 thẻ thì luôn đủ.',
+    example: 'Có 5 thẻ ghi các số 1, 2, 3, 4, 5. Em lấy các thẻ khác nhau. Phải lấy ít nhất mấy thẻ để chắc chắn có hai thẻ cộng lại bằng 5?\nGhép 1 với 4 và 2 với 3. Thẻ 5 đứng riêng vì không có thẻ 0. Hai hàng đôi và một hàng đơn có đủ 5 thẻ.\nEm có thể lấy 1, 2 và 5 mà chưa được cặp nào. Lấy 4 thẻ trong 3 hàng thì một hàng phải được lấy cả đôi. Vậy cần 4 thẻ.',
+    trap: 'Đầu tiên, xếp thẻ thành hàng. Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được nằm riêng một hàng. Chưa lấy thẻ nào ở bước này. Đếm lại xem đã xếp đủ mọi thẻ chưa.\nBây giờ, lấy thẻ đầu tiên của từng hàng. Hàng có một thẻ cũng lấy thẻ đó. Hàng có hai thẻ thì lấy một, để lại một. Không bỏ qua hàng nào. Ghi hai dòng “đã lấy” và “còn lại”.\nSố thẻ nhiều nhất mà chưa được đôi nào chính là số hàng. Em cộng số hàng đơn với số hàng đôi. Em cũng có thể lấy tổng số thẻ trừ đi số thẻ còn lại trên bàn để kiểm tra.\nNếu còn thẻ, mỗi thẻ còn lại đều có bạn ghép ở dòng “đã lấy”. Em lấy thêm bất kỳ thẻ nào cũng sẽ được một đôi. Nếu không có hàng đôi thì không còn thẻ để lấy và không thể đạt yêu cầu.',
    },
    {
-    title: 'Phiên bản tổng quát: Nhốt N chim vào k chuồng',
-    body:
-     'Khi chia N con chim vào k chuồng: thực hiện phép chia có dư N = q × k + r (với 0 ≤ r < k).\n' +
-     '• Nếu r = 0: chắc chắn có ít nhất 1 chuồng chứa ≥ q con.\n' +
-     '• Nếu r > 0: chắc chắn có ít nhất 1 chuồng chứa ≥ q + 1 con.',
-    example:
-     'Ví dụ: 37 học sinh xếp vào 12 tháng sinh. Ta có 37 = 3 × 12 + 1 (dư 1 > 0) ⇒ chắc chắn có một tháng chứa ít nhất 3 + 1 = 4 học sinh.',
-    trap:
-     'Sai: Thấy 37 : 12 = 3 dư 1 rồi kết luận chỉ cần 3 học sinh.\n' +
-     'Đúng: Nếu mọi tháng đều ≤ 3 thì tổng tối đa chỉ là 36 < 37, nên PHẢI cộng thêm 1 thành 4!',
+    title: 'Có số dư lớn hơn 1 thì cộng bao nhiêu?',
+    body: 'Đem cả 11 viên kẹo chia cho 3 bạn, có thể chia không đều. Nếu mỗi bạn nhận nhiều nhất 3 viên thì chỉ chia được 9 viên. Vì thế phải có bạn nhận ít nhất 4 viên.\nCó thể chia thành 4, 4 và 3 viên. Vì thế không thể đảm bảo có bạn nhận tới 5 viên. Cũng có thể chia thành 6, 3 và 2 viên. Khi đó không ai nhận đúng 4 viên. “Ít nhất 4” nghĩa là 4 hoặc nhiều hơn.\nKhi xếp N vật vào k nhóm, với k là số nguyên dương, hãy chia N cho k. Gọi kết quả chia lấy phần nguyên là thương. Nếu chia hết, ít nhất một nhóm có số vật bằng hoặc lớn hơn thương. Nếu còn dư, ít nhất một nhóm có số vật bằng hoặc lớn hơn thương cộng 1.',
+    example: 'Lớp có 38 bạn. Có thể mỗi tháng chỉ có nhiều nhất 3 bạn sinh nhật không?\n12 tháng, mỗi tháng nhiều nhất 3 bạn thì chỉ được 36 bạn. Hai bạn còn lại có thể sinh vào hai tháng khác nhau.\nVậy chắc chắn có tháng có ít nhất 4 bạn sinh nhật. Có thể có 2 tháng mỗi tháng 4 bạn, còn 10 tháng mỗi tháng 3 bạn.',
+    trap: 'Khi chia có dư, đừng cộng cả số dư vào thương. Những bạn còn lại có thể thuộc các tháng khác nhau. Nếu chia hết, chẳng hạn 36 bạn trong 12 tháng, mỗi tháng có thể có đúng 3 bạn.',
    },
   ],
   lifeQuestions: [
-   {place: 'home', q: 'Trong ngăn kéo có 6 chiếc tất trắng và 6 chiếc tất đen lẫn lộn (không phân biệt trái–phải). Mất điện tối om, em cần lấy ít nhất mấy chiếc để chắc chắn có 1 đôi cùng màu?'},
-   {place: 'home', q: 'Nhà em có bao nhiêu người? Nếu xét theo 7 thứ trong tuần (Thứ 2 → Chủ nhật), cần ít nhất mấy người để chắc chắn có 2 người sinh cùng một thứ?'},
-   {place: 'road', q: 'Nếu đi ngang qua 11 chiếc ô tô đỗ ven đường, chắc chắn có ít nhất 2 chiếc có chữ số tận cùng trên biển số giống hệt nhau — em giải thích cho ba mẹ vì sao.'},
-   {place: 'school', q: 'Lớp em có bao nhiêu học sinh? Dùng phép chia cho 12, em tính ngay tháng đông sinh nhật nhất chắc chắn có ít nhất mấy bạn?'},
-   {place: 'school', q: 'Trong một bài kiểm tra chỉ chấm điểm nguyên từ 0 đến 10 (11 mức điểm), lớp có 35 bạn thì chắc chắn có ít nhất mấy bạn bằng điểm nhau?'},
-   {place: 'school', q: 'Một trường tiểu học có 400 học sinh, vì sao chắc chắn có ít nhất 2 học sinh sinh cùng ngày cùng tháng (kể cả năm nhuận 366 ngày)?'},
+   {place: 'home', q: 'Ngăn kéo có 6 chiếc tất trắng và 6 chiếc tất đen. Tất nào cũng đi được cả hai chân. Không nhìn và không bỏ lại, em cần lấy ít nhất mấy chiếc để chắc chắn có một đôi cùng màu?'},
+   {place: 'home', q: 'Mỗi người sinh vào một trong bảy thứ của tuần. Một nhóm cần ít nhất bao nhiêu người để chắc chắn có hai người sinh cùng thứ?'},
+   {place: 'road', q: 'Em nhìn chữ số cuối trên biển số của 11 ô tô. Vì sao ít nhất hai xe có cùng chữ số cuối?'},
+   {place: 'school', q: 'Lớp có 32 bạn. Dù các bạn sinh vào tháng nào, có thể chắc chắn có ít nhất mấy bạn sinh cùng tháng? Giải thích vì sao.'},
+   {place: 'school', q: 'Cả 35 bạn đều làm bài kiểm tra. Cô chỉ cho điểm nguyên từ 0 đến 10, kể cả điểm 0 và điểm 10. Chắc chắn có ít nhất mấy bạn cùng điểm?'},
+   {place: 'school', q: 'Trường có 400 bạn. Vì sao có ít nhất hai bạn sinh cùng ngày, cùng tháng? Hãy tính cả ngày 29 tháng 2. Hai bạn có thể sinh khác năm.'},
   ],
  },
 
  'LOG-6-4': {
+  opening: 'Em bắt đầu ở số 5. Mỗi lượt em được cộng 2 hoặc trừ 2. Sau vài lượt, em có thể đến số 10 không? Em thử để ý xem số đang đứng là chẵn hay lẻ.',
   coreIdea: 'Hãy tìm một tính chất được giữ nguyên sau mỗi lần làm. Nếu đích đòi hỏi tính chất ấy thay đổi, em biết không thể tới đích.',
   svg: wrapSvg('Bất biến (Chẵn–lẻ · Tô màu bàn cờ) & Chiến lược trò chơi',
    '<rect x="30" y="64" width="350" height="156" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +
@@ -1132,6 +1105,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-5': {
+  opening: 'Hai số tự nhiên có tổng bằng 10. Em thử các cặp 1 và 9, 2 và 8, 3 và 7. Khi hai số gần nhau hơn, tích của chúng thay đổi thế nào? Tích lớn nhất là bao nhiêu?',
   coreIdea: 'Để tìm giá trị nhỏ nhất, hãy chỉ ra hai điều. Mọi kết quả đều lớn hơn hoặc bằng mức em nêu, và có ít nhất một cách đạt đúng mức đó.',
   svg: wrapSvg('Tư duy Cực trị rời rạc · Luôn đủ 2 bước: CHẶN + DẤU BẰNG',
    '<rect x="30" y="64" width="350" height="154" rx="14" fill="#edf5e3" stroke="#3c7954" stroke-width="2"/>' +

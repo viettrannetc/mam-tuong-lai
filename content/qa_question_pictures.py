@@ -62,6 +62,29 @@ READ = r"""async () => {
  check(!section.querySelector('.math-sketch').getClientRects().length,'spoiler in reader');
  let visible=false;while(!next.disabled){next.click();const fig=section.querySelector('.math-sketch');if(fig.getClientRects().length){check(section.querySelector('.reader-label').textContent.startsWith('Ví dụ'),'figure at wrong step');visible=true;}}
  check(visible,'missing reader figure');section.querySelector('[data-reading-start]').click();
+ for(const [key,kind,part] of [['G01T05-2','turn','Ví dụ'],['G01T06-0','bundles','Ví dụ'],['G01T04-2','flow','Ví dụ'],['LOG-6-3-1','card-pairs','Cách hiểu'],['LOG-6-3-1','card-example','Ví dụ'],['skill-2-12','buttons','Cách làm']]){
+  await go(key.startsWith('LOG')?'reasoning/6/3':`topic/${key.startsWith('skill')?'G02T04':key.slice(0,6)}/theory`);
+  const selector=`[data-reading="${key}"]`, reader=$(selector);check(reader,'missing reader '+key);
+  const host=reader.closest('details');host.open=true;
+  if(kind==='card-pairs'){
+   const original=host.querySelector('.lesson-body-block > [data-sketch=card-pairs]');
+   check(original?.nextElementSibling.matches('.theory-prose'),'drawing must precede explanation');
+   check(original.querySelector('svg').getAttribute('aria-label')==='Thẻ 8 đứng riêng vì không có thẻ 0. Thẻ 4 đứng riêng vì không có thẻ 4 thứ hai. Thẻ 1 ghép với thẻ 7. Thẻ 2 ghép với thẻ 6. Thẻ 3 ghép với thẻ 5','missing or duplicated card');
+  }
+  const art=reader.querySelector(`[data-sketch="${kind}"]`);check(art,'missing drawing '+key);
+  reader.querySelector('[data-reading-start]').click();const advance=reader.querySelector('[data-reading-next]');
+  let shown=false;
+  for(;;){
+   const label=reader.querySelector('.reader-label').textContent;
+   const visible=!!art.getClientRects().length;
+   check(visible===label.startsWith(part),`wrong art ${kind} at ${label}`);
+   check([...host.querySelectorAll('.math-sketch')].every(fig=>reader.contains(fig)||!fig.getClientRects().length),'original still visible');
+   if(visible&&!shown){measure(`${selector} [data-sketch="${kind}"]`);shown=true;}
+   if(advance.disabled)break;
+   advance.click();
+  }
+  check(shown,'no visible drawing '+key);reader.querySelector('[data-reading-start]').click();
+ }
  check(grades.size===12,'grade coverage');return {forms,reviewed,grades:[...grades].sort((a,b)=>a-b),kinds:[...kinds],overflow};
 }"""
 

@@ -14,6 +14,8 @@ import {englishCourse} from '../dist/english-data.js';
 const totals = {};
 const covered = new Set();
 const illustrated = [
+  [/^Hộp có \d+ viên bi đỏ, \d+ viên bi xanh và \d+ viên bi vàng\. Em nhắm mắt/, 'groups'],
+  [/^Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng\./, 'groups'],
   [/^Lan viết các số lẻ từ 1 vào bảng/, 'zigzag'],
   [/^Bốn ghế đặt quanh/, 'seats'],
   [/^Một người đi bộ từ A lên đỉnh dốc B/, 'hill'],
@@ -46,6 +48,20 @@ function inspectIllustration(q,stats){
   const s=q.prompt;
   assert.doesNotMatch(s+q.solution,/\d+[.,]\d{7,}/,q.id);
   if(q.grade<=5)assert.doesNotMatch(s,/(?:^|[\s(])[-−]\d+/u,q.id);
+  if(/^(?:Hộp có \d+ viên bi đỏ, \d+ viên bi xanh và \d+ viên bi vàng\. Em nhắm mắt|Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng\.)/u.test(s)){
+    const nums=s.match(/\d+/g).map(Number), target=nums.pop();
+    // Enumerate all possible draws up to the first guaranteed success.
+    let lastFailure=0;
+    function take(i,total){
+      if(i===nums.length){lastFailure=Math.max(lastFailure,total);return;}
+      for(let n=0;n<=nums[i] && n<target;n++)take(i+1,total+n);
+    }
+    take(0,0);
+    assert.ok(nums.some(n=>n>=target)&&answerCorrect(q,[String(lastFailure+1)]),q.id);
+    assert.equal(html.match(/<circle /gu).length,nums.reduce((a,b)=>a+b),q.id);
+    assert.equal(worked.match(/<circle /gu).length,lastFailure,q.id);
+    assert.ok(!html.includes('Nếu lấy thêm')&&worked.includes('Nếu lấy thêm'),q.id);
+  }
   let m;
   if((m=s.match(/^Lan có một số nhãn vở.*thêm (\d+) nhãn.*còn (\d+) nhãn/))){
     assert.ok(+m[2]>0&&answerCorrect(q,[String(2*(+m[1]+ +m[2]))]),q.id);

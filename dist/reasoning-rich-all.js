@@ -11,6 +11,7 @@ const wrapSvg = (title, body) => {
 
 export const REASONING_RICH_OTHER = {
  'LOG-1-0': {
+  opening: 'Em xếp một hạt đỏ, một hạt xanh, rồi lại một hạt đỏ, một hạt xanh. Nếu cứ xếp như thế, hạt tiếp theo màu gì?',
   coreIdea: 'Tìm một nhóm hình lặp lại. Đọc trọn nhóm, rồi đọc lại từ đầu nhóm ấy.',
   svg: wrapSvg('Đóng khung nhóm lặp ngắn nhất rồi đọc thêm vòng mới',
    '<rect x="30" y="64" width="740" height="142" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -113,6 +114,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-1-1': {
+  opening: 'Em có 7 hạt. Em nhìn thấy 5 hạt trên bàn. Các hạt còn lại ở trong tay bạn. Bạn đang giữ mấy hạt?',
   coreIdea: 'Em biết có tất cả bao nhiêu viên bi. Đếm thêm từ số viên nhìn thấy để tìm số viên bị che.',
   svg: wrapSvg('Biết Tổng và Phần nhìn thấy → Suy ra Phần bị che',
    '<rect x="30" y="64" width="740" height="156" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -207,6 +209,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-2-0': {
+  opening: 'Mai cho em 3 nhãn dán rồi còn 8 chiếc. Để biết lúc đầu Mai có mấy chiếc, em thử trả lại 3 chiếc cho Mai.',
   coreIdea: 'Muốn tìm số ban đầu, em làm ngược việc cuối cùng trước. Đã thêm thì bớt đi. Đã bớt thì thêm lại.',
   svg: wrapSvg('Tua ngược băng phim từ cuối về đầu: + đổi −, − đổi +',
    '<rect x="30" y="64" width="740" height="148" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -303,6 +306,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-2-1': {
+  opening: 'Búp bê có áo đỏ, áo xanh và hai chiếc mũ, một trắng, một vàng. Giữ nguyên áo đỏ, em thử lần lượt từng chiếc mũ. Sau đó em đổi sang áo nào?',
   coreIdea: 'Giữ nguyên một chiếc áo và lần lượt ghép với từng chiếc quần. Xong rồi mới đổi áo.',
   svg: wrapSvg('Khóa từng lựa chọn nhóm đầu → Nối nhánh sang nhóm sau',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -403,6 +407,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-3-0': {
+  opening: 'Em xếp 3 hàng gạch, mỗi hàng có 4 viên. Nhấc ra 2 viên ở giữa để trồng cây. Nếu đếm cả 3 hàng rồi trừ chỗ trống, em còn mấy viên?',
   coreIdea: 'Khi một hình bị khuyết, em có thể đếm cả khung rồi trừ đi phần thiếu.',
   svg: wrapSvg('Hai chiến thuật đếm nhanh: Cắt mảng rời & Bù trừ lỗ khuyết',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -512,6 +517,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-3-1': {
+  opening: 'Một túi có 3 thẻ. Mỗi thẻ ghi 1 hoặc 2 điểm. Nếu cả túi được 5 điểm thì có mấy thẻ ghi 2 điểm?',
   coreIdea: 'Thay đổi từng lựa chọn theo thứ tự. Chỉ giữ cách nào đúng cả số đồng lẫn tổng điểm.',
   svg: wrapSvg('Chạy thử theo thứ tự → Lọc đúng khả năng thỏa điều kiện',
    '<rect x="30" y="64" width="365" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -610,6 +616,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-0': {
+  opening: 'Em nghĩ ra một số, nhân đôi rồi bớt 6 thì được 20. Ngay trước khi bớt 6, em có số nào? Bây giờ em thử đi ngược thêm một bước.',
   coreIdea: 'Ghi kết quả cuối. Lần lượt làm ngược từng phép tính để trở về số ban đầu.',
   svg: wrapSvg('Sơ đồ xuôi – ngược 2 dạng chuẩn: Phép tính & Phân số',
    '<rect x="30" y="64" width="740" height="146" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -707,6 +714,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-1': {
+  opening: 'Ghép hai hình vuông bằng nhau dọc một cạnh. Em dùng ngón tay đi quanh mép ngoài. Em có đi qua cạnh chung ở giữa không?',
   coreIdea: 'Diện tích đo phần được phủ. Chu vi chỉ đo đường bao bên ngoài. Khi ghép hai hình sát nhau, cạnh chung nằm bên trong.',
   svg: wrapSvg('Ghép hình: Diện tích cộng thẳng, Chu vi phải trừ cạnh ẩn!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -806,6 +814,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-2': {
+  opening: 'Xếp một hình vuông bằng 4 que. Xếp thêm hình vuông thứ hai sát cạnh hình đầu để dùng chung một que. Em phải lấy thêm mấy que?',
   coreIdea: 'Đếm riêng hình đầu. Sau đó tìm xem mỗi lần nối thêm một hình cần thêm bao nhiêu que.',
   svg: wrapSvg('Tách “Hình 1” + “Phần thêm mới mỗi bước” → Công thức tức thì',
    '<rect x="30" y="64" width="740" height="150" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -908,6 +917,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-3': {
+  opening: 'Em dùng các thẻ 1, 2, 3 để ghép số có hai chữ số khác nhau. Giữ thẻ 1 ở hàng chục, em có thể đặt thẻ nào ở hàng đơn vị?',
   coreIdea: 'Đếm các số theo từng nhóm có cùng chữ số hàng chục. Trong mỗi nhóm, thử hết các chữ số hàng đơn vị được phép dùng.',
   svg: wrapSvg('Khóa 1 vị trí quan trọng trước → Tách trường hợp rời nhau rồi cộng',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1005,6 +1015,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-4': {
+  opening: 'Em tìm một số trong các số 12, 15, 18. Số ấy chẵn và chia hết cho 4. Chỉ riêng điều kiện chẵn đã giúp em loại được số nào?',
   coreIdea: 'Ghi các số có thể chọn. Sau mỗi điều kiện, gạch đi những số không phù hợp.',
   svg: wrapSvg('Kỹ thuật thám tử lớp 4: Phễu lọc số & Trục thứ tự',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1106,6 +1117,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-5': {
+  opening: 'Lan cho bạn một nửa số thẻ, rồi cho thêm 2 thẻ và còn 6 thẻ. Ngay trước khi cho thêm 2 thẻ, Lan còn bao nhiêu thẻ?',
   coreIdea: 'Sau mỗi lần cho thẻ, số thẻ còn lại thay đổi. Hãy ghi riêng số thẻ trước và sau từng lần cho.',
   svg: wrapSvg('Suy ngược đa chặng kiểu Ams & Archimedes (Tách từng lượt!)',
    '<rect x="30" y="64" width="740" height="108" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1203,6 +1215,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-4-6': {
+  opening: 'Dùng các thẻ 0, 3, 5 và 8 để lập số chẵn có hai chữ số khác nhau. Em có thể đặt những thẻ nào ở hàng đơn vị? Nếu chọn 8 thì hàng chục có được là 0 không?',
   coreIdea: 'Muốn lập số chẵn, em chọn chữ số hàng đơn vị trước. Nhớ rằng hàng chục của số có hai chữ số phải khác 0.',
   svg: wrapSvg('Chọn chữ số nào trước để đếm đủ các trường hợp?',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1306,6 +1319,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-7-0': {
+  opening: 'Hai quyển vở giá 12 000 đồng, ba quyển cùng loại giá 18 000 đồng. Tính giá một quyển trong mỗi lần mua. Hai kết quả cho em biết điều gì?',
   coreIdea: 'Kiểm tra xem khi một đại lượng thay đổi, thương hay tích của hai đại lượng được giữ nguyên. Hãy đọc điều kiện về giá, quãng đường và phí cố định trước.',
   svg: wrapSvg('Nhận diện 3 quan hệ: Tỉ lệ thuận · Tỉ lệ nghịch · Có phí cố định',
    '<rect x="28" y="64" width="238" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1411,6 +1425,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-7-1': {
+  opening: 'Ba bạn có trung bình 8 viên bi mỗi người. Hai bạn đầu có 6 và 9 viên. Muốn tìm số bi của bạn thứ ba, trước hết em cần biết cả ba có bao nhiêu viên.',
   coreIdea: 'Số trung bình cho biết nếu chia đều thì mỗi lượt nhận bao nhiêu. Nhân số trung bình với số lượt để tìm tổng.',
   svg: wrapSvg('Đổi Trung bình → Tổng & Cân bằng phần thừa–thiếu quanh mốc TB',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1511,6 +1526,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-8-0': {
+  opening: 'Một cuốn vở và một cây bút giá 17 000 đồng. Vở đắt hơn bút 3 000 đồng. Nếu gọi giá bút là x đồng, em viết giá vở theo x thế nào?',
   coreIdea: 'Gọi lượng chưa biết là x. Viết hai cách diễn tả cùng một lượng rồi đặt dấu bằng giữa hai biểu thức.',
   svg: wrapSvg('Dịch bài toán thực tế thành phương trình: 2 biểu thức = 1 đại lượng',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1610,6 +1626,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-8-1': {
+  opening: 'Em muốn so sánh x² + 1 với 2x mà chưa biết x. Lấy biểu thức đầu trừ biểu thức sau, em có viết được hiệu thành một bình phương không?',
   coreIdea: 'Muốn so sánh hai biểu thức, hãy lấy biểu thức thứ nhất trừ biểu thức thứ hai rồi xét dấu của hiệu.',
   svg: wrapSvg('Xét hiệu A − B để so sánh tổng quát & tìm cực trị bằng bình phương',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1711,6 +1728,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-9-0': {
+  opening: 'Hai số có tổng là 12. Các cặp (5, 7) và (4, 8) đều phù hợp. Nếu số thứ hai còn phải gấp đôi số thứ nhất thì cặp nào thỏa cả hai điều kiện?',
   coreIdea: 'Dùng một phương trình cho số vé và một phương trình cho số tiền. Cặp số cần tìm phải thỏa cả hai.',
   svg: wrapSvg('Giao hai điều kiện bằng Hệ phương trình: 2 ẩn ↔ 2 ràng buộc độc lập',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1809,6 +1827,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-9-1': {
+  opening: 'Từ phương trình √x = x − 2, em bình phương hai vế và tìm được x = 1 hoặc x = 4. Thử lại từng số trong phương trình ban đầu. Có số nào phải bỏ đi không?',
   coreIdea: 'Khi hai vế bằng nhau, bình phương của chúng bằng nhau. Chiều ngược lại cần kiểm tra dấu vì hai số đối nhau cũng có cùng bình phương.',
   svg: wrapSvg('Bẫy nghiệm ngoại lai khi bình phương / bỏ mẫu: ĐK trước → Thử lại sau!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -1909,6 +1928,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-10-0': {
+  opening: 'Em tung hai đồng xu và muốn có ít nhất một mặt ngửa. Trường hợp duy nhất không đạt yêu cầu là gì? Em thử đếm trường hợp ấy trước.',
   coreIdea: 'Khi đề hỏi “ít nhất một”, có thể đếm tất cả rồi trừ đi những trường hợp không có lần nào.',
   svg: wrapSvg('Đếm bằng cách lấy tổng số trường hợp trừ số trường hợp bị loại',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -2010,6 +2030,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-10-1': {
+  opening: 'Trên đoạn từ 0 đến 4, em muốn tìm giá trị nhỏ nhất của (x − 5)². Số nào trong đoạn này gần 5 nhất? Em có được chọn x = 5 không?',
   coreIdea: 'Khi tìm giá trị lớn nhất hoặc nhỏ nhất trên một đoạn, hãy kiểm tra đỉnh parabol có nằm trong đoạn hay không rồi xét cả hai đầu đoạn.',
   svg: wrapSvg('Tìm cực trị bậc hai trên miền [p, q]: Luôn kiểm đỉnh h có ∈ [p, q]!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -2113,6 +2134,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-11-0': {
+  opening: 'Em so sánh hai dãy 2, 5, 8, 11 và 2, 6, 18, 54. Dãy nào lặp lại cùng một phép cộng? Dãy nào lặp lại cùng một phép nhân?',
   coreIdea: 'So sánh từng cặp số hạng liên tiếp. Cấp số cộng có hiệu cố định. Với các số hạng khác 0, cấp số nhân có tỉ số cố định.',
   svg: wrapSvg('Nhận diện 3 quy luật chuyển bước: Cộng đều · Nhân đều · Hỗn hợp',
    '<rect x="28" y="64" width="238" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -2219,6 +2241,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-11-1': {
+  opening: 'Một túi có hai bi đỏ và một bi xanh. Em rút hai lần, mỗi lần một viên và không bỏ lại. Nếu lần đầu rút được bi xanh, lần sau em còn có thể rút màu gì?',
   coreIdea: 'Một đường đi trên sơ đồ cây mô tả một chuỗi kết quả. Nhân các xác suất có điều kiện dọc đường đi, rồi cộng các đường phù hợp và không trùng nhau.',
   svg: wrapSvg('Sơ đồ cây xác suất: Dọc một nhánh → NHÂN · Nhiều nhánh rời → CỘNG',
    '<rect x="30" y="64" width="435" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -2327,6 +2350,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-12-0': {
+  opening: 'Một xưởng làm tối đa 50 sản phẩm mỗi ngày. Giả sử lợi nhuận tăng dần đến mức 54 sản phẩm rồi mới giảm. Xưởng có thể làm 54 sản phẩm trong một ngày không? Sản xuất bao nhiêu thì có lợi nhất trong giới hạn của xưởng?',
   coreIdea: 'Từ kích thước thật, xác định miền giá trị có thể dùng. Sau đó tìm điểm đạo hàm bằng 0, điểm đạo hàm không tồn tại và xét cả biên của miền.',
   svg: wrapSvg('Tối ưu bằng đạo hàm có ràng buộc: Miền khả thi → Điểm dừng & Biên',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +
@@ -2431,6 +2455,7 @@ export const REASONING_RICH_OTHER = {
  },
 
  'LOG-12-1': {
+  opening: 'Một lớp có 30 bạn. Trong 12 bạn đi xe đạp có 5 bạn đeo kính. Nếu đã biết bạn được chọn đi xe đạp, em tính tỉ lệ đeo kính trong nhóm 12 hay nhóm 30?',
   coreIdea: 'Khi đề cho biết một điều đã xảy ra, hãy giới hạn việc đếm trong nhóm thỏa thông tin ấy. Trong nhóm đó, đếm tiếp các trường hợp cần tìm.',
   svg: wrapSvg('Đổi góc nhìn với Xác suất có điều kiện & Bayes: Thu hẹp mẫu số!',
    '<rect x="30" y="64" width="355" height="316" rx="14" fill="#edf5e3" stroke="#477659" stroke-width="2"/>' +

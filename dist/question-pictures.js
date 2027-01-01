@@ -185,7 +185,71 @@ function geometryExample(key){
  default:return '';
  }
 }
+export function skillPicture(id){
+ if(id!=='skill-2-12')return '';
+ const buttons=range(3).map(j=>label(48,33+j*45,`Hàng ${j+1}`)+range(4).map(i=>{
+  const x=110+i*53,y=28+j*45;
+  return `<circle cx="${x}" cy="${y}" r="16" fill="#ffd995"/><path d="M${x-4} ${y}h8" stroke-width="5" stroke-linecap="round"/>`;
+ }).join('')).join('');
+ return figure('buttons',drawing('Ba hàng cúc áo, mỗi hàng bốn chiếc.',buttons,146),'Đếm theo hàng để tìm tổng số cúc. Sau đó che hai hàng dưới để xem một hàng có mấy chiếc.');
+}
+
+// A fresh self-check uses its own initial state. Never copy the worked diagram.
+export function checkPicture(id){
+ if(id==='G01T07'){
+  const tray = '<rect x="6" y="33" width="165" height="70" rx="9"/>' + range(10).map(i=>
+   `<ellipse cx="${25+i%5*32}" cy="${52+Math.floor(i/5)*32}" rx="11" ry="13" ${i<9?'fill="white"':'fill="none" stroke-dasharray="3 3"'}/>`).join('');
+  const table=range(5).map(i=>`<ellipse cx="${211+i%3*34}" cy="${52+Math.floor(i/3)*32}" rx="11" ry="13" fill="#ffcf60"/>`).join('');
+  return drawing('Khay mới có 10 ô. Trong khay đã có 9 quả trứng. Trên bàn có 5 quả.',label(88,22,'Trong khay')+label(244,22,'Trên bàn')+tray+table,112);
+ }
+ if(id==='G01T04')return drawing('Đĩa mới có 10 quả nho. Chưa lấy quả nào.',range(10).map(i=>`<circle cx="${20+i*30}" cy="25" r="11" fill="#8ec884"/>`).join(''),50);
+ if(id==='G01T03')return drawing('Bảy chấm xanh và hai chấm vàng.',range(9).map(i=>`<circle cx="${19+i*32+(i>=7?13:0)}" cy="25" r="11" fill="${i>=7?'#ffcf60':'#207452'}"/>`).join(''),50);
+ if(id==='LOG-6-3')return drawing('Hộp mới có 5 viên đỏ và 5 viên xanh.',[0,1].map(j=>label(36,31+41*j,j?'Xanh':'Đỏ')+range(5).map(i=>`<circle cx="${89+45*i}" cy="${26+j*41}" r="13" fill="${j?'#2567b1':'#c3363c'}"/>`).join('')).join(''),92);
+ return '';
+}
+
+// Keep the teaching diagram separate from the later worked example.
+export function conceptPicture(id,i){
+ if(id!=='LOG-6-3'||i!==1)return '';
+ const rows=[[8],[4],[1,7],[2,6],[3,5]];
+ const cards=rows.map((row,j)=>{
+  const y=13+j*43;
+  return `<rect x="5" y="${y}" width="300" height="39" rx="8" fill="${row.length===2?'#edf7f2':'#fff6e4'}" stroke="none"/>`+
+   label(33,y+25,row.length===1?'Riêng':'Đôi')+row.map((n,k)=>`<rect x="${66+39*k}" y="${y+4}" width="33" height="31" rx="5" fill="#fff"/>`+label(82+39*k,y+25,n)).join('')+
+   label(222,y+25,row.length===2?`${row[0]} + ${row[1]} = 8`:row[0]===8?'Thiếu thẻ 0':'Thiếu thẻ 4 thứ hai');
+ }).join('');
+ const description=rows.map((row,j)=>row.length===1?(row[0]===8?'Thẻ 8 đứng riêng vì không có thẻ 0':'Thẻ 4 đứng riêng vì không có thẻ 4 thứ hai'):`Thẻ ${row[0]} ghép với thẻ ${row[1]}`).join('. ');
+ return figure('card-pairs',drawing(description,cards,230),'Mỗi số từ 1 đến 8 chỉ có trên một thẻ. Để ghép một đôi, em phải dùng hai thẻ khác nhau. Vì sao thẻ 8 và thẻ 4 đều phải đứng riêng?');
+}
 export function lessonPicture(id,i){
+ if(id==='G01T05'&&i===2){
+  const square=(x,angle)=>`<g transform="translate(${x} 68) rotate(${angle})"><rect x="-38" y="-38" width="76" height="76"/>`+
+   range(4).map(k=>`<path d="M-38 -27h11v-11" fill="none" transform="rotate(${k*90})"/>`).join('')+
+   `<circle cx="-38" cy="-38" r="5" fill="#bd492f" stroke="#fff"/></g>`;
+  return figure('turn',drawing('Cùng một hình vuông trước và sau khi xoay. Góc có chấm đỏ từ bên trái lên phía trên.',square(68,0)+square(242,45)+path('M129 68h50m-11 -10l11 10 -11 10')+label(68,144,'Lúc đầu')+label(242,144,'Sau khi xoay'),155),'Tìm góc có chấm đỏ ở cả hai hình. Xoay tờ giấy không làm dài thêm cạnh nào. Bốn góc vẫn vuông.');
+ }
+ if(id==='G01T06'&&i===0){
+  const sticks=(x,y,n)=>range(n).map(k=>`<path d="M${x+k*3} ${y}v32" stroke-linecap="round"/>`).join('');
+  const row=(y,tens,ones)=>label(24,y+21,10*tens+ones)+range(tens).map(j=>sticks(54+42*j,y,10)+`<rect x="${51+42*j}" y="${y+12}" width="33" height="8" rx="2" fill="#f5bc4c"/>`).join('')+range(ones).map(j=>sticks(239+j*16,y,1)).join('');
+  return figure('bundles',drawing('14 gồm một bó và bốn que rời. 41 gồm bốn bó và một que rời.',label(129,22,'Bó chục')+label(264,22,'Que rời')+path('M220 3v126M8 78h293')+row(34,1,4)+row(90,4,1),134),'Mỗi bó có 10 que. Chỉ vào các bó trước rồi đến các que rời. Em thấy 14 và 41 khác nhau ở đâu?');
+ }
+ if(id==='G01T04'&&i===2)return flow(['Có 10 que','Cho 4, còn 6','Nhận lại 2, có 8'],'Bạn trả lại que nên em thêm 2 vào số que đang cầm.');
+ if(id==='LOG-6-3'){
+  if(i===0)return colourGroups([4,4,2],['Đỏ','Xanh','Tím'],'Một chấm là một chiếc bút đã lấy. Cả 2 bút tím đã được lấy ra.');
+  if(i===1){
+   const rows=[[5],[1,4],[2,3]];
+   const columns=rows.map((row,j)=>row.map((n,k)=>{
+    const x=66+k*166,y=37+j*40;
+    return `<rect x="${x-22}" y="${y}" width="44" height="32" rx="6" fill="${k?'white':'#ffe6ac'}"/>`+label(x,y+22,n);
+   }).join('')).join('');
+   return figure('card-example',drawing('Đã lấy thẻ 5, 1 và 2. Còn thẻ 4 cùng hàng với 1 và thẻ 3 cùng hàng với 2.',label(66,22,'Đã lấy')+label(232,22,'Còn lại')+path('M150 5V156M92 93H206M92 133H206')+columns,158),'Mỗi hàng đã lấy một thẻ. Thẻ 5 đứng riêng. Thẻ 4 còn lại ghép với 1, thẻ 3 ghép với 2. Lấy thêm thẻ nào cũng được một đôi có tổng bằng 5.');
+  }
+  if(i===2)return figure('groups',drawing('Hai tháng mỗi tháng 4 bạn, mười tháng mỗi tháng 3 bạn.',range(12).map(n=>{
+   const x=28+50*(n%6),y=10+84*Math.floor(n/6);
+   return `<rect x="${x-21}" y="${y}" width="42" height="43" rx="8"/>`+range(n<2?4:3).map(k=>`<circle cx="${x-9+18*(k%2)}" cy="${y+12+18*Math.floor(k/2)}" r="5" fill="#206749"/>`).join('')+label(x,y+62,'T'+(n+1));
+  }).join(''),164),'Mỗi chấm là một bạn. T1 là tháng 1. Đây là một cách xếp đủ 38 bạn mà không có tháng nào tới 5 bạn.');
+ }
+
  if(id==='EN02T05'&&i===1){
   const faces=[30,40,45].map((minute,i)=>{
    const x=52+103*i;
@@ -238,6 +302,21 @@ function splitRows(data,caption){
  return figure('groups',data.map(([a,b])=>`<div class="sketch-row"><b>${a}</b><span>${b}</span></div>`).join(''),caption);
 }
 function numberBoxes(n){return flow(range(n).map(i=>`Vị trí ${i+1}<br>0 hoặc 1`),'Đọc theo thứ tự từ trái sang phải. Chữ số đầu tiên có thể là 0.');}
+function colourGroups(counts,names,caption){
+ const rows=counts.map((n,i)=>{
+  const y=23+42*i,white=names[i]==='Trắng';
+  const fill=white?'#fff':names[i]==='Tím'?'#8657bc':colors[i][1];
+  const step=n===10?24:27;
+  return label(31,y+5,names[i])+range(n).map(j=>`<circle cx="${76+step*j}" cy="${y}" r="10" fill="${fill}" stroke="${white?'#435d58':'none'}"/>`).join('');
+ }).join('');
+ return figure('groups',drawing(counts.map((n,i)=>names[i]+' '+n).join(', '),rows,42*counts.length+4),caption);
+}
+function marbleBox(counts,goal,worked){
+ const names=['Đỏ','Xanh','Vàng','Trắng'].slice(0,counts.length);
+ return colourGroups(worked?counts.map(()=>goal-1):counts,names,worked?
+  `Có thể lấy mỗi màu ${goal-1} viên mà chưa màu nào đủ ${goal} viên. Nếu lấy thêm một viên, hàng nào sẽ dài ra?`:
+  'Mỗi chấm là một viên bi. Hình cho biết số bi từng màu trước khi em lấy.');
+}
 function logic(id,worked){
  switch(id){
   case 'LOG-1-0-0':return flow(['●','▲','●','▲','?'],'Đọc lần lượt từng hình rồi tìm hình bị thiếu.');
@@ -286,6 +365,8 @@ function logic(id,worked){
   case 'LOG-6-0-1':return clocks('phút',[['A',0,6],['B',0,8]],worked?24:12,worked,'Lúc cả hai máy cùng phát là phút 0.');
   case 'LOG-6-0-2':return clocks('phút',[['A',0,4],['B',0,10]],worked?60:12,worked,'Số 0 là lúc bắt đầu. Chỉ đếm từ phút 1 đến hết phút 60.');
   case 'LOG-6-0-3':return clocks('phút',[['A',2,6],['B',5,9]],worked?14:8,worked,'Mỗi số là một lần xe đến. Hai tuyến bắt đầu ở hai phút khác nhau.');
+  case 'LOG-6-3-1':return colourGroups(worked?[3,3,3]:[8,6,5],['Đỏ','Xanh','Vàng'],worked?'Đây là một cách bốc 9 viên. Viên tiếp theo vào hàng nào thì hàng đó đủ 4 viên.':'Đây là toàn bộ số bi trong hộp trước khi bốc. Mỗi chấm là một viên bi.');
+  case 'LOG-6-3-4':return colourGroups(worked?[4,4,4]:[7,9,4],['Đỏ','Xanh','Tím'],worked?'Nếu đã lấy 4 chiếc mỗi màu thì bút tím đã hết.':'Mỗi chấm ứng với một chiếc bút trong hộp trước khi lấy.');
   case 'LOG-6-0-4':return stamps(3,5,worked?16:7,worked);
   case 'LOG-6-0-5':return clocks('ngày',[['An',1,4],['Bình',3,6]],worked?9:5,worked,'Mỗi số là một ngày trực. An bắt đầu ở ngày 1, Bình ở ngày 3.');
   case 'LOG-7-0-3':return flow(['3 thợ','Sau 2 giờ','Thêm 3 thợ','Xong việc'],'Công việc đã bắt đầu trước khi nhóm sau đến.');
@@ -402,6 +483,10 @@ export function questionPicture(q,worked=false){
  if(q.reasoning)return logic(q.id,worked);
  const s=q.prompt||'';
  let m;
+ if(q.mathBankExam){
+  if((m=s.match(/^Hộp có (10|[5-9]) viên bi đỏ, (10|[5-9]) viên bi xanh và (10|[5-9]) viên bi vàng\.[\s\S]*em cũng có ([3-5]) viên cùng màu\?$/u)))return marbleBox(m.slice(1,4).map(Number),+m[4],worked);
+  if((m=s.match(/^Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng\.[\s\S]*chắc chắn có ([3-5]) viên cùng màu,/u)))return marbleBox([10,10,10,10],+m[1],worked);
+ }
  if((m=s.match(/^Có (\d{1,2}) chấm xanh và (\d{1,2}) chấm vàng\./))&& +m[1]+ +m[2]<=12){
   return splitRows([['Xanh','🔵 '.repeat(+m[1])],['Vàng','🟡 '.repeat(+m[2])]],'Mỗi chấm được đếm một lần.');
  }

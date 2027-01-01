@@ -64,7 +64,7 @@ Giữ nhiệm vụ `ADV-G5-RAIN`, 5 ID cũ và thứ tự chủ đề. Mở truy
 
 #### 5.1.1 Chia bánh mang về — G05T01 — `g5-pizza`
 
-- **Thoại:** Bình: “Mình mang bánh cho các bạn nếm thử. Cậu giúp tớ chia sao cho vừa đủ nhé!”
+- **Thoại:** Bình: “Mình cần mang ba phần tư chiếc bánh đến hội chợ. Bánh đã cắt thành từng lát bằng nhau. Cậu chọn giúp mình những lát cần mang đi nhé!”
 - **Thao tác:** Bấm từng lát bánh, vùng đã chọn sáng lên và hiện n/8; có thể gỡ từng lát. Bước nối tiếp đặt cùng lượng trên thanh chia 4 phần để thấy hai cách chia biểu diễn cùng lượng.
 - **Phản hồi:** Chưa đủ thì hộp còn vùng nét đứt; thừa thì phần vượt mức có viền và nhãn “thừa”, không bật đáp án. Đúng thì hộp bánh đóng lại, vào giỏ đồ.
 - **G1/G2:** “So lượng bánh, đừng chỉ so số lát.” / “Một phần tư tương ứng mấy phần tám?”
@@ -206,7 +206,7 @@ Giữ nhiệm vụ `ADV-G6-LIBRARY` và các ID Pilot. Mở truyện: **Bình:**
 
 #### 6.1.1 Thang máy tìm chìa — G06T06 — `g6-elevator`
 
-- **Thoại:** Bình: “Chìa khóa nằm ở tầng trên, còn kho bản đồ ở dưới. Mình phải ghé lấy chìa trước đấy!”
+- **Thoại:** Bình: “Mình đang ở dưới tầng trệt. Trước tiên phải đi lên lấy chìa khóa. Có chìa rồi, mình mới xuống mở kho bản đồ được.”
 - **Thao tác:** Giữ mô hình thang máy và nút lên/xuống; vẽ mũi tên phép tính theo mỗi lượt. Sau hai điểm đến, sắp 3 gói pin, mỗi gói ghi biến thiên −2 đơn vị năng lượng, vào máy để thấy phép nhân số nguyên.
 - **Phản hồi:** Chưa lấy chìa thì cửa kho chưa nhận; sai tầng thì hiện hướng và số tầng lệch. Gói pin giảm được vẽ trên trục năng lượng, không gọi khối lượng âm.
 - **G1/G2:** “Lên là tăng, xuống là giảm.” / “−3 + 7, rồi lấy kết quả trừ 9; ba lần −2 là 3 × (−2).”

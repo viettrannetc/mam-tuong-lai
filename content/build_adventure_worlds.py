@@ -33,7 +33,7 @@ def add(g, number, title, prompt, kind, fields, solution, hint, *, dialogue, gui
 
 # Grade 1: the story starts with visible objects rather than text-heavy equations.
 add(1,1,'Bảy hạt giống thất lạc','Có 7 hạt trên cỏ. Em bấm vào từng hạt để nhặt hết vào giỏ nhé.', 'count', [],'Đếm mỗi hạt đúng một lần: có 7 hạt. Số cuối cùng khi đếm cho biết tổng số hạt.','Hạt đã nhặt có dấu kiểm; đừng đếm lại.',count=7,total=7,
-    dialogue='Mướp ơi, đừng lấy chân khều hạt nữa!',
+    dialogue='Mướp ơi, ngồi yên nào! Tớ nhặt đến đâu, cậu lại khều hạt lăn đi đến đấy.',
     guide='Nhìn lại cả chiếc giỏ và bãi cỏ. Nếu trên cỏ còn hạt, hãy nhặt nốt nhé.',
     after='An đem giỏ hạt đến chỗ hai luống hoa.')
 add(1,2,'Hai luống hoa','Luống của An có 7 bông. Luống của Bình có 5 bông. Em chọn dấu <, > hoặc = giữa 7 và 5.','compare',[N('Dấu so sánh',1,'sign(7-5)',lo=-1,hi=1,labels={-1:'<',0:'=',1:'>'})],'Ghép 5 cặp, luống An còn thừa 2 bông nên 7 > 5.','Ghép một bông bên này với một bông bên kia.',a=7,b=5,
@@ -80,7 +80,7 @@ add(1,12,'Hẹn nhau tưới cây','Bây giờ là 7 giờ sáng. Sau 2 giờ n�
 
 # Grade 2: delivery train, units, groups, and return change.
 add(2,1,'Mã toa 306','Toa của Bình mang số 306. Em điền chữ số hàng trăm, hàng chục và hàng đơn vị.','digits',[field('a','Trăm',3,'floor(306/100)',hi=9),field('b','Chục',0,'Mod(floor(306/10),10)',hi=9),field('c','Đơn vị',6,'Mod(306,10)',hi=9)],'Đọc 306 là ba trăm linh sáu. Số này có 3 trăm, 0 chục và 6 đơn vị. Viết cả số 0 ở giữa để giữ đúng hàng cho chữ số 3.','Đừng bỏ số 0 giữa.',target=306,
-    dialogue='Nước làm nhòe mất một chữ số trên biển toa rồi!',
+    dialogue='Số toa trong sổ bị nhòe rồi. May quá, tớ vẫn đọc được số trên thành toa!',
     guide='Số này có 3 trăm, không có chục nào và còn 6 đơn vị.',
     after='Nếp tìm đúng toa khi xe hàng vừa tới.')
 add(2,2,'Hai toa hàng gặp nhau','Trên tàu có 47 thùng quà. Bình chuyển thêm 28 thùng lên tàu. Bây giờ tàu có bao nhiêu thùng?','place',[field('a','Chục',7,'floor((47+28)/10)',hi=9),field('b','Đơn vị',5,'Mod(47+28,10)',hi=9)],'7 + 8 = 15: ghi 5 đơn vị, nhớ 1 chục; 4 + 2 + 1 = 7 chục. Tổng 75.','Nhớ cộng chục vừa đổi.',target=75,source='47 + 28',base=10,
@@ -134,8 +134,8 @@ add(2,14,'Hộp thẻ một màu','Hộp chỉ có 5 thẻ đỏ. Nếu rút m�
     guide='Muốn rút được thẻ xanh thì trong hộp phải có gì?')
 
 # Grade 3: travelling post office and field camp.
-add(3,1,'Cột mốc 34.567','Làm tròn 34.567 đến hàng nghìn. Em nhập số nghìn của kết quả để in lên biển.','digits',[N('Số nghìn trên biển',35,'floor((34567+500)/1000)',hi=60)],'Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Ô hỏi số nghìn nên em nhập 35.','Xem hàng trăm, không làm tròn từng chữ số.',target=35000,source='34.567 → hàng nghìn',multiplier=1000,
-    dialogue='Biển chỉ đường chỉ đủ chỗ ghi số nghìn thôi.',
+add(3,1,'Đường đến trại dài bao xa?','Làm tròn quãng đường 34.567 m đến hàng nghìn mét. Biết 1.000 m bằng 1 km, em điền bao nhiêu ki-lô-mét lên biển?','digits',[N('Khoảng cách trên biển (km)',35,'floor((34567+500)/1000)',hi=60)],'Trong 34.567, chữ số hàng trăm là 5 nên ta tăng số nghìn từ 34 lên 35. Kết quả làm tròn là 35.000. Vì 35.000 m bằng 35 km nên em nhập 35.','Xem hàng trăm, không làm tròn từng chữ số.',target=35000,source='34.567 → hàng nghìn',multiplier=1000,
+    dialogue='Từ đây đến trại còn 34.567 mét. Trên biển chỉ đường, người ta ghi khoảng cách theo ki-lô-mét, không ghi lẻ từng mét.',
     guide='Nếu chữ số hàng trăm từ 5 trở lên, em thêm 1 vào số nghìn.',
     after='Nhìn thấy biển, đoàn xe chở hàng rẽ vào bến.')
 add(3,2,'Bảy xe tám kiện','Có 7 xe chở hàng. Mỗi xe chở 8 kiện. Cả đoàn chở bao nhiêu kiện hàng?','groups',[N('Kiện hàng',56,'7*8')],'Mỗi xe có 8 kiện. Tính 5 kiện mỗi xe trước được 7 × 5 = 35 kiện. Còn 3 kiện mỗi xe, tức 7 × 3 = 21 kiện. Tất cả là 35 + 21 = 56 kiện.','Chia phép nhân thành phần quen thuộc.',groups=7,each=8,
@@ -190,7 +190,7 @@ add(3,14,'Ba nhóm thu gom','Ba nhóm lần lượt thu được 8, 10 và 12 ch
 
 # Grade 4: five chapters, covering all 22 original M01..M22 topics.
 add(4,1,'Đóng thùng có dư','Có 58 món đồ. Mỗi thùng đầy chứa 7 món. Xếp được bao nhiêu thùng đầy và còn dư mấy món?','division',[field('q','Thùng đầy',8,'floor(58/7)'),field('r','Vật dư',2,'Mod(58,7)',hi=6)],'Tám thùng đầy chứa 8 × 7 = 56 món. Còn 58 − 56 = 2 món, chưa đủ xếp đầy thùng thứ chín. Vậy có 8 thùng đầy và dư 2 món.','Số dư không được lớn hơn hoặc bằng số chia.',total=58,divisor=7,
-    dialogue='Tớ muốn biết còn món nào chưa đủ một thùng.',
+    dialogue='Mỗi thùng phải có đủ 7 món đồ mới được đóng nắp. Tớ cần biết có mấy thùng đóng được nắp và mấy món còn ở ngoài.',
     guide='Chia 58 cho 7. Kiểm tra bằng cách nhân số thùng đầy với 7 rồi cộng số dư.',
     after='Nếp đánh dấu thùng cuối rồi đọc mã kho.')
 add(4,2,'Mã kho một triệu','Trong mã kho 1.234.567, chữ số 3 có giá trị bao nhiêu?','digits',[N('Giá trị chữ số 3',30000,'3*10**4',hi=90000)],'Đếm từ bên phải, chữ số 3 đứng ở vị trí thứ năm, tức hàng chục nghìn. Giá trị của chữ số ấy là 3 × 10.000 = 30.000.','Đếm hàng từ phải sang trái.',target=30000,source='1.234.567 · chữ số 3',
@@ -274,8 +274,8 @@ add(4,22,'Bảng thử thẻ tín hiệu','Trong 20 lần thử đèn, có 12 l�
     guide='Lấy số lần thấy đèn xanh làm tử số, tổng số lần thử làm mẫu số. Rút gọn cả hai cùng một số.')
 
 # Secondary and upper-secondary authored rows follow below.
-add(7,1,'Pin có lượng hữu tỉ','Mức pin thay đổi lần lượt −2/3 và +1/6 đơn vị. Tính tổng hai thay đổi dưới dạng phân số tối giản.','fraction',[field('n','Tử số',-1,'numer(-Rational(2,3)+Rational(1,6))',lo=-12,hi=12),field('d','Mẫu số',2,'denom(-Rational(2,3)+Rational(1,6))',lo=1,hi=12)],'Đổi −2/3 thành −4/6 để cả hai thay đổi cùng mẫu. Tổng là (−4 + 1)/6 = −3/6. Chia cả tử và mẫu cho 3 được −1/2, tức mức pin giảm nửa đơn vị.','Đưa về cùng mẫu trước khi cộng.',source='−2/3 + 1/6',signed=True,
-    dialogue='Pin vừa mất bớt điện rồi lại được sạc. Mình tính thay đổi chung nhé.',
+add(7,1,'Sau khi sạc, mức pin thay đổi bao nhiêu?','Pin giảm 2/3 đơn vị rồi tăng 1/6 đơn vị. So với lúc xuất phát, mức pin thay đổi bao nhiêu đơn vị? Viết phân số tối giản, dùng dấu âm nếu mức pin giảm.','fraction',[field('n','Tử số',-1,'numer(-Rational(2,3)+Rational(1,6))',lo=-12,hi=12),field('d','Mẫu số',2,'denom(-Rational(2,3)+Rational(1,6))',lo=1,hi=12)],'Đổi −2/3 thành −4/6 để cả hai thay đổi cùng mẫu. Tổng là (−4 + 1)/6 = −3/6. Chia cả tử và mẫu cho 3 được −1/2, tức mức pin giảm nửa đơn vị.','Đưa về cùng mẫu trước khi cộng.',source='−2/3 + 1/6',signed=True,
+    dialogue='Lúc xe chạy, pin mất điện. Lúc dừng, pin được sạc thêm. So với lúc xuất phát, mức pin tăng hay giảm nhỉ?',
     guide='Quy đồng về mẫu 6, cộng hai tử số rồi rút gọn kết quả.',
     after='Pin đủ để bật đèn soi ô vuông trên bàn thiết kế.')
 add(7,2,'Thước căn bậc hai','Một ô vuông trên bản vẽ có diện tích 49 cm². Cạnh của ô dài bao nhiêu xăng-ti-mét?','rectangle',[N('Cạnh (cm)',7,'sqrt(49)',hi=15)],'Diện tích hình vuông bằng cạnh nhân với chính nó. Vì 7 × 7 = 49 và độ dài phải dương, cạnh của ô vuông là 7 cm.','Tìm số không âm có bình phương bằng 49.',width=7,height=7,measure='squareRoot',
@@ -309,7 +309,7 @@ add(7,9,'Dây neo của tam giác cân','Tam giác ABC cân tại A và có góc
     dialogue='Mái phải cân để máy đo nằm ngay giữa hai chân trạm.',
     guide='Trừ góc ở đỉnh khỏi 180° rồi chia đều phần còn lại cho hai góc đáy.')
 add(7,10,'Chọn thanh thứ ba','Hai thanh dài 3 và 5 đơn vị. Độ dài nguyên lớn nhất của thanh thứ ba là bao nhiêu để ba thanh tạo thành một tam giác?','triangle',[N('Cạnh thứ ba',7,'3+5-1',hi=10)],'Cạnh thứ ba phải lớn hơn hiệu 5 − 3 = 2 và nhỏ hơn tổng 5 + 3 = 8. Nếu dài đúng 8 thì ba thanh nằm thẳng hàng. Số nguyên lớn nhất thỏa mãn là 7.','Bất đẳng thức là nghiêm; 8 tạo hình suy biến.',sides=[3,5],third=True,
-    dialogue='Thanh cuối phải đủ ngắn để ba thanh ghép được thành tam giác.',
+    dialogue='Nếu thanh cuối quá dài hoặc quá ngắn thì ba thanh không khép thành tam giác được.',
     guide='Nếu cạnh thứ ba bằng tổng hai cạnh kia thì cả ba cùng nằm trên một đường thẳng.',
     after='Khung đã chắc. Bình đưa thước vào đo kho vật tư.')
 add(7,11,'Thể tích kho di động','Kho có dạng hình hộp chữ nhật dài 5 m, rộng 4 m và cao 3 m. Tính thể tích của kho theo mét khối.','solid',[N('Thể tích (m³)',60,'3*4*5',hi=100)],'Sàn kho có diện tích 5 × 4 = 20 m². Chiều cao 3 m nên thể tích kho bằng diện tích sàn nhân chiều cao, tức 20 × 3 = 60 m³.','Đổi cùng đơn vị trước khi nhân.',shape='box',dims=[3,4,5],
@@ -325,7 +325,7 @@ add(7,13,'Hộp thẻ số công bằng','Có 6 thẻ giống nhau, đánh số 
     guide='Đếm các số chia hết cho 2 rồi chia cho tổng số thẻ.')
 
 add(8,1,'Gộp các ô cùng loại','Thu gọn 2x²y + 3x²y. Hệ số của x²y trong kết quả là bao nhiêu?','algebraTiles',[N('Hệ số',5,'2+3',hi=10)],'Cả hai hạng tử đều có phần biến x²y. Cộng hai hệ số, ta có (2 + 3)x²y = 5x²y. Ô hỏi hệ số nên em nhập 5.','Cùng phần biến mới gộp hệ số.',terms=[2,3],symbol='x²y',
-    dialogue='Hai lô ốc vít có cùng mã trên bản vẽ.',
+    dialogue='Trên bản vẽ, x²y là mã của một loại ốc vít. Tớ muốn gộp hai dòng ghi cùng loại ốc này thành một dòng.',
     guide='Hai đơn thức có cùng phần biến nên em chỉ cộng các hệ số.',
     after='Rêu ghép hai nhãn thành một rồi mở bản vẽ tấm nền vuông.')
 add(8,2,'Tấm nền bình phương','Khai triển (x + 3)² thành x² + bx + c. Tìm b và c.','algebraTiles',[field('b','Hệ số x',6,'2*3'),field('c','Hằng số',9,'3**2')],'Nhân (x + 3) với chính nó, ta được x² + 3x + 3x + 9 = x² + 6x + 9. So với x² + bx + c, ta có b = 6 và c = 9.','Có hai hình chữ nhật 3x, không chỉ một.',square=3,symbol='x',
@@ -363,7 +363,7 @@ add(8,10,'Dây chéo thang','Khung tam giác vuông có hai cạnh góc vuông d
     dialogue='Thanh chống nằm đối diện góc vuông của khung.',
     guide='Cộng bình phương hai cạnh góc vuông rồi lấy căn bậc hai của tổng.')
 add(8,11,'Thanh nối trung điểm','Buồm hình tam giác có đáy dài 10 m. Đoạn nối trung điểm hai cạnh còn lại dài bao nhiêu mét?','triangle',[N('Thanh nối (m)',5,'10/2',hi=12)],'Đoạn nối trung điểm hai cạnh của tam giác là đường trung bình. Độ dài của đoạn này bằng một nửa độ dài đáy, tức 10 : 2 = 5 m.','Cả hai đầu thanh phải là trung điểm.',base=10,midline=True,
-    dialogue='Thanh giằng nối đúng giữa hai mép buồm.',
+    dialogue='Hai đầu thanh giằng được gắn vào trung điểm của hai cạnh bên cánh buồm. Mình cần biết thanh dài bao nhiêu.',
     guide='Đường trung bình của tam giác bằng một nửa cạnh song song với nó.',
     after='Giằng đã lắp xong. An đặt bản vẽ nhỏ cạnh cánh buồm thật.')
 add(8,12,'Phóng lớn bản vẽ','Hai tam giác đồng dạng. Cạnh dài 3 ở hình nhỏ ứng với cạnh dài 6 ở hình lớn. Cạnh dài 4 ở hình nhỏ ứng với cạnh dài bao nhiêu ở hình lớn?','triangle',[N('Cạnh tương ứng mới',8,'4*6/3',hi=15)],'Từ hình nhỏ sang hình lớn, cạnh 3 tăng lên 6 nên mọi cạnh tương ứng đều gấp 6 : 3 = 2 lần. Cạnh cần tìm dài 4 × 2 = 8 đơn vị.','Dùng cùng một tỉ số cho các cạnh tương ứng.',sides=[3,4,5],pair=True,scale=2,
@@ -378,8 +378,8 @@ add(8,14,'Thử cảm biến có nhật ký','Trong 30 lần thử, cảm biến
     dialogue='Mình ghi kết quả từng lần bật quạt để lần sau còn so sánh.',
     guide='Chia số lần thành công cho tổng số lần thử rồi rút gọn.')
 
-add(9,1,'Hai máy chia tải','Tìm tọa độ giao điểm của hai đường thẳng x + y = 5 và x − y = 1. Nhập x trước, y sau.','graph',[field('x','x',3,'(5+1)/2',lo=-5,hi=8),field('y','y',2,'(5-1)/2',lo=-5,hi=8)],'Cộng hai phương trình để y và −y triệt tiêu. Ta có 2x = 6 nên x = 3. Thay vào x + y = 5 được y = 2. Thử lại 3 − 2 = 1 nên giao điểm là (3; 2).','Giao điểm phải thuộc cả hai đường.',curve='system',range=6,
-    dialogue='Tớ cần biết mỗi máy đang gánh bao nhiêu phần tải.',
+add(9,1,'Hai máy chia tải','Cặp số (x, y) phải thỏa mãn cả x + y = 5 và x − y = 1. Tìm giao điểm của hai đường thẳng này. Nhập x trước, rồi nhập y.','graph',[field('x','x',3,'(5+1)/2',lo=-5,hi=8),field('y','y',2,'(5-1)/2',lo=-5,hi=8)],'Cộng hai phương trình để y và −y triệt tiêu. Ta có 2x = 6 nên x = 3. Thay vào x + y = 5 được y = 2. Thử lại 3 − 2 = 1 nên giao điểm là (3; 2).','Giao điểm phải thuộc cả hai đường.',curve='system',range=6,
+    dialogue='Hai máy cùng nâng 5 tấn hàng. Máy thứ nhất nâng nhiều hơn máy thứ hai 1 tấn. Gọi số tấn mỗi máy nâng lần lượt là x và y.',
     guide='Cộng hai phương trình để khử y rồi thay x vào một trong hai phương trình.',
     after='Hai máy đã chia tải. Tiếp theo là van giới hạn áp suất.')
 add(9,2,'Giới hạn van áp suất','Giải bất phương trình −2x < 6. Xác định mốc biên và chọn phía chứa các nghiệm, không lấy điểm biên.','interval',[field('bound','Mốc biên',-3,'6/(-2)',lo=-8,hi=8),field('side','Phía nghiệm',1,'1',lo=-1,hi=1,labels={-1:'Bên trái',0:'Chỉ mốc biên',1:'Bên phải'})],'Chia hai vế của −2x < 6 cho −2, ta phải đổi chiều bất đẳng thức. Kết quả là x > −3. Đánh dấu −3 rồi chọn phía bên phải, bỏ chính điểm −3.','Chia số âm làm đổi chiều bất đẳng thức.',strict=True,source='−2x < 6',range=8,
@@ -429,7 +429,7 @@ add(9,13,'Tần số trên đường đi','Trong 40 lượt quan sát, có 14 l�
     guide='Tần số là số lượt đèn đỏ. Chia số đó cho 40 rồi nhân với 100 để tìm phần trăm.')
 
 add(10,1,'Hai vùng hẹn gặp','Tìm giao của hai đoạn [1; 5] và [3; 7]. Nhập đầu mút trái rồi đến đầu mút phải của đoạn chung.','interval',[field('low','Đầu trái',3,'Max(1,3)',lo=0,hi=8),field('high','Đầu phải',5,'Min(5,7)',lo=0,hi=8)],'Một số thuộc cả hai đoạn phải từ 3 trở lên và không quá 5. Cả 3 và 5 đều thuộc hai đoạn nên phần chung là [3; 5].','Giao là thỏa đồng thời cả hai điều kiện.',segments=[[1,5],[3,7]],range=8,
-    dialogue='Cả hai đội phải gặp nhau ở một điểm mà hai bản đồ đều cho phép.',
+    dialogue='Đội thứ nhất được đi từ mốc 1 đến mốc 5. Đội thứ hai được đi từ mốc 3 đến mốc 7 trên cùng con đường. Đoạn nào cả hai đội đều đến được?',
     guide='Đầu mút trái phải thuộc cả hai đoạn. Chọn số lớn hơn trong hai đầu trái rồi xét hai đầu phải.',
     after='Hai đội đã thống nhất điểm hẹn. Bình mở bản đồ vùng bay.')
 add(10,2,'Giới hạn khu bay','Máy bay ở điểm (x; y) với x = 2 và phải thỏa mãn x + y ≤ 5. Giá trị lớn nhất có thể của y là bao nhiêu?','graph',[field('y','y lớn nhất khi x=2',3,'5-2',lo=-2,hi=8)],'Thay x = 2 vào x + y ≤ 5 được 2 + y ≤ 5. Trừ 2 ở cả hai vế ta có y ≤ 3. Giá trị y = 3 thỏa dấu bằng nên đây là giá trị lớn nhất.','Đường biên được lấy; cố định x trước.',curve='region',at=2,range=6,
@@ -487,7 +487,7 @@ add(10,15,'Gương parabol','Gương có dạng parabol y² = 8x. Tìm hoành đ
     guide='So với dạng y² = 4fx. Tiêu điểm có hoành độ f, đường chuẩn có phương trình x = −f.')
 
 add(11,1,'Vòng quay đổi đơn vị','Đổi góc 30° sang rađian dưới dạng nπ/d, trong đó n/d là phân số tối giản. Tìm n và d.','trig',[field('n','Tử của hệ số π',1,'numer(Rational(30,180))',hi=12),field('d','Mẫu của hệ số π',6,'denom(Rational(30,180))',lo=1,hi=12)],'Vì 180° bằng π rađian nên 30° bằng 30π/180 = π/6 rađian. Phân số 1/6 đã tối giản, do đó n = 1 và d = 6.','180° tương ứng π radian.',angle=30,
-    dialogue='Vòng quay ghi độ, còn máy điều khiển nhận rađian.',
+    dialogue='Vạch trên vòng quay ghi góc bằng độ. Máy điều khiển lại dùng rađian. Mình cần viết cùng một góc theo đơn vị máy yêu cầu.',
     guide='Một góc 180° bằng π rađian. Hãy lấy tỉ số giữa 30° và 180°.',
     after='Bình xoay vòng đến vạch mới. Máy bắt đầu đếm những lần tín hiệu bằng 0.')
 add(11,2,'Những lần tín hiệu về 0','Phương trình sin x = 0 có bao nhiêu nghiệm trên đoạn [0; 2π], tính cả hai đầu mút?','trig',[N('Số nghiệm',3,'3',hi=8)],'Sin bằng 0 tại các bội nguyên của π. Trong đoạn từ 0 đến 2π có ba giá trị là 0, π và 2π. Hai đầu mút đều được tính nên có 3 nghiệm.','Đừng bỏ hai đầu đoạn.',angle=0,roots=True,
@@ -548,7 +548,7 @@ add(11,16,'Cơ số nhỏ hơn một','Giải bất phương trình (1/2)^x > 1.
     guide='Viết 1 thành lũy thừa có cùng cơ số và dùng tính nghịch biến của hàm mũ.')
 
 add(12,1,'Bảng điều khiển biến thiên','Cho f(x) = x³ − 3x. Giải phương trình f′(x) = 0 và nhập hai nghiệm theo thứ tự tăng dần.','graph',[field('a','Nghiệm nhỏ của f′',-1,'-1',lo=-4,hi=4),field('b','Nghiệm lớn của f′',1,'1',lo=-4,hi=4)],'Lấy đạo hàm được f′(x) = 3x² − 3. Đặt bằng 0 rồi chia hai vế cho 3, ta có x² = 1. Cả −1 và 1 đều có bình phương bằng 1. Nhập −1 trước rồi đến 1.','Nghiệm đạo hàm chỉ là mốc; phải xét dấu hai bên.',curve='cubic',coeff=[1,0,-3,0],critical=True,range=3,
-    dialogue='Mình cần tìm các mốc chia khoảng trên bảng biến thiên.',
+    dialogue='Tớ muốn biết khi nào giá trị trên màn hình tăng, khi nào giảm. Trước khi lập bảng biến thiên, mình tìm những vị trí mà đạo hàm bằng 0 nhé.',
     guide='Tính đạo hàm rồi đặt nhân tử chung để đưa phương trình về hiệu hai bình phương.',
     after='Bảng điều khiển đã có các mốc. An chuyển sang xem giới hạn vận hành.')
 add(12,2,'So cả hai đầu đường','Tìm giá trị nhỏ nhất và giá trị lớn nhất của f(x) = (x − 2)² + 1 trên đoạn [0; 5].','graph',[field('min','Giá trị nhỏ nhất',1,'(2-2)**2+1'),field('max','Giá trị lớn nhất',10,'(5-2)**2+1')],'Bình phương (x − 2)² nhỏ nhất bằng 0 khi x = 2 nên giá trị nhỏ nhất của hàm là 1. Trên đoạn đã cho, 5 cách 2 xa nhất. Giá trị lớn nhất là f(5) = 3² + 1 = 10.','Đừng quên hai đầu đoạn.',curve='quadratic',coeff=[1,-4,5],interval=[0,5],query='extrema',range=5,
@@ -578,7 +578,7 @@ add(12,8,'Lắp nguyên hàm','Biết F′(x) = 2x và F(1) = 3. Viết F(x) = x
     dialogue='Mình chỉ còn tốc độ thay đổi và một giá trị đo được của tín hiệu.',
     guide='Thay x = 1 vào công thức của F rồi dùng số đo đã biết.')
 add(12,9,'Tổng tích lũy qua trạm','Công suất tại thời điểm x là 3x². Tính tích phân của 3x² từ 0 đến 2. Em có thể thay đổi số dải để quan sát hình.','integral',[N('Tích phân chính xác',8,'2**3-0**3',hi=20),field('panels','Số dải quan sát',4,'4',lo=2,hi=16)],'Vì đạo hàm của x³ là 3x², ta dùng nguyên hàm x³. Lấy giá trị tại cận trên trừ giá trị tại cận dưới, tích phân bằng 2³ − 0³ = 8.','Lấy giá trị nguyên hàm cận trên trừ cận dưới.',power=2,coefficient=3,lower=0,upper=2,explore=['panels'],
-    dialogue='Các dải trên hình chỉ giúp ước lượng. Sổ điện cần kết quả chính xác.',
+    dialogue='Mỗi dải trên đồ thị cho biết gần đúng điện năng trong một khoảng thời gian ngắn. Tớ cần tính chính xác tổng điện năng trong cả hai giờ.',
     guide='Tìm một nguyên hàm của 3x² rồi lấy giá trị ở cận trên trừ giá trị ở cận dưới.',
     after='Sổ điện đã ghi đủ. Rêu mang tới bản vẽ bộ phận quay của trạm.')
 add(12,10,'Diện tích và dấu','Tính diện tích miền giữa y = x và trục Ox trên [0; 2]. Quay miền đó quanh Ox được khối có thể tích V = kπ. Viết k dưới dạng phân số tối giản.','integral',[field('area','Diện tích',2,'2**2/2'),field('n','Tử số k',8,'numer(Rational(8,3))'),field('d','Mẫu số k',3,'denom(Rational(8,3))',lo=1,hi=10)],'Trên [0; 2], x không âm nên diện tích là ∫₀² x dx = [x²/2]₀² = 2. Khi quay quanh Ox, mỗi lát cắt có bán kính x và diện tích πx². Thể tích là π∫₀² x² dx = 8π/3, nên k = 8/3.','Thể tích tròn xoay bình phương hàm bán kính.',power=1,coefficient=1,lower=0,upper=2,rotation=True,
@@ -597,7 +597,7 @@ add(12,12,'Truy dấu lô lỗi','Xưởng A sản xuất 60% số linh kiện, 
 WORLDS = {
     1: ('Khu vườn của những hạt giống', 'An & Nếp', [
         ('Giỏ hạt bị đổ',
-         'Mướp nhảy lên xe làm giỏ hạt lăn xuống cỏ. An và Nếp phải nhặt đủ hạt trước khi đem ra luống.',
+         'Mèo Mướp nhảy lên xe. Giỏ hạt giống đổ xuống cỏ. An và robot Nếp phải nhặt hết hạt cho vào giỏ rồi mới mang ra vườn gieo.',
          'Hạt đã nằm gọn trong giỏ. Mướp cũng ló đầu ra khỏi bụi cỏ.'),
         ('Qua bến mười',
          'Gió xoay tấm biển ở cổng vườn. An nhặt được mấy que tre để dựng biển. Nếp chạy đi tìm sỏi chèn chân biển.',
@@ -608,7 +608,7 @@ WORLDS = {
     ]),
     2: ('Chuyến tàu quà tặng', 'Bình & Nếp', [
         ('Khôi phục sổ toa',
-         'Sổ ghi hàng bị rơi xuống vũng nước. Trước khi tàu quà tặng rời ga, Bình và Nếp cần điền lại số toa và số hàng.',
+         'Cuốn sổ ở nhà ga rơi xuống vũng nước. Bình và robot Nếp phải ghi lại số hiệu từng toa tàu và số kiện hàng trên toa trước khi tàu chạy.',
          'Đèn trên các toa cùng sáng. Đoàn tàu sẵn sàng đón khách.'),
         ('Chia hàng ở bến',
          'Tàu dừng ở bến nhỏ. Hai đội chờ nhận bánh, còn Bình phải kiểm vé và đo đoạn đường ray vừa nối.',

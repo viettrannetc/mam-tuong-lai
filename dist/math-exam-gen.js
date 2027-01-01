@@ -1325,7 +1325,7 @@ const G4_BRK = [
     // Pigeonhole principle (worst case)
     const r = rng.int(5, 10), b = rng.int(5, 10), y = rng.int(5, 10), need = rng.int(3, 5);
     const worst = 3 * (need - 1) + 1;
-    return qItem(id, 4, 'breakthrough', `Trong hộp có ${r} bi đỏ, ${b} bi xanh và ${y} bi vàng (cùng kích thước). Không nhìn vào hộp, cần bốc ít nhất bao nhiêu viên bi để CHẮC CHẮN có ít nhất ${need} viên cùng màu?`, worst, `Trường hợp xấu nhất: mỗi màu chỉ bốc được đúng ${need - 1} viên (tổng 3 × ${need - 1} = ${3 * (need - 1)} viên). Chỉ cần bốc thêm 1 viên nữa chắc chắn có 1 màu đủ ${need} viên ⇒ ${worst} viên.`);
+    return qItem(id, 4, 'breakthrough', `Hộp có ${r} viên bi đỏ, ${b} viên bi xanh và ${y} viên bi vàng. Em nhắm mắt bốc từng viên và giữ lại những viên đã bốc.\nCần bốc ít nhất mấy viên để dù bốc theo thứ tự nào em cũng có ${need} viên cùng màu?`, worst, `Em thử bốc ${need - 1} viên đỏ, ${need - 1} viên xanh và ${need - 1} viên vàng. Đã bốc ${3 * (need - 1)} viên mà chưa màu nào đủ ${need} viên.\nNếu chưa có ${need} viên cùng màu thì mỗi màu có nhiều nhất ${need - 1} viên. Cả ba màu cộng lại có nhiều nhất 3 × ${need - 1} = ${worst - 1} viên.\nBốc thêm 1 viên, dù đỏ, xanh hay vàng thì màu đó cũng đủ ${need} viên. Vậy cần bốc ít nhất ${worst} viên.`);
   },
   (rng, id) => {
     // Nim / subtraction game: take 1..3 stones, last wins
@@ -1427,7 +1427,7 @@ const G5_BRK = [
     // Pigeonhole worst case with 4 colours
     const need = rng.int(3, 5);
     const ans = 4 * (need - 1) + 1;
-    return qItem(id, 5, 'breakthrough', `Một túi chứa 10 bi đỏ, 10 bi xanh, 10 bi vàng và 10 bi trắng. Phải lấy ngẫu nhiên ít nhất bao nhiêu viên bi để CHẮC CHẮN có ít nhất ${need} viên bi cùng màu?`, ans, `Xấu nhất: mỗi màu chỉ lấy ${need - 1} viên (4 × ${need - 1} = ${4 * (need - 1)} viên). Lấy thêm 1 viên nữa chắc chắn có 1 màu đạt ${need} viên ⇒ ${ans} viên.`);
+    return qItem(id, 5, 'breakthrough', `Túi có 10 viên bi đỏ, 10 viên bi xanh, 10 viên bi vàng và 10 viên bi trắng. Em lấy từng viên mà không nhìn và không bỏ lại vào túi.\nCần lấy ít nhất mấy viên để chắc chắn có ${need} viên cùng màu, dù em lấy được màu nào trước?`, ans, `Em có thể lấy mỗi màu ${need - 1} viên. Bốn màu có 4 × ${need - 1} = ${ans - 1} viên mà vẫn chưa màu nào đủ ${need} viên.\nMuốn chưa đủ ${need} viên cùng màu, em chỉ có thể lấy nhiều nhất ${need - 1} viên mỗi màu. Khi đã lấy như trên, viên tiếp theo phải thuộc một trong bốn màu, nên màu đó đủ ${need} viên.\nCần lấy ít nhất ${ans - 1} + 1 = ${ans} viên.`);
   },
   (rng, id) => {
     // Work with one person leaving early

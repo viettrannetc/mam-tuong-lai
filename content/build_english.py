@@ -92,6 +92,7 @@ def build():
                 'cefr': row['cefr'],
                 'title': row['title'],
                 'goal': row['goal'],
+                'opening': row['opening'],
                 'image': img_rel,
                 'imageAlt': f'Minh họa chủ đề {row["title"]}',
                 'lessons': [] if grade in (5, 6) else short_lessons(grade, idx+1, row),

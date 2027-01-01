@@ -1,0 +1,92 @@
+{
+  "model": "gemma4:12b",
+  "reading": "Đầu tiên, xếp thẻ thành hàng. Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được nằm riêng một hàng. Chưa lấy thẻ nào ở bước này. Đếm lại xem đã xếp đủ mọi thẻ chưa.\nBây giờ, lấy thẻ đầu tiên của từng hàng. Hàng có một thẻ cũng lấy thẻ đó. Hàng có hai thẻ thì lấy một, để lại một. Không bỏ qua hàng nào. Ghi hai dòng “đã lấy” và “còn lại”.\nSố thẻ nhiều nhất mà chưa được đôi nào chính là số hàng. Em cộng số hàng đơn với số hàng đôi. Em cũng có thể lấy tổng số thẻ trừ đi số thẻ còn lại trên bàn để kiểm tra.\nNếu còn thẻ, mỗi thẻ còn lại đều có bạn ghép ở dòng “đã lấy”. Em lấy thêm bất kỳ thẻ nào cũng sẽ được một đôi. Nếu không có hàng đôi thì không còn thẻ để lấy và không thể đạt yêu cầu.",
+  "cases": [
+    {
+      "cards": 9,
+      "sum": 8,
+      "question": "Trên bàn có 9 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 8. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[4]\n[8]\n[9]\n[1] [7]\n[2] [6]\n[3] [5]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Dòng 'đã lấy': [4], [8], [9], [1], [2], [3]. Dòng 'còn lại': [7], [6], [5]. Đã lấy 6 thẻ. Nếu lấy thêm một thẻ (ví dụ thẻ 7), em sẽ có một đôi vì 7 + 1 = 8. Vì thẻ 7 chưa có bạn ghép ở dòng 'đã lấy' nhưng nó có thể ghép với thẻ 1 đã lấy.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đã lấy: 4, 8, 9, 1, 2, 3. Còn lại: 7, 6, 5. Đã lấy tất cả 6 thẻ. Nếu lấy thêm một thẻ (ví dụ số 7), em sẽ có một đôi với số 1 đã lấy trước đó. Vì số 7 và số 1 cộng lại bằng 8.",
+        "unclear": ""
+      },
+      "assessment": "Mai xác định đúng hai nhóm thẻ nhưng tự mâu thuẫn khi giải thích thẻ 7 có ghép được với 1 hay không."
+    },
+    {
+      "cards": 6,
+      "sum": 6,
+      "question": "Trên bàn có 6 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 6. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[3]\n[6]\n[1] [5]\n[2] [4]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Dòng 'đã lấy': [3], [6], [1], [2]. Dòng 'còn lại': [5], [4]. Đã lấy 4 thẻ. Nếu lấy thêm một thẻ (ví dụ thẻ [5]), em sẽ có một đôi vì [5] đã có bạn là [1] ở dòng 'đã lấy'. Vì các thẻ còn lại đều có bạn tương ứng để tạo thành tổng bằng 6.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đã lấy: [3], [6], [1], [2]. Còn lại: [5], [4].",
+        "unclear": ""
+      },
+      "assessment": "Nam liệt kê đúng thẻ nhưng thiếu phần kết luận và giải thích."
+    },
+    {
+      "cards": 8,
+      "sum": 8,
+      "question": "Trên bàn có 8 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 8. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[4]\n[8]\n[1] [7]\n[2] [6]\n[3] [5]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Đã lấy: 4, 8, 1, 2, 3. Còn lại: 7, 6, 5. Đã lấy tất cả 5 thẻ. Nếu em lấy thêm một thẻ (ví dụ thẻ 7), em sẽ có một đôi với thẻ 1 đã lấy trước đó. Vì thẻ 7 và thẻ 1 có tổng bằng 8.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đã lấy: 4, 8, 1, 2, 3. Còn lại: 7, 6, 5. Đã lấy tất cả 5 thẻ. Nếu lấy thêm một thẻ (ví dụ thẻ 7), em sẽ có một đôi vì thẻ 7 đã có bạn là thẻ 1 ở dòng \"đã lấy\".",
+        "unclear": ""
+      },
+      "assessment": "Cả hai đếm đúng 5 thẻ và giải thích 7 ghép với 1."
+    },
+    {
+      "cards": 8,
+      "sum": 9,
+      "question": "Trên bàn có 8 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 9. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[1] [8]\n[2] [7]\n[3] [6]\n[4] [5]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Đã lấy: [1], [2], [3], [4]. Còn lại: [8], [7], [6], [5].\nEm đã lấy 4 thẻ.\nNếu em lấy thêm một thẻ (ví dụ thẻ [8]), em sẽ có một đôi vì [8] cộng với [1] bằng 9. \nVì các thẻ còn lại đều có bạn ghép ở dòng 'đã lấy' để tạo thành tổng bằng 9.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đã lấy: [1], [2], [3], [4]. Còn lại: [8], [7], [6], [5]. Đã lấy tất cả 4 thẻ. Nếu em lấy thêm một thẻ (ví dụ thẻ [8]), em sẽ có một đôi với thẻ [1] vì 1+8=9. Vì lúc này thẻ [1] đang nằm ở dòng 'đã lấy' và thẻ [8] là thẻ còn lại trên bàn.",
+        "unclear": ""
+      },
+      "assessment": "Cả hai đếm đúng 4 thẻ và giải thích 8 ghép với 1."
+    },
+    {
+      "cards": 5,
+      "sum": 15,
+      "question": "Trên bàn có 5 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 15. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[1]\n[2]\n[3]\n[4]\n[5]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Em xếp thẻ thành 5 hàng riêng biệt vì không có cặp nào có tổng bằng 15: [1], [2], [3], [4], [5].\n\nCác thẻ đã lấy là: 1, 2, 3, 4, 5.\nCác thẻ còn lại là: (trống).\n\nEm đã lấy tất cả 5 thẻ.\n\nNếu còn thẻ trên bàn, em lấy thêm một thẻ thì không thể vì trên bàn không còn thẻ nào. Vì số thẻ ban đầu là 5 và em đã lấy hết cả 5 thẻ rồi.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Em không hiểu đề bài yêu cầu cụ thể là phải ghi ra kết quả cuối cùng hay chỉ giải thích quy trình.",
+        "unclear": ""
+      },
+      "assessment": "Nam nói chưa hiểu câu hỏi dù để trống mục còn vướng."
+    },
+    {
+      "cards": 7,
+      "sum": 5,
+      "question": "Trên bàn có 7 thẻ, mỗi số chỉ có một thẻ. Em cần tìm hai thẻ có tổng bằng 5. Đây là hình xếp thẻ. Mỗi dòng là một hàng, mỗi ô vuông là một thẻ.\n[5]\n[6]\n[7]\n[1] [4]\n[2] [3]\nGhi các thẻ đã lấy và còn lại khi em lấy một thẻ ở mỗi hàng. Đã lấy tất cả mấy thẻ? Nếu còn thẻ trên bàn, em lấy thêm một thẻ thì sao? Vì sao?",
+      "Mai": {
+        "retell": "Dòng 'đã lấy': [5], [6], [7], [1], [2]. Dòng 'còn lại': [4], [3]. Đã lấy 5 thẻ. Nếu lấy thêm một thẻ (ví dụ thẻ [4]), em sẽ có thêm một đôi vì [4] có bạn là [1] đã lấy trước đó. Vì mỗi thẻ còn lại đều có bạn ở dòng 'đã lấy'.",
+        "unclear": ""
+      },
+      "Nam": {
+        "retell": "Đã lấy: 5, 6, 7, 1, 2. Còn lại: 4, 3. Đã lấy tất cả 5 thẻ. Nếu lấy thêm một thẻ (ví dụ thẻ 4), em sẽ có một đôi (4+1=5). Vì thẻ 4 còn lại trên bàn và nó có bạn là thẻ 1 đã lấy ở dòng 'đã lấy'.",
+        "unclear": ""
+      },
+      "assessment": "Cả hai đếm đúng 5 thẻ và giải thích 4 ghép với 1."
+    }
+  ],
+  "profileMai": "Em là Mai, học lớp 6, đọc chậm, thích hình dung từng đồ vật. Tự làm bài sau một lần đọc. Chỉ trả lời từng ý, giải thích ngắn, tối đa 125 từ. Không chào hỏi. ke là lời giải của em. Nếu chưa rõ, ghi vào vuong. Nếu hiểu, ghi chuỗi rỗng ở vuong.",
+  "profileNam": "Em là Nam, học lớp 6, học còn yếu và hay nhầm thứ tự. Tự làm bài sau một lần đọc. Chỉ trả lời từng ý, giải thích ngắn, tối đa 125 từ. Không chào hỏi. ke là lời giải của em. Nếu chưa rõ, ghi vào vuong. Nếu hiểu, ghi chuỗi rỗng ở vuong."
+}

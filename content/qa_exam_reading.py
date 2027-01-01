@@ -86,6 +86,13 @@ READ = r'''async () => {
      }
     }
     await start('solve/G01T02-C1');if(!$('.course-prompt').textContent.includes('<, >')||!$('[data-option-val="<"]'))throw Error('comparison');
+    for(const [id,clip] of [['EN01T01-C1','green'],['EN01T01-N1','a yellow book'],['EN03T01-C1','Listen! Mia is singing a song.']]){
+     await start('solve/'+id);
+     if($('#course-form [data-speak]')||$('#course-form [data-speak-text]'))throw Error('early answer playback '+id);
+     await submit();
+     if($('.explain-transcript [data-speak-text]')?.dataset.speakText!==clip)throw Error('missing review pronunciation '+id);
+    }
+    await start('solve/EN01T02-C1');if(!$('[data-speak]'))throw Error('printed vocabulary audio missing');
     await start('solve/EN01T01-V1');if(!$('[data-speak]'))throw Error('missing listen button');
     await submit();if(!$('.explain-transcript [data-speak-text]')||!$('.explain-transcript p').innerText)throw Error('replay button');
     await start('solve/G01T02-V1');const fields=[...document.querySelectorAll('#course-form input:not([type=hidden])')];

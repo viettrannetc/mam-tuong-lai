@@ -152,7 +152,7 @@
     [
       "1",
       "Đổi giữa số và cách đọc",
-      "Nhìn lần lượt hàng trăm, chục và đơn vị. Với số có ba chữ số, nếu hàng chục là 0 và hàng đơn vị khác 0, em đọc “linh” hoặc “lẻ”. Số 0 ở cuối không đọc như vậy.",
+      "305 có 3 trăm, không có chục nào và có 5 đơn vị. Em đọc “ba trăm linh năm”. Tiếng “linh” báo rằng em bỏ qua hàng chục để đọc ngay 5 đơn vị. Cũng có thể đọc “lẻ”. Còn 350 có 5 chục và không có đơn vị nào. Em đọc “ba trăm năm mươi” rồi dừng.",
       "Đọc 406 và 460, rồi viết “tám trăm linh ba”.",
       "406 đọc là bốn trăm linh sáu. 460 đọc là bốn trăm sáu mươi. Nếu cả hai hàng cuối đều là 0, như 400, em chỉ đọc bốn trăm. Tám trăm linh ba viết là 803."
     ],
@@ -229,7 +229,7 @@
     [
       "4",
       "Nối phép nhân với chia",
-      "Xếp 12 nút thành ba hàng đều nhau. Đếm số nút mỗi hàng. Cùng hình đó mô tả được cả nhân và chia.",
+      "Xếp 3 hàng cúc áo. Mỗi hàng có 4 chiếc. Muốn biết tất cả có mấy chiếc, em tính 4 + 4 + 4 = 12, hay 4 × 3 = 12. Bây giờ chia đều 12 chiếc ấy thành 3 hàng. Muốn biết mỗi hàng có mấy chiếc, em tính 12 : 3 = 4.",
       "Vẽ bốn hàng, mỗi hàng hai chấm. Viết một phép nhân mô tả hình rồi chia lại tổng số chấm cho bốn hàng.",
       "2 × 4 = 8. Chia đều 8 chấm thành 4 hàng được 8 : 4 = 2."
     ],
@@ -257,9 +257,9 @@
     [
       "2",
       "Nhẩm qua mốc 10",
-      "Muốn tính 8 + 7, lấy 2 trong 7 để bù đủ 10 rồi thêm 5. Với phép trừ, lùi đến 10 rồi lùi tiếp.",
-      "Nhẩm 9 + 6 và 14 − 8. Nói rõ cách tách số.",
-      "9 + 1 + 5 = 15. Từ 14 bớt 4 tới 10 rồi bớt 4 còn 6."
+      "Tính 8 + 7. Lấy 2 trong 7 để cộng với 8 cho đủ 10. Còn 5, em tính 10 + 5 = 15. Khi tính 13 − 7, em cần bớt 7. Bớt 3 trước thì còn 10. Vì 7 = 3 + 4, em bớt tiếp 4. Còn 6. Thử lại, 6 + 7 = 13.",
+      "Em tính nhẩm 9 + 6. Em thêm mấy để được 10, rồi thêm mấy nữa? Tiếp theo, tính 14 − 8. Em bớt mấy để còn 10, rồi bớt mấy nữa?",
+      "Tách 6 thành 1 và 5. Em tính 9 + 1 = 10 rồi 10 + 5 = 15. Tách 8 thành 4 và 4. Em tính 14 − 4 = 10 rồi 10 − 4 = 6. Cộng 6 với 8 được 14, đúng bằng số lúc đầu."
     ],
     [
       "3",

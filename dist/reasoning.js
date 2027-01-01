@@ -1,4 +1,4 @@
-import {lessonPicture} from './question-pictures.js';
+import {lessonPicture,conceptPicture} from './question-pictures.js';
 import {visualGuide} from './visual-guide.js';
 import {skillsByGrade} from './reasoning-data.js';
 import {REASONING_RICH_G56} from './reasoning-rich-g56.js';
@@ -39,6 +39,14 @@ export function installReasoning(bank, methods) {
       skill.id = id;
       methods[id] = {title: skill.name, signal: skill.signal, example: skill.example,
         steps: [skill.signal, 'Thử kết quả trên từng điều kiện của đề.'], limit: 'Có thể dùng một cách khác nếu em kiểm tra được kết quả.'};
+      if (id === 'LOG-6-3') {
+        methods[id].steps = [
+          'Đặt mỗi viên bi vào một hàng theo màu. Một viên bi đóng vai một con chim, một hàng đóng vai một chuồng.',
+          'Muốn có 4 viên cùng màu, thử xếp mỗi hàng 3 viên. Nếu một màu có ít hơn 3 viên thì chỉ xếp số viên có thật.',
+          'Cộng số viên vừa xếp. Nếu hộp còn bi, thử lấy thêm 1 viên. Hàng nào nhận được viên ấy sẽ có 4 viên.'
+        ];
+        methods[id].limit = 'Nếu hộp chỉ có 3 viên mỗi màu thì lấy hết cũng không đủ 4 viên cùng màu.';
+      }
       const baseRefs = [{route: `reasoning/${g}/${slot}`, note: `Xem lại dấu hiệu nhận biết và 3 ví dụ mẫu của kỹ năng “${skill.name}”`}];
       if (reasoningCurriculumRefs[id]) baseRefs.push(reasoningCurriculumRefs[id]);
       skill.items.forEach(({prompt, answer, solution}, index) => {
@@ -107,7 +115,7 @@ export function reasoningPage(grade, rawSlot, attempts = []) {
   if (!skill) {
     const ordered = skills.map((s, i) => ({s, i, week: introWeeks[i] || 35})).sort((a, b) => a.week - b.week);
     return backLink + section + '<h1>' + courseTitle + '</h1><p>Chọn một cách nghĩ em muốn thử. Đọc ví dụ rồi giải thích bằng lời của em trước khi làm bài.</p></div>' +
-      ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${esc(s.name)}</h2><p>${esc(s.signal)}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
+      ordered.map(({s, i, week}) => `<article class="year-panel"><span class="eyebrow">TỪ TUẦN ${week}</span><h2>${esc(s.name)}</h2><p>${esc(REASONING_RICH_ALL[s.id]?.opening||s.signal)}</p><a class="button" href="#reasoning/${grade}/${i}">Học và thực hành</a></article>`).join('');
   }
   const rich = REASONING_RICH_ALL[skill.id];
   if (rich) {
@@ -124,7 +132,7 @@ export function reasoningPage(grade, rawSlot, attempts = []) {
    ${visualGuide(skill.id,rich)}
       <div class="pilot-apply-wrap"><h3>🚀 Áp dụng vào đâu?</h3><div class="pilot-apply-grid"><article class="pilot-apply-card pilot-apply-math"><h4>📐 Trong Toán học</h4><ul>${rich.applications.math.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article><article class="pilot-apply-card pilot-apply-real"><h4>🌍 Ứng dụng thực tế</h4><ul>${rich.applications.realWorld.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article></div></div>
     </section>`;
-    const lessonsSection = `<section class="pilot-lessons-section"><div class="pilot-section-head"><div><span class="eyebrow">HƯỚNG DẪN CHI TIẾT (${rich.lessons.length} PHẦN)</span><h2>Từng bước và ví dụ</h2></div><p class="small">Chọn tên một phần để đọc.</p></div><div class="lesson-accordion-list">${rich.lessons.map((l, i) => `<details class="lesson-accordion" ${i === 0 ? 'open' : ''}><summary class="lesson-accordion-bar"><span class="lesson-num-pill">PHẦN ${i + 1}</span><div class="lesson-bar-main"><h3>${esc(l.title)}</h3><p>${esc(l.body.split('\n')[0].replace(/^Hiểu trực quan:\s*/, ''))}</p></div><span class="lesson-bar-status"><span class="lesson-open-lbl">Mở xem ⌄</span><span class="lesson-close-lbl">Thu gọn ⌃</span></span></summary><div class="lesson-accordion-body"><div class="lesson-body-block"><h4>1. Nguyên tắc &amp; Cách hiểu</h4><div class="theory-prose">${fmtProse(l.body)}</div></div><div class="lesson-body-block"><h4>2. Ví dụ mẫu từng bước</h4><div class="course-worked">${fmtProse(l.example)}</div>${lessonPicture(skill.id,i)}</div><div class="theory-trap"><h4>Chỗ dễ nhầm</h4>${fmtProse(l.trap)}</div></div></details>`).join('')}</div></section>`;
+    const lessonsSection = `<section class="pilot-lessons-section"><div class="pilot-section-head"><div><span class="eyebrow">HƯỚNG DẪN CHI TIẾT (${rich.lessons.length} PHẦN)</span><h2>Từng bước và ví dụ</h2></div><p class="small">Chọn tên một phần để đọc.</p></div><div class="lesson-accordion-list">${rich.lessons.map((l, i) => `<details class="lesson-accordion" ${i === 0 ? 'open' : ''}><summary class="lesson-accordion-bar"><span class="lesson-num-pill">PHẦN ${i + 1}</span><div class="lesson-bar-main"><h3>${esc(l.title)}</h3><p>${esc(l.body.split('\n')[0].replace(/^Hiểu trực quan:\s*/, ''))}</p></div><span class="lesson-bar-status"><span class="lesson-open-lbl">Mở xem ⌄</span><span class="lesson-close-lbl">Thu gọn ⌃</span></span></summary><div class="lesson-accordion-body"><div class="lesson-body-block"><h4>1. Nguyên tắc &amp; Cách hiểu</h4>${conceptPicture(skill.id,i)}<div class="theory-prose">${fmtProse(l.body)}</div></div><div class="lesson-body-block"><h4>2. Ví dụ mẫu từng bước</h4><div class="course-worked">${fmtProse(l.example)}</div>${lessonPicture(skill.id,i)}</div><div class="theory-trap"><h4>Chỗ dễ nhầm</h4>${fmtProse(l.trap)}</div></div></details>`).join('')}</div></section>`;
     const groups = [['home', '🏠 Trong nhà'], ['road', '🚶 Trên đường đi học'], ['school', '🏫 Ở trường']].map(([key, label]) => ({key, label, items: rich.lifeQuestions.filter(x => x.place === key)})).filter(g => g.items.length);
     let qIdx = 0;
     const lifeSection = `<section class="year-panel pilot-life-section"><span class="eyebrow">VẬN DỤNG THỰC TẾ MỖI NGÀY</span><h2>Thử ở nhà và ở trường</h2><p class="small" style="margin:-4px 0 14px">Chọn một câu. Nói cách làm của em và kiểm tra lại bằng một ví dụ.</p><div class="life-groups-grid">${groups.map(g => `<article class="life-group-card life-${g.key}"><h3>${g.label}</h3><ol class="life-q-list" start="${qIdx + 1}">${g.items.map(it => { qIdx++; return `<li>${esc(it.q)}</li>`; }).join('')}</ol></article>`).join('')}</div></section>`;
@@ -135,7 +143,7 @@ export function reasoningPage(grade, rawSlot, attempts = []) {
       const status = last ? (last.correct ? '✓ Đã làm đúng' : 'Cần xem lại') : 'Chưa làm';
       return `<details class="tier-accordion tier-${tierCodes[i]}" ${i === 0 ? 'open' : ''}><summary class="tier-accordion-bar"><span class="pill tier-pill-${tierCodes[i]}">${lv}</span><div class="tier-bar-main"><h3>Mức ${lv}</h3><p>${tierDescs[i]}</p></div><span class="tier-bar-stat">${status}</span></summary><div class="tier-accordion-body"><a class="year-question-link" href="#solve/${qid}"><b>${lv[0]}</b><span>${esc(item?.prompt || '')}<small class="course-last">${status}${last?.assisted ? ' · Có hỗ trợ' : ''}</small></span><span>Làm bài →</span></a></div></details>`;
     }).join('')}</div></section>`;
-    return backLink + section + '<h1>' + esc(skill.name) + '</h1><p>' + esc(skill.signal) + '</p></div>' + valueSection + lessonsSection + lifeSection + practiceSection;
+    return backLink + section + '<h1>' + esc(skill.name) + '</h1><p>' + esc(rich.opening||skill.signal) + '</p></div>' + valueSection + lessonsSection + lifeSection + practiceSection;
   }
   return backLink + section + '<h1>' + esc(skill.name) + '</h1></div>' +
     `<article class="year-panel"><h2>Khi nào dùng cách nghĩ này?</h2><p>${esc(skill.signal)}</p><div class="course-worked"><b>Ví dụ minh họa từng bước</b><p>${esc(skill.example).replace(/\n/g, '<br>')}</p>${workedDiagram(grade,slot)}</div></article>

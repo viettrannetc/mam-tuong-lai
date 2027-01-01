@@ -1,6 +1,8 @@
 // Only author-supplied SVG markup is inserted as HTML. All text is escaped.
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 
+import {checkPicture} from './question-pictures.js';
+
 export function visualGuide(id, guide, unit) {
  const {check,comparisons=[],imageWhy}=guide;
  const figure=unit?`<img src="${esc(unit.image)}" alt="${esc(unit.imageAlt)}">`:guide.svg;
@@ -8,7 +10,7 @@ export function visualGuide(id, guide, unit) {
  return `<div class="pilot-visual-grid" data-guide="${esc(id)}">
   <div class="pilot-visual-wrap"><button class="figure-zoom" type="button" aria-label="Phóng to hình minh họa" aria-haspopup="dialog">${figure}<span>Phóng to hình</span></button></div>
   <div class="pilot-image-why"><h3>${unit?.cefr?'Đọc ví dụ':'Cách đọc hình'}</h3><p>${esc(imageWhy)}</p></div>
-  ${check?`<div class="figure-check"><h3>Em thử giải thích</h3><p>${esc(check[0])}</p><details><summary>Xem cách trả lời</summary><p>${esc(check[1])}</p></details></div>`:''}
+  ${check?`<div class="figure-check"><h3>Em thử giải thích</h3><p>${esc(check[0])}</p>${checkPicture(id)}${guide.followUp?`<p>${esc(guide.followUp)}</p>`:''}<details><summary>Xem cách trả lời</summary><p>${esc(check[1])}</p></details></div>`:''}
   ${extra?`<div class="claim-list"><h3>Còn những câu này thì sao?</h3><p>Chọn một câu. Em thử tìm một ngoại lệ trước khi mở xem.</p>${extra}</div>`:''}
  </div>`;
 }

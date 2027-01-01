@@ -1,5 +1,6 @@
 """Short illustrated readings for topics where a reused graphic taught another idea."""
 from html import escape
+from primary_figures import drawings
 
 # Each row is read from top to bottom. Coordinates never depend on the title length.
 READINGS = {
@@ -63,7 +64,6 @@ READINGS = {
     'EN12T04': ['A survey?', 'Interviews instead?', 'Yes, let’s do that.'],
     'EN12T05': ['Warranty: 12 months', 'Hardware defects only', 'Email: bought 8 months ago'],
     'EN12T06': ['30 study Economics', '12 study both subjects', 'Law given Economics?'],
-    'G01T07': ['8 + 5', '8 + 2 + 3', '10 + 3 = 13'],
     'G01T08': ['13 − 5', '13 − 3 − 2', '10 − 2 = 8'],
     'G01T10': ['23 + 14', '3 + 4 = 7 đơn vị', '2 + 1 = 3 chục'],
     'G02T01': ['3 trăm', '0 chục', '5 đơn vị'],
@@ -109,7 +109,24 @@ READINGS = {
 }
 
 
+def subtraction_sticks():
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 285" role="img" aria-label="Có 13 que, gạch 3 que còn 10, gạch thêm 2 que còn 8.">',
+             '<rect width="400" height="285" rx="14" fill="#f8fbf5"/>']
+    for i, (caption, left) in enumerate([('Có 13 que',13), ('Cất 3 que, còn 10',10), ('Cất thêm 2 que, còn 8',8)]):
+        y = i*93+25
+        parts.append(f'<text x="17" y="{y}" fill="#163f31" font-family="Arial,sans-serif" font-size="20" font-weight="600">{caption}</text>')
+        for j in range(13):
+            x = 22 + j*27 + 10*(j//5)
+            ink = '#216748' if j < left else '#a0aba7'
+            parts.append(f'<rect x="{x}" y="{y+11}" width="10" height="42" rx="4" fill="{ink}"/>')
+            if j >= left:
+                parts.append(f'<path d="M{x-4} {y+49}l18 -34" stroke="#b13b25" stroke-width="4" stroke-linecap="round"/>')
+    return ''.join(parts) + '</svg>'
+
+
 def reading_svg(uid):
+    if uid == 'G01T08':
+        return subtraction_sticks()
     lines = READINGS[uid]
     pieces = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 304" role="img" aria-label="{escape(". ".join(lines))}">',
               '<rect width="620" height="304" rx="18" fill="#fbfcf6"/>',
@@ -127,7 +144,11 @@ def reading_svg(uid):
 
 
 def write_readings(units, assets):
+    pictures = drawings() if 'G01T01' in units else {}
     for uid, unit in units.items():
-        if uid in READINGS:
+        if uid in pictures:
+            drawing, unit['imageAlt'] = pictures[uid]
+            (assets / (uid + '.svg')).write_text(drawing, encoding='utf-8')
+        elif uid in READINGS:
             (assets / (uid + '.svg')).write_text(reading_svg(uid), encoding='utf-8')
             unit['imageAlt'] = '. '.join(READINGS[uid])

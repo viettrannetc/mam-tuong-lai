@@ -9,20 +9,20 @@ GRADE1_LESSONS = {
         (
             'Đếm đúng từng vật & Số 0 đến 10',
             'Quy tắc đếm không nhầm:\n'
-            '• Chỉ tay hoặc chấm nhẹ vào từng đồ vật, mỗi vật chỉ đếm ĐÚNG MỘT LẦN.\n'
-            '• Số đọc cuối cùng chính là tổng số vật có trong nhóm.\n'
-            '• Số 0 dùng để chỉ nhóm KHÔNG CÓ vật nào (cái giỏ rỗng có 0 quả táo).',
+            '• Chạm tay vào từng vật và đếm từ 1. Mỗi vật chỉ đếm một lần.\n'
+            '• Em đếm “một, hai, ba” rồi hết kẹo. Số cuối là 3. Vậy em có 3 viên kẹo.\n'
+            '• Giỏ trống, không có quả táo nào. Em nói “Có 0 quả táo”.',
             'Ví dụ: Có mấy viên kẹo? 🍬 🍬 🍬 🍬 🍬 🍬 🍬\n'
             'Bước 1: Đếm lần lượt từ trái sang phải: 1, 2, 3, 4, 5, 6, 7.\n'
             'Bước 2: Không còn viên kẹo nào chưa đếm. Số đọc cuối cùng là 7 nên có tất cả 7 viên kẹo.',
-            'Lỗi hay sai: Đếm nhanh quá nên bỏ sót một vật hoặc đếm trùng một vật hai lần. Khi vật xếp thành vòng tròn, hãy đánh dấu vật đầu tiên!'
+            'Nếu kẹo xếp thành vòng tròn, em đánh dấu viên đầu tiên. Đi hết một vòng thì dừng lại trước khi đếm viên đó lần nữa.'
         ),
         (
             'Tách và gộp số trong phạm vi 10',
-            'Một số có thể tách thành hai nhóm nhỏ theo nhiều cách khác nhau:\n'
-            '• Ví dụ với 6: 6 gồm 5 và 1; 6 gồm 4 và 2; 6 gồm 3 và 3.\n'
-            '• Ngược lại, gộp 4 và 2 được 6; gộp 2 và 4 cũng được 6.\n'
-            'Mẹo nhớ nhanh: Thuộc các cặp gộp thành 10 như (9 và 1), (8 và 2), (7 và 3), (6 và 4), (5 và 5).',
+            'Hai tay em có tất cả 6 que tính. Em thử chia số que ấy cho hai tay theo nhiều cách.\n'
+            '• Tay trái cầm 5 que, tay phải cầm 1 que. Chuyển 1 que từ trái sang phải, em có 4 que và 2 que. Chuyển thêm 1 que nữa thì mỗi tay có 3 que.\n'
+            '• Gộp 4 que và 2 que lại, em vẫn có 6 que. Dù em đếm tay nào trước, số que cũng bằng nhau sau khi gộp.\n'
+            'Em thử với 10 que. Đặt 9 que bên trái, 1 que bên phải. Chuyển dần từng que sang phải, em sẽ thấy 8 và 2, 7 và 3, 6 và 4, rồi 5 và 5.',
             'Ví dụ: Có tất cả mấy chấm? 🔵🔵🔵🔵🔵  🟡🟡🟡\n'
             'Bước 1: Nhìn nhanh nhóm chấm xanh có 5 chấm, không cần đếm lại từ 1.\n'
             'Bước 2: Đếm thêm 3 chấm vàng: 6, 7, 8.\n'
@@ -31,13 +31,13 @@ GRADE1_LESSONS = {
         ),
         (
             'Đếm từng nhóm rồi đếm lại',
-            'Khi gặp nhiều đồ vật xếp lộn xộn:\n'
-            '• Hãy khoanh thành nhóm 5 vật (bằng một bàn tay) rồi đếm thêm phần còn lại.\n'
-            '• Để kiểm tra, em đổi đầu và đếm lại từ 1. Chạm vào mỗi vật đúng một lần.',
-            'Ví dụ: Có mấy quả dâu? 🍓🍓🍓🍓🍓  🍓🍓🍓🍓\n'
+            'Quả dâu nằm rải rác dễ làm em đếm trùng. Em thử xếp thành hai nhóm.\n'
+            '• Xếp 5 quả sang bên trái. Đếm tiếp từ 6 khi chạm vào quả đầu tiên bên phải.\n'
+            '• Thử lại từ bên phải. Chạm vào quả ngoài cùng bên phải và đọc “một”. Đi dần sang trái, đếm tiếp “hai, ba…” cho đến hết.',
+            'Ví dụ: Đĩa bên trái có 5 quả dâu 🍓 🍓 🍓 🍓 🍓. Đĩa bên phải có 4 quả dâu 🍓 🍓 🍓 🍓. Cả hai đĩa có mấy quả dâu?\n'
             'Bước 1: Đếm nhóm bên trái được 5 quả. Đếm thêm nhóm bên phải được 6, 7, 8, 9.\n'
             'Bước 2: Bắt đầu từ quả ngoài cùng bên phải. Đếm 1, 2, 3, 4 rồi đếm tiếp 5, 6, 7, 8, 9. Đổi hướng đếm, em vẫn được 9 quả.',
-            'Lỗi hay sai: Thấy các vật xếp thưa hơn thì tưởng là nhiều hơn nhóm xếp sát nhau. Số lượng chỉ phụ thuộc vào kết quả đếm, không phụ thuộc độ rộng.'
+            'Em kéo các quả dâu ra xa nhau. Hàng dâu dài hơn nhưng em không thêm quả nào nên số quả vẫn như cũ.'
         ),
     ],
     'G01T02': [
@@ -80,15 +80,15 @@ GRADE1_LESSONS = {
     ],
     'G01T03': [
         (
-            'Ý nghĩa phép cộng & Đếm thêm từ số lớn',
-            'Phép cộng (+) dùng khi GỘP hai nhóm lại hoặc THÊM vào.\n'
-            '• Cách tính nhanh: Giữ SỐ LỚN trong đầu rồi đếm thêm đúng bằng SỐ BÉ.\n'
-            '• Khi đổi chỗ hai số trong phép cộng thì kết quả KHÔNG ĐỔI: 3 + 5 = 5 + 3 = 8.',
+            'Thêm từng chiếc bút rồi đếm tiếp',
+            'Có 5 bút chì và 3 bút mực. Muốn biết có tất cả mấy chiếc bút, em gộp hai nhóm lại.\n'
+            'Em đã biết có 5 bút chì. Chỉ vào 3 bút mực và đếm tiếp 6, 7, 8. Em có 8 chiếc bút.\n'
+            'Em viết 5 + 3 = 8. Đếm bút mực trước rồi đến bút chì cũng được 8 chiếc. Vậy 3 + 5 = 8.',
             'Ví dụ: Tính 6 + 3.\n'
             'Bước 1: Giữ số lớn là 6 trong đầu.\n'
             'Bước 2: Xòe 3 ngón tay và đếm tiếp sau 6: 7, 8, 9.\n'
             'Kết luận: 6 + 3 = 9.',
-            'Lỗi hay sai: Đếm luôn cả số 6 là ngón tay thứ nhất (6, 7, 8 → ra sai là 8). Luôn bắt đầu đếm thêm từ số LIỀN SAU của số đang giữ!'
+            'Em đã có 6 chiếc bút. Chiếc mới đầu tiên là chiếc thứ 7. Chỉ vào từng chiếc mới rồi đếm 7, 8, 9. Có đúng ba lần đếm thêm.'
         ),
         (
             'Cộng với số 0 & Bảng cộng trong phạm vi 10',
@@ -121,7 +121,7 @@ GRADE1_LESSONS = {
             'Bước 1: Giữ 9, đếm lùi 4 bước: 8, 7, 6, 5.\n'
             'Bước 2: Kiểm tra bằng phép cộng ngược: 5 + 4 = 9 (đúng!).\n'
             'Kết luận: 9 − 4 = 5.',
-            'Lỗi hay sai: Đếm lùi tính luôn số 9 làm bước đầu (9, 8, 7, 6 → sai thành 6). Hãy kiểm tra lại bằng cách cộng kết quả với số đã trừ!'
+            'Lúc đầu có 9 que. Bớt 1 que mới là bước lùi đầu tiên, còn 8 que. Bớt tiếp từng que, em đếm 7, 6, 5. Vậy đã bớt đúng 4 que.'
         ),
         (
             'Trừ với 0 & Hai số giống nhau trừ cho nhau',
@@ -132,18 +132,18 @@ GRADE1_LESSONS = {
             'Ví dụ: Tìm số thích hợp: 8 − 8 = ? và 8 − 3 = ?\n'
             'Bước 1: 8 − 8 = 0 (lấy đi hết cả 8 cái thì còn 0).\n'
             'Bước 2: Nhớ 3 + 5 = 8 nên 8 − 3 = 5.',
-            'Lỗi hay sai: Đổi chỗ hai số trong phép trừ (nhầm 3 − 7 giống 7 − 3). Trong lớp 1, số đứng trước dấu trừ luôn phải lớn hơn hoặc bằng số đứng sau!'
+            'Em có 7 chiếc bánh. Cho bạn 3 chiếc thì em còn 4 chiếc. Nếu chỉ có 3 chiếc, em có thể cho bạn 7 chiếc được không? Em chỉ có thể cho nhiều nhất 3 chiếc. Vì vậy, khi tính số bánh còn lại, hãy viết số bánh em có trước dấu trừ.'
         ),
         (
             'Tính liên tiếp cộng trừ & Bài toán còn lại',
-            'Khi gặp dãy tính có cả cộng và trừ (ví dụ 8 − 3 + 4):\n'
-            '• Thực hiện lần lượt từ TRÁI sang PHẢI.\n'
-            '• Hãy hỏi số đồ vật của ai thay đổi. Mai cho An 2 cái kẹo thì Mai bớt 2 cái, còn An được thêm 2 cái.',
+            'Mai có 8 viên kẹo. Mai cho An 3 viên rồi mẹ cho Mai thêm 4 viên. Bây giờ Mai có mấy viên?\n'
+            'Mai cho đi 3 viên, còn 8 − 3 = 5 viên. Mai nhận thêm 4 viên, có 5 + 4 = 9 viên.\n'
+            'Em viết 8 − 3 + 4. Đọc từ trái sang phải, em thấy việc nào xảy ra trước thì tính trước.',
             'Ví dụ: Tính 10 − 4 + 2.\n'
             'Bước 1: Tính từ trái sang phải: 10 − 4 = 6.\n'
             'Bước 2: Lấy 6 cộng tiếp 2: 6 + 2 = 8.\n'
             'Kết luận: 10 − 4 + 2 = 8.',
-            'Trong 10 − 4 + 2, em bớt 4 trước rồi thêm 2. Nếu gộp 4 và 2 rồi bớt cả 6, em đã bớt cả phần cần thêm.'
+            'Em có 10 que. Cho bạn 4 que, rồi bạn trả lại 2 que. Em nhận lại 2 nên có 6 + 2 = 8 que. Nếu bạn xin thêm 2 que nữa thì em mới phải bớt tiếp 2, còn 6 − 2 = 4 que.'
         ),
     ],
     'G01T05': [
@@ -173,22 +173,22 @@ GRADE1_LESSONS = {
             'Nhận dạng hình vuông, hình chữ nhật, hình tròn, hình tam giác',
             'Cách nhận ra 4 hình phẳng dựa vào cạnh và góc (không phụ thuộc màu sắc hay hướng đặt):\n'
             '• Hình tam giác: có 3 cạnh thẳng và 3 góc.\n'
-            '• Hình vuông: có 4 cạnh thẳng BẰNG NHAU và 4 góc vuông đều nhau.\n'
-            '• Hình chữ nhật: có 4 cạnh thẳng (2 cạnh dài bằng nhau, 2 cạnh ngắn bằng nhau) và 4 góc vuông.\n'
+            '• Hình vuông có 4 cạnh dài bằng nhau. Cả 4 góc đều vừa khít với góc của một tờ giấy hình chữ nhật. Ta gọi đó là góc vuông.\n'
+            '• Hình chữ nhật có 4 góc vuông. Hai cạnh đối diện dài bằng nhau. Tấm bảng lớp thường có dạng hình chữ nhật.\n'
             '• Hình tròn: có đường bao cong khép kín, không có cạnh thẳng hay góc nhọn.',
             'Ví dụ: Cô giáo xoay nghiêng một hình vuông sao cho một đỉnh chĩa lên trên. Hình đó có còn là hình vuông không?\n'
-            'Bước 1: Kiểm tra 4 cạnh: vẫn có 4 cạnh thẳng bằng nhau và 4 góc vuông.\n'
-            'Bước 2: Kết luận hình đó VẪN LÀ HÌNH VUÔNG.',
+            'Em xoay một mảnh giấy vuông. Đưa góc một tờ giấy khác ướm vào từng góc. Cả bốn góc vẫn vừa khít. Mảnh giấy vẫn có bốn cạnh bằng nhau.\n'
+            'Em chỉ đổi hướng đặt mảnh giấy. Hình đó vẫn là hình vuông.',
             'Lỗi hay sai: Thấy hình vuông xoay nghiêng thì tưởng không phải hình vuông, hoặc đếm nhầm hình ghép từ 2 tam giác.'
         ),
     ],
     'G01T06': [
         (
             'Một chục và các số từ 11 đến 20',
-            'Quy tắc bó chục:\n'
-            '• 10 que tính bó lại thành 1 CHỤC (10 đơn vị = 1 chục).\n'
-            '• Số 14 gồm 1 chục và 4 đơn vị (viết 14 = 10 + 4, đọc là mười bốn).\n'
-            '• Số 20 gồm 2 chục và 0 đơn vị (đọc là hai mươi).',
+            'Em có 14 que tính. Cứ đủ 10 que, em bó lại thành một bó. Còn mấy que rời?\n'
+            'Một bó 10 que là một chục. Mỗi que rời là một đơn vị.\n'
+            'Có 1 bó và 4 que rời. Viết 1 ở bên trái để chỉ số bó chục. Viết 4 ở bên phải để chỉ số que rời. Ta được 14, đọc là mười bốn.\n'
+            'Có 2 bó và không còn que rời. Em viết 20, đọc là hai mươi.',
             'Ví dụ: Em có 1 bó 10 que tính và 6 que tính rời. Có tất cả mấy que?\n'
             'Bước 1: 1 bó là 1 chục (10), thêm 6 que rời là 6 đơn vị.\n'
             'Bước 2: Ghép lại được số 16 (đọc là mười sáu).',
@@ -257,16 +257,16 @@ GRADE1_LESSONS = {
     'G01T08': [
         (
             'Trừ để được 10 rồi trừ tiếp (Trừ qua 10)',
-            'Khi trừ hai số qua 10 (như 13 − 5, 14 − 6):\n'
-            '• Bước 1: Nhìn chữ số hàng đơn vị của số đầu để biết cần trừ mấy cho tròn 10.\n'
-            '• Bước 2: Tách số cần trừ thành hai phần: phần trừ về 10 và phần còn lại.\n'
-            '• Bước 3: Lấy 10 trừ đi phần còn lại.',
+            'Có 13 que tính. Em đặt 10 que bên trái và 3 que bên phải. Em cần cất 5 que.\n'
+            'Cất 3 que bên phải trước. Trên bàn còn 10 que.\n'
+            'Cần cất 5 que mà đã cất 3 que. Còn phải cất 5 − 3 = 2 que nữa.\n'
+            'Cất thêm 2 que ở bên trái. Đếm lùi từ 10 hai bước, được 9 rồi 8. Còn 8 que. Lấy ra lại 5 que vừa cất, em có đủ 13 que.',
             'Ví dụ: Tính 13 − 5.\n'
             'Bước 1: 13 cần trừ 3 để về tròn 10.\n'
             'Bước 2: Tách 5 thành 3 và 2.\n'
             'Bước 3: 13 − 3 = 10, sau đó 10 − 2 = 8.\n'
             'Kiểm tra ngược: 8 + 5 = 13 (đúng!).',
-            'Lỗi hay sai: Quên trừ tiếp phần còn lại (chỉ dừng ở 10), hoặc lấy 10 cộng thêm 2 thành 12 thay vì trừ 2.'
+            'Em vừa cất 3 que rồi cất 2 que. Thử đếm số que đã cất. Có đủ 5 que chưa? Cộng số que trên bàn với số que đã cất để kiểm tra.'
         ),
         (
             'Bảng trừ 11, 12, 13, 14, 15, 16, 17, 18 trừ đi một số',

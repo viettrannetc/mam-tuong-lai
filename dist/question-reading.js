@@ -1,3 +1,14 @@
+// Some vocabulary recordings pronounce the completed answer. During an
+// attempt only play a listening task or a passage printed in the question.
+export function questionAudio(q) {
+  const audio=q.listen?.trim();
+  if (!audio) return '';
+  if (q.listeningOnly) return audio;
+  const normal=s=>s.normalize('NFC').replace(/\s+/gu,' ').trim();
+  const passage=normal(audio);
+  return [q.passage,promptParts(q).text].some(s=>s && normal(s).includes(passage)) ? audio : '';
+}
+
 // Keep the source wording and order intact. Editorial notes on a handful of
 // archived essays belong with the worked solution, never in the timed task.
 export function promptParts(q) {

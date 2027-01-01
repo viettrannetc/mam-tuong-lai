@@ -11,9 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument('--only', help='Comma-separated stage IDs for focused verification')
 parser.add_argument('--base', help='Published app URL; omit for an isolated temporary local server')
+parser.add_argument('--output', type=Path, help='Directory for the test report and screenshots')
 args = parser.parse_args()
 selected_ids = set(args.only.split(',')) if args.only else None
-OUT = ROOT / 'content/adventure-qa'
+OUT = args.output or ROOT / 'content/adventure-qa'
 OUT.mkdir(exist_ok=True)
 cases = {**json.loads((ROOT / 'content/adventure-qa-cases.json').read_text(encoding='utf-8')), **json.loads((ROOT / 'content/adventure-world-cases.json').read_text(encoding='utf-8'))}
 story = json.loads((ROOT / 'dist/adventure-story.js').read_text(encoding='utf-8').split(' = ', 1)[1].strip().removesuffix(';'))

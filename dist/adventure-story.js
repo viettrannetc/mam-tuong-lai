@@ -10,7 +10,7 @@ export const ADVENTURE_STORY = {
       "G05T01"
     ],
     "speaker": "Bình",
-    "dialogue": "Mình mang bánh cho các bạn nếm thử. Cậu giúp tớ chia sao cho vừa đủ nhé!",
+    "dialogue": "Mình cần mang ba phần tư chiếc bánh đến hội chợ. Bánh đã cắt thành từng lát bằng nhau. Cậu chọn giúp mình những lát cần mang đi nhé!",
     "hints": [
       "So lượng bánh, đừng chỉ so số lát.",
       "Một phần tư tương ứng mấy phần tám?"
@@ -268,7 +268,7 @@ export const ADVENTURE_STORY = {
       "G06T06"
     ],
     "speaker": "Bình",
-    "dialogue": "Chìa khóa nằm ở tầng trên, còn kho bản đồ ở dưới. Mình phải ghé lấy chìa trước đấy!",
+    "dialogue": "Mình đang ở dưới tầng trệt. Trước tiên phải đi lên lấy chìa khóa. Có chìa rồi, mình mới xuống mở kho bản đồ được.",
     "hints": [
       "Lên là tăng, xuống là giảm.",
       "−3 + 7, rồi lấy kết quả trừ 9; ba lần −2 là 3 × (−2)."

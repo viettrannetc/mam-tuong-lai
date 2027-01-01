@@ -10,25 +10,25 @@ export const OVERVIEWS_G14 = {
     check: ["Che hết chấm vàng thì còn thấy mấy chấm?", "Em còn thấy 7 chấm xanh."],
     applications: {
       math: [
-        'Nền tảng để học phép cộng và phép trừ trong phạm vi 10 ngay ở các bài sau mà không phải đếm ngón tay từng chút một.',
-        'Giúp em sẵn sàng ghép 10 que thành 1 chục khi học các số lớn hơn đến 20 và 100.',
+        'Em có 4 viên kẹo. Thêm 1 viên, em đếm tiếp “năm”. Vậy em có 5 viên.',
+        'Đếm đủ 10 que rồi bó lại. Một bó 10 que còn gọi là một chục que.',
       ],
       realWorld: [
-        'Đếm đúng số bát đũa khi phụ ba mẹ dọn cơm hoặc kiểm xem hộp màu còn đủ 10 cây bút chì không.',
-        'Chia bánh quy, kẹo hay đồ chơi vào các túi nhỏ mà vẫn biết tổng cộng có bao nhiêu cái.',
+        'Nhà có 4 người ăn cơm. Em lấy cho mỗi người 1 cái bát. Em cần đếm đủ 4 cái bát.',
+        'Có 6 cái bánh. Em bỏ 2 cái vào túi nhỏ và 4 cái vào túi lớn. Đếm cả hai túi vẫn được 6 cái bánh.',
       ],
     },
     takeaways: [
-      'Khi đếm, chỉ vào từng vật một lần và không đếm lặp; số đọc cuối cùng cho biết có tất cả bao nhiêu vật, còn không có gì là số 0.',
+      'Chỉ vào từng vật và đếm từ 1. Số cuối em đọc cho biết có tất cả bao nhiêu vật. Không có vật nào thì viết 0.',
       'Một số trong 10 có nhiều cách tách và gộp (ví dụ 8 gồm 5 và 3, hoặc 4 và 4) nhưng tổng số vật vẫn không đổi.',
       'Nhìn theo từng nhóm nhỏ 2, 3 hay 5 rồi kiểm tra lại từ đầu giúp em đếm vừa nhanh vừa chính xác.',
     ],
     lifeQuestions: [
       {place: 'home', q: 'Em mở hộp bút màu. Hãy chạm vào từng chiếc bút và đếm. Nếu lấy hết bút ra, trong hộp còn mấy chiếc?'},
-      {place: 'home', q: 'Lấy 6 chiếc kẹp quần áo hoặc 6 viên gạch xếp hình, em thử tách thành 2 nhóm theo thật nhiều cách khác nhau rồi gộp lại xem có vẫn là 6 không.'},
+      {place: 'home', q: 'Em lấy 6 chiếc kẹp. Chia thành hai nhóm rồi gộp lại. Em đếm được mấy chiếc? Thử chia theo cách khác xem.'},
       {place: 'home', q: 'Trước bữa cơm tối, em đếm xem trên mâm có mấy cái bát và mấy đôi đũa, rồi kiểm tra lại một lần nữa xem có đếm sót cái nào không.'},
       {place: 'home', q: 'Em nhìn lên kệ dép. Cứ hai chiếc cùng đôi thì đếm là một đôi. Có tất cả mấy đôi dép?'},
-      {place: 'road', q: 'Trên đường đến trường, em đếm thử xem qua một ngã tư có bao nhiêu chiếc ô tô màu đỏ hoặc màu trắng chạy ngang qua (trong 10 chiếc đầu tiên).'},
+      {place: 'road', q: 'Khi đứng ở chỗ an toàn cùng người lớn, em nhìn 10 ô tô đầu tiên đi qua. Trong đó có mấy chiếc màu đỏ?'},
       {place: 'road', q: 'Đứng ở một chỗ an toàn, em đếm từng cây từ 1 đến 10. Nếu hàng cây ngắn hơn, em đếm được mấy cây?'},
       {place: 'road', q: 'Khi đứng chờ đèn đỏ cùng ba mẹ, em đếm xem phía trước xe mình có mấy chiếc xe máy đang dừng cùng hàng.'},
       {place: 'school', q: 'Mở hộp bút trên bàn học, em đếm xem mình có tất cả mấy cây bút chì và cục tẩy, rồi thử tách sang 2 bên bàn xem gộp lại có khớp không.'},
@@ -39,17 +39,17 @@ export const OVERVIEWS_G14 = {
 
   'G01T02': {
     pilotLayout: true,
-    coreIdea: "Trên tia số, đi sang phải một vạch thì thêm 1. Số ở bên phải lớn hơn số ở bên trái.",
-    imageWhy: "Đặt ngón tay ở số 5. Đi tiếp hai vạch sang phải, em gặp 6 rồi 7. Vậy 7 lớn hơn 5.",
-    check: ["Số nào ở ngay bên trái 5?", "Lùi một vạch từ 5, em gặp số 4."],
+    coreIdea: "Ghép mỗi chiếc thìa với một chiếc cốc. Nếu cốc nào cũng có thìa mà vẫn còn thừa thìa, số thìa nhiều hơn số cốc.",
+    imageWhy: "Ba cốc ghép với 3 thìa. Còn thừa 2 thìa. Trên tia số, đi từ 3 sang phải hai vạch, em gặp 4 rồi 5. Ta viết 5 > 3, đọc là năm lớn hơn ba.",
+    check: ["Trên tia số, từ số 5 đi sang trái một vạch, em đến số mấy?", "Em đến số 4. Đi sang trái một vạch thì số bé đi 1."],
     applications: {
       math: [
-        'Giúp em tìm được số lớn nhất, số bé nhất và sắp xếp dãy số gọn gàng khi lên số đến 20 và 100.',
-        'Là bước chuẩn bị quan trọng để giải bài toán “nhiều hơn, ít hơn” và kiểm tra kết quả phép cộng trừ.',
+        'Có 5 bạn và 3 ghế. Mỗi bạn ngồi một ghế. Hai bạn còn đứng, nên số bạn nhiều hơn số ghế.',
+        'Muốn xếp các số 5, 2, 7 từ bé đến lớn, em nhìn tia số từ trái sang phải. Em gặp 2, rồi 5, rồi 7.',
       ],
       realWorld: [
-        'So sánh xem hai đĩa trái cây hay hai rổ đồ chơi bên nào có nhiều món hơn mà không bị đánh lừa bởi kích thước.',
-        'Xếp hàng theo số thứ tự từ nhỏ đến lớn hoặc biết ngay ai ghi được nhiều điểm hơn trong trò chơi.',
+        'Mỗi hộp cần một nắp. Em có 4 hộp và 4 nắp. Đậy vừa hết, vậy số hộp bằng số nắp.',
+        'Có 3 con thỏ và 5 củ cà rốt. Phát cho mỗi con 1 củ thì còn 2 củ. Số cà rốt nhiều hơn số thỏ.',
       ],
     },
     takeaways: [
@@ -73,23 +73,23 @@ export const OVERVIEWS_G14 = {
 
   'G01T03': {
     pilotLayout: true,
-    coreIdea: "Cộng là gộp lại. Em có thể đếm tiếp từ nhóm đầu.",
-    imageWhy: "Có 7 chấm xanh. Thêm 3 chấm vàng, em đếm tiếp 8, 9, 10. Ta viết 7 + 3 = 10.",
-    check: ["Nếu chỉ thêm 2 chấm thì sao?", "Đếm thêm 8, 9 rồi dừng. Ta có 7 + 2 = 9."],
+    coreIdea: "Thêm bút vào hộp thì số bút tăng lên. Em dùng dấu cộng (+) để viết phép tính.",
+    imageWhy: "Mỗi chấm là một chiếc bút. Có sẵn 7 chiếc. Thêm chiếc thứ nhất, em đếm 8. Thêm chiếc thứ hai, em đếm 9. Thêm chiếc cuối, em đếm 10. Vậy 7 + 3 = 10.",
+    check: ["Bắt đầu lại với 7 chấm xanh. Lần này em chỉ thêm 2 chấm vàng. Có tất cả mấy chấm?", "Đếm thêm 8, 9 rồi dừng. Ta có 7 + 2 = 9."],
     applications: {
       math: [
-        'Thuộc chắc bảng cộng trong phạm vi 10 giúp em tách số thật dễ dàng khi học cộng qua 10 và cộng số có hai chữ số.',
-        'Giúp em hiểu mối quan hệ ngược với phép trừ và tự tin tính các dãy cộng nhiều số liên tiếp.',
+        'Em có 4 viên bi. Bạn cho thêm 2 viên. Em đếm tiếp 5, 6. Vậy 4 + 2 = 6.',
+        'Xếp 3 que bên trái và 2 que bên phải. Đổi chỗ hai nhóm rồi đếm lại. Cả hai lần đều được 5 que.',
       ],
       realWorld: [
-        'Tính nhanh tổng số kẹo, bút chì hoặc đồ chơi khi được ba mẹ hay bạn bè cho thêm.',
-        'Cộng điểm sau mỗi lượt chơi trò đổ xúc xắc, ném bóng hay thu thập sticker.',
+        'Có 5 cái bát trên bàn. Em đặt thêm 1 cái bát. Lúc này có 6 cái bát.',
+        'Lượt đầu em ném trúng rổ 2 lần. Lượt sau em ném trúng 3 lần. Cả hai lượt em ném trúng 5 lần.',
       ],
     },
     takeaways: [
-      'Cộng là gộp lại hoặc thêm vào; muốn nhanh thì bắt đầu từ số lớn hơn rồi đếm thêm số bé hơn.',
-      'Số nào cộng với 0 cũng bằng chính số đó; đổi chỗ hai số trong phép cộng thì tổng không đổi.',
-      'Với phép cộng ba số (như 2 + 3 + 4), cứ cộng lần lượt từ trái sang phải và kiểm tra xem bài toán có hỏi “tất cả” không.',
+      'Mỗi lần thêm một vật, em đếm tiếp một số. Có 6 vật, thêm 1 vật thì đếm 7.',
+      'Không thêm vật nào thì số vật giữ nguyên. Em viết 5 + 0 = 5.',
+      'Có 2 bút chì, 3 bút màu và 4 bút mực. Em gộp 2 với 3 được 5, thêm 4 nữa được 9 chiếc bút.',
     ],
     lifeQuestions: [
       {place: 'home', q: 'Trên bàn có 4 quả quýt, mẹ để thêm 3 quả nữa. Em giữ số 4 trong đầu rồi đếm thêm 3 xem có tất cả mấy quả quýt.'},
@@ -99,7 +99,7 @@ export const OVERVIEWS_G14 = {
       {place: 'road', q: 'Đang dừng đèn đỏ có 4 chiếc xe máy, lát sau thêm 5 chiếc nữa trờ tới. Em nhẩm nhanh xem giờ có tất cả mấy chiếc xe.'},
       {place: 'road', q: 'Trên cành cây ven đường em thấy 2 chú chim, một lúc sau có 3 chú chim nữa bay đến đậu chung. Tổng cộng trên cành có mấy chú chim?'},
       {place: 'road', q: 'Em đếm 3 biển báo xanh và 4 biển báo đỏ trên một đoạn đường đi học, rồi cộng xem mình vừa nhìn thấy tất cả mấy biển báo.'},
-      {place: 'school', q: 'Trong hộp bút có 5 cây bút màu, cô thưởng thêm cho em 2 cây nữa. Em đếm thêm từ 5 xem giờ em có mấy cây bút màu?'},
+      {place: 'school', q: 'Em đã có 5 bút màu. Cô tặng em 2 chiếc, mỗi lần 1 chiếc. Nhận chiếc đầu tiên, em có mấy chiếc? Nhận nốt chiếc thứ hai, em có mấy chiếc?'},
       {place: 'school', q: 'Bàn em có 2 bạn, bàn phía sau có 2 bạn và bàn bên cạnh có 2 bạn. Em cộng liên tiếp 2 + 2 + 2 xem ba bàn có tất cả mấy bạn.'},
       {place: 'school', q: 'Giờ thể dục, tổ em có 4 bạn nữ và 5 bạn nam xếp thành một hàng. Em tính nhanh xem cả tổ có bao nhiêu bạn.'},
     ],
@@ -107,23 +107,23 @@ export const OVERVIEWS_G14 = {
 
   'G01T04': {
     pilotLayout: true,
-    coreIdea: "Trừ là bớt đi. Hãy đếm những gì còn lại.",
-    imageWhy: "Có 10 chấm. Dùng tay che 3 chấm vàng. Em còn nhìn thấy 7 chấm xanh. Ta viết 10 − 3 = 7.",
-    check: ["Che 7 chấm xanh thì còn mấy chấm?", "Còn 3 chấm vàng. Ta có 10 − 7 = 3."],
+    coreIdea: "Bớt một quả thì số quả trên đĩa giảm đi một. Em dùng dấu trừ (−) để viết phép tính.",
+    imageWhy: "Mỗi chấm là một quả nho. Ba chấm vàng có gạch chéo là 3 quả đã ăn. Đếm những chấm chưa gạch, em được 7. Vậy 10 − 3 = 7.",
+    check: ["Một đĩa khác cũng có 10 quả nho. Nếu em ăn 7 quả thì còn mấy quả trên đĩa?", "Còn 3 quả. Em kiểm tra lại bằng cách cộng 3 quả còn trên đĩa với 7 quả đã ăn. Được đúng 10 quả."],
     applications: {
       math: [
-        'Tạo nền tảng để học trừ qua 10, trừ số có hai chữ số và tìm số còn thiếu trong phép cộng.',
-        'Giúp em thực hiện trôi chảy dãy tính có cả cộng lẫn trừ từ trái sang phải.',
+        'Có 6 con chim trên cành. Hai con bay đi, còn 6 − 2 = 4 con.',
+        'Có 4 chiếc bút trong hộp và 2 chiếc trên bàn. Đặt cả 2 chiếc vào hộp, em có lại 6 chiếc. Ta thấy 4 + 2 = 6 và 6 − 2 = 4.',
       ],
       realWorld: [
-        'Tính xem sau khi ăn bớt bánh kẹo hoặc cho bạn mượn bút thì mình còn lại mấy cái.',
-        'Biết còn phải làm thêm mấy bài tập hoặc đi thêm mấy bước nữa mới tới đích.',
+        'Em có 8 chiếc bánh. Cho bạn 3 chiếc thì em còn 5 chiếc.',
+        'Cô giao 5 bài. Em đã làm xong 2 bài. Em còn phải làm 5 − 2 = 3 bài.',
       ],
     },
     takeaways: [
-      'Trừ dùng khi bớt đi, bay đi, ăn mất, cho bạn hoặc hỏi “còn lại bao nhiêu”.',
-      'Bất kỳ số nào trừ đi 0 vẫn bằng chính nó; hai số giống nhau trừ cho nhau luôn bằng 0.',
-      'Khi gặp dãy tính có cả cộng và trừ (ví dụ 8 − 3 + 2), em cứ làm từ trái sang phải và kiểm lại bằng phép cộng ngược.',
+      'Viết số có lúc đầu, rồi trừ đi số đã bớt. Kết quả cho biết số còn lại.',
+      'Có 6 que. Không cất que nào thì vẫn còn 6 que. Cất hết 6 que thì còn 0 que.',
+      'Có 8 viên bi, em cho bạn 3 viên rồi được trả lại 2 viên. Em tính 8 − 3 = 5 trước, rồi 5 + 2 = 7.',
     ],
     lifeQuestions: [
       {place: 'home', q: 'Trên đĩa có 8 miếng táo, em ăn hết 3 miếng. Em thử nhẩm xem trên đĩa còn lại mấy miếng, rồi cộng ngược 3 với kết quả để kiểm tra.'},
@@ -141,13 +141,13 @@ export const OVERVIEWS_G14 = {
 
   'G01T05': {
     pilotLayout: true,
-    coreIdea: "Dùng ngón tay đi theo đường bao của hình. Đếm các cạnh thẳng và các góc.",
-    imageWhy: "Hình tam giác có 3 cạnh. Hình vuông có 4 cạnh bằng nhau và 4 góc vuông. Đường bao của hình tròn cong đều.",
-    check: ["Xoay một hình vuông thì có đổi thành hình khác không?", "Em vẫn đếm được 4 cạnh bằng nhau và 4 góc vuông. Đó vẫn là hình vuông."],
+    coreIdea: "Chỉ vào bút chì rồi đưa ngón tay sang phải đến cục tẩy. Em đi qua món đồ nào?",
+    imageWhy: "Quyển vở nằm giữa bút chì và cục tẩy. Bây giờ em nhìn riêng bìa vở. Bìa có 4 góc vuông. Hai cạnh bên dài hơn cạnh trên và cạnh dưới. Bìa này có dạng hình chữ nhật.",
+    check: ["Bút chì ở bên trái quyển vở. Cục tẩy ở bên phải quyển vở. Em muốn lấy cục tẩy. Từ quyển vở, em đưa tay sang bên nào?", "Em đưa tay sang phải để lấy cục tẩy. Nếu đưa tay sang trái thì em sẽ chạm vào bút chì."],
     applications: {
       math: [
-        'Chuẩn bị cho lớp 2 và lớp 3 khi em học về đoạn thẳng, tứ giác, góc vuông, chu vi và diện tích.',
-        'Phát triển tư duy không gian để lắp ghép hình khối và đọc bản đồ, lưới ô vuông sau này.',
+        'Dùng 3 que tính bằng nhau ghép thành một hình tam giác. Mỗi que là một cạnh.',
+        'Đặt một góc của tờ giấy hình chữ nhật lên từng góc của hình vuông. Cả 4 góc đều vừa khít.',
       ],
       realWorld: [
         'Biết lấy đúng đồ vật khi ba mẹ dặn “ở ngăn trên bên trái” hay biết nhìn trái–phải an toàn khi qua đường.',
@@ -176,16 +176,16 @@ export const OVERVIEWS_G14 = {
   'G01T06': {
     pilotLayout: true,
     coreIdea: "Cứ 10 que, em bó lại thành 1 chục. Que còn rời là các đơn vị.",
-    imageWhy: "Đọc ô chục trước rồi ô đơn vị. Số 14 có 1 chục và 4 đơn vị. Đó là 10 que và 4 que rời.",
-    check: ["Thêm 1 que rời thì được số nào?", "Vẫn có 1 chục, giờ có 5 que rời. Đó là số 15."],
+    imageWhy: "Vòng dây giữ 10 que thành một bó. Bên cạnh có 4 que rời. Em viết 1 ở bên trái để chỉ một chục, 4 ở bên phải để chỉ bốn que rời. Đọc 14 là mười bốn.",
+    check: ["Có 14 que trên bàn. Em đặt thêm 1 que rời. Bây giờ có tất cả mấy que?", "Bó chục vẫn còn nguyên. Bốn que rời thêm một que là năm que rời. Vậy có 10 + 5 = 15 que."],
     applications: {
       math: [
-        'Là chìa khóa vàng để em hiểu hàng chục – hàng đơn vị khi mở rộng lên các số đến 100 và 1 000.',
-        'Giúp em thực hiện bước “tách cho đủ 10” ở bài cộng qua 10 và trừ qua 10 ngay sau đây.',
+        'Có 1 bó chục và 4 que rời, em viết 14. Có 4 bó chục và 1 que rời, em viết 41.',
+        'Có 1 bó chục và 2 que rời. Cất 2 que rời, em còn đúng 10 que.',
       ],
       realWorld: [
-        'Đếm nhanh bút chì, kẹo hay trứng xếp theo vỉ 10 quả: thấy 1 vỉ 10 và 5 quả lẻ là đọc ngay 15 quả!',
-        'Đọc đúng số ngày trên tờ lịch tháng (từ ngày 11 đến ngày 20) và biết hôm qua, ngày mai là ngày mấy.',
+        'Một vỉ có 10 quả trứng. Thêm 5 quả bên ngoài vỉ là 15 quả trứng.',
+        'Trong hộp có 10 bút màu, trên bàn còn 3 bút màu. Em đếm tiếp 11, 12, 13. Có 13 bút màu.',
       ],
     },
     takeaways: [
@@ -209,17 +209,18 @@ export const OVERVIEWS_G14 = {
 
   'G01T07': {
     pilotLayout: true,
-    coreIdea: "Cộng qua 10 dễ hơn khi em làm tròn một chục trước.",
-    imageWhy: "Muốn tính 8 + 5, lấy 2 trong 5 để ghép với 8 thành 10. Còn 3 nên được 13.",
-    check: ["Muốn tính 9 + 5, em tách 5 thế nào?", "Tách 5 thành 1 và 4. Cộng 9 với 1 được 10, thêm 4 được 14."],
+    coreIdea: "Mỗi ô đựng được một quả trứng. Em chỉ vào từng ô còn trống rồi đếm. Mỗi ô trống cần thêm một quả lấy từ trên bàn.",
+    imageWhy: "Ở hình trên, 8 ô đã có trứng. Hai ô nét đứt còn trống. Em lấy 2 trong 5 quả trên bàn để lấp đầy khay. Hình dưới cho thấy khay đã đủ 10 quả, trên bàn còn 3 quả. Vậy ban đầu có tất cả 10 + 3 = 13 quả.",
+    followUp: "Trên bàn có 5 quả trứng. Em chuyển từng quả vào khay đang có 9 quả. Khi khay đủ 10 quả thì dừng. Trên bàn còn mấy quả?",
+    check: ["Khay mới có 10 ô, mỗi ô đựng 1 quả. Đã có 9 quả trong khay. Em cần thêm mấy quả để đủ 10?", "Em thêm 1 quả vì 9 + 1 = 10. Trên bàn có 5 quả. Em đã chuyển 1 quả vào khay nên trên bàn còn 5 − 1 = 4 quả. Vậy 9 + 5 = 14."],
     applications: {
       math: [
-        'Giúp em thuộc như in bảng cộng qua 10 (9+, 8+, 7+, 6+) — viên gạch bắt buộc để học cộng có nhớ lớp 2.',
-        'Rèn kỹ năng tách–ghép số linh hoạt để tính nhẩm nhanh mọi phép cộng nhiều chữ số về sau.',
+        'Có 9 que, thêm 4 que. Lấy 1 que trong 4 que mới để đủ 10. Ba que còn lại làm thành 13 que tất cả.',
+        'Có 7 bút, thêm 5 bút. Lấy 3 bút trong 5 bút mới cho đủ 10, còn 2 bút. Vậy 7 + 5 = 12.',
       ],
       realWorld: [
-        'Tính nhanh tổng số quả, số kẹo hay số trang sách đọc được trong hai ngày khi tổng vượt quá 10.',
-        'Đếm tổng số tiền lẻ hoặc số điểm tích lũy trong hai vòng chơi một cách gọn gàng.',
+        'Sáng em đọc 8 trang sách, chiều đọc thêm 4 trang. Đọc thêm 2 trang là đủ 10, rồi thêm 2 trang nữa được 12 trang.',
+        'Một hộp đựng được 10 viên bi. Em có 8 viên rồi được cho thêm 5 viên. Em cất đủ 10 viên trong hộp, còn 3 viên để ngoài.',
       ],
     },
     takeaways: [
@@ -243,26 +244,26 @@ export const OVERVIEWS_G14 = {
 
   'G01T08': {
     pilotLayout: true,
-    coreIdea: "Khi trừ qua 10, em có thể bớt đến 10 rồi bớt tiếp.",
-    imageWhy: "Có 13 que, cần bớt 5. Bớt 3 que để còn 10. Bớt tiếp 2 que còn 8.",
-    check: ["Tính 13 − 4. Đã bớt 3 thì còn phải bớt mấy que?", "Còn phải bớt 1 que. Ta được 10 − 1 = 9."],
+    coreIdea: "Muốn cất 5 que, em có thể cất 3 que trước rồi cất thêm 2 que. Cả hai lần là 3 + 2 = 5 que.",
+    imageWhy: "Mỗi vạch là một que. Dấu gạch chéo chỉ que đã cất. Từ 13 que, cất 3 que để còn 10. Cất thêm 2 que nữa, còn 8. Em đếm lại xem 8 que trên bàn và 5 que đã cất có đủ 13 que không.",
+    check: ["Xếp lại đủ 13 que. Lần này em cần cất 4 que. Em đã cất 3 trong 4 que ấy. Còn phải cất mấy que nữa? Trên bàn sẽ còn mấy que?", "Em cần cất thêm 4 − 3 = 1 que. Lúc đầu cất 3 que thì còn 10. Cất thêm 1 que thì còn 9. Thử lại, 9 + 4 = 13."],
     applications: {
       math: [
-        'Giúp em thành thạo bảng trừ qua 10 (11− đến 18−) — nền móng trực tiếp để học trừ có nhớ ở lớp 2.',
-        'Rèn thói quen kiểm tra kết quả bằng phép cộng ngược (lấy hiệu cộng số trừ) và giải bài toán so sánh hơn kém.',
+        'Có 12 viên bi, em muốn cho bạn 5 viên. Cho 2 viên trước thì còn 10. Muốn cho đủ 5 viên, em cho thêm 3 viên. Còn 7 viên.',
+        'Muốn kiểm tra 12 − 5 = 7, em cộng lại 7 + 5. Được 12, đúng bằng số bi lúc đầu.',
       ],
       realWorld: [
-        'Tính xem sau khi ăn bớt bánh, chia kẹo hay đọc xong một số trang sách thì còn lại bao nhiêu.',
-        'So sánh xem mình nhiều hơn hay ít hơn bạn bao nhiêu nhãn vở, sticker hoặc viên bi.',
+        'Đĩa có 11 quả táo. Em lấy 4 quả. Lấy 1 quả trước, còn 10. Lấy thêm 3 quả nữa, còn 7.',
+        'Mai có 13 nhãn vở. Nam có 8 nhãn vở. Ghép 8 nhãn của Mai với 8 nhãn của Nam. Mai còn thừa 5 nhãn, nên Mai nhiều hơn Nam 5 nhãn.',
       ],
     },
     takeaways: [
-      'Trừ qua 10 bằng 2 bước: trừ phần đơn vị lẻ để lùi về tròn 10, rồi lấy 10 trừ nốt phần còn lại.',
+      'Tính 13 − 5. Bớt 3 để còn 10. Vì 5 = 3 + 2 nên bớt thêm 2. Còn 8.',
       'Luôn kiểm tra kết quả phép trừ bằng cách cộng ngược (ví dụ 14 − 6 = 8 vì 8 + 6 = 14).',
       'Khi bài hỏi “nhiều hơn bao nhiêu” hay “ít hơn bao nhiêu”, ta cũng dùng phép trừ lấy số lớn trừ số bé.',
     ],
     lifeQuestions: [
-      {place: 'home', q: 'Khay có 12 cái bánh bao, cả nhà đã ăn hết 5 cái. Em tách 5 thành 2 và 3 để trừ về 10 trước rồi tính xem còn lại mấy cái.'},
+      {place: 'home', q: 'Khay có 12 cái bánh. Cả nhà ăn tất cả 5 cái. Buổi sáng ăn 2 cái, số còn lại trong 5 cái ấy ăn vào buổi trưa. Buổi trưa cả nhà ăn mấy cái? Trên khay còn mấy cái?'},
       {place: 'home', q: 'Trong giỏ có 14 quả dâu tây, em chia cho em bé 6 quả. Em tính xem mình còn mấy quả và thử cộng ngược lại để kiểm tra.'},
       {place: 'home', q: 'Quyển truyện có 15 trang, em đã đọc được 8 trang. Hỏi em còn phải đọc mấy trang nữa mới hết quyển truyện?'},
       {place: 'home', q: 'Em sưu tầm được 13 chiếc nhãn vở, anh có 7 chiếc. Em nhiều hơn anh bao nhiêu chiếc nhãn vở?'},
@@ -278,16 +279,16 @@ export const OVERVIEWS_G14 = {
   'G01T09': {
     pilotLayout: true,
     coreIdea: "Đọc hàng chục trước. Nếu hai số có cùng số chục, em so tiếp số đơn vị.",
-    imageWhy: "Số 14 có 1 chục và 4 đơn vị. Đổi chỗ hai chữ số được 41, có tới 4 chục nên lớn hơn 14.",
+    imageWhy: "Mỗi bó có 10 que. 14 chỉ có 1 bó, còn 41 có 4 bó. Dù bên 14 có nhiều que rời hơn, bên 41 vẫn có nhiều que hơn.",
     check: ["Số nào lớn hơn, 14 hay 17?", "Cả hai cùng có 1 chục. Vì 7 lớn hơn 4 nên 17 lớn hơn 14."],
     applications: {
       math: [
-        'Chuẩn bị để đặt tính cộng, trừ các số có hai chữ số thẳng hàng chục với chục, đơn vị với đơn vị.',
-        'Mở đường để lớp 2 học dễ dàng các số có ba chữ số đến 1 000.',
+        'So 32 và 28. Ba chục nhiều hơn hai chục nên 32 lớn hơn 28.',
+        'So 32 và 35. Cả hai cùng có 3 chục. Hai đơn vị ít hơn năm đơn vị nên 32 bé hơn 35.',
       ],
       realWorld: [
-        'Đọc đúng số trang sách, số nhà trên phố, số cân nặng hay điểm số lên tới 100.',
-        'So sánh nhanh giá tiền, chiều cao hay số thứ tự xếp hàng xem ai đứng trước, ai đứng sau.',
+        'Giá trên có 24 quyển sách. Giá dưới có 42 quyển. Giá dưới có nhiều sách hơn vì 4 chục lớn hơn 2 chục.',
+        'Em đang đọc trang 39. Lật sang trang tiếp theo, em thấy số 40. Ba chục và 9 đơn vị thêm 1 đơn vị là 4 chục.',
       ],
     },
     takeaways: [
@@ -316,12 +317,12 @@ export const OVERVIEWS_G14 = {
     check: ["Bớt 14 từ 37 thì còn bao nhiêu?", "7 bớt 4 còn 3 đơn vị. 3 chục bớt 1 chục còn 2 chục. Được 23."],
     applications: {
       math: [
-        'Tạo thói quen đặt tính thẳng cột chuẩn mực trước khi học cộng trừ có nhớ ở lớp 2.',
-        'Giúp em nhẩm các phép tính tròn chục (như 30 + 40, 80 − 20) để ước lượng kết quả.',
+        'Cộng 32 với 15. Hai đơn vị thêm năm đơn vị được bảy đơn vị. Ba chục thêm một chục được bốn chục. Kết quả là 47.',
+        'Trừ 15 khỏi 47. Bảy đơn vị bớt năm còn hai. Bốn chục bớt một còn ba chục. Vậy còn 32.',
       ],
       realWorld: [
-        'Tính tổng số sách, số kẹo hoặc tổng số bạn của hai lớp học mà không cần đếm lại từng cái.',
-        'Tính số trang sách còn lại phải đọc hoặc số tiền còn thừa đơn giản khi đi mua đồ cùng ba mẹ.',
+        'Rổ đỏ có 12 quả cam. Rổ xanh có 16 quả cam. Cả hai rổ có 12 + 16 = 28 quả.',
+        'Truyện có 36 trang. Em đã đọc 12 trang, còn 36 − 12 = 24 trang.',
       ],
     },
     takeaways: [
@@ -347,15 +348,15 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đặt một đầu bút sát vạch 0. Nhìn vạch ở đầu kia để biết bút dài bao nhiêu xăng-ti-mét.",
     imageWhy: "Đầu kia ở vạch 7. Từ 0 tới 7 có 7 khoảng dài 1 cm. Bút dài 7 cm.",
-    check: ["Nếu đầu kia ở vạch 6 thì sao?", "Bắt đầu ở 0, kết thúc ở 6. Bút dài 6 cm."],
+    check: ["Một chiếc bút khác có một đầu ở vạch 0 và đầu kia ở vạch 6. Bút dài mấy xăng-ti-mét?", "Bắt đầu ở 0, kết thúc ở 6. Bút dài 6 cm."],
     applications: {
       math: [
-        'Mở đầu cho cả chuỗi đơn vị đo độ dài ở lớp 2–4: dm, m, km và mm.',
-        'Giúp em biết cộng trừ số đo có kèm đơn vị (cm) và chuẩn bị cho việc tính chu vi hình ở lớp 3.',
+        'Giữa hai vạch 0 và 1 là một khoảng dài 1 cm. Từ vạch 0 đến vạch 4 có 4 khoảng như thế.',
+        'Một đoạn dây dài 7 cm. Cắt đi 2 cm thì còn 5 cm.',
       ],
       realWorld: [
-        'Tự đo chiều dài bút chì, cục tẩy, quyển vở hay chiều dài bàn học để chọn bìa bọc vở vừa khít.',
-        'Biết ước lượng xem một đồ vật có bỏ vừa vào hộp bút hay cặp sách của mình hay không.',
+        'Muốn biết bút có dài hơn hộp không, em đo cả bút và lòng hộp bằng cùng một thước.',
+        'Em đoán cục tẩy dài mấy xăng-ti-mét rồi đo lại. Nếu đoán 4 cm và đo được 5 cm thì em đoán thiếu 1 cm.',
       ],
     },
     takeaways: [
@@ -380,16 +381,16 @@ export const OVERVIEWS_G14 = {
   'G01T12': {
     pilotLayout: true,
     coreIdea: "Khi kim dài chỉ 12, đồng hồ chỉ giờ đúng. Nhìn kim ngắn để đọc số giờ.",
-    imageWhy: "Kim dài ở 12 và kim ngắn ở 3. Em đọc là 3 giờ đúng.",
-    check: ["Một giờ sau, kim ngắn chỉ số mấy?", "Kim ngắn đi từ 3 đến 4. Lúc ấy là 4 giờ đúng."],
+    imageWhy: "Ngày mai là thứ Ba. Khi kim dài chỉ số 12 và kim ngắn chỉ số 3, đồng hồ chỉ 3 giờ đúng. Buổi chiều, đó là lúc em hẹn gặp bạn.",
+    check: ["Bây giờ là 3 giờ chiều. Một giờ nữa, kim ngắn chỉ số mấy?", "Kim ngắn đi từ 3 đến 4. Lúc ấy là 4 giờ đúng."],
     applications: {
       math: [
-        'Nền tảng để lớp 2 và lớp 3 học giờ rưỡi, giờ kém, đọc từng phút và tính khoảng thời gian.',
-        'Giúp em hiểu các mối quan hệ thứ tự trước–sau và làm bài toán lịch tuần, lịch tháng.',
+        'Kim ngắn đi từ số 3 đến số 4, kim dài đi trọn một vòng. Đã qua 1 giờ.',
+        'Hôm nay là thứ Hai. Một ngày sau là thứ Ba. Hai ngày sau là thứ Tư.',
       ],
       realWorld: [
-        'Tự xem đồng hồ ở nhà để biết đã đến giờ dậy đi học, giờ ăn cơm hay giờ đi ngủ chưa.',
-        'Xem tờ lịch để biết hôm nay thứ mấy, cần mang vở môn gì và còn mấy ngày nữa đến cuối tuần.',
+        'Em bắt đầu đọc sách lúc 7 giờ tối. Khi đồng hồ chỉ 8 giờ tối, em đã đọc được 1 giờ.',
+        'Thứ Sáu em hẹn bạn hai ngày nữa sẽ gặp. Đếm thêm một ngày là thứ Bảy, thêm một ngày nữa là Chủ nhật.',
       ],
     },
     takeaways: [
@@ -399,7 +400,7 @@ export const OVERVIEWS_G14 = {
     ],
     lifeQuestions: [
       {place: 'home', q: 'Nhìn tờ lịch ở nhà hôm nay: hôm nay là thứ mấy, ngày mai là thứ mấy và còn mấy ngày nữa mới đến Chủ Nhật?'},
-      {place: 'home', q: 'Tối nay khi kim dài chỉ số 12 và kim ngắn chỉ số 7, nhà em thường đang làm gì? Nếu 2 giờ sau em đi ngủ thì lúc đó là mấy giờ?'},
+      {place: 'home', q: 'Buổi tối, kim dài chỉ số 12 nên đồng hồ đang chỉ giờ tròn. Kim ngắn chỉ số 7. Bây giờ là mấy giờ tối? Sau 2 giờ nữa, kim ngắn sẽ chỉ số mấy?'},
       {place: 'home', q: 'Em hãy kiểm tra đồng hồ treo tường hoặc đồng hồ báo thức trong phòng: kim nào ngắn hơn (chỉ giờ) và kim nào dài hơn (chỉ phút)?'},
       {place: 'home', q: 'Sáng Chủ Nhật nếu em thức dậy lúc 7 giờ và đọc truyện đến 9 giờ, em đã đọc truyện trong bao nhiêu giờ?'},
       {place: 'road', q: 'Sáng nay em rời nhà đi học lúc mấy giờ đúng (hoặc gần mấy giờ nhất)? Lúc đó kim ngắn gần số mấy trên đồng hồ?'},

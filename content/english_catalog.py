@@ -9,9 +9,9 @@ Every topic provides:
   and Reading/Grammar/Writing items.
 """
 
-def T(grade, cefr, title, goal, vocab, grammar, trap, example, listen_ex, visual, items):
+def T(grade, cefr, title, goal, vocab, grammar, trap, example, listen_ex, visual, items, *, opening):
     return dict(
-        grade=grade, cefr=cefr, title=title, goal=goal,
+        grade=grade, cefr=cefr, title=title, goal=goal, opening=opening,
         vocab=vocab, grammar=grammar, trap=trap,
         example=example, listen_ex=listen_ex, visual=visual, items=items
     )
@@ -39,7 +39,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen carefully. Which object is on the desk?', 'pencil', 'Em nghe “The pencil is on the desk”. “On the desk” là ở trên bàn. Quyển sách ở trong cặp, nên em chọn “pencil”.', ['book', 'bag', 'pencil', 'ruler'], 'The pencil is on the desk. The book is in the bag.', True, 'Nghe kỹ xem món đồ nào ở trên bàn.'),
         Q('listening', 'Listen.\nWhat colour is Mia’s hat?', 'yellow', 'Tìm từ đứng cạnh “hat” (mũ). “A yellow hat” là chiếc mũ vàng. “Green” là màu của chiếc cặp.', ['red', 'green', 'yellow', 'blue'], 'Mia wears a yellow hat and carries a green bag.', True, 'Nghe và chọn màu mũ của Mia.'),
         Q('grammar', 'Type the missing colour word: “The sky is _______.” (màu xanh dương)', 'blue', '“The sky” là bầu trời. Điền từ chỉ màu xanh dương để được “The sky is blue.”', None, 'The sky is blue.', False, 'Gõ từ tiếng Anh chỉ màu xanh dương.')
-      ]),
+      ],
+      opening='Bạn chỉ vào chiếc cặp màu xanh dương và nói “a blue bag”. Từ nào chỉ màu, từ nào chỉ chiếc cặp?'),
     T(1, 'Pre-A1', 'Numbers 1–10 & Counting (Số đếm 1–10)',
       'Đếm đồ vật từ 1 đến 10 và dùng danh từ số nhiều thêm -s.',
       'one, two, three, four, five, six, seven, eight, nine, ten; apples, cats, balls.',
@@ -54,7 +55,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen and count: How many balls are there in total?', '6', '“In total” hỏi tất cả có bao nhiêu quả bóng. Em nghe thấy “two red balls” và “four blue balls”. Cộng cả hai màu, ta có 2 + 4 = 6 quả.', ['4', '5', '6', '7'], 'Lan has two red balls and four blue balls.', True, 'Nghe rồi tính tổng số bóng.'),
         Q('listening', 'Listen.\nHow many pencils are in the box?', 'eight', 'Tìm số ngay trước “pencils” (bút chì). Em nghe “eight pencils”, nghĩa là có tám chiếc bút chì trong hộp.', ['six', 'seven', 'eight', 'nine'], 'There are eight pencils in the box.', True, 'Nghe số bút chì trong hộp.'),
         Q('vocab', 'Type the English word for the number 5:', 'five', 'Em cần viết bằng chữ. Đếm “one, two, three, four, five”. Từ thứ năm là “five”.', None, 'five', False, 'Gõ từ tiếng Anh của số 5.')
-      ]),
+      ],
+      opening='Một quả bóng là “one ball”. Em đếm thêm hai quả nữa. Khi nói “three balls”, cuối từ ball có thêm chữ gì?'),
     T(1, 'Pre-A1', 'Family & Friends (Gia đình & Bạn bè)',
       'Gọi tên thành viên gia đình và giới thiệu bằng “This is my...”.',
       'mother/mom (mẹ), father/dad (bố), sister (chị/em gái), brother (anh/em trai), friend (bạn).',
@@ -69,7 +71,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nHow many sisters does Nam have?', 'two', '“Sisters” là các chị em gái. Trong câu về gia đình Nam, “two sisters” cho biết Nam có hai chị em gái.', ['one', 'two', 'three', 'zero'], 'Nam lives with his mom, his dad, and two sisters.', True, 'Nghe xem Nam có mấy chị/em gái.'),
         Q('listening', 'Listen.\nWho is cooking in the kitchen?', 'dad', 'Nghe xem ai đi với “is cooking” (đang nấu ăn). “My dad is cooking” nghĩa là bố đang nấu ăn. Mẹ đang đọc sách.', ['mom', 'dad', 'sister', 'brother'], 'My mom is reading a book. My dad is cooking in the kitchen.', True, 'Nghe xem ai đang nấu ăn.'),
         Q('grammar', 'Type “He” or “She”: “This is my father. _______ is tall.”', 'He', '“My father” nghĩa là bố của em. Để nói tiếp về bố, dùng “He” ở đầu câu. “He is tall” nghĩa là bố cao.', None, 'This is my father. He is tall.', False, 'Gõ He hoặc She.')
-      ]),
+      ],
+      opening='Lan chỉ vào em gái mình và nói “This is my sister.” Em nghe thấy từ nào cho biết người Lan đang giới thiệu là chị hoặc em gái?'),
     T(1, 'Pre-A1', 'Animals & Actions (Con vật & Hành động)',
       'Gọi tên con vật quen thuộc và nói chúng làm được gì với “can”.',
       'bird (chim), fish (cá), rabbit (thỏ), frog (ếch), fly (bay), swim (bơi), jump (nhảy), run (chạy).',
@@ -84,7 +87,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen carefully.\nWhich animal is NOT mentioned?', 'dog', '“NOT mentioned” hỏi con vật em không nghe thấy. Em đã nghe “cat” (mèo), “bird” (chim) và “fish” (cá). Chỉ còn “dog” (chó).', ['cat', 'bird', 'fish', 'dog'], 'In the garden, there is a white cat, a green bird, and a small orange fish.', True, 'Nghe kỹ xem con vật nào KHÔNG được nhắc tới.'),
         Q('listening', 'Listen.\nCan the duck swim?', 'yes', '“Can the duck swim?” hỏi vịt có biết bơi không. “Can swim fast” nghĩa là bơi được, lại còn bơi nhanh. Em chọn “yes”.', ['yes', 'no', 'not stated'], 'The yellow duck can swim fast in the pond.', True, 'Nghe xem con vịt có biết bơi không.'),
         Q('vocab', 'Type the action word: “A bird can _______.” (bay)', 'fly', 'Sau “can” cần một từ chỉ hành động. “Bay” là “fly”, nên viết “A bird can fly.”', None, 'A bird can fly.', False, 'Gõ từ tiếng Anh nghĩa là bay.')
-      ]),
+      ],
+      opening='Con ếch nhảy được. Em nghe “A frog can jump.” Từ nào cho biết con ếch có thể làm việc đó?'),
     T(1, 'Pre-A1', 'Food & Drinks (Đồ ăn & Thức uống)',
       'Nói món mình thích hoặc không thích bằng “I like...” / “I don’t like...”.',
       'apple (táo), banana (chuối), bread (bánh mì), milk (sữa), water (nước), juice (nước ép).',
@@ -99,7 +103,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhich fruit does Ben NOT like?', 'pears', 'Chú ý “does not like” (không thích). Từ theo sau là “pears” (quả lê). Táo và nho là hai loại quả Ben thích.', ['apples', 'grapes', 'pears', 'bananas'], 'Ben likes apples and grapes, but he does not like pears.', True, 'Nghe xem Ben KHÔNG thích loại quả nào.'),
         Q('listening', 'Listen.\nHow many apples are on the plate?', 'three', 'Đề chỉ hỏi số táo. “Three red apples” là ba quả táo đỏ. Hai quả chuối cũng ở trên đĩa nhưng em chỉ đếm táo.', ['two', 'three', 'four', 'five'], 'There are three red apples and two bananas on the plate.', True, 'Nghe số quả táo trên đĩa.'),
         Q('vocab', 'Type the English word for “nước lọc”:', 'water', '“Water” là nước. Ví dụ, “I drink water” nghĩa là em uống nước.', None, 'water', False, 'Gõ từ tiếng Anh nghĩa là nước.')
-      ]),
+      ],
+      opening='Bạn nói “I like milk.” và chỉ vào cốc sữa. Em chỉ vào nải chuối và nói “I like bananas.” Phần nào trong hai câu cho biết mình thích một món?'),
     T(1, 'Pre-A1', 'Where Is It? (In, On, Under)',
       'Mô tả vị trí đồ vật với các giới từ in (trong), on (trên), under (dưới).',
       'in (ở trong), on (ở trên), under (ở dưới), box (hộp), chair (ghế), table (bàn).',
@@ -114,7 +119,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nIs the toy car on the table?', 'no', 'Xe có ở trên bàn không? “Inside the green box” là bên trong hộp xanh. Vì xe ở trong hộp và bài nghe nói “not on the table”, em chọn “no”.', ['yes', 'no', 'not stated'], 'My toy car is inside the green box, not on the table.', True, 'Nghe xem xe đồ chơi có ở trên bàn không.'),
         Q('listening', 'Listen.\nWhere is the key?', 'in the red bag', '“Where” hỏi chìa khóa ở đâu. Câu đầu nhắc đến “the red bag” (chiếc túi đỏ). Ở câu sau, “in there” nghĩa là trong chính chiếc túi ấy.', ['under the desk', 'in the red bag', 'on the chair', 'in the blue box'], 'Please look in the red bag. The key is in there.', True, 'Nghe xem chìa khóa ở đâu.'),
         Q('grammar', 'Type “in”, “on”, or “under”: “The fish swims _______ the water.”', 'in', 'Con cá bơi trong nước. Chọn “in” để được “in the water”. “On” là ở trên, “under” là ở dưới.', None, 'The fish swims in the water.', False, 'Gõ in, on hoặc under.')
-      ]),
+      ],
+      opening='Đặt bút vào trong hộp rồi đặt bút lên nắp hộp. Khi nào em nói “in the box”, khi nào em nói “on the box”?'),
 
     # ==================== GRADE 2 (Pre-A1+ / Starters) ====================
     T(2, 'Pre-A1', 'Daily Routines & Days (Thói quen & Ngày trong tuần)',
@@ -131,7 +137,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nDoes Ben swim on Thursday?', 'not stated', 'Em nghe việc Ben làm vào thứ Hai và thứ Tư. Bài nghe chưa kể về thứ Năm nên chưa biết Ben có đi bơi hôm đó không. Chọn “not stated” (chưa có thông tin).', ['yes', 'no', 'not stated'], 'Ben plays chess on Monday and draws pictures on Wednesday.', True, 'Nghe kỹ xem đoạn có nhắc tới Thứ Năm không.'),
         Q('listening', 'Listen.\nWhat does Tom do on Sunday morning?', 'rides his bike', '“What does Tom do” hỏi Tom làm gì. Sau “On Sunday morning” (sáng Chủ nhật), em nghe “rides his bike”. Đó là đi xe đạp.', ['goes to school', 'rides his bike', 'watches TV', 'sleeps late'], 'On Sunday morning, Tom rides his bike in the park with his dad.', True, 'Nghe hoạt động sáng Chủ Nhật của Tom.'),
         Q('vocab', 'Type the day after Saturday:', 'Sunday', 'Sau Thứ Bảy (Saturday) là Chủ Nhật (Sunday).', None, 'Sunday', False, 'Gõ tên ngày sau Thứ Bảy.')
-      ]),
+      ],
+      opening='Mỗi Chủ nhật, em đọc sách. Trong câu “I read on Sunday.”, từ nào cho biết em đọc sách vào ngày nào?'),
     T(2, 'Pre-A1', 'Weather & Clothes (Thời tiết & Trang phục)',
       'Mô tả thời tiết và chọn trang phục phù hợp với câu “It is sunny / rainy”.',
       'sunny (nắng), rainy (mưa), windy (có gió), cold (lạnh), hat (mũ), coat (áo khoác), umbrella (ô).',
@@ -146,7 +153,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat colour is Lucy’s raincoat?', 'yellow', '“Raincoat” là áo mưa. Nghe màu ngay trước từ này trong “yellow raincoat” (áo mưa vàng). Màu xanh là màu đôi ủng.', ['red', 'blue', 'yellow', 'pink'], 'It is starting to rain. Lucy puts on her yellow raincoat and blue boots.', True, 'Nghe màu áo mưa của Lucy.'),
         Q('listening', 'Listen.\nWhere did Sam leave his hat?', 'at school', '“Where” hỏi ở đâu. Trong “He left it at school”, “it” là chiếc mũ, còn “at school” cho biết Sam để mũ ở trường.', ['at home', 'in the park', 'at school', 'on the bus'], 'Sam cannot find his blue hat. Oh! He left it at school.', True, 'Nghe xem Sam để quên mũ ở đâu.'),
         Q('vocab', 'Type the weather word for “trời nắng”:', 'sunny', '“Sun” là mặt trời. Khi tả trời nắng, em viết “sunny” với hai chữ n, như trong “It is sunny.”', None, 'sunny', False, 'Gõ từ tiếng Anh nghĩa là trời nắng.')
-      ]),
+      ],
+      opening='Bạn nói “It is cold today.” Ngoài trời đang lạnh. Em sẽ chọn áo khoác hay áo phông mỏng? Em tìm từ chỉ thời tiết trong câu.'),
     T(2, 'Pre-A1', 'Rooms in the House (Các phòng trong nhà)',
       'Nhận diện các phòng và đồ đạc trong nhà với “There is / There are”.',
       'kitchen (bếp), bedroom (phòng ngủ), living room (phòng khách), bathroom (phòng tắm), sofa, bed, lamp.',
@@ -161,7 +169,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nHow many chairs are around the dining table?', 'four', 'Lắng nghe số đứng trước “wooden chairs” (ghế gỗ). “Four” nghĩa là bốn. Số “one” trong bài chỉ chiếc bàn.', ['two', 'three', 'four', 'six'], 'In the dining room, there is one round table and four wooden chairs.', True, 'Nghe số chiếc ghế quanh bàn ăn.'),
         Q('listening', 'Listen.\nWhich room has a green rug?', 'bedroom', 'Em nghe “My bedroom has” rồi đến “a soft green rug” (một tấm thảm xanh mềm). Vậy tấm thảm ở trong phòng ngủ, tức là “bedroom”.', ['kitchen', 'living room', 'bedroom', 'bathroom'], 'My bedroom has a small desk and a soft green rug on the floor.', True, 'Nghe xem phòng nào có tấm thảm xanh.'),
         Q('grammar', 'Type “is” or “are”: “There _______ two windows in this room.”', 'are', '“Two windows” là hai cửa sổ. Để nói có nhiều cửa sổ, dùng “There are”. Câu đầy đủ là “There are two windows in this room.”', None, 'There are two windows in this room.', False, 'Gõ is hoặc are.')
-      ]),
+      ],
+      opening='Phòng có một chiếc ghế. Em nói “There is one chair.” Khi thêm một chiếc nữa, em đổi câu thành “There are two chairs.” Em thấy những từ nào thay đổi?'),
     T(2, 'Pre-A1', 'At the Zoo & Adjectives (Sở thú & Tính từ so sánh)',
       'Mô tả con vật bằng tính từ (big, small, tall, fast) và so sánh hơn đơn giản.',
       'elephant (voi), giraffe (hươu cao cổ), monkey (khỉ), taller (cao hơn), bigger (to hơn), faster (nhanh hơn).',
@@ -176,7 +185,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat is the monkey eating?', 'a banana', 'Nghe cụm từ sau “is eating” (đang ăn). “A yellow banana” là một quả chuối vàng. Câu hỏi chỉ cần tên món ăn nên chọn “a banana”.', ['an apple', 'a carrot', 'a banana', 'bread'], 'Look up in the tree! The funny monkey is eating a yellow banana.', True, 'Nghe xem con khỉ đang ăn gì.'),
         Q('listening', 'Listen.\nHow many elephants did Hoa see?', 'three', 'Hoa thấy “two big elephants” (hai con voi lớn) và “one baby elephant” (một con voi con). Đếm cả hai nhóm được 2 + 1 = 3 con, tức là “three”.', ['one', 'two', 'three', 'four'], 'Hoa saw two big elephants and one baby elephant drinking water.', True, 'Nghe rồi đếm tổng số con voi.'),
         Q('grammar', 'Type the comparative of “tall”: “Nam is _______ than Minh.”', 'taller', 'Để nói Nam cao hơn Minh, thêm “er” vào “tall”. Đọc lại câu “Nam is taller than Minh.”', None, 'Nam is taller than Minh.', False, 'Gõ dạng so sánh hơn của tall.')
-      ]),
+      ],
+      opening='Một con voi đứng cạnh một con khỉ. Trong câu “An elephant is bigger than a monkey.”, con nào được nói là to hơn?'),
     T(2, 'Pre-A1', 'Telling Time (Xem giờ đúng & giờ rưỡi)',
       'Đọc giờ đúng (o’clock) và giờ rưỡi (half past / thirty) kèm giới từ “at”.',
       'seven o’clock (7 giờ đúng), half past seven / seven thirty (7 giờ 30), morning, afternoon.',
@@ -191,7 +201,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhen does the cartoon start?', '5:00', 'Em cần giờ phim bắt đầu. Sau “cartoon starts” có “at five o’clock”, tức 5 giờ. Lúc 4 giờ 30, Mia mới làm xong bài tập.', ['4:00', '4:30', '5:00', '5:30'], 'Mia finishes her homework at four thirty. Her favourite cartoon starts at five o clock.', True, 'Nghe giờ bắt đầu phim hoạt hình.'),
         Q('listening', 'Listen.\nHow long is the art class?', '1 hour', 'Lớp vẽ bắt đầu lúc 2 giờ và hết lúc 3 giờ. Câu hỏi “How long” hỏi lớp học kéo dài bao lâu. Lấy 3 − 2 = 1 giờ, tiếng Anh viết là “1 hour”.', ['30 minutes', '1 hour', '2 hours', '3 hours'], 'The art class starts at two o clock and ends at three o clock.', True, 'Nghe giờ bắt đầu và kết thúc để tính thời lượng.'),
         Q('grammar', 'Type the preposition (“in”, “on”, or “at”): “I go to bed _______ nine o’clock.”', 'at', 'Em đang nói về thời điểm đi ngủ. Trước mốc giờ cụ thể “nine o’clock”, điền “at” để được “at nine o’clock”.', None, 'I go to bed at nine o clock.', False, 'Gõ giới từ trước giờ.')
-      ]),
+      ],
+      opening='Đồng hồ chỉ 8 giờ đúng. Nửa giờ sau là 8 giờ 30 phút. Em nghe “eight o’clock” và “half past eight”. Cụm nào ứng với mỗi giờ?'),
     T(2, 'Pre-A1', 'Directions & Order (Chỉ đường & Thứ tự bước)',
       'Hiểu từ chỉ thứ tự (first, next, then) và hướng cơ bản (left, right, up, down).',
       'first (đầu tiên), next (tiếp theo), then (sau đó), left (trái), right (phải), stop (dừng).',
@@ -206,7 +217,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen carefully.\nWhich box should you pick up?', 'the green box', 'Nghe màu của chiếc hộp sau “Pick up” (nhấc lên). “The green box” là hộp xanh lá. “Not the red box” nhắc em đừng lấy hộp đỏ.', ['the red box', 'the blue box', 'the green box', 'both boxes'], 'Walk to the table. Pick up the green box, not the red box.', True, 'Nghe kỹ xem cần nhặt hộp màu nào.'),
         Q('listening', 'Listen.\nHow many steps left does the robot move?', 'two', '“Move two steps left” nghĩa là đi sang trái hai bước. Câu hỏi cần số bước, nên em viết “two”.', ['one', 'two', 'three', 'four'], 'Robot, turn around. Move two steps left, then stop.', True, 'Nghe số bước robot đi sang trái.'),
         Q('vocab', 'Type the opposite of “left”:', 'right', '“Left” là bên trái. Bên đối diện là bên phải, tiếng Anh viết là “right”.', None, 'right', False, 'Gõ từ trái nghĩa với left.')
-      ]),
+      ],
+      opening='Bạn hướng dẫn “First, stand up. Then, turn left.” Em cần đứng dậy hay quay trái trước? Từ nào chỉ việc làm đầu tiên?'),
 
     # ==================== GRADE 3 (A1 Movers) ====================
     T(3, 'A1', 'Present Continuous (Đang làm gì ngay lúc này)',
@@ -223,7 +235,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWho is playing the piano?', 'Hoa', '“Who” hỏi người thực hiện hành động. Em nghe “Hoa is playing the piano”, vậy người chơi đàn là Hoa. Lan đang đọc truyện tranh.', ['Lan', 'Hoa', 'Minh', 'Mom'], 'In the living room, Lan is reading a comic, and Hoa is playing the piano.', True, 'Nghe xem ai đang chơi đàn piano.'),
         Q('listening', 'Listen.\nAre the children watching TV now?', 'no', '“The TV is off” nghĩa là ti vi đang tắt. Các bạn nhỏ đang làm bài tập, vì vậy khi được hỏi các bạn có đang xem ti vi không, em trả lời “no”.', ['yes', 'no', 'not stated'], 'The TV is off. The children are doing their homework at the table.', True, 'Nghe xem các bạn nhỏ có đang xem TV không.'),
         Q('grammar', 'Type the -ing form of “write”: “She is _______ a letter.”', 'writing', 'Em cần dạng có đuôi “ing” sau “is”. Với “write”, bỏ e ở cuối rồi thêm “ing”. Đọc lại câu “She is writing a letter.”', None, 'She is writing a letter.', False, 'Gõ dạng thêm -ing của write.')
-      ]),
+      ],
+      opening='Một bạn đang đọc sách. Em nói “He is reading.” Nếu thêm một bạn cùng đọc, em đổi thành “They are reading.” Phần nào cho biết việc đọc đang diễn ra?'),
     T(3, 'A1', 'Present Simple & Habits (Thói quen hàng ngày)',
       'Dùng thì hiện tại đơn cho thói quen, lịch trình và chia động từ với he/she/it.',
       'always (luôn luôn), usually (thường), sometimes (thỉnh thoảng), never (không bao giờ), every day.',
@@ -238,7 +251,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat does Mr. Binh NEVER do on Sunday?', 'work at the office', '“Never” nghĩa là không bao giờ. Nghe phần sau từ này trong “He never works at the office”. Đó là việc làm ở văn phòng vào Chủ nhật.', ['cook dinner', 'read the news', 'work at the office', 'water the plants'], 'On Sunday, Mr. Binh always waters his plants and cooks lunch. He never works at the office.', True, 'Nghe xem chú Bình KHÔNG BAO GIỜ làm gì vào Chủ Nhật.'),
         Q('listening', 'Listen.\nHow often does Anna go to the library?', 'twice a week', '“How often” hỏi một việc diễn ra thường xuyên thế nào. Anna đến thư viện vào thứ Ba và thứ Năm hằng tuần. Hai lần mỗi tuần là “twice a week”.', ['once a week', 'twice a week', 'every day', 'never'], 'Anna goes to the library every Tuesday and Thursday after school.', True, 'Nghe tần suất Anna đi thư viện.'),
         Q('grammar', 'Type the correct form of “watch”: “She _______ cartoons at 6 PM.”', 'watches', 'Đây là việc cô ấy làm vào 6 giờ tối. Với chủ ngữ “she”, động từ “watch” kết thúc bằng “ch” nên thêm “-es”. Em viết “She watches cartoons at 6 PM.”', None, 'She watches cartoons at six PM.', False, 'Gõ dạng đúng của động từ watch.')
-      ]),
+      ],
+      opening='Em đi bộ tới trường mỗi ngày. Em nói “I walk to school.” Khi kể về Tom, em nói “Tom walks to school.” Động từ có thêm chữ gì?'),
     T(3, 'A1', 'Places in Town & Giving Directions (Nơi chốn & Chỉ đường)',
       'Đọc và nghe chỉ đường đến các địa điểm quen thuộc trong khu phố.',
       'library (thư viện), hospital (bệnh viện), supermarket (siêu thị), opposite (đối diện), next to (bên cạnh), between (ở giữa).',
@@ -253,7 +267,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhich way should Ben turn at the traffic lights?', 'turn right', 'Nghe đến mốc “at the traffic lights” (tại đèn giao thông). Chỉ dẫn tiếp theo là “turn right”, nghĩa là rẽ phải để tới bảo tàng.', ['turn left', 'turn right', 'go back', 'stop there'], 'Go straight along Green Street. At the traffic lights, turn right to see the museum.', True, 'Nghe xem Ben cần rẽ hướng nào ở đèn giao thông.'),
         Q('listening', 'Listen.\nHow many minutes does it take to walk to the station?', '10 minutes', 'Em nghe “ten minutes on foot”. “On foot” là đi bộ và “ten minutes” là 10 phút. Đề hỏi thời gian đi bộ nên trả lời “10 minutes”.', ['5 minutes', '10 minutes', '15 minutes', '20 minutes'], 'The train station is very close. It takes only ten minutes on foot.', True, 'Nghe thời gian đi bộ tới nhà ga.'),
         Q('vocab', 'Type the preposition for “ở giữa” (between / opposite / behind):', 'between', 'Muốn nói vị trí ở giữa hai vật, em dùng “between”. Ví dụ, “between two chairs” là ở giữa hai chiếc ghế.', None, 'between', False, 'Gõ từ tiếng Anh nghĩa là ở giữa.')
-      ]),
+      ],
+      opening='Em đi dọc con phố, lần lượt qua ngân hàng, công viên rồi thư viện. Trong câu “The park is between the bank and the library.”, từ nào cho biết công viên nằm ở giữa?'),
     T(3, 'A1', 'Countable, Uncountable & Quantities (Some / Any / Much / Many)',
       'Phân biệt danh từ đếm được và không đếm được; dùng some/any và How many / How much.',
       'water, milk, rice, sugar (không đếm được); eggs, oranges, sandwiches (đếm được).',
@@ -268,7 +283,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nHow much does one bottle of water cost?', '10,000 VND', '“Two bottles” là hai chai. “Twenty thousand dong altogether” là tổng cộng 20.000 đồng. Một chai cùng giá sẽ có giá 20.000 : 2 = 10.000 đồng.', ['5,000 VND', '10,000 VND', '15,000 VND', '20,000 VND'], 'Two bottles of water cost twenty thousand dong altogether.', True, 'Nghe giá 2 chai rồi tính giá 1 chai.'),
         Q('listening', 'Listen.\nIs there any orange juice in the fridge?', 'no', 'Nghe cụm “not any orange juice left”, nghĩa là đã hết nước cam. Trong tủ còn sữa và nước lọc. Với câu hỏi về nước cam, em chọn “no”.', ['yes', 'no', 'not stated'], 'We have some milk and cold water, but there is not any orange juice left.', True, 'Nghe xem trong tủ lạnh còn nước cam không.'),
         Q('grammar', 'Type “much” or “many”: “How _______ water do you drink every day?”', 'much', '“Water” ở đây chỉ lượng nước uống. Ta hỏi “How much water”. Nếu đếm từng cốc nước, ta sẽ dùng “How many glasses”.', None, 'How much water do you drink every day?', False, 'Gõ much hoặc many.')
-      ]),
+      ],
+      opening='Em định làm bánh và cần biết có đủ trứng, sữa không. Em hỏi “How many eggs?” nhưng lại hỏi “How much milk?” Thứ nào đếm được từng cái?'),
     T(3, 'A1', 'Past Simple — Was / Were (Quá khứ với Was / Were)',
       'Kể lại vị trí hoặc trạng thái trong quá khứ (yesterday, last week) với was/were.',
       'yesterday (hôm qua), last Sunday (Chủ Nhật tuần trước), happy, tired, at home, at the beach.',
@@ -283,7 +299,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhy was Minh absent from class yesterday?', 'he had a cold', '“Why” hỏi lý do. Tìm phần ngay sau “because” (vì). “He had a cold” có nghĩa là Minh bị cảm nên hôm qua bạn ấy nghỉ học.', ['he was on holiday', 'he missed the bus', 'he had a cold', 'not stated'], 'Minh was not at school yesterday because he had a cold. Today he feels much better.', True, 'Nghe lý do Minh nghỉ học hôm qua.'),
         Q('listening', 'Listen.\nHow was the weather last Sunday?', 'rainy', 'Em cần tìm thời tiết Chủ nhật trước. “It was rainy all afternoon” cho biết trời mưa suốt buổi chiều. Từ chỉ thời tiết là “rainy”.', ['sunny', 'rainy', 'snowy', 'windy'], 'We wanted to play outside last Sunday, but it was rainy all afternoon.', True, 'Nghe thời tiết Chủ Nhật tuần trước.'),
         Q('grammar', 'Type “was” or “were”: “The two puppies _______ very playful yesterday.”', 'were', '“Yesterday” chỉ quá khứ. “The two puppies” là hai chú chó con nên dùng “were”. Ta có “The two puppies were very playful yesterday.”', None, 'The two puppies were very playful yesterday.', False, 'Gõ was hoặc were.')
-      ]),
+      ],
+      opening='Hôm qua em ở nhà còn hai bạn ở trường. Em so sánh “I was at home.” với “They were at school.” Khi nào em dùng was, khi nào dùng were?'),
     T(3, 'A1', 'Reading Clues & Counting Cases (Đọc manh mối & Xét đủ cách)',
       'Đọc đoạn tiếng Anh ngắn để loại trừ khả năng sai và đếm đủ các lựa chọn hợp lệ.',
       'different (khác nhau), pair (cặp), possible (có thể), not stated (không được nêu).',
@@ -298,7 +315,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nDoes Anna read on Wednesday?', 'not stated', 'Em chỉ biết số trang Anna đọc vào thứ Hai và thứ Ba. Chưa có thông tin về thứ Tư nên chọn “not stated”. Chưa biết khác với biết chắc bạn ấy không đọc.', ['yes', 'no', 'not stated'], 'Anna reads ten pages on Monday and fifteen pages on Tuesday.', True, 'Nghe kỹ xem đoạn có nói về Thứ Tư không.'),
         Q('cases', 'How many 2-digit numbers with DIFFERENT digits can you make from {1, 2, 3}?', '6', 'Chọn chữ số hàng chục trước. Nếu chọn 1, em lập được 12 và 13 vì hai chữ số phải khác nhau. Bắt đầu bằng 2 hoặc 3 cũng có hai cách mỗi lần. Tổng cộng 3 × 2 = 6 số.', None, '', False, 'Nhập số lượng số lập được.'),
         Q('cases', 'A flag has 2 stripes (top and bottom) using {red, blue, green}. The two stripes must have DIFFERENT colours. How many flags can you make?', '6', 'Chọn một trong ba màu cho sọc trên. Ví dụ, nếu sọc trên đỏ thì sọc dưới chỉ có thể xanh dương hoặc xanh lá. Mỗi màu phía trên đều cho hai cách như vậy, nên có 3 × 2 = 6 lá cờ.', None, '', False, 'Nhập số lá cờ lập được.')
-      ]),
+      ],
+      opening='Quầy có “two kinds of cake” và “three kinds of juice”. Em chọn một loại bánh và một loại nước. Giữ nguyên một loại bánh, em ghép được với mấy loại nước?'),
 
     # ==================== GRADE 4 (A1+ Movers -> Flyers) ====================
     T(4, 'A1+', 'Past Simple — Regular & Irregular Verbs (Quá khứ đơn)',
@@ -315,7 +333,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nDid Tom finish his math homework before dinner?', 'yes', 'Tom làm xong bài Toán lúc 6 giờ và ăn tối lúc 6 giờ 30. Vì 6 giờ đến trước 6 giờ 30 nên đúng là Tom làm xong bài trước bữa tối. Em chọn “yes”.', ['yes', 'no', 'not stated'], 'Tom finished his math homework at six, ate dinner at six thirty, and read a storybook at eight.', True, 'Nghe thứ tự thời gian xem Tom có xong bài Toán trước bữa tối không.'),
         Q('listening', 'Listen.\nWhere did Ben lose his water bottle?', 'at the playground', 'Trong cặp và lớp học là những nơi Ben đã tìm. Nghe sau “he left his water bottle” để biết bạn để quên bình ở đâu. “At the playground” nghĩa là ở sân chơi.', ['on the bus', 'in the classroom', 'at the playground', 'in the library'], 'Ben looked in his bag and in the classroom, then remembered he left his water bottle at the playground.', True, 'Nghe xem Ben làm mất bình nước ở đâu.'),
         Q('grammar', 'Type the past tense of “buy”: “My dad _______ a new bike for me.”', 'bought', 'Dạng quá khứ của “buy” là “bought”. Điền vào câu, ta có “My dad bought a new bike for me.”', None, 'My dad bought a new bike for me.', False, 'Gõ dạng quá khứ của động từ buy.')
-      ]),
+      ],
+      opening='Hôm qua Lan đá bóng rồi về nhà. Em đọc “Lan played football and went home.” Vì sao em thấy played có đuôi ed còn went lại khác hẳn go?'),
     T(4, 'A1+', 'Comparatives & Superlatives (So sánh hơn & So sánh nhất)',
       'So sánh 2 vật (-er / more...) và từ 3 vật trở lên (the -est / the most...).',
       'fast→faster→the fastest; heavy→heavier→the heaviest; expensive→more expensive→the most expensive.',
@@ -330,7 +349,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWho is the youngest child?', 'Chi', '“Youngest” là nhỏ tuổi nhất. An 11 tuổi, Bình nhỏ hơn An một tuổi nên Bình 10 tuổi. Chi 8 tuổi, ít tuổi hơn cả hai bạn.', ['An', 'Binh', 'Chi', 'not stated'], 'An is eleven years old. Binh is one year younger than An, and Chi is eight.', True, 'Nghe tuổi các bạn để tìm người nhỏ nhất.'),
         Q('listening', 'Listen.\nWhich train ticket is cheaper?', 'the morning train', 'Từ “cheaper” hỏi vé nào rẻ hơn. Vé sáng giá 80.000 đồng, vé chiều giá 100.000 đồng. Vé sáng rẻ hơn 20.000 đồng nên chọn “the morning train”.', ['the morning train', 'the afternoon train', 'both cost the same'], 'The morning train costs eighty thousand dong, while the afternoon train costs one hundred thousand dong.', True, 'Nghe giá vé hai chuyến tàu.'),
         Q('grammar', 'Type the superlative of “good” (2 words, include “the”): “She is _______ singer in our class.”', 'the best', 'Đề so sánh với cả lớp, cần dạng so sánh nhất của “good”. Ba dạng lần lượt là “good”, “better”, “the best”. Điền đủ hai từ “the best”.', None, 'She is the best singer in our class.', False, 'Gõ dạng so sánh nhất của good (gồm cả từ the).')
-      ]),
+      ],
+      opening='Ba chiếc túi nặng 2 kg, 3 kg và 5 kg. Em muốn nói túi thứ hai nặng hơn túi đầu và túi cuối nặng nhất. Khi nào em dùng heavier, khi nào dùng heaviest?'),
     T(4, 'A1+', 'Future Plans — Going to & Will (Kế hoạch tương lai)',
       'Diễn đạt dự định với “be going to + V” và lời hứa/dự đoán với “will + V”.',
       'tomorrow (ngày mai), next week (tuần tới), pack (đóng gói), travel (du lịch), visit (thăm).',
@@ -345,7 +365,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhen will the school bus leave?', '7:45', 'Em cần giờ xe rời đi, nên tìm “will leave”. “Seven forty five” là 7 giờ 45 phút. Mốc 7 giờ 30 là giờ các bạn phải có mặt ở cổng trường.', ['7:15', '7:30', '7:45', '8:00'], 'Please arrive at the school gate by seven thirty. The bus will leave at seven forty five sharp.', True, 'Nghe kỹ giờ xe khởi hành (tránh bẫy giờ tập trung).'),
         Q('listening', 'Listen.\nWill Minh bring a camera to the picnic?', 'no', 'Nghe tên từng bạn kèm đồ mang theo. Minh mang nước và bản đồ. “An will bring the camera” cho biết An mang máy ảnh. Vì thế em trả lời “no” khi được hỏi về Minh.', ['yes', 'no', 'not stated'], 'For the picnic, Minh is going to bring water and a map. An will bring the camera.', True, 'Nghe xem Minh có mang máy ảnh không.'),
         Q('grammar', 'Type 1 word to complete: “She is _______ to study French next year.”', 'going', 'Cụm “is going to study” diễn tả dự định học. Câu đã có “is” và “to study”, nên chỉ điền “going”.', None, 'She is going to study French next year.', False, 'Gõ 1 từ còn thiếu.')
-      ]),
+      ],
+      opening='Lan đã chọn sách cho tối nay và nói “I’m going to read this book.” Bạn vừa nhờ giúp, Lan đáp “I’ll help you.” Việc nào Lan đã định làm từ trước?'),
     T(4, 'A1+', 'Modals — Must, Mustn’t & Should (Nội quy & Lời khuyên)',
       'Phân biệt điều bắt buộc (must), điều cấm (mustn’t) và lời khuyên (should / shouldn’t).',
       'must (phải), mustn’t (không được phép), should (nên), quiet (yên lặng), wear a helmet (đội mũ bảo hiểm).',
@@ -360,7 +381,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat MUST every cyclist wear on this road?', 'a helmet', '“Wear” là đội hoặc mặc. Ngay sau “must wear” có “a helmet”, tức mũ bảo hiểm. Đèn xe là thứ cần bật sau 6 giờ tối.', ['gloves', 'a helmet', 'sunglasses', 'a scarf'], 'Safety notice: Every cyclist on this bike lane must wear a helmet and turn on a light after six PM.', True, 'Nghe vật dụng bắt buộc phải đội khi đi xe đạp.'),
         Q('listening', 'Listen.\nCan you take photos inside the art room?', 'no', '“Cameras are not allowed” có nghĩa là phòng tranh không cho phép dùng máy ảnh. Em được ngắm tranh, nhưng khi được hỏi có thể chụp ảnh không, em chọn “no”.', ['yes', 'no', 'only with flash'], 'You may look at the paintings closely, but cameras are not allowed inside the art room.', True, 'Nghe xem có được chụp ảnh trong phòng tranh không.'),
         Q('grammar', 'Type “should” or “mustn’t”: “You _______ cross the street when the light is red.”', 'mustn’t|must not', 'Đèn đỏ là hiệu lệnh cấm đi qua đường. Dùng “mustn’t” (viết đầy đủ là “must not”) để nói về điều bị cấm. “Should” có nghĩa là nên làm.', None, 'You must not cross the street when the light is red.', False, 'Gõ should hoặc mustn’t.')
-      ]),
+      ],
+      opening='Ở bể bơi có bảng “You must shower first. You mustn’t run.” Em phải làm gì trước khi xuống nước? Việc nào bị cấm?'),
     T(4, 'A1+', 'Reading Clues & Not Stated (Ams & Archimedes)',
       'Tìm manh mối chính xác trong đoạn đọc và phân biệt điều bài không hề nhắc tới (not stated).',
       'clue (manh mối), shelf (kệ), empty (trống), arrive (đến nơi), not stated (không nêu).',
@@ -375,7 +397,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhere is the eraser?', 'not stated', 'Bài nghe cho biết chỗ cất vở và thước, còn bìa đỏ để trống. Không câu nào nói đến cục tẩy (“eraser”). Vì vậy em chưa xác định được vị trí và chọn “not stated”.', ['in the red folder', 'in the yellow folder', 'in the green folder', 'not stated'], 'Lan puts her notebook in the yellow folder and her ruler in the green folder. She leaves the red folder empty.', True, 'Nghe xem cục tẩy (eraser) ở đâu.'),
         Q('listening', 'Listen.\nWho is FIRST in the line?', 'Hoa', 'Hoa đứng trước Mai. Nam đứng sau Mai và Minh đứng ngay sau Nam. Xếp từ đầu hàng, ta có Hoa, Mai, Nam, Minh. Người đầu tiên là Hoa.', ['Hoa', 'Mai', 'Nam', 'Minh'], 'Four children stand in a line. Nam is behind Mai. Hoa is in front of Mai. Minh is right behind Nam.', True, 'Nghe thứ tự đứng hàng để tìm người đầu hàng.'),
         Q('reading', 'Read: “Four boxes hold 1, 2, 3, and 4 coins. Box A has more than Box B. Box C has 4 coins. Box B has 2 coins.” How many coins are in Box A?', '3', 'Hộp C có 4 xu và hộp B có 2 xu. Còn hai khả năng cho A là 1 hoặc 3 xu. Vì A nhiều xu hơn B nên A phải có 3 xu.', None, '', False, 'Nhập số xu trong hộp A.')
-      ]),
+      ],
+      opening='Em đọc “Mia puts two books in a red bag.” Em biết chiếc cặp màu gì. Em có biết hai quyển sách màu gì không?'),
     T(4, 'A1+', 'Grid Paths & Step Cases (Xét đủ đường đi & trường hợp)',
       'Đọc chỉ dẫn lưới, kiểm tra trình tự bước và đếm đủ mọi cách thỏa mãn ràng buộc.',
       'shortest path (đường ngắn nhất), without stepping on (không bước vào), different pairs (cặp khác nhau).',
@@ -390,7 +413,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'Start at (0,0). Move one square RIGHT or UP at a time. How many shortest paths reach (3,1) without stepping on the blocked square (1,1)?', '2', 'Em cần đi sang phải 3 bước và đi lên 1 bước. Nếu đi lên ở bước 1 hoặc 2, sau hai bước em đều tới ô cấm (1,1). Chỉ còn hai cách hợp lệ là phải, phải, lên, phải và phải, phải, phải, lên.', None, '', False, 'Số đầu chỉ cột, số sau chỉ hàng. Em bắt đầu ở góc dưới bên trái, tránh ô có dấu ×.'),
         Q('listening', 'Listen carefully.\nHow many valid 2-letter codes can you make?', '4', 'Chữ đầu chỉ có thể là A hoặc B. Hai chữ phải khác nhau nên bắt đầu bằng A có AB, AC. Bắt đầu bằng B có BA, BC. Đếm được tất cả 4 mã.', ['2', '3', '4', '6'], 'A code has two different letters chosen from A, B, and C. The first letter cannot be C.', True, 'Nghe điều kiện tạo mã rồi đếm đủ số mã.'),
         Q('cases', 'Type the number: How many 2-digit EVEN numbers with different digits can be made from {0, 1, 2, 3}?', '5', 'Chữ số cuối phải là 0 hoặc 2 để số lập được là số chẵn. Nếu cuối là 0, em có 10, 20, 30. Nếu cuối là 2, em có 12, 32 vì hàng chục không thể là 0 hay trùng chữ số 2. Có 3 + 2 = 5 số.', None, '', False, 'Nhập số lượng số chẵn lập được.')
-      ]),
+      ],
+      opening='Từ ô A1 đến B2, em phải đi một bước sang phải và một bước lên trên. Em thử xếp hai lệnh “right” và “up” theo mọi thứ tự có thể.'),
 
     # ==================== GRADE 5 (A2 Flyers -> Vào 6 CLC) ====================
     T(5, 'A2', 'Present Perfect Basics (Hiện tại hoàn thành)',
@@ -407,7 +431,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nSince what year has Ms. Hoa taught at this school?', '2019', 'Đoạn nghe nói “since 2019”.', ['2017', '2018', '2019', '2020'], 'Ms. Hoa is our favourite teacher. She has taught English at this school since twenty nineteen.', True),
         Q('grammar', 'Choose the grammatically correct sentence.', 'They have already packed their bags.', 'already đứng giữa have và V3/ed.', ['They already has packed their bags.', 'They have already packed their bags.', 'They have pack already their bags.', 'They are already packed their bags.'], ''),
         Q('grammar', 'Type 1 word (“since” or “for”): “He has played the violin _______ he was six.”', 'since', 'Trước mệnh đề chỉ mốc thời gian dùng since.', None, '')
-      ]),
+      ],
+      opening='Bạn nói “I have lived here since 2020.” rồi giải thích mình vẫn sống ở đây. Năm 2020 cho biết lúc bắt đầu hay khoảng thời gian đã trôi qua?'),
     T(5, 'A2', 'First Conditional & Conjunctions (Câu điều kiện loại 1)',
       'Nối nguyên nhân – kết quả tương lai bằng “If + hiện tại đơn, S + will + V” và unless/because/although.',
       'if (nếu), unless (trừ khi / nếu không), because (bởi vì), although (mặc dù).',
@@ -422,7 +447,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWill Nam get a bonus sticker?', 'no', 'Đoạn nghe nói chỉ nhận sticker nếu nộp trước Thứ Năm; Nam nộp Thứ Sáu.', ['yes', 'no', 'not stated'], 'Students will get a bonus sticker only if they submit the poster before Thursday. Nam submitted his on Friday.', True),
         Q('grammar', 'Sentence Transformation (1 word): “If you don’t hurry, you will miss the bus.” → _______ you hurry, you will miss the bus.', 'Unless', 'Unless = If ... not.', None, ''),
         Q('grammar', 'Type 1 word: “Although she was tired, she _______ her homework.” (finish — quá khứ)', 'finished', 'Đề yêu cầu kể việc đã làm xong trong quá khứ. Thêm -ed vào finish để được finished.', None, '')
-      ]),
+      ],
+      opening='Em đọc “If it rains tomorrow, we will stay at home.” Trời đã mưa chưa? Điều gì cần xảy ra để cả nhóm ở nhà theo dự định này?'),
     T(5, 'A2', 'Word Formation & Parts of Speech (Cấu tạo từ cơ bản)',
       'Nhận diện vị trí danh từ, động từ, tính từ, trạng từ để biến đổi đúng gốc từ — dạng trọng tâm thi Vào 6 CLC.',
       'care→careful/carefully; fluent→fluently; beauty→beautiful; decide→decision; differ→different.',
@@ -437,7 +463,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Choose the word that completes the sentence.\n“The soup smells _______.”', 'delicious', 'Sau động từ tri giác smells dùng tính từ delicious.', ['delicious', 'deliciously', 'delicacy', 'delight'], ''),
         Q('listening', 'Listen.\nWhy did the teacher praise Minh?', 'for his helpfulness', 'Đoạn nghe nói cô khen Minh vì luôn sẵn sàng giúp bạn mới.', ['for running fast', 'for his helpfulness', 'for winning chess', 'for singing well'], 'The teacher praised Minh today because he was very helpful to the new student in class.', True),
         Q('grammar', 'Word Formation (1 word): “She made a wise _______.” (DECIDE)', 'decision', 'Sau tính từ wise cần danh từ decision.', None, '')
-      ]),
+      ],
+      opening='Trong “a careful driver” và “drive carefully”, một từ tả người lái xe, một từ tả cách lái. Em thử tìm hai từ cùng bắt nguồn từ care.'),
     T(5, 'A2', 'Science & Social Reading (Đọc hiểu kiểu Trần Đại Nghĩa)',
       'Đọc hiểu kiến thức khoa học – đời sống bằng tiếng Anh và phân tích dữ liệu ngắn.',
       'protein (đạm), skeleton (bộ xương), solar energy (năng lượng mặt trời), recycle (tái chế), habitat (môi trường sống).',
@@ -452,7 +479,8 @@ ENGLISH_CATALOG = [
         Q('reading', '[Đề Khảo sát Lớp 6 Trần Đại Nghĩa 2024–2025] What kind of energy does the sun provide?', 'Solar energy', 'Mặt trời cung cấp năng lượng mặt trời (Solar energy).', ['Wind energy', 'Solar energy', 'Tidal energy', 'Nuclear energy'], ''),
         Q('listening', 'Listen to the recycling guide: Which item goes into the BLUE bin?', 'paper', 'Đoạn nghe quy định thùng xanh dương đựng giấy (paper).', ['glass bottles', 'food waste', 'paper', 'batteries'], 'At our eco-school, put food waste in the green bin, plastic and glass in the yellow bin, and clean paper in the blue bin.', True),
         Q('reading', 'Read: “Changi Airport uses rainwater harvesting for cooling and watering plants, not for drinking.” Is harvested rainwater used for drinking there?', 'no', 'Đoạn ghi rõ “not for drinking” → no.', ['yes', 'no', 'not stated'], '')
-      ]),
+      ],
+      opening='Bài đọc viết “Plants need light to grow.” Câu hỏi là “What do plants need to grow?” Em tìm cụm từ trùng nhau rồi chỉ ra điều cây cần.'),
     T(5, 'A2', 'Logic Elimination in English (Ams & Archimedes)',
       'Giải bài toán suy luận loại trừ nhiều ràng buộc viết hoàn toàn bằng tiếng Anh.',
       'label (nhãn), opposite (đối diện), to the left of (bên trái của), altogether (tổng cộng).',
@@ -467,7 +495,8 @@ ENGLISH_CATALOG = [
         Q('reading', 'Four friends sit at a round table: An, Binh, Chi, and Dung. An sits opposite Chi. Binh is to the left of An. Who sits to the right of Chi?', 'Binh', 'Nhìn từ phía đối diện (Chi), bên trái của An chính là bên phải của Chi → Binh.', ['An', 'Binh', 'Dung'], ''),
         Q('listening', 'Listen.\nWho finishes THIRD in the race?', 'Ken', 'Thứ tự: Max → Tom → Ken → Lisa → Ken thứ ba.', ['Tom', 'Ken', 'Lisa', 'Max'], 'In a race, Tom finishes before Ken. Lisa finishes after Ken. Max finishes before Tom.', True),
         Q('reading', 'Three boxes hold a coin, a key, or a ring. The coin is not in Box 1. Box 2 does not hold the ring or the coin. Which box holds the coin? (Type 1, 2, or 3)', '3', 'Box 2 chứa key; coin không ở 1 và 2 nên coin ở Box 3.', None, '')
-      ]),
+      ],
+      opening='Ba bạn nhận ba màu khác nhau. Em đọc “Lan has red. Ben does not have blue.” Nếu chỉ còn xanh dương và vàng, Ben nhận màu nào?'),
     T(5, 'A2', 'Schedule & Case Checking (Xét đủ lịch trình & trường hợp)',
       'Đọc bảng giờ, điều kiện xếp lịch và liệt kê đủ tất cả các trường hợp hợp lệ.',
       'in a row (liền kề), valid (hợp lệ), earlier than (sớm hơn), refuses to (từ chối).',
@@ -482,7 +511,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'Three students (An, Binh, Chi) sit on 3 chairs in a row. An refuses to sit in the middle chair. How many different seating orders are possible?', '4', 'An có 2 chỗ (trái/phải), 2 bạn kia đổi chỗ 2 cách → 4 cách.', None, ''),
         Q('listening', 'Listen to the airport announcement: Which gate should Flight SQ108 passengers go to?', 'B7', 'Thông báo đổi từ cổng A4 sang B7.', None, 'Passengers for flight S Q one zero eight to Hanoi, your gate has changed from Gate A four to Gate B seven.', True),
         Q('cases', 'You have 1-hour slots at 9:00, 10:00, and 11:00. Place Math earlier than English. How many ways can you place them?', '3', '(9,10), (9,11), (10,11) → 3 cách.', None, '')
-      ]),
+      ],
+      opening='Lịch có ba buổi từ thứ Ba đến thứ Năm. Thông báo ghi “English is on Tuesday. Art is the next day.” Buổi Mỹ thuật rơi vào thứ mấy?'),
 
     # ==================== GRADE 6 (A2+ KET) ====================
     T(6, 'A2+', 'Tenses Review & Time Markers (Hiện tại – Quá khứ – Tương lai)',
@@ -499,7 +529,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhen will the photography exhibition open?', 'next Monday', 'Đoạn nghe nói triển lãm mở vào Thứ Hai tuần tới.', ['this Friday', 'this Saturday', 'next Monday', 'next month'], 'Students must hand in their photos by Friday. The exhibition will officially open next Monday morning.', True),
         Q('grammar', 'Choose: “Look at those dark clouds! It _______ soon.”', 'is going to rain', 'Có dấu hiệu rõ ràng trước mắt (mây đen) → be going to.', ['rains', 'rained', 'is going to rain', 'was raining'], ''),
         Q('grammar', 'Type 1 word: “While I was reading, my phone _______.” (ring — quá khứ)', 'rang', 'Quá khứ của ring là rang.', None, '')
-      ]),
+      ],
+      opening='So sánh “She walks to school every day.” và “She walked to school yesterday.” Cụm từ nào cho biết đây là thói quen, cụm nào chỉ một việc đã qua?'),
     T(6, 'A2+', 'Signs, Notices & Short Messages (Đọc biển báo kiểu KET)',
       'Đọc hiểu nhanh các thông báo, biển báo, tin nhắn ngắn — dạng Part 1 chuẩn Cambridge KET.',
       'notice (thông báo), return within (trả trong vòng), late fee (phí trễ hạn), valid (còn hiệu lực).',
@@ -514,7 +545,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen to the museum notice: Which floor is closed today?', 'the second floor', 'Tầng 1 và tầng 3 mở; tầng 2 đóng cửa sửa chữa.', ['the first floor', 'the second floor', 'the third floor', 'all floors'], 'Welcome to the History Museum. The first and third floors are open as usual, while the second floor is closed for repairs today.', True),
         Q('reading', 'Notice: “NO FOOD OR DRINKS NEAR THE COMPUTERS.” What does this mean?', 'You must not eat or drink by the computers.', 'Cấm mang đồ ăn/thức uống lại gần máy tính.', ['Computers are free to use.', 'You must not eat or drink by the computers.', 'Drinks are sold inside.', 'Only water is allowed.'], ''),
         Q('reading', 'Sign: “BUSES EVERY 15 MINUTES FROM 7:00.” Minh arrives at 7:20. What time is the next bus? (Format H:MM)', '7:30', 'Các chuyến 7:00, 7:15, 7:30 → chuyến tiếp theo là 7:30.', None, '')
-      ]),
+      ],
+      opening='Thư viện ghi “Return books before 5 p.m. on Friday.” Nếu em đến đúng 5 giờ chiều thứ Sáu, em có kịp hạn không? Hãy để ý từ before.'),
     T(6, 'A2+', 'Connectors & Cause–Effect (Liên từ & Nhân quả)',
       'Dùng so, because, although, however, therefore để nối hai mệnh đề logic.',
       'however (tuy nhiên), therefore (vì vậy), although (mặc dù), so (cho nên).',
@@ -529,7 +561,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nDid the team finish the robot on time despite the broken motor?', 'yes', 'Đoạn nghe nói dù hỏng motor tối hôm trước, nhóm vẫn kịp hoàn thành trước hạn.', ['yes', 'no', 'not stated'], 'Even though a motor broke the night before the contest, Team B replaced it and finished their robot on time.', True),
         Q('grammar', 'Type 1 word (“because” or “although”): “_______ the box was light, it held a valuable medal.”', 'Although', 'Hai vế tương phản (nhẹ vs quý giá) → Although.', None, ''),
         Q('grammar', 'Type 1 word: “He missed the train, _______ he took a taxi instead.”', 'so', 'Chỉ kết quả sau dấu phẩy → so.', None, '')
-      ]),
+      ],
+      opening='Em đọc “We stayed inside because it rained.” Việc nào là nguyên nhân? Nếu kể việc trời mưa trước, em dùng so để nối hai ý thế nào?'),
     T(6, 'A2+', 'Inference & Quantifiers (Suy luận từ All / None / Only)',
       'Đọc hiểu chặt chẽ các từ lượng hóa (all, every, none, only) để không suy diễn sai.',
       'every (mọi), none of (không có cái nào), only (chỉ), must be (chắc chắn là).',
@@ -544,7 +577,8 @@ ENGLISH_CATALOG = [
         Q('reading', 'Every student in Class 6A plays chess or badminton (or both). 18 play chess, 17 play badminton, and 5 play both. How many students are in Class 6A?', '30', '18 + 17 − 5 = 30 học sinh.', None, ''),
         Q('listening', 'Listen to the survey results: How many students like BOTH Math and English?', '4', '12 + 10 − 18 = 4 học sinh.', None, 'In a group of eighteen students, twelve like Math, ten like English, and every student likes at least one of the two subjects.', True),
         Q('reading', '“All penguins are birds. No bird has four legs.” Which statement MUST be true?', 'No penguin has four legs', 'Chim cánh cụt là chim, mà không loài chim nào có 4 chân.', ['All birds are penguins', 'No penguin has four legs', 'Some penguins have four legs'], '')
-      ]),
+      ],
+      opening='“All players wear blue.” Cả đội đều mặc áo xanh. Chỉ nhìn thấy một người mặc xanh, em có thể kết luận người ấy thuộc đội không?'),
     T(6, 'A2+', 'Passive Voice Intro (Câu bị động cơ bản)',
       'Hiểu và chuyển đổi câu bị động ở thì hiện tại đơn và quá khứ đơn (be + V3/ed).',
       'is made of (được làm từ), was built (được xây), is spoken (được nói), was invented (được phát minh).',
@@ -559,7 +593,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (2 words): “Millions of people speak English.” → English _______ by millions of people.', 'is spoken', 'Bị động hiện tại đơn của speak → is spoken.', None, ''),
         Q('listening', 'Listen.\nWho painted the mural in the school hall?', 'Grade 6 students', 'Đoạn nghe nói bức tranh tường được vẽ bởi học sinh lớp 6.', ['the art teacher', 'Grade 6 students', 'local artists', 'parents'], 'The colourful mural in the main hall was designed and painted by Grade six students last spring.', True),
         Q('grammar', 'Type the past participle (V3) of “write”: “This book was _______ by a Vietnamese author.”', 'written', 'write → wrote → written.', None, '')
-      ]),
+      ],
+      opening='So sánh “Lan painted the door.” và “The door was painted by Lan.” Ai làm việc sơn cửa? Câu nào đưa cánh cửa lên đầu?'),
     T(6, 'A2+', 'Conditions & Case Counting (Đếm trường hợp bằng tiếng Anh)',
       'Đọc điều kiện tổ hợp bằng tiếng Anh và đếm chính xác không sót không trùng.',
       'in order (theo thứ tự), tournament (giải đấu), without picking both (không chọn cả hai).',
@@ -574,7 +609,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'A password has 1 vowel from {A, E} followed by 1 EVEN digit from {1, 2, 3, 4}. How many passwords are possible?', '4', '2 nguyên âm × 2 chữ số chẵn (2, 4) = 4 mật khẩu.', None, ''),
         Q('listening', 'Listen.\nWhen do BOTH lights flash together from second 1 through second 12, including second 12?', '6s and 12s', 'Mỗi 6 giây hai đèn lại cùng chớp. Từ giây thứ 1 đến hết giây thứ 12 có hai mốc là 6 và 12 giây.', ['6s only', '6s and 12s', '4s, 8s, 12s', '3s, 6s, 9s'], 'A red light flashes every two seconds and a blue light flashes every three seconds, starting together at zero seconds.', True),
         Q('cases', 'Five runners A, B, C, D, E finish a race. A is neither first nor last. How many finishing positions can A take?', '3', 'Hạng 2, 3 hoặc 4 → 3 vị trí.', None, '')
-      ]),
+      ],
+      opening='Một quầy có 2 loại bánh và 3 loại nước. Chọn “a cake and a drink” khác chọn “a cake or a drink” ở điểm nào? Mỗi lần em lấy mấy món?'),
 
     # ==================== GRADE 7 (A2+ -> B1) ====================
     T(7, 'A2+', 'Relative Clauses Basics (Mệnh đề quan hệ who/which/where)',
@@ -591,7 +627,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Complete (1 word): “That is the girl _______ brother plays for the city team.”', 'whose', '“Brother” ở đây là anh hoặc em trai của cô gái. Cần một từ vừa nối hai phần câu vừa chỉ quan hệ sở hữu. Cụm “the girl whose brother…” diễn đạt đúng quan hệ đó.', None, ''),
         Q('listening', 'Listen.\nWho gave Nam the astronomy book?', 'his uncle', '“Was given to him” cho biết Nam là người nhận sách. Tìm người tặng sau “by”. Cụm “by his uncle” cho biết người tặng là chú của Nam.', ['his dad', 'his teacher', 'his uncle', 'his friend'], 'Nam loves the astronomy book which was given to him by his uncle, who works at an observatory.', True),
         Q('grammar', 'Type “who”, “which”, or “where”: “Hoi An is a town _______ lanterns light up every evening.”', 'where', 'Vế sau nói đèn lồng sáng ở nơi đó. Dùng “where” thay cho “in that town”, ta có “a town where lanterns light up”.', None, '')
-      ]),
+      ],
+      opening='Em đọc “This is the park where we met.” Phần sau từ park cho biết thêm điều gì? Em thử thay park bằng school rồi đọc lại.'),
     T(7, 'A2+', 'Past Continuous vs Past Simple (Hành động đang diễn ra & xen vào)',
       'Dùng “was/were + V-ing” cho hành động nền và Past Simple cho hành động cắt ngang.',
       'while (trong khi), when (khi), suddenly (bất ngờ), power cut (mất điện).',
@@ -606,7 +643,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhy didn’t Mia answer her phone at 7 PM?', 'she was practising piano', 'Sau lời xin lỗi, Mia nói “I was practising the piano” và cho biết mình không nghe tiếng chuông. Cô đang tập đàn nên đã lỡ cuộc gọi lúc 7 giờ.', ['she was sleeping', 'she was practising piano', 'her battery was dead', 'she left it at school'], 'Sorry I missed your call at seven. I was practising the piano and did not hear it ring.', True),
         Q('grammar', 'Type 1 word: “_______ they were hiking, they spotted a rare bird.” (While / During)', 'While', 'Sau chỗ trống có cả người thực hiện (“they”) và hành động (“were hiking”). Dùng “While they were hiking”. Với “during” em cần cụm danh từ, chẳng hạn “during the hike”.', None, ''),
         Q('grammar', 'Type the past tense of “fall”: “He was climbing the ladder when he _______.”', 'fell', 'Việc ngã xảy ra khi anh ấy đang leo thang. Dùng quá khứ đơn cho hành động xen vào. “Fall” chuyển thành “fell”.', None, '')
-      ]),
+      ],
+      opening='“I was reading when the phone rang.” Việc gì đang diễn ra khi điện thoại reo? Em thử đặt hai việc đó lên cùng một dòng thời gian.'),
     T(7, 'A2+', 'Modals of Logic & Rules (Unless / Neither / Up to)',
       'Đọc chính xác các cấu trúc điều kiện, phủ định kép và giới hạn số lượng.',
       'unless (trừ khi), neither... nor... (cả hai đều không), up to (tối đa), at least (ít nhất).',
@@ -621,7 +659,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nHow much does a student pay for the train ticket?', '90,000 VND', 'Giá vé thường là 120 000 đồng. Học sinh được giảm 25%, tức một phần tư giá vé. Bớt 120 000 : 4 = 30 000 đồng, còn phải trả 90 000 đồng.', ['80,000 VND', '90,000 VND', '95,000 VND', '100,000 VND'], 'A standard train ticket costs one hundred twenty thousand dong. Students receive a twenty five percent discount.', True),
         Q('reading', '“All mammals are warm-blooded. Whales are mammals.” Which MUST be true?', 'Whales are warm-blooded', 'Câu đầu nói mọi động vật có vú đều có máu nóng. Câu sau xếp cá voi vào đúng nhóm đó. Áp dụng tính chất của cả nhóm cho cá voi, ta được “Whales are warm-blooded”.', ['All warm-blooded animals are whales', 'Whales are warm-blooded', 'Fish are warm-blooded'], ''),
         Q('reading', 'Four students finished a quiz. A scored higher than B. C scored lower than D. B scored higher than D. Who had the lowest score?', 'C', 'A cao điểm hơn B, B cao hơn D, còn D cao hơn C. Xếp từ cao xuống thấp được A, B, D, C. Vậy C có điểm thấp nhất.', ['A', 'B', 'C', 'D'], '')
-      ]),
+      ],
+      opening='Một phòng họp ghi “Up to six people”. Nhóm 6 người có được vào cùng lúc không? Nếu thêm một người thì sao?'),
     T(7, 'A2+', 'Reported Speech Intro (Câu tường thuật cơ bản)',
       'Thuật lại lời nói của người khác bằng “said (that) / told sb (that)” và lùi thì cơ bản.',
       'said, told, explained, lùi thì (am/is→was, can→could, will→would).',
@@ -636,7 +675,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (1 word): “I will call you,” Hoa said. → Hoa said she _______ call me.', 'would', 'Hoa nói “I will call you”. Khi kể lại bằng “Hoa said…”, đổi “will” thành “would”. Cụm cần dùng là “she would call”.', None, ''),
         Q('listening', 'Listen.\nWhy did Coach cancel Friday’s training?', 'the field is flooded', 'Câu hỏi “Why” yêu cầu tìm nguyên nhân. Sau “because”, em nghe “the football field was flooded”, nghĩa là sân bóng bị ngập. Vì vậy buổi tập bị hủy.', ['Coach is travelling', 'the field is flooded', 'it is a holiday', 'the lights broke'], 'Coach sent a message saying that Friday training was cancelled because the football field was flooded.', True),
         Q('grammar', 'Type “said” or “told”: “My teacher _______ us to check our spelling carefully.”', 'told', 'Ngay sau chỗ trống là “us”, chỉ người nhận lời dặn. Ta nói “told us to check”. Nếu dùng “said”, cần thêm “to” trước “us”.', None, '')
-      ]),
+      ],
+      opening='Hôm qua Mai nói “I am tired.” Hôm nay em kể lại “Mai said she was tired.” Trong lời kể, she thay cho ai? Vì sao em đổi đại từ?'),
     T(7, 'A2+', 'Open Cloze & Prepositions (Điền từ đoạn ngắn kiểu KET/PET)',
       'Điền giới từ, mạo từ, đại từ và từ nối phù hợp theo ngữ cảnh toàn câu.',
       'interested in, good at, famous for, proud of, look forward to + V-ing.',
@@ -651,7 +691,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Complete the sentence.\n“We are looking forward to _______ you next week.”', 'seeing', 'Trong “look forward to”, từ “to” là giới từ. Nếu theo sau là động từ thì thêm “ing”, chẳng hạn “looking forward to seeing you”.', ['see', 'seeing', 'saw', 'seen'], ''),
         Q('listening', 'Listen.\nWhat are the parents proud of?', 'the team’s teamwork', 'Nghe sau “proud of” để tìm điều khiến bố mẹ tự hào. “Our teamwork” là cách cả đội phối hợp với nhau. Việc đội về nhì chỉ cho biết thứ hạng.', ['the trophy only', 'the team’s teamwork', 'the new uniforms', 'the bus driver'], 'Even though our team came second, our parents said they were proud of our teamwork.', True),
         Q('grammar', 'Complete (1 word): “Please take care _______ your little brother.”', 'of', '“Take care of” có nghĩa là chăm sóc. Sau cụm này là người được chăm sóc, nên ta có “take care of your little brother”.', None, '')
-      ]),
+      ],
+      opening='Em hẹn gặp bạn lúc 7 giờ sáng thứ Hai trong tháng Năm. Trong các cụm “at seven”, “on Monday” và “in May”, mỗi giới từ đi với mốc nào?'),
     T(7, 'A2+', 'Route & Constraint Cases (Xét đủ trường hợp lịch & mã)',
       'Kiểm tra mọi ràng buộc về ngày họp, kích cỡ và vị trí để đếm đủ không sót.',
       'consecutive (liền nhau), at least one (ít nhất một), available (có sẵn).',
@@ -666,7 +707,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'You flip two coins. How many outcomes have at least one head?', '3', 'Gọi H là ngửa và T là sấp. Hai đồng xu có bốn kết quả HH, HT, TH, TT. “At least one head” cho phép cả hai cùng ngửa. Chỉ loại TT, còn 3 kết quả.', None, ''),
         Q('listening', 'Listen.\nHow many 3-letter codes from {X, Y, Z} (repeats allowed) start with X and end with Z?', '3', 'Viết khung X _ Z. Đề cho phép lặp nên ô giữa điền được cả X, Y và Z. Ba mã tương ứng là XXZ, XYZ và XZZ.', ['1', '3', '6', '9'], 'Form three-letter codes using X, Y, and Z where letters may repeat, starting with X and ending with Z.', True),
         Q('cases', 'From {A, B, C, D}, choose 2 letters where order does NOT matter. How many pairs exist?', '6', 'Chọn hai chữ không xét thứ tự nên AB và BA chỉ tính một lần. Bắt đầu lần lượt bằng A, B, C, ta có AB, AC, AD, BC, BD, CD. Tổng cộng 6 cặp.', None, '')
-      ]),
+      ],
+      opening='Một mã gồm A hoặc B rồi đến 1 hoặc 2. Nếu đề ghi “The code cannot start with B”, em phải loại những mã nào?'),
 
     # ==================== GRADE 8 (B1 PET) ====================
     T(8, 'B1', 'Second Conditional (Câu điều kiện loại 2 — Giả định hiện tại)',
@@ -683,7 +725,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (2 words): “I don’t have a map, so I can’t find the trail.” → If I had a map, I _______ the trail.', 'could find|would find', 'Câu gốc nói vì thiếu bản đồ nên không tìm được đường mòn. Khi giả sử có bản đồ, đổi “can’t find” thành “could find” (có thể tìm thấy). “Would find” cũng diễn đạt kết quả giả định này.', None, ''),
         Q('listening', 'Listen.\nWhy doesn’t Lan join the evening art class?', 'she lives too far away', 'Lan nói sẽ học nếu cô không sống xa trung tâm đến vậy. Đảo lại giả thiết để hiểu hoàn cảnh hiện tại của Lan. Nhà cô ở quá xa nên cô không tham gia lớp buổi tối.', ['it is too expensive', 'she lives too far away', 'she dislikes painting', 'it is full'], 'Lan says she would definitely join the evening art class if she did not live so far from the centre.', True),
         Q('grammar', 'Type 1 word: “If he _______ harder, he would pass the exam.” (study)', 'studied', '“Would pass” cho thấy đây là giả định ở hiện tại. Trong vế có “if”, dùng dạng quá khứ của “study”, đổi y thành i rồi thêm ed, được “studied”.', None, '')
-      ]),
+      ],
+      opening='Em nghe “If I had time, I would help.” Người nói đang hứa chắc sẽ giúp hay tưởng tượng mình có thời gian để giúp?'),
     T(8, 'B1', 'Contrast & Concession (Although / Despite / In spite of)',
       'Diễn đạt sự tương phản chính xác giữa mệnh đề (Although/Even though) và cụm danh từ (Despite/In spite of).',
       'despite + N/V-ing, in spite of + N/V-ing, although + S + V, whereas (trong khi).',
@@ -698,7 +741,8 @@ ENGLISH_CATALOG = [
         Q('reading', '“Despite having the lowest budget, Team B built the fastest robot.” Which statement is TRUE?', 'Team B’s robot was the fastest', '“Despite” mở đầu phần nói về khó khăn là kinh phí thấp nhất. Phần sau dấu phẩy nêu kết quả thật sự. Đội B đã chế tạo được rô bốt nhanh nhất.', ['Team B had the most money', 'Team B’s robot was the fastest', 'Team B lost the contest'], ''),
         Q('listening', 'Listen.\nWhat is the main drawback of the new café?', 'limited seating', '“Drawback” là điểm bất tiện. Quán có trà ngon, giá thấp, nhưng “very limited seating” cho biết có rất ít chỗ ngồi vào giờ ăn trưa. Đó là phần cần chọn.', ['high prices', 'rude staff', 'limited seating', 'poor lighting'], 'Even though the new café serves great tea at low prices, it has very limited seating during lunch hours.', True),
         Q('grammar', 'Type 2 words: “In _______ _______ his injury, he finished the race.”', 'spite of', 'Sau chỗ trống là cụm danh từ “his injury”. Dùng “in spite of his injury” để nói dù bị thương. Đề đã cho “In”, nên điền “spite of”.', None, '')
-      ]),
+      ],
+      opening='Hai câu “Although it rained, we played.” và “Despite the rain, we played.” cùng kể một việc. Sau although có cả chủ ngữ và động từ. Sau despite là cụm gì?'),
     T(8, 'B1', 'Gerunds vs Infinitives (V-ing và To-V)',
       'Nhớ nhóm động từ đi với V-ing (enjoy, avoid, suggest, mind) và nhóm đi với to-V (decide, refuse, manage, afford).',
       'avoid (tránh), suggest (đề nghị), manage (xoay xở được), refuse (từ chối), afford (đủ khả năng chi trả).',
@@ -713,7 +757,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Choose the right meaning: “He stopped to buy some water.”', 'He paused his walk in order to buy water.', 'Trong “stopped to buy”, từ “to” cho biết mục đích dừng lại là mua nước. So sánh với “stopped buying water”, nghĩa là thôi mua nước.', ['He never buys water anymore.', 'He paused his walk in order to buy water.', 'He forgot to buy water.'], ''),
         Q('listening', 'Listen.\nWhat does the librarian remind students to avoid?', 'folding page corners', 'Thủ thư khuyên dùng thẻ đánh dấu trang. Việc cần tránh nằm sau “avoid”. Cụm “folding the corners” nghĩa là gấp góc trang sách.', ['borrowing comics', 'folding page corners', 'using bookmarks', 'reading quietly'], 'Please use a bookmark and avoid folding the corners of library books.', True),
         Q('grammar', 'Type the correct form of “wait”: “Do you mind _______ for five minutes?”', 'waiting', 'Sau “Do you mind…?”, hành động được hỏi dùng dạng thêm “ing”. Với “wait”, ta có “Do you mind waiting for five minutes?”', None, '')
-      ]),
+      ],
+      opening='Em đọc “I enjoy reading.” và “I want to read.” Cùng nói đến việc đọc nhưng vì sao sau enjoy và want, em thấy hai cách viết khác nhau?'),
     T(8, 'B1', 'Phrasal Verbs in Context (Cụm động từ thường gặp)',
       'Hiểu và dùng đúng các cụm động từ thông dụng trong bài thi PET và Chuyên Anh.',
       'call off (hủy), put off (hoãn), turn down (từ chối), run out of (hết sạch), look up (tra cứu).',
@@ -728,7 +773,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWas the science fair cancelled or postponed?', 'postponed', 'Người nói phủ nhận việc hủy bằng “has not been cancelled”. Cụm “put off until next Friday” cho biết hội chợ được dời sang thứ Sáu tới, tức “postponed”.', ['cancelled', 'postponed', 'moved online', 'not stated'], 'Good news: the science fair has not been cancelled, just put off until next Friday.', True),
         Q('vocab', 'Complete (2 words): “If you don’t know a word, _______ it _______ in a dictionary.” (tra cứu)', 'look up', '“Look up” nghĩa là tra cứu. Với đại từ “it”, đặt đại từ giữa hai từ, thành “look it up”. Điền hai từ còn thiếu theo thứ tự “look up”.', ['look up', 'give up', 'take off', 'put out'], ''),
         Q('grammar', 'Type the 2-word phrasal verb meaning “hoãn lại” (put ___):', 'put off', '“Put off” là hoãn một việc đến lúc khác. Ví dụ, “put off the meeting” là hoãn cuộc họp. Đề yêu cầu viết cả hai từ.', None, '')
-      ]),
+      ],
+      opening='Trong phòng tối, bạn bảo “Turn on the light.” Khi ra khỏi phòng, bạn nói “Turn off the light.” Chỉ thay một từ, em phải làm gì khác đi?'),
     T(8, 'B1', 'Fact vs Opinion & Counterexamples (Sự thật, Ý kiến & Phản ví dụ)',
       'Phân biệt dữ kiện kiểm chứng được với ý kiến cá nhân và biết dùng phản ví dụ bác bỏ mệnh đề sai.',
       'fact (sự thật), opinion (ý kiến), counterexample (phản ví dụ), divisible by (chia hết cho).',
@@ -743,7 +789,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nCan Mai enter Lab 2 today?', 'no', '“Only members with a green pass” nghĩa là muốn vào phải có thẻ xanh lá. Mai chỉ có thẻ xanh dương nên chưa đáp ứng điều kiện vào phòng 2. Chọn “no”.', ['yes', 'no', 'only with a friend'], 'Only members with a green pass can enter Lab two. Mai only has a blue pass.', True),
         Q('reading', 'Three facts: (1) The laptop is on the desk. (2) The desk is in Room B. (3) Room A is locked. Where is the laptop?', 'Room B', 'Nối hai dữ kiện qua cùng một chiếc bàn. Máy tính ở trên bàn và chiếc bàn ở phòng B, vậy máy tính cũng ở phòng B. Chi tiết phòng A khóa cửa không cần cho suy luận này.', ['Room A', 'Room B', 'Not stated'], ''),
         Q('reading', 'Find the smallest positive integer that is divisible by 3 but NOT divisible by 6:', '3', 'Các bội dương của 3 bắt đầu từ 3, 6, 9… Thử số nhỏ nhất là 3. Nó chia hết cho 3 và nhỏ hơn 6 nên không thể là bội dương của 6. Vậy 3 thỏa cả hai yêu cầu.', None, '')
-      ]),
+      ],
+      opening='Một người nói “The room has six desks.” Người kia nói “The room is lovely.” Câu nào em có thể kiểm tra bằng cách đếm?'),
     T(8, 'B1', 'Sets & Case Counting in English (Tập hợp & Đếm trường hợp)',
       'Giải bài toán tập hợp (Venn diagram) và đếm tổ hợp có điều kiện bằng tiếng Anh.',
       'at least one (ít nhất một), neither (không chọn cái nào), divisible by 3 or 5.',
@@ -758,7 +805,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'You roll two 6-sided dice. How many outcomes give a sum of 7?', '6', 'Nếu xúc xắc thứ nhất ra 1, xúc xắc thứ hai phải ra 6. Làm tương tự cho các mặt còn lại được (2,5), (3,4), (4,3), (5,2), (6,1). Mỗi mặt đầu có đúng một mặt đi kèm, tổng cộng 6 kết quả.', None, ''),
         Q('listening', 'Listen.\nHow many valid project orders exist for steps P, Q, R, S?', '2', 'Điền P ở đầu và S ở cuối, còn hai chỗ trống ở giữa. Đặt Q trước R được PQRS, đổi chỗ hai bước đó được PRQS. Vậy có hai thứ tự.', ['2', '4', '6', '12'], 'A four-step project has steps P, Q, R, and S. Step P must be first and step S must be last.', True),
         Q('cases', 'A committee of 3 is chosen from {A, B, C, D, E}. If A MUST be included, how many committees are possible?', '6', 'Đã có A trong nhóm ba người. Chỉ cần chọn 2 trong 4 người còn lại. Vì đổi chỗ không tạo nhóm mới, có 4 × 3 : 2 = 6 nhóm.', None, '')
-      ]),
+      ],
+      opening='“Eight students play chess. Five swim. Two do both.” Nếu cộng 8 với 5, em đã đếm ai hai lần?'),
 
     # ==================== GRADE 9 (B1+ PET -> Vào 10 Chuyên Anh) ====================
     T(9, 'B1+', 'Inversion & Emphasis (Đảo ngữ — Trọng tâm Chuyên Anh)',
@@ -775,7 +823,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (3 words): “I have never seen such a clear night sky.” → Never _______ such a clear night sky.', 'have I seen', 'Câu gốc có “I have never seen”. Khi chuyển “Never” ra đầu để nhấn mạnh, đặt “have” trước “I” và giữ “seen”. Ba từ cần điền là “have I seen”.', None, ''),
         Q('grammar', 'Sentence Transformation (2 words): “He only realized his mistake after he got home.” → Only after getting home _______ realize his mistake.', 'did he', 'Cụm “Only after…” đứng đầu câu nên đảo trợ động từ lên trước chủ ngữ ở mệnh đề chính. “He realized” chuyển thành “did he realize”. Điền “did he”.', None, ''),
         Q('listening', 'Listen.\nWhich two achievements did Linh earn?', 'top score and best essay', 'Tách câu ở “but she also”. Phần trước cho biết Linh đạt điểm Toán cao nhất. Phần sau cho biết bạn còn đoạt giải bài luận tiếng Anh hay nhất. Đáp án cần có đủ hai thành tích.', ['top score and best essay', 'gold medal and scholarship', 'first prize and a laptop', 'best speaker and captain'], 'Not only did Linh achieve the top score in Math, but she also won the award for the best English essay.', True)
-      ]),
+      ],
+      opening='Em so sánh “I have never seen it.” với “Never have I seen it.” Đưa never lên đầu câu thì trật tự của I và have thay đổi ra sao?'),
     T(9, 'B1+', 'Advanced Word Formation (Cấu tạo từ trình độ B2/Chuyên Anh)',
       'Biến đổi từ có tiền tố phủ định (un-, in-, ir-, dis-) và hậu tố học thuật (-tion, -ity, -able, -ive).',
       'rely→reliable/unreliable; responsible→irresponsible; accurate→inaccurate; sustain→sustainable.',
@@ -790,7 +839,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Word Formation (1 word): “Solar and wind power are _______ energy sources.” (SUSTAIN)', 'sustainable', 'Từ cần điền bổ nghĩa cho “energy sources”. Dùng tính từ “sustainable” để nói nguồn năng lượng bền vững, như năng lượng mặt trời và gió.', None, ''),
         Q('grammar', 'Word Formation (1 word): “The magician’s sudden _______ amazed the audience.” (APPEAR — nghĩa biến mất)', 'disappearance', 'Sau “sudden” cần danh từ chỉ sự việc. Từ “appear” (xuất hiện), thêm “dis-” để thành “disappear” (biến mất), rồi thêm “-ance” để được “disappearance” (sự biến mất).', None, ''),
         Q('listening', 'Listen.\nWhat quality does the manager value most in new hires?', 'adaptability', 'Người quản lý nói kỹ năng có thể dạy nhanh. Hãy nghe sau “what I value most” để biết điều được coi trọng nhất. “Adaptability” là khả năng thích nghi.', ['speed', 'adaptability', 'experience only', 'height'], 'Skills can be taught quickly, so what I value most in new team members is their adaptability.', True)
-      ]),
+      ],
+      opening='Em đọc “We rely on her.” và “She is reliable.” Trong câu nào em cần một động từ, trong câu nào cần từ mô tả một người đáng tin cậy?'),
     T(9, 'B1+', 'Wish, Regret & Third Conditional (Điều kiện loại 3 & Câu ước)',
       'Diễn đạt điều trái với quá khứ bằng “If + had V3, would have V3” và “wish + had V3”.',
       'regret (hối tiếc), if only (giá mà), would have passed (đã đậu rồi).',
@@ -805,7 +855,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Complete the sentence.\n“I wish I _______ spoken so harshly to him yesterday.”', 'hadn’t', 'Người nói tiếc vì hôm qua đã nói quá gay gắt. Muốn ước việc ấy đã không xảy ra, dùng “wish” với quá khứ hoàn thành phủ định. Trước “spoken” điền “hadn’t”.', ['didn’t', 'hadn’t', 'wouldn’t', 'haven’t'], ''),
         Q('listening', 'Listen.\nWhy did the experiment fail?', 'they heated the liquid too fast', 'Người nói giả sử nếu đun dung dịch chậm hơn thì tinh thể đã hình thành đúng cách. Từ “more slowly” cho thấy vấn đề trong lần làm thật là đun quá nhanh.', ['the glass cracked', 'they heated the liquid too fast', 'they forgot the salt', 'the timer broke'], 'If the students had heated the solution more slowly, the crystals would have formed properly.', True),
         Q('grammar', 'Type 2 words: “If they had trained harder, they _______ _______ won the final.”', 'would have', '“If they had trained harder” đặt giả thiết khác với quá khứ. Phần kết quả cần “would have” đi với phân từ “won” đã có sẵn. Câu có nghĩa là nếu tập chăm hơn, họ đã thắng trận chung kết.', None, '')
-      ]),
+      ],
+      opening='Bạn lỡ xe buýt rồi nói “I wish I had left earlier.” Bạn ấy đã đi sớm hay chỉ ước mình đã đi sớm hơn?'),
     T(9, 'B1+', 'Critical Reading & Contrapositives (Đọc suy luận logic)',
       'Suy luận phản đảo (A → B ⇔ không B → không A) và tránh ngụy biện đảo mệnh đề trong bài đọc.',
       'applicant (ứng viên), contrapositive (mệnh đề phản đảo), correlation (tương quan), flat (đi ngang).',
@@ -820,7 +871,8 @@ ENGLISH_CATALOG = [
         Q('reading', '“Only students with a B2 certificate may skip the placement test.” Lan was given permission to skip the placement test. What is certain?', 'Lan has a B2 certificate', '“Only students with…” giới hạn những ai được phép bỏ qua bài kiểm tra. Lan được phép bỏ qua, nên Lan phải có chứng chỉ B2. Đề chưa nói mọi người có B2 đều được miễn.', ['Lan has a B2 certificate', 'Lan failed the test', 'Lan is in grade 10'], ''),
         Q('listening', 'Listen to the café promotion: If you pay for 15 coffees, how many coffees do you get in total?', '18', 'Cứ trả tiền 5 ly thì được tặng 1 ly. Nam trả tiền 15 ly nên được tặng 15 : 5 = 3 ly. Câu hỏi tính cả ly đã mua và ly được tặng, tổng cộng 18 ly.', None, 'Our loyalty card gives you one free coffee after every five paid coffees. Over a month, Nam paid for fifteen coffees.', True),
         Q('reading', '“No reptile has feathers. All birds have feathers.” Which conclusion follows?', 'No bird is a reptile', 'Mọi loài chim đều có lông vũ. Nếu có một loài chim thuộc nhóm bò sát, loài ấy vừa phải có lông vũ vừa không được có lông vũ. Hai điều mâu thuẫn, nên hai nhóm không có loài chung.', ['Some reptiles are birds', 'No bird is a reptile', 'All feathered animals can fly'], '')
-      ]),
+      ],
+      opening='Cửa có bảng “Only members may enter.” Một người không có tư cách thành viên có được vào không? Bảng có hứa mọi thành viên đều được vào bất cứ lúc nào không?'),
     T(9, 'B1+', 'Sentence Transformation & Idioms (Viết lại câu kiểu Chuyên Anh)',
       'Chuyển đổi cấu trúc tương đương (so...that, too...to, used to, passive reporting, idioms).',
       'nowhere near as... as (còn lâu mới bằng), it is believed that (người ta tin rằng), have difficulty V-ing.',
@@ -835,7 +887,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Complete the sentence.\n“The new bridge is _______ near as wide as the old one.”', 'nowhere', '“Nowhere near as wide as” nghĩa là kém xa về chiều rộng. Trước “near as wide as” cần “nowhere” để diễn đạt sự chênh lệch này.', ['nothing', 'nowhere', 'never', 'none'], ''),
         Q('listening', 'Listen.\nDid the organizers plan to cancel the run if it rained?', 'no', '“Come rain or shine” nghĩa là dù mưa hay nắng. Ban tổ chức hứa vẫn tổ chức buổi chạy trong cả hai trường hợp, nên họ không dự định hủy nếu trời mưa. Chọn “no”.', ['yes', 'no', 'not stated'], 'The organizers promised that the charity run would take place on Sunday, come rain or shine.', True),
         Q('grammar', 'Sentence Transformation (1 word): “He found it hard to solve the last problem.” → He had difficulty _______ the last problem.', 'solving', 'Sau “have difficulty”, nếu nêu việc khó thực hiện thì dùng động từ thêm “ing”. Bỏ e cuối của “solve” và thêm “ing”, được “solving”.', None, '')
-      ]),
+      ],
+      opening='“People say he lives here.” và “He is said to live here.” đều kể lại điều người khác nói. Câu thứ hai đặt ai lên đầu và có chắc người đó sống ở đây không?'),
     T(9, 'B1+', 'Exam Logic & Case Exhaustion (Xét đủ trường hợp ôn vào 10)',
       'Giải bài toán xếp thứ tự, ghế ngồi, tập con và lịch thi không kề nhau bằng tiếng Anh.',
       'non-consecutive (không liền nhau), subset (tập con), president & secretary (có phân biệt vai trò).',
@@ -850,7 +903,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'How many subsets of {A, B, C} contain at least one element?', '7', 'Mỗi phần tử A, B, C có hai khả năng là chọn hoặc bỏ. Có 2 × 2 × 2 = 8 tập. Loại tập rỗng vì đề yêu cầu có ít nhất một phần tử. Còn 7 tập.', None, ''),
         Q('listening', 'Listen to the exam slot rule: How many pairs of NON-CONSECUTIVE slots work?', '3', '“Non-consecutive” nghĩa là hai khung giờ không liền nhau. Bắt đầu lúc 8 giờ thì có thể ghép với 10 hoặc 11 giờ. Bắt đầu lúc 9 giờ thì chỉ ghép được với 11 giờ. Tổng cộng 3 cặp.', ['2', '3', '4', '6'], 'You have one-hour slots at eight, nine, ten, and eleven o clock, and need two non-consecutive slots.', True),
         Q('cases', 'A 2-digit lock uses DIFFERENT digits from {0, 1, 2, 3} (leading 0 allowed) with sum equal to 3. How many codes work?', '4', 'Có hai cặp chữ số khác nhau cộng thành 3 là 0 với 3 và 1 với 2. Đề cho phép số 0 đứng đầu. Đổi thứ tự mỗi cặp, ta có 03, 30, 12, 21, tổng cộng 4 mã.', None, '')
-      ]),
+      ],
+      opening='Ba bạn khác nhau ngồi trên một hàng 5 ghế. Yêu cầu là “No two students sit next to each other.” Em chọn được những ghế nào trước khi xếp từng bạn?'),
 
     # ==================== GRADE 10 (B1+ -> B2) ====================
     T(10, 'B1+', 'Reduced Relative Clauses (Rút gọn mệnh đề quan hệ)',
@@ -867,7 +921,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (2 words): “She was the only student who solved the puzzle.” → She was the only student _______ the puzzle.', 'to solve', 'Sau cụm có “the only”, có thể dùng “to” và động từ nguyên mẫu để nói người duy nhất làm được việc đó. Ở đây hành động là giải bài nên dùng “to solve”.', None, ''),
         Q('listening', 'Listen.\nWhich book is the reviewer recommending?', 'the one published last month', 'Trong ba cuốn sách, “the one” thay cho cuốn sách được nói đến. Cụm ngay sau đó, “published last month”, xác định cuốn xuất bản tháng trước là cuốn có bản đồ rõ nhất.', ['the one written in 1990', 'the one published last month', 'the shortest one', 'the red hardcover'], 'Of the three history books on display, the one published last month offers the clearest maps.', True),
         Q('grammar', 'Type 1 word: “Passengers _______ for Gate 12 should proceed to the east wing.” (wait)', 'waiting', 'Những người đang chờ tự thực hiện hành động ấy. Rút gọn mệnh đề quan hệ chủ động bằng cách giữ động từ ở dạng “waiting”.', None, '')
-      ]),
+      ],
+      opening='Trong “The students who are waiting can come in.”, ai đang chờ? Nếu bỏ who are, phần waiting còn bổ nghĩa cho từ nào?'),
     T(10, 'B1+', 'Argument, Bias & Evidence (Phân tích lập luận & Lệch mẫu)',
       'Nhận diện tương quan ≠ nhân quả, lệch mẫu khảo sát (sampling bias) và giả định ẩn trong bài đọc học thuật.',
       'correlation (tương quan), sampling bias (lệch mẫu), baseline (mức nền ban đầu), weaken (làm yếu lập luận).',
@@ -882,7 +937,8 @@ ENGLISH_CATALOG = [
         Q('reading', '“Either we cut waste by 20% or we pay a fine.” We did not pay a fine. What must be true?', 'We cut waste by at least 20%', '“Either… or…” nêu hai khả năng theo đề. Dữ kiện “did not pay a fine” loại khả năng nộp phạt. Vậy mức cắt giảm phải đạt yêu cầu 20%.', ['We cut waste by at least 20%', 'We paid half the fine', 'Waste increased'], ''),
         Q('listening', 'Listen.\nDid Tuan submit his assignment on time?', 'yes', 'Giả sử Tuấn nộp muộn. Theo quy tắc, bạn ấy sẽ không thể được điểm tối đa. Thực tế Tuấn đạt điểm tối đa nên bài phải được nộp đúng hạn. Chọn “yes”.', ['yes', 'no', 'not stated'], 'No student who submitted late received full marks. Tuan received full marks on the essay.', True),
         Q('reading', '“If a policy is fair, it applies equally to all.” Policy X gives random exemptions to one group. What follows?', 'Policy X is not fair under this rule', 'Muốn được coi là công bằng theo quy tắc đã cho, chính sách phải áp dụng như nhau cho mọi người. Chính sách X cho riêng một nhóm hưởng ngoại lệ ngẫu nhiên nên không thỏa điều kiện này.', ['Policy X is fair', 'Policy X is not fair under this rule', 'All policies are unfair'], '')
-      ]),
+      ],
+      opening='Một bài viết chỉ hỏi người ở phòng tập rồi kết luận “Everyone in town exercises daily.” Những người nào trong thị trấn chưa có cơ hội trả lời?'),
     T(10, 'B1+', 'TOEIC Office & Notice Reading (Đọc thông báo & email công sở)',
       'Đọc nhanh email, lịch bảo trì, thông báo nội bộ và câu ngữ pháp Part 5 chuẩn TOEIC.',
       'maintenance (bảo trì), briefing (buổi phổ biến), shipment (lô hàng), quarterly (hàng quý).',
@@ -897,7 +953,8 @@ ENGLISH_CATALOG = [
         Q('reading', 'Notice: “The main elevator will be closed for maintenance on May 12 from 9:00 to 13:00. Please use the east stairs.” Who can use the main elevator at 11:00 on May 12?', 'Nobody (it is closed)', 'Thang máy chính đóng từ 9 giờ đến 13 giờ ngày 12 tháng 5. Vì 11 giờ nằm trong khoảng này nên lúc đó không ai dùng được thang máy chính. Thông báo hướng mọi người sang cầu thang phía đông.', ['Only visitors', 'Nobody (it is closed)', 'Only managers'], ''),
         Q('listening', 'Listen to the question and 3 responses: Which response best answers the question?', 'Response C', 'Từ “Where” yêu cầu một địa điểm. Câu B trả lời bằng giờ, còn câu C có “on the manager’s desk” (trên bàn của người quản lý). Vì vậy câu C trả lời đúng điều được hỏi.', ['Response A', 'Response B', 'Response C'], 'Where did you leave the quarterly sales report? Response A: Yes, I reported it yesterday. Response B: At three thirty in the afternoon. Response C: It is on the manager’s desk.', True),
         Q('grammar', 'Type 1 word (Word Form of “EFFICIENT”): “The new machine operates far more _______.”', 'efficiently', 'Hãy hỏi máy vận hành như thế nào. Từ cần điền bổ nghĩa cho “operates”, nên đổi tính từ “efficient” thành trạng từ “efficiently”. Cụm “far more efficiently” nghĩa là hiệu quả hơn nhiều.', None, '')
-      ]),
+      ],
+      opening='Thông báo ghi “Submit the form by Friday.” Em nộp trong ngày thứ Sáu. Em có trễ hạn không? Nếu đổi by thành before thì sao?'),
     T(10, 'B1+', 'Modal Perfects (Must have / Can’t have / Might have)',
       'Suy đoán về sự việc đã xảy ra trong quá khứ bằng modal + have + V3/ed.',
       'must have V3 (chắc hẳn đã), can’t have V3 (không thể nào đã), might have V3 (có lẽ đã), should have V3 (lẽ ra nên).',
@@ -912,7 +969,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Complete the sentence.\n“You _______ told me earlier; now it is too late to change the booking.”', 'should have', 'Bây giờ đã quá muộn để đổi lịch. Người nói tiếc vì lẽ ra người kia nên báo sớm hơn. Dùng “should have” trước phân từ “told” để diễn tả việc đáng lẽ nên làm trong quá khứ.', ['must have', 'should have', 'can’t have', 'might'], ''),
         Q('listening', 'Listen.\nWhy is it impossible that Minh broke the vase?', 'he was at football practice', 'Chiếc bình vỡ lúc 4 giờ. Minh còn ở buổi tập bóng đến 5 giờ 30. Theo lời kể, Minh ở nơi khác vào thời điểm chiếc bình vỡ.', ['he was asleep', 'he was at football practice', 'he was in Hanoi', 'he dislikes vases'], 'Minh cannot have broken the vase at four o clock because he was at football practice until five thirty.', True),
         Q('grammar', 'Type 2 words: “The lights are off. Everyone _______ _______ gone home.” (chắc hẳn đã)', 'must have', 'Đèn tắt là dấu hiệu để người nói suy đoán mọi người hẳn đã về nhà. Cụm “must have gone” diễn tả suy đoán ấy. Đề đã cho “gone”, nên chỉ điền “must have”.', None, '')
-      ]),
+      ],
+      opening='“He might have left.” và “He must have left.” cùng nói về một việc có thể đã xảy ra. Người nói tự tin hơn ở câu nào?'),
     T(10, 'B1+', 'IELTS Listening Note Completion (Nghe điền từ giới hạn)',
       'Luyện kỹ năng nghe điền từ/số chuẩn IELTS (ONE WORD AND/OR A NUMBER) và nhận diện bẫy sửa thông tin (distractors).',
       'distractor (thông tin gây nhiễu), orientation (buổi định hướng), maximum (tối đa), entrance (lối vào).',
@@ -927,7 +985,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Note Completion (1 word): Listen and write the corrected day:\n“New exam date: _______”', 'Thursday', '“Initially” báo hiệu lịch ban đầu là thứ Ba. Sau “but”, người nói sửa lịch thành “it will now be on Thursday”. Ô “New exam date” cần ngày mới nên điền “Thursday”.', None, 'We initially planned to hold the speaking test on Tuesday, but because of the holiday, it will now be on Thursday.', True),
         Q('listening', 'Note Completion (1 number): Listen and write the room number:\n“Computer Lab: Room _______”', '304', '“Do not go to Room two zero four” loại phòng 204 vì phòng này đang được sơn. Địa điểm học hôm nay được đọc là “three zero four”. Ghi từng chữ số theo thứ tự để được 304.', None, 'Please do not go to Room two zero four as it is being painted. Today’s coding class is in Room three zero four.', True),
         Q('listening', 'Listen and fill the gap with one word.\n“Contact person: Ms. _______”', 'Nguyen', 'Nghe sau từ “spelled” rồi ghép lần lượt các chữ N, G, U, Y, E, N thành “Nguyen”. Ô trống đã có danh xưng “Ms.” nên chỉ cần điền phần tên.', None, 'For any registration questions, please email our coordinator, Ms. Nguyen, spelled N G U Y E N.', True)
-      ]),
+      ],
+      opening='Em nghe “The room has 20 seats, but each class takes at most 12 students.” Ô cần điền ghi “Maximum class size”. Em cần số ghế hay số học viên?'),
     T(10, 'B1+', 'Multi-Constraint Cases (Tổ hợp & Biến cố đối bằng tiếng Anh)',
       'Đọc bài toán tổ hợp nhiều ràng buộc bằng tiếng Anh và dùng biến cố đối để đếm gọn.',
       'at least one of each (ít nhất 1 mỗi nhóm), arrangement (cách xếp), complement (biến cố đối).',
@@ -942,7 +1001,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'A test has 4 True/False questions. How many answer keys have an EVEN number of True answers?', '8', 'Số câu đúng phải là 0, 2 hoặc 4. Không câu nào đúng và cả bốn câu đúng mỗi trường hợp có 1 cách. Nếu có 2 câu đúng, chọn cặp vị trí 12, 13, 14, 23, 24 hoặc 34. Tổng cộng 1 + 6 + 1 = 8 cách.', None, ''),
         Q('cases', 'In how many ways can 2 people sit in a row of 4 seats if they must NOT sit next to each other?', '6', 'Đánh số bốn ghế từ trái sang phải. Các cặp ghế không liền nhau là (1,3), (1,4) và (2,4). Hai người có thể đổi chỗ trong mỗi cặp nên có 3 × 2 = 6 cách ngồi.', None, ''),
         Q('cases', 'A menu has 2 starters, 3 mains, and 2 desserts. A meal has 1 main and EITHER 1 starter OR 1 dessert (not both). How many meals?', '12', 'Mỗi món chính ghép với 2 món khai vị hoặc 2 món tráng miệng. Chỉ chọn một trong hai loại món kèm nên có 2 + 2 = 4 cách. Với 3 món chính, có 3 × 4 = 12 bữa ăn.', None, '')
-      ]),
+      ],
+      opening='Từ 3 giáo viên và 3 học sinh, em chọn một nhóm 3 người “with at least one teacher”. Nếu đổi thứ tự ba cái tên thì có tạo thành nhóm mới không?'),
 
     # ==================== GRADE 11 (B2 FCE / IELTS) ====================
     T(11, 'B2', 'IELTS Reading — True / False / Not Given',
@@ -959,7 +1019,8 @@ ENGLISH_CATALOG = [
         Q('reading', 'Read the passage.\n“In 1928, Alexander Fleming noticed that mould on a petri dish killed nearby bacteria, leading to the discovery of penicillin.”\n\nIs this statement true, false or not given in the passage?\n“Fleming was intentionally trying to invent penicillin in 1928.”', 'NOT GIVEN', 'Đoạn văn cho biết Fleming đã quan sát thấy điều gì. Để xác định câu hỏi đúng hay sai, ta còn phải biết ông có chủ ý tìm ra penicillin từ trước hay không. Bài không nêu ý định ấy nên chọn NOT GIVEN.', ['TRUE', 'FALSE', 'NOT GIVEN'], ''),
         Q('reading', 'Read the passage.\n“Urban wetlands act like giant sponges, absorbing excess rainwater during storms.”\nComplete the summary with one word from the passage. “Urban wetlands help store extra _______ during storms.”', 'rainwater', 'Trong đề, “store extra” diễn đạt lại ý “absorbing excess” trong đoạn văn. Từ theo ngay sau cụm này là “rainwater” (nước mưa). Chép đúng một từ vào chỗ trống.', None, ''),
         Q('listening', 'Listen.\nWhat percentage did the pill reduce headache duration by?', '50%', 'Thời gian đau đầu trung bình giảm 4 − 2 = 2 giờ. So với 4 giờ ban đầu, mức giảm bằng 2/4 = 1/2 = 50%.', ['25%', '50%', '75%'], 'In a clinical trial, patients taking the new pill saw their average headache duration drop from four hours to two hours.', True)
-      ]),
+      ],
+      opening='Đoạn văn chỉ cho biết “The shop opens at nine.” Nếu câu hỏi ghi “The shop closes at six.”, em có đủ thông tin để nói câu đó đúng hay sai không?'),
     T(11, 'B2', 'Necessary vs Sufficient Conditions (Only if / Most / Some)',
       'Đọc chính xác logic của “only if”, “some”, “most” trong bài đọc học thuật và đề thi chuẩn hóa.',
       'only if (chỉ khi — điều kiện cần), sufficient (đủ), necessary (cần), most (hơn một nửa).',
@@ -974,7 +1035,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat can we conclude when the alarm did NOT sound?', 'Nothing certain about evacuation', 'Quy tắc cho biết khi chuông kêu thì mọi người sơ tán. Hôm nay chuông không kêu nên quy tắc không cho biết họ đã làm gì. Họ vẫn có thể sơ tán vì một lý do khác.', ['Nobody evacuated', 'Everyone stayed inside', 'Nothing certain about evacuation'], 'Safety manual: If the fire alarm sounds, everyone evacuates immediately. Today, the fire alarm did not sound.', True),
         Q('reading', '“No member without a badge may enter.” An is a member and has permission to enter. What is certain?', 'An has a badge', 'Nội quy chỉ cho phép thành viên có thẻ vào phòng. An là thành viên và được phép vào, nên An phải có thẻ. Từ đó chưa biết An có phải trưởng nhóm không.', ['An has a badge', 'An is the leader', 'Everyone entered'], ''),
         Q('listening', 'Listen.\nWhat is the probability that BOTH independent events A and B occur?', '0.2', 'Hai biến cố độc lập. Để cả hai cùng xảy ra, nhân hai xác suất đã nghe được, tức 0,5 × 0,4 = 0,2. Viết dạng thập phân tiếng Anh là 0.2.', None, 'Two independent events A and B occur with probabilities zero point five and zero point four respectively.', True)
-      ]),
+      ],
+      opening='“You can enter only if you have a pass.” Có thẻ là điều bắt buộc để vào. Chỉ với câu này, em có thể chắc rằng ai có thẻ cũng được vào không?'),
     T(11, 'B2', 'Participle Clauses & Cleft Sentences (Mệnh đề phân từ & Câu chẻ)',
       'Dùng mệnh đề phân từ (Having finished..., Exhausted by...) và câu chẻ (It was... that...) để viết câu học thuật gọn sắc.',
       'Having + V3 (sau khi đã), It was X that/who... (chính X là người/vật...).',
@@ -989,7 +1051,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Sentence Transformation (2 words): “Lan won the scholarship, not Mai.” → It _______ _______ who won the scholarship.', 'was Lan', 'Cần nhấn mạnh người thực hiện hành động là Lan. Dùng mẫu “It was Lan who…” cho việc trong quá khứ. Hai từ còn thiếu là “was Lan”.', None, ''),
         Q('grammar', 'Complete (1 word): “_______ by the long climb, the hikers stopped to rest.” (EXHAUST)', 'Exhausted', 'Cụm “exhausted by…” tả trạng thái kiệt sức do một nguyên nhân. Bỏ chủ ngữ và động từ “be” của mệnh đề phụ, giữ “Exhausted” ở đầu câu.', None, ''),
         Q('listening', 'Listen.\nWhat did the committee do AFTER reviewing every proposal?', 'selected three finalists', '“Having reviewed” cho biết hội đồng đã xem xong các đề xuất. Câu hỏi nhấn vào “AFTER”, nên cần hành động tiếp theo ở vế chính. Hội đồng đã chọn ba ứng viên vào chung kết.', ['cancelled the contest', 'selected three finalists', 'extended the deadline', 'asked for more funding'], 'Having reviewed every single proposal thoroughly, the committee selected three finalists for the national round.', True)
-      ]),
+      ],
+      opening='“Having checked the data, Lan wrote the report.” Ai kiểm tra dữ liệu? Ai viết báo cáo? Nếu hai việc do hai người khác nhau thực hiện, câu trên có còn đúng không?'),
     T(11, 'B2', 'Academic Vocabulary & Collocations (Từ vựng học thuật B2)',
       'Nắm vững các cụm từ học thuật thường gặp trong IELTS/THPT (play a vital role, pose a threat, address an issue).',
       'address an issue (giải quyết vấn đề), pose a threat (gây mối đe dọa), mitigate (giảm nhẹ), feasible (khả thi).',
@@ -1004,7 +1067,8 @@ ENGLISH_CATALOG = [
         Q('vocab', 'Complete (1 word): “Education plays a vital _______ in reducing inequality.”', 'role', '“Play a vital role” có nghĩa là đóng vai trò thiết yếu. Sau “a vital” cần danh từ số ít “role”.', None, ''),
         Q('listening', 'Listen.\nWhat is the main goal of the city’s new campaign?', 'to raise public awareness', 'Sau “campaign to” là mục đích của chiến dịch. Cụm “raise public awareness” nghĩa là giúp người dân hiểu rõ hơn về việc tiết kiệm nước sạch trong mùa khô.', ['to sell water bottles', 'to raise public awareness', 'to close public parks', 'to raise taxes'], 'The city has launched a month-long campaign to raise public awareness about conserving clean water during the dry season.', True),
         Q('vocab', 'Complete (1 word): “We must _______ this issue immediately before it worsens.” (address / make / do)', 'address', '“Address an issue” nghĩa là tìm cách giải quyết một vấn đề. Trong cụm này, “address” là động từ, không mang nghĩa địa chỉ.', None, '')
-      ]),
+      ],
+      opening='Em đọc “Floods pose a threat to crops.” Những từ nào đi cùng nhau để diễn đạt ý lũ lụt đe dọa mùa màng?'),
     T(11, 'B2', 'Listening — Academic Lectures & Paraphrasing',
       'Nghe bài giảng ngắn (IELTS Section 4 style) và nhận ra cách diễn đạt tương đương (paraphrasing).',
       'paraphrase (diễn đạt lại), drawback (hạn chế), primary (chính), fluctuate (dao động).',
@@ -1019,7 +1083,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen (1 word): Complete the lecture note: “Sleep helps the brain consolidate _______.”', 'memories', 'Em nghe “consolidate new memories”. “Consolidate” nghĩa là củng cố. Từ chỉ thứ được củng cố khi ngủ sâu là “memories” (những ký ức).', None, 'Neuroscience studies show that deep sleep plays an essential role in helping the brain consolidate new memories.', True),
         Q('listening', 'Listen.\nWhat does the speaker imply about multitasking?', 'It often reduces accuracy', 'Chuyển qua lại giữa nhiều việc làm tăng số lỗi (“increases errors”). Khi mắc nhiều lỗi hơn thì độ chính xác thường giảm. Đó là ý được diễn đạt lại bằng “reduces accuracy”.', ['It doubles speed', 'It often reduces accuracy', 'It improves memory', 'It works best with music'], 'Although many people take pride in multitasking, lab studies consistently show that rapid task-switching slows completion and increases errors.', True),
         Q('listening', 'Listen (1 number): How many hours of sleep do teenagers need on average according to the talk?', '9', 'Từ khóa “on average” hỏi giá trị trung bình. Tám và mười giờ là hai đầu của khoảng được nhắc đến. Sau “an average of”, người nói nêu rõ “nine hours”, nên điền 9.', None, 'Sleep researchers recommend that teenagers get between eight and ten hours of sleep each night, with an average of nine hours.', True)
-      ]),
+      ],
+      opening='Bài nghe nói “Costs dropped significantly.” Ghi chú viết “Costs fell sharply.” Từ ngữ thay đổi, nhưng hướng và mức độ thay đổi chi phí có còn giống nhau không?'),
     T(11, 'B2', 'Probability & Case Analysis in English',
       'Giải bài toán xác suất, biến cố đối và tổ hợp điều kiện bằng tiếng Anh.',
       'fair coin (đồng xu cân đối), independently (độc lập), at least once (ít nhất một lần).',
@@ -1034,7 +1099,8 @@ ENGLISH_CATALOG = [
         Q('cases', 'A 4-digit code uses {1, 2, 3, 4} without repeats. How many codes are GREATER than 2000?', '18', 'Muốn mã lớn hơn 2000, chữ số đầu có thể là 2, 3 hoặc 4. Sau khi chọn chữ số đầu, ba vị trí còn lại lần lượt có 3, 2 và 1 lựa chọn vì không được lặp. Có 3 × 3 × 2 × 1 = 18 mã.', None, ''),
         Q('cases', 'From {1, 2, 3, 4, 5}, choose 2 numbers whose sum is EVEN (order ignored). How many pairs?', '4', 'Tổng là số chẵn khi hai số cùng chẵn hoặc cùng lẻ. Nhóm chẵn có cặp (2,4). Nhóm lẻ có (1,3), (1,5), (3,5). Đổi thứ tự không tạo cặp mới nên có 4 cặp.', None, ''),
         Q('listening', 'Listen.\nWhat is the probability the sensor detects the fault AT LEAST ONCE in two checks?', '0.99', 'Một lần kiểm tra bỏ sót lỗi với xác suất 1 − 0,9 = 0,1. Hai lần độc lập nên xác suất bỏ sót cả hai là 0,1 × 0,1 = 0,01. Xác suất phát hiện ít nhất một lần là 1 − 0,01 = 0,99.', ['0.81', '0.90', '0.99'], 'A sensor detects a fault independently with probability zero point nine on each check, and it is checked twice.', True)
-      ]),
+      ],
+      opening='“Two independent tests each have a 90% chance of success.” Từ independent cho biết kết quả lần đầu ảnh hưởng thế nào đến cơ hội thành công lần sau?'),
 
     # ==================== GRADE 12 (B2 -> C1 / IELTS / THPT) ====================
     T(12, 'B2', 'THPT & IELTS Reading Inference & Author Tone',
@@ -1051,7 +1117,8 @@ ENGLISH_CATALOG = [
         Q('reading', '“Early bilinguals switch tasks more smoothly in lab tests, though real-world advantages vary.” Why does the author add “though real-world advantages vary”?', 'To qualify the lab finding and avoid overgeneralization', 'Từ “though” báo hiệu một giới hạn. Kết quả trong phòng thí nghiệm chưa chắc lặp lại ở mọi điều kiện thực tế. Tác giả thêm vế này để người đọc tránh áp dụng kết luận quá rộng.', ['To qualify the lab finding and avoid overgeneralization', 'To reject all lab tests', 'To prove bilingualism is harmful'], ''),
         Q('listening', 'Listen.\nDid the clinic close despite the budget cuts?', 'no', '“Staying open” là tiếp tục mở cửa. Cấu trúc “neither… nor…” cho biết cả việc cắt ngân sách lẫn thiếu nhân sự tạm thời đều không ngăn phòng khám hoạt động. Hỏi phòng khám có đóng không thì chọn “no”.', ['yes', 'no', 'not stated'], 'Neither the budget cuts nor the temporary staff shortage prevented the community clinic from staying open.', True),
         Q('reading', '“Although electric buses reduce tailpipe emissions to zero, their overall environmental benefit depends heavily on how the electricity grid is powered.” What is the writer’s view?', 'The power source matters for total impact', 'Tìm cụm “depends heavily on” (phụ thuộc nhiều vào). Phần theo sau nhắc tới cách sản xuất điện đưa lên lưới. Vì vậy muốn đánh giá tác động môi trường tổng thể, cần xét cả nguồn điện.', ['Electric buses never pollute', 'The power source matters for total impact', 'Diesel buses are cleaner'], '')
-      ]),
+      ],
+      opening='“While the plan saves time, it costs more.” Tác giả chỉ khen kế hoạch hay còn nêu điểm bất lợi? Chi tiết nào cho thấy điều đó?'),
     T(12, 'B2', 'Academic Cloze & Discourse Markers (Điền từ đoạn văn THPT/IELTS)',
       'Chọn từ nối học thuật (nevertheless, consequently, furthermore, in contrast) và từ loại chính xác trong đoạn văn.',
       'nevertheless (tuy nhiên), consequently (do đó), furthermore (hơn nữa), in contrast (ngược lại).',
@@ -1066,7 +1133,8 @@ ENGLISH_CATALOG = [
         Q('grammar', 'Word Formation (1 word): “The findings are of great _______ to climate policy.” (SIGNIFICANT)', 'significance', '“Great” bổ nghĩa cho một danh từ. Đổi tính từ “significant” thành “significance” để có cụm “of great significance to”, nghĩa là có ý nghĩa rất lớn đối với chính sách khí hậu.', None, ''),
         Q('grammar', 'Word Formation (1 word): “Her argument was _______ supported by ten years of field data.” (CONVINCE)', 'convincingly', 'Chỗ trống diễn tả dữ liệu hỗ trợ lập luận thuyết phục đến mức nào. Từ “convince” tạo tính từ “convincing”, rồi thêm “-ly” thành trạng từ “convincingly” để bổ nghĩa cho “supported”.', None, ''),
         Q('listening', 'Listen (1 word): Complete the summary: “The study recommends investing in battery _______.”', 'recycling', 'Cụm “investing in” mở đầu đề xuất của nghiên cứu. Nghe đến “battery recycling” (tái chế pin). Vì đề đã cho “battery” và chỉ yêu cầu một từ nên điền “recycling”.', None, 'Rather than mining ever more raw lithium, the study strongly recommends investing in large-scale battery recycling.', True)
-      ]),
+      ],
+      opening='“The sample was small. Nevertheless, the results were useful.” Nếu bỏ nevertheless, em còn nhận ra điểm bất ngờ giữa hai ý không? Từ nối này nhấn mạnh điều gì?'),
     T(12, 'B2', 'Subjunctive & Complex Inversion (Giả định & Đảo ngữ nâng cao)',
       'Nắm vững thức giả định (suggest/insist that S + V nguyên mẫu) và đảo ngữ điều kiện (Were/Had/Should).',
       'insist that (khăng khăng rằng), Had we known (giá như chúng tôi biết), Should you need (nếu bạn cần).',
@@ -1081,7 +1149,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen.\nWhat did the safety inspector insist on?', 'installing smoke detectors', 'Nghe yêu cầu sau “insisted that”. Thanh tra yêu cầu nhà hàng lắp đầu báo khói ở mọi kho trước khi cấp phép. Phần việc cần chọn là “installing smoke detectors”.', ['painting the walls', 'installing smoke detectors', 'hiring more cooks', 'buying new chairs'], 'Before granting the permit, the safety inspector insisted that the restaurant install smoke detectors in every storage room.', True),
         Q('grammar', 'Sentence Transformation (2 words): “If I were in his position, I would apologize.” → _______ _______ in his position, I would apologize.', 'Were I', 'Câu giả định bắt đầu bằng “If I were…”. Khi bỏ “If”, chuyển “were” lên trước chủ ngữ “I”, thành “Were I…”.', None, ''),
         Q('listening', 'Listen.\nDid the launch proceed?', 'yes', 'Câu đầu chỉ đặt điều kiện để phóng. Câu sau xác nhận sự việc bằng cụm “the launch proceeded smoothly”, nghĩa là vụ phóng đã diễn ra suôn sẻ. Vì vậy chọn “yes”.', ['yes', 'no', 'not stated'], 'Only if every safety check passes will the rocket launch proceed. Yesterday afternoon, the launch proceeded smoothly.', True)
-      ]),
+      ],
+      opening='So sánh “If you should need help, call us.” và “Should you need help, call us.” Khi bỏ if, từ nào được đưa lên đầu câu?'),
     T(12, 'B2', 'IELTS Listening — Multiple Choice & Map Labelling',
       'Nghe hội thoại học thuật (IELTS Section 3) và xác định ý kiến đồng thuận, bất đồng và vị trí bản đồ.',
       'consensus (sự đồng thuận), revise (chỉnh sửa), adjacent to (liền kề), overlook (bỏ sót).',
@@ -1096,7 +1165,8 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen (1 word): What did the tutor advise them to shorten?', 'introduction', 'Nghe sau “suggested shortening” để tìm phần được khuyên rút ngắn. Đó là “the introduction” (phần mở đầu). Vì đề chỉ cho điền một từ, em viết “introduction”.', None, 'Your analysis is strong, but the tutor suggested shortening the introduction so you have more time for discussion.', True),
         Q('listening', 'Listen.\nWhy was the field trip rescheduled?', 'heavy rainfall forecast', 'Phần sau “Because” nêu lý do đổi lịch. Dự báo có mưa lớn vào sáng thứ Bảy nên chuyến đi được dời sang Chủ nhật. Chọn lý do, đừng chọn ngày đi mới.', ['bus strike', 'heavy rainfall forecast', 'museum closed', 'exam clash'], 'Because forecasters expect heavy rainfall on Saturday morning, the geology field trip has been moved to next Sunday.', True),
         Q('listening', 'Listen (1 word): Which section needs more citations?', 'methodology', 'Phần tổng quan tài liệu đã đầy đủ. Sau “but”, cụm “methodology section” đi với yêu cầu thêm hai trích dẫn. Chỗ trống chỉ cần tên phần, tức “methodology”.', None, 'Your literature review looks complete, but the methodology section still needs two more academic citations.', True)
-      ]),
+      ],
+      opening='Em nghe “Let’s do a survey. Actually, let’s interview the students instead.” Đề hỏi phương án cuối cùng. Em chọn khảo sát hay phỏng vấn? Từ nào báo hiệu đổi ý?'),
     T(12, 'B2', 'TOEIC Double-Context & Business Listening',
       'Luyện tốc độ nghe thông báo công việc (Part 4) và đọc đối chiếu thông tin kinh doanh (Part 7).',
       'invoice (hóa đơn), refund (hoàn tiền), reschedule (dời lịch), warranty (bảo hành).',
@@ -1111,7 +1181,8 @@ ENGLISH_CATALOG = [
         Q('grammar', '“The proposal must be approved by the director _______ it can be implemented.”', 'before', 'Xếp hai việc theo trình tự. Giám đốc phải phê duyệt trước, sau đó đề xuất mới được thực hiện. Điền “before” để diễn tả việc phê duyệt xảy ra trước khi triển khai.', ['before', 'during', 'despite', 'since'], ''),
         Q('listening', 'Listen (1 number): What is the new extension number for IT Support?', '412', 'Nghe kỹ từ “new” và “old”. Số mới được đọc là “four one two”, tức 412. Số 402 đứng sau “replacing” là số cũ được thay thế.', None, 'Please note that IT Support has moved offices. Their new internal extension is four one two, replacing the old number four zero two.', True),
         Q('reading', 'Email: “Your order #882 shipped on May 3 via Express Courier (2–3 business days after shipping). May 4, 5 and 6 are business days.” What is the earliest expected arrival date?', 'May 5', 'Thời gian giao hàng là 2 đến 3 ngày làm việc, tính từ ngày sau khi gửi. “Earliest” yêu cầu lấy 2 ngày. Ngày 4 tháng 5 là ngày đầu tiên và ngày 5 tháng 5 là ngày thứ hai, nên chọn “May 5”.', ['May 4', 'May 5', 'May 6', 'May 7'], '')
-      ]),
+      ],
+      opening='Phiếu ghi “Hardware covered for 12 months.” Thư báo “The screen stopped working after eight months.” Em cần đối chiếu những điều kiện nào trước khi kết luận lỗi thuộc diện bảo hành?'),
     T(12, 'B2', 'Quantitative & Conditional Probability in English',
       'Giải bài toán xác suất có điều kiện (Bayes cơ bản) và đếm hoán vị có ràng buộc bằng tiếng Anh.',
       'given that (biết rằng), conditional probability (xác suất có điều kiện), slate (danh sách ứng cử).',
@@ -1126,5 +1197,6 @@ ENGLISH_CATALOG = [
         Q('listening', 'Listen to the coin-box puzzle: Given the drawn coin is gold, what is P(it came from Box A)?', '2/3', 'Hai hộp được chọn với cơ hội như nhau và mỗi hộp có 3 đồng. Khi đã biết rút được vàng, chỉ xét 3 đồng vàng. Hai đồng ở hộp A, một đồng ở hộp B. Xác suất đã chọn A là 2/3.', ['1/2', '2/3', '3/4'], 'Box A has two gold and one silver coin. Box B has one gold and two silver coins. A box is chosen at random and one coin drawn is gold.', True),
         Q('cases', 'From 5 candidates, choose a president, vice-president, and treasurer (all different). Candidate X refuses to be treasurer. How many valid slates?', '48', 'Chọn thủ quỹ trước vì X từ chối vị trí này. Còn 4 người có thể làm thủ quỹ. Chọn xong, trong 4 người còn lại kể cả X, chọn 1 chủ tịch rồi chọn 1 phó chủ tịch trong 3 người còn lại. Có 4 × 4 × 3 = 48 cách.', None, ''),
         Q('listening', 'Listen.\nWhat is the overall probability that the system passes BOTH tests?', '0.6', 'Trước tiên hệ thống phải qua bài một với xác suất 0,8. Khi đã qua bài một, xác suất qua tiếp bài hai là 0,75. Nhân theo thứ tự, xác suất qua cả hai là 0,8 × 0,75 = 0,60.', None, 'A system passes Test one with probability zero point eight, and if it passes, it passes Test two with probability zero point seven five.', True)
-      ])
+      ],
+      opening='“Of the 30 economics students, 12 also study law.” Em chọn ngẫu nhiên một sinh viên trong nhóm học Kinh tế. Khi tính xác suất bạn ấy cũng học Luật, mẫu số là 30 hay 12?')
 ]

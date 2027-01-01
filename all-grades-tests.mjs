@@ -1,7 +1,7 @@
 import test from 'node:test';
 import {questionPicture,lessonPicture} from './dist/question-pictures.js';
 import assert from 'node:assert/strict';
-import {reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
+import {questionAudio,reviewFields,solutionText,answerInstruction,answerPlaceholder,essayMethod,paperBreakdown,promptParts} from './dist/question-reading.js';
 import {allGrades} from './dist/all-grades-data.js';
 import {course} from './dist/course-data.js';
 import {answerCorrect,newState,makeDraft,submitDraft,validCourseState,unitEvidence} from './dist/course-core.js';
@@ -762,6 +762,25 @@ test('reading: archive attribution and editorial hints stay separate from the ti
  assert.doesNotMatch(answerInstruction(archive['TDN24-TL1A']),/tiếng Anh/);
 });
 
+test('reading: keep completed sentences and vocabulary keys out of the first attempt', () => {
+ const courseItems=englishCourse.questions, audio=id=>questionAudio(courseItems[id]);
+ assert.equal(audio('EN01T01-C1'),'');
+ assert.equal(audio('EN01T01-N1'),'');
+ assert.equal(audio('EN01T01-R2'),'');
+ assert.equal(audio('EN03T01-C1'),'');
+ assert.equal(audio('EN01T02-C1'),'seven');
+ assert.equal(audio('EN01T01-V1'),courseItems['EN01T01-V1'].listen);
+ const fresh={};
+ generateEnglishBankExam(1,'basic',1,fresh);
+ generateTopicQuickCheck('EN01T01',1,fresh);
+ const norm=s=>s.normalize('NFC').replace(/\s+/gu,' ').trim();
+ for(const q of [...Object.values(courseItems),...Object.values(fresh)]){
+  const a=questionAudio(q);
+  if(q.listeningOnly)assert.equal(a,q.listen.trim(),q.id);
+  else if(a)assert.ok([q.passage,promptParts(q).text].some(s=>s&&norm(s).includes(norm(a))),q.id);
+ }
+});
+
 test('reading: formatting preserves mathematical notation and response instructions follow the actual control', () => {
  const interval={id:'interval',prompt:'[0; 1] là một đoạn. Với mọi x thuộc đoạn này, ta có 0 ≤ x ≤ 1.',answers:['1']};
  assert.equal(promptParts(interval).text,interval.prompt);
@@ -869,7 +888,11 @@ test('reader: the audio and the example change between English lessons and leave
 test('reader: numbers, equations and complete original paragraphs survive splitting',()=>{
  const flat=text=>text.replace(/\s+/gu,'');
  const notation='1. Đổi 3,14 m.\n2. Tính √(x² + 1) với x = −2.\n3. P(A | B) = 1/2.';
- for(const grade of [1,4,12])assert.deepEqual(readingParts(notation,grade),notation.split('\n'));
+ for(const grade of [1,4,12]){
+  assert.deepEqual(readingParts(notation,grade),notation.split('\n'));
+  const sentence='Muốn biết tất cả có mấy chiếc, em tính tổng số cúc áo của cả ba hàng rồi kiểm tra lại bằng cách đếm.';
+  assert.deepEqual(readingParts(sentence,grade),[sentence]);
+ }
  for(const [id,u] of Object.entries({...course.units,...allGrades.units,...englishCourse.units,...REASONING_RICH_ALL})){
   const grade=u.grade??4;
   for(const l of [...u.lessons,...(u.workshop?[u.workshop]:[]),...(u.skills||[])]){

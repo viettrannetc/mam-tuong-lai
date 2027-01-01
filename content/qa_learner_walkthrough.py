@@ -70,7 +70,7 @@ WALK = r'''async ({grade, reader, before}) => {
   btn.click();const pane=$('[data-reading-pane]',guide);
   const next=$('[data-reading-next]',guide),back=$('[data-reading-back]',guide),firstPage=read(pane);
   check(firstPage && pane.getClientRects().length && back.disabled,'no initial prompt');
-  row.start=firstPage;row.pages=1;let longest=0;const all=[];row.maxHeight=0;let sawSketch=false;
+  row.start=firstPage;row.pages=1;let longest=0;const all=[];row.maxHeight=0;const seenSketches=new Set();
   const card=$('.reader-card',guide);
   const listen=$('[data-speak-text]',guide);
   if(row.kind==='en'){
@@ -78,10 +78,11 @@ WALK = r'''async ({grade, reader, before}) => {
    if(row.key.endsWith('-2')&&![5,6].includes(grade))check(!listen.getClientRects().length,'answer audio too soon');
   }
   while(true){
-   const pic=$('.math-sketch',card);
-   if(pic&&pic.getClientRects().length){
-    sawSketch=true;
-    check($('.reader-label',guide).textContent.startsWith('Ví dụ'),'unexpected picture '+row.key);
+   for(const pic of many('.math-sketch',card)){
+    if(!pic.getClientRects().length)continue;
+    seenSketches.add(pic);
+    const phase=pic.dataset.sketch==='card-pairs'?'Cách hiểu':pic.dataset.sketch==='buttons'?'Cách làm':'Ví dụ';
+    check($('.reader-label',guide).textContent.startsWith(phase),'unexpected picture '+row.key);
     for(const item of many('svg text',pic)){
      const box=item.getBoundingClientRect(),canvas=item.ownerSVGElement.getBoundingClientRect();
      check(box.left>=canvas.left-1&&box.top>=canvas.top-1&&box.right<=canvas.right+1&&box.bottom<=canvas.bottom+1,'cropped '+row.key+' '+item.textContent);
@@ -103,12 +104,12 @@ WALK = r'''async ({grade, reader, before}) => {
    if(next.disabled)break;
    next.click();row.pages++;check(row.pages<=100,'next cycle');
   }
-  const sketch=$('.math-sketch',guide);
-  if(sketch){
-   check(sawSketch,'never displayed picture '+row.key);
+  for(const sketch of many('.math-sketch',card)){
+   check(seenSketches.has(sketch),'never displayed picture '+row.key);
    const captions=many('[aria-label]',sketch).map(el=>el.getAttribute('aria-label'));
-   row.sketch=[...captions,...many('.tick-line,.sketch-row,.sketch-flow,figcaption',sketch).map(el=>el.children.length?[...el.children].map(t=>t.textContent).join(' '):el.textContent.trim())].join(' ');
-   check(row.sketch,'missing sketch description '+row.key);
+   const description=[...captions,...many('.tick-line,.sketch-row,.sketch-flow,figcaption',sketch).map(el=>el.children.length?[...el.children].map(t=>t.textContent).join(' '):el.textContent.trim())].join(' ');
+   check(description,'missing sketch description '+row.key);
+   row.sketch=[row.sketch,description].filter(Boolean).join(' ');
   }
   row.longest=longest;row.hint=all[1];row.worked=all[2];
   check(row.maxHeight<=innerHeight, 'oversize card '+row.key+' '+row.maxHeight);

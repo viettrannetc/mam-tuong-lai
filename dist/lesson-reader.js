@@ -1,13 +1,13 @@
 import {skillHints, firstMoves, englishFocus, listening, listening56, thinking, tryFirst} from './lesson-hints.js';
 
 // Keep a calculation, decimal, abbreviation or numbered step intact. Combine
-// short sentences on the same card when they belong to the same paragraph.
+// short sentences in a paragraph. Keep introductory clauses with their main verb.
 export function readingParts(text, grade) {
  const limit = grade <= 2 ? 18 : grade <= 5 ? 28 : 38;
  const parts = [];
  for (const line of text.split(/\n+/).map(v=>v.trim()).filter(Boolean)) {
   let part = '';
-  for (const phrase of line.split(/\s+(?=•\s)|(?<=[!?。]|[\p{Ll}\d)°”»]\.)\s+(?=[\p{Lu}“"(\d])|(?<=;)\s+(?=(?:\([abc123]\)|sin |cos |[A-ZĐÀ-Ỹ][a-zà-ỹ]))|(?<=[;,])\s+(?=(?:vì|nên|khi|rồi|nếu|sau|trong|nhưng|còn|mỗi|để|từ|ta|em|d =|với|trước|thì|hoặc|nghĩa)\s)/u)) {
+  for (const phrase of line.split(/\s+(?=•\s)|(?<=[!?。]|[\p{Ll}\d)°”»]\.)\s+(?=[\p{Lu}“"(\d])|(?<=;)\s+(?=(?:\([abc123]\)|sin |cos |[A-ZĐÀ-Ỹ][a-zà-ỹ]))/u)) {
    if (part && (part+' '+phrase).split(/\s+/).length > limit && !/^\d+\.$/.test(part)) {
     parts.push(part); part = '';
    }
@@ -49,6 +49,7 @@ export function starter(key, lesson) {
 // These assignments combine several tasks. The first card needs both the
 // relevant data and one action. The complete task remains in the next section.
 const firstTask = {
+ '2-16':'Em tính nhẩm 9 + 6. Em thêm mấy để được 10, rồi thêm mấy nữa?',
  '1-11':'Vẽ một hình tam giác, một hình tròn, một hình vuông và một hình chữ nhật có hai cạnh kề khác nhau.',
  '1-21':'Hôm nay là thứ Tư ngày 6. Em hẹn bạn lúc 4 giờ chiều mai. Hãy ghi thứ, ngày và giờ hẹn.',
  '2-38':'Túi có hai thẻ đỏ và một thẻ xanh. Rút 6 lượt, mỗi lượt ghi màu rồi trả thẻ vào túi.',
@@ -65,6 +66,7 @@ const firstTask = {
  '11-97':'Trên mặt sàn lấy H(0,0), B(3,0), D(3,4). Dựng A cao 4 đơn vị ngay trên H. Chứng minh BD vuông góc với AB.',
 };
 const firstMethod = {
+ '2-16':'Tách 6 thành 1 và 5. Lấy 9 cộng 1 được 10, rồi cộng thêm 5 được 15.',
  '2-1':'Trong 406, hàng chục là 0 nhưng hàng đơn vị là 6 nên đọc “bốn trăm linh sáu”. Trong 460, 6 là số chục. Em đọc “bốn trăm sáu mươi”.',
  '1-3':'Đếm 5 quả ở hàng thứ nhất. Đếm tiếp hai quả ở hàng dưới, mỗi lần chỉ vào một quả.',
  '1-8':'Vẽ 6 chấm cho 6 bạn có sẵn. Khoanh riêng 3 chấm mới rồi đếm cả hai nhóm.',
@@ -114,7 +116,9 @@ function attach(root, key, grade, source, {after, audio, focus=[], skill=false}=
   for(const img of media) illustrations.append(img.cloneNode(false));
   find('.reader-controls').before(illustrations);
  }
- const examplePicture=root.querySelector('.math-sketch')?.cloneNode(true);
+ const concept=root.querySelector('[data-sketch=card-pairs], [data-sketch=buttons]')?.cloneNode(true);
+ if(concept)find('.reader-controls').before(concept);
+ const examplePicture=root.querySelector('.math-sketch:not([data-sketch=card-pairs],[data-sketch=buttons])')?.cloneNode(true);
  if(examplePicture)find('.reader-controls').before(examplePicture);
  const audioHome=audio?.parentNode;
  const audioAnchor=audio?.nextSibling;
@@ -136,6 +140,7 @@ function attach(root, key, grade, source, {after, audio, focus=[], skill=false}=
   next.disabled=pos===pages.length-1;
   next.textContent=next.disabled?'Đã đến cuối':pos===0?'Gợi ý':pos===1?(skill?'Xem cách làm':'Đối chiếu'):pos===2?'Đọc tiếp bài':'Tiếp';
   illustrations.hidden=pos<3;
+  if(concept)concept.hidden=label!==(skill?'Cách làm':'Cách hiểu');
   if(examplePicture)examplePicture.hidden=label!=='Ví dụ';
   if (audio) audio.hidden=pos<2 && key.endsWith('-2') && !listening56[key.slice(0,-2)];
   if (next.disabled && document.activeElement===document.body)full.focus({preventScroll:true});
@@ -241,7 +246,7 @@ export function bindLessonReaders(route,grade,units){
     if(compare && !compare.nextElementSibling.hidden)sections.push(['Tự đối chiếu',skill.criteria]);
     const intro=skillStarter(skill,grade);
     return {intro,sections};
-   },{after:root.querySelector('summary'),skill:true,focus:[root.querySelector('.theory-prose')]});
+   },{after:root.querySelector('summary'),skill:true,focus:[...root.querySelectorAll('.theory-prose, [data-sketch=buttons]')]});
    compare?.addEventListener('click',()=>{if(!reader.box.querySelector('.reader-card').hidden) reader.close();});
   }
  }
