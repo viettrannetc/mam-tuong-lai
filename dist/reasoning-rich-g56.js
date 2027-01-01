@@ -37,11 +37,11 @@ export const REASONING_RICH_G56 = {
    '<text x="52" y="366" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a4a12">⚠ Nhớ công thức đếm đoạn cả 2 đầu mút: (Số cuối − Số đầu) : khoảng cách + 1</text>'
   ),
   imageWhy: 'Từ trang 1 đến 9 dùng 9 chữ số. Từ trang 10 đến 25 có 25 − 10 + 1 = 16 trang, mỗi trang dùng 2 chữ số. Cả hai nhóm dùng 9 + 32 = 41 chữ số.',
-  check: ['Thêm trang 26 thì cần tất cả bao nhiêu chữ số?', 'Trang 26 dùng thêm 2 chữ số. Tổng mới là 41 + 2 = 43 chữ số.'],
+  check: ['Em đánh số trang từ 1 đến hết trang 26. Em phải viết tất cả bao nhiêu chữ số?', 'Trang 1 đến 9 dùng 9 chữ số. Trang 10 đến 26 có 26 − 10 + 1 = 17 trang, mỗi trang dùng 2 chữ số. Tổng cộng cần 9 + 17 × 2 = 43 chữ số.'],
   applications: {
    math: [
     'Giải các bài toán đánh số trang sách, số nhà, biển số, và bài toán ngược “dùng hết N chữ số thì đến trang mấy?”.',
-    'Nền tảng tư duy hàm số từng khúc (piecewise) ở Toán THCS & THPT.',
+    'Từ trang 9 sang trang 10, số chữ số cần viết tăng từ 1 lên 2. Em tách các trang ở chỗ thay đổi ấy để đếm.',
    ],
    realWorld: [
     'Tính hóa đơn tiền điện, tiền nước sinh hoạt theo từng bậc thang giá (50 kWh đầu rẻ hơn bậc sau).',
@@ -150,7 +150,7 @@ export const REASONING_RICH_G56 = {
    '<text x="424" y="335" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#2f664b">Mẹo: Chốt ô ✓ là gạch ✗ cả hàng và cột đó!</text>'
   ),
   imageWhy: 'Xét 15, 24 và 33. Cả ba đều có tổng hai chữ số bằng 6. Loại 33 vì hai chữ số trùng nhau. Loại 15 vì chữ số hàng đơn vị lẻ. Còn 24.',
-  check: ['Nếu cần hàng đơn vị lẻ và hai chữ số khác nhau thì chọn số nào?', 'Chọn 15 vì 1 + 5 = 6, hai chữ số khác nhau và 5 là số lẻ.'],
+  check: ['Trong ba số 15, 24 và 33, số nào có hai chữ số khác nhau, tổng hai chữ số bằng 6 và chữ số hàng đơn vị lẻ?', 'Chọn 15 vì 1 + 5 = 6, hai chữ số khác nhau và 5 là số lẻ.'],
   applications: {
    math: [
     'Giải các bài toán logic trinh thám, xếp thứ hạng, Sudoku và mật mã số.',
@@ -259,11 +259,11 @@ export const REASONING_RICH_G56 = {
    '<text x="546" y="362" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#1e446b">Giảm 25% (còn 75%) → :75%</text>'
   ),
   imageWhy: 'Cuối cùng có 20 quả táo. Bỏ 5 quả mới thêm thì còn 15 quả. Đây là 3 phần trong 4 phần bằng nhau lúc đầu. Mỗi phần có 5 quả nên ban đầu có 20 quả.',
-  check: ['Vì sao không lấy 20 chia thành 3 phần ngay?', 'Trong 20 quả cuối còn có 5 quả mới thêm. Chỉ 15 quả còn lại sau khi bớt 5 mới ứng với 3 phần.'],
+  check: ['Lan cho đi 1/4 số táo rồi mua thêm 5 quả, cuối cùng có 20 quả. Vì sao 20 quả này chưa phải là 3 phần bằng nhau còn lại sau khi cho?', 'Trong 20 quả cuối còn có 5 quả mới thêm. Chỉ 15 quả còn lại sau khi bớt 5 mới ứng với 3 phần.'],
   applications: {
    math: [
     'Giải nhanh các bài toán tìm x nhiều tầng ngoặc, bài toán phân số “số còn lại”, và các câu điểm cao trong đề khảo sát vào lớp 6 (Ams, Archimedes, Trần Đại Nghĩa).',
-    'Là trực giác nền tảng của phép biến đổi tương đương khi giải phương trình ở lớp 7–8.',
+    'Sau khi bán 1/4 số cam, cửa hàng còn 18 quả. Ba phần bằng nhau có 18 quả nên một phần có 6 quả. Lúc đầu có 24 quả.',
    ],
    realWorld: [
     'Tính ngược giờ xuất phát: biết 7:30 phải tới trường, đi xe mất 20 phút, ăn sáng 15 phút → phải dậy chậm nhất lúc 6:55!',
@@ -370,7 +370,7 @@ export const REASONING_RICH_G56 = {
    '<text x="434" y="340" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#374151">• Sơn 0 mặt (lõi trong): (n − 2)³</text>'
   ),
   imageWhy: 'Hai khối rời có 6 + 6 = 12 mặt nhỏ. Hai mặt chạm nhau bị che nên còn nhìn thấy từ bên ngoài 12 − 2 = 10 mặt nhỏ.',
-  check: ['Ba khối xếp thành một hàng thì có bao nhiêu mặt nhỏ bên ngoài?', 'Ba khối có 18 mặt nhỏ và 2 chỗ tiếp xúc. Bốn mặt bị che nên còn 18 − 4 = 14 mặt nhỏ.'],
+  check: ['Ghép 3 khối lập phương bằng nhau thành một hàng thẳng. Hai khối cạnh nhau áp sát trọn một mặt. Kể cả mặt dưới, có bao nhiêu mặt nhỏ ở bên ngoài?', 'Ba khối có 18 mặt nhỏ và 2 chỗ tiếp xúc. Bốn mặt bị che nên còn 18 − 4 = 14 mặt nhỏ.'],
   applications: {
    math: [
     'Nâng cao tư duy Hình học không gian (Hộp chữ nhật, Lập phương, Diện tích toàn phần lớp 5 và Hình lăng trụ lớp 7).',
@@ -473,7 +473,7 @@ export const REASONING_RICH_G56 = {
    '<text x="434" y="348" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#8a441a">tạo thêm đúng k cái bắt tay mới!</text>'
   ),
   imageWhy: 'Từ hình vuông 3 × 3 sang 4 × 4, em thêm một hàng 3 ô, một cột 3 ô và 1 ô ở góc. Tổng cộng thêm 7 ô.',
-  check: ['Từ 4 × 4 lên 5 × 5 thì sao?', 'Thêm 4 + 4 + 1 = 9 ô. Kiểm tra bằng 25 − 16 = 9.'],
+  check: ['Em xếp một hình vuông có 4 hàng, mỗi hàng 4 ô. Muốn mở rộng thành 5 hàng, mỗi hàng 5 ô, em cần thêm bao nhiêu ô vuông?', 'Thêm 4 + 4 + 1 = 9 ô. Kiểm tra bằng 25 − 16 = 9.'],
   applications: {
    math: [
     'Hiểu trực quan hằng đẳng thức (a + 1)² − a² = 2a + 1 ngay từ lớp 5 mà chưa cần đại số!',
@@ -578,7 +578,7 @@ export const REASONING_RICH_G56 = {
    '<text x="418" y="340" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1d4436">Chìa khóa: Tổng các cột ở MỌI hàng luôn bằng nhau!</text>'
   ),
   imageWhy: 'Sau khi thêm 6 lít thì có 24 lít. Trước khi thêm có 18 lít. Lượng này bằng 50% tức một nửa ban đầu, nên lúc đầu có 36 lít.',
-  check: ['Nếu thêm 4 lít thay vì 6 lít mà cuối cùng vẫn có 24 lít thì sao?', 'Một nửa ban đầu là 24 − 4 = 20 lít. Lúc đầu có 20 × 2 = 40 lít.'],
+  check: ['Bình nước còn một nửa lượng nước ban đầu. Em đổ thêm 4 lít thì trong bình có 24 lít. Ban đầu bình có bao nhiêu lít nước?', 'Một nửa ban đầu là 24 − 4 = 20 lít. Lúc đầu có 20 × 2 = 40 lít.'],
   applications: {
    math: [
     'Chinh phục nhóm bài phân hóa điểm 9–10 trong đề tuyển sinh vào 6 (Ams, Archimedes, Cầu Giấy, Nguyễn Tất Thành).',
@@ -671,11 +671,11 @@ export const REASONING_RICH_G56 = {
    '<text x="218" y="355" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#1d4436">Hai nhánh rời nhau hoàn toàn ⇒ Tổng = 6 + 4 = 10 số!</text>'
   ),
   imageWhy: 'Số chia hết cho 5 tận cùng bằng 0 hoặc 5. Với các thẻ 0, 2, 3, 5 dùng mỗi thẻ tối đa một lần, nhánh tận cùng 0 có 6 số, nhánh tận cùng 5 có 4 số.',
-  check: ['Vì sao nhánh tận cùng 5 có ít cách chọn hàng trăm hơn?', 'Sau khi dùng 5, ta còn 0, 2, 3. Hàng trăm chỉ được chọn 2 hoặc 3 vì 0 không thể đứng đầu số có ba chữ số.'],
+  check: ['Dùng các thẻ 0, 2, 3, 5 để lập số có ba chữ số chia hết cho 5. Mỗi thẻ chỉ dùng một lần. Vì sao khi tận cùng là 5, em có ít cách chọn hàng trăm hơn khi tận cùng là 0?', 'Sau khi dùng 5, ta còn 0, 2, 3. Hàng trăm chỉ được chọn 2 hoặc 3 vì 0 không thể đứng đầu số có ba chữ số.'],
   applications: {
    math: [
     'Xử lý trọn vẹn các bài Tổ hợp, Lập số có chữ số 0, Đổi tiền và Chia kẹo ở đề chuyên Toán 5–6.',
-    'Nền tảng trực tiếp của Quy tắc cộng – Quy tắc nhân trong Tổ hợp THPT và Tin học.',
+    'Chữ số cuối là 0 hoặc 5. Em liệt kê các số tận cùng bằng 0 trước rồi mới đếm các số tận cùng bằng 5. Hai nhóm không trùng nhau.',
    ],
    realWorld: [
     'Tính số cách đổi tiền lẻ với các mệnh giá 2k, 5k, 10k.',
@@ -762,7 +762,7 @@ export const REASONING_RICH_G56 = {
    '<rect x="48" y="332" width="700" height="38" rx="9" fill="#fff6eb" stroke="#e4bc7c" stroke-width="1.5"/>' +
    '<text x="64" y="356" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a441a">Phút 14, cả hai cùng đến. Đợi thêm 18 phút, cả hai lại cùng đến vào phút 32.</text>'
   ),
-  imageWhy: 'Hai chuông cùng reo lúc đầu. Chuông thứ nhất reo lại sau 4, 8, 12 phút. Chuông thứ hai reo lại sau 6, 12 phút. Mốc chung đầu tiên sau lúc bắt đầu là phút 12.',
+  imageWhy: 'Hai chuông cùng reo lúc đầu. Chuông thứ nhất reo lại sau 4, 8, 12 phút. Chuông thứ hai reo lại sau 6, 12 phút. Lần reo chung tiếp theo là phút 12. Hai xe ở hình dưới đến bến lần đầu khác lúc nên em phải so hai danh sách giờ đến. Phút 14 là lần đầu trùng nhau. Khoảng 18 phút là thời gian từ lần trùng này đến lần trùng tiếp theo ở phút 32.',
   check: ['Ở một bến khác, xe A đến lần đầu vào phút 1, sau đó cứ 4 phút lại đến. Xe B đến lần đầu vào phút 3, sau đó cứ 6 phút lại đến. Lần đầu hai xe cùng đến bến là phút thứ mấy?', 'Xe A đến vào các phút 1, 5, 9. Xe B đến vào các phút 3, 9. Số đầu tiên có ở cả hai dãy là 9. Vậy hai xe cùng đến bến lần đầu ở phút thứ 9.'],
   applications: {
    math: ['Bội của 4 là những số đếm được khi em đếm thêm 4 từ 0. Tìm lần reo chung cũng là tìm một số vừa là bội của 4 vừa là bội của 6.', 'Nếu xe chỉ bắt đầu đến ở phút 2, hãy trừ 2 trước khi kiểm tra số phút đã trôi qua.'],
@@ -778,7 +778,7 @@ export const REASONING_RICH_G56 = {
    {
     title: 'Ô nào có lại đúng hình và màu ban đầu?',
     body: 'Em in một hình màu vào mỗi ô, từ trái sang phải.\n• Màu xen kẽ đỏ, xanh dương, đỏ, xanh dương…\n• Hình lần lượt là ngôi sao, hình tròn, tam giác. Hết ba hình, em lại bắt đầu từ ngôi sao.\nHãy đọc cả hình lẫn màu trong cùng một ô. Khi bắt đầu lại nhóm hình, em vẫn tiếp tục tô màu theo thứ tự cũ.',
-    example: 'Ví dụ: Ô 1 là ngôi sao đỏ. Ô nào tiếp theo cũng là ngôi sao đỏ?\n• Ô 3 đã đỏ, nhưng hình là tam giác. Ô 4 lại là ngôi sao, nhưng màu xanh.\n• Các ô đỏ là 1, 3, 5, 7… Các ô có sao là 1, 4, 7…\n• Bỏ ô 1 đã biết. Ô 7 là ô đầu tiên còn lại có mặt trong cả hai hàng. Để kiểm tra, em tính 7 − 1 = 6 bước. Mỗi 2 bước thì màu đỏ trở lại, nên 6 bước vừa đủ 3 lượt màu. Mỗi 3 bước thì ngôi sao trở lại, nên 6 bước vừa đủ 2 lượt hình.',
+    example: 'Ví dụ: Em in từ ô 1, mỗi ô một hình. Màu lần lượt là đỏ, xanh dương rồi lặp lại. Hình lần lượt là ngôi sao, hình tròn, tam giác rồi lặp lại. Ô 1 là ngôi sao đỏ. Sau ô 1, ô đầu tiên có ngôi sao đỏ là ô số mấy?\n• Ô 3 đã đỏ, nhưng hình là tam giác. Ô 4 lại là ngôi sao, nhưng màu xanh.\n• Các ô đỏ là 1, 3, 5, 7… Các ô có sao là 1, 4, 7…\n• Bỏ ô 1 đã biết. Ô 7 là ô đầu tiên còn lại có mặt trong cả hai hàng. Để kiểm tra, em tính 7 − 1 = 6 bước. Mỗi 2 bước thì màu đỏ trở lại, nên 6 bước vừa đủ 3 lượt màu. Mỗi 3 bước thì ngôi sao trở lại, nên 6 bước vừa đủ 2 lượt hình.',
     trap: 'Sai: Đi thêm 6 bước nên chọn ô 6.\nĐúng: Đặt ngón tay ở ô 1. Bước đầu tiên đưa em tới ô 2. Sau 6 bước, em tới ô 1 + 6 = 7. Số chia hết cho cả 2 và 3 là 6 bước. Số 7 chỉ là tên ô em đến.',
    },
    {
@@ -800,7 +800,7 @@ export const REASONING_RICH_G56 = {
 
  'LOG-6-1': {
   opening: 'Bạn An thử 3, 5 và 7 rồi nói “Mọi số nguyên tố đều lẻ”. Em thử thêm số 2. Số 2 có phải số nguyên tố không? Nó là số chẵn hay số lẻ?',
-  coreIdea: '“Mọi” nghĩa là không có ngoại lệ. Muốn chỉ ra câu nói sai, em cần tìm một trường hợp thuộc đúng nhóm đang xét nhưng lại không có tính chất mà câu nói khẳng định. Trường hợp ấy gọi là phản ví dụ.',
+  coreIdea: 'An nói về các số nguyên tố. Trước tiên, em kiểm tra số mình chọn có đúng là số nguyên tố không. Nếu đúng, em mới xét nó chẵn hay lẻ. Chỉ cần tìm được một số vừa nguyên tố vừa chẵn là đủ để bác bỏ lời An. Số đó gọi là một phản ví dụ.',
   svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 342" role="img" aria-label="0 chẵn nhưng không phải số nguyên tố. 3 là số nguyên tố lẻ. Chỉ có 2 vừa nguyên tố vừa chẵn.">
     <rect width="600" height="342" rx="16" fill="#fbfcf6"/>
     <g font-family="Arial,sans-serif" font-size="22" fill="#163f34" text-anchor="middle">
@@ -814,9 +814,9 @@ export const REASONING_RICH_G56 = {
      <g fill="white"><text x="66" y="298" font-weight="700">2</text><text x="244" y="298">Có, ước là 1 và 2</text><text x="481" y="298" font-weight="700">Không, 2 chẵn</text></g>
     </g></svg>`,
   imageWhy: 'Đọc từng hàng từ trái sang phải. Số nguyên tố phải lớn hơn 1 và chỉ có hai ước dương. Vì vậy, em bỏ qua 0 dù 0 chẵn. Số 3 đúng với lời khẳng định. Đến 2 thì khác. Số 2 là số nguyên tố và chia hết cho 2 nên câu “mọi số nguyên tố đều lẻ” sai.',
-  check: ['An muốn dùng số 4 để bác bỏ câu “Mọi số nguyên tố đều lẻ”. Trước hết, em tìm các ước dương của 4. Số 4 có phải là số nguyên tố không? An có dùng số 4 được không?', 'Số 4 có ba ước dương là 1, 2 và 4. Số nguyên tố chỉ có hai ước dương nên 4 không phải số nguyên tố. Dù 4 chẵn, An vẫn không dùng được 4. Muốn bác bỏ câu này, An cần một số vừa nguyên tố vừa chẵn, chẳng hạn số 2.'],
+  check: ['An nói “Mọi số nguyên tố đều lẻ”. Chỉ dùng một số nguyên tố để kiểm tra lời An. Số nguyên tố có đúng hai ước dương khác nhau. Em lấy 4 chia lần lượt cho 1, 2, 3 và 4. Ghi mỗi số chia đúng một lần nếu phép chia không dư. Danh sách có mấy số? Em có được dùng 4 không? Vì sao?', 'Ta có 4 : 1 = 4, 4 : 2 = 2 và 4 : 4 = 1. Phép chia 4 : 3 còn dư 1. Vậy 4 có ba ước dương là 1, 2 và 4. Số nguyên tố chỉ có hai ước dương. Số 4 nằm ngoài nhóm mà An nói tới, nên dù 4 chẵn, em cũng không dùng được 4 để bác bỏ lời An.'],
   applications: {
-   math: ['Khi nghe “mọi số lẻ đều là số nguyên tố”, thử 9. Số 9 lẻ nhưng chia hết cho 3 nên câu ấy sai.', 'Nếu mới thử 3, 5 và 7, em chỉ biết câu nói đúng với ba số ấy. Muốn kết luận cho cả nhóm, em phải giải thích được tất cả các trường hợp.'],
+   math: ['Khi nghe “mọi số lẻ đều là số nguyên tố”, thử 9. Số 9 lẻ nhưng chia hết cho 3 nên câu ấy sai.', 'Có phải mọi số chẵn đều chia hết cho 2? Có, vì bất kỳ số chẵn nào cũng viết được thành 2 nhân với một số nguyên. Lý do này đúng cho cả nhóm, nên em không cần thử từng số.'],
    realWorld: ['Bạn nói “Mọi xe hai bánh đều có động cơ”. Một chiếc xe đạp thường có hai bánh và chạy bằng sức người. Chiếc xe ấy đủ để bác bỏ lời bạn.', 'Một con chim cánh cụt không biết bay. Chỉ cần thế là em biết câu “Chim nào cũng biết bay” sai.'],
   },
   lessons: [
@@ -954,7 +954,7 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-3': {
-  coreIdea: 'Cùng bốc 9 viên, bạn An được 4 đỏ, 3 xanh và 2 vàng. An đã có 4 viên cùng màu. Em được 3 đỏ, 3 xanh và 3 vàng. Em vẫn thiếu 1 viên ở mỗi màu. Nếu bốc thêm đúng 1 viên, em có thể gặp màu nào ngoài ba màu ấy không?',
+  coreIdea: 'Cùng bốc 9 viên, bạn An được 4 đỏ, 3 xanh và 2 vàng. An đã có 4 viên cùng màu. Em được 3 đỏ, 3 xanh và 3 vàng. Mỗi màu còn thiếu 1 viên. Em chỉ cần một màu đủ 4 viên. Nếu viên tiếp theo màu xanh, hàng nào sẽ đủ 4? Nếu bốc được viên đỏ hay vàng thì sao?',
   svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 246" role="img" aria-label="Có 3 viên đỏ, 3 viên xanh và 3 viên vàng. Mỗi hàng còn thiếu đúng 1 viên để đủ 4 viên cùng màu. Chỉ bốc thêm một viên và đặt vào hàng cùng màu với nó.">
     <rect width="360" height="246" rx="15" fill="#fbfcf6"/>
     <g font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#153e32">
@@ -968,16 +968,16 @@ export const REASONING_RICH_G56 = {
     <text x="18" y="213">Bốc 1 viên nữa, đặt vào đúng hàng.</text>
     <text x="18" y="234" font-size="14">Chỉ một hàng nhận thêm viên thứ tư.</text></g></svg>`,
   imageWhy: 'Ở hình trên, mỗi hàng có 3 viên. Chỉ có ba màu. Nếu viên thứ 10 màu đỏ, hàng đỏ có 3 + 1 = 4 viên. Nếu viên đó màu xanh hoặc vàng, hàng xanh hoặc hàng vàng sẽ có 4 viên. Còn nếu lúc đầu một hàng đã có 4 viên thì em đã đủ từ trước. Vì thế bốc 9 viên có thể chưa đủ, còn 10 viên thì luôn đủ. Khi đổi đề, em đếm lại số màu và xem đề cần mấy viên cùng màu. Cần 4 viên thì mỗi hàng 3 viên còn thiếu 1. Nếu chỉ cần 3 viên, mỗi hàng 2 viên là đã thiếu đúng 1.',
-  check: ['Một hộp khác chỉ có hai màu bi, gồm 5 viên đỏ và 5 viên xanh. Em nhắm mắt bốc từng viên và giữ lại. Em có thể bốc nhiều nhất mấy viên mà cả đỏ lẫn xanh đều chưa đủ 4 viên? Vậy bốc ít nhất mấy viên thì chắc chắn có 4 viên cùng màu?', 'Có thể bốc 3 đỏ và 3 xanh mà vẫn chưa đủ 4 viên cùng màu. Khi ấy viên thứ 7 dù đỏ hay xanh cũng làm cho một màu đủ 4 viên. Vậy cần 7 viên.'],
+  check: ['Em cần 4 viên bi cùng màu. Trước mặt em đã có 3 viên đỏ và 3 viên xanh. Em chưa bốc thêm. Bây giờ em có tất cả mấy viên? Đã có màu nào đủ 4 viên chưa?', 'Lúc đầu em có 3 + 3 = 6 viên. Mỗi màu mới có 3 viên nên em chưa thắng. Trong hộp chỉ còn bi đỏ và xanh. Viên thứ 7 hoặc làm hàng đỏ đủ 4, hoặc làm hàng xanh đủ 4. Chỉ cần một hàng đủ 4 là thắng. Vì vậy 6 viên có thể chưa đủ, còn 7 viên thì chắc chắn đủ.'],
   applications: {
    math: [
-    'Cách đếm này gọi là nguyên lý Dirichlet. Hãy tưởng tượng mỗi viên bi là một con chim. Mỗi hàng màu là một chuồng. Bi đỏ vào hàng đỏ, bi xanh vào hàng xanh, bi vàng vào hàng vàng.',
-    'Có 4 con chim bay vào 3 chuồng. Nếu mỗi chuồng chỉ có 1 con, em mới đếm được 3 con. Con thứ tư vào chuồng nào cũng sẽ ở cùng một con khác. Nếu trước đó đã có hai con chung chuồng thì điều cần tìm đã xảy ra rồi.',
+    'Em vừa dùng nguyên lý Dirichlet. Trong bài bốc bi, em chia bi thành ba hàng theo màu. Để chưa có 4 viên cùng màu, mỗi hàng được có nhiều nhất 3 viên. Ba hàng chứa được nhiều nhất 9 viên.',
+    'Thử một bài khác. Có 4 con chim, mỗi con bay vào một trong 3 chuồng. Nếu không con nào ở chung thì 3 chuồng chỉ chứa được 3 con. Vậy ít nhất 2 con phải ở chung một chuồng.',
       'Có thể xếp số theo số dư. Chia cho 7 chỉ có 7 số dư, từ 0 đến 6. Ví dụ, 9 = 7 + 2 và 23 = 21 + 2 nên 9 và 23 ở cùng nhóm. Khi lấy 23 trừ 9, hai phần dư bằng 2 trừ nhau hết. Hiệu 14 chia hết cho 7.',
    ],
    realWorld: [
-    'Mỗi bạn sinh vào đúng một tháng. Xếp các bạn theo tháng sinh thì mỗi bạn là một “con chim”, mỗi tháng là một “chuồng”.',
-    'Nếu lớp có 13 bạn thì ít nhất hai bạn sinh cùng tháng. Vì cả năm chỉ có 12 tháng, mỗi tháng một bạn thì mới xếp được 12 bạn.',
+    'Lớp có 13 bạn. Em vẽ 12 ô, mỗi ô ghi tên một tháng. Viết tên từng bạn vào ô tháng sinh của bạn ấy. Nếu mỗi ô chỉ được ghi một tên thì có đủ ô không?',
+    'Mỗi ô một tên thì 12 ô chỉ đủ chỗ cho 12 bạn. Vì có 13 bạn nên ít nhất một ô phải có từ hai tên trở lên. Vậy ít nhất hai bạn sinh cùng tháng.',
    ],
   },
   lessons: [
@@ -989,7 +989,7 @@ export const REASONING_RICH_G56 = {
    },
    {
     title: 'Hai thẻ nào cộng lại bằng 8? Thẻ nào đứng riêng?',
-    body: 'Trên bàn có 8 thẻ ghi 1, 2, 3, 4, 5, 6, 7, 8. Mỗi số chỉ có trên một thẻ. Trước hết, em xếp hai thẻ thành một đôi nếu hai số trên thẻ cộng lại bằng 8. Thẻ nào không ghép được, em đặt riêng.\nNhìn thẻ 8 trước. Nó cần thẻ 0 để ghép thành 8. Không có thẻ 0 nên đặt thẻ 8 riêng một hàng. Em vẫn được lấy thẻ này.\nTiếp theo là thẻ 4. Vì 4 + 4 = 8 nên muốn ghép với thẻ 4, em cần thêm một thẻ 4 nữa. Trên bàn chỉ có một thẻ 4, nên đặt nó vào một hàng riêng khác.\nVậy có hai thẻ đứng riêng là 8 và 4. Sáu thẻ còn lại ghép thành ba hàng đôi. Đó là (1, 7), (2, 6) và (3, 5). Em kiểm tra xem mỗi số từ 1 đến 8 đã xuất hiện đúng một lần chưa.\nBây giờ em lấy từng thẻ và giữ lại. Lấy ít nhất mấy thẻ thì chắc chắn có hai thẻ cộng lại bằng 8?\nĐếm thẻ trước. Ba hàng đôi có 6 thẻ. Thêm hai thẻ đứng riêng là 6 + 2 = 8 thẻ. Đếm hàng sau. Có 3 hàng đôi và 2 hàng đơn, tức là 5 hàng.\nLấy cả hai thẻ đứng riêng là 8 và 4. Ở mỗi hàng đôi, em chỉ lấy thẻ bên trái. Đó là 1, 2 và 3. Em đã lấy 5 thẻ mà vẫn chưa có hai thẻ cộng lại bằng 8.\nTrên bàn chỉ còn 7, 6 và 5. Lấy 7 thì ghép với 1, lấy 6 thì ghép với 2, lấy 5 thì ghép với 3.\nDù em chọn theo thứ tự nào, nếu lấy 6 thẻ trong 5 hàng, phải có một hàng bị lấy cả hai thẻ. Hai thẻ ấy có tổng bằng 8. Vậy 5 thẻ có thể chưa đủ, còn 6 thẻ thì luôn đủ.',
+    body: 'Trên bàn có 8 thẻ ghi 1, 2, 3, 4, 5, 6, 7, 8. Mỗi số chỉ có trên một thẻ. Trước hết, em xếp hai thẻ thành một đôi nếu hai số trên thẻ cộng lại bằng 8. Thẻ nào không ghép được, em đặt riêng.\nBắt đầu từ thẻ lớn nhất chưa xếp. Lấy 8 trừ số trên thẻ để tìm số cần ghép. Nếu số ấy không có trên bàn hoặc cần đến hai thẻ giống nhau, em đặt thẻ đang xét vào một hàng riêng. Mỗi lần xếp xong, em đánh dấu các thẻ đã xếp.\nNhìn thẻ 8 trước. Nó cần thẻ 0 để ghép thành 8. Không có thẻ 0 nên đặt thẻ 8 riêng một hàng. Em vẫn được lấy thẻ này.\nThẻ 7 cần thẻ 1 vì 8 − 7 = 1. Tương tự, thẻ 6 ghép với 2, thẻ 5 ghép với 3.\nCòn thẻ 4. Vì 4 + 4 = 8 nên muốn ghép với thẻ 4, em cần thêm một thẻ 4 nữa. Trên bàn chỉ có một thẻ 4, nên đặt nó vào một hàng riêng khác.\nKiểm tra lại. Hai thẻ đứng riêng là 8 và 4. Ba đôi có 3 × 2 = 6 thẻ. Tổng cộng 2 + 6 = 8 thẻ. Đọc lại từ 1 đến 8, mỗi số phải có đúng một lần.\nBây giờ em lấy từng thẻ và giữ lại. Lấy ít nhất mấy thẻ thì chắc chắn có hai thẻ cộng lại bằng 8?\nĐếm thẻ trước. Ba hàng đôi có 6 thẻ. Thêm hai thẻ đứng riêng là 6 + 2 = 8 thẻ. Đếm hàng sau. Có 3 hàng đôi và 2 hàng đơn, tức là 5 hàng.\nLấy cả hai thẻ đứng riêng là 8 và 4. Ở mỗi hàng đôi, em chỉ lấy thẻ bên trái. Đó là 1, 2 và 3. Em đã lấy 5 thẻ mà vẫn chưa có hai thẻ cộng lại bằng 8.\nTrên bàn chỉ còn 7, 6 và 5. Lấy 7 thì ghép với 1, lấy 6 thì ghép với 2, lấy 5 thì ghép với 3.\nDù em chọn theo thứ tự nào, nếu lấy 6 thẻ trong 5 hàng, phải có một hàng bị lấy cả hai thẻ. Hai thẻ ấy có tổng bằng 8. Vậy 5 thẻ có thể chưa đủ, còn 6 thẻ thì luôn đủ.',
     example: 'Có 5 thẻ ghi các số 1, 2, 3, 4, 5. Em lấy các thẻ khác nhau. Phải lấy ít nhất mấy thẻ để chắc chắn có hai thẻ cộng lại bằng 5?\nGhép 1 với 4 và 2 với 3. Thẻ 5 đứng riêng vì không có thẻ 0. Hai hàng đôi và một hàng đơn có đủ 5 thẻ.\nEm có thể lấy 1, 2 và 5 mà chưa được cặp nào. Lấy 4 thẻ trong 3 hàng thì một hàng phải được lấy cả đôi. Vậy cần 4 thẻ.',
     trap: 'Đầu tiên, xếp thẻ thành hàng. Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được nằm riêng một hàng. Chưa lấy thẻ nào ở bước này. Đếm lại xem đã xếp đủ mọi thẻ chưa.\nBây giờ, lấy thẻ đầu tiên của từng hàng. Hàng có một thẻ cũng lấy thẻ đó. Hàng có hai thẻ thì lấy một, để lại một. Không bỏ qua hàng nào. Ghi hai dòng “đã lấy” và “còn lại”.\nSố thẻ nhiều nhất mà chưa được đôi nào chính là số hàng. Em cộng số hàng đơn với số hàng đôi. Em cũng có thể lấy tổng số thẻ trừ đi số thẻ còn lại trên bàn để kiểm tra.\nNếu còn thẻ, mỗi thẻ còn lại đều có bạn ghép ở dòng “đã lấy”. Em lấy thêm bất kỳ thẻ nào cũng sẽ được một đôi. Nếu không có hàng đôi thì không còn thẻ để lấy và không thể đạt yêu cầu.',
    },
@@ -1040,11 +1040,11 @@ export const REASONING_RICH_G56 = {
    '<text x="50" y="358" font-family="Arial,sans-serif" font-size="13.5" fill="#556b5e">Không phụ thuộc thứ tự xóa — đây chính là vẻ đẹp của tư duy Bất biến!</text>'
   ),
   imageWhy: 'Mỗi quân cờ phủ hai ô chung cạnh, một đen và một trắng. Bỏ hai góc đối diện cùng màu của bàn 4 × 4 khiến số ô hai màu lệch nhau. Vì vậy không thể lát kín.',
-  check: ['Vì sao còn 14 ô mà 7 quân vẫn không phủ kín được?', 'Bảy quân cần 7 ô mỗi màu. Bàn còn 8 ô màu này và 6 ô màu kia, nên thiếu một ô của màu thứ hai.'],
+  check: ['Một bàn cờ 4 × 4 có các ô đen và trắng xen kẽ. Em bỏ hai ô đen ở hai góc đối diện. Mỗi quân đô-mi-nô phủ đúng hai ô chung cạnh. Vì sao 7 quân không thể phủ kín 14 ô còn lại?', 'Ban đầu có 8 ô mỗi màu. Bỏ 2 ô đen thì còn 6 ô đen và 8 ô trắng. Mỗi quân phủ 1 ô đen và 1 ô trắng. Bảy quân cần 7 ô đen, nhưng bàn chỉ còn 6 ô đen.'],
   applications: {
    math: [
     'Giải câu Tổ hợp khó nhất (câu 5) trong đề Chuyên Toán vào 10 (PTNK, KHTN, Sư phạm, Hà Nội) và các kỳ thi Olympic THCS.',
-    'Rèn khả năng chứng minh “KHÔNG THỂ thực hiện được” chỉ trong 3 dòng lập luận sắc bén.',
+    'Mỗi quân đô-mi-nô phủ một ô đen và một ô trắng. Bàn còn 6 ô đen và 8 ô trắng thì dù xếp theo cách nào cũng không thể phủ kín.',
    ],
    realWorld: [
     'Chứng minh tính đúng đắn của thuật toán tin học (Loop Invariant — bất biến vòng lặp).',

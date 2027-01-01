@@ -350,6 +350,27 @@
 .figure-zoom:focus-visible,.pilot-visual-grid summary:focus-visible{outline:3px solid #296391;outline-offset:3px}
 .figure-check,.claim-list{padding:14px 18px;border:1px solid #e5dac0;border-radius:12px;background:#fffcf5}
 .pilot-visual-grid summary{cursor:pointer;color:#205338;font-weight:650;padding:12px 0;line-height:1.5}
+.card-practice{padding:10px 14px;border:1px solid #bfd8cc;border-radius:12px;background:#f5faf6;min-width:0}
+.number-hand,.card-actions{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+.card-practice button{min-width:44px;min-height:44px;border:1px solid #316952;border-radius:9px;color:#20543d;background:#fff;padding:7px 11px;font:inherit;font-weight:600;cursor:pointer;white-space:normal}
+.card-practice button:focus-visible{outline:3px solid #28629f;outline-offset:2px}
+.card-practice button[aria-pressed=true]{background:#175c43;color:#fff;box-shadow:inset 0 0 0 3px #93c4ac}
+.card-practice button:disabled{background:#e8eee9;border-color:#c7d8ce;color:#54645a;cursor:default}
+.number-hand button:disabled{text-decoration:line-through}
+.card-practice .card-message{color:#154834;font-weight:600}
+.card-rows{padding-left:1.4rem;line-height:1.6}
+.card-rows:empty{display:none}
+.card-practice [data-card-next]{margin:10px 0 3px}
+.tray-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:6px 0 10px}
+.tray-controls button{min-height:44px;padding:8px 12px;border-radius:12px;background:#1c624d;color:white;border:1px solid #235e4a;font:inherit;font-weight:650;cursor:pointer}
+.draw-practice p:not(:empty){margin-top:10px}
+.draw-practice [role=status]{font-weight:600;color:#154834}
+.draw-practice button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #ffda87}
+.tray-controls button[data-draw-reset],.tray-controls button[data-egg-reset]{background:#fff;color:#183f33}
+.tray-controls button:disabled{color:#53635b;background:#eef0eb;border-color:#bbc9c2;cursor:default}
+.tray-controls button:focus-visible{outline:3px solid #28629f;outline-offset:2px}
+.tray-controls [role=status]{flex-basis:100%;text-align:center;color:#1c5241}
+.tray-controls [role=status]:empty{display:none}
 .figure-check details,.claim-example{border-top:1px solid #dfddcb;margin-top:10px}
 .claim-list{background:white;border-color:#dde5d9}
 .claim-example p+p{margin-top:4px}

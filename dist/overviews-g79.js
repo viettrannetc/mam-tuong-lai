@@ -10,10 +10,10 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Số hữu tỉ viết được dưới dạng phân số có tử và mẫu nguyên, mẫu khác 0. Nhiều phân số có thể chỉ cùng một số.",
     imageWhy: "Hai dải bằng nhau cùng tô đến một vị trí. Chia mỗi phần tư thành hai phần ta được 3/4 = 6/8.",
-    check: ["Bình phương hai phân số có cho cùng kết quả không?", "Có. Ta được 9/16 và 36/64. Chia cả tử và mẫu của 36/64 cho 4 được 9/16."],
+    check: ["Bình phương từng phân số 3/4 và 6/8. Hai kết quả có bằng nhau không? Em rút gọn để kiểm tra nhé.", "Có. Ta được 9/16 và 36/64. Chia cả tử và mẫu của 36/64 cho 4 được 9/16."],
     applications: {
       math: [
-        'Nền tảng bắt buộc để học Đa thức, Phân thức đại số lớp 8 và rút gọn biểu thức thi vào lớp 10.',
+        'Khi cộng 1/3 và 1/6, em viết 1/3 thành 2/6. Lúc này các phần có cùng kích thước, nên tổng là 3/6, tức 1/2.',
         'Xuất hiện trong câu tính nhanh, tìm x có lũy thừa và so sánh lũy thừa lớn ở đề kiểm tra học kỳ 1 và đề thi HSG Toán 7.',
         'Bước đệm trực tiếp để lên số mũ nguyên âm, số mũ hữu tỉ và hàm số mũ ở THPT.'
       ],
@@ -51,8 +51,8 @@ export const OVERVIEWS_G79 = {
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho định lí Pythagore lớp 8 và chuyên đề rút gọn căn thức bậc hai chiếm điểm trọng tâm thi vào lớp 10.',
-        'Rèn kỹ năng ước lượng giá trị căn (kẹp giữa hai số chính phương liên tiếp) để so sánh số vô tỉ không cần máy tính.',
-        'Xây dựng khái niệm trục số thực ℝ — nền tảng của hệ trục tọa độ Oxy, đồ thị hàm số và Giải tích bậc THPT.'
+        'Muốn ước lượng √20, em thử 4² = 16 và 5² = 25. Vì 16 < 20 < 25 nên √20 nằm giữa 4 và 5.',
+        'Trên trục số, đánh dấu 1,4 và 1,5. Vì 1,4² < 2 < 1,5² nên điểm biểu diễn √2 nằm giữa hai mốc này.'
       ],
       realWorld: [
         'Tỉ lệ khổ giấy A4, A3, A5 theo chuẩn quốc tế ISO 216 đúng bằng √2 : 1 để khi gấp đôi vẫn giữ nguyên tỉ lệ hình chữ nhật.',
@@ -158,12 +158,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Tỉ lệ thuận giữ nguyên thương giữa hai đại lượng khi mẫu khác 0. Tỉ lệ nghịch giữ nguyên tích khác 0 của chúng.",
     imageWhy: "Cùng một công việc, nếu mỗi người làm nhanh như nhau thì khi gấp đôi số người, thời gian còn một nửa. Mỗi phép nhân trong hình đều cho 12 giờ công.",
-    check: ["Sáu người cùng làm thì mất bao lâu?", "Lấy 12 giờ công chia 6 người được 2 giờ, nếu mọi người làm việc đều và không cản trở nhau."],
+    check: ["Ba người cùng làm một việc thì xong trong 4 giờ. Sáu người làm việc đó mất mấy giờ nếu ai cũng làm nhanh như nhau và không cản trở nhau?", "Ba người làm trong 4 giờ thì cần tổng cộng 3 × 4 = 12 giờ công. Chia đều cho 6 người, mỗi người làm 12 : 6 = 2 giờ."],
     applications: {
       math: [
         'Mở đường cho Hàm số bậc nhất y = ax (lớp 8), đồ thị đường thẳng qua gốc tọa độ và đường cong hypebol y = a/x ở THPT.',
         'Giải nhanh các bài toán lời văn về năng suất, chuyển động (s = v·t) và bài toán hệ phương trình thi vào lớp 10.',
-        'Rèn tư duy kiểm tra giả thiết ẩn: chỉ dùng tỉ lệ khi năng suất mỗi người như nhau hoặc vận tốc không đổi.'
+        'Hai máy giống nhau cùng chạy có thể in gấp đôi số trang của một máy trong cùng thời gian. Nếu một máy chạy chậm hơn, em cần biết tốc độ của từng máy.'
       ],
       realWorld: [
         'Tính tiền mua hàng theo khối lượng, tính lượng xăng tiêu thụ theo quãng đường đi được (tỉ lệ thuận).',
@@ -232,7 +232,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi một đường cắt hai đường song song, em xác định vị trí hai góc trước. Góc so le trong bằng nhau và góc đồng vị bằng nhau.",
     imageWhy: "Tìm đường cắt c. Hai góc so le trong nằm giữa hai đường thẳng và ở hai phía của c. Hai góc trong cùng phía có tổng 180°.",
-    check: ["Nếu một góc trong bằng 65° thì góc trong cùng phía bằng bao nhiêu?", "Vì hai đường song song, lấy 180° − 65° = 115°."],
+    check: ["Một đường thẳng cắt hai đường thẳng song song. Một trong hai góc trong cùng phía bằng 65°. Góc kia bằng bao nhiêu độ?", "Vì hai đường song song, lấy 180° − 65° = 115°."],
     applications: {
       math: [
         'Nền móng của toàn bộ Hình học phẳng THCS: chứng minh tổng ba góc tam giác bằng 180°, hình thang, hình bình hành và định lí Thalès.',
@@ -274,7 +274,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Công cụ chứng minh đoạn thẳng bằng nhau, góc bằng nhau và tia phân giác xuyên suốt Hình học 7, 8, 9 và thi vào lớp 10.',
         'Mở đường trực tiếp sang Tam giác đồng dạng (lớp 8) — bản nâng cấp khi hai tam giác có cùng hình dạng nhưng tỉ lệ kích thước khác nhau.',
-        'Rèn phản xạ chọn đúng cặp tam giác cần xét và nhìn ra cạnh chung, góc chung hay cặp góc đối đỉnh ẩn trong hình.'
+        'Đường chéo AC chia hình vuông ABCD thành hai tam giác. Khi so các cạnh, em nhớ tính AC cho cả hai tam giác.'
       ],
       realWorld: [
         'Tam giác là hình cứng vững nhất trong kết cấu: khi chốt độ dài 3 cạnh (c.c.c), hình dạng không thể bị xô lệch — đó là lý do cầu thép, giàn mái và khung xe đạp đều ghép từ các tam giác.',
@@ -306,10 +306,10 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Trong tam giác cân, đường nối đỉnh chung của hai cạnh bằng nhau với trung điểm đáy vừa là trung tuyến vừa là phân giác.",
     imageWhy: "Tam giác ABC có AB = AC. Lấy M là trung điểm BC. Hai tam giác ABM và ACM bằng nhau vì có ba cặp cạnh bằng nhau.",
-    check: ["Vì sao AM chia góc A thành hai góc bằng nhau?", "Hai góc BAM và MAC là hai góc tương ứng của hai tam giác vừa chứng minh bằng nhau."],
+    check: ["Tam giác ABC có AB = AC và M là trung điểm BC. Vì sao đoạn AM chia góc BAC thành hai góc bằng nhau?", "Hai tam giác ABM và ACM có AB = AC, BM = CM và AM chung nên bằng nhau theo trường hợp cạnh – cạnh – cạnh. Hai góc tương ứng BAM và MAC bằng nhau."],
     applications: {
       math: [
-        'Nền tảng cốt lõi để học Đường tròn ngoại tiếp, Đường tròn nội tiếp và bài hình tổng hợp thi vào lớp 10 (chứng minh thẳng hàng, đồng quy, tam giác cân/đều).',
+        'Gấp tam giác cân để hai cạnh bên trùng nhau. Nếp gấp từ đỉnh đi qua trung điểm của đáy và chia góc ở đỉnh thành hai góc bằng nhau.',
         'Tính chất trọng tâm (cách đỉnh 2/3 độ dài trung tuyến) kết hợp hoàn hảo với Đường trung bình và Định lí Thalès ở lớp 8.',
         'Tính chất đường trung trực và tia phân giác cho phép xác định quỹ tích điểm cách đều hai điểm hoặc hai đường thẳng.'
       ],
@@ -343,7 +343,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Trong một tam giác, cạnh lớn hơn đối diện với góc lớn hơn. Tổng độ dài hai cạnh bất kỳ luôn lớn hơn độ dài cạnh còn lại.",
     imageWhy: "Ba cạnh dài 5, 6 và 7. Cạnh BC dài 7 lớn nhất. Đỉnh không nằm trên cạnh BC là A, nên góc A lớn nhất.",
-    check: ["Ba đoạn dài 2, 3, 5 có tạo thành tam giác không?", "Không. Tổng 2 + 3 bằng 5, trong khi tổng hai cạnh phải lớn hơn cạnh thứ ba."],
+    check: ["Ba đoạn thẳng dài 2 cm, 3 cm và 5 cm có thể là ba cạnh của một tam giác không? Vì sao?", "Không. Tổng 2 + 3 bằng 5, trong khi tổng hai cạnh phải lớn hơn cạnh thứ ba."],
     applications: {
       math: [
         'Cơ sở cho các bài toán tìm độ dài cạnh nguyên, chứng minh bất đẳng thức hình học và bài toán tìm điểm tối ưu (tổng khoảng cách ngắn nhất) ở đề HSG và Chuyên 10.',
@@ -380,11 +380,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Ở lăng trụ đứng, chiều cao là khoảng cách giữa hai đáy. Thể tích bằng diện tích đáy nhân chiều cao.",
     imageWhy: "Với hình hộp chữ nhật, hai cạnh dài và rộng xác định mặt đáy. Cạnh vuông góc với đáy cho biết chiều cao.",
-    check: ["Hộp dài 6 cm, rộng 4 cm, cao 3 cm có thể tích bao nhiêu?", "Đáy có diện tích 6 × 4 = 24 cm². Nhân với chiều cao 3 cm được 72 cm³."],
+    check: ["Một hình hộp chữ nhật dài 6 cm, rộng 4 cm, cao 3 cm. Thể tích của hình hộp bằng bao nhiêu?", "Đáy có diện tích 6 × 4 = 24 cm². Nhân với chiều cao 3 cm được 72 cm³."],
     applications: {
       math: [
         'Nền móng của Hình học không gian THCS–THPT: Hình chóp đều (lớp 8), Hình trụ – Nón – Cầu (lớp 9) và Khối đa diện lớp 11–12.',
-        'Rèn tư duy hình dung 3D và chuyển đổi qua lại giữa hình không gian với bản vẽ phẳng 2D.',
+        'Mở một hộp giấy hình hộp chữ nhật theo các mép rồi trải phẳng. Em tìm ba cặp hình chữ nhật bằng nhau trước khi gấp hộp lại.',
         'Dạng bài tính vật liệu, mực nước dâng lên/hạ xuống thường xuyên có mặt trong phần Toán thực tế thi vào lớp 10.'
       ],
       realWorld: [
@@ -417,11 +417,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Xác định mỗi cột biểu diễn nhóm nào và trục số dùng đơn vị gì. Đọc số liệu trước khi đưa ra nhận xét.",
     imageWhy: "Bốn cột A, B, C, D lần lượt có giá trị 2, 4, 3, 5. Sắp theo thứ tự tăng dần được A, C, B, D.",
-    check: ["Có thể nói D nhiều gấp đôi B không?", "Không. Gấp đôi 4 là 8, còn cột D chỉ có giá trị 5."],
+    check: ["Trên biểu đồ, cột B ứng với 4 bạn và cột D ứng với 5 bạn. Nhận xét “Nhóm D đông gấp đôi nhóm B” có đúng không?", "Không. Gấp đôi 4 là 8, còn cột D chỉ có giá trị 5."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho Bảng tần số, Tần số tương đối và Bảng tần số ghép nhóm ở Toán 8–9 và đề thi vào lớp 10 (dạng bài đọc biểu đồ bắt buộc theo chương trình mới).',
-        'Rèn năng lực tư duy phản biện dữ liệu: phát hiện mẫu khảo sát bị lệch (bias) và lỗi trục tọa độ gây hiểu lầm.',
+        'Hai cột biểu thị 98 và 100 bạn. Nếu trục đứng bắt đầu từ 96, cột sau có thể trông cao gấp đôi. Hãy đọc số trên trục để thấy hai nhóm chỉ chênh 2 bạn.',
         'Kết nối chặt chẽ với môn Địa lí, Tin học (Excel/Google Sheets) và Khoa học tự nhiên.'
       ],
       realWorld: [
@@ -454,11 +454,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi các kết quả có cơ hội như nhau, lấy số kết quả thuận lợi chia cho tổng số kết quả có thể xảy ra.",
     imageWhy: "Hộp có 2 thẻ đỏ và 3 thẻ xanh cùng kích thước. Trộn đều và rút ngẫu nhiên 1 thẻ. Có 2 trong 5 thẻ là đỏ nên xác suất rút đỏ bằng 2/5.",
-    check: ["Có hai màu, vì sao xác suất không bằng 1/2?", "Năm thẻ có cơ hội như nhau, hai màu có số thẻ khác nhau. Có 3 cách rút xanh và 2 cách rút đỏ."],
+    check: ["Hộp có 2 thẻ đỏ và 3 thẻ xanh. Mỗi thẻ có cơ hội được rút như nhau. Vì sao có hai màu mà xác suất rút được thẻ đỏ lại khác 1/2?", "Năm thẻ có cơ hội như nhau, hai màu có số thẻ khác nhau. Có 3 cách rút xanh và 2 cách rút đỏ."],
     applications: {
       math: [
         'Khởi đầu cho Xác suất thực nghiệm lớp 8, Không gian mẫu tổ hợp lớp 9 (câu chắc chắn có trong đề thi vào lớp 10) và Xác suất – Thống kê THPT.',
-        'Rèn thói quen liệt kê đầy đủ, không trùng không sót tập hợp kết quả có thể xảy ra trước khi bấm phép chia.',
+        'Đánh số các thẻ đỏ là 1, 2 và các thẻ xanh là 3, 4, 5. Liệt kê từng số cho thấy có 5 cách rút một thẻ, trong đó 2 cách được thẻ đỏ.',
         'Phát triển tư duy định lượng rủi ro thay vì đoán mò theo cảm giác “may rủi”.'
       ],
       realWorld: [
@@ -500,7 +500,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Bệ phóng trực tiếp cho 7 Hằng đẳng thức đáng nhớ, Phân tích đa thức thành nhân tử và Phân thức đại số lớp 8.',
         'Kỹ năng rút gọn biểu thức nhiều biến là thao tác nền trong chứng minh bất đẳng thức và giải hệ phương trình lớp 9 – thi Chuyên.',
-        'Rèn độ chính xác đại số: kiểm soát dấu trừ trước ngoặc và quy tắc nhân lũy thừa nhiều biến.'
+        'Bỏ ngoặc trong 5x − (2x − 3), em được 5x − 2x + 3. Thay x = 1 vào cả hai cách viết để kiểm tra dấu.'
       ],
       realWorld: [
         'Tính tổng chi phí đơn hàng gồm nhiều mặt hàng khác nhau (x kg táo, y hộp sữa, z gói bánh) và cộng gộp hóa đơn nhiều lần mua.',
@@ -532,7 +532,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Bình phương một tổng là nhân tổng ấy với chính nó. Phải tính cả hai tích chéo.",
     imageWhy: "Chia hình vuông cạnh x + a thành hai hình vuông nhỏ và hai hình chữ nhật. Cộng diện tích được x² + ax + ax + a².",
-    check: ["Với x = 3, a = 2, bỏ hai hình chữ nhật thì thiếu bao nhiêu?", "Mỗi hình chữ nhật có diện tích 3 × 2 = 6. Thiếu cả hai là 12. Đó là phần 2ax."],
+    check: ["Khi chia hình vuông cạnh x + a, em được hai hình vuông nhỏ và hai hình chữ nhật, mỗi hình chữ nhật có hai cạnh x và a. Với x = 3 cm và a = 2 cm, nếu chỉ cộng diện tích hai hình vuông thì em tính thiếu bao nhiêu?", "Mỗi hình chữ nhật có diện tích 3 × 2 = 6 cm². Bỏ cả hai thì thiếu 2 × 6 = 12 cm². Đó là phần 2ax trong (x + a)²."],
     applications: {
       math: [
         'Trái tim của Phân tích đa thức thành nhân tử, rút gọn phân thức lớp 8, trục căn thức ở mẫu (nhân liên hợp a² − b²) và giải phương trình bậc hai lớp 9.',
@@ -611,7 +611,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Trực tiếp nuôi dưỡng câu 1 rút gọn biểu thức (chiếm 2,0–2,5 điểm) trong hầu hết đề thi tuyển sinh vào lớp 10 trên toàn quốc.',
         'Cơ sở để giải phương trình chứa ẩn ở mẫu (G09T01) và khảo sát hàm phân thức hữu tỉ ở Toán 12.',
-        'Rèn thói quen kiểm soát Điều kiện xác định (ĐKXĐ) trước mọi phép biến đổi đại số.'
+        'Trước khi rút gọn (x² − 1)/(x − 1), em ghi x ≠ 1. Sau khi được x + 1, em vẫn phải giữ điều kiện ấy.'
       ],
       realWorld: [
         'Tính vận tốc trung bình cả đi lẫn về trên cùng một quãng đường bằng công thức phân thức 2v1·v2 / (v1 + v2) (chú ý không phải trung bình cộng (v1 + v2)/2!).',
@@ -643,12 +643,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Muốn tìm x trong phương trình bậc nhất, thực hiện cùng một phép toán trên cả hai vế để đưa x đứng riêng. Chỉ chia cho số khác 0.",
     imageWhy: "Với 3x + 2 = 17, trừ 2 ở hai vế còn 3x = 15. Chia cả hai vế cho 3 được x = 5.",
-    check: ["Làm sao biết x = 5 đúng?", "Thay vào vế trái được 3 × 5 + 2 = 17, đúng bằng vế phải."],
+    check: ["Em kiểm tra thế nào để biết x = 5 là nghiệm của phương trình 3x + 2 = 17?", "Thay vào vế trái được 3 × 5 + 2 = 17, đúng bằng vế phải."],
     applications: {
       math: [
-        'Khối gạch nền tảng cho giải bài toán bằng lập phương trình (G08T06), hệ phương trình bậc nhất hai ẩn và bất phương trình lớp 9.',
+        'Ba chiếc bút cùng giá và một cục tẩy 5 nghìn đồng có tổng giá 26 nghìn đồng. Gọi giá mỗi bút là x nghìn đồng, ta có 3x + 5 = 26.',
         'Đích đến cuối cùng khi tách nhỏ phương trình tích, phương trình chứa ẩn ở mẫu và tìm hoành độ giao điểm hai đường thẳng.',
-        'Rèn thói quen khử mẫu đúng quy tắc và kiểm tra lại nghiệm bằng cách thế ngược vào phương trình gốc.'
+        'Với x/3 + 1 = 5, nhân cả hai vế với 3 được x + 3 = 15. Thay x = 12 vào phương trình ban đầu, em thấy 12/3 + 1 = 5.'
       ],
       realWorld: [
         'Tính xem em cần tiết kiệm thêm bao nhiêu tuần nữa để đủ tiền mua chiếc xe đạp hay bộ sách yêu thích.',
@@ -680,11 +680,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Chọn đại lượng chưa biết, ghi đơn vị và điều kiện. Diễn tả cùng một lượng bằng hai cách để lập phương trình.",
     imageWhy: "Mỗi quyển vở giá x nghìn đồng. Mua 3 quyển và một bút giá 6 nghìn, hết 30 nghìn. Bớt tiền bút, còn 24 nghìn cho 3 quyển.",
-    check: ["Giá mỗi quyển là bao nhiêu đồng?", "Lấy 24 : 3 = 8. Vì x tính bằng nghìn đồng nên mỗi quyển giá 8 000 đồng."],
+    check: ["Mua 3 quyển vở cùng giá và 1 bút hết 30 000 đồng. Bút giá 6 000 đồng. Mỗi quyển vở giá bao nhiêu đồng?", "Ba quyển vở giá 30 000 − 6 000 = 24 000 đồng. Một quyển giá 24 000 : 3 = 8 000 đồng."],
     applications: {
       math: [
         'Dạng bài chiếm 1,5–2,0 điểm gần như chắc chắn xuất hiện trong mọi đề thi tuyển sinh vào lớp 10 (nâng cấp lên lập hệ phương trình ở lớp 9).',
-        'Rèn năng lực mô hình hóa toán học — kỹ năng lõi được đánh giá mạnh trong chương trình GDPT 2018 và các kỳ thi quốc tế.',
+        'Đi đều 4 km mỗi giờ trong x giờ, em đi được 4x km. Muốn đi 10 km, em giải 4x = 10 rồi đổi 2,5 giờ thành 2 giờ 30 phút.',
         'Kết hợp nhuần nhuyễn phép đổi đơn vị (phút sang giờ, phần trăm sang số thập phân) với đại số.'
       ],
       realWorld: [
@@ -717,7 +717,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Mỗi giá trị x cho một giá trị y. Với hàm bậc nhất y = ax + b, hệ số a cho biết y thay đổi bao nhiêu khi x tăng 1.",
     imageWhy: "Với y = 2x + 1, thay x bằng 0, 1, 2 thì y lần lượt là 1, 3, 5. Có thể chấm các điểm này rồi vẽ đường thẳng qua chúng.",
-    check: ["Đường thẳng có đi qua điểm (3, 6) không?", "Thay x = 3 được y = 7, khác 6. Vậy điểm đó không nằm trên đường thẳng."],
+    check: ["Đường thẳng y = 2x + 1 có đi qua điểm (3, 6) không? Em kiểm tra bằng cách nào?", "Thay x = 3 được y = 7, khác 6. Vậy điểm đó không nằm trên đường thẳng."],
     applications: {
       math: [
         'Cốt lõi của chủ đề Hàm số bậc nhất và tương giao đường thẳng – Parabol (y = ax²) luôn có mặt trong đề thi vào lớp 10.',
@@ -754,7 +754,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Trong hình thang, hai đáy song song với nhau. Chiều cao là khoảng cách vuông góc giữa hai đường thẳng chứa đáy.",
     imageWhy: "Tìm hai đáy a và b rồi tìm đoạn h vuông góc với chúng. Cạnh bên nghiêng thường dài hơn h.",
-    check: ["Biết hai đáy 5 cm và 9 cm, chiều cao 4 cm. Diện tích là bao nhiêu?", "Lấy trung bình hai đáy nhân chiều cao. Ta có (5 + 9) × 4 : 2 = 28 cm²."],
+    check: ["Một hình thang có hai đáy dài 5 cm và 9 cm, chiều cao 4 cm. Diện tích hình thang bằng bao nhiêu?", "Lấy trung bình hai đáy nhân chiều cao. Ta có (5 + 9) × 4 : 2 = 28 cm²."],
     applications: {
       math: [
         'Cầu nối trực tiếp sang Hình chữ nhật, Hình thoi, Hình vuông (G08T09) và bài chứng minh hình học lớp 8–9.',
@@ -833,7 +833,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Khi đã biết hai cạnh của một tam giác vuông, em có thể dùng định lí Pythagore để tính cạnh còn lại.',
         'Cơ sở của công thức tính khoảng cách giữa hai điểm A(x1; y1) và B(x2; y2) trên mặt phẳng tọa độ Oxy.',
-        'Nền tảng dẫn đến Định lí Cosin trong tam giác thường và hệ thức sin²α + cos²α = 1 ở lượng giác.'
+        'Một tam giác có ba cạnh dài 6, 8 và 10 cm. Vì 6² + 8² = 10² nên tam giác vuông, cạnh huyền dài 10 cm.'
       ],
       realWorld: [
         'Thợ xây dựng dùng sợi dây thắt nút tỉ lệ 3 – 4 – 5 (phương pháp Ai Cập cổ đại) để lấy góc vuông 90° cực chuẩn cho móng nhà mà không cần thước ê-ke.',
@@ -865,7 +865,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Đường thẳng song song với một cạnh của tam giác và cắt hai cạnh kia tạo ra những đoạn tương ứng tỉ lệ.",
     imageWhy: "Trong hình, DE song song BC. Đọc từ đỉnh A trên cả hai cạnh thì AD/AB = AE/AC. Nếu D và E là hai trung điểm thì DE bằng nửa BC.",
-    check: ["Nếu BC dài 12 cm và D, E là hai trung điểm thì DE dài bao nhiêu?", "DE là đường trung bình. Lấy 12 : 2 = 6 cm."],
+    check: ["Trong tam giác ABC, D là trung điểm AB, E là trung điểm AC. Nếu BC dài 12 cm thì DE dài bao nhiêu?", "DE là đường trung bình. Lấy 12 : 2 = 6 cm."],
     applications: {
       math: [
         'Cầu nối trực tiếp dẫn vào Tam giác đồng dạng (G08T12) và chứng minh các hệ thức tỉ lệ, đồng quy, thẳng hàng trong đề thi vào lớp 10 và Chuyên Toán.',
@@ -902,7 +902,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Hai tam giác đồng dạng có các góc tương ứng bằng nhau và các cạnh tương ứng cùng tỉ lệ. Đặt các cạnh cùng vai trò vào một tỉ số.",
     imageWhy: "So hai tam giác có các cạnh 3, 4, 5 và 6, 8, 10. Chia lần lượt cạnh dài hơn cho cạnh tương ứng, cả ba thương đều bằng 2.",
-    check: ["Diện tích có gấp đôi không?", "Không. Cả đáy và chiều cao đều gấp 2 nên diện tích gấp 2 × 2 = 4 lần."],
+    check: ["Khi phóng to một tam giác để mỗi cạnh dài gấp đôi, diện tích tam giác có gấp đôi không? Vì sao?", "Không. Cả đáy và chiều cao đều gấp 2 nên diện tích gấp 2 × 2 = 4 lần."],
     applications: {
       math: [
         'Công cụ chứng minh hình học SỐ MỘT trong đề thi vào lớp 10 (chứng minh tích đoạn thẳng AB·CD = EF·GH, hệ thức lượng trong tam giác vuông, đường tròn).',
@@ -939,7 +939,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Để tính thể tích hình chóp, em cần diện tích đáy và chiều cao vuông góc với đáy. Thể tích bằng một phần ba tích hai số đó.",
     imageWhy: "Tìm đoạn từ đỉnh hạ vuông góc xuống mặt đáy. Đó là chiều cao khối chóp. Cạnh bên nối đỉnh với một đỉnh của đáy.",
-    check: ["Đáy có diện tích 24 cm², cao 6 cm thì thể tích bao nhiêu?", "Tính 24 × 6 : 3 = 48 cm³. Chia 3 vì đây là hình chóp."],
+    check: ["Một hình chóp có diện tích đáy 24 cm² và chiều cao 6 cm. Thể tích của hình chóp là bao nhiêu?", "Tính 24 × 6 : 3 = 48 cm³. Chia 3 vì đây là hình chóp."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho Hình nón (V = 1/3 · πr²h) ở lớp 9 và chương Quan hệ vuông góc, Thể tích khối chóp ở Hình học không gian THPT.',
@@ -976,12 +976,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Tần số là số lần quan sát được một kết quả. Chia tần số cho tổng số lượt để tìm tỉ lệ thực nghiệm.",
     imageWhy: "Cộng bốn nhóm 2, 4, 3, 5 được 14 lượt. Nhóm B có 4 lượt nên tỉ lệ của B là 4/14 = 2/7.",
-    check: ["Nếu quan sát thêm một lượt B thì tỉ lệ thay đổi thế nào?", "Số lượt B tăng lên 5, tổng tăng lên 15. Tỉ lệ mới là 5/15 = 1/3."],
+    check: ["Trong 14 lượt quay, kim dừng ở B 4 lần. Lượt tiếp theo kim lại dừng ở B. Lúc này, số lượt vào B chiếm bao nhiêu phần tổng số lượt quay?", "Số lượt B tăng lên 5, tổng tăng lên 15. Tỉ lệ mới là 5/15 = 1/3."],
     applications: {
       math: [
         'Cầu nối trực tiếp sang Tần số, Tần số tương đối và Không gian mẫu Ω ở lớp 9 (câu hỏi cố định trong đề thi vào lớp 10).',
         'Giúp chọn biểu đồ tối ưu nhất cho từng loại câu hỏi dữ liệu: cột (so sánh lượng), cột kép (so sánh 2 nhóm), quạt tròn (tỉ lệ %), đoạn thẳng (xu hướng thời gian).',
-        'Nền tảng cho Thống kê suy diễn, kiểm định giả thuyết và Khoa học dữ liệu / AI ở bậc đại học.'
+        'Hai nhóm cùng tung một đồng xu 20 lần. Nhóm đầu được 9 lần ngửa, nhóm sau được 12 lần. Em so sánh hai tỉ lệ 9/20 và 12/20 trước khi gộp kết quả.'
       ],
       realWorld: [
         'Không thể tính xác suất một linh kiện điện tử bị lỗi bằng “đếm mặt đồng khả năng” — nhà máy kiểm tra 10 000 sản phẩm thấy 15 sản phẩm lỗi để ước lượng xác suất lỗi thực nghiệm 0,15%.',
@@ -1054,12 +1054,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi nhân hoặc chia hai vế của bất phương trình với một số âm, phải đổi chiều dấu so sánh.",
     imageWhy: "Từ −2x < 6, chia cả hai vế cho −2. Đổi dấu nhỏ hơn thành lớn hơn, được x > −3. Thử x = 0 thì 0 < 6 đúng.",
-    check: ["Có nhận x = −3 không?", "Thay vào được 6 < 6, sai. Dấu bất đẳng thức ở đây không cho phép bằng."],
+    check: ["Giá trị x = −3 có thỏa mãn bất phương trình −2x < 6 không? Em thay vào để kiểm tra.", "Thay vào được 6 < 6, sai. Dấu bất đẳng thức ở đây không cho phép bằng."],
     applications: {
       math: [
         'Trực tiếp dùng để tìm Điều kiện xác định của căn thức (A ≥ 0), xét điều kiện tham số m có nghiệm (Δ ≥ 0) và bài toán thực tế tối ưu trong đề thi vào lớp 10.',
         'Bước đệm sang bất phương trình bậc hai, hệ bất phương trình bậc nhất hai ẩn (quy hoạch tuyến tính) ở Toán 10.',
-        'Rèn phản xạ kiểm tra điểm biên và thử một điểm bên trong miền nghiệm để bảo đảm không đổi nhầm chiều.'
+        'Sau khi giải −2x < 6 được x > −3, em thử x = −3 ở ngay ranh giới và x = 0 ở bên trong. Chỉ giá trị thứ hai thỏa mãn.'
       ],
       realWorld: [
         'Lập ngân sách mua sắm: chọn số lượng hàng tối đa sao cho tổng chi phí không vượt quá số tiền mang theo (≤ 500 000 đồng).',
@@ -1096,7 +1096,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Chiếm vị trí số 1 trong đề thi tuyển sinh vào lớp 10 (thường là Câu 1 rút gọn biểu thức chứa căn và các câu hỏi phụ tìm x, so sánh, tìm GTLN/GTNN — 2,0 đến 2,5 điểm).',
         'Kết hợp chặt chẽ với Hằng đẳng thức (G08T02) và Phân thức đại số (G08T04) để xử lý biểu thức chứa √x.',
-        'Nền tảng bắt buộc để giải phương trình vô tỉ và tính giới hạn có căn thức (nhân liên hợp) ở lớp 11–12.'
+        'Với x = −5, ta có √(x²) = √25 = 5. Vì vậy khi viết gọn √(x²), em dùng |x| để kết quả luôn không âm.'
       ],
       realWorld: [
         'Công thức Vật lí tính thời gian vật rơi tự do t = √(2h/g), chu kỳ con lắc đơn hay vận tốc thoát khỏi lực hấp dẫn đều là biểu thức chứa căn thức.',
@@ -1202,7 +1202,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Với phương trình bậc hai ax² + bx + c = 0 có hai nghiệm thực tính cả nghiệm kép, tổng hai nghiệm bằng −b/a và tích bằng c/a.",
     imageWhy: "Trong x² − 5x + 6 = 0, tìm hai số có tổng 5 và tích 6. Đó là 2 và 3. Hai thừa số x − 2 và x − 3 cho ta hai nghiệm.",
-    check: ["Vì sao không chọn −2 và −3?", "Tích vẫn là 6 nhưng tổng là −5, sai dấu. Phải thỏa cả hai điều kiện."],
+    check: ["Vì sao −2 và −3 không phải là hai nghiệm của x² − 5x + 6 = 0 dù tích của chúng bằng 6?", "Tích vẫn là 6 nhưng tổng là −5, sai dấu. Phải thỏa cả hai điều kiện."],
     applications: {
       math: [
         'Chiếm phần điểm cực lớn (1,5–2,5 điểm) trong mọi đề thi vào lớp 10: giải phương trình, bài toán tham số m với Viète và tương giao Parabol – đường thẳng.',
@@ -1239,11 +1239,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi đề cho hai tổng khác nhau, đặt hai ẩn và viết riêng từng quan hệ. Đừng quên điều kiện thực tế của mỗi ẩn.",
     imageWhy: "Có 10 xe gồm xe đạp và ô tô, tổng 28 bánh. Gọi x là số xe đạp, y là số ô tô. Mỗi xe đạp có 2 bánh, mỗi ô tô có 4 bánh.",
-    check: ["Nếu cả 10 xe đều là xe đạp thì thiếu mấy bánh?", "Thiếu 28 − 20 = 8 bánh. Thay một xe đạp bằng ô tô tăng 2 bánh nên có 4 ô tô và 6 xe đạp."],
+    check: ["Có 10 xe gồm xe đạp 2 bánh và ô tô 4 bánh, tổng cộng 28 bánh. Nếu tạm coi cả 10 xe đều là xe đạp, số bánh tính được thiếu bao nhiêu so với thực tế?", "Thiếu 28 − 20 = 8 bánh. Thay một xe đạp bằng ô tô tăng 2 bánh nên có 4 ô tô và 6 xe đạp."],
     applications: {
       math: [
         'Câu hỏi “chắc chắn có” (1,5–2,0 điểm) trong đề thi tuyển sinh vào lớp 10 của hầu hết các tỉnh thành (Hà Nội, TP.HCM, Đà Nẵng...).',
-        'Rèn năng lực lựa chọn linh hoạt giữa lập 1 phương trình bậc hai hay lập hệ 2 phương trình sao cho tính toán gọn nhất.',
+        'Có 10 xe đạp và ô tô với tổng cộng 28 bánh. Nếu có x ô tô thì có 10 − x xe đạp. Em dùng một ẩn để viết 4x + 2(10 − x) = 28.',
         'Củng cố kỹ năng đổi đơn vị thời gian, giải phương trình chứa ẩn ở mẫu và đối chiếu điều kiện thực tế.'
       ],
       realWorld: [
@@ -1276,7 +1276,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Chọn một góc nhọn trong tam giác vuông. Cạnh đối nằm bên kia góc, cạnh kề là cạnh góc vuông chạm góc đó. Cạnh huyền đối diện góc vuông.",
     imageWhy: "Với góc α, lấy độ dài cạnh đối chia cạnh huyền được sin α. Thay cạnh đối bằng cạnh kề được cos α.",
-    check: ["Khi chuyển sang góc nhọn còn lại, cạnh nào giữ nguyên tên?", "Cạnh huyền vẫn đối diện góc vuông. Hai cạnh góc vuông đổi vai trò đối và kề."],
+    check: ["Trong tam giác vuông, em đổi góc đang xét từ góc nhọn này sang góc nhọn kia. Trong ba tên cạnh đối, cạnh kề và cạnh huyền, tên nào vẫn chỉ cùng một cạnh?", "Cạnh huyền vẫn đối diện góc vuông. Hai cạnh góc vuông đổi vai trò đối và kề."],
     applications: {
       math: [
         'Dạng bài thực tế đo chiều cao tháp, bề rộng sông, góc nâng máy bay, độ dốc cầu thang xuất hiện gần như 100% trong đề thi vào lớp 10.',
@@ -1313,7 +1313,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Dây nối hai điểm trên đường tròn. Tiếp tuyến chỉ chạm đường tròn ở một điểm và vuông góc với bán kính tại điểm đó.",
     imageWhy: "Đánh dấu điểm A trên đường tròn bán kính r. Nối tâm O tới A. Đường thẳng qua A và vuông góc với OA là tiếp tuyến tại A.",
-    check: ["Nếu khoảng cách từ tâm tới đường thẳng nhỏ hơn r thì sao?", "Đường thẳng cắt đường tròn ở hai điểm, nên không phải tiếp tuyến."],
+    check: ["Cho đường tròn tâm O bán kính r và đường thẳng d. Nếu khoảng cách từ O đến d nhỏ hơn r, d cắt đường tròn tại mấy điểm?", "Đường thẳng cắt đường tròn ở hai điểm, nên không phải tiếp tuyến."],
     applications: {
       math: [
         'Trọng tâm của bài Hình học lớn (3,0–3,5 điểm) trong đề thi tuyển sinh vào lớp 10: chứng minh tiếp tuyến, tính độ dài dây cung, chứng minh vuông góc và tứ giác nội tiếp.',
@@ -1391,7 +1391,7 @@ export const OVERVIEWS_G79 = {
     applications: {
       math: [
         'Cơ sở cho Phép biến hình (Phép quay, Phép đối xứng) ở Hình học lớp 11 và các bài toán hình học tổ hợp, lát phẳng.',
-        'Rèn kỹ năng tính cạnh, bán kính đường tròn ngoại tiếp/nội tiếp bằng cách kết hợp đa giác đều với Tỉ số lượng giác (G09T08).',
+        'Nối tâm của một lục giác đều với sáu đỉnh. Em được sáu tam giác đều. Nếu cạnh lục giác dài 4 cm thì khoảng cách từ tâm tới mỗi đỉnh cũng là 4 cm.',
         'Xuất hiện trong bài toán thực tế về họa tiết, gạch lát sàn và chuyển động quay trong đề thi vào lớp 10 theo chương trình mới.'
       ],
       realWorld: [
@@ -1429,7 +1429,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Câu hỏi Toán thực tế không gian (1,0 điểm) cực kỳ phổ biến trong đề thi tuyển sinh vào lớp 10 (tính vật liệu làm lon sữa, nón lá, bể nước trụ, kem ốc quế, bóng thể thao).',
         'Cầu nối trực tiếp lên chương Khối tròn xoay (Mặt trụ – Mặt nón – Mặt cầu) ở Hình học 12 và thi THPT Quốc gia.',
-        'Rèn kỹ năng dùng Pythagore tính đường sinh hình nón l² = h² + r² và xử lý đơn vị đo thể tích (lít, ml, cm³, m³).'
+        'Cắt hình nón tròn xoay qua trục. Với bán kính đáy 3 cm và chiều cao 4 cm, đường sinh dài √(3² + 4²) = 5 cm.'
       ],
       realWorld: [
         'Sản xuất lon nước ngọt, hộp sữa đặc, ống dẫn nước, bồn chứa inox (hình trụ) với bài toán tối ưu lượng vỏ kim loại.',
@@ -1461,12 +1461,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Tần số là số lần xuất hiện. Tần số tương đối là tần số chia cho tổng số lượt. Có thể viết kết quả dưới dạng phần trăm.",
     imageWhy: "Bốn cột tổng cộng có 14 lượt. Nhóm A xuất hiện 2 lần nên tần số tương đối của A là 2/14 = 1/7.",
-    check: ["Gộp hai nhóm B và C thì chiếm bao nhiêu phần trăm?", "Hai nhóm có 4 + 3 = 7 lượt, bằng 7/14 = 50% tổng số lượt."],
+    check: ["Trong 14 lượt quan sát, có 4 lượt thuộc nhóm B và 3 lượt thuộc nhóm C. Mỗi lượt chỉ thuộc một nhóm. Hai nhóm B và C chiếm bao nhiêu phần trăm tổng số lượt?", "Hai nhóm có 4 + 3 = 7 lượt, bằng 7/14 = 50% tổng số lượt."],
     applications: {
       math: [
         'Chắc chắn xuất hiện (0,5–1,5 điểm) trong cấu trúc đề thi tuyển sinh vào lớp 10 mới theo chương trình GDPT 2018.',
-        'Đặt nền tảng trực tiếp cho Các số đặc trưng của mẫu số liệu ghép nhóm (Toán 11–12) và Tổ hợp – Xác suất THPT.',
-        'Rèn tính cẩn trọng tuyệt đối khi đọc điều kiện đề bài: “lấy lần lượt có hoàn lại”, “không hoàn lại” hay “lấy đồng thời cùng lúc”.'
+        'Có 7 trong 20 bạn chọn bóng rổ. Chia 7 cho 20 rồi đổi sang phần trăm, em được 35%. Ghi cả số bạn và tỉ lệ để người đọc biết quy mô nhóm.',
+        'Hộp có 5 thẻ. Rút 1 thẻ rồi bỏ lại thì lượt sau vẫn có 5 thẻ để chọn. Nếu giữ thẻ đó ở ngoài, lượt sau chỉ còn 4 thẻ.'
       ],
       realWorld: [
         'Phân nhóm chiều cao, cân nặng, độ tuổi khách hàng hoặc phân phổ điểm thi vào lớp 10 theo từng khoảng [5; 6), [6; 7), [7; 8)... để nhìn mặt bằng chung.',
@@ -1502,12 +1502,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Mệnh đề quan hệ giúp nói rõ người, vật hoặc nơi chốn đang được nhắc tới. Xem từ còn thiếu đóng vai trò gì trong mệnh đề.",
     imageWhy: "Who thay cho người thực hiện việc gọi. Which thay cho chiếc xe bị hỏng. Where cho biết nơi hai người gặp nhau.",
-    check: ["Điền gì vào The girl … sings is my sister?", "Chọn who vì the girl là người thực hiện hành động sings. Ta có The girl who sings is my sister."],
+    check: ["Em chọn who, which hay where để điền vào “The girl … sings is my sister”? Vì sao?", "Chọn who vì the girl là người thực hiện hành động sings. Ta có The girl who sings is my sister."],
     applications: {
       math: [
         'Trọng tâm ngữ pháp Tiếng Anh lớp 7–8–9 và đề thi vào lớp 10: thường xuyên xuất hiện trong dạng chọn đại từ quan hệ, nối hai câu và sửa lỗi sai.',
         'Chuẩn Cambridge A2 Key (KET) & B1 Preliminary (PET): dùng để nâng điểm phần Viết thư/đoạn văn và giải thích từ vựng khi bí từ trong phần Nói (Speaking).',
-        'Nền tảng để lên Mệnh đề quan hệ không xác định (có dấu phẩy), whose, whom và rút gọn mệnh đề quan hệ ở Chuyên Anh & IELTS.'
+        '“The girl who called me is Lan.” Từ who nối the girl với việc cô bé ấy đã làm. Em thử đổi the girl thành the boy và đọc lại câu.'
       ],
       realWorld: [
         'Mô tả người, đồ vật hay địa điểm bằng tiếng Anh khi em quên tên gọi chính xác (ví dụ: “It’s the tool which cuts paper” hoặc “the café where we met”).',
@@ -1539,7 +1539,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Dùng quá khứ tiếp diễn cho việc đang diễn ra tại một thời điểm đã qua. Dùng quá khứ đơn để kể sự việc xen vào.",
     imageWhy: "Trong I was reading when the phone rang, việc đọc đã diễn ra trước. Tiếng chuông vang lên trong lúc đó.",
-    check: ["Đổi I thành we thì cần đổi gì?", "Dùng We were reading when the phone rang. Was đổi thành were, còn rang giữ nguyên."],
+    check: ["Trong “I was reading when the phone rang”, đổi I thành We thì động từ nào phải đổi theo? Em viết lại cả câu.", "Dùng We were reading when the phone rang. Was đổi thành were, còn rang giữ nguyên."],
     applications: {
       math: [
         'Cặp thì kinh điển xuất hiện dày đặc trong bài chia động từ, viết lại câu và kể chuyện (Story Writing) của kỳ thi Cambridge KET/PET và Tiếng Anh THCS.',
@@ -1580,7 +1580,7 @@ export const OVERVIEWS_G79 = {
     applications: {
       math: [
         'Cực kỳ quan trọng trong phần Đọc biển báo/thông báo (Reading Part 1–2) của Cambridge KET/PET và câu hỏi đọc hiểu suy luận thi vào lớp 10.',
-        'Nền tảng cho các bài toán tư duy logic bằng tiếng Anh (SASMO, Kangourou, AMC, Toán Tiếng Anh lớp 7–9) nơi điều kiện biên quyết định đáp án.',
+        '“At most six people” cho phép nhóm 6 người. Nhóm 7 người vượt giới hạn. Em kiểm tra số đúng bằng mức giới hạn trước khi loại một nhóm.',
         'Giúp làm chắc bài tập viết lại câu chuyển đổi giữa If...not và Unless mà không bị lỗi phủ định hai lần.'
       ],
       realWorld: [
@@ -1613,7 +1613,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi thuật lại lời nói, hãy xác định người nói, thời điểm nói và thời điểm kể lại. Đổi đại từ theo người được nhắc tới.",
     imageWhy: "Mai nói I am tired. Hôm sau, em có thể kể Mai said she was tired. I đổi thành she để người nghe biết ai mệt.",
-    check: ["Nếu Nam nói I am tired thì kể lại thế nào?", "Có thể nói Nam said he was tired. He chỉ Nam, người đã nói câu ban đầu."],
+    check: ["Hôm qua Nam nói “I am tired.” Hôm nay em kể lại bằng tiếng Anh, bắt đầu bằng “Nam said”. Em nói thế nào?", "Có thể nói Nam said he was tired. He chỉ Nam, người đã nói câu ban đầu."],
     applications: {
       math: [
         'Chuyên đề ngữ pháp cốt lõi từ lớp 7 đến lớp 9 và câu viết lại câu gần như chắc chắn có mặt trong đề thi vào lớp 10 (cả đại trà lẫn Chuyên Anh).',
@@ -1650,11 +1650,11 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Đọc cả cụm quanh chỗ trống để biết đang nói về thời gian, địa điểm hay một cách kết hợp từ quen thuộc.",
     imageWhy: "Trong các cụm thời gian này, at đi với giờ cụ thể, on với ngày và in với tháng. Đọc cả cụm để nhớ cách dùng.",
-    check: ["Điền gì trước Monday morning?", "Dùng on Monday morning vì buổi sáng đã gắn với một ngày cụ thể."],
+    check: ["Em chọn in, on hay at để điền vào “We meet … Monday morning”?", "Dùng on Monday morning vì buổi sáng đã gắn với một ngày cụ thể."],
     applications: {
       math: [
         'Dạng bài kinh điển (Reading Part 5 KET, Part 6 PET, Use of English FCE) và luôn là phần phân hóa điểm 9–10 trong đề thi HSG Tiếng Anh & thi Chuyên Anh vào lớp 10.',
-        'Rèn phản xạ nhận diện nhanh giới từ đi kèm tính từ/động từ (interested in, good at, depend on, look forward to) và cấu trúc cố định (such as, as well as, because of).',
+        '“Mai is interested in music.” Khi đổi music thành sport, em vẫn giữ in sau interested.',
         'Giúp nâng độ tự nhiên và giảm lỗi sai vặt về mạo từ, giới từ khi viết đoạn văn tiếng Anh.'
       ],
       realWorld: [
@@ -1687,12 +1687,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Viết ra những lựa chọn có thể có. Áp dụng từng điều kiện rồi đếm những lựa chọn còn lại.",
     imageWhy: "Mã gồm một chữ A hoặc B theo sau bởi 1 hoặc 2. Có bốn mã. Điều kiện cannot start with B loại cả B1 và B2.",
-    check: ["Nếu mã còn phải end in 2 thì còn mã nào?", "Trong A1 và A2, chỉ A2 kết thúc bằng 2. Mã đó thỏa cả hai điều kiện."],
+    check: ["Mã gồm một chữ A hoặc B, theo sau là số 1 hoặc 2. Mã phải thỏa cả “cannot start with B” và “must end in 2”. Mã nào hợp lệ?", "Trong A1 và A2, chỉ A2 kết thúc bằng 2. Mã đó thỏa cả hai điều kiện."],
     applications: {
       math: [
         'Trực tiếp phục vụ phần Tư duy logic – Đọc bảng biểu trong các kỳ thi Toán Tiếng Anh quốc tế (SASMO, AMC 8, Kangaroo) và đề tuyển sinh trường CLC / song ngữ.',
-        'Rèn kỹ năng đọc hiểu chính xác các từ khóa ràng buộc trong đề thi IELTS Reading/Listening dạng điền bảng lịch trình (Timetable / Map labelling).',
-        'Xây dựng nền tảng cho tư duy tổ hợp, đếm trường hợp (EN08T06) và xét đủ trường hợp ôn vào lớp 10 (EN09T06).'
+        'Lịch có chuyến 8 giờ và chuyến 9 giờ. Yêu cầu “after 8 a.m.” loại chuyến 8 giờ vì chuyến ấy khởi hành đúng 8 giờ.',
+        'Mã bắt đầu bằng A hoặc B, theo sau là 1 hoặc 2. Viết lần lượt A1, A2, B1, B2 để kiểm tra xem em đã đếm đủ chưa.'
       ],
       realWorld: [
         'Tự sắp xếp thời khóa biểu học thêm, lịch họp câu lạc bộ hoặc lịch dã ngoại nhóm sao cho không bị trùng giờ của bất kỳ thành viên nào.',
@@ -1770,7 +1770,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Một trong những dạng câu viết lại câu (Sentence Transformation) xuất hiện NHIỀU NHẤT trong đề kiểm tra lớp 8–9, đề thi vào lớp 10 và đề Chuyên Anh.',
         'Nâng cấp rõ rệt điểm Liên kết mạch lạc (Coherence & Cohesion) trong bài viết luận B1 PET và IELTS Writing Task 2.',
-        'Rèn kỹ năng danh từ hóa (biến mệnh đề “it rained heavily” thành cụm danh từ “the heavy rain”) — kỹ năng viết học thuật cực giá trị.'
+        '“Although it rained heavily, we played.” Để bắt đầu bằng Despite, em có thể viết “Despite the heavy rain, we played.”'
       ],
       realWorld: [
         'Trình bày ý kiến sắc sảo, đa chiều khi tranh luận hoặc thuyết trình tiếng Anh (thừa nhận mặt khó khăn nhưng vẫn bảo vệ quan điểm chính).',
@@ -1807,7 +1807,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Mảng ngữ pháp xương sống lớp 8–9: xuất hiện đều đặn trong câu trắc nghiệm, chia dạng động từ và viết lại câu thi vào lớp 10 & B1 PET.',
         'Các động từ đổi nghĩa (stop doing vs stop to do, remember doing vs remember to do, try doing vs try to do) là “bẫy vàng” đặc sản của đề thi Chuyên Anh.',
-        'Giúp em dùng chuẩn cấu trúc câu có chủ ngữ là V-ing (“Learning English takes patience”) và các cụm sau giới từ (luôn là V-ing!) trong IELTS Writing.'
+        'Trong “Learning English takes patience”, cả cụm Learning English làm chủ ngữ. Em thay bằng Learning French để nói về việc học tiếng Pháp.'
       ],
       realWorld: [
         'Kể về sở thích, thói quen, kế hoạch và lời đề nghị hằng ngày bằng tiếng Anh chuẩn xác (“I enjoy listening to podcasts”, “She suggested going by bike”, “We decided to join the club”).',
@@ -1839,7 +1839,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Với cụm động từ, đọc cả động từ lẫn từ đi kèm. Dựa vào tình huống để chọn nghĩa của cả cụm.",
     imageWhy: "Turn on the light nghĩa là bật đèn. Turn off the light nghĩa là tắt đèn. Chỉ đổi từ sau turn là hành động đã khác.",
-    check: ["Thay the light bằng it trong câu yêu cầu tắt đèn thế nào?", "Nói Turn it off. Đại từ it nằm giữa turn và off trong cụm này."],
+    check: ["Trong câu “Turn off the light”, nếu thay the light bằng it thì em đặt it ở đâu? Em viết lại cả câu.", "Nói Turn it off. Đại từ it nằm giữa turn và off trong cụm này."],
     applications: {
       math: [
         'Trọng tâm từ vựng bắt buộc của Cambridge B1 Preliminary (PET), đề thi vào lớp 10 và là phần ăn điểm phân hóa bậc nhất trong đề thi HSG & Chuyên Anh.',
@@ -1880,8 +1880,8 @@ export const OVERVIEWS_G79 = {
     applications: {
       math: [
         'Cốt lõi của dạng bài True / False / Not Given và câu hỏi thái độ tác giả (Author’s tone / attitude) trong đề thi IELTS Reading, PET và Chuyên Anh.',
-        'Trực tiếp rèn tư duy phản ví dụ giống hệt trong chứng minh Toán học (chứng minh mệnh đề ∀x sai chỉ cần nêu 1 giá trị x làm nó sai).',
-        'Giúp em đọc câu hỏi suy luận tiếng Anh tỉnh táo, không chọn nhầm đáp án chứa từ cực đoan (always, only, never, everyone) khi bài đọc chỉ nói “some” hay “often”.'
+        'Bạn nói “All the desks are new.” Chỉ cần chỉ ra một chiếc bàn cũ trong nhóm đang nói tới là đủ bác bỏ câu ấy.',
+        '“Some students walk to school” cho biết có bạn đi bộ. Chỉ từ câu ấy, em chưa thể đổi some thành all.'
       ],
       realWorld: [
         'Tỉnh táo trước tin giả (fake news), quảng cáo phóng đại (“100% tốt nhất thế giới”) và các bình luận cảm tính trên mạng xã hội.',
@@ -1913,7 +1913,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi đếm những người thuộc nhóm A hoặc B, người ở cả hai nhóm có thể bị đếm hai lần. Từ both cho biết phần chung.",
     imageWhy: "Tám bạn chơi cờ và năm bạn bơi. Hai bạn làm cả hai việc. Tổng số bạn tham gia ít nhất một hoạt động là 8 + 5 − 2 = 11.",
-    check: ["Nếu đề hỏi chess only thì sao?", "Lấy 8 bạn chơi cờ trừ 2 bạn cũng bơi. Còn 6 bạn chỉ chơi cờ."],
+    check: ["Có 8 bạn chơi cờ, 5 bạn bơi, trong đó 2 bạn vừa chơi cờ vừa bơi. Nếu đề hỏi “How many play chess only?”, em đếm được mấy bạn?", "Lấy 8 bạn chơi cờ trừ 2 bạn cũng bơi. Còn 6 bạn chỉ chơi cờ."],
     applications: {
       math: [
         'Xuất hiện cực kỳ thường xuyên trong các kỳ thi Toán Tiếng Anh (SASMO, AMC 8, Kangaroo, TIMO) và bài toán tư duy tuyển sinh các trường song ngữ, Chuyên Anh/Toán.',
@@ -1959,7 +1959,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Trọng tâm SỐ MỘT trong phần Viết lại câu (Sentence Transformation) của hầu hết các đề thi tuyển sinh vào lớp 10 Chuyên Anh (Ams, CNN, Chuyên Sư phạm, Lê Hồng Phong...).',
         'Cực kỳ giá trị để đẩy điểm tiêu chí Grammatical Range & Accuracy lên band 7.0+ trong IELTS Writing và Cambridge B2 First (FCE).',
-        'Rèn khả năng nhận diện nhanh thì của động từ gốc để chọn đúng trợ động từ đảo lên (do/does/did/have/had/will/can).'
+        '“I rarely go out” ở hiện tại đơn. Đưa Rarely lên đầu, em viết “Rarely do I go out.” Nếu câu gốc dùng went thì em dùng did và đổi went về go.'
       ],
       realWorld: [
         'Tạo hiệu ứng nhấn mạnh đầy cảm xúc trong bài diễn thuyết, bài viết báo chí, bài luận xin học bổng hay lời kể chuyện giàu kịch tính.',
@@ -1996,7 +1996,7 @@ export const OVERVIEWS_G79 = {
       math: [
         'Chiếm nguyên một phần thi riêng (Word Formation, 5–10 câu) bắt buộc trong đề thi HSG Tiếng Anh, đề thi vào lớp 10 Chuyên Anh và Cambridge B2 First (Use of English Part 3).',
         'Giúp tăng tốc vốn từ vựng đọc hiểu lên gấp 4–5 lần để chinh phục bài đọc học thuật IELTS và kỳ thi tuyển sinh THPT.',
-        'Rèn phản xạ xác định chính xác vị trí từ loại trong câu (sau mạo từ/tính từ là Danh từ, bổ nghĩa động từ/tính từ là Trạng từ).'
+        '“A reliable service” cần tính từ reliable để tả dịch vụ. Khi nói về độ tin cậy của dịch vụ, em dùng danh từ trong “the reliability of the service”.'
       ],
       realWorld: [
         'Đoán được ngay nghĩa của hàng nghìn từ tiếng Anh dài lạ mắt trong sách khoa học, báo quốc tế và hợp đồng mà không cần tra từ điển liên tục.',
@@ -2028,7 +2028,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Để nói điều tiếc nuối về quá khứ, dùng wish với had và quá khứ phân từ. Trong câu điều kiện loại 3, kết quả giả định thường dùng would have và quá khứ phân từ.",
     imageWhy: "I missed the bus kể điều đã xảy ra. I wish I had left earlier cho biết người nói tiếc vì đã không đi sớm hơn.",
-    check: ["Người nói có thật sự đi sớm hơn không?", "Không. Had left ở đây nằm sau wish, thể hiện điều người nói mong đã xảy ra."],
+    check: ["Một người nói “I missed the bus. I wish I had left earlier.” Người ấy thật sự đã đi sớm hơn hay chỉ ước mình đã làm vậy?", "Không. Had left ở đây nằm sau wish, thể hiện điều người nói mong đã xảy ra."],
     applications: {
       math: [
         'Trọng tâm ngữ pháp lớp 9 và đề thi vào lớp 10 (đặc biệt là Chuyên Anh): chuyên ra dạng viết lại câu từ tình huống quá khứ (“Because he didn’t study hard, he failed”) sang If loại 3 hoặc Wish/If only.',
@@ -2065,7 +2065,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Với only, hãy tìm điều kiện bắt buộc. Người thiếu điều kiện ấy không được phép làm việc nêu trong câu. Người đủ điều kiện có thể còn cần điều kiện khác.",
     imageWhy: "Only members may enter có nghĩa là ai được phép vào cũng phải là thành viên. Biết Mai không phải thành viên thì suy ra Mai không được phép vào.",
-    check: ["Biết Nam là thành viên đã đủ để khẳng định Nam được phép vào chưa?", "Chưa. Câu chỉ nêu điều kiện cần. Còn có thể có yêu cầu khác, chẳng hạn đặt chỗ trước."],
+    check: ["Nội quy ghi “Only members may enter.” Biết Nam là thành viên đã đủ để khẳng định Nam chắc chắn được vào chưa?", "Chưa. Câu chỉ nêu điều kiện cần. Còn có thể có yêu cầu khác, chẳng hạn đặt chỗ trước."],
     applications: {
       math: [
         'Kỹ năng sống còn cho các câu hỏi Inference (suy luận), True/False/Not Given và Logical Deduction trong IELTS Reading, SAT, Chuyên Anh và thi đánh giá năng lực.',
@@ -2102,7 +2102,7 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Khi viết lại câu, giữ nguyên người hoặc vật được nói tới, thời điểm và mức độ chắc chắn của thông tin.",
     imageWhy: "People say he lives here có thể viết He is said to live here. Cả hai câu chỉ thuật lại điều người khác nói.",
-    check: ["Đổi thành He lives here có giữ đủ nghĩa không?", "Không. Cách viết ấy bỏ mất ý “người ta nói”, khiến câu nghe như một lời xác nhận."],
+    check: ["Nếu rút gọn “People say he lives here” thành “He lives here”, người nghe có còn biết đây là lời kể của người khác không?", "Không. Cách viết ấy bỏ mất ý “người ta nói”, khiến câu nghe như một lời xác nhận."],
     applications: {
       math: [
         'Phần thi chắc chắn xuất hiện (chiếm 1,5–2,5 điểm) trong cả đề thi vào lớp 10 đại trà lẫn đề thi Chuyên Anh và Cambridge B1 PET / B2 FCE.',
@@ -2139,12 +2139,12 @@ export const OVERVIEWS_G79 = {
     pilotLayout: true,
     coreIdea: "Tách bước chọn vị trí và bước xếp người. Cụm no two adjacent nghĩa là không có hai người nào ngồi ở ghế liền nhau.",
     imageWhy: "Ba bạn ngồi trên năm ghế thành hàng, không ngồi cạnh nhau. Chỉ bộ ghế 1, 3, 5 có đủ hai khoảng trống để tách ba bạn.",
-    check: ["Chọn xong ghế là chỉ có một cách ngồi phải không?", "Không. Ba bạn khác nhau có 3 × 2 × 1 = 6 cách đổi chỗ trên ba ghế đó."],
+    check: ["Có 3 bạn khác nhau ngồi vào các ghế số 1, 3 và 5. Nếu đã chọn xong ba ghế, còn bao nhiêu cách phân chỗ cho ba bạn?", "Ghế 1 có 3 cách chọn người. Ghế 3 còn 2 cách và ghế 5 còn 1 cách. Vậy có 3 × 2 × 1 = 6 cách ngồi."],
     applications: {
       math: [
         'Trực tiếp phục vụ câu hỏi tư duy logic nâng cao trong kỳ thi tuyển sinh vào lớp 10 trường chuyên/song ngữ, kỳ thi Đánh giá năng lực và Toán Tiếng Anh (AMC 8/10, SASMO, Kangaroo).',
         'Cầu nối mượt mà lên chương Tổ hợp – Hoán vị – Chỉnh hợp – Xác suất (Toán 10–11) và bài tập tư duy thuật toán trong Tin học.',
-        'Rèn sự bình tĩnh đọc hiểu chính xác các cụm từ khóa tiếng Anh dễ gây nhầm: “non-adjacent” (không kề nhau), “consecutive” (liên tiếp), “at most / at least”, “in a row” (hàng ngang) vs “around a circular table” (bàn tròn).'
+        'Trên hàng ghế đánh số từ 1 đến 5, ghế 2 và 3 ở cạnh nhau. Nếu đề yêu cầu “non-adjacent seats”, em có thể chọn ghế 2 và 4.'
       ],
       realWorld: [
         'Sắp xếp lịch thi cuối kỳ cho các môn sao cho hai môn nặng (như Toán và Tiếng Anh) không rơi vào hai buổi liên tiếp nhau.',

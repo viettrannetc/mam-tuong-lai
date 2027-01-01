@@ -5,13 +5,13 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Tập hợp là một nhóm đối tượng xác định. Mỗi đối tượng trong nhóm là một phần tử. Khi gộp hai tập hợp, mỗi phần tử chỉ được ghi một lần.',
         'imageWhy': 'Hai vòng cùng chứa số 3. Phần chung của A và B chỉ có 3, viết là A ∩ B = {3}.',
-        'check': ['Gộp cả hai tập hợp thì có mấy phần tử?', 'Liệt kê 1, 2, 3, 4, 5 được 5 phần tử. Số 3 nằm trong cả hai vòng nhưng chỉ được đếm một lần.'],
+        'check': ['Cho A = {1, 2, 3} và B = {3, 4, 5}. Gộp các số trong A và B, mỗi số chỉ ghi một lần. Em ghi được mấy số khác nhau?', 'Liệt kê 1, 2, 3, 4, 5 được 5 phần tử. Số 3 nằm trong cả hai vòng nhưng chỉ được đếm một lần.'],
         'applications': {
             'math': [
                 'Số học Toán 6: Liệt kê chính xác tập ước, tập bội và tìm phần giao giữa hai tập ước/bội để bước sang ƯCLN và BCNN.',
                 'Đại số & Giải phương trình (Lớp 7–10): Viết gọn tập nghiệm của phương trình, bất phương trình bằng ký hiệu tập hợp và phép giao – hợp.',
                 'Xác suất & Thống kê: Mô tả không gian mẫu (tập tất cả kết quả có thể) và đếm số phần tử thuận lợi cho từng sự kiện.',
-                'Tin học & Cơ sở dữ liệu: Phép giao (AND), phép hợp (OR) và khái niệm tập hợp không trùng lặp (Set) là nền tảng của tìm kiếm dữ liệu.',
+                'Trong hai danh sách mượn sách, Mai có tên ở cả hai. Khi tìm số bạn đã mượn ít nhất một lần, em chỉ đếm Mai một lần.',
             ],
             'realWorld': [
                 'Bộ lọc tìm kiếm khi mua sắm hay xem phim: Chọn lọc “giá dưới 200 nghìn VÀ còn hàng” chính là tìm phần giao A ∩ B của hai tập hợp.',
@@ -48,7 +48,7 @@ GRADE6_OVERVIEWS = {
             'math': [
                 'Toán 6 (ngay bài tiếp theo): Phân tích một số ra thừa số nguyên tố (ví dụ 72 = 2³ × 3²) để tìm nhanh ƯCLN và BCNN.',
                 'Hình học: Tính nhanh diện tích hình vuông cạnh a (S = a²) và thể tích khối lập phương cạnh a (V = a³).',
-                'Đại số lớp 7–8: Nền tảng bắt buộc để học đơn thức, đa thức, hằng đẳng thức đáng nhớ (như (a + b)²) và giải phương trình.',
+                'Cạnh hình vuông dài 3 cm. Diện tích là 3² = 3 × 3 = 9 cm². Số mũ 2 cho em biết có hai thừa số 3.',
                 'Khoa học tự nhiên (Lý – Hóa – Thiên văn): Dùng lũy thừa của 10 (10⁶, 10⁹, 10¹²) để viết gọn khoảng cách hành tinh hay số lượng hạt mà không phải viết hàng chục chữ số 0.',
             ],
             'realWorld': [
@@ -81,7 +81,7 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Số nguyên tố là số tự nhiên lớn hơn 1 chỉ có hai ước dương. Muốn phân tích một số, tiếp tục tách các thừa số cho đến khi tất cả đều là số nguyên tố.',
         'imageWhy': 'Cây bắt đầu ở 72 = 8 × 9. Tách 8 thành 2 × 2 × 2 và 9 thành 3 × 3. Vậy 72 = 2³ × 3².',
-        'check': ['Có dừng ở 8 × 9 được không?', 'Chưa. Số 8 chia hết cho 2 và số 9 chia hết cho 3 nên cả hai còn tách được.'],
+        'check': ['Khi phân tích 72 thành thừa số nguyên tố, em viết 72 = 8 × 9. Em đã có thể dừng lại chưa? Vì sao?', 'Chưa. Số 8 chia hết cho 2 và số 9 chia hết cho 3 nên cả hai còn tách được.'],
         'applications': {
             'math': [
                 'ƯCLN và BCNN (ngay chủ đề tiếp theo): Mọi bước tìm ƯCLN, BCNN đều bắt đầu từ phân tích thừa số nguyên tố.',
@@ -119,13 +119,13 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Một số là ước chung của hai số nếu cả hai số đều chia hết cho nó. Bội chung thì chia hết cho cả hai số. Hãy xác định đề cần chia nhóm hay tìm lần gặp lại.',
         'imageWhy': 'Ta có 24 = 2³ × 3 và 36 = 2² × 3². Phần thừa số chung lớn nhất là 2² × 3 = 12. Số nhỏ nhất chứa đủ thừa số của cả hai là 2³ × 3² = 72.',
-        'check': ['Vì sao 12 là ước chung, còn 72 là bội chung?', '24 : 12 = 2 và 36 : 12 = 3. Theo chiều ngược lại, 72 : 24 = 3 và 72 : 36 = 2.'],
+        'check': ['Với hai số 24 và 36, em dùng các phép chia nào để kiểm tra 12 là ước chung và 72 là bội chung?', '24 : 12 = 2 và 36 : 12 = 3. Theo chiều ngược lại, 72 : 24 = 3 và 72 : 36 = 2.'],
         'applications': {
             'math': [
                 'Rút gọn phân số về tối giản trong 1 bước: Chia cả tử và mẫu cho đúng ƯCLN(tử, mẫu).',
                 'Quy đồng mẫu số gọn nhất: Chọn mẫu số chung chính là BCNN của các mẫu để con số luôn nhỏ, đỡ tính sai.',
                 'Tìm số chưa biết: Dùng hệ thức a × b = ƯCLN(a, b) × BCNN(a, b) để tìm ngay số còn lại khi biết ba đại lượng kia.',
-                'Đại số & Số học nâng cao: Nền tảng cho thuật toán chia Euclid, phân số tối giản và bài toán đồng dư ở bậc THCS – THPT.',
+                'Cắt hai sợi dây dài 24 cm và 36 cm thành các đoạn dài bằng nhau, không thừa dây. Đoạn dài nhất có thể cắt là 12 cm vì 12 là ước chung lớn nhất của 24 và 36.',
             ],
             'realWorld': [
                 'Đóng gói phần quà từ thiện hoặc chia bánh kẹo: Dùng ƯCLN để chia 24 bút và 36 vở vào nhiều túi quà nhất mà túi nào cũng giống hệt nhau.',
@@ -195,7 +195,7 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Cộng hai số trái dấu, em so khoảng cách của chúng tới 0. Lấy khoảng cách lớn trừ khoảng cách nhỏ rồi giữ dấu của số xa 0 hơn. Nếu bằng nhau thì tổng là 0.',
         'imageWhy': 'Với (−7) + 4, từ −7 đi sang phải 4 bước tới −3. Số −7 xa 0 hơn 4 nên tổng mang dấu âm.',
-        'check': ['Đổi thành (−4) + 7 thì sao?', 'Số 7 cách 0 xa hơn. Lấy 7 − 4 = 3 và giữ dấu dương nên tổng bằng 3.'],
+        'check': ['Tính (−4) + 7. Vì sao tổng có dấu dương?', 'Số 7 cách 0 xa hơn. Lấy 7 − 4 = 3 và giữ dấu dương nên tổng bằng 3.'],
         'applications': {
             'math': [
                 'Phân số và số thập phân âm (Chủ đề 7–8): Toàn bộ phép tính phân số và số thập phân lớp 6 đều dùng lại đúng quy tắc dấu này.',
@@ -271,7 +271,7 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Phân số, số thập phân và phần trăm có thể biểu diễn cùng một tỉ lệ. Muốn viết dưới dạng phần trăm, hãy xem mỗi 100 phần có bao nhiêu phần được chọn.',
         'imageWhy': 'Bắt đầu với 3/4. Lấy 3 chia 4 được 0,75. Nhân cả tử và mẫu của 3/4 với 25 được 75/100, tức 75%.',
-        'check': ['Một phần tư còn lại chiếm bao nhiêu phần trăm?', 'Cả hình ứng với 100%. Lấy 100% − 75% được 25%, cũng chính là 1/4.'],
+        'check': ['Một tấm bìa được tô màu 3/4 diện tích. Phần chưa tô chiếm bao nhiêu phần trăm diện tích cả tấm bìa?', 'Cả hình ứng với 100%. Lấy 100% − 75% được 25%, cũng chính là 1/4.'],
         'applications': {
             'math': [
                 'Thống kê & Biểu đồ hình quạt tròn (Lớp 6–7): Đổi tần số các nhóm sang tỉ số phần trăm để so sánh cơ cấu dữ liệu.',
@@ -309,12 +309,12 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Diện tích đo phần mặt còn lại. Chu vi đo đường bao, kể cả các cạnh mới xuất hiện ở chỗ cắt.',
         'imageWhy': 'Hình chữ nhật lớn có diện tích 12 × 8 = 96 m². Cắt một góc 4 m × 3 m làm mất 12 m². Còn lại 96 − 12 = 84 m².',
-        'check': ['Vì sao cắt góc này mà chu vi vẫn bằng 40 m?', 'Hai đoạn ngoài dài 4 m và 3 m bị bỏ đi. Hai đoạn mới ở phía trong cũng dài 4 m và 3 m nên tổng không đổi.'],
+        'check': ['Mảnh đất hình chữ nhật dài 12 m, rộng 8 m. Người ta cắt đi một góc hình chữ nhật dài 4 m, rộng 3 m, các cạnh song song với cạnh đất. Vì sao chu vi phần còn lại vẫn là 40 m?', 'Hai đoạn ngoài dài 4 m và 3 m bị bỏ đi. Hai đoạn mới ở phía trong cũng dài 4 m và 3 m nên tổng không đổi.'],
         'applications': {
             'math': [
                 'Hình học không gian (Lớp 7–8): Diện tích đáy và chu vi đáy là thành phần bắt buộc để tính diện tích xung quanh và thể tích hình lăng trụ đứng, hình hộp chữ nhật.',
                 'Đại số & Bài toán tối ưu: Bài toán “nửa chu vi cố định, tìm diện tích lớn nhất” là bước khởi đầu trực quan cho bất đẳng thức và cực trị bậc THCS.',
-                'Đổi đơn vị đo diện tích: Rèn luyện chính xác quy đổi m² ↔ dm² ↔ cm² khi giải bài lát gạch, trồng cỏ.',
+                'Nền nhà rộng 2 m². Mỗi mét vuông gồm 100 ô vuông cạnh 1 dm. Em cần 200 viên gạch vuông cạnh 1 dm nếu bỏ qua khe ghép.',
                 'Vật lý & Kỹ thuật: Tính diện tích tiếp xúc mặt phẳng để xác định áp suất (p = F/S) hoặc diện tích tấm pin mặt trời.',
             ],
             'realWorld': [
@@ -350,7 +350,7 @@ GRADE6_OVERVIEWS = {
         'check': ['Làm sao kiểm tra O có là tâm đối xứng của cặp A và A′?', 'Nối A với A′. Điểm O phải là trung điểm của đoạn AA′.'],
         'applications': {
             'math': [
-                'Hình học phẳng (Lớp 8): Nền tảng của phép đối xứng trục, đối xứng tâm và tính chất đường chéo của hình bình hành, hình chữ nhật, hình thoi, hình vuông.',
+                'Gấp một hình chữ nhật theo đường đi qua trung điểm hai cạnh đối diện. Nếu hai nửa khít nhau, nếp gấp là một trục đối xứng.',
                 'Hệ trục tọa độ & Đồ thị hàm số (Lớp 7–10): Công thức đổi dấu (a; b) → (−a; −b) qua gốc O(0; 0) là chìa khóa nhận biết hàm số lẻ có đồ thị đối xứng qua gốc tọa độ.',
                 'Thiết kế & Cắt gấp hình: Chỉ cần vẽ một nửa (hoặc một phần tư) hình rồi lấy đối xứng là dựng được trọn vẹn hình cân đối hoàn hảo.',
                 'Sinh học & Hóa học: Phân loại đối xứng hai bên của cơ thể động vật, đối xứng tỏa tròn của sao biển và cấu trúc đối xứng của tinh thể, phân tử.',
@@ -385,10 +385,10 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Trung điểm của đoạn thẳng phải nằm trên đoạn ấy và cách đều hai đầu mút.',
         'imageWhy': 'M nằm giữa A và B. Hai đoạn AM và MB đều dài 5 cm. Vì thế M là trung điểm và AB dài 10 cm.',
-        'check': ['Chỉ biết AM = MB đã đủ chưa?', 'Chưa. M có thể nằm ngoài đường thẳng AB. Em cần kiểm tra M nằm giữa A và B.'],
+        'check': ['Biết A và B là hai điểm khác nhau và AM = MB. Chỉ thế đã đủ kết luận M là trung điểm của AB chưa? M còn phải nằm ở đâu?', 'Chưa. M có thể nằm ngoài đường thẳng AB. Em cần kiểm tra M nằm giữa A và B.'],
         'applications': {
             'math': [
-                'Hình học phẳng THCS (Lớp 7–9): Trung điểm là nền tảng để dựng đường trung tuyến tam giác, đường trung trực của đoạn thẳng và đường trung bình.',
+                'Dùng thước đánh dấu điểm M nằm giữa A và B trên đoạn AB dài 8 cm. Khi AM và MB cùng dài 4 cm, M là trung điểm AB.',
                 'Hệ trục tọa độ & Vectơ (Lớp 10): Công thức tọa độ trung điểm M = (A + B) : 2 trên trục số mở rộng trực tiếp lên mặt phẳng Oxy và không gian Oxyz.',
                 'Bài toán đếm tổ hợp: Đếm số đoạn thẳng hoặc số đường thẳng tạo bởi n điểm thẳng hàng hay không thẳng hàng.',
                 'Vật lý (Trọng tâm & Đòn bẩy): Thanh thước đồng chất đặt lên điểm tựa ngay tại trung điểm sẽ giữ thăng bằng hoàn hảo.',
@@ -426,7 +426,7 @@ GRADE6_OVERVIEWS = {
         'check': ['Góc 115° thuộc loại nào?', '115° lớn hơn 90° và nhỏ hơn 180° nên đó là góc tù.'],
         'applications': {
             'math': [
-                'Hình học lớp 7: Nền tảng trực tiếp cho hai góc đối đỉnh, góc so le trong, góc đồng vị, dấu hiệu hai đường thẳng song song và tổng 3 góc tam giác bằng 180°.',
+                'Hai kim đồng hồ lúc 3 giờ đúng tạo thành một góc vuông. So với góc đó, góc 115° lớn hơn 90° nhưng bé hơn 180°, nên là góc tù.',
                 'Biểu đồ hình quạt tròn: Chia vòng tròn 360° theo tỉ lệ góc tương ứng với tỉ số phần trăm của từng nhóm dữ liệu.',
                 'Vật lý (Quang học & Cơ học): Định luật phản xạ ánh sáng (góc tới = góc phản xạ) và tính góc nghiêng mặt phẳng nghiêng.',
                 'Lập trình Robot & Game (Scratch, Python): Ra lệnh cho nhân vật xoay trái/phải đúng số độ (90° để rẽ vuông góc, 180° để quay đầu).',
@@ -461,7 +461,7 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Mỗi cặp cột cùng lớp biểu diễn hai nhóm. Đọc chú giải để biết cột nào chỉ nhóm nào trước khi tính.',
         'imageWhy': 'Lớp 6A có 18 bạn nam và 16 bạn nữ. Cộng hai cột của cùng lớp được 34 học sinh.',
-        'check': ['Lớp 6B có 15 bạn nam, 19 bạn nữ. Lớp nào đông hơn?', '6B có 15 + 19 = 34 bạn. Hai lớp đông bằng nhau dù chiều cao từng cột khác nhau.'],
+        'check': ['Lớp 6A có 18 bạn nam và 16 bạn nữ. Lớp 6B có 15 bạn nam và 19 bạn nữ. Lớp nào đông hơn, hay hai lớp đông bằng nhau?', 'Lớp 6A có 18 + 16 = 34 bạn. Lớp 6B có 15 + 19 = 34 bạn. Hai lớp đông bằng nhau.'],
         'applications': {
             'math': [
                 'Thống kê lớp 7–9: Bước đệm trực tiếp cho biểu đồ đoạn thẳng, biểu đồ hình quạt tròn, số trung bình cộng, trung vị và mốt.',
@@ -499,12 +499,12 @@ GRADE6_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Xác suất thực nghiệm là số lần một việc xảy ra chia cho tổng số lần thử. Nó mô tả dữ liệu em đã quan sát.',
         'imageWhy': 'Trong 50 bóng kiểm tra có 2 bóng hỏng. Tỉ lệ hỏng là 2/50 = 0,04 = 4%. Nếu lô khác có tỉ lệ tương tự, ta ước tính khoảng 40 bóng hỏng trong 1 000 bóng.',
-        'check': ['Kiểm tra thêm 50 bóng có chắc lại đúng 2 bóng hỏng không?', 'Không. Kết quả từng đợt có thể thay đổi. Con số 4% là tỉ lệ của đợt đã kiểm tra.'],
+        'check': ['Trong 50 bóng đèn đầu tiên có 2 bóng hỏng. Chỉ dựa vào kết quả này, có thể chắc chắn trong 50 bóng tiếp theo cũng có đúng 2 bóng hỏng không?', 'Không. Kết quả từng đợt có thể thay đổi. Con số 4% là tỉ lệ của đợt đã kiểm tra.'],
         'applications': {
             'math': [
                 'Xác suất lý thuyết (Lớp 7–9): Khi số lần thử n càng lớn, xác suất thực nghiệm k/n tiến càng sát về xác suất lý thuyết.',
                 'Thống kê & Tỉ lệ: Liên kết chặt giữa bảng tần số, rút gọn phân số tối giản và đổi sang phần trăm.',
-                'Bài toán đại lượng không đổi: Kỹ thuật giải bài “cần thêm bao nhiêu lượt thành công liên tiếp để đạt tỉ lệ 1/2” rèn tư duy phương trình cực sắc.',
+                'Em ném trúng 3 trong 8 lần. Nếu trúng thêm 2 lần liên tiếp, em sẽ có 5 lần trúng trong 10 lần ném. Cả số lần trúng lẫn tổng số lần ném đều tăng.',
                 'Khoa học & Trí tuệ nhân tạo (AI): Dự báo thời tiết, thử nghiệm thuốc y học và mô hình học máy đều dựa trên tần số tương đối từ dữ liệu lớn.',
             ],
             'realWorld': [

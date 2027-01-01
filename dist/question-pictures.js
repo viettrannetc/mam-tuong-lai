@@ -195,16 +195,64 @@ export function skillPicture(id){
 }
 
 // A fresh self-check uses its own initial state. Never copy the worked diagram.
+export function eggTray(inside=9, moved=0, stock=5){
+ const free=10-inside, outside=stock-moved;
+ if(!Number.isInteger(stock)||stock<free||stock>6)throw new RangeError('Invalid stock');
+ if(![7,8,9].includes(inside)||!Number.isInteger(moved)||moved<0||moved>free)throw new RangeError('Invalid tray');
+ const tray='<rect x="6" y="33" width="165" height="70" rx="9"/>'+range(10).map(i=>{
+  const fill=i<inside?'white':i<inside+moved?'#ffcf60':'none';
+  return `<ellipse cx="${25+i%5*32}" cy="${52+Math.floor(i/5)*32}" rx="11" ry="13" fill="${fill}" ${fill==='none'?'stroke-dasharray="3 3"':''}/>`;
+ }).join('');
+ const table=range(outside).map(i=>`<ellipse cx="${211+i%3*34}" cy="${52+Math.floor(i/3)*32}" rx="11" ry="13" fill="#ffcf60"/>`).join('');
+ const description=`Khay đựng được 10 quả. Trong khay có ${inside+moved} quả trứng. Trên bàn có ${outside} quả.`;
+ return drawing(description,label(88,22,'Trong khay')+label(244,22,'Trên bàn')+tray+table,112);
+}
+export function marbleDraw(colour=''){
+ const names=['đỏ','xanh'];
+ if(colour&&!names.includes(colour))throw new RangeError('Invalid colour');
+ const rows=names.map((name,j)=>{
+  const y=26+44*j;
+  const balls=range(3+Number(name===colour)).map(i=>`<circle cx="${94+49*i}" cy="${y}" r="14" fill="${j?'#2567b1':'#c3363c'}"/>`).join('');
+  const slot=name===colour?`<circle cx="241" cy="${y}" r="19" fill="none" stroke="#9c5b12"/>`:`<circle cx="241" cy="${y}" r="14" stroke-dasharray="3 4" fill="none"/>`;
+  return label(38,y+5,j?'Xanh':'Đỏ')+balls+slot;
+ }).join('');
+ return drawing(`Ban đầu có 3 viên đỏ và 3 viên xanh.${colour?` Thử thêm đúng 1 viên ${colour}.`:''}`,rows,98);
+}
+
 export function checkPicture(id){
- if(id==='G01T07'){
-  const tray = '<rect x="6" y="33" width="165" height="70" rx="9"/>' + range(10).map(i=>
-   `<ellipse cx="${25+i%5*32}" cy="${52+Math.floor(i/5)*32}" rx="11" ry="13" ${i<9?'fill="white"':'fill="none" stroke-dasharray="3 3"'}/>`).join('');
-  const table=range(5).map(i=>`<ellipse cx="${211+i%3*34}" cy="${52+Math.floor(i/3)*32}" rx="11" ry="13" fill="#ffcf60"/>`).join('');
-  return drawing('Khay mới có 10 ô. Trong khay đã có 9 quả trứng. Trên bàn có 5 quả.',label(88,22,'Trong khay')+label(244,22,'Trên bàn')+tray+table,112);
+ if(id==='G01T07')return eggTray()+`<div class="tray-controls">
+  <button type="button" data-egg-move>Đặt 1 quả vào khay</button>
+  <button type="button" data-egg-reset disabled>Xếp lại</button>
+  <button type="button" data-egg-next>Thử khay khác</button>
+  <span role="status" aria-live="polite"></span>
+ </div>`;
+ if(id==='G02T05'){
+  const bag=range(4).map(i=>`<g transform="translate(${6+i*76} 0)"><path d="M9 10 Q34 19 59 10 L65 70 Q35 84 3 70 Z" fill="#f5ecd2"/><path d="M8 23H60"/>${[[20,39],[47,39],[34,50],[20,62],[47,62]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#288374"/>`).join('')}</g>`).join('');
+  return drawing('Bốn túi đặt cạnh nhau. Trong mỗi túi có năm viên bi.',bag,86);
  }
+ if(id==='G03T07'){
+  const cup=range(4).map(i=>`<g transform="translate(${6+i*76} 0)"><path d="M6 10H64L58 76H12Z" fill="${i<2?'#f9e6a3':'#e4f1f7'}"/>${[[22,34],[47,34],[35,57]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="#34779b"/>`).join('')}</g>`).join('');
+  return drawing('Bốn cốc đựng đều 12 viên bi. Em lấy hai cốc bên trái.',cup+path('M9 85v5h140v-5')+label(79,110,'Lấy 2 cốc'),118);
+ }
+ if(id==='M19')return drawing('Mười hai ô chia thành bốn cột bằng nhau. Ba cột bên trái được tô màu.',range(12).map(i=>`<rect x="${75+i%4*40}" y="${5+Math.floor(i/4)*31}" width="40" height="31" fill="${i%4===3?'white':'#9ed0b0'}"/>`).join(''),104);
+ if(id==='G05T08')return drawing('Năm hàng, mỗi hàng mười ô. Năm cột bên trái được tô màu.',range(50).map(i=>`<rect x="${25+i%10*26}" y="${5+Math.floor(i/10)*26}" width="26" height="26" fill="${i%10<5?'#9ed0b0':'white'}"/>`).join(''),140);
+ if(id==='LOG-6-1')return drawing('Thử lần lượt bốn phép chia. Tìm các phép chia không dư.',range(4).map(i=>{
+  const x=5+153*(i%2), y=5+Math.floor(i/2)*45;
+  return `<rect x="${x}" y="${y}" width="146" height="40" rx="7" fill="#f0f7e9"/>`+label(x+73,y+26,`4 : ${i+1} = ?`);
+ }).join(''),96);
+ if(id==='G07T13')return drawing('Trong hộp có hai thẻ đỏ và ba thẻ xanh.',range(5).map(i=>`<rect x="${6+i*61}" y="6" width="54" height="64" rx="6" fill="${i<2?'#f7d7d4':'#cce6fa'}"/>`+label(33+i*61,44,i<2?'Đỏ':'Xanh')).join(''),76);
+ if(id==='G10T13')return drawing('Sáu mặt của một con xúc xắc ghi các số từ 1 đến 6.',range(6).map(i=>`<rect x="${6+i*51}" y="6" width="43" height="43" rx="6" fill="#fff"/>`+label(27+i*51,33,i+1)).join(''),55);
  if(id==='G01T04')return drawing('Đĩa mới có 10 quả nho. Chưa lấy quả nào.',range(10).map(i=>`<circle cx="${20+i*30}" cy="25" r="11" fill="#8ec884"/>`).join(''),50);
  if(id==='G01T03')return drawing('Bảy chấm xanh và hai chấm vàng.',range(9).map(i=>`<circle cx="${19+i*32+(i>=7?13:0)}" cy="25" r="11" fill="${i>=7?'#ffcf60':'#207452'}"/>`).join(''),50);
- if(id==='LOG-6-3')return drawing('Hộp mới có 5 viên đỏ và 5 viên xanh.',[0,1].map(j=>label(36,31+41*j,j?'Xanh':'Đỏ')+range(5).map(i=>`<circle cx="${89+45*i}" cy="${26+j*41}" r="13" fill="${j?'#2567b1':'#c3363c'}"/>`).join('')).join(''),92);
+ if(id==='LOG-6-3')return marbleDraw()+`<div class="draw-practice">
+  <p>Trong hộp chỉ còn bi đỏ và bi xanh. Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu.</p>
+  <p>Thử màu của viên tiếp theo. Mỗi lần thử đều bắt đầu lại với 3 đỏ và 3 xanh.</p>
+  <div class="tray-controls"><button type="button" data-marble="đỏ" aria-pressed="false">Thử thêm 1 viên đỏ</button>
+   <button type="button" data-marble="xanh" aria-pressed="false">Thử thêm 1 viên xanh</button>
+   <button type="button" data-draw-reset disabled>Xếp lại</button></div>
+  <p role="status" data-draw-question></p>
+  <p data-draw-total hidden>Em đã bốc 6 viên. Em bốc thêm đúng 1 viên rồi dừng. Em đã bốc tất cả bao nhiêu viên?</p>
+ </div>`;
  return '';
 }
 
@@ -219,7 +267,7 @@ export function conceptPicture(id,i){
    label(222,y+25,row.length===2?`${row[0]} + ${row[1]} = 8`:row[0]===8?'Thiếu thẻ 0':'Thiếu thẻ 4 thứ hai');
  }).join('');
  const description=rows.map((row,j)=>row.length===1?(row[0]===8?'Thẻ 8 đứng riêng vì không có thẻ 0':'Thẻ 4 đứng riêng vì không có thẻ 4 thứ hai'):`Thẻ ${row[0]} ghép với thẻ ${row[1]}`).join('. ');
- return figure('card-pairs',drawing(description,cards,230),'Mỗi số từ 1 đến 8 chỉ có trên một thẻ. Để ghép một đôi, em phải dùng hai thẻ khác nhau. Vì sao thẻ 8 và thẻ 4 đều phải đứng riêng?');
+ return figure('card-pairs',drawing(description,cards,230),'Em có 8 thẻ từ 1 đến 8, mỗi số một thẻ. Hai thẻ khác nhau ghép thành một đôi nếu tổng bằng 8. Vì sao thẻ 8 và thẻ 4 đều phải đứng riêng?');
 }
 export function lessonPicture(id,i){
  if(id==='G01T05'&&i===2){

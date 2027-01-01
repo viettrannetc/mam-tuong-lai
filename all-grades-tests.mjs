@@ -1132,3 +1132,58 @@ test('worked pictures keep the stated measurements, sequence and symbols',()=>{
  assert.equal(sales.indexOf(Math.max(...sales)),13);
  assert.match(units['LOG-12-0'].lessons[2].example,/P\(12\) = 464.*P\(13\) = 484/);
 });
+
+
+test('reading: moving one egg at a time preserves the stock and never overfills the tray', async () => {
+ const {eggTray}=await import('./dist/question-pictures.js');
+ for(const n of [7,8,9]){
+  for(let m=0;m<=10-n;m++){
+   const picture=eggTray(n,m);
+   assert.equal((picture.match(/<ellipse /g)||[]).length,10+5-m);
+   assert.equal((picture.match(/stroke-dasharray/g)||[]).length,10-n-m);
+   assert.equal((picture.match(/fill="#ffcf60"/g)||[]).length,5);
+   assert.ok(picture.includes(`Trong khay có ${n+m} quả trứng. Trên bàn có ${5-m} quả.`));
+  }
+  assert.throws(()=>eggTray(n,11-n),RangeError);
+  assert.throws(()=>eggTray(n,-1),RangeError);
+ }
+});
+
+test('self-checks include the data needed to solve a new problem without the previous example',()=>{
+ const guides={...OVERVIEWS_G14,...OVERVIEWS_G79,...OVERVIEWS_G1012,...REASONING_RICH_ALL};
+ for(const u of [...Object.values(allGrades.units),...Object.values(englishCourse.units),...Object.values(course.units)])if(u.overview?.pilotLayout)guides[u.id]=u.overview;
+ for(const [id,terms] of Object.entries({
+  G01T07:['10 ô','9 ô'],G02T05:['4 túi','5 viên'],G03T07:['12 viên','4 cốc','2 cốc'],
+  M19:['12 ô','3/4','1/3'],G05T08:['50 ô','25 ô'],'LOG-6-1':['hai ước dương','mỗi số chia đúng một lần'],
+  G07T05:['Ba người','4 giờ','Sáu người'],G08T05:['3x + 2 = 17','x = 5'],G09T07:['10 xe','28 bánh'],
+  G10T13:['xúc xắc','1 đến 6'],G11T04:['bắt đầu bằng 1','gấp đôi'],G12T12:['12 chiếc lỗi','20 chiếc lỗi'],
+  EN04T05:['red bag','The books are red'],EN12T04:['survey','interviews','Agreed']
+ }))for(const term of terms)assert.ok(guides[id].check[0].includes(term),id+' '+term);
+ const example=guides['LOG-6-0'].lessons[1].example.split('\n')[0];
+ assert.match(example,/đỏ, xanh dương/);assert.match(example,/ngôi sao, hình tròn, tam giác/);
+});
+
+test('new check pictures show only givens and tray stock is conserved for all three exercises',async()=>{
+ const {checkPicture,eggTray}=await import('./dist/question-pictures.js');
+ for(const [id,pattern,count] of [['G02T05',/<circle /g,20],['G03T07',/<circle /g,12],['M19',/fill="#9ed0b0"/g,9],['G05T08',/fill="#9ed0b0"/g,25],['LOG-6-1',/ = \?/g,4],['G07T13',/>Đỏ</g,2],['G10T13',/<rect /g,6]]){
+  assert.equal((checkPicture(id).match(pattern)||[]).length,count,id);
+  assert.doesNotMatch(checkPicture(id),/đáp án|kết quả|50%|1\/3|2\/5/i,id);
+ }
+ for(const [inside,stock] of [[9,5],[7,6],[8,4]])for(let m=0;m<=10-inside;m++){
+  const art=eggTray(inside,m,stock);
+  assert.equal(art.match(/<ellipse /g).length-(art.match(/stroke-dasharray/g)||[]).length,inside+stock);
+  assert.ok(art.includes(`Trên bàn có ${stock-m} quả.`));
+ }
+ for(const n of [0,2,4.5,7])assert.throws(()=>eggTray(7,0,n),RangeError);
+});
+
+test('two possible next colours each add one marble to the same six',async()=>{
+ const {marbleDraw}=await import('./dist/question-pictures.js');
+ for(const colour of ['','đỏ','xanh']){
+  const art=marbleDraw(colour);
+  assert.equal(art.match(/fill="#c3363c"/g).length,3+Number(colour==='đỏ'));
+  assert.equal(art.match(/fill="#2567b1"/g).length,3+Number(colour==='xanh'));
+  assert.equal(art.match(/stroke-dasharray/g).length,colour?1:2);
+ }
+ assert.throws(()=>marbleDraw('vàng'),RangeError);
+});

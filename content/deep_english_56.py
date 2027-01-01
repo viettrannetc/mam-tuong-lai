@@ -233,7 +233,7 @@ DEEP_ENGLISH_56_LESSONS = {
             '• Công cụ 2 (Sơ đồ mũi tên A → B): Dùng cho bài xếp thứ tự (before / after). Viết người về trước ở bên trái, người về sau ở bên phải rồi nối các chuỗi lại.\n'
             'Công thức tư duy: Luôn xử lý manh mối CHẮC CHẮN hoặc CẤM NHIỀU NHẤT trước (ví dụ “Box 2 không chứa ring cũng không chứa coin” ⇒ Box 2 bắt buộc chứa vật thứ 3 là key!).\n'
             'Vận dụng: Giải quyết gọn gàng mọi bài toán suy luận 3–4 đối tượng ở cả bài đọc lẫn bài nghe.',
-            'Ví dụ bài 3 hộp (pen, eraser, ruler):\n'
+            'Ví dụ: Ba hộp Box 1, Box 2 và Box 3 đựng một chiếc bút (pen), một cục tẩy (eraser) và một chiếc thước (ruler). Mỗi hộp đựng đúng một món. Em biết “Box 2 does not hold the ruler or the pen” và “The pen is not in Box 1”. Mỗi hộp đựng gì?\n'
             '• Bước 1: “Box 2 does not hold the ruler or the pen” → loại ruler và pen khỏi Box 2 ⇒ Box 2 chắc chắn chứa ERASER.\n'
             '• Bước 2: “The pen is not in Box 1” → pen không ở Box 1, cũng không ở Box 2 (đã chứa eraser) ⇒ pen chắc chắn ở Box 3.\n'
             '• Bước 3: Còn lại ruler ở Box 1. Kiểm tra lại cả 2 manh mối đều đúng!',
@@ -288,7 +288,7 @@ DEEP_ENGLISH_56_LESSONS = {
             '  - Xếp người có điều kiện chặt nhất trước: An chỉ ngồi được ghế 1 (trái) hoặc ghế 3 (phải) → 2 cách.\n'
             '  - Với mỗi chỗ của An, 2 bạn còn lại đổi chỗ cho nhau được 2 cách → tổng 2 × 2 = 4 cách.\n'
             'Vận dụng: Giúp em không bao giờ đếm thiếu hoặc đếm lặp ở dạng bài “How many valid pairs / orders?”.',
-            'Ví dụ xếp khung giờ “Math earlier than English” trong {9:00, 10:00, 11:00}:\n'
+            'Ví dụ: Có ba giờ học để chọn là 9 giờ, 10 giờ và 11 giờ. Môn Toán và tiếng Anh mỗi môn học một giờ khác nhau trong cùng buổi sáng. “Math is earlier than English.” Em xếp được bao nhiêu lịch?\n'
             '• Bước 1: Nếu Math lúc 9:00 → English có thể lúc 10:00 hoặc 11:00 (2 cách).\n'
             '• Bước 2: Nếu Math lúc 10:00 → English chỉ có thể lúc 11:00 (1 cách).\n'
             '• Bước 3: Math không thể lúc 11:00 vì không còn giờ nào muộn hơn.\n'

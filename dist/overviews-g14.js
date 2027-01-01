@@ -7,7 +7,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Chạm vào từng chấm và đếm một lần. Số cuối em đọc cho biết có tất cả bao nhiêu chấm.",
     imageWhy: "Đếm 7 chấm xanh. Chỉ từng chấm vàng và đếm tiếp 8, 9, 10. Vậy có 10 chấm.",
-    check: ["Che hết chấm vàng thì còn thấy mấy chấm?", "Em còn thấy 7 chấm xanh."],
+    check: ["Có 7 chấm xanh và 3 chấm vàng. Em che hết chấm vàng. Còn thấy mấy chấm?", "Em còn thấy 7 chấm xanh."],
     applications: {
       math: [
         'Em có 4 viên kẹo. Thêm 1 viên, em đếm tiếp “năm”. Vậy em có 5 viên.',
@@ -211,8 +211,8 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Mỗi ô đựng được một quả trứng. Em chỉ vào từng ô còn trống rồi đếm. Mỗi ô trống cần thêm một quả lấy từ trên bàn.",
     imageWhy: "Ở hình trên, 8 ô đã có trứng. Hai ô nét đứt còn trống. Em lấy 2 trong 5 quả trên bàn để lấp đầy khay. Hình dưới cho thấy khay đã đủ 10 quả, trên bàn còn 3 quả. Vậy ban đầu có tất cả 10 + 3 = 13 quả.",
-    followUp: "Trên bàn có 5 quả trứng. Em chuyển từng quả vào khay đang có 9 quả. Khi khay đủ 10 quả thì dừng. Trên bàn còn mấy quả?",
-    check: ["Khay mới có 10 ô, mỗi ô đựng 1 quả. Đã có 9 quả trong khay. Em cần thêm mấy quả để đủ 10?", "Em thêm 1 quả vì 9 + 1 = 10. Trên bàn có 5 quả. Em đã chuyển 1 quả vào khay nên trên bàn còn 5 − 1 = 4 quả. Vậy 9 + 5 = 14."],
+    followUp: "Trên bàn có 5 quả trứng. Em vừa chuyển 1 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+    check: ["Khay có 10 ô. Đã có trứng trong 9 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.", "Em thêm 1 quả vì 9 + 1 = 10. Trên bàn có 5 quả. Em đã chuyển 1 quả vào khay nên trên bàn còn 5 − 1 = 4 quả. Vậy 9 + 5 = 14."],
     applications: {
       math: [
         'Có 9 que, thêm 4 que. Lấy 1 que trong 4 que mới để đủ 10. Ba que còn lại làm thành 13 que tất cả.',
@@ -314,7 +314,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đặt đơn vị dưới đơn vị, chục dưới chục. Tính từ hàng đơn vị.",
     imageWhy: "Cộng 23 và 14. Có 3 + 4 = 7 đơn vị và 2 + 1 = 3 chục. Ghép lại được 37.",
-    check: ["Bớt 14 từ 37 thì còn bao nhiêu?", "7 bớt 4 còn 3 đơn vị. 3 chục bớt 1 chục còn 2 chục. Được 23."],
+    check: ["Em có 37 que tính. Em cất 14 que. Trên bàn còn bao nhiêu que?", "7 bớt 4 còn 3 đơn vị. 3 chục bớt 1 chục còn 2 chục. Được 23."],
     applications: {
       math: [
         'Cộng 32 với 15. Hai đơn vị thêm năm đơn vị được bảy đơn vị. Ba chục thêm một chục được bốn chục. Kết quả là 47.',
@@ -348,7 +348,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đặt một đầu bút sát vạch 0. Nhìn vạch ở đầu kia để biết bút dài bao nhiêu xăng-ti-mét.",
     imageWhy: "Đầu kia ở vạch 7. Từ 0 tới 7 có 7 khoảng dài 1 cm. Bút dài 7 cm.",
-    check: ["Một chiếc bút khác có một đầu ở vạch 0 và đầu kia ở vạch 6. Bút dài mấy xăng-ti-mét?", "Bắt đầu ở 0, kết thúc ở 6. Bút dài 6 cm."],
+    check: ["Trên thước đo theo xăng-ti-mét, một đầu bút ở vạch 0, đầu kia ở vạch 6. Bút dài mấy xăng-ti-mét?", "Bắt đầu ở 0, kết thúc ở 6. Bút dài 6 cm."],
     applications: {
       math: [
         'Giữa hai vạch 0 và 1 là một khoảng dài 1 cm. Từ vạch 0 đến vạch 4 có 4 khoảng như thế.',
@@ -419,11 +419,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc số có ba chữ số theo hàng trăm, chục và đơn vị. Hàng trống được ghi bằng 0.",
     imageWhy: "Số 305 có 3 trăm, 0 chục và 5 đơn vị. Em đọc là ba trăm linh năm.",
-    check: ["Số 350 khác 305 ở đâu?", "350 có 5 chục và 0 đơn vị. 305 có 0 chục và 5 đơn vị."],
+    check: ["Chữ số 5 trong số 350 chỉ mấy chục? Trong số 305, chữ số 5 chỉ mấy đơn vị?", "350 có 5 chục và 0 đơn vị. 305 có 0 chục và 5 đơn vị."],
     applications: {
       math: [
         'Nền móng trực tiếp để đặt tính cộng, trừ có nhớ các số có ba chữ số trong phạm vi 1 000.',
-        'Giúp em dễ dàng mở rộng lên lớp nghìn (100 000) ở lớp 3 và lớp triệu ở lớp 4.',
+        'Viết số có 4 trăm, 0 chục và 6 đơn vị. Em đặt 0 ở giữa để được 406. Bỏ số 0 đi thì chỉ còn 46.',
       ],
       realWorld: [
         'Đọc số trang của quyển truyện dày, số nhà dài trên phố lớn hoặc số bước chân trong ngày.',
@@ -453,10 +453,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Cộng đơn vị trước. Đủ 10 đơn vị thì đổi thành 1 chục và cộng vào hàng chục.",
     imageWhy: "Tính 27 + 15. Có 7 + 5 = 12 đơn vị, đổi thành 1 chục và 2 đơn vị. Cộng cả chục vừa đổi được 4 chục, nên kết quả là 42.",
-    check: ["Vì sao không viết 32?", "32 thiếu 1 chục vừa đổi từ 12 đơn vị. Phải cộng 2 + 1 + 1 = 4 chục."],
+    check: ["An tính 27 + 15 được 32. Khi cộng 7 với 5 được 12 đơn vị, An đã quên cộng thêm gì vào hàng chục?", "32 thiếu 1 chục vừa đổi từ 12 đơn vị. Phải cộng 2 + 1 + 1 = 4 chục."],
     applications: {
       math: [
-        'Giúp em cộng chính xác mọi số tự nhiên nhiều chữ số ở lớp 3 và lớp 4 mà không bỏ quên số nhớ.',
+        'Khi cộng 38 và 24, em có 8 + 4 = 12. Viết 2 ở hàng đơn vị rồi nhớ thêm 1 chục. Có 3 + 2 + 1 = 6 chục, vậy tổng là 62.',
         'Là kỹ năng cần thiết để kiểm tra lại phép trừ (lấy hiệu cộng số trừ) và tính chu vi hình.',
       ],
       realWorld: [
@@ -487,10 +487,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Nếu chưa đủ đơn vị để trừ, em đổi 1 chục thành 10 đơn vị.",
     imageWhy: "Tính 32 − 15. Đổi 32 thành 2 chục và 12 đơn vị. Bớt 5 đơn vị còn 7, bớt 1 chục còn 1 chục. Kết quả là 17.",
-    check: ["Sau khi đổi, vì sao chỉ còn 2 chục?", "Một trong 3 chục đã tách ra thành 10 đơn vị. Tổng vẫn là 32."],
+    check: ["Em có 3 bó chục và 2 que rời. Em tháo 1 bó để có đủ que rời cho bạn 5 que. Vì sao lúc này chỉ còn 2 bó chục dù em chưa cho bạn que nào?", "Một trong 3 chục đã tách ra thành 10 đơn vị. Tổng vẫn là 32."],
     applications: {
       math: [
-        'Giúp em xử lý gọn gàng các phép trừ nhiều chữ số, kể cả mượn qua chữ số 0 ở lớp 3 và lớp 4.',
+        'Để tính 40 − 6, em đổi 1 trong 4 chục thành 10 đơn vị. Còn 3 chục và 4 đơn vị, tức là 34.',
         'Là công cụ cốt lõi để giải các bài toán “nhiều hơn, ít hơn” và tìm số hạng chưa biết.',
       ],
       realWorld: [
@@ -521,11 +521,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Mỗi nhóm có 2 đồ vật. Em đếm thêm 2 sau mỗi nhóm.",
     imageWhy: "Có 3 đôi tất. Mỗi đôi 2 chiếc. Đếm 2, 4, 6 để biết cả ba đôi có 6 chiếc.",
-    check: ["Thêm một đôi nữa thì có mấy chiếc?", "Đếm thêm 2 từ 6 được 8 chiếc."],
+    check: ["Em có 3 đôi tất rồi được cho thêm 1 đôi. Mỗi đôi có 2 chiếc. Bây giờ em có tất cả mấy chiếc tất?", "Đếm thêm 2 từ 6 được 8 chiếc."],
     applications: {
       math: [
         'Mở cửa cho toàn bộ bảng nhân 3, 4, 5, ..., 9 và bảng chia 2 ngay sau đó.',
-        'Giúp em nhận diện ngay các số chẵn (kết quả của bảng nhân 2) và bài toán gấp đôi.',
+        'Xếp 8 chiếc tất thành từng đôi. Em được 4 đôi và không thừa chiếc nào. Vì vậy 8 là số chẵn.',
       ],
       realWorld: [
         'Đếm cực nhanh số chiếc đũa theo từng đôi, số chiếc giày dép, số bánh xe đạp hay số đôi tất.',
@@ -555,10 +555,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Với các nhóm có 5 vật, sau mỗi nhóm em đếm thêm 5.",
     imageWhy: "Mỗi túi có 5 viên bi. Đếm theo túi, em được 5, 10, 15 viên.",
-    check: ["Bốn túi như thế có bao nhiêu viên?", "Thêm 5 vào 15 được 20 viên."],
+    check: ["Có 4 túi bi. Mỗi túi có 5 viên. Cả 4 túi có bao nhiêu viên bi?", "Em đếm thêm 5 cho mỗi túi, được 5, 10, 15, 20. Vậy 4 túi có 20 viên bi."],
     applications: {
       math: [
-        'Tạo nền tảng để học bảng chia 5, đọc phút trên mặt đồng hồ kim (mỗi khoảng số là 5 phút) và làm bài toán hai phép tính.',
+        'Kim phút đi từ số 12 đến số 1 là 5 phút. Đến số 2 là 10 phút. Em đếm tiếp từng nhóm 5 cho tới số 6.',
         'Quy tắc nhân với 1 và nhân với 0 theo em suốt các lớp học toán sau này.',
       ],
       realWorld: [
@@ -592,7 +592,7 @@ export const OVERVIEWS_G14 = {
     check: ["Chia 10 chiếc bánh đều vào 2 đĩa, mỗi đĩa có mấy chiếc?", "Ta có 10 : 2 = 5. Cả hai đĩa có 5 + 5 = 10 chiếc."],
     applications: {
       math: [
-        'Giúp em nắm vững mối quan hệ nhân–chia để học nhanh bảng chia 5 và các bảng chia lớp 3.',
+        'Xếp 10 cái bánh thành 5 đôi. Chia đều 10 cái bánh cho 2 bạn, mỗi bạn lấy 1 cái ở từng đôi, được 5 cái.',
         'Mở đầu cho khái niệm phân số đơn vị (1/2, 1/3, 1/4...) ở lớp 3 và phân số lớp 4.',
       ],
       realWorld: [
@@ -623,7 +623,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Chia thành từng nhóm 5, rồi đếm xem có bao nhiêu nhóm.",
     imageWhy: "Có 15 bút. Xếp mỗi hộp 5 bút, đếm 5, 10, 15. Vừa đủ 3 hộp.",
-    check: ["Nếu có 20 bút thì cần thêm mấy hộp?", "Còn thêm 5 bút nên cần thêm 1 hộp. Tất cả là 4 hộp."],
+    check: ["Em đã xếp 15 bút vào 3 hộp, mỗi hộp đầy 5 bút. Em nhận thêm 5 bút. Cần thêm mấy hộp cùng loại?", "Còn thêm 5 bút nên cần thêm 1 hộp. Tất cả là 4 hộp."],
     applications: {
       math: [
         'Củng cố quan hệ nhân–chia ngược chiều để lớp 3 làm chủ mọi bảng chia 3, 4, 6, 7, 8, 9.',
@@ -656,7 +656,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Trong phép cộng, muốn tìm số còn thiếu, em lấy tổng trừ số đã biết.",
     imageWhy: "Ô vuông và 12 gộp lại được 30. Bớt 12 khỏi 30 thì còn 18. Điền 18 rồi cộng lại để kiểm tra.",
-    check: ["Nếu điền 17 thì sao?", "17 + 12 = 29, còn thiếu 1 để được 30. Vậy cần điền 18."],
+    check: ["Em thử điền 17 vào ô trống trong phép tính □ + 12 = 30. Kết quả có đúng 30 không? Nếu chưa đúng, em điền số nào?", "17 + 12 = 29, còn thiếu 1 để được 30. Vậy cần điền 18."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp để lớp 3 tìm thừa số, số bị chia, số chia và tính giá trị biểu thức có dấu ngoặc.',
@@ -690,11 +690,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đường gấp khúc có nhiều đoạn thẳng nối nhau. Cộng độ dài của từng đoạn, mỗi đoạn một lần.",
     imageWhy: "Đi từ A qua B, C tới D. Ba đoạn dài 3 cm, 4 cm và 5 cm. Tổng là 3 + 4 + 5 = 12 cm.",
-    check: ["Đi ngược từ D về A có dài hơn không?", "Vẫn là ba đoạn cũ. Tổng 5 + 4 + 3 vẫn bằng 12 cm."],
+    check: ["Từ A đến B dài 3 cm, B đến C dài 4 cm, C đến D dài 5 cm. Đi ngược từ D qua C, B về A có dài hơn đường đi lúc đầu không?", "Vẫn là ba đoạn cũ. Tổng 5 + 4 + 3 vẫn bằng 12 cm."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho bài tính chu vi hình tam giác, tứ giác ở lớp 3 (chu vi chính là đường gấp khúc khép kín!).',
-        'Giúp em đổi đơn vị đo độ dài thành thạo khi thêm mi-li-mét (mm) ở lớp 3 và tính diện tích ở lớp 4.',
+        'Đoạn dây dài 1 m và 20 cm. Em đổi 1 m thành 100 cm rồi cộng thêm 20 cm, được 120 cm.',
       ],
       realWorld: [
         'Đọc đúng biển chỉ đường ghi “Cách trường 2 km” hay “Cầu dài 300 m” khi đi du lịch cùng gia đình.',
@@ -727,8 +727,8 @@ export const OVERVIEWS_G14 = {
     check: ["Có cộng 2 kg với 3 lít để được 5 lít không?", "Không. Số 2 kg cho biết khối lượng, còn 3 lít cho biết lượng chất lỏng theo thể tích."],
     applications: {
       math: [
-        'Tạo nền tảng để lớp 3 học thêm gam (g), mi-li-lít (ml) và lớp 4 học yến, tạ, tấn.',
-        'Rèn thói quen kiểm tra kỹ đại lượng và đơn vị trước khi thực hiện mọi phép cộng, trừ trong toán thực tế.',
+        'Em cân túi gạo để biết túi nặng mấy ki-lô-gam. Em đong nước bằng ca để biết có mấy lít nước.',
+        'Có 2 lít nước trong bình và 3 lít nước trong can. Cùng đo bằng lít nên em cộng được 2 + 3 = 5 lít.',
       ],
       realWorld: [
         'Tự đọc được cân nặng của mình trên cân sức khỏe và xem cân khi đi chợ mua trái cây cùng mẹ.',
@@ -758,11 +758,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc giờ bằng kim ngắn và phút bằng kim dài. Khi xem lịch, nhớ đọc cả thứ và ngày.",
     imageWhy: "Kim dài chỉ 12 và kim ngắn chỉ 8. Đồng hồ đang chỉ 8 giờ đúng.",
-    check: ["Sau 30 phút, kim dài ở đâu?", "Kim dài đi nửa vòng tới số 6. Khi ấy là 8 giờ 30 phút."],
+    check: ["Bây giờ là 8 giờ đúng. Sau 30 phút, kim dài của đồng hồ chỉ số mấy?", "Kim dài đi nửa vòng tới số 6. Khi ấy là 8 giờ 30 phút."],
     applications: {
       math: [
         'Chuẩn bị để lớp 3 đọc chính xác đến từng phút, đọc giờ kém và lập kế hoạch mua hàng mệnh giá đến 500 000 đồng.',
-        'Rèn kỹ năng cộng tổng nhiều món hàng và trừ có nhớ để tính tiền thừa chính xác.',
+        'Em có 20 phút nghỉ. Em chơi 8 phút rồi uống nước 2 phút. Em còn 20 − 10 = 10 phút trước khi vào lớp.',
       ],
       realWorld: [
         'Tự xem giờ ra chơi (ví dụ 9 giờ 15 phút) hay giờ ăn trưa (11 giờ 30 phút) mà không cần hỏi người lớn.',
@@ -792,10 +792,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Hai điểm là hai đầu của một đoạn thẳng. Hình tứ giác có bốn cạnh thẳng nối thành một đường kín.",
     imageWhy: "Tìm hai đầu A và B của đoạn AB. Khi nhìn sang hình kín, em đi một vòng và đếm số cạnh.",
-    check: ["Nếu đi một vòng chỉ đếm được 3 cạnh thì đó là hình gì?", "Ba cạnh thẳng nối thành hình kín cho ta hình tam giác."],
+    check: ["Em đi dọc theo cạnh của một hình khép kín, trở lại chỗ xuất phát và đếm được 3 cạnh thẳng. Đó là hình gì?", "Ba cạnh thẳng nối thành hình kín cho ta hình tam giác."],
     applications: {
       math: [
-        'Giúp em sẵn sàng tính chu vi tam giác, tứ giác và nhận diện trung điểm đoạn thẳng ở lớp 3.',
+        'Dùng ngón tay đi dọc mép một miếng bìa hình tam giác. Mỗi lần đến một góc, em đổi hướng. Hết một vòng, em đi qua 3 cạnh.',
         'Phân biệt chắc hình phẳng với hình khối (trụ, cầu, lập phương, hộp chữ nhật) cho các bài hình học không gian sau này.',
       ],
       realWorld: [
@@ -826,7 +826,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc tên từng cột và số ghi trên cột. So sánh các số để biết nhóm nào nhiều hơn.",
     imageWhy: "Cột A có 2, B có 4, C có 3 và D có 5. Cột D cao nhất nên nhóm D nhiều nhất.",
-    check: ["D nhiều hơn A bao nhiêu?", "Lấy 5 − 2 = 3. Nhóm D nhiều hơn nhóm A 3."],
+    check: ["Nhóm A có 2 quyển vở, nhóm D có 5 quyển vở. Nhóm D nhiều hơn nhóm A mấy quyển vở?", "Đặt 2 quyển của nhóm A cạnh 2 quyển của nhóm D. Nhóm D còn dư 5 − 2 = 3 quyển vở."],
     applications: {
       math: [
         'Mở đường cho biểu đồ cột, bảng thống kê và tính trung bình cộng từ biểu đồ ở lớp 3 và lớp 4.',
@@ -860,11 +860,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Hãy xem trong túi có những gì trước khi nói một việc chắc chắn, có thể hay không thể xảy ra.",
     imageWhy: "Túi chỉ có 2 bi đỏ và 1 bi xanh. Lấy một viên, em có thể lấy trúng bi đỏ. Em không thể lấy được bi vàng.",
-    check: ["Có chắc chắn lấy trúng bi đỏ không?", "Chưa chắc. Trong túi vẫn có 1 viên xanh."],
+    check: ["Túi có 2 viên bi đỏ và 1 viên bi xanh. Em nhắm mắt lấy 1 viên. Em có chắc chắn lấy được bi đỏ không? Vì sao?", "Chưa chắc. Trong túi vẫn có 1 viên xanh."],
     applications: {
       math: [
         'Đặt viên gạch đầu tiên cho phần Xác suất – Thống kê ở lớp 3, lớp 4 (thử nghiệm lặp) và cấp THCS.',
-        'Rèn tư duy logic dựa trên bằng chứng và luật chơi thực tế, tránh suy đoán cảm tính.',
+        'Một túi chỉ có bi đỏ. Em nhắm mắt lấy một viên vẫn chắc chắn được bi đỏ. Thêm một viên xanh vào túi thì điều đó còn chắc chắn không?',
       ],
       realWorld: [
         'Hiểu công bằng trong các trò chơi tung đồng xu, gieo xúc xắc hay bốc thăm chọn đội chơi.',
@@ -897,11 +897,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Làm tròn đến hàng nghìn bằng cách tìm hai nghìn liền nhau rồi xem số đã cho gần mốc nào hơn.",
     imageWhy: "12 300 nằm giữa 12 000 và 13 000. Nó cách mốc trái 300 và cách mốc phải 700 nên làm tròn thành 12 000.",
-    check: ["Nếu số cần làm tròn là 12 500 thì sao?", "Số này ở chính giữa. Theo quy ước làm tròn đến hàng nghìn, em chọn 13 000."],
+    check: ["Khi làm tròn 12 500 đến hàng nghìn, em chọn 12 000 hay 13 000? Vì sao?", "Số này ở chính giữa. Theo quy ước làm tròn đến hàng nghìn, em chọn 13 000."],
     applications: {
       math: [
         'Tạo bước đệm vững chắc để lớp 4 học số đến lớp triệu (hàng trăm triệu) và đặt tính cộng, trừ, nhân, chia số lớn.',
-        'Kỹ năng làm tròn giúp em ước lượng kết quả phép tính để phát hiện ngay nếu tính nhầm một hàng.',
+        'Mỗi gói có 198 hạt. Ba gói sẽ có gần 3 × 200 = 600 hạt. Nếu tính ra 5 940 hạt, em kiểm tra xem có viết thừa một chữ số 0 không.',
       ],
       realWorld: [
         'Đọc mượt mà giá tiền một quyển sách 45 000 đồng, đôi giày 98 000 đồng hay dân số một thị trấn.',
@@ -931,11 +931,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đếm số hàng và số chấm trong một hàng. Từ một phép nhân em viết được hai phép chia.",
     imageWhy: "Có 3 hàng, mỗi hàng 4 chấm. Cả hình có 4 + 4 + 4 = 12 chấm. Chia 12 chấm đều vào 3 hàng thì mỗi hàng có 4 chấm.",
-    check: ["Nếu xếp mỗi hàng 3 chấm thì được mấy hàng?", "12 : 3 = 4 nên xếp được 4 hàng."],
+    check: ["Có 12 chấm. Xếp mỗi hàng 3 chấm, không để thừa chấm nào. Em xếp được mấy hàng?", "12 : 3 = 4 nên xếp được 4 hàng."],
     applications: {
       math: [
-        'Giúp em đặt tính nhân nhiều chữ số, chia có dư và rút gọn phân số và tìm diện tích suốt tiểu học.',
-        'Giúp em xử lý gọn bài toán hai bước và bài toán rút về đơn vị ngay trong lớp 3.',
+        'Xếp 20 ô vuông thành 4 hàng bằng nhau. Mỗi hàng có 20 : 4 = 5 ô. Đếm ngược lại bằng 5 × 4 = 20.',
+        'Chia đều 24 quả cam vào 4 túi. Mỗi túi có 6 quả nên 3 túi có 6 × 3 = 18 quả.',
       ],
       realWorld: [
         'Tính cực nhanh tổng số lon nước trong vỉ 6 lon, khay bánh 8 cái hay giá tiền mua 7 quyển vở.',
@@ -965,11 +965,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Nhân từng hàng từ phải sang trái. Khi có đủ một chục, em nhớ cộng nó vào hàng tiếp theo.",
     imageWhy: "Tính 24 × 3. Nhân 4 đơn vị với 3 được 12 đơn vị. Nhân 2 chục với 3 được 6 chục. Thêm 1 chục vừa đổi được 72.",
-    check: ["Có cách nào kiểm tra bằng phép cộng không?", "Cộng ba lần số 24. Ta có 24 + 24 + 24 = 72."],
+    check: ["An tính 24 × 3 được 72. Em dùng phép cộng nào để kiểm tra kết quả của An?", "Cộng ba lần số 24. Ta có 24 + 24 + 24 = 72."],
     applications: {
       math: [
         'Là bước bắt buộc trước khi học nhân số với số có hai chữ số ở lớp 4 và tính diện tích hình chữ nhật cỡ lớn.',
-        'Kỹ năng nhân nhẩm với số tròn chục, tròn trăm, tròn nghìn giúp em ước lượng thương cực nhanh khi học phép chia.',
+        'Mỗi hộp có 30 bút. Bốn hộp có 3 chục × 4 = 12 chục, tức 120 bút.',
       ],
       realWorld: [
         'Tính tổng tiền mua 4 bộ đồng phục, 6 thùng sữa hay 3 vé vào khu vui chơi.',
@@ -999,11 +999,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Chia có dư thì phần còn lại phải ít hơn số cần cho một nhóm nữa.",
     imageWhy: "Xếp 14 quả vào các túi, mỗi túi 4 quả. Ba túi dùng 12 quả. Còn 2 quả, chưa đủ thêm một túi.",
-    check: ["Có thể ghi 14 chia 4 được 2 dư 6 không?", "Sáu quả còn đủ xếp thêm một túi 4 quả. Phải ghi 3 dư 2."],
+    check: ["Chia 14 quả cam vào các túi, mỗi túi đầy 4 quả. An ghi 14 chia 4 được 2 dư 6. Vì sao số dư này chưa đúng?", "Còn 6 quả, em vẫn xếp đầy thêm được 1 túi 4 quả. Vậy 14 chia 4 được 3 dư 2. Số dư 2 bé hơn 4."],
     applications: {
       math: [
-        'Nền tảng cho phép chia số lớn cho số có hai chữ số ở lớp 4 và đổi đơn vị (ví dụ đổi 75 phút = 1 giờ 15 phút).',
-        'Giúp em giải các bài toán quy luật lặp theo chu kỳ (tìm thứ trong tuần, tìm màu hạt cườm thứ 50).',
+        'Có 75 phút. Tách ra 60 phút là 1 giờ. Vậy 75 phút bằng 1 giờ 15 phút.',
+        'Xâu hạt theo thứ tự đỏ, xanh, vàng rồi lặp lại. Vì 14 chia 3 dư 2, hạt thứ 14 là hạt thứ hai của một nhóm, màu xanh.',
       ],
       realWorld: [
         'Tính số xe ô tô hoặc số thuyền cần thuê để chở hết cả đoàn người (còn dư người là phải gọi thêm 1 xe!).',
@@ -1033,11 +1033,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Tính phần trong ngoặc trước. Khi không có ngoặc, làm nhân chia trước cộng trừ.",
     imageWhy: "Trong (8 + 4) × 2, cộng 8 với 4 được 12 rồi nhân 2 được 24.",
-    check: ["Bỏ ngoặc thì kết quả còn là 24 không?", "Không. Với 8 + 4 × 2, ta tính 4 × 2 trước, rồi cộng 8 được 16."],
+    check: ["Ta có (8 + 4) × 2 = 24. Nếu bỏ ngoặc và tính 8 + 4 × 2 thì kết quả có còn là 24 không?", "Không. Với 8 + 4 × 2, ta tính 4 × 2 trước, rồi cộng 8 được 16."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho biểu thức chứa chữ (a, b, c) và tính chất phân phối ở lớp 4.',
-        'Giúp em viết gộp lời giải bài toán nhiều bước thành một biểu thức duy nhất thật ngắn gọn.',
+        'Có 3 túi, mỗi túi 4 quả. Em cho bạn 2 quả. Viết gọn cả hai bước, em còn 3 × 4 − 2 = 10 quả.',
       ],
       realWorld: [
         'Tính đúng hóa đơn mua 1 hộp bút 25 nghìn và 3 quyển vở mỗi quyển 8 nghìn (phải nhân 3 × 8 trước rồi mới cộng 25!).',
@@ -1067,11 +1067,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi các món cùng giá, em tìm giá một món trước rồi nhân với số món cần mua.",
     imageWhy: "Bốn quyển vở giá 28 000 đồng. Chia 4 được 7 000 đồng một quyển. Mua 6 quyển mất 42 000 đồng.",
-    check: ["Mua hai quyển vở cùng giá thì sao?", "Mỗi quyển 7 000 đồng nên hai quyển giá 14 000 đồng."],
+    check: ["Mua 4 quyển vở như nhau hết 28 000 đồng. Mua 2 quyển cùng loại hết bao nhiêu tiền?", "Một quyển giá 28 000 : 4 = 7 000 đồng. Mua 2 quyển hết 7 000 × 2 = 14 000 đồng."],
     applications: {
       math: [
         'Mở rộng trực tiếp sang bài toán rút về đơn vị 2–3 bước và bài toán tỉ lệ thuận ở lớp 4, lớp 5.',
-        'Rèn thói quen lập dàn ý 2 bước trước khi tính cho mọi bài toán lời văn phức tạp.',
+        'Ba quyển vở giá 21 000 đồng. Muốn biết giá 5 quyển như vậy, em tìm giá 1 quyển trước rồi nhân với 5.',
       ],
       realWorld: [
         'Biết giá một lốc 4 hộp sữa là 32 nghìn thì tính ngay được giá mua 6 hộp sữa hay với 48 nghìn mua được mấy hộp.',
@@ -1101,11 +1101,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Muốn tìm một phần tư của một nhóm, em chia nhóm thành 4 phần bằng nhau rồi lấy 1 phần.",
     imageWhy: "Chia 12 viên bi đều vào 4 cốc. Mỗi cốc có 3 viên. Một phần tư của 12 viên là 3 viên.",
-    check: ["Nếu lấy 2 cốc thì được mấy viên?", "Mỗi cốc có 3 viên nên 2 cốc có 3 + 3 = 6 viên."],
+    check: ["Chia đều 12 viên bi vào 4 cốc. Nếu lấy cả số bi trong 2 cốc thì em được mấy viên?", "Mỗi cốc có 12 : 4 = 3 viên. Hai cốc có 3 + 3 = 6 viên bi."],
     applications: {
       math: [
         'Là cầu nối trực tiếp sang toàn bộ chương Phân số (tử số, mẫu số, so sánh, phép tính phân số) ở lớp 4.',
-        'Giúp em hiểu bản chất “giảm một số đi nhiều lần” và giải bài toán tìm phần còn lại.',
+        'Một sợi dây dài 12 cm. Cắt dây thành 3 đoạn bằng nhau, mỗi đoạn dài 12 : 3 = 4 cm. Dùng 1 đoạn thì còn lại 8 cm.',
       ],
       realWorld: [
         'Cắt bánh sinh nhật hay bánh pizza thành 4, 6 hoặc 8 miếng đều nhau để chia công bằng cho mọi người.',
@@ -1135,10 +1135,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Chu vi là độ dài khi đi hết một vòng theo các cạnh của hình.",
     imageWhy: "Hình chữ nhật có hai cạnh dài bằng nhau và hai cạnh rộng bằng nhau. Cộng một chiều dài với một chiều rộng rồi nhân 2.",
-    check: ["Dài 5 cm, rộng 3 cm thì chu vi là bao nhiêu?", "Tính (5 + 3) × 2 = 16 cm. Kiểm lại bằng 5 + 3 + 5 + 3."],
+    check: ["Hình chữ nhật dài 5 cm, rộng 3 cm. Chu vi hình chữ nhật là bao nhiêu?", "Tính (5 + 3) × 2 = 16 cm. Kiểm lại bằng 5 + 3 + 5 + 3."],
     applications: {
       math: [
-        'Giúp em phân biệt rạch ròi Chu vi (đo bằng cm, m) với Diện tích (đo bằng cm², m²) ngay ở bài tiếp theo.',
+        'Viền quanh bìa sách, em đo độ dài bằng cm. Muốn biết cần bao nhiêu giấy để phủ mặt bìa, em đo diện tích bằng cm².',
         'Mở đường cho bài toán tìm chiều dài, chiều rộng từ nửa chu vi và tính chu vi hình bình hành, hình thoi ở lớp 4.',
       ],
       realWorld: [
@@ -1169,7 +1169,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Diện tích cho biết có bao nhiêu ô vuông đơn vị phủ kín mặt hình.",
     imageWhy: "Hình chữ nhật dài 5 cm và rộng 3 cm. Xếp được 3 hàng, mỗi hàng 5 ô vuông cạnh 1 cm. Có 15 ô nên diện tích là 15 cm².",
-    check: ["Hình vuông cạnh 3 cm có cùng diện tích không?", "Hình vuông có 3 × 3 = 9 ô, ít hơn 15 ô nên diện tích nhỏ hơn."],
+    check: ["Hình chữ nhật dài 5 cm và rộng 3 cm. Hình vuông cạnh 3 cm có diện tích bằng hình chữ nhật ấy không?", "Hình chữ nhật có diện tích 5 × 3 = 15 cm². Hình vuông có diện tích 3 × 3 = 9 cm². Hình vuông có diện tích nhỏ hơn."],
     applications: {
       math: [
         'Mở rộng trực tiếp lên bảng đơn vị diện tích mm², cm², dm², m² và bài toán lát gạch, ghép hình ở lớp 4.',
@@ -1203,11 +1203,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi đổi đơn vị, em cần biết đang đo độ dài, khối lượng hay dung tích.",
     imageWhy: "Một ki-lô-gam bằng 1 000 gam. Chia đều 1 kg gạo vào 2 túi thì mỗi túi có 500 g.",
-    check: ["Hai túi 500 g có đủ 1 kg không?", "Có. Ta có 500 g + 500 g = 1 000 g = 1 kg."],
+    check: ["Mỗi túi gạo nặng 500 g. Hai túi như vậy có đủ 1 kg gạo không?", "Có. Ta có 500 g + 500 g = 1 000 g = 1 kg."],
     applications: {
       math: [
         'Hoàn thiện bảng đơn vị đo độ dài, khối lượng (thêm yến, tạ, tấn) và dung tích cho lớp 4–5.',
-        'Rèn phản xạ đổi đơn vị theo mốc 10 và mốc 1 000 trước khi cộng trừ số đo.',
+        'Túi gạo nặng 1 kg, túi đậu nặng 300 g. Đổi 1 kg thành 1 000 g. Cả hai túi nặng 1 300 g.',
       ],
       realWorld: [
         'Đọc nhãn 180 ml trên hộp sữa, 75 g trên gói mì hay độ dày 5 mm của quyển vở.',
@@ -1237,7 +1237,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Trên đồng hồ, mỗi khoảng giữa hai số liền nhau ứng với 5 phút. I là 1, V là 5 và X là 10.",
     imageWhy: "Kim phút đi qua VIII, tức mốc 8 × 5 = 40 phút, rồi thêm 2 vạch. Kim giờ nằm giữa 6 và 7 nên em đọc 6 giờ 42 phút.",
-    check: ["Nếu kim phút ở đúng số IX thì là bao nhiêu phút?", "IX là 9. Ta có 9 × 5 = 45 phút."],
+    check: ["Trên đồng hồ ghi số La Mã, kim phút chỉ IX. Đã qua bao nhiêu phút kể từ đầu giờ?", "IX là 9. Ta có 9 × 5 = 45 phút."],
     applications: {
       math: [
         'Chuẩn bị để lớp 4 học thêm giây, thế kỉ và lớp 5 học cộng trừ số đo thời gian, vận tốc – quãng đường.',
@@ -1271,7 +1271,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Muốn tìm số tiền được trả lại, lấy số tiền đã đưa trừ giá món hàng.",
     imageWhy: "Em đưa 20 000 đồng để mua món hàng giá 7 000 đồng. Người bán trả lại 13 000 đồng.",
-    check: ["Kiểm tra tiền trả lại thế nào?", "Cộng giá món hàng với tiền trả lại. Ta có 7 000 + 13 000 = 20 000 đồng."],
+    check: ["Em mua một món đồ giá 7 000 đồng và đưa người bán 20 000 đồng. Người bán trả lại 13 000 đồng. Em cộng thế nào để kiểm tra?", "Cộng giá món hàng với tiền trả lại. Ta có 7 000 + 13 000 = 20 000 đồng."],
     applications: {
       math: [
         'Vận dụng cộng, trừ, nhân số đến 100 000 và bài toán nhiều bước vào tình huống tài chính siêu thực tế.',
@@ -1339,11 +1339,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc số của từng nhóm trước khi so sánh. Cộng các nhóm khi mỗi vật chỉ được đếm một lần.",
     imageWhy: "Bảng cho A có 2, B có 4, C có 3 và D có 5. Nếu mỗi vật chỉ thuộc một nhóm, tất cả có 2 + 4 + 3 + 5 = 14 vật.",
-    check: ["Nhóm B và C có tất cả mấy vật?", "Nhóm B có 4, nhóm C có 3 nên có 7 vật."],
+    check: ["Giỏ B có 4 quả cam, giỏ C có 3 quả cam. Cả hai giỏ có bao nhiêu quả cam?", "Gộp 4 quả ở giỏ B với 3 quả ở giỏ C. Ta có 4 + 3 = 7 quả cam."],
     applications: {
       math: [
         'Bước đệm trực tiếp để lớp 4 vẽ, đọc biểu đồ cột, tính trung bình cộng từ số liệu và làm thí nghiệm lặp nhiều lần.',
-        'Rèn kỹ năng đọc bảng biểu nhanh, chính xác cho các môn Khoa học, Địa lí và đề thi tư duy.',
+        'Bảng theo dõi ghi thứ Hai trồng 6 cây, thứ Ba trồng 9 cây. Đọc cùng cột số cây, em thấy thứ Ba trồng nhiều hơn 3 cây.',
       ],
       realWorld: [
         'Tự ghi nhật ký đọc sách, theo dõi thời tiết trong tuần hay bảng điểm luyện tập để thấy sự tiến bộ của mình.',
@@ -1375,11 +1375,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Hãy xem có ngoặc không. Nếu không có ngoặc, em làm nhân và chia trước, rồi cộng và trừ.",
     imageWhy: "Trong 36 + 4 × 5, tính 4 × 5 = 20 trước. Sau đó mới cộng 36 với 20 được 56.",
-    check: ["Nếu thêm ngoặc thành (36 + 4) × 5 thì sao?", "Làm trong ngoặc trước được 40. Nhân 40 với 5 được 200."],
+    check: ["Tính (36 + 4) × 5. Dấu ngoặc cho em biết phải tính phép nào trước?", "Làm trong ngoặc trước được 40. Nhân 40 với 5 được 200."],
     applications: {
       math: [
         'Tạo nền tính toán vững vàng, không vấp lỗi vặt khi bước sang số lớp triệu, biểu thức chứa chữ và phép nhân–chia cho số có hai chữ số.',
-        'Rèn phản xạ tự ước lượng và kiểm tra ngược — kỹ năng cứu điểm cực hiệu quả trong mọi bài kiểm tra định kỳ.',
+        'Em tính 48 + 27 được 75. Hãy thử lấy 75 − 27. Nếu quay về 48 thì hai phép tính khớp nhau.',
       ],
       realWorld: [
         'Đọc kỹ thông tin thực tế trên nhãn hàng, bảng giá, sơ đồ phòng để không chọn nhầm phép tính.',
@@ -1409,11 +1409,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Muốn biết một chữ số có giá trị bao nhiêu, hãy tìm hàng của nó. Chữ số 0 giữ chỗ cho hàng không có đơn vị nào.",
     imageWhy: "Trong 4 305 617, số 3 nằm ở hàng trăm nghìn nên có giá trị 300 000. Hàng chục nghìn ghi 0.",
-    check: ["Chữ số 5 có giá trị bao nhiêu?", "Số 5 nằm ở hàng nghìn, nên giá trị là 5 000."],
+    check: ["Trong số 4 305 617, chữ số 5 ở hàng nào và có giá trị bao nhiêu?", "Số 5 nằm ở hàng nghìn, nên giá trị là 5 000."],
     applications: {
       math: [
-        'Nền tảng để cộng, trừ, nhân, chia số nhiều chữ số và đọc viết số lớn trong các bài thống kê, biểu đồ lớp 4–5.',
-        'Rèn tư duy tìm quy luật dãy số tự nhiên (cách đều, chẵn lẻ liên tiếp) rất hay xuất hiện trong đề thi tư duy.',
+        'Trong 52 304, chữ số 2 có giá trị 2 000. Thêm 1 000 thì số mới là 53 304.',
+        'Dãy 12, 14, 16 tăng thêm 2 sau mỗi bước. Hai số tiếp theo là 18 và 20.',
       ],
       realWorld: [
         'Đọc thành thạo giá tiền mua xe đạp, điện thoại, học phí hay dân số của tỉnh, thành phố và đất nước Việt Nam.',
@@ -1443,7 +1443,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Muốn tính một biểu thức có nhiều phép tính, em chọn phép cần làm trước, giữ nguyên những phần còn lại.",
     imageWhy: "Ở dòng đầu có 8 + 3 × 4. Thay 3 × 4 bằng 12, em được dòng thứ hai là 8 + 12. Kết quả là 20.",
-    check: ["Vì sao tính 8 + 3 trước lại sai?", "Không có ngoặc quanh phép cộng nên phải nhân trước. Tính 8 + 3 trước sẽ thành bài khác là (8 + 3) × 4."],
+    check: ["Khi tính 8 + 3 × 4, An cộng 8 với 3 trước. Vì sao cách làm ấy sai?", "Không có ngoặc quanh phép cộng nên phải nhân trước. Tính 8 + 3 trước sẽ thành bài khác là (8 + 3) × 4."],
     applications: {
       math: [
         'Mở đường trực tiếp cho toàn bộ công thức hình học viết bằng chữ (như P = (a + b) × 2, S = a × b) và môn Đại số ở THCS.',
@@ -1481,7 +1481,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho bài Hai đường thẳng vuông góc (90°) – song song và đặc điểm góc của hình bình hành, hình thoi.',
-        'Nền tảng cho hình học phẳng THCS (tổng góc tam giác 180°, góc kề bù, tia phân giác).',
+        'Vẽ một góc vuông. Kẻ một tia từ đỉnh để chia góc ấy thành hai góc bằng nhau. Mỗi góc mới rộng 45°.',
       ],
       realWorld: [
         'Quan sát góc mở của cánh cửa, mái nhà, kim đồng hồ hay góc sút bóng trong thể thao.',
@@ -1514,7 +1514,7 @@ export const OVERVIEWS_G14 = {
     check: ["Hai tạ và 5 kg bằng bao nhiêu ki-lô-gam?", "Đổi 2 tạ thành 200 kg. Cộng thêm 5 kg được 205 kg."],
     applications: {
       math: [
-        'Giúp em đổi đơn vị khối lượng, thời gian trơn tru khi làm bài toán trung bình cộng, phân số và chuyển động đều ở lớp 5.',
+        'Một trận đấu kéo dài 1 giờ 20 phút. Đổi 1 giờ thành 60 phút rồi cộng 20 phút, em được 80 phút.',
         'Kết nối chặt chẽ với môn Lịch sử khi xác định một năm (như 938, 1945, 2026) thuộc thế kỉ thứ mấy.',
       ],
       realWorld: [
@@ -1545,7 +1545,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Hai số có tổng và hiệu đã biết. Nếu bớt phần hơn ở số lớn thì phần còn lại của tổng bằng hai lần số bé.",
     imageWhy: "Hai đoạn có tổng 84. Đoạn dài hơn 16. Bớt 16 còn 68. Chia 68 cho 2 được số bé 34. Thêm 16 được số lớn 50.",
-    check: ["Kiểm tra hai kết quả bằng cách nào?", "Cộng lại được 50 + 34 = 84 và trừ đi được 50 − 34 = 16. Cả tổng lẫn hiệu đều khớp."],
+    check: ["Tổng hai số là 84, số lớn hơn số bé 16 đơn vị. Lan tìm được 50 và 34. Em kiểm tra cả hai điều kiện bằng cách nào?", "Cộng lại được 50 + 34 = 84 và trừ đi được 50 − 34 = 16. Cả tổng lẫn hiệu đều khớp."],
     applications: {
       math: [
         'Bài toán Tổng – Hiệu là một trong ba bài toán kinh điển của tiểu học (cùng Tổng – Tỉ và Hiệu – Tỉ lớp 5).',
@@ -1579,10 +1579,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi nhân với số có hai chữ số, em tách số đó thành chục và đơn vị rồi cộng hai tích.",
     imageWhy: "Trong 246 × 23, tách 23 thành 20 + 3. Hai phần có giá trị 4 920 và 738. Cộng lại được 5 658.",
-    check: ["Tại sao không lấy 246 × 2 cộng với 246 × 3?", "Chữ số 2 trong 23 có giá trị 20. Tích thứ nhất phải là 246 × 20."],
+    check: ["Khi tính 246 × 23, An tách thành 246 × 2 cộng với 246 × 3. An đã hiểu sai giá trị của chữ số nào trong số 23?", "Chữ số 2 trong 23 có giá trị 20. Tích thứ nhất phải là 246 × 20."],
     applications: {
       math: [
-        'Giúp em nhân nhanh để ước lượng và kiểm tra kết quả của phép chia cho số có hai chữ số ngay ở bài sau.',
+        'Em chia 864 cho 24 được 36. Thử lại bằng 36 × 24 = 864 để xem đã chia đúng chưa.',
         'Mở đường cho tính diện tích hình chữ nhật cỡ lớn, giải toán nhiều bước và nhân số thập phân ở lớp 5.',
       ],
       realWorld: [
@@ -1613,7 +1613,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Chia có dư cần đủ hai điều kiện. Nhân thương với số chia rồi cộng số dư phải được số ban đầu. Số dư phải nhỏ hơn số chia.",
     imageWhy: "Chia 875 cho 24 được 36 dư 11. Kiểm tra 24 × 36 = 864 và 864 + 11 = 875. Số dư 11 nhỏ hơn 24.",
-    check: ["Có thể ghi thương là 35 và dư 35 không?", "Không. Từ 35 còn lấy thêm được một nhóm 24. Khi ấy thương là 36 và dư 11."],
+    check: ["Khi chia 875 cho 24, có thể ghi thương là 35 và dư 35 không? Vì sao?", "Không. Từ 35 còn lấy thêm được một nhóm 24. Khi ấy thương là 36 và dư 11."],
     applications: {
       math: [
         'Cốt lõi để tính trung bình cộng của nhiều số, rút gọn phân số lớn và giải bài toán rút về đơn vị.',
@@ -1647,11 +1647,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Muốn tìm số trung bình cộng, hãy cộng tất cả rồi chia đều cho số phần.",
     imageWhy: "Ba lần đọc 12, 18 và 15 trang có tổng 45 trang. Chia cho 3, mỗi lần trung bình 15 trang.",
-    check: ["Nếu chỉ cộng 12 và 18 rồi chia 3 thì thiếu gì?", "Em đã bỏ sót 15 trang của lần đọc thứ ba. Phải cộng đủ ba lần trước khi chia."],
+    check: ["Ba lần đọc sách, An đọc được 12 trang, 18 trang và 15 trang. Để tính số trang trung bình mỗi lần, An lấy (12 + 18) : 3. An bỏ sót gì?", "Em đã bỏ sót 15 trang của lần đọc thứ ba. Phải cộng đủ ba lần trước khi chia."],
     applications: {
       math: [
         'Dùng trực tiếp khi đọc biểu đồ cột (tính mức trung bình mỗi ngày/mỗi tổ) và giải bài toán Tổng – Hiệu ẩn.',
-        'Nền tảng cho phần Thống kê (số trung bình) ở lớp 5, THCS và khoa học dữ liệu sau này.',
+        'Ba ngày em đọc 8, 10 và 12 trang. Gộp lại được 30 trang. Chia đều cho 3 ngày thì trung bình mỗi ngày em đọc 10 trang.',
       ],
       realWorld: [
         'Tính điểm trung bình các bài kiểm tra Toán hoặc Tiếng Anh của em trong học kỳ.',
@@ -1681,10 +1681,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Tìm giá của một món cùng loại trước. Từ đó, em tính được giá của bất kỳ số món nào nếu giá mỗi món không đổi.",
     imageWhy: "Bốn quyển vở giá 28 000 đồng nên một quyển giá 7 000 đồng. Sáu quyển giá 7 000 × 6 = 42 000 đồng.",
-    check: ["Có 35 000 đồng thì mua được bao nhiêu quyển?", "Chia số tiền cho giá một quyển. Ta được 35 000 : 7 000 = 5 quyển."],
+    check: ["Một quyển vở giá 7 000 đồng. Có 35 000 đồng, em mua được nhiều nhất bao nhiêu quyển?", "Chia số tiền cho giá một quyển. Ta được 35 000 : 7 000 = 5 quyển."],
     applications: {
       math: [
-        'Rèn phương pháp phân tích ngược từ câu hỏi về dữ kiện — kỹ năng vàng cho mọi bài toán lời văn lớp 4–5 và thi học sinh giỏi.',
+        'Muốn biết 6 hộp bút giá bao nhiêu, em cần biết giá 1 hộp. Nếu 3 hộp giá 45 000 đồng, em chia 45 000 cho 3 trước.',
         'Mở đường cho bài toán tỉ lệ thuận, tỉ lệ nghịch và bài toán năng suất ở lớp 5.',
       ],
       realWorld: [
@@ -1715,7 +1715,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đo đường bao để tính chu vi. Đếm số ô vuông đơn vị phủ kín phần bên trong để tính diện tích.",
     imageWhy: "Hình chữ nhật dài 8 cm và rộng 5 cm. Đường bao dài (8 + 5) × 2 = 26 cm. Mặt hình có 8 × 5 = 40 ô vuông cạnh 1 cm.",
-    check: ["Nếu dán viền quanh hình thì em dùng số nào?", "Cần đo đường bao nên dùng 26 cm. Số 40 cm² cho biết diện tích mặt hình."],
+    check: ["Một tấm bìa hình chữ nhật dài 8 cm, rộng 5 cm. Muốn dán một vòng ruy băng sát mép bìa, không chồng lên nhau, em cần bao nhiêu xăng-ti-mét ruy băng?", "Dán quanh mép nên em tính chu vi. Hai cạnh dài và hai cạnh ngắn có tổng độ dài (8 + 5) × 2 = 26 cm."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho các đơn vị diện tích lớn hơn như héc-ta (ha), km² và diện tích hình tam giác, hình thang ở lớp 5.',
@@ -1786,7 +1786,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Chuẩn bị để lớp 5 học công thức tính diện tích hình bình hành, hình thoi, hình tam giác và diện tích xung quanh – toàn phần hình hộp.',
-        'Tư duy cắt–ghép bảo toàn diện tích là nền tảng giải mọi bài toán hình học tư duy tiểu học.',
+        'Cắt hình vuông theo một đường chéo. Em ghép hai tam giác ấy thành hình mới. Nếu không chồng lên nhau và không bỏ mảnh nào thì tổng diện tích vẫn giữ nguyên.',
       ],
       realWorld: [
         'Nhận diện hình bình hành ở mái hiên, cầu thang cuốn, họa tiết gạch bông và hình thoi ở khung cửa sắt, chiếc diều, la bàn.',
@@ -1816,11 +1816,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc tên và đơn vị trước khi so sánh độ cao của các cột.",
     imageWhy: "Bốn cột A, B, C, D lần lượt chỉ 8, 12, 10 và 14 quyển sách. Cột D cao nhất ứng với 14 quyển.",
-    check: ["Nhóm D hơn nhóm C mấy quyển?", "Lấy 14 − 10 = 4 quyển. Cần trừ hai số ghi cho D và C."],
+    check: ["Tổ C đọc được 10 quyển sách, tổ D đọc được 14 quyển sách. Tổ D đọc nhiều hơn tổ C mấy quyển?", "Lấy 14 − 10 = 4 quyển. Cần trừ hai số ghi cho D và C."],
     applications: {
       math: [
         'Kết hợp trực tiếp bài Trung bình cộng và So sánh hơn kém vào dữ liệu thực tế; chuẩn bị cho biểu đồ quạt tròn lớp 5 và biểu đồ kép THCS.',
-        'Rèn kỹ năng đọc trục tung có chia vạch bước nhảy (mỗi vạch nhảy 2, 5, 10 hoặc 100 đơn vị) thật chính xác.',
+        'Trục đứng của biểu đồ ghi 0, 5, 10, 15. Cột cao tới vạch thứ ba tính từ 0 lên biểu thị 15, vì mỗi khoảng ứng với 5.',
       ],
       realWorld: [
         'Đọc ngay biểu đồ hóa đơn tiền điện theo từng tháng của gia đình, biểu đồ lượng mưa hay bảng xếp hạng điểm số.',
@@ -1850,7 +1850,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Mẫu số cho biết cả hình được chia thành mấy phần bằng nhau. Tử số cho biết lấy mấy phần.",
     imageWhy: "Dải được chia thành 8 phần bằng nhau. Tô 3 phần tức là tô 3/8 dải.",
-    check: ["Phần chưa tô chiếm bao nhiêu?", "Còn 8 − 3 = 5 phần, mỗi phần là 1/8 dải. Phần chưa tô chiếm 5/8."],
+    check: ["Một dải giấy được chia thành 8 phần bằng nhau. Em tô 3 phần. Phần chưa tô chiếm bao nhiêu phần của cả dải giấy?", "Còn 8 − 3 = 5 phần, mỗi phần là 1/8 dải. Phần chưa tô chiếm 5/8."],
     applications: {
       math: [
         'Mở đầu cho toàn bộ chuỗi chủ đề phân số lớp 4 (rút gọn, quy đồng, cộng, trừ, nhân, chia phân số) và hỗn số, số thập phân ở lớp 5.',
@@ -1922,7 +1922,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Quy đồng mẫu số là bước bắt buộc để cộng và trừ các phân số khác mẫu ngay ở bài kế tiếp.',
-        'Các mẹo so sánh nhanh (cùng tử, mốc 1, phần bù) giúp em giải cực nhanh bài sắp xếp phân số và đề thi tư duy lớp 4–5.',
+        'Cùng chia một chiếc bánh thành các phần bằng nhau. Một phần ba chiếc bánh lớn hơn một phần năm vì chia thành ít phần hơn thì mỗi phần lớn hơn.',
       ],
       realWorld: [
         'So sánh xem hai bạn ăn 3/5 chiếc bánh và 3/10 chiếc bánh thì bạn nào ăn được nhiều hơn.',
@@ -1986,7 +1986,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Nhân hai phân số có thể hiểu là lấy một phần của một phần đã có.",
     imageWhy: "Hình có 12 ô. Ba phần tư hình gồm 9 ô. Lấy 2 trong 3 nhóm đều nhau của 9 ô được 6 ô. Vậy 2/3 của 3/4 là 6/12, tức 1/2.",
-    check: ["Nếu chỉ lấy 1/3 của 3/4 thì được mấy ô?", "Chia 9 ô thành 3 nhóm, mỗi nhóm 3 ô. Ba ô bằng 3/12 hay 1/4 cả hình."],
+    check: ["Một hình gồm 12 ô vuông bằng nhau. Em tô 3/4 số ô rồi khoanh 1/3 số ô đã tô. Em khoanh mấy ô?", "Em tô 12 : 4 × 3 = 9 ô. Chia 9 ô thành 3 nhóm bằng nhau, mỗi nhóm có 3 ô. Em khoanh 1 nhóm, tức là 3 ô."],
     applications: {
       math: [
         'Dùng ngay để tính diện tích hình chữ nhật, hình vuông có kích thước là phân số và làm bước nền cho phép chia phân số ở bài sau.',
@@ -2024,7 +2024,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Hoàn thiện trọn vẹn cả 4 phép tính cộng, trừ, nhân, chia phân số để tự tin bước vào bài Tổng hợp phân số và Toán lớp 5.',
-        'Giúp em tìm cạnh còn lại của hình chữ nhật khi biết diện tích và một cạnh là phân số, hoặc tìm số ban đầu khi biết phân số của nó.',
+        'Một hình chữ nhật có diện tích 3/4 m², chiều rộng 1/2 m. Chiều dài là 3/4 : 1/2 = 3/2 m.',
       ],
       realWorld: [
         'Chia đều một bình nước ép, cuộn dây ruy-băng hay gói bột theo khẩu phần ghi bằng phân số (như 1/4 kg, 1/8 lít).',
@@ -2054,11 +2054,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi đọc đề hình học, hãy xác định em cần đo đường bao hay phần mặt bên trong rồi mới chọn phép tính.",
     imageWhy: "Cùng một hình dài 8 cm, rộng 5 cm. Viền quanh hình dài 26 cm. Phần giấy phủ kín hình có diện tích 40 cm².",
-    check: ["Nếu cắt giấy phủ mặt hình thì chọn 26 hay 40?", "Chọn diện tích 40 cm². Chu vi 26 cm chỉ cho biết độ dài đường viền."],
+    check: ["Muốn phủ kín một mặt tấm bìa hình chữ nhật dài 8 cm, rộng 5 cm, em cần biết chu vi 26 cm hay diện tích 40 cm²? Vì sao?", "Chọn diện tích 40 cm². Chu vi 26 cm chỉ cho biết độ dài đường viền."],
     applications: {
       math: [
         'Tổng kết trọn vẹn chương phân số lớp 4 và tạo đà thẳng sang toán phân số nâng cao, hỗn số và tỉ số phần trăm lớp 5.',
-        'Rèn phương pháp tự lập sơ đồ nhiều bước và tự kiểm tra đáp số bằng cộng ngược cho mọi đề thi học kỳ.',
+        'Em trả 50 000 đồng để mua 2 quyển vở, mỗi quyển 12 000 đồng. Nhận lại 26 000 đồng. Cộng 24 000 với 26 000, em kiểm tra được số tiền đã đưa.',
       ],
       realWorld: [
         'Lập kế hoạch đọc hết cuốn truyện dày trong nhiều ngày hoặc phân bổ thời gian học – chơi – ngủ trong 24 giờ.',
@@ -2088,11 +2088,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Bảng đếm cho biết điều đã xảy ra trong những lượt đã thử. Kết quả lượt tiếp theo vẫn có thể khác.",
     imageWhy: "Trong 10 lượt có 6 lần đỏ, 4 lần xanh. Cộng 6 với 4 để kiểm tra tổng số lượt đã ghi.",
-    check: ["Có chắc lượt thứ 11 là đỏ không?", "Chưa biết. Sáu lần đỏ chỉ là kết quả trong 10 lượt đã qua."],
+    check: ["An quay một vòng quay có phần đỏ và phần xanh 10 lần, được 6 lần đỏ và 4 lần xanh. Chỉ từ kết quả ấy, em có chắc lần thứ 11 sẽ vào đỏ không?", "Chưa biết. Sáu lần đỏ chỉ là kết quả trong 10 lượt đã qua."],
     applications: {
       math: [
         'Kết nối phần thống kê (kiểm đếm, viết tỉ số số lần xuất hiện trên tổng số lượt như 6/10) với Xác suất thực nghiệm ở lớp 5 và THCS.',
-        'Rèn tư duy phản biện sắc bén trước những nhận xét cảm tính sai lầm về sự ngẫu nhiên.',
+        'Đồng xu vừa ra mặt ngửa ba lần. Kết quả ấy chưa cho em biết lần tung tiếp theo sẽ ra mặt nào.',
       ],
       realWorld: [
         'Tổ chức trò chơi công bằng cùng bạn bè (tung xu chọn sân đá bóng, gieo xúc xắc cờ cá ngựa, bốc thăm chia đội).',
@@ -2124,11 +2124,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi nói màu của một đồ vật, em đọc tên màu trước rồi đến tên đồ vật.",
     imageWhy: "Đọc blue là xanh dương, bag là cặp. Ghép lại, a blue bag nghĩa là một chiếc cặp màu xanh dương.",
-    check: ["Một cây bút màu đỏ nói thế nào?", "Em nói a red pen. Đặt red trước pen để cho biết màu của bút."],
+    check: ["Em nói “một cây bút mực màu đỏ” bằng tiếng Anh thế nào?", "Em nói a red pen. Đặt red trước pen để cho biết màu của bút."],
     applications: {
       math: [
-        'Nền tảng từ vựng đầu tiên cho bài thi nói và nghe tô màu quen thuộc trong chuẩn Cambridge Pre-A1 Starters.',
-        'Giúp em nắm ngay quy tắc của tiếng Anh: tính từ chỉ màu sắc luôn đứng TRƯỚC danh từ (a green book, không nói a book green).',
+        'Bạn nói “Colour the sun yellow.” Em tìm hình mặt trời và tô màu vàng.',
+        'Em chỉ vào quyển sách màu xanh lá và nói “a green book”. Từ green đứng trước book.',
       ],
       realWorld: [
         'Tự giới thiệu hộp bút, cặp sách và chọn đúng màu mình thích khi đi mua đồ dùng học tập cùng ba mẹ.',
@@ -2158,11 +2158,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đếm từng vật một lần. Đặt số đếm trước tên đồ vật khi em nói cả nhóm.",
     imageWhy: "Đọc one, two, three. Một quả bóng là one ball. Ba quả bóng là three balls, có âm cuối ở balls.",
-    check: ["Hai quả bóng nói thế nào?", "Em nói two balls. Có hai quả nên dùng balls."],
+    check: ["Em nói “hai quả bóng” bằng tiếng Anh thế nào?", "Em nói two balls. Có hai quả nên dùng balls."],
     applications: {
       math: [
         'Tạo phản xạ phân biệt số ít – số nhiều (thêm -s) cực kỳ cần thiết cho các bài chia động từ “is / are” và “There is / There are” ở lớp 2.',
-        'Giúp em làm chính xác phần nghe đếm số lượng (How many...?) trong đề kiểm tra lớp 1 và Cambridge Pre-A1 Starters.',
+        'Nghe “How many balls?”, em chỉ vào từng quả bóng và đếm. Có 3 quả thì em đáp “Three balls.”',
       ],
       realWorld: [
         'Đếm số kẹo, bút chì, đồ chơi hay tuổi của mình (“I’m six / seven!”) khi giao tiếp bằng tiếng Anh.',
@@ -2192,11 +2192,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi giới thiệu người thân, em có thể bắt đầu bằng This is my rồi nói người đó là ai.",
     imageWhy: "Đọc This is my sister. Câu này giới thiệu chị hoặc em gái của mình. Từ my nghĩa là của mình.",
-    check: ["Muốn giới thiệu anh hoặc em trai, em đổi từ nào?", "Đổi sister thành brother. Em nói This is my brother."],
+    check: ["“This is my sister.” Em đổi từ nào để giới thiệu anh trai hoặc em trai của mình?", "Đổi sister thành brother. Em nói This is my brother."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho phần giới thiệu gia đình trong bài thi nói Pre-A1 Starters và phân biệt đại từ “he” (nam) – “she” (nữ).',
-        'Giúp em dùng chuẩn tính từ sở hữu “my” (của tôi) trước khi mở rộng sang “your, his, her” ở các lớp sau.',
+        'Em chỉ vào ảnh của mẹ và nói “This is my mum.” Từ my cho biết đây là mẹ của em.',
       ],
       realWorld: [
         'Cầm album ảnh gia đình và tự tin giới thiệu từng thành viên cho thầy cô giáo nước ngoài hoặc bạn mới quen.',
@@ -2226,10 +2226,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Dùng can để nói con vật làm được gì. Sau can là từ chỉ hành động.",
     imageWhy: "Trong A frog can jump, frog là con ếch, jump là nhảy. Cả câu nghĩa là con ếch có thể nhảy.",
-    check: ["Muốn nói con ếch không thể bay, em nói sao?", "Dùng cannot để nói không thể. Em nói A frog cannot fly."],
+    check: ["Em dùng từ can’t để nói “Con ếch không thể bay” bằng tiếng Anh thế nào?", "Em nói “A frog can’t fly.” Từ can’t là cách viết ngắn của cannot."],
     applications: {
       math: [
-        'Xây nền tảng vững chắc cho nhóm động từ khuyết thiếu (can / can’t) — quy tắc sau “can” luôn là động từ nguyên mẫu không thêm -s hay -ing sẽ theo em suốt bậc tiểu học và THCS.',
+        'Em chỉ vào một chú chim sẻ và nói “It can fly.” Sau can, em dùng fly.',
         'Chuẩn bị trực tiếp cho chủ đề At the Zoo (lớp 2) và bài đọc hiểu đúng/sai (True/False) về khả năng của con vật.',
       ],
       realWorld: [
@@ -2260,7 +2260,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Dùng I like để nói món em thích. Dùng and để nối hai món.",
     imageWhy: "I like milk nghĩa là mình thích sữa. Thêm and bananas để nói mình còn thích chuối.",
-    check: ["Em thích táo và sữa thì nói thế nào?", "I like apples and milk. Từ and nối apples với milk."],
+    check: ["Em nói “Mình thích táo và sữa” bằng tiếng Anh thế nào?", "I like apples and milk. Từ and nối apples với milk."],
     applications: {
       math: [
         'Tạo bước đệm hoàn hảo cho bài Countable & Uncountable (danh từ đếm được / không đếm được) ở lớp 3 và bài chia động từ “likes / doesn’t like” với he/she.',
@@ -2294,7 +2294,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Dùng in khi vật ở trong, on khi vật ở trên mặt và under khi vật ở phía dưới.",
     imageWhy: "Hãy đặt bút lần lượt vào trong hộp, lên nắp hộp rồi xuống dưới hộp. Đọc in, on, under theo từng lần đặt.",
-    check: ["Bút nằm dưới quyển sách thì em chọn từ nào?", "Chọn under. Em nói The pen is under the book."],
+    check: ["Bút ở dưới quyển sách. Em điền in, on hay under vào câu “The pen is … the book”?", "Chọn under. Em nói The pen is under the book."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho phần nghe đặt đồ vật đúng vị trí (Part 1 Listening cực nổi tiếng của kỳ thi Cambridge Pre-A1 Starters).',
@@ -2331,7 +2331,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Kể việc em thường làm bằng thì hiện tại đơn. Dùng on trước tên ngày trong tuần.",
     imageWhy: "I read on Sunday nghĩa là em đọc sách vào Chủ nhật. Đổi Sunday thành Monday thì ngày chuyển sang thứ Hai.",
-    check: ["Muốn nói em đá bóng vào thứ Sáu thì sao?", "I play football on Friday. Đặt on ngay trước Friday."],
+    check: ["Em nói “Mình chơi bóng đá vào thứ Sáu” bằng tiếng Anh thế nào?", "I play football on Friday. Đặt on ngay trước Friday."],
     applications: {
       math: [
         'Tạo bước đệm trực tiếp sang thì Hiện tại đơn (Present Simple & Habits) ở lớp 3 khi chia động từ cho he/she/it.',
@@ -2369,7 +2369,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho bài Present Continuous (đang mặc gì: “She is wearing a blue coat”) ở lớp 3 và bài đọc hiểu mô tả tranh.',
-        'Rèn phản xạ nhận diện hậu tố “-y” biến danh từ thành tính từ thời tiết (sun → sunny, rain → rainy, wind → windy, cloud → cloudy).',
+        'Mưa là rain. Trời có mưa, em nói “It is rainy.” Tương tự, wind là gió và windy là có gió.',
       ],
       realWorld: [
         'Tự xem biểu tượng dự báo thời tiết bằng tiếng Anh mỗi sáng để chọn đúng áo khoác, mũ hay áo mưa trước khi ra khỏi nhà.',
@@ -2402,7 +2402,7 @@ export const OVERVIEWS_G14 = {
     check: ["Điền is hay are vào There … three chairs in the kitchen?", "Chọn are vì three chairs là ba chiếc ghế."],
     applications: {
       math: [
-        'Cấu trúc “There is / There are” là nền tảng bắt buộc cho dạng câu phủ định (isn’t / aren’t), câu hỏi (Is there / Are there) và bài đếm được/không đếm được ở lớp 3.',
+        'Nhìn một chiếc ghế, em nói “There is a chair.” Thêm một chiếc nữa, em nói “There are two chairs.”',
         'Rất hay ra trong bài miêu tả bức tranh (Find the differences & Describe the room) của đề thi Cambridge Starters và Movers.',
       ],
       realWorld: [
@@ -2433,10 +2433,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi so sánh hai con vật, dùng bigger than để nói con nào to hơn con kia.",
     imageWhy: "An elephant is bigger than a monkey nghĩa là con voi to hơn con khỉ. Con vật đứng trước is là con được nói tới trước.",
-    check: ["Đổi sang nói con khỉ nhỏ hơn con voi thế nào?", "A monkey is smaller than an elephant. Đổi vị trí hai con vật và dùng smaller than."],
+    check: ["“An elephant is bigger than a monkey.” Bắt đầu bằng “A monkey”, em dùng từ smaller để nói lại cùng ý thế nào?", "A monkey is smaller than an elephant. Đổi vị trí hai con vật và dùng smaller than."],
     applications: {
       math: [
-        'Tạo nền tảng trực tiếp cho bài So sánh hơn & So sánh nhất (Comparatives & Superlatives) đầy đủ ở lớp 4.',
+        'Chỉ vào con voi và con mèo. “The elephant is bigger than the cat” nghĩa là con voi to hơn con mèo.',
         'Luyện kỹ năng nhận diện tính từ trái nghĩa và quy tắc gấp đôi phụ âm (big → bigger) rất hay kiểm tra trong đề tiếng Anh tiểu học.',
       ],
       realWorld: [
@@ -2467,11 +2467,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Giờ đúng dùng o’clock. Khi đã qua nửa giờ, em có thể dùng half past rồi nói số giờ vừa qua.",
     imageWhy: "Eight o’clock là 8 giờ đúng. Half past eight là 8 giờ 30 phút. Từ half cho biết đã qua nửa giờ.",
-    check: ["Chín giờ rưỡi đọc thế nào?", "Đọc half past nine. Mốc vừa qua là 9 giờ."],
+    check: ["Đồng hồ chỉ 9 giờ 30 phút. Em dùng cụm half past để đọc giờ này bằng tiếng Anh thế nào?", "Đọc half past nine. Mốc vừa qua là 9 giờ."],
     applications: {
       math: [
         'Kết hợp cực ăn ý với bài Present Simple & Habits lớp 3 để tả lịch trình hằng ngày đầy đủ cả giờ giấc (“I get up at six thirty”).',
-        'Giúp em trả lời chính xác phần nghe hỏi giờ (“What time...?”) rất phổ biến trong bài kiểm tra và kỳ thi Cambridge A1 Movers.',
+        'Bạn hỏi “What time is it?” Kim dài chỉ 6, kim ngắn ở giữa 7 và 8. Em đáp “It is half past seven.”',
       ],
       realWorld: [
         'Tự đọc giờ đồng hồ bằng tiếng Anh mỗi sáng thức dậy, lúc ăn trưa hay lúc đi ngủ.',
@@ -2501,11 +2501,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Tìm từ chỉ thứ tự để biết làm việc nào trước. First là trước tiên, next là tiếp theo và finally là cuối cùng.",
     imageWhy: "Đọc từng dòng. Stand up là đứng dậy, turn left là quay trái, stop là dừng lại.",
-    check: ["Em quay trái trước hay sau khi đứng dậy?", "Sau khi đứng dậy. First đứng trước stand up, còn next đứng trước turn left."],
+    check: ["Cô nói “First, stand up. Next, turn left.” Em quay trái trước hay sau khi đứng dậy?", "Sau khi đứng dậy. First đứng trước stand up, còn next đứng trước turn left."],
     applications: {
       math: [
         'Mở đường trực tiếp cho bài Places in Town & Giving Directions lớp 3 và bài Grid Paths & Step Cases (đi trên lưới ô vuông theo chỉ dẫn) lớp 4!',
-        'Giúp em sắp xếp đúng trình tự câu chuyện trong bài đọc hiểu và viết đoạn văn ngắn có mạch lạc.',
+        '“First, wash your hands. Next, eat.” Em làm theo thứ tự, rửa tay trước rồi mới ăn.',
       ],
       realWorld: [
         'Đọc hiểu chỉ dẫn trò chơi mê cung, trò chơi lập trình kéo–thả (như Scratch) hay bảng mũi tên chỉ đường trong siêu thị, sân bay.',
@@ -2537,11 +2537,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Khi kể một việc đang diễn ra, em ghép am, is hoặc are với động từ có đuôi -ing.",
     imageWhy: "He đi với is, còn they đi với are. Cả hai câu đều dùng reading vì việc đọc đang diễn ra.",
-    check: ["Đổi He is reading thành câu nói về hai bạn thì sao?", "Dùng They are reading. Đổi chủ ngữ và đổi is thành are."],
+    check: ["Em chỉ vào một bạn nam đang đọc sách và nói “He is reading.” Nếu hai bạn cùng đang đọc sách, em bắt đầu bằng “They” rồi nói tiếp thế nào?", "Dùng They are reading. Đổi chủ ngữ và đổi is thành are."],
     applications: {
       math: [
         'Là thì cốt lõi để mô tả tranh trong bài thi nói và viết chuẩn Cambridge A1 Movers (câu hỏi “What is he/she doing?”).',
-        'Giúp em phân biệt rạch ròi với thì Hiện tại đơn (thói quen hằng ngày) ở ngay bài học kế tiếp.',
+        '“Mai is reading now” cho biết Mai đang đọc. Em nhìn vào việc Mai làm ngay lúc này.',
       ],
       realWorld: [
         'Tường thuật trực tiếp xem cả nhà, bạn bè hay thú cưng đang làm gì ngay lúc gọi điện hoặc nhắn tin.',
@@ -2575,7 +2575,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Nền móng ngữ pháp quan trọng nhất của cấp tiểu học — xuất hiện dày đặc trong mọi đề thi lớp 3, lớp 4, lớp 5 và Cambridge A1 Movers.',
-        'Giúp em đối chiếu sắc nét giữa Present Simple (thói quen: every day) và Present Continuous (đang xảy ra: now) trong bài chọn đáp án.',
+        '“Tom walks to school every day” kể thói quen. “Tom is walking to school now” kể việc Tom đang làm.',
       ],
       realWorld: [
         'Kể tự nhiên về thói quen buổi sáng, lịch học thêm hay sở thích hằng tuần của bản thân và các thành viên trong gia đình.',
@@ -2605,7 +2605,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Between A and B cho biết vị trí ở giữa hai nơi. Xác định đủ hai mốc trước khi chọn địa điểm.",
     imageWhy: "Ba địa điểm nằm trên cùng một con phố theo thứ tự ngân hàng, tiệm bánh, bưu điện. The bakery is between the bank and the post office.",
-    check: ["Nếu đi từ bưu điện tới ngân hàng thì qua đâu trước?", "Đi qua tiệm bánh, the bakery. Đổi hướng đi không làm thay đổi vị trí ở giữa."],
+    check: ["Trên cùng một con đường, em lần lượt gặp the bank, the bakery, the post office. Khi quay từ bưu điện về ngân hàng theo đường cũ, em đi qua cửa hàng nào?", "Đi qua tiệm bánh, the bakery. Đổi hướng đi không làm thay đổi vị trí ở giữa."],
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho bài nghe đánh dấu địa điểm trên bản đồ (Map Listening) và bài đọc hiểu chỉ đường lớp 3–5.',
@@ -2707,11 +2707,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Tìm xem đề cho mấy lựa chọn ở từng bước. Nếu mỗi món ăn ghép được với mọi đồ uống, em có thể liệt kê từng cặp.",
     imageWhy: "Có hai loại bánh và ba loại nước. Mỗi dòng bánh ghép được với ba đồ uống nên có 3 + 3 = 6 cặp.",
-    check: ["Nếu chỉ còn hai loại nước thì có mấy cặp?", "Mỗi loại bánh ghép được với hai loại nước. Hai loại bánh cho 2 × 2 = 4 cặp."],
+    check: ["Có 2 loại bánh và 2 loại nước. Mỗi phần ăn gồm 1 loại bánh và 1 loại nước. Em ghép được mấy phần ăn khác nhau?", "Mỗi loại bánh ghép được với hai loại nước. Hai loại bánh cho 2 × 2 = 4 cặp."],
     applications: {
       math: [
-        'Rèn luyện trực tiếp kỹ năng đọc hiểu logic song ngữ Toán – Anh, làm nền cho bài Reading Clues & Not Stated (Ams & Archimedes) và Grid Paths ở lớp 4.',
-        'Giúp em không bao giờ bị mất điểm oan vì đọc lướt bỏ sót từ phủ định (“not / doesn’t / never”) trong mọi bài kiểm tra đọc hiểu.',
+        '“Choose one cake and one drink.” Em chọn một chiếc bánh và một đồ uống. Em cần lấy đủ cả hai món.',
+        '“Lan likes milk” và “Lan does not like milk” có nghĩa trái nhau. Em tìm từ not trước khi chọn đồ uống cho Lan.',
       ],
       realWorld: [
         'Chơi xuất sắc các trò chơi đố vui thám tử, giải ô chữ, sắp xếp lịch trình hay chọn đồ ăn hợp sở thích của cả nhóm bạn.',
@@ -2748,7 +2748,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Là một trong những chuyên đề trọng tâm nhất của chương trình Tiếng Anh lớp 4–5, Cambridge A1 Movers / A2 Flyers và đề thi tuyển sinh lớp 6.',
-        'Giúp em tự viết đoạn văn kể lại kỳ nghỉ (My Last Holiday) hay cuối tuần vừa qua thật chuẩn ngữ pháp.',
+        '“Last Sunday, I visited my grandparents.” Cụm Last Sunday cho biết việc đi thăm đã diễn ra vào Chủ nhật tuần trước.',
       ],
       realWorld: [
         'Kể lại chi tiết cho bạn bè, thầy cô xem cuối tuần trước em đã đi đâu, ăn món gì, gặp ai và mua gì.',
@@ -2778,11 +2778,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "So sánh hai vật có thể dùng heavier than. Muốn nói một vật nặng nhất trong cả nhóm, dùng the heaviest.",
     imageWhy: "Ba túi nặng 2, 3 và 5 kg. Túi xanh dương nặng hơn túi đỏ, nhưng túi xanh lá nặng nhất trong cả ba.",
-    check: ["Túi xanh dương có phải the heaviest không?", "Không. Blue is heavier than red, nhưng green mới nặng nhất vì 5 kg lớn hơn 3 kg."],
+    check: ["Túi đỏ nặng 2 kg, túi xanh dương 3 kg, túi xanh lá 5 kg. Nói “The blue bag is the heaviest” có đúng không?", "Không. Blue is heavier than red, nhưng green mới nặng nhất vì 5 kg lớn hơn 3 kg."],
     applications: {
       math: [
         'Chuyên đề trọng tâm trong đề thi Tiếng Anh lớp 4–5, Cambridge A1 Movers / A2 Flyers và các kỳ thi vào trường chất lượng cao (Ams, Archimedes).',
-        'Rèn khả năng đếm âm tiết tính từ (ngắn vs dài) và nhận diện dấu hiệu ngữ cảnh (“than” vs “in the class / of all / the...”).',
+        'So sánh hai túi, em nói “This bag is heavier than that one.” Khi chọn túi nặng nhất nhóm, em dùng the heaviest.',
       ],
       realWorld: [
         'Bình chọn bộ phim hay nhất (“the best movie”), môn học thú vị nhất (“the most interesting subject”) hay so sánh hai cuốn sách, hai địa điểm du lịch.',
@@ -2816,7 +2816,7 @@ export const OVERVIEWS_G14 = {
     applications: {
       math: [
         'Chuẩn bị trực tiếp cho bài viết kế hoạch cuối tuần/kỳ nghỉ hè và bài phân biệt các thì tương lai ở lớp 5 và THCS.',
-        'Rèn vững quy tắc sau cả “be going to” và “will / won’t” động từ chính luôn ở dạng nguyên mẫu (không chia -s, -ed, -ing).',
+        'Để kể dự định đọc sách, em nói “I am going to read.” Trong câu “I will read”, động từ read cũng giữ nguyên.',
       ],
       realWorld: [
         'Tự tin kể dự định cuối tuần, kế hoạch học tập hay ước mơ nghề nghiệp tương lai (“I’m going to visit Da Nang”, “I think I will be a scientist”).',
@@ -2846,7 +2846,7 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Must cho biết việc bắt buộc. Must not nói việc bị cấm. Should thường đưa ra lời khuyên.",
     imageWhy: "You must stop là em phải dừng. You must not run là em không được chạy. You should rest là em nên nghỉ.",
-    check: ["Câu nào chỉ là lời khuyên?", "You should rest. Từ should diễn tả điều người nói nghĩ em nên làm."],
+    check: ["Trong ba câu “You must stop”, “You must not run” và “You should rest”, câu nào chỉ là lời khuyên?", "You should rest. Từ should diễn tả điều người nói nghĩ em nên làm."],
     applications: {
       math: [
         'Chuyên đề cực hay gặp trong đề kiểm tra lớp 4–5, Cambridge A2 Flyers và bài đọc hiểu biển báo (Signs & Notices) ở các đề thi trường top.',
@@ -2880,11 +2880,11 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đối chiếu từng chi tiết với đoạn đọc. Nếu bài không cho đủ thông tin để biết đúng hay sai, chọn Not stated.",
     imageWhy: "Mia puts two books in a red bag cho biết số sách và màu cặp. Từ red đứng trước bag nên chỉ màu cặp.",
-    check: ["Câu “The books are red” có chắc đúng hay sai không?", "Chọn Not stated. Bài không cho biết màu sách nên cũng không đủ căn cứ để bảo câu ấy sai."],
+    check: ["Bài đọc chỉ có câu “Mia puts two books in a red bag.” Em đánh dấu “The books are red” là True, False hay Not stated? Vì sao?", "Chọn Not stated. Bài không cho biết màu sách nên cũng không đủ căn cứ để bảo câu ấy sai."],
     applications: {
       math: [
         'Luyện trực tiếp kỹ năng ghi điểm tối đa cho phần Reading Comprehension (True / False / Not Given — Not Stated) nổi tiếng khó ăn điểm trong đề thi Ams, Archimedes, Nguyễn Tất Thành và Cambridge A2 Flyers / KET.',
-        'Rèn tư duy phản biện, đọc dẫn chứng chính xác đến từng từ khóa (paraphrase, con số, mốc thời gian, từ phủ định).',
+        '“Two cats are in the garden.” Câu này cho em biết có hai con mèo và chúng ở đâu. Em chưa biết chúng màu gì.',
       ],
       realWorld: [
         'Đọc kỹ thông báo của nhà trường, luật cuộc thi hay tờ rơi sự kiện để biết điều gì đã ghi rõ, điều gì bị cấm và điều gì chưa hề thông báo (cần hỏi lại!).',
@@ -2914,10 +2914,10 @@ export const OVERVIEWS_G14 = {
     pilotLayout: true,
     coreIdea: "Đọc các hướng được phép đi. Khi chỉ được đi sang phải hoặc đi lên, thử thay đổi thứ tự các bước và kiểm tra điểm cuối.",
     imageWhy: "Đi từ A1 tới B2 cần một bước sang phải và một bước lên. Đi phải rồi lên hoặc lên rồi phải đều tới B2.",
-    check: ["Có thể đi thẳng theo đường chéo không?", "Không. Đề chỉ cho right và up. Đi chéo vi phạm điều kiện dù vẫn đến đúng đích."],
+    check: ["Em chỉ được đi sang phải (right) hoặc đi lên (up), mỗi lần 1 ô. Từ A1 đến B2, em có được đi chéo một bước không?", "Không. Đề chỉ cho right và up. Đi chéo vi phạm điều kiện dù vẫn đến đúng đích."],
     applications: {
       math: [
-        'Trực tiếp rèn dạng bài tư duy song ngữ rất hay xuất hiện trong các kỳ thi Toán – Tiếng Anh quốc tế (SASMO, IKMC, ASMO, TIMO) và đề đánh giá năng lực vào lớp 6.',
+        'Đọc “Move right twice, then move up once”, em đi sang phải hai ô rồi đi lên một ô. Dùng ngón tay đánh dấu ô dừng.',
         'Kết nối toàn bộ vốn từ chỉ hướng (lớp 2–3), kỹ năng đọc manh mối chặt chẽ và phương pháp đếm trường hợp / quy tắc cộng trên lưới ô vuông.',
       ],
       realWorld: [

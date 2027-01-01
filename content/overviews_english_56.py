@@ -11,7 +11,7 @@ ENGLISH56_OVERVIEWS = {
                 'Tiếng Anh lớp 5–6–7: Đây là thì mở đầu cho ngữ pháp nâng cao, xuất hiện dày đặc trong bài chia động từ, chọn câu đúng và viết lại câu.',
                 'Đề khảo sát vào lớp 6 CLC (Trần Đại Nghĩa, Ams, Archimedes): Rất hay ra bẫy điền since/for, vị trí của already/yet và nhận diện V3/ed bất quy tắc.',
                 'Chứng chỉ Cambridge Flyers & A2 Key (KET): Phần Nghe và Nói thường xuyên hỏi trải nghiệm bằng mẫu “Have you ever...?” và mốc thời gian “How long / Since what year...?”.',
-                'Đọc sách truyện & xem video học tập bằng tiếng Anh: Hiểu ngay khi nhân vật kể điều họ đã hoàn thành hoặc kỹ năng họ rèn luyện được bao lâu.',
+                '“I have played the piano for two years.” Bạn ấy đã chơi đàn được hai năm. Cụm for two years cho biết khoảng thời gian.',
             ],
             'realWorld': [
                 'Trò chuyện với bạn bè hoặc thầy cô nước ngoài: Tự tin giới thiệu “I have lived in Hanoi for five years” hoặc hỏi “Have you ever tried pho?”.',
@@ -82,7 +82,7 @@ ENGLISH56_OVERVIEWS = {
         'check': ['Trong If she … early, we will leave, em điền arrive hay arrives?', 'Điền arrives. Vế if dùng hiện tại đơn và she đi với arrives.'],
         'applications': {
             'math': [
-                'Tiếng Anh lớp 5–6–7: Nền tảng để học tiếp Câu điều kiện loại 2, loại 3 và các bài nối câu phức (Complex Sentences).',
+                '“If it rains, we will stay home.” Em gạch dưới điều kiện trời mưa rồi khoanh việc sẽ làm khi điều đó xảy ra.',
                 'Đề thi tuyển sinh vào lớp 6 CLC: Cực kỳ chuộng dạng viết lại câu If...not ↔ Unless, too...to ↔ so...that và bẫy chia động từ có “If ... tomorrow”.',
                 'Kỳ thi Cambridge Flyers & KET: Thường xuyên có câu nghe hai phương án (“If dry → football; If wet → board games”) và câu đọc điều kiện tham gia câu lạc bộ.',
                 'Học Toán & Tin học song ngữ: Cấu trúc “If [điều kiện], then [kết quả]” giống hệt lệnh điều kiện IF trong lập trình Scratch/Python và suy luận logic.',
@@ -301,11 +301,11 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Khi mỗi bạn nhận một màu khác nhau, em đánh dấu điều chắc chắn trước. Mỗi màu đã có người nhận thì loại khỏi các bạn còn lại.',
         'imageWhy': 'Đọc theo hàng để biết từng bạn nhận màu nào. Ô có dấu chọn ở hàng An và cột Blue cho biết An nhận màu xanh dương.',
-        'check': ['Vì sao không thể chọn Blue thêm cho Bình?', 'Mỗi màu chỉ dùng một lần. Cột Blue đã có dấu chọn cho An nên ô tương ứng của Bình phải bị loại.'],
+        'check': ['Mỗi bạn chọn một màu khác nhau. An đã chọn Blue. Bình có được chọn Blue nữa không? Vì sao?', 'Mỗi màu chỉ dùng một lần. Cột Blue đã có dấu chọn cho An nên ô tương ứng của Bình phải bị loại.'],
         'applications': {
             'math': [
                 'Đề thi vào lớp 6 chất lượng cao (Hà Nội – Amsterdam, Archimedes, Ngôi Sao): Bài toán suy luận loại trừ, xếp thứ tự, bàn tròn và nhãn dán sai là dạng điểm cao rất quen thuộc.',
-                'Các kỳ thi Toán Quốc tế bằng tiếng Anh (SASMO, Kangaroo IKMC, TIMO, AMO): Rèn phản xạ đọc hiểu thẳng đề toán bằng tiếng Anh mà không dịch ngược nghĩa.',
+                '“Each colour is used once.” Khi An đã nhận màu đỏ, em gạch ô màu đỏ ở các hàng của những bạn còn lại.',
                 'Toán lớp 5–6 (Suy luận logic & Tập hợp): Kỹ thuật kẻ bảng loại trừ và xử lý manh mối mạnh nhất trước áp dụng chung cho cả Toán tiếng Việt.',
                 'Tư duy Tin học & Giải quyết vấn đề: Tập thói quen kiểm chứng lại toàn bộ điều kiện sau khi tìm ra đáp án.',
             ],
@@ -375,7 +375,7 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Xếp lịch bằng cách ghi các mốc đã biết, sau đó dùng before và after để thu hẹp những ngày còn lại.',
         'imageWhy': 'Trong hàng lịch, English nằm ở Tuesday, Art ở Wednesday và Music ở Thursday. Vậy English trước Art và Music sau Art.',
-        'check': ['Music is before Art có khớp lịch không?', 'Không. Thứ Năm sau thứ Tư, nên câu phù hợp là Music is after Art.'],
+        'check': ['Lịch học ghi “Wednesday – Art” và “Thursday – Music”. Câu “Music is before Art” có khớp với lịch tuần này không?', 'Không. Thứ Năm sau thứ Tư, nên câu phù hợp là Music is after Art.'],
         'applications': {
             'math': [
                 'Đề khảo sát vào lớp 6 & AEIS Singapore: Dạng đọc thời khóa biểu, tính tổng thời lượng mở cửa và đếm số cách xếp lịch hợp lệ xuất hiện rất thường xuyên.',
@@ -449,7 +449,7 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Xác định việc được kể là thói quen, việc đã qua hay dự định sắp tới. Sau đó chọn thì và kiểm tra dạng động từ theo chủ ngữ.',
         'imageWhy': 'So sánh She walks to school every morning với She walked to school yesterday. Every morning gợi thói quen. Yesterday chỉ một ngày đã qua.',
-        'check': ['Nếu thay yesterday bằng every morning để kể thói quen hiện tại thì dùng gì?', 'Dùng walks vì chủ ngữ she đi với động từ thêm s ở hiện tại đơn.'],
+        'check': ['Hôm qua em kể “She walked to school yesterday.” Để nói về thói quen hiện tại, em điền dạng nào của walk vào “She … to school every morning”?', 'Dùng walks vì chủ ngữ she đi với động từ thêm s ở hiện tại đơn.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7 (Global Success / Friends Plus / i-Learn Smart World): 4 thì cơ bản và động từ bất quy tắc là xương sống của mọi đề kiểm tra giữa kỳ và học kỳ.',
@@ -523,11 +523,11 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Khi đọc thông báo, hãy tìm ai cần làm gì, trước thời điểm nào và có điều kiện gì kèm theo.',
         'imageWhy': 'Thông báo thư viện yêu cầu trả sách before 5 p.m. on Friday. Before nghĩa là trước, nên hạn trả là trước 5 giờ chiều thứ Sáu.',
-        'check': ['Trả sách đúng 5 giờ chiều có thỏa từ before không?', 'Không. Đúng 5 giờ không còn là trước 5 giờ. Trả lúc 4 giờ 55 phút cùng ngày thì kịp.'],
+        'check': ['Thư viện yêu cầu “Return the book before 5 p.m. on Friday.” Trả sách đúng 5 giờ chiều thứ Sáu có kịp không?', 'Không. Đúng 5 giờ không còn là trước 5 giờ. Trả lúc 4 giờ 55 phút cùng ngày thì kịp.'],
         'applications': {
             'math': [
                 'Kỳ thi Cambridge A2 Key (KET) Part 1: Toàn bộ phần mở đầu bài Đọc đều là giải mã biển báo, nhãn sản phẩm, email và tin nhắn ngắn — chiếm điểm chắc ăn nhất nếu nắm mẹo.',
-                'Tiếng Anh lớp 6–7: Rèn vững phân biệt động từ khuyết thiếu cực hay thi: must not (cấm) khác hoàn toàn với don’t have to / don’t need to (không cần thiết).',
+                '“You must not run” nghĩa là em bị cấm chạy. “You don’t have to run” nghĩa là em có thể đi bộ nếu muốn.',
                 'Tư duy Toán thực tế kết hợp Tiếng Anh: Tính chuẩn mốc hạn trả sách thư viện (ngày mượn + 7 ngày), số ngày trễ và lịch xe buýt theo chu kỳ 15 phút.',
                 'Kỹ năng đọc hiểu nhanh (Skimming & Paraphrasing): Thói quen tóm tắt 1 câu tiếng Việt trước khi chọn đáp án giúp làm tốt mọi dạng bài đọc trắc nghiệm về sau.',
             ],
@@ -597,12 +597,12 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Because giới thiệu nguyên nhân bằng một mệnh đề có chủ ngữ và động từ. Because of có thể đi với một cụm danh từ. So dẫn đến kết quả.',
         'imageWhy': 'Trong We stayed inside because it rained, it rained là nguyên nhân. Đổi thành because of the rain vẫn giữ ý trời mưa.',
-        'check': ['Điền because hay because of trước the heavy rain?', 'Chọn because of vì the heavy rain là cụm danh từ. Với it rained thì dùng because.'],
+        'check': ['Trong câu “We stayed home … the heavy rain”, em chọn because hay because of? Vì sao?', 'Chọn because of vì the heavy rain là cụm danh từ. Với it rained thì dùng because.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7–8: Liên từ và mệnh đề trạng ngữ chỉ nguyên nhân – nhượng bộ là trọng tâm ra đề trong các bài kiểm tra viết lại câu và chọn câu đúng.',
                 'Chứng chỉ Cambridge KET & PET: Dùng đúng therefore, however, although, despite là tiêu chí giúp bài viết email/đoạn văn đạt điểm cao ở tiêu chí Liên kết (Organisation).',
-                'Luyện thi Học sinh giỏi & vào lớp 10 về sau: Cặp chuyển đổi Although + S + V ↔ Despite + N/V-ing và Because ↔ Because of là nền tảng xuyên suốt cả cấp THCS.',
+                '“We stayed in because it rained.” Nếu thay it rained bằng cụm danh từ the rain, em viết “We stayed in because of the rain.”',
                 'Đọc hiểu & Nghe hiểu phân tích lập luận: Nhận ra ngay ý chính và kết quả thật của người nói khi họ dùng “yet”, “even though” hay “so”.',
             ],
             'realWorld': [
@@ -745,7 +745,7 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Câu bị động đưa đối tượng nhận hành động lên đầu câu. Dùng động từ be đúng thì rồi đến quá khứ phân từ.',
         'imageWhy': 'Trong The chef cooks the meal, người nấu là đầu bếp. Đưa món ăn lên trước được The meal is cooked by the chef. Người thực hiện vẫn là đầu bếp.',
-        'check': ['Nếu có nhiều món, dùng is hay are trong The meals … cooked?', 'Dùng are vì chủ ngữ mới the meals ở số nhiều. Từ cooked giữ nguyên.'],
+        'check': ['Bữa ăn được nấu mỗi sáng. Để nói về nhiều suất ăn, em điền is hay are vào “The meals … cooked every morning”?', 'Dùng are vì chủ ngữ mới the meals ở số nhiều. Từ cooked giữ nguyên.'],
         'applications': {
             'math': [
                 'Tiếng Anh lớp 6–7–8–9: Câu bị động là một trong những chuyên đề ngữ pháp cốt lõi nhất cấp THCS, xuất hiện trong mọi đề kiểm tra học kỳ và đề thi vào lớp 10.',
@@ -819,7 +819,7 @@ ENGLISH56_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Khi đếm, xem đề yêu cầu thực hiện liên tiếp nhiều lựa chọn hay chọn một trong các nhóm không trùng nhau. Điều này quyết định dùng nhân hay cộng.',
         'imageWhy': 'Có 3 áo và 4 quần. Mỗi áo ghép được với 4 quần nên có 4 + 4 + 4 = 12 bộ. Cụm one shirt and one pair of trousers yêu cầu chọn cả hai.',
-        'check': ['Nếu chỉ được chọn một món, áo hoặc quần, thì có mấy cách?', 'Có 3 cách chọn áo và 4 cách chọn quần. Hai nhóm tách nhau nên cộng được 7 cách.'],
+        'check': ['Cửa hàng có 3 chiếc áo và 4 chiếc quần khác nhau. Yêu cầu là “Choose one shirt or one pair of trousers.” Nếu chỉ lấy một món, em có mấy cách chọn?', 'Có 3 cách chọn áo và 4 cách chọn quần. Hai nhóm tách nhau nên cộng được 7 cách.'],
         'applications': {
             'math': [
                 'Toán Lớp 6 (Bội chung nhỏ nhất – BCNN & Xác suất – Tổ hợp): Vận dụng trực tiếp kiến thức BCNN(2, 3) = 6 và tư duy đếm không gian mẫu vào bài toán song ngữ.',

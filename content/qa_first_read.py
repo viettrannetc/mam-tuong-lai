@@ -44,7 +44,11 @@ WALK = r'''async grade=>{
    const first=paragraphs[0]||'';
    const separated=/^Bước 1(?:\s|[.:])/u.test(paragraphs[1]||'') && /^Ví dụ/u.test(first)
      && !/(?:[⇒→]|đáp (?:số|án)|lời giải|kết luận|gợi ý|Bước \d|nên ta|vậy ta)/iu.test(first);
-   held.push({grade,key,title,route:location.hash.slice(1),text,paragraphs,firstStep:separated?1:0});
+   // Standalone questions were reviewed separately from the numbered worked steps.
+   // Remove parenthetical method labels before preparing the unsolved version.
+   const standalone=paragraphs.length>1&&first.endsWith('?')&&!/(?:[⇒→]|đáp (?:số|án)|lời giải|kết luận|gợi ý|Bước \d|nên ta|vậy ta)/iu.test(first);
+   const stem=(separated||standalone)&&!first.endsWith(':')?first.replace(/^Ví dụ(?: \d+)?(?: \([^:]*\))?:\s*/u,''):'';
+   held.push({grade,key,title,route:location.hash.slice(1),text,paragraphs,stem,firstStep:stem?1:0});
  }
  async function picture(root){
    const img=$('img',root);let svg=$('svg',root);
@@ -78,7 +82,45 @@ WALK = r'''async grade=>{
      const same=/trong hình|trên hình|hình trên|theo hình|sơ đồ|tia số|che hết chấm|hình vẽ|trên bảng|theo bảng|trong bảng|biểu đồ|nhìn hình|câu trên|ở trên|vừa xem|vừa đọc|ví dụ trên|hình này/iu.test(txt(q));
      const source=own?await picture(self):same?visual:'';
      add('check',q,source);
-     for(const extra of all(':scope > p',self).slice(1))add('check',extra,source);
+     for(const extra of all(':scope > p:not([hidden])',self).slice(1))add('check',extra,source);
+     const colours=all('[data-marble]',self);
+     if(colours.length){
+       const total=$('[data-draw-total]',self);check(total.hidden,'total too soon');
+       for(const b of colours){
+         b.click();add('check',$('[data-draw-question]',self));
+         check(!$('details',self).open,'draw answer');
+       }
+       add('check',total);$('[data-draw-reset]',self).click();check(await picture(self)===source,'draw reset');
+     }
+     const move=$('[data-egg-move]',self);
+     if(move){
+       const follow=$('[data-egg-question]',self);
+       check(follow.hidden,'follow-up already visible');
+       for(const steps of [1,3,2]){
+         if(steps!==1)add('check',q,await picture(self));
+         for(let j=0;j<steps;j++){
+           check(!move.disabled&&follow.hidden,'tray before move');move.click();
+         }
+         check(move.disabled&&!follow.hidden&&!$('details',self).open,'tray');
+         add('check',follow);
+         write('picture',await picture(self),txt(follow));
+         $('[data-egg-reset]',self).click();
+         $('[data-egg-next]',self).click();
+       }
+       check(await picture(self)===source,'tray reset');
+     }
+   }
+   const cards=$('.card-practice',guide);
+   if(cards){
+     open(cards);
+     const firstPrompt=txt($('[data-card-prompt]',cards)), seen=new Set();
+     do{
+       const prompt=$('[data-card-prompt]',cards);
+       check(!seen.has(txt(prompt))&&seen.size<12&&$('[data-card-end]',cards).hidden,'unexpected card state');
+       seen.add(txt(prompt));add('check',prompt);
+       $('[data-card-next]',cards).click();
+     }while(txt($('[data-card-prompt]',cards))!==firstPrompt);
+     check(seen.size===6,'card sets');$('summary',cards).click();
    }
    for(const cmp of all('.claim-example',guide)){
      check(!cmp.open,'comparison revealed');add('counterexample',$('summary',cmp));

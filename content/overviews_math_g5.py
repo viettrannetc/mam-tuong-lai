@@ -9,11 +9,11 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Hai phân số có thể chỉ cùng một lượng nếu ta thay đổi cách chia đều mà vẫn giữ nguyên phần đã lấy.',
         'imageWhy': 'Dải thứ nhất có 3 trong 4 phần được tô. Chia đôi từng phần thì phần tô chiếm 6 trong 8 phần. Vậy 3/4 = 6/8.',
-        'check': ['Nếu chia mỗi phần tư thành 3 phần bằng nhau thì sao?', 'Cả dải có 12 phần, trong đó 9 phần được tô. Vậy 3/4 = 9/12.'],
+        'check': ['Dải giấy có 4 phần bằng nhau, trong đó 3 phần đã tô. Nếu chia mỗi phần thành 3 phần nhỏ bằng nhau thì cả dải có mấy phần nhỏ? Mấy phần nhỏ được tô?', 'Cả dải có 12 phần, trong đó 9 phần được tô. Vậy 3/4 = 9/12.'],
         'applications': {
             'math': [
                 'Toán 5 (ngay bài tiếp theo): Chuyển phân số thập phân và phân số thường (như 3/4 = 75/100) sang số thập phân để tính nhanh.',
-                'Giải toán có lời văn & tỉ số: Nền tảng để giải các bài toán phân số của “phần còn lại”, bài tìm x đi ngược và đếm cặp phân số.',
+                'Em dùng 1/4 số giấy để gấp thuyền, còn 3/4. Lấy một nửa chỗ còn lại để gấp chim thì em dùng thêm 3/8 số giấy ban đầu.',
                 'Toán 6: Bước đệm trực tiếp sang chương Phân số mở rộng (cả phân số âm), hỗn số và rút gọn bằng ƯCLN, quy đồng bằng BCNN.',
                 'Âm nhạc & Khoa học: Ký hiệu nhịp nhạc (nhịp 3/4, nốt đen 1/4, nốt móc đơn 1/8) và tỉ lệ pha chế nguyên liệu đều viết bằng phân số.',
             ],
@@ -47,7 +47,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Dấu phẩy ngăn phần nguyên và phần thập phân. Sang phải một hàng, giá trị của cùng một chữ số giảm 10 lần.',
         'imageWhy': 'Đọc số 24,307. Sau dấu phẩy, 3 chỉ phần mười, 0 chỉ phần trăm và 7 chỉ phần nghìn.',
-        'check': ['Bỏ số 0 ở giữa để viết 24,37 được không?', 'Không. Khi ấy 7 chuyển sang hàng phần trăm, có giá trị gấp 10 lần trước.'],
+        'check': ['Trong số 24,307, nếu bỏ chữ số 0 và viết thành 24,37 thì giá trị của chữ số 7 có giữ nguyên không?', 'Không. Khi ấy 7 chuyển sang hàng phần trăm, có giá trị gấp 10 lần trước.'],
         'applications': {
             'math': [
                 'Toán 5 (các chương tiếp theo): Mọi phép so sánh, làm tròn và cộng, trừ, nhân, chia số thập phân đều dựa vào việc đọc đúng hàng của từng chữ số.',
@@ -56,7 +56,7 @@ GRADE5_OVERVIEWS = {
                 'Khoa học tự nhiên: Ghi chép chính xác nhiệt độ cơ thể (36,8 °C), chiều cao cây thí nghiệm hay khối lượng mẫu vật bằng cân điện tử.',
             ],
             'realWorld': [
-                'Đi siêu thị & Cân hoa quả: Nhãn dán trên túi nho ghi 1,250 kg hay chai nước ghi 1,5 lít — hiểu đúng giá trị từng hàng giúp em biết ngay 1,250 kg là 1 kg 250 g.',
+                'Túi nho ghi 1,250 kg. Phần 0,250 kg bằng 250 g, nên túi nho nặng 1 kg 250 g.',
                 'Đo chiều cao & Khám sức khỏe: Sổ sức khỏe ghi em cao 1,42 m (1 m 42 cm), nhiệt kế hiện 37,2 °C.',
                 'Đọc bảng thành tích thể thao: Thời gian chạy 100 m tính đến hàng phần trăm giây (ví dụ 12,08 giây — lệch 0,01 giây cũng phân thắng bại!).',
                 'Theo dõi quãng đường GPS: Bản đồ trên điện thoại báo khoảng cách từ nhà đến công viên là 2,35 km, tức 2 km 350 m.',
@@ -88,7 +88,7 @@ GRADE5_OVERVIEWS = {
         'check': ['Làm tròn 4,38 đến hàng phần mười được bao nhiêu?', 'Chữ số hàng phần trăm là 8 nên tăng 3 phần mười lên 4 phần mười. Kết quả là 4,4.'],
         'applications': {
             'math': [
-                'Ước lượng kết quả phép tính: Làm tròn nhanh số thập phân giúp em phát hiện ngay nếu lỡ đặt nhầm dấu phẩy trong phép cộng, trừ, nhân, chia.',
+                'Làm tròn 9,8 và 5,1 thành 10 và 5. Tổng gần 15. Nếu tính được 149 thì em cần kiểm tra lại dấu phẩy.',
                 'Tìm và đếm số thập phân trong khoảng: Biết cách thêm 0 để đưa về cùng hàng (như 3,50 đến 3,60) giúp liệt kê đủ mọi số nằm giữa.',
                 'Thống kê & Xếp hạng: Sắp xếp điểm trung bình, chiều cao, thành tích theo thứ tự từ bé đến lớn hoặc lớn đến bé.',
                 'Vật lý & Hóa học cấp THCS: Kết quả đo đạc và phép chia vô hạn luôn phải làm tròn đến 1 hoặc 2 chữ số thập phân theo yêu cầu.',
@@ -123,12 +123,12 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Đặt dấu phẩy thẳng cột để các chữ số cùng hàng nằm dưới nhau. Có thể viết thêm 0 vào cuối phần thập phân.',
         'imageWhy': 'Viết 12 thành 12,00 để trừ 4,75. Hiệu là 7,25. Cộng lại 7,25 + 4,75 = 12 để kiểm tra.',
-        'check': ['Tại sao không đặt 5 của 4,75 dưới 2 của 12?', 'Chữ số 5 chỉ phần trăm, còn 2 chỉ đơn vị. Chúng phải ở hai cột khác nhau.'],
+        'check': ['Khi đặt tính 12 − 4,75, vì sao em không viết chữ số 5 của 4,75 thẳng cột với chữ số 2 của 12?', 'Chữ số 5 chỉ phần trăm, còn 2 chỉ đơn vị. Chúng phải ở hai cột khác nhau.'],
         'applications': {
             'math': [
                 'Tính chu vi các hình: Cộng độ dài các cạnh hình tam giác, hình thang, hình chữ nhật khi số đo là số thập phân.',
                 'Giải toán tìm x & Bài toán có lời văn nhiều bước: Tính tổng lượng, phần còn lại hoặc hiệu giữa hai số đo sau khi đổi về cùng đơn vị.',
-                'Toán 6: Nền tảng trực tiếp khi mở rộng sang cộng, trừ số thập phân âm và quy tắc bỏ dấu ngoặc có dấu trừ đằng trước.',
+                'Khi trừ 2,35 khỏi 8, em viết 8 thành 8,00. Đặt hai dấu phẩy thẳng cột, em được 8,00 − 2,35 = 5,65.',
                 'Kỹ năng tự kiểm tra: Kết hợp ước lượng phần nguyên và phép thử ngược (Hiệu + Số trừ = Số bị trừ) cho mọi dạng toán.',
             ],
             'realWorld': [
@@ -161,7 +161,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Khi nhân, đếm tổng số chữ số sau dấu phẩy của hai thừa số. Khi chia, có thể nhân cả hai số với cùng một lũy thừa của 10 để số chia thành số tự nhiên.',
         'imageWhy': 'Nhân 235 với 14 được 3 290. Vì 2,35 có hai chữ số sau dấu phẩy và 1,4 có một nên tách ba chữ số từ phải sang trái. Kết quả là 3,290 = 3,29.',
-        'check': ['Thử lại 3,29 chia 1,4 bằng cách nào?', 'Nhân cả hai số với 10 được 32,9 : 14 = 2,35. Đó là thừa số ban đầu.'],
+        'check': ['An tính 3,29 : 1,4 = 2,35. Em dùng phép nhân nào để kiểm tra thương này?', 'Lấy thương nhân với số chia. Ta có 2,35 × 1,4 = 3,29, đúng bằng số bị chia.'],
         'applications': {
             'math': [
                 'Hình học lớp 5: Tính chu vi, diện tích hình tròn (nhân với 3,14), diện tích tam giác, hình thang và thể tích hình hộp có cạnh thập phân.',
@@ -208,7 +208,7 @@ GRADE5_OVERVIEWS = {
                 'Địa lý & Khoa học: Đọc diện tích rừng, công viên, nông trại bằng héc-ta (ha) hoặc km² và đo thể tích chất lỏng bằng lít, ml (= cm³).',
             ],
             'realWorld': [
-                'Hóa đơn nước hằng tháng: Đồng hồ nước gia đình tính bằng “khối” (m³) — biết 1 m³ = 1 000 lít giúp em hình dung nhà mình dùng 15 m³ nước là tới 15 000 lít!',
+                'Đồng hồ nước tăng từ 120 m³ lên 135 m³. Gia đình đã dùng 15 m³ nước, tức 15 000 lít.',
                 'Nuôi cá cảnh & Đong nước: Thùng nước hoặc bể cá có thể tích 60 dm³ nghĩa là chứa tối đa đúng 60 lít nước; chai nhỏ 500 ml đúng bằng 500 cm³.',
                 'Đo diện tích sân bóng & Công viên: Một sân bóng đá tiêu chuẩn rộng gần 0,7 ha (khoảng 7 000 m²), còn một khu công viên lớn thường rộng vài ha.',
                 'Lát gạch nền nhà: Phòng rộng 20 m² (= 200 000 cm²), mỗi viên gạch 50 cm × 50 cm rộng 2 500 cm² — đổi cùng đơn vị là tính ra ngay số viên gạch cần mua.',
@@ -237,13 +237,13 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Tỉ số 2 : 5 nghĩa là lượng thứ nhất có 2 phần, lượng thứ hai có 5 phần cùng cỡ. Hãy tìm giá trị một phần trước.',
         'imageWhy': 'Hai thanh biểu diễn tổng 35. Có 2 + 5 = 7 phần nên mỗi phần là 35 : 7 = 5. Hai số là 10 và 25.',
-        'check': ['Nếu vẫn có tỉ số 2 : 5 nhưng đề cho hiệu là 15, em tìm một phần thế nào?', 'Thanh dài hơn thanh ngắn 5 − 2 = 3 phần. Ba phần này có giá trị 15 nên một phần là 15 : 3 = 5. Thử lại với hai số 10 và 25, ta có 25 − 10 = 15.'],
+        'check': ['Hai đoạn thẳng có tỉ số độ dài là 2 : 5. Đoạn dài hơn đoạn ngắn 15 cm. Nếu chia đoạn ngắn thành 2 phần bằng nhau thì mỗi phần dài bao nhiêu?', 'Đoạn dài hơn đoạn ngắn 5 − 2 = 3 phần. Ba phần dài 15 cm nên mỗi phần dài 15 : 3 = 5 cm.'],
         'applications': {
             'math': [
                 'Giải toán có lời văn lớp 5: Xử lý trọn vẹn bài toán tuổi (hiệu số tuổi không đổi!), bài chia quà, bài thêm/bớt một đại lượng và đếm cặp số theo tỉ số.',
                 'Hình học: Tìm chiều dài, chiều rộng hình chữ nhật hoặc hai đáy hình thang khi biết chu vi/diện tích kèm tỉ số giữa hai kích thước.',
                 'Tỉ lệ thuận & Tỉ lệ nghịch: Rút về đơn vị và dùng công thức Tổng ngày công = Số người × Số ngày khi số người tăng thì thời gian làm giảm.',
-                'Toán 6–7: Nền tảng trực tiếp cho bài toán tỉ số, tỉ lệ xích bản đồ và dãy tỉ số bằng nhau ở THCS.',
+                'Trên bản đồ tỉ lệ 1 : 1 000, đoạn dài 3 cm ứng với 3 000 cm ngoài thực tế, tức 30 m.',
             ],
             'realWorld': [
                 'Pha chế đồ uống & Nấu ăn: Pha siro theo tỉ lệ 1 phần siro : 4 phần nước, hoặc nấu cơm theo tỉ lệ gạo : nước để lúc nào cũng ngon đều vị.',
@@ -275,7 +275,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Một phần trăm là một phần trong 100 phần bằng nhau. Khi tính tỉ lệ phần trăm, hãy xác định lượng được coi là 100%.',
         'imageWhy': 'Lưới có 100 ô và 25 ô được tô. Tỉ lệ tô là 25/100 = 25%, tức một phần tư cả hình.',
-        'check': ['Nếu chỉ có 50 ô và vẫn tô 25 ô thì sao?', 'Khi đó 25/50 = 1/2 = 50%. Số ô tô giữ nguyên nhưng tổng số ô đã đổi.'],
+        'check': ['Một bảng có 50 ô bằng nhau. Em tô 25 ô. Em đã tô bao nhiêu phần trăm số ô của bảng?', 'Có 25 ô được tô trong tổng số 50 ô. Em tính 25/50 = 1/2 = 50%. Vậy em đã tô một nửa bảng.'],
         'applications': {
             'math': [
                 'Ba dạng toán phần trăm cơ bản & Nâng cao: Xử lý gọn bài giảm giá, tăng giá, tìm giá niêm yết gốc và tăng giảm liên tiếp hai lần.',
@@ -313,7 +313,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Diện tích tam giác bằng độ dài đáy nhân chiều cao tương ứng rồi chia 2. Chiều cao phải vuông góc với đường thẳng chứa đáy.',
         'imageWhy': 'Tìm cạnh được chọn làm đáy. Từ đỉnh đối diện, tìm đoạn h vuông góc với đáy hoặc phần kéo dài của đáy.',
-        'check': ['Đáy 8 cm và chiều cao 5 cm thì diện tích bằng bao nhiêu?', 'Tính 8 × 5 : 2 = 20 cm². Hai tam giác bằng nhau ghép được hình bình hành diện tích 40 cm².'],
+        'check': ['Một tam giác có đáy dài 8 cm, chiều cao ứng với đáy đó là 5 cm. Diện tích tam giác bằng bao nhiêu?', 'Tính 8 × 5 : 2 = 20 cm². Hai tam giác bằng nhau ghép được hình bình hành diện tích 40 cm².'],
         'applications': {
             'math': [
                 'Suy ngược tìm kích thước: Từ S = (a × h) : 2, nhân đôi diện tích trước (2 × S) để tìm đáy a = (2 × S) : h hoặc chiều cao h = (2 × S) : a.',
@@ -351,7 +351,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Hai cạnh song song của hình thang là hai đáy. Chiều cao là khoảng cách vuông góc giữa hai đường thẳng chứa đáy.',
         'imageWhy': 'Chỉ vào hai đáy a và b. Đoạn h vuông góc với cả hai. Lấy trung bình độ dài hai đáy rồi nhân với h để tính diện tích.',
-        'check': ['Hai đáy dài 4 cm và 8 cm, chiều cao 3 cm thì diện tích là bao nhiêu?', 'Trung bình hai đáy là (4 + 8) : 2 = 6 cm. Diện tích là 6 × 3 = 18 cm².'],
+        'check': ['Một hình thang có hai đáy dài 4 cm và 8 cm, chiều cao 3 cm. Diện tích hình thang bằng bao nhiêu?', 'Trung bình hai đáy là (4 + 8) : 2 = 6 cm. Diện tích là 6 × 3 = 18 cm².'],
         'applications': {
             'math': [
                 'Bài toán ngược hình thang: Nhân đôi diện tích (2 × S) trước để suy ra chiều cao h = (2 × S) : (a + b) hoặc tổng hai đáy (a + b) = (2 × S) : h, rồi kết hợp Tổng – Hiệu, Tổng – Tỉ.',
@@ -389,7 +389,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Đường tròn là đường bao. Hình tròn gồm đường bao và phần bên trong. Đường kính dài gấp đôi bán kính.',
         'imageWhy': 'Đoạn từ tâm O đến đường tròn có độ dài r. Đi qua tâm từ bên này sang bên kia được đường kính d = 2 × r.',
-        'check': ['Bán kính 5 cm thì đường kính và chu vi xấp xỉ bao nhiêu?', 'Đường kính là 10 cm. Dùng 3,14 thay cho π, chu vi xấp xỉ 10 × 3,14 = 31,4 cm.'],
+        'check': ['Một đường tròn có bán kính 5 cm. Đường kính dài bao nhiêu? Lấy π xấp xỉ 3,14 để tính chu vi.', 'Đường kính là 10 cm. Dùng 3,14 thay cho π, chu vi xấp xỉ 10 × 3,14 = 31,4 cm.'],
         'applications': {
             'math': [
                 'Suy ngược từ Chu vi & Diện tích: Tìm đường kính d = C : 3,14, tìm bán kính r = C : 6,28, hoặc tìm r × r = S : 3,14 rồi nhẩm số nhân với chính nó.',
@@ -427,7 +427,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Để tính thể tích hộp chữ nhật, hãy tìm số khối trong một lớp rồi nhân với số lớp. Các kích thước phải cùng đơn vị.',
         'imageWhy': 'Đáy hộp có chiều dài a và chiều rộng b nên một lớp có a × b khối đơn vị nếu a, b là các số nguyên. Chiều cao c cho biết số lớp.',
-        'check': ['Hộp dài 4 cm, rộng 3 cm và cao 2 cm có thể tích bao nhiêu?', 'Một lớp có 4 × 3 = 12 khối cạnh 1 cm. Hai lớp có 24 khối nên thể tích là 24 cm³.'],
+        'check': ['Một hình hộp chữ nhật dài 4 cm, rộng 3 cm và cao 2 cm. Thể tích của hình hộp bằng bao nhiêu?', 'Một lớp có 4 × 3 = 12 khối cạnh 1 cm. Hai lớp có 24 khối nên thể tích là 24 cm³.'],
         'applications': {
             'math': [
                 'Bài toán vỏ hộp & Quét sơn: Phân biệt 4 mặt (Sxq), 5 mặt (hộp/bể cá không nắp, tường + trần nhà) và 6 mặt (Stp) sau khi đổi về cùng đơn vị.',
@@ -503,7 +503,7 @@ GRADE5_OVERVIEWS = {
         'pilotLayout': True,
         'coreIdea': 'Đọc đơn vị và tên của từng cột trước khi so sánh. Với kết quả ngẫu nhiên, em cần biết thêm cách chọn thì mới tính được khả năng xảy ra.',
         'imageWhy': 'Bốn tổ đọc lần lượt 12, 18, 15 và 10 quyển. Tổ 2 đọc nhiều nhất. Tổng số sách là 12 + 18 + 15 + 10 = 55 quyển.',
-        'check': ['Chọn đều một trong bốn tổ. Có bao nhiêu tổ đọc hơn 14 quyển?', 'Tổ 2 và tổ 3 đọc hơn 14 quyển. Có 2 trong 4 tổ thỏa điều kiện.'],
+        'check': ['Bốn tổ lần lượt đọc được 12, 18, 15 và 10 quyển sách. Có bao nhiêu tổ đọc hơn 14 quyển? Đó là những tổ nào?', 'Tổ 2 và tổ 3 đọc hơn 14 quyển. Có 2 trong 4 tổ thỏa điều kiện.'],
         'applications': {
             'math': [
                 'Đọc mọi dạng biểu đồ: Biểu đồ tranh (nhớ nhân chú giải!), biểu đồ cột, bảng số liệu (tìm tổng, trung bình cộng, nhóm thiếu) và biểu đồ hình quạt tròn (%).',

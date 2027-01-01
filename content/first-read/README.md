@@ -35,9 +35,19 @@ Phần mở đầu hiện tại cho sẵn một lần bốc được 3 đỏ, 3 
 - Khi đổi sang 9 thẻ, Mai nêu đúng các thẻ đã lấy nhưng giải thích mâu thuẫn. Ở bộ 6 thẻ, Nam chưa trả lời hết. Khi không có đôi nào, Nam nói chưa hiểu câu hỏi dù để trống mục báo vướng. Ba lượt này cần kiểm tra tiếp.
 - `python content/first-read/check_cards.py` kiểm tra từng sơ đồ, mọi cách lấy đúng một thẻ mỗi hàng và mọi khả năng lấy thêm một thẻ. Việc đánh giá lời kể là bước riêng.
 
+## Thử từng bước với khay trứng, bi và thẻ
+
+`practice.json` giữ nguyên 19 cặp lời kể được chọn từ các lượt 21–25, gồm cả câu trả lời sai. Mỗi lượt có đề bằng chữ trong `text`. Với `stage0` và `stage1`, từng bạn chỉ được xem lại phần tự xếp thẻ của chính mình. Đây là các bài thử nhỏ trong quá trình biên tập. Thao tác trên giao diện được kiểm tra riêng bằng `qa_visual_reading.py`.
+
+- `tray0` đến `tray2` và `left0` đến `left2` kiểm tra hai việc khác nhau. Cả hai đếm đúng số ô trống rồi tính đúng số trứng còn trên bàn sau khi chuyển. Ba khay cần thêm lần lượt 1, 3 và 2 quả. Trên bàn còn 4, 3 và 2 quả.
+- `groups0`, `groups1` và `prime` cho thấy cả hai nhận ra 12 ô không đủ cho 13 tên nếu mỗi ô chỉ ghi một tên. Cả hai cũng loại 4 khỏi nhóm số nguyên tố vì 4 có ba ước dương.
+- `before0`, `color00`, `color01` và `total0` tách việc đếm 6 viên, thử từng màu và đếm tổng sau khi bốc đúng một viên. Hai bạn đều làm được từng bước. Khi câu `both0` bỏ số bi ban đầu, Mai lại cho rằng đã có đủ 4 viên từ trước. Ở `both1`, Nam tự thay đổi số bi ban đầu. Chưa có đủ bằng chứng rằng các em tự khái quát được.
+- `cards4` cho thấy Nam ghép đúng nhưng viết ngược phép trừ. Ở `stage0`, cả hai lẫn giữa những thẻ còn trên bàn và những thẻ đã cầm. Trong `stage1`, Nam lấy cả hai thẻ ở một hàng dù đề yêu cầu lấy một thẻ. Cần thử tiếp bước này.
+- `example0` có hai đáp số đúng là ô 7. Mai viết thêm phép cộng số màu với số hình, còn Nam tự sửa màu ô thứ 3. Cần kiểm tra lý do và thử lại với số màu, số hình khác.
+
 ## Phạm vi kiểm tra ngày 01/01/2027
 
-`qa_first_read.py` thu 15.784 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Phần ví dụ và lời giải được giữ trong 1.474 khối riêng. Trong đó 510 khối có đề đứng trước dòng bước 1 theo điều kiện tách của chương trình. Các khối không có ranh giới rõ được giữ riêng. Không dùng lời giải để tạo lượt tự làm.
+`qa_first_read.py` thu 15.802 mục ở mỗi chiều rộng 390 và 1.280 px. Hai bản khớp nhau. Các trạng thái khay trứng trước và sau khi chuyển, hai khả năng bốc bi và sáu bộ thẻ được lưu riêng. Có 283 phần mở đầu gồm 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 kỹ năng tư duy. Trong 1.474 khối ví dụ và lời giải, chương trình tách được 548 đề theo ranh giới câu hỏi hoặc bước giải đầu tiên. Các khối chưa tách rõ được giữ riêng để rà lại. 2.875 đoạn giải thích được đưa vào lượt đọc sau khi tự thử.
 
 `first_read_questions.mjs` ghi 617.617 lượt xuất hiện trong ngân hàng, đề thi, truyện và nhiệm vụ, tương ứng 20.751 đầu vào khác nhau. Hình được mô tả bằng nhãn và chữ trên hình. Câu nghe hiểu được mô phỏng bằng lời thoại. Bản đọc độc lập bỏ các đoạn phát âm đáp án ở câu điền từ và từ vựng. Khi nội dung này thay đổi, phải tạo lại mã nhận diện đầu vào cho từng hồ sơ.
 

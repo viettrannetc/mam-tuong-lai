@@ -45,7 +45,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="52" y="360" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#2f664b">Mẹo: Vạch gạch đứng ngăn từng nhóm giống hệt nhau rồi mới đếm.</text>'
   ),
   imageWhy: 'Chỉ vào hình tròn đỏ rồi đến tam giác xanh. Hai hình này lặp lại. Hết hai nhóm là hết bốn hình.',
-  check: ['Hình thứ sáu là hình gì?', 'Hình thứ năm là tròn đỏ. Hình tiếp theo trong cùng nhóm là tam giác xanh.'],
+  check: ['Đặt một hình tròn đỏ, rồi một hình tam giác xanh. Cứ lặp lại hai hình ấy theo đúng thứ tự. Hình thứ sáu là hình gì, màu gì?', 'Hình thứ năm là tròn đỏ. Hình tiếp theo trong cùng nhóm là tam giác xanh.'],
   applications: {
    math: [
     'Nhận diện quy luật màu sắc, hình dạng, nhịp số ở Toán lớp 1–2.',
@@ -149,7 +149,7 @@ export const REASONING_RICH_OTHER = {
   applications: {
    math: [
     'Giải nhanh các phép tính điền số còn thiếu dạng 5 + ? = 7 hoặc ? + 4 = 9.',
-    'Xây dựng mô hình sơ đồ “Tách – Gộp” (Part–Whole), nền tảng cốt lõi của Toán Tiểu học.',
+    'Em có 7 viên sỏi. Em cầm 3 viên bên tay trái và 4 viên bên tay phải. Xòe cả hai bàn tay, em vẫn có đủ 7 viên.',
    ],
    realWorld: [
     'Kiểm đếm đồ dùng học tập: biết hộp có 12 bút màu, thấy 9 bút trên bàn → còn 3 bút chưa cất.',
@@ -239,7 +239,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="52" y="366" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a4a12">⚠ Nhớ đảo CẢ THỨ TỰ (làm việc cuối trước) LẪN PHÉP TÍNH (+ thành −, − thành +)!</text>'
   ),
   imageWhy: 'Bắt đầu ở 12, đi theo mũi tên ngược. Bớt 2 còn 10. Thêm lại 5 được 15. Đi xuôi từ 15 để kiểm tra.',
-  check: ['Tại sao em bớt 2 trước?', 'Lần cuối bạn đã thêm 2 để được 12. Bớt 2 đưa em về đúng lúc trước khi thêm.'],
+  check: ['Lan cho đi 5 viên bi rồi nhận thêm 2 viên. Lúc này Lan có 12 viên. Muốn tìm số bi lúc đầu, vì sao em bớt 2 viên trước?', 'Lần cuối bạn đã thêm 2 để được 12. Bớt 2 đưa em về đúng lúc trước khi thêm.'],
   applications: {
    math: [
     'Giải nhanh các bài toán tìm x (số hạng chưa biết, số bị trừ chưa biết) ở Toán lớp 2–3.',
@@ -341,7 +341,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="478" y="356" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Tổng cộng: 1 + 2 + 2 = 5 cặp ✓</text>'
   ),
   imageWhy: 'Từ áo đỏ có hai đường, mỗi đường dẫn tới một chiếc quần. Áo xanh cũng ghép được hai bộ. Tất cả có 2 + 2 = 4 bộ.',
-  check: ['Có thêm một chiếc áo vàng thì thêm được mấy bộ?', 'Áo vàng ghép với quần đen hoặc quần trắng. Có thêm 2 bộ, tất cả là 6 bộ.'],
+  check: ['Em có 1 quần đen và 1 quần trắng. Mỗi bộ gồm 1 áo và 1 quần. Nếu có thêm 1 áo vàng, em ghép thêm được mấy bộ khác nhau?', 'Áo vàng với quần đen là một bộ. Áo vàng với quần trắng là một bộ nữa. Em có thêm 2 bộ.'],
   applications: {
    math: [
     'Bước khởi đầu trực quan của Quy tắc nhân và Quy tắc cộng trong Tổ hợp.',
@@ -449,7 +449,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="346" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">Tách mảng: 5 + 5 + 3 + 3 = 16 ô ✓</text>'
   ),
   imageWhy: 'Nhìn khung có 3 hàng, mỗi hàng 4 ô. Khung đầy có 12 ô. Hai dấu gạch chéo chỉ 2 ô bị bỏ đi nên còn 10 ô.',
-  check: ['Nếu khung này chỉ thiếu một ô thì còn mấy ô?', 'Vẫn có 12 chỗ. Bớt 1 ô thì còn 12 − 1 = 11 ô.'],
+  check: ['Một khung có 3 hàng, mỗi hàng có 4 ô. Nếu bỏ đi 1 ô thì khung còn mấy ô?', 'Vẫn có 12 chỗ. Bớt 1 ô thì còn 12 − 1 = 11 ô.'],
   applications: {
    math: [
     'Tính diện tích hình chữ L, hình chữ U, hình có lỗ trống ở Toán lớp 3–5.',
@@ -551,10 +551,10 @@ export const REASONING_RICH_OTHER = {
    '<text x="466" y="348" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#7c4d14">Tổng kết: đúng 2 cặp (1,4) &amp; (2,3)</text>'
   ),
   imageWhy: 'Mỗi dòng dùng đúng 3 đồng. Hai đồng loại 2 điểm và một đồng loại 1 điểm cho 2 + 2 + 1 = 5 điểm.',
-  check: ['Ba đồng loại 2 điểm có được không?', 'Ba đồng đủ về số lượng nhưng cho 6 điểm, nhiều hơn 5 điểm nên phải loại.'],
+  check: ['Em cần dùng đúng 3 đồng để được 5 điểm. Dùng 3 đồng, mỗi đồng 2 điểm, có được không? Vì sao?', 'Ba đồng đủ về số lượng nhưng cho 6 điểm, nhiều hơn 5 điểm nên phải loại.'],
   applications: {
    math: [
-    'Nền tảng cho kỹ thuật “Liệt kê có hệ thống” (Systematic Listing) để tránh đếm hai lần hoặc bỏ sót một trường hợp.',
+    'Có thẻ 1, 2, 3. Ghép hai thẻ khác nhau được tổng bằng 4 thì chỉ có đôi 1 và 3. Đổi chỗ thành 3 và 1 vẫn là đôi cũ.',
     'Giải các bài tìm số thỏa nhiều điều kiện đồng thời (chẵn/lẻ, chia hết, lớn hơn/nhỏ hơn).',
    ],
    realWorld: [
@@ -646,11 +646,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="52" y="354" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#9a4a12">⚠ 16 cái là 2/3 (phần CÒN LẠI), KHÔNG phải 1/3!</text>'
   ),
   imageWhy: 'Từ 15, cộng trả 3 được 18. Vì đã gấp đôi nên chia 18 cho 2 được 9. Thử lại bằng 9 × 2 − 3 = 15.',
-  check: ['Vì sao không chia 15 cho 2 ngay?', 'Số bị bớt 3 mới là số đã gấp đôi. Phải tìm lại số đó trước, tức 15 + 3 = 18.'],
+  check: ['An nghĩ một số, gấp đôi số ấy rồi bớt 3 thì được 15. Khi tìm lại số ban đầu, vì sao em chưa thể lấy ngay 15 chia cho 2?', 'Số bị bớt 3 mới là số đã gấp đôi. Phải tìm lại số đó trước, tức 15 + 3 = 18.'],
   applications: {
    math: [
     'Giải nhanh các bài toán tìm số, bài toán phân số nhiều bước và bài toán chuyển động tiến–lùi trên trục số.',
-    'Giúp em nhận ra những phép tính có thể làm nhẩm trong đề thi Ams, Archimedes, IMAS và vòng Tăng tốc Olympia.',
+    'Tính nhẩm 25 × 16 bằng cách tách 16 thành 4 × 4. Lấy 25 × 4 được 100 rồi nhân tiếp với 4, được 400.',
    ],
    realWorld: [
     'Kiểm kê tồn kho cuối ngày để đối chiếu số hàng nhập đầu ngày tại cửa hàng.',
@@ -748,7 +748,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="426" y="366" font-family="Arial,sans-serif" font-size="13.5" font-weight="700" fill="#9a4a12">Mẹo: Ghép k vuông 1 hàng → bao ngoài = 2k + 2 cạnh!</text>'
   ),
   imageWhy: 'Hai hình vuông cạnh 3 cm ghép thành hình chữ nhật dài 6 cm, rộng 3 cm. Đi một vòng bên ngoài được 6 + 3 + 6 + 3 = 18 cm.',
-  check: ['Vì sao cộng hai chu vi lại thừa 6 cm?', 'Mỗi hình đã tính cạnh ghép dài 3 cm một lần. Khi ghép, cả hai đoạn đó đều nằm bên trong. Ta bỏ 3 + 3 = 6 cm.'],
+  check: ['Hai hình vuông cạnh 3 cm ghép sát nhau, chung trọn một cạnh. Vì sao cộng chu vi của hai hình vuông lại dài hơn đường bao của hình ghép 6 cm?', 'Mỗi hình đã tính cạnh ghép dài 3 cm một lần. Khi ghép, cả hai đoạn đó đều nằm bên trong. Ta bỏ 3 + 3 = 6 cm.'],
   applications: {
    math: [
     'Giải nhanh các bài ghép hình vuông, cắt hình chữ nhật thành nhiều hình vuông bằng nhau ở Toán lớp 4–5.',
@@ -853,7 +853,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="366" y="350" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#244d3e">Tổng 5 tam giác: 3 + 8 = 11 que ✓</text>'
   ),
   imageWhy: 'Hình vuông đầu dùng 4 que. Hình vuông tiếp theo dùng chung một cạnh với hình trước nên chỉ cần 3 que mới.',
-  check: ['Xếp ba hình vuông liền nhau thành một hàng cần mấy que?', 'Có hai lần nối thêm. Vậy cần 4 + 3 + 3 = 10 que.'],
+  check: ['Em dùng que tính xếp 3 hình vuông liền nhau thành một hàng. Mỗi cạnh dùng 1 que. Hai hình kề nhau dùng chung 1 que. Em cần tất cả mấy que?', 'Có hai lần nối thêm. Vậy cần 4 + 3 + 3 = 10 que.'],
   applications: {
    math: [
     'Tìm công thức tổng quát của dãy hình trực quan (Visual Patterns) và dãy số cách đều.',
@@ -948,10 +948,10 @@ export const REASONING_RICH_OTHER = {
    '<text x="476" y="348" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#7c4d14">Tổng cộng: 3 + 3 = 6 số ✓</text>'
   ),
   imageWhy: 'Với 2, 4, 6 và hai chữ số khác nhau, hàng chục là 2 thì chỉ ghép được 24 và 26. Làm tương tự khi hàng chục là 4 hoặc 6.',
-  check: ['Vì sao không có số 22 trong nhóm đầu?', '22 dùng chữ số 2 hai lần. Đề yêu cầu hai chữ số khác nhau.'],
+  check: ['Dùng các chữ số 2, 4, 6 để viết số có hai chữ số khác nhau. Vì sao em không được viết 22?', '22 dùng chữ số 2 hai lần. Đề yêu cầu hai chữ số khác nhau.'],
   applications: {
    math: [
-    'Nền tảng cốt lõi của Toán Tổ hợp lớp 4–5 (lập số, chọn cặp, đếm đường đi).',
+    'Từ ba thẻ 2, 4, 6, lập số có hai chữ số khác nhau. Viết hết các số bắt đầu bằng 2 rồi chuyển sang 4 và cuối cùng là 6.',
     'Chìa khóa xử lý các câu đếm nhanh không sót trong kỳ thi Kangaroo, TIMO và Olympia.',
    ],
    realWorld: [
@@ -1051,7 +1051,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="700" y="330" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4436">6</text>'
   ),
   imageWhy: 'Giữa 10 và 20, chỉ có 12 và 16 chia hết cho 4. Kiểm tra tiếp phép chia cho 3 thì còn 12.',
-  check: ['Vì sao em gạch số 16?', '16 chia cho 3 được 5 và dư 1. Đề yêu cầu chia hết cho cả 3 và 4.'],
+  check: ['Tìm một số lớn hơn 10, bé hơn 20, chia hết cho cả 3 và 4. Vì sao em loại 16 dù số đó chia hết cho 4?', '16 chia cho 3 được 5 và dư 1. Đề yêu cầu chia hết cho cả 3 và 4.'],
   applications: {
    math: [
     'Giải các bài tìm số theo tính chất chia hết, bài xếp thứ tự và bài suy luận logic lớp 4–5.',
@@ -1148,11 +1148,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="424" y="362" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#2f664b">Thử xuôi: 28→(−14−2)=12→(−6−1)=5 ✓</text>'
   ),
   imageWhy: 'Cuối cùng còn 5 thẻ. Cộng trả 1 rồi gấp đôi được 12 thẻ trước lần cho thứ hai. Cộng trả 2 rồi gấp đôi được 28 thẻ ban đầu.',
-  check: ['Kiểm tra 28 thẻ bằng cách đi xuôi thế nào?', 'Lần đầu Minh cho 14 + 2 = 16 thẻ, còn 12. Lần sau cho 6 + 1 = 7 thẻ, còn đúng 5.'],
+  check: ['Minh có 28 thẻ. Lần đầu Minh cho đi một nửa số thẻ và thêm 2 thẻ. Lần sau Minh cho đi một nửa số còn lại và thêm 1 thẻ. Minh còn mấy thẻ sau mỗi lần cho?', 'Lần đầu Minh cho 14 + 2 = 16 thẻ, còn 12. Lần sau cho 6 + 1 = 7 thẻ, còn đúng 5.'],
   applications: {
    math: [
     'Tủ bài trọng tâm trong đề thi vào lớp 6 Ams, Archimedes, Ngôi Sao, Cầu Giấy và Lương Thế Vinh.',
-    'Giúp em giải bằng sơ đồ thay cho phương trình ở cả Toán lớp 4–5 lẫn thi Olympia.',
+    'Lan cho bạn một nửa số kẹo rồi cho thêm 2 cái, còn 5 cái. Trước khi cho thêm, Lan còn 7 cái. Vậy lúc đầu Lan có 14 cái.',
    ],
    realWorld: [
     'Truy ngược số lượng hàng hóa, nguyên liệu hoặc ngân sách qua nhiều đợt phân bổ nối tiếp.',
@@ -1248,7 +1248,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="488" y="358" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#7c4d14">Tổng cộng: đúng 3 cách đổi ✓</text>'
   ),
   imageWhy: 'Với các thẻ 0, 2, 5, 7, nếu tận cùng bằng 0 thì hàng chục có 3 cách chọn. Nếu tận cùng bằng 2 thì chỉ còn 5 hoặc 7 làm hàng chục.',
-  check: ['Tại sao không đếm 02 cùng với 52 và 72?', '02 có giá trị bằng 2. Đó là số có một chữ số nên không thỏa đề.'],
+  check: ['Dùng hai thẻ khác nhau trong bộ 0, 2, 5, 7 để lập số có hai chữ số. Vì sao em đếm 52 và 72 mà không đếm 02?', '02 có giá trị bằng 2. Đó là số có một chữ số nên không thỏa đề.'],
   applications: {
    math: [
     'Giải trọn vẹn các câu tổ hợp đếm số có chữ số 0, đếm số chia hết cho 2/5, và bài đổi tiền trong đề Ams & Archimedes.',
@@ -1360,11 +1360,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="562" y="344" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#f7efdd">y = 12 + 5x ⚠</text>'
   ),
   imageWhy: 'Gạo có giá 15 nghìn đồng mỗi ki-lô-gam. Cả 45 : 3 và 90 : 6 đều bằng 15. Khi có thêm phí giao hàng cố định, thương giữa tổng tiền và số ki-lô-gam sẽ thay đổi.',
-  check: ['Nếu phí giao mỗi đơn là 10 nghìn, mua gấp đôi từ 3 kg lên 6 kg có làm tổng tiền gấp đôi không?', 'Tiền tính theo nghìn đồng là 45 + 10 = 55 và 90 + 10 = 100. Vì 100 khác 2 × 55 nên tổng tiền không tỉ lệ thuận với khối lượng.'],
+  check: ['Giá mỗi ki-lô-gam gạo giữ nguyên. Mỗi đơn hàng tính thêm 10 000 đồng giao hàng. So với đơn 3 kg, đơn 6 kg có tổng tiền cả phí giao hàng gấp đôi không?', 'Tiền tính theo nghìn đồng là 45 + 10 = 55 và 90 + 10 = 100. Vì 100 khác 2 × 55 nên tổng tiền không tỉ lệ thuận với khối lượng.'],
   applications: {
    math: [
     'Giải nhanh các bài đại lượng tỉ lệ thuận, tỉ lệ nghịch, năng suất công việc và chuyển động Toán 7–9.',
-    'Nền tảng phân biệt hàm tuyến tính y = kx và hàm bậc nhất y = ax + b (b ≠ 0) cho thi vào lớp 10.',
+    'Mỗi cân gạo giá 15 000 đồng, phí giao một đơn là 10 000 đồng. Mua 2 kg hết 40 000 đồng. Mua 4 kg hết 70 000 đồng vì phí giao chỉ tính một lần.',
    ],
    realWorld: [
     'So sánh gói cước giao hàng, cước taxi (có giá mở cửa) hay gói tập gym (có phí đăng ký ban đầu).',
@@ -1458,7 +1458,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">Nhóm 8đ đông hơn (3 &gt; 2) nên TB kéo về phía 8!</text>'
   ),
   imageWhy: 'Năm lượt chạy trung bình 8 phút nên tổng là 40 phút. Bốn lượt đầu mất 31 phút. Lượt cuối mất 40 − 31 = 9 phút.',
-  check: ['Vì sao không lấy 8 trừ 31?', '8 là số phút trung bình một lượt, còn 31 là tổng bốn lượt. Phải lấy tổng cả năm lượt trừ tổng bốn lượt.'],
+  check: ['Năm lượt chạy mất trung bình 8 phút mỗi lượt. Bốn lượt đầu mất tổng cộng 31 phút. Để tìm thời gian lượt cuối, vì sao em không lấy 8 trừ 31?', '8 là số phút trung bình một lượt, còn 31 là tổng bốn lượt. Phải lấy tổng cả năm lượt trừ tổng bốn lượt.'],
   applications: {
    math: [
     'Giải nhanh các bài toán thống kê, điểm trung bình có hệ số, trung bình cộng khi thêm/bớt phần tử ở Toán 7–9.',
@@ -1560,7 +1560,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="350" font-family="Arial,sans-serif" font-size="13.5" fill="#2f664b">• Đi &gt; 6 km → Gói A rẻ hơn (đơn giá/km thấp)</text>'
   ),
   imageWhy: 'Ba túi như nhau và 2 viên lẻ có tất cả 17 viên. Bớt 2 viên lẻ còn 15 viên. Chia đều cho 3 túi, mỗi túi có 5 viên.',
-  check: ['Nếu mỗi túi có 6 viên thì có khớp đề không?', 'Thay 6 vào được 3 × 6 + 2 = 20, lớn hơn 17. Vậy 6 không phù hợp.'],
+  check: ['Ba túi có số bi bằng nhau. Tính cả 2 viên bi nằm ngoài túi thì có tất cả 17 viên. An bảo mỗi túi có 6 viên. Em kiểm tra lời An thế nào?', 'Thay 6 vào được 3 × 6 + 2 = 20, lớn hơn 17. Vậy 6 không phù hợp.'],
   applications: {
    math: [
     'Giải toàn bộ các dạng bài toán có lời văn (chuyển động, năng suất, phần trăm, tài chính) ở Toán 8–9 và thi vào 10.',
@@ -1661,7 +1661,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="348" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">(Kiểm tra: x = 0 thuộc miền x nguyên không âm!)</text>'
   ),
   imageWhy: 'Khi x dương, hình vuông cạnh x + 1 có thêm hai dải diện tích x và một ô diện tích 1 so với hình cạnh x. Hiệu là 2x + 1, luôn dương khi x dương.',
-  check: ['Nếu bỏ điều kiện x dương, kết luận có luôn đúng không?', 'Thử x = −1. Khi đó (x + 1)² = 0 còn x² = 1, nên thứ tự đã đảo.'],
+  check: ['Với x dương, ta có (x + 1)² > x². Nếu x được phép là số âm, bất đẳng thức này còn đúng với mọi x không? Em thử tìm một ví dụ.', 'Thử x = −1. Khi đó (x + 1)² = 0 còn x² = 1, nên thứ tự đã đảo.'],
   applications: {
    math: [
     'Chứng minh bất đẳng thức cơ bản (a² + b² ≥ 2ab vì a² + b² − 2ab = (a − b)² ≥ 0) và tìm GTNN/GTLN lớp 8–9.',
@@ -1759,11 +1759,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="350" font-family="Arial,sans-serif" font-size="13" fill="#8a3f15">Cẩn thận: Hỏi số CŨ (36) chứ không phải 63!</text>'
   ),
   imageWhy: 'Gọi x và y là số vé giá 20 và 30 nghìn đồng. Nếu cả 10 vé đều giá 20 nghìn thì hết 200 nghìn. Phần chênh 40 nghìn ứng với 4 vé đắt hơn, nên có 6 vé giá thấp.',
-  check: ['Năm vé mỗi loại có được không?', 'Đủ 10 vé nhưng tổng tiền là 5 × 20 + 5 × 30 = 250 nghìn đồng, khác 240 nghìn đồng.'],
+  check: ['Mua 10 vé hết 240 000 đồng. Có hai loại vé giá 20 000 đồng và 30 000 đồng. Có thể đã mua 5 vé mỗi loại không? Vì sao?', 'Đủ 10 vé nhưng tổng tiền là 5 × 20 + 5 × 30 = 250 nghìn đồng, khác 240 nghìn đồng.'],
   applications: {
    math: [
     'Giải toàn bộ các bài toán thực tế lập hệ phương trình (hỗn hợp, vé, số có 2 chữ số, năng suất chung–riêng) trong đề thi vào lớp 10.',
-    'Nền tảng hình học giải tích (tìm giao điểm hai đường thẳng) và đại số tuyến tính ở bậc THPT.',
+    'Khi giải bài mua vé, em thay cặp số tìm được vào cả hai điều kiện. Chẳng hạn 6 vé giá 20 nghìn và 4 vé giá 30 nghìn vừa đủ 10 vé và 240 nghìn đồng.',
    ],
    realWorld: [
     'Phân bổ ngân sách mua hai loại hàng hoặc phối trộn hai dung dịch có nồng độ khác nhau để đạt đúng nồng độ mục tiêu.',
@@ -1857,7 +1857,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="346" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7c4d14">Kết luận: Chỉ có ĐÚNG 1 nghiệm thực!</text>'
   ),
   imageWhy: 'Trong √x = x − 2, vế trái không âm nên x ≥ 2. Bình phương cho hai giá trị cần xét là 1 và 4. Chỉ 4 thỏa điều kiện và √4 = 4 − 2.',
-  check: ['Thay x = 1 vào phương trình ban đầu thì thấy gì?', 'Vế trái bằng 1 và vế phải bằng −1. Hai bình phương bằng nhau nhưng chính hai vế lại khác nhau.'],
+  check: ['Thay x = 1 vào từng vế của phương trình √x = x − 2. Hai vế có bằng nhau không? Vì sao nghiệm của phương trình sau khi bình phương có thể bị loại?', 'Vế trái bằng 1 và vế phải bằng −1. Hai bình phương bằng nhau nhưng chính hai vế lại khác nhau.'],
   applications: {
    math: [
     'Giải chính xác phương trình chứa căn thức (√A = B), phương trình chứa ẩn ở mẫu và câu rút gọn biểu thức thi vào lớp 10.',
@@ -1962,7 +1962,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="13" fill="#466357">(Đếm trực tiếp được 12 + 18 + 4 = 34.)</text>'
   ),
   imageWhy: 'Một dãy bốn vị trí, mỗi vị trí điền 0 hoặc 1, có 2⁴ = 16 cách. Chỉ dãy 1111 không có số 0. Vậy có 15 dãy chứa ít nhất một số 0.',
-  check: ['Nếu đổi thành “đúng một số 0” thì còn bao nhiêu dãy?', 'Chọn một trong bốn vị trí để đặt 0. Các vị trí khác buộc là 1, nên có 4 dãy.'],
+  check: ['Viết dãy gồm 4 chữ số, mỗi chữ số là 0 hoặc 1. Dãy có thể bắt đầu bằng 0. Có bao nhiêu dãy chứa đúng một chữ số 0?', 'Chọn một trong bốn vị trí để đặt 0. Các vị trí khác buộc là 1, nên có 4 dãy.'],
   applications: {
    math: [
     'Xử lý gọn gàng các bài đếm và xác suất có cụm từ “ít nhất một”, “không có hai… đứng cạnh nhau”, “có đủ cả hai màu” ở Toán 10–11.',
@@ -2068,7 +2068,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="352" font-family="Arial,sans-serif" font-size="15.5" font-weight="700" fill="#244d3e">→ S_max = 50 m² (kích thước 5 m × 10 m) ✓</text>'
   ),
   imageWhy: 'Đồ thị y = (x − 5)² có đỉnh tại x = 5, ngoài đoạn từ 0 đến 3. Trong đoạn này, 3 gần 5 nhất nên cho giá trị nhỏ nhất là (3 − 5)² = 4.',
-  check: ['Nếu đổi đoạn thành [0, 6] thì kết quả thay đổi thế nào?', 'Lúc này 5 nằm trong đoạn. Bình phương nhỏ nhất bằng 0 khi x = 5.'],
+  check: ['Với x thuộc đoạn [0, 6], giá trị nhỏ nhất của (x − 5)² là bao nhiêu? Giá trị đó đạt được khi x bằng bao nhiêu?', 'Lúc này 5 nằm trong đoạn. Bình phương nhỏ nhất bằng 0 khi x = 5.'],
   applications: {
    math: [
     'Tìm GTLN, GTNN của hàm số bậc hai trên đoạn [p, q] và giải các bài toán tối ưu hình học–kinh tế lớp 10.',
@@ -2176,11 +2176,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="562" y="336" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">tăng thêm 10% ở T2 (+1 cây)!</text>'
   ),
   imageWhy: 'Từ 7 đến 10, 13, 16, mỗi lần tăng 3. Đi từ số hạng đầu đến số hạng thứ tư chỉ cần 3 lần cộng.',
-  check: ['Theo quy luật cộng 3, số hạng thứ năm là bao nhiêu?', 'Có 4 bước từ vị trí 1 tới vị trí 5. Kết quả là 7 + 4 × 3 = 19.'],
+  check: ['Số hạng thứ nhất là 7. Mỗi bước cộng thêm 3. Em cần mấy bước để tới số hạng thứ năm? Số đó là bao nhiêu?', 'Có 4 bước từ vị trí 1 tới vị trí 5. Kết quả là 7 + 4 × 3 = 19.'],
   applications: {
    math: [
     'Giải toàn bộ các bài toán Cấp số cộng, Cấp số nhân, lãi kép và truy hồi thực tế trong đề thi THPT Quốc gia & ĐGNL.',
-    'Nền tảng tư duy vòng lặp, độ phức tạp thuật toán và quy hoạch động (Dynamic Programming) trong Tin học.',
+    'Em viết số hạng đầu tiên vào bảng tính. Ở ô tiếp theo, em lấy ô trước cộng 3. Kéo công thức xuống rồi kiểm tra xem mỗi hai số liên tiếp có chênh nhau đúng 3 không.',
    ],
    realWorld: [
     'Tính lãi suất kép ngân hàng, kế hoạch gửi góp tiết kiệm hàng tháng hoặc trả góp mua nhà/xe.',
@@ -2285,7 +2285,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="514" y="346" font-family="Arial,sans-serif" font-size="12.5" fill="#8a3f15">Đó là “ít nhất 1 máy chạy”, KHÔNG phải “cả 2”!</text>'
   ),
   imageWhy: 'Với hai lượt độc lập, trúng đúng một lần có hai cách. Trúng rồi trượt có xác suất (1/3) × (1/2) = 1/6. Trượt rồi trúng có xác suất (2/3) × (1/2) = 1/3. Tổng là 1/2.',
-  check: ['Vì sao không tính thêm nhánh trúng cả hai lượt?', 'Đề yêu cầu đúng một lần trúng. Nhánh trúng cả hai chỉ được tính thêm nếu đề hỏi ít nhất một lần.'],
+  check: ['Có hai lượt chơi. Đề yêu cầu tính xác suất trúng đúng một lượt. Vì sao em không tính trường hợp trúng cả hai lượt?', 'Đề yêu cầu đúng một lần trúng. Nhánh trúng cả hai chỉ được tính thêm nếu đề hỏi ít nhất một lần.'],
   applications: {
    math: [
     'Luyện quy tắc cộng, quy tắc nhân xác suất và cách phân biệt biến cố độc lập với biến cố xung khắc ở lớp 11–12.',
@@ -2388,11 +2388,11 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="338" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8a3f15">• max = f(4) = 6×4 − 16 = 8  (tại biên!) ✓</text>'
   ),
   imageWhy: 'Cắt hình vuông cạnh x ở mỗi góc tấm bìa cạnh 12. Đáy hộp còn cạnh 12 − 2x nên 0 < x < 6. Trong hai nghiệm của đạo hàm chỉ x = 2 thuộc miền. Thể tích tăng trước 2 rồi giảm sau 2.',
-  check: ['Vì sao x = 6 không tạo được hộp?', 'Khi đó cạnh đáy bằng 12 − 2 × 6 = 0. Hộp không còn đáy có diện tích dương.'],
+  check: ['Cắt ở mỗi góc tấm bìa hình vuông cạnh 12 cm một hình vuông cạnh x cm, rồi gấp các mép lên làm hộp. Vì sao x = 6 không tạo được hộp?', 'Khi đó cạnh đáy bằng 12 − 2 × 6 = 0. Hộp không còn đáy có diện tích dương.'],
   applications: {
    math: [
     'Chinh phục câu Toán thực tế ứng dụng đạo hàm (tối ưu thể tích, chi phí, lợi nhuận, quãng đường ngắn nhất) trong đề Tốt nghiệp THPT & ĐGNL.',
-    'Nền tảng của ngành Tối ưu hóa (Optimization) và Nghiên cứu vận trù ở đại học.',
+    'Cắt mỗi góc của tấm bìa vuông cạnh 12 cm một hình vuông cạnh 2 cm. Gấp bốn mép lên, đáy hộp có cạnh 8 cm. Em tính thể tích bằng 8 × 8 × 2 = 128 cm³.',
    ],
    realWorld: [
     'Thiết kế bao bì, hộp giấy, lon nước ngọt sao cho chứa thể tích lớn nhất với ít nguyên liệu nhất.',
@@ -2495,7 +2495,7 @@ export const REASONING_RICH_OTHER = {
    '<text x="442" y="354" font-family="Arial,sans-serif" font-size="12.5" fill="#8a3f15">B làm ít (20%) nhưng tỉ lệ lỗi gấp 4 → gánh 50% lỗi!</text>'
   ),
   imageWhy: 'Biết vé đã đổi, ta chỉ xét 6 + 4 = 10 vé đã đổi. Có 6 vé mua trực tuyến trong số đó. Nếu chọn ngẫu nhiên đều, xác suất cần tìm là 6/10.',
-  check: ['Nếu biết vé mua trực tuyến và hỏi khả năng đã đổi thì sao?', 'Nhóm được xét lúc này là 60 vé mua trực tuyến. Có 6 vé đã đổi nên xác suất là 6/60 = 1/10.'],
+  check: ['Có 60 vé mua trực tuyến, trong đó 6 vé đã đổi ngày. Có thêm 4 vé mua tại quầy đã đổi ngày. Chọn ngẫu nhiên đều một vé trong nhóm mua trực tuyến. Xác suất vé đó đã đổi ngày là bao nhiêu?', 'Nhóm được xét lúc này là 60 vé mua trực tuyến. Có 6 vé đã đổi nên xác suất là 6/60 = 1/10.'],
   applications: {
    math: [
     'Phân biệt P(A|B) với P(B|A) bằng cách xác định biến cố đã biết ở Chương Xác suất có điều kiện & Công thức Bayes lớp 12 (CT GDPT 2018).',

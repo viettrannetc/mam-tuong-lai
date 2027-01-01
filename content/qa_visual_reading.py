@@ -39,8 +39,75 @@ READ = r'''async ({grade,reader})=>{
   if(['G01T03','G01T04','G01T07','LOG-6-3'].includes(id)){
    if(!checkArt||checkArt.getBoundingClientRect().width>checkArt.parentNode.clientWidth)fail('missing or clipped question picture');
    const count=checkArt.querySelectorAll('circle,ellipse').length;
-   if(count!==({G01T03:9,G01T04:10,G01T07:15,'LOG-6-3':10})[id])fail('wrong number of objects');
-   if(id==='G01T07'&&(checkArt.querySelectorAll('[stroke-dasharray]').length!==1||!ask.includes('còn mấy quả')))fail('tray or question missing');
+   if(count!==({G01T03:9,G01T04:10,G01T07:15,'LOG-6-3':8})[id])fail('wrong number of objects');
+   if(id==='G01T07'&&checkArt.querySelectorAll('[stroke-dasharray]').length!==1)fail('tray missing');
+  }
+  const artCounts={G02T05:['circle',20],G03T07:['circle',12],M19:['rect',12],G05T08:['rect',50],'LOG-6-1':['rect',4],G07T13:['rect',5],G10T13:['rect',6]};
+  if(artCounts[id]){
+   const [shape,count]=artCounts[id];
+   if(!checkArt||checkArt.querySelectorAll(shape).length!==count||checkArt.getBoundingClientRect().width>checkArt.parentNode.clientWidth)fail('bad check drawing');
+  }
+  if(id==='G01T07'){
+   const move=get('[data-egg-move]'),reset=get('[data-egg-reset]'),initial=checkArt.outerHTML;
+   const follow=get('[data-egg-question]');
+   if(!move||move.disabled||!reset.disabled||details.open||!follow||follow.checkVisibility())fail('bad tray at start');
+   for(let i=0;i<2;i++){
+    move.focus();move.click();move.click();
+    const full=get('.figure-check > svg');
+    if(full.querySelectorAll('ellipse').length!==14||full.querySelector('[stroke-dasharray]')||full.querySelectorAll('ellipse[fill="#ffcf60"]').length!==5)fail('egg count');
+    if(!follow.checkVisibility()||!follow.innerText.includes('còn mấy quả')||!move.disabled||reset.disabled||!full.getAttribute('aria-label').includes('bàn có 4 quả')||details.open||document.activeElement!==reset)fail('tray full');
+    reset.click();
+    if(follow.checkVisibility()||get('.figure-check > svg').outerHTML!==initial||move.disabled||!reset.disabled||details.open||document.activeElement!==move)fail('tray reset');
+   }
+   const next=get('[data-egg-next]');
+   for(const [inside,stock] of [[7,6],[8,4],[9,5]]){
+    details.open=true;next.click();
+    if(details.open||follow.checkVisibility()||!text('.figure-check > p').includes(`trong ${inside} ô`))fail('new tray');
+    for(let m=0;m<=10-inside;m++){
+     const current=get('.figure-check > svg'),full=inside+m===10;
+     if(current.querySelectorAll('ellipse').length!==10+stock-m||current.querySelectorAll('[stroke-dasharray]').length!==10-inside-m||move.disabled!==full||follow.checkVisibility()!==full)fail('tray transition');
+     if(!full)move.click();
+    }
+    if(!follow.innerText.includes(`chuyển ${10-inside} quả`)||!details.querySelector('p').textContent.includes(`${stock} − ${10-inside} = ${stock-10+inside}`))fail('wrong tray question or answer');
+    reset.click();
+   }
+   if(get('.figure-check > svg').outerHTML!==initial)fail('tray cycle');
+  }
+  if(id==='LOG-6-3'){
+   const colours=[...guide.querySelectorAll('[data-marble]')];
+   if(reader==='Nam')colours.reverse();
+   const total=get('[data-draw-total]'),resetDraw=get('[data-draw-reset]');
+   if(!total.hidden||!resetDraw.disabled||colours.length!==2)fail('draw initial');
+   for(const [i,b] of [colours[0],colours[0],colours[1]].entries()){
+    b.click();const current=get('.figure-check > svg');
+    if(current.querySelectorAll('circle:not([fill=none])').length!==7||current.querySelectorAll('circle[stroke-dasharray]').length!==1)fail('double draw');
+    if(!text('[data-draw-question]').includes(`1 viên ${b.dataset.marble}`)||total.hidden!==(i<2)||details.open)fail('draw question');
+   }
+   resetDraw.click();
+   if(!total.hidden||text('[data-draw-question]')||get('.figure-check > svg').outerHTML!==checkArt.outerHTML)fail('draw reset');
+   const box=get('.card-practice'), hand=get('.number-hand'), single=get('[data-single]');
+   const end=get('[data-card-end]'), explain=end.querySelector('details');
+   const buttons=()=>[...hand.querySelectorAll('button:enabled')];
+   box.querySelector('summary').click();
+   for(const [size,target,lines] of [[6,6,4],[9,8,6],[8,8,5],[8,9,4],[5,15,5],[7,5,5]]){
+    if(buttons().length!==size||!end.hidden||explain.open||!single.disabled)fail('fresh card set');
+    const one=buttons().at(-1);one.click();one.click();if(!single.disabled)fail('deselect');
+    one.click();buttons().at(-2).click();if(buttons().length!==size)fail('incorrect pair accepted');
+    if(target!==15){single.click();if(buttons().length!==size)fail('incorrect single accepted');}
+    get('[data-clear]').click();
+    let left=size;
+    while(left){
+     const a=buttons()[reader==='Mai'?0:left-1],b=buttons().find(v=>v!==a&&+v.textContent + +a.textContent===target);
+     a.click();if(b)b.click();else single.click();left-=b?2:1;
+     if(buttons().length!==left||end.hidden!==!!left||explain.open)fail('lost card or leaked answer');
+    }
+    if(get('.card-rows').children.length!==lines)fail('wrong number of groups');
+    explain.querySelector('summary').click();
+    if(!explain.innerText.includes(`Có ${lines} hàng`)||!explain.innerText.includes(lines===size?'Hết thẻ':`Với ${lines+1} thẻ`))fail('incorrect guarantee');
+    if(document.documentElement.scrollWidth>innerWidth+2)fail('card overflow');
+    get('[data-card-next]').click();
+   }
+   box.querySelector('summary').click();
   }
   if(!core||!why||!ask||details.open||details.querySelector('p').checkVisibility())fail('question or disclosure '+JSON.stringify({core,why,ask,html:details.outerHTML}));
   const reveal=()=>{details.querySelector('summary').click();if(!details.open)fail('cannot open');return text('.figure-check details p')};

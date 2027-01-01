@@ -1,0 +1,458 @@
+[
+  {
+    "run": 21,
+    "key": "tray0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 9 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 9 = 1\nĐáp số: 1 ô trống\nLý do: Lấy tổng số ô của khay trừ đi số ô đã có trứng để tìm số ô còn trống.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 9 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 9 = 1. Đáp số: 1 ô trống. Lý do: Lấy tổng số ô trừ đi số ô đã có trứng để tìm số ô còn trống.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "tray1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 7 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 7 = 3. Đáp số: 3 ô trống. Lý do: Lấy tổng số ô trừ đi số ô đã có trứng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 7 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 7 = 3. Đáp số: 3 ô trống. Lý do: Lấy tổng số ô trừ đi số ô đã có trứng để tìm số ô còn trống.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "tray2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 8 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 8 = 2. Đáp số: 2 ô trống. Lý do: Lấy tổng số ô trừ đi số ô đã có trứng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Khay có 10 ô. Đã có trứng trong 8 ô. Còn mấy ô trống? Mỗi ô chỉ đựng 1 quả. Em thử lấp đầy khay nhé.",
+        "ke": "10 - 8 = 2. Đáp số: 2 ô trống. Lý do: Lấy tổng số ô trừ đi số ô đã có trứng để tìm số ô còn trống.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "left0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 5 quả trứng. Em vừa chuyển 1 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "5 - 1 = 4. Đáp số: 4 quả. Lý do: Có 5 quả, bớt đi 1 quả nên lấy 5 trừ 1.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 5 quả trứng. Em vừa chuyển 1 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "5 - 1 = 4. Đáp số: 4 quả. Vì ban đầu có 5 quả, lấy đi 1 quả nên số trứng giảm xuống.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "left1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 6 quả trứng. Em vừa chuyển 3 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "6 - 3 = 3. Đáp số: 3 quả. Lý do: Lấy tổng số trứng ban đầu trừ đi số trứng đã chuyển vào khay.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 6 quả trứng. Em vừa chuyển 3 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "6 - 3 = 3. Đáp số: 3 quả. Vì ban đầu có 6 quả, lấy đi 3 quả nên số quả còn lại là 6 trừ 3 bằng 3.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "left2",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 1, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 4 quả trứng. Em vừa chuyển 2 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "4 - 2 = 2. Đáp số: 2 quả. Lý do: Có 4 quả, bớt đi 2 quả nên lấy 4 trừ 2.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 1, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Trên bàn có 4 quả trứng. Em vừa chuyển 2 quả vào khay. Trên bàn còn mấy quả? Em nói phép trừ rồi đếm lại trên hình nhé.",
+        "ke": "4 - 2 = 2. Đáp số: 2 quả. Vì ban đầu có 4 quả, lấy đi 2 quả nên còn lại 2 quả.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "groups0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Lớp có 13 bạn. Em vẽ 12 ô, mỗi ô ghi tên một tháng. Viết tên từng bạn vào ô tháng sinh của bạn ấy. Nếu mỗi ô chỉ được ghi một tên thì có đủ ô không?",
+        "ke": "1. Phép tính: 13 > 12. Đáp số: Không đủ ô. Lý do: Số bạn (13) nhiều hơn số ô (12), nên nếu mỗi ô chỉ ghi một tên thì sẽ thừa ra 1 bạn không có ô.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Lớp có 13 bạn. Em vẽ 12 ô, mỗi ô ghi tên một tháng. Viết tên từng bạn vào ô tháng sinh của bạn ấy. Nếu mỗi ô chỉ được ghi một tên thì có đủ ô không?",
+        "ke": "13 - 12 = 1 (dư 1 bạn). Vì số bạn (13) nhiều hơn số ô (12) nên không đủ ô.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 21,
+    "key": "groups1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Lớp có 13 bạn. Có chắc có hai bạn cùng tháng sinh không? Vì sao?",
+        "ke": "Phép tính: 13 > 12\nĐáp số: Có.\nLý do: Một năm có 12 tháng. Vì số lượng bạn (13) nhiều hơn số tháng trong năm (12), nên theo nguyên lý Dirichlet, chắc chắn phải có ít nhất hai bạn có cùng tháng sinh.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Lớp có 13 bạn. Có chắc có hai bạn cùng tháng sinh không? Vì sao?",
+        "ke": "Câu 1: 13 > 12 nên chắc chắn có ít nhất hai bạn cùng tháng sinh. Phép tính: 13 > 12. Đáp số: Có. Lý do: Một năm chỉ có 12 tháng, nếu có 13 bạn thì theo nguyên lý Dirichlet, phải có ít nhất 2 bạn sinh vào cùng một tháng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 22,
+    "key": "prime",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "An nói “Mọi số nguyên tố đều lẻ”. Chỉ dùng một số nguyên tố để kiểm tra lời An. Số nguyên tố có đúng hai ước dương khác nhau. Em lấy 4 chia lần lượt cho 1, 2, 3 và 4. Ghi mỗi số chia đúng một lần nếu phép chia không dư. Danh sách có mấy số? Em có được dùng 4 không? Vì sao?",
+        "ke": "Câu 1: 4 : 1 = 4 (chia hết), 4 : 2 = 2 (chia hết), 4 : 3 = 1 dư 1 (không chia hết), 4 : 4 = 1 (chia hết). Các số chia đúng là 1, 2, 4. Đáp số: 3 số. Lý do: Vì chỉ những phép chia không dư mới được ghi vào danh sách.\nCâu 2: Không được dùng 4. Đáp số: Không. Lý do: Vì 4 có ba ước dương là 1, 2, 4 nên 4 không phải là số nguyên tố.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "An nói “Mọi số nguyên tố đều lẻ”. Chỉ dùng một số nguyên tố để kiểm tra lời An. Số nguyên tố có đúng hai ước dương khác nhau. Em lấy 4 chia lần lượt cho 1, 2, 3 và 4. Ghi mỗi số chia đúng một lần nếu phép chia không dư. Danh sách có mấy số? Em có được dùng 4 không? Vì sao?",
+        "ke": "1. 4 : 1 = 4 (chia hết) -> Ghi số 1\n2. 4 : 2 = 2 (chia hết) -> Ghi số 2\n3. 4 : 3 = 1 dư 1 (không chia hết)\n4. 4 : 4 = 1 (chia hết) -> Ghi số 4\nDanh sách có các số: 1, 2, 4. Vậy danh sách có 3 số.\nSố nguyên tố dùng để kiểm tra là 2 (vì 2 là số nguyên tố chẵn, chứng minh An sai).\nEm không được dùng 4 vì 4 có ba ước dương là 1, 2, 4, nên 4 không phải là số nguyên tố.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 22,
+    "key": "cards4",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Có 8 thẻ ghi các số từ 1 đến 8, mỗi số đúng một thẻ. Hai thẻ khác nhau ghép thành đôi khi tổng bằng 9. Em xét từ thẻ lớn nhất xuống thẻ nhỏ nhất. Lấy 9 trừ số trên thẻ để tìm bạn ghép. Nếu thiếu bạn ghép hoặc cần hai bản của cùng một thẻ thì xếp thẻ đó đứng riêng. Mỗi thẻ chỉ xếp một lần. Hãy ghi các thẻ đứng riêng và các đôi. Đếm lại để chắc chắn không thiếu thẻ nào.",
+        "ke": "Thẻ 8: 9 - 8 = 1 (Có thẻ 1). Cặp (8, 1)\nThẻ 7: 9 - 7 = 2 (Có thẻ 2). Cặp (7, 2)\nThẻ 6: 9 - 6 = 3 (Có thẻ 3). Cặp (6, 3)\nThẻ 5: 9 - 5 = 4 (Có thẻ 4). Cặp (5, 4)\nCác đôi: (8, 1), (7, 2), (6, 3), (5, 4)\nThẻ đứng riêng: Không có\nKiểm tra: Có 8 thẻ, đã dùng hết 8 thẻ.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Có 8 thẻ ghi các số từ 1 đến 8, mỗi số đúng một thẻ. Hai thẻ khác nhau ghép thành đôi khi tổng bằng 9. Em xét từ thẻ lớn nhất xuống thẻ nhỏ nhất. Lấy 9 trừ số trên thẻ để tìm bạn ghép. Nếu thiếu bạn ghép hoặc cần hai bản của cùng một thẻ thì xếp thẻ đó đứng riêng. Mỗi thẻ chỉ xếp một lần. Hãy ghi các thẻ đứng riêng và các đôi. Đếm lại để chắc chắn không thiếu thẻ nào.",
+        "ke": "1. 8 - 9 = 1. Có thẻ 1. Cặp (8, 1). Đáp số: (8, 1)\n2. 7 - 9 = 2. Có thẻ 2. Cặp (7, 2). Đáp số: (7, 2)\n3. 6 - 9 = 3. Có thẻ 3. Cặp (6, 3). Đáp số: (6, 3)\n4. 5 - 9 = 4. Có thẻ 4. Cặp (5, 4). Đáp số: (5, 4)\n5. Đếm lại: 8, 7, 6, 5, 4, 3, 2, 1 đều đã có cặp. Không có thẻ nào đứng riêng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 23,
+    "key": "example0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Ví dụ: Em in từ ô 1, mỗi ô một hình. Màu lần lượt là đỏ, xanh dương rồi lặp lại. Hình lần lượt là ngôi sao, hình tròn, tam giác rồi lặp lại. Ô 1 là ngôi sao đỏ. Sau ô 1, ô đầu tiên có ngôi sao đỏ là ô số mấy?",
+        "ke": "Câu 1: 7\nPhép tính: 1 + (2 màu + 3 hình) = 1 + 5 = 6. Ô tiếp theo là ô số 7.\nĐáp số: Ô số 7.\nLý do: Màu lặp lại sau mỗi 2 ô (đỏ, xanh dương). Hình lặp lại sau mỗi 3 ô (ngôi sao, hình tròn, tam giác). Để lặp lại cả màu và hình thì cần số ô là bội chung nhỏ nhất của 2 và 3 là 6. Vậy ô tiếp theo có ngôi sao đỏ là 1 + 6 = 7.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Ví dụ: Em in từ ô 1, mỗi ô một hình. Màu lần lượt là đỏ, xanh dương rồi lặp lại. Hình lần lượt là ngôi sao, hình tròn, tam giác rồi lặp lại. Ô 1 là ngôi sao đỏ. Sau ô 1, ô đầu tiên có ngôi sao đỏ là ô số mấy?",
+        "ke": "Ô 1: Ngôi sao đỏ\nÔ 2: Hình tròn xanh dương\nÔ 3: Tam giác xanh dương (Sai, màu phải là xanh dương rồi lặp lại, vậy ô 3 là tam giác đỏ)\nSửa lại:\nÔ 1: Ngôi sao đỏ\nÔ 2: Hình tròn xanh dương\nÔ 3: Tam giác đỏ\nÔ 4: Ngôi sao xanh dương\nÔ 5: Hình tròn đỏ\nÔ 6: Tam giác xanh dương\nÔ 7: Ngôi sao đỏ\nĐáp số: Ô số 7\nLý do: Màu lặp lại sau mỗi 2 ô (Đỏ, Xanh), hình lặp lại sau mỗi 3 ô (Sao, Tròn, Tam giác). Ô đầu tiên có ngôi sao đỏ là ô 1. Ô tiếp theo có ngôi sao đỏ phải cách 6 ô (BCM của 2 và 3). 1 + 6 = 7.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 23,
+    "key": "stage0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã xếp xong 9 thẻ theo tổng 8. Đây là lời xếp thẻ của em.\nThẻ 9: 8 - 9 = -1 (Không có thẻ -1) -> Thẻ 9 đứng riêng.\nThẻ 8: 8 - 8 = 0 (Không có thẻ 0) -> Thẻ 8 đứng riêng.\nThẻ 7: 8 - 7 = 1 (Có thẻ 1) -> Cặp (7, 1).\nThẻ 6: 8 - 6 = 2 (Có thẻ 2) -> Cặp (6, 2).\nThẻ 5: 8 - 5 = 3 (Có thẻ 3) -> Cặp (5, 3).\nThẻ 4: 8 - 4 = 4 (Đã dùng thẻ 4 để tính, không còn thẻ 4 khác) -> Thẻ 4 đứng riêng.\n\nCác thẻ đứng riêng: 9, 8, 4.\nCác đôi: (7, 1), (6, 2), (5, 3).\nKiểm tra: Có 3 thẻ riêng + 3 đôi (6 thẻ) = 9 thẻ. Đủ.\nBây giờ em lấy một thẻ ở mỗi hàng, kể cả các hàng chỉ có một thẻ. Ghi riêng thẻ đã lấy và thẻ còn lại. Em đã lấy mấy thẻ? Nếu còn thẻ thì lấy thêm bất kỳ một thẻ sẽ được một đôi không? Vì sao?",
+        "ke": "1. Số thẻ đã lấy: 3 + 3 = 6 thẻ. Lý do: Có 3 hàng chỉ có 1 thẻ (9, 8, 4) và 3 hàng có 2 thẻ (7,1), (6,2), (5,3). Lấy mỗi hàng 1 thẻ nên là 3 + 3 = 6.\n2. Lấy thêm 1 thẻ bất kỳ có được một đôi không? Không. Lý do: Sau khi lấy mỗi hàng 1 thẻ, mỗi hàng còn lại đúng 1 thẻ (hoặc không còn thẻ nào). Các thẻ còn lại là {9, 8, 4} và các thẻ còn lại của các đôi (ví dụ: nếu lấy 7 thì còn 1, lấy 6 thì còn 2...). Vì các thẻ này đều khác nhau nên không thể ghép thành một đôi có tổng bằng 8.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã xếp xong 9 thẻ theo tổng 8. Đây là lời xếp thẻ của em.\nThẻ 9: 8 - 9 = -1 (không có thẻ -1) -> 9 đứng riêng.\nThẻ 8: 8 - 8 = 0 (không có thẻ 0) -> 8 đứng riêng.\nThẻ 7: 8 - 7 = 1 (có thẻ 1) -> Đôi (7, 1).\nThẻ 6: 8 - 6 = 2 (có thẻ 2) -> Đôi (6, 2).\nThẻ 5: 8 - 5 = 3 (có thẻ 3) -> Đôi (5, 3).\nThẻ 4: 8 - 4 = 4 (đã dùng thẻ 4 để tính, không còn thẻ 4 thứ hai) -> 4 đứng riêng.\nCác thẻ đã dùng: 9, 8, 7, 1, 6, 2, 5, 3, 4. Tổng cộng 9 thẻ.\nKết quả: Các thẻ đứng riêng là 9, 8, 4. Các đôi là (7, 1), (6, 2), (5, 3).\nBây giờ em lấy một thẻ ở mỗi hàng, kể cả các hàng chỉ có một thẻ. Ghi riêng thẻ đã lấy và thẻ còn lại. Em đã lấy mấy thẻ? Nếu còn thẻ thì lấy thêm bất kỳ một thẻ sẽ được một đôi không? Vì sao?",
+        "ke": "1. Các thẻ lấy ra từ mỗi hàng: 9, 8, 4, (7, 1), (6, 2), (5, 3) -> Lấy ra các thẻ: 9, 8, 4, 7, 6, 5. \n2. Số thẻ đã lấy: 6 thẻ.\n3. Các thẻ còn lại: 1, 2, 3. \n4. Lấy thêm một thẻ bất kỳ để tạo thành một đôi: Không được.\n5. Lý do: Vì các thẻ còn lại là 1, 2, 3. Nếu lấy thêm 1 thì có đôi (1, 7) hoặc (1, 1) - nhưng chỉ còn mỗi thẻ 1, 2, 3 nên không thể tạo thành cặp với các số đã lấy ở hàng trước đó vì chúng đã nằm trong nhóm 'đã lấy'. Cụ thể, để tạo thành một đôi có tổng bằng 8, thẻ 1 cần thẻ 7 (đã lấy), thẻ 2 cần thẻ 6 (đã lấy), thẻ 3 cần thẻ 5 (đã lấy).",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 23,
+    "key": "stage1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã xếp xong 6 thẻ theo tổng 6. Đây là lời xếp thẻ của em.\n1. Thẻ 6: 6 - 6 = 0. Không có thẻ 0. Thẻ 6 đứng riêng.\n2. Thẻ 5: 6 - 5 = 1. Có thẻ 1. Cặp (5, 1).\n3. Thẻ 4: 6 - 4 = 2. Có thẻ 2. Cặp (4, 2).\n4. Thẻ 3: 6 - 3 = 3. Chỉ còn một thẻ 3. Thẻ 3 đứng riêng.\n\nĐáp số: Các đôi là (5, 1), (4, 2). Các thẻ đứng riêng là 6, 3.\nKiểm tra: Có 2 cặp (4 thẻ) + 2 thẻ riêng = 6 thẻ. Đủ.\nBây giờ em lấy một thẻ ở mỗi hàng, kể cả các hàng chỉ có một thẻ. Ghi riêng thẻ đã lấy và thẻ còn lại. Em đã lấy mấy thẻ? Nếu còn thẻ thì lấy thêm bất kỳ một thẻ sẽ được một đôi không? Vì sao?",
+        "ke": "1. Em lấy 1 thẻ từ mỗi hàng (hàng thẻ 6, hàng cặp (5,1), hàng cặp (4,2), hàng thẻ 3). Phép tính: 1 + 1 + 1 + 1 = 4. Đáp số: 4 thẻ.\n\n2. Nếu lấy thêm 1 thẻ bất kỳ từ các thẻ còn lại: Có thể được một đôi. Lý do: Vì các thẻ còn lại là 6, 3, 5, 4, 2, 1 (tùy vào việc em chọn thẻ nào ở bước trước). Ví dụ nếu em lấy thêm thẻ 1 thì sẽ tạo thành đôi với thẻ 5 đã lấy.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã xếp xong 6 thẻ theo tổng 6. Đây là lời xếp thẻ của em.\n1. Thẻ 6: 6 - 6 = 0. Không có thẻ 0 nên thẻ 6 đứng riêng.\n2. Thẻ 5: 6 - 5 = 1. Có thẻ 1 nên tạo thành đôi (5, 1).\n3. Thẻ 4: 6 - 4 = 2. Có thẻ 2 nên tạo thành đôi (4, 2).\n4. Thẻ 3: 6 - 3 = 3. Đã dùng thẻ 3 để tính nên không còn thẻ 3 thứ hai, thẻ 3 đứng riêng.\n\nCác thẻ đứng riêng: 6, 3\nCác đôi: (5, 1), (4, 2)\nĐếm lại: 6, 3, 5, 1, 4, 2 (đủ 6 thẻ).\nBây giờ em lấy một thẻ ở mỗi hàng, kể cả các hàng chỉ có một thẻ. Ghi riêng thẻ đã lấy và thẻ còn lại. Em đã lấy mấy thẻ? Nếu còn thẻ thì lấy thêm bất kỳ một thẻ sẽ được một đôi không? Vì sao?",
+        "ke": "1. Các thẻ lấy ra là: 6, 3, 5, 1, 4, 2. Phép tính: 1 + 1 + 1 + 1 + 1 + 1 = 6. Đáp số: 6 thẻ. Lý do: Mỗi hàng (gồm các thẻ đứng riêng và các đôi) em lấy ra 1 thẻ.\n2. Số thẻ còn lại là: 0. Phép tính: 6 - 6 = 0. Đáp số: Không còn thẻ nào. Lý do: Vì em đã lấy hết tất cả các thẻ rồi nên không thể lấy thêm thẻ nào để tạo thành một đôi nữa.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 24,
+    "key": "before0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cần 4 viên bi cùng màu. Trước mặt em đã có 3 viên đỏ và 3 viên xanh. Em chưa bốc thêm. Bây giờ em có tất cả mấy viên? Đã có màu nào đủ 4 viên chưa?",
+        "ke": "Câu 1: 3 + 3 = 6 (viên). Đáp số: 6 viên. Lý do: Tổng số viên bi hiện có là tổng của 3 viên đỏ và 3 viên xanh.\nCâu 2: Chưa có màu nào đủ 4 viên. Đáp số: Không. Lý do: Cả màu đỏ và màu xanh đều mới chỉ có 3 viên, chưa đạt đủ 4 viên.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em cần 4 viên bi cùng màu. Trước mặt em đã có 3 viên đỏ và 3 viên xanh. Em chưa bốc thêm. Bây giờ em có tất cả mấy viên? Đã có màu nào đủ 4 viên chưa?",
+        "ke": "3 + 3 = 6 (viên) \nĐáp số: 6 viên. \nLý do: Tổng số viên bi hiện có là tổng của số bi đỏ và số bi xanh.\n\nChưa có màu nào đủ 4 viên. \nLý do: Vì mỗi loại màu (đỏ và xanh) mới chỉ có 3 viên, chưa đạt đến số lượng 4 viên cần thiết.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 24,
+    "key": "total0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã bốc 6 viên. Em bốc thêm đúng 1 viên rồi dừng. Em đã bốc tất cả bao nhiêu viên?",
+        "ke": "6 + 1 = 7\nĐáp số: 7 viên\nLý do: Lấy số viên đã bốc ban đầu cộng với số viên bốc thêm.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em đã bốc 6 viên. Em bốc thêm đúng 1 viên rồi dừng. Em đã bốc tất cả bao nhiêu viên?",
+        "ke": "6 + 1 = 7\nĐáp số: 7 viên\nLý do: Lấy số viên đã bốc ban đầu cộng với số viên bốc thêm.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 25,
+    "key": "color00",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên đỏ. Bây giờ em có mấy viên đỏ? Em thắng chưa?",
+        "ke": "1. 3 + 1 = 4 (viên đỏ). Đáp số: 4 viên đỏ. Lý do: Em có 3 viên đỏ, bốc thêm 1 viên nữa nên cộng lại là 4.\n2. Có. Đáp số: Thắng. Lý do: Đề bài nói chỉ cần đủ 4 viên đỏ hoặc 4 viên xanh là thắng, hiện tại em đã có 4 viên đỏ.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên đỏ. Bây giờ em có mấy viên đỏ? Em thắng chưa?",
+        "ke": "1. 3 + 1 = 4 (Số viên đỏ hiện tại). Đáp số: 4 viên đỏ.\n2. 4 = 4 (So sánh số viên đỏ với điều kiện thắng). Đáp số: Thắng rồi.\nLý do: Vì em bốc thêm 1 viên đỏ vào 3 viên cũ nên có 4 viên đỏ, và đề bài nói chỉ cần đủ 4 viên một màu là thắng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 25,
+    "key": "color01",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên xanh. Bây giờ em có mấy viên xanh? Em thắng chưa?",
+        "ke": "1. 3 + 1 = 4 (Số viên xanh hiện tại là 4 vì có sẵn 3 viên và bốc thêm 1 viên).\n2. Đáp số: 4 viên xanh. Thắng rồi.\n3. Lý do: Vì đề bài nói chỉ cần đủ 4 viên xanh là thắng, mà em vừa có đủ 4 viên xanh.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên xanh. Bây giờ em có mấy viên xanh? Em thắng chưa?",
+        "ke": "3 + 1 = 4 (viên xanh). Đã có 4 viên xanh nên đã thắng.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 25,
+    "key": "both0",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Viên tiếp theo chỉ có thể là đỏ hoặc xanh. Nếu đỏ thì em thắng. Nếu xanh thì em cũng thắng. Có trường hợp nào khiến em chưa thắng sau lần bốc này không? Vì sao?",
+        "ke": "Câu 1: Không có trường hợp nào khiến em chưa thắng.\nPhép tính: 4 + 1 = 5 (Số viên hiện có sau khi bốc thêm).\nĐáp số: Em đã thắng.\nLý do: Vì trước đó em đã có 4 viên đỏ hoặc 4 viên xanh rồi, nên dù bốc thêm viên nào thì điều kiện thắng vẫn được thỏa mãn.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Viên tiếp theo chỉ có thể là đỏ hoặc xanh. Nếu đỏ thì em thắng. Nếu xanh thì em cũng thắng. Có trường hợp nào khiến em chưa thắng sau lần bốc này không? Vì sao?",
+        "ke": "1. Số viên đỏ hiện có: 3 viên. \n2. Số viên xanh hiện có: 3 viên. \n3. Viên tiếp theo là đỏ: 3 + 1 = 4 viên đỏ -> Thắng. \n4. Viên tiếp theo là xanh: 3 + 1 = 4 viên xanh -> Thắng. \n5. Kết luận: Không có trường hợp nào khiến em chưa thắng vì cả hai lựa chọn đều dẫn đến việc có đủ 4 viên một màu.",
+        "vuong": ""
+      }
+    ]
+  },
+  {
+    "run": 25,
+    "key": "both1",
+    "responses": [
+      {
+        "model": "gemma4:12b",
+        "name": "Mai",
+        "seed": 1307,
+        "prompt": "Em là Mai, học lớp 6, đọc chậm, thích chỉ vào ví dụ cụ thể. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng khi có 3 viên đỏ hoặc 3 viên xanh. Chỉ cần đủ một màu. Viên tiếp theo chỉ có thể là đỏ hoặc xanh. Nếu đỏ thì em thắng. Nếu xanh thì em cũng thắng. Có trường hợp nào khiến em chưa thắng sau lần bốc này không? Vì sao?",
+        "ke": "Câu 1: Không có trường hợp nào khiến em chưa thắng.\nPhép tính: 3 + 1 = 4 (Số viên sau khi bốc thêm)\nĐáp số: Không có trường hợp thua.\nLý do: Vì đề bài nói em đã có 3 viên đỏ hoặc 3 viên xanh rồi. Khi bốc thêm viên tiếp theo, dù là đỏ hay xanh thì em vẫn giữ nguyên số lượng ít nhất là 3 viên cùng màu, nên em vẫn thắng.",
+        "vuong": ""
+      },
+      {
+        "model": "gemma4:12b",
+        "name": "Nam",
+        "seed": 3139,
+        "prompt": "Em là Nam, học lớp 6, học còn yếu, hay nhầm thứ tự, thích kể từng bước. Sau một lần đọc, em tự làm bài bằng tiếng Việt. Trong ke, ghi ngay phép tính, đáp số và lý do của từng câu. Không chào hỏi. Nếu còn vướng mắc thì ghi vào vuong, nếu đã hiểu thì ghi chuỗi rỗng.",
+        "text": "Em thắng khi có 3 viên đỏ hoặc 3 viên xanh. Chỉ cần đủ một màu. Viên tiếp theo chỉ có thể là đỏ hoặc xanh. Nếu đỏ thì em thắng. Nếu xanh thì em cũng thắng. Có trường hợp nào khiến em chưa thắng sau lần bốc này không? Vì sao?",
+        "ke": "1. Phép tính: Không có phép tính số học cụ thể vì đây là câu hỏi logic.\n2. Đáp số: Có trường hợp chưa thắng.\n3. Lý do: Vì đề bài nói 'Viên tiếp theo chỉ có thể là đỏ hoặc xanh'. Nếu trước đó em mới có 2 viên đỏ và 1 viên xanh, thì khi bốc thêm 1 viên đỏ, em có 3 đỏ (thắng). Nhưng nếu trước đó em mới có 2 viên đỏ và 2 viên xanh, thì dù bốc thêm viên nào em cũng thắng. Tuy nhiên, nếu trước đó em chỉ có 1 viên đỏ và 1 viên xanh, thì sau khi bốc thêm 1 viên (thành 2 đỏ hoặc 2 xanh), em vẫn chưa đủ 3 viên cùng màu nên chưa thắng.",
+        "vuong": ""
+      }
+    ]
+  }
+]
