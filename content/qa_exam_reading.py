@@ -28,7 +28,16 @@ READ = r'''async () => {
       const changed=new Promise(ok=>window.addEventListener('hashchange',ok,{once:true}));
       $('#course-form').requestSubmit();$('#course-confirm-submit')?.click();await changed;
       const cards=[...document.querySelectorAll('.result-card')];if(!cards.length||$('.explain-box[open]'))throw Error('invalid review '+location.hash);
-      for(const card of cards)card.querySelector('.explain-box summary').click();return cards;
+      for(const card of cards){
+       card.querySelector('.explain-box summary').click();
+       const toggle=card.querySelector('[data-review-toggle]');
+       if(toggle){
+         const parts=[...card.querySelector('[data-review-steps]').children];
+         if(parts.filter(x=>x.checkVisibility()).length!==1)throw Error('review reveals more than one step');
+         toggle.click();if(!parts.every(x=>x.checkVisibility()))throw Error('incomplete solution');
+       }
+      }
+      return cards;
     }
     async function start(route) {
       const changed=new Promise(ok=>window.addEventListener('hashchange',ok,{once:true}));location.hash=route;await changed;
@@ -62,6 +71,22 @@ READ = r'''async () => {
        if(worked.scrollWidth>worked.clientWidth+2||document.documentElement.scrollWidth>innerWidth+2)issues.push(['result',q.id,worked.scrollWidth,worked.clientWidth,document.documentElement.scrollWidth]);reviews++;
       }
     }
+    // Test both reading modes without opening a hint or exposing worked numbers during a paper.
+    await start('math-bank-exam/5/advanced/31');
+    $('[data-question="2"]').click();
+    if(!$('#course-form .exam-scene')||$('#course-form [data-review-steps]')||$('#course-form [data-review-next]'))throw Error('missing intro or early steps');
+    const digit=(await submit())[2],steps=digit.querySelector('[data-review-steps]');
+    const original=normalize(steps.innerText),toggle=digit.querySelector('[data-review-toggle]'),next=digit.querySelector('[data-review-next]');
+    if(!toggle||!next||!next.hidden)throw Error('missing review mode');
+    toggle.click();
+    const visible=()=>[...steps.children].filter(el=>el.checkVisibility()).length;
+    if(visible()!==1)throw Error('review first step');
+    for(let i=2;i<=steps.children.length;i++){
+      if(next.hidden)throw Error('too few review steps');next.click();
+      if(visible()!==i)throw Error('step count');
+    }
+    if(normalize(steps.innerText)!==original||!next.hidden)throw Error('partial review');
+    toggle.click();toggle.click();if(normalize(steps.innerText)!==original)throw Error('all steps');
     let international=0;
     for(const pack of intl.examPacks){
       await start('intl-test/'+pack.id);

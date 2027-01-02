@@ -51,7 +51,7 @@ function bindCards(box){
  function start(){
   const [size,sum]=cardSets[index];target=sum;
   remaining=new Set(Array.from({length:size},(_,i)=>size-i));selected=null;pairs=[];
-  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Em cần ghép hai thẻ khác nhau sao cho tổng bằng ${sum}. Mỗi thẻ chỉ dùng một lần. Em chọn một thẻ rồi tìm thẻ thứ hai trong số thẻ chưa xếp. Nếu không tìm được, chọn “Để thẻ này đứng riêng”.`;
+  get('[data-card-prompt]').textContent=`Có ${size} thẻ từ 1 đến ${size}, mỗi số đúng một thẻ. Em ghép hai thẻ khác nhau sao cho tổng bằng ${sum}. Mỗi đôi xếp thành một hàng. Thẻ nào không ghép được thì chọn “Để thẻ này đứng riêng”. Mỗi thẻ chỉ dùng một lần.`;
   hand.replaceChildren();rows.replaceChildren();end.hidden=true;review.open=false;review.querySelector('p').textContent='';
   options.replaceChildren();table.replaceChildren();held.replaceChildren();prompt.textContent='';taken=[];review.hidden=true;
   single.disabled=true;status.textContent=`Còn ${size} thẻ chưa xếp.`;
@@ -163,7 +163,7 @@ function bindDraw(box){
   parent.querySelector(':scope > svg').outerHTML=marbleDraw(colour);
   parent.querySelector('details').open=false;
   for(const button of choices)button.setAttribute('aria-pressed',String(button.dataset.marble===colour));
-  question.textContent=colour?`Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu. Em có 3 đỏ và 3 xanh. Em bốc thêm 1 viên ${colour}. Bây giờ em có mấy viên ${colour}? Em thắng chưa?`:'';
+  question.textContent=colour?`Em có 3 đỏ và 3 xanh. Thêm 1 viên ${colour}, màu nào đủ 4 viên?`:'';
   total.hidden=tried.size<2;
   box.querySelector('[data-draw-why]').hidden=total.hidden;
   reset.disabled=!colour;

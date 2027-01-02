@@ -1417,3 +1417,91 @@ test('grading, entry instructions and numerical review agree about the unit of a
  assert.equal(answerCorrect({answers:['8','9']},['8 cm','9 m']),true);
  assert.equal(answerCorrect({...length,selfCheck:true},['8 cm']),false);
 });
+
+import {stories,storyOpening,drawTickets} from './dist/story-opening.js';
+import {storyPicture} from './dist/story-pictures.js';
+import {examScene,problemParts,reviewLesson} from './dist/exam-reading.js';
+
+test('every subject starts with its own situation, purpose and unsolved question',()=>{
+ const expected=[...Object.keys(allGrades.units),...Object.keys(course.units),...Object.keys(englishCourse.units),...Object.keys(REASONING_RICH_ALL)];
+ assert.deepEqual(Object.keys(stories).sort(),[...new Set(expected)].sort());
+ assert.equal(Object.keys(stories).length,283);
+ assert.equal(new Set(Object.values(stories).map(x=>x.title)).size,283);
+ for(const [key,s] of Object.entries(stories)){
+  for(const field of [s.title,s.scene,s.goal,s.question,...s.steps,s.takeaway]){
+   assert.ok(typeof field==='string'&&field.trim().length>0,key);
+   assert.doesNotMatch(field,/undefined|NaN|\[object Object\]|\$\{/u,key);
+  }
+  assert.ok(s.steps.length>=2&&s.steps.length<=3&&s.question.includes('?'),key);
+  const html=storyOpening(key,'Chủ đề');
+  assert.ok(html.indexOf('data-scene')<html.indexOf('data-goal')&&html.indexOf('data-goal')<html.indexOf('data-story-question'),key);
+  assert.match(html,/id="story-discovery" hidden/u,key);
+  assert.ok(!html.includes('class="story-takeaway"')&&!html.includes('class="story-step"'),key);
+  if(/^G0[123]T|^EN0[12]T/u.test(key))assert.ok(storyPicture(key).includes('aria-label='),key);
+ }
+});
+
+test('ticket game deals without replacement, including the last possible losing draw',()=>{
+ const fair=storyOpening('LOG-6-3','Lớp 6');
+ assert.equal([...fair.matchAll(/class="fair-ball ball-/gu)].length,15);
+ assert.match(fair,/hội chợ.*15 viên bi/u);
+ assert.match(fair,/mua vé trước khi chơi/u);
+ assert.doesNotMatch(fair,/10 vé|3 đỏ|9 vé|Dirichlet/u);
+ assert.deepEqual(drawTickets(9,()=>0),{counts:[3,3,3],won:false});
+ assert.deepEqual(drawTickets(10,()=>0),{counts:[4,3,3],won:true});
+ for(const v of [-1,0,1.5,16,NaN,Infinity])assert.throws(()=>drawTickets(v),RangeError);
+ // All subsets of the 15 physical balls, regardless of draw order.
+ const outcomes=Array.from({length:16},()=>new Set());
+ for(let mask=1;mask<32768;mask++){
+  const counts=[0,0,0];
+  for(let i=0;i<15;i++)if(mask&(1<<i))counts[i%3]++;
+  const n=counts.reduce((a,b)=>a+b);outcomes[n].add(Math.max(...counts)>=4);
+ }
+ for(let n=1;n<=15;n++){
+  assert.equal(outcomes[n].has(false),n<=9);assert.equal(outcomes[n].has(true),n>=4);
+  for(const value of [0.01,0.24,0.61,0.99]){
+   const {counts,won}=drawTickets(n,()=>value);
+   assert.equal(counts.reduce((a,b)=>a+b),n);assert.ok(counts.every(n=>n>=0&&n<=5));
+   assert.equal(won,Math.max(...counts)>=4);
+  }
+ }
+});
+
+test('exam context depends on visible givens and never replaces source questions',()=>{
+ const archived={};for(const add of [installSchoolExams,installSchoolExams910,installG6TermExams,installUniExams,installOlympiaPacks,installIntlExams])add(archived,{});
+ const all=[...Object.values(allGrades.questions),...Object.values(course.questions),...Object.values(englishCourse.questions),...Object.values(archived),...Object.values(reasoningBank)];
+ const grades=new Set();let listening=0;
+ for(const q of all){
+  const {text}=promptParts(q),original=JSON.stringify(q);
+  assert.equal(problemParts(text).join(''),text,q.id);
+  const scene=examScene(q,text);
+  assert.equal(JSON.stringify(q),original,q.id);
+  const blind={...q,answers:['PRIVATE'],solution:'PRIVATE',listen:'PRIVATE',hints:['PRIVATE'],rubric:['PRIVATE']};
+  assert.equal(examScene(blind,text),scene,q.id);
+  assert.doesNotMatch(scene,/undefined|NaN|PRIVATE|\$\{|\[object Object\]/u,q.id);
+  if(scene)grades.add(q.grade??4);
+  if(q.listeningOnly&&q.englishCourse){assert.ok(scene,q.id);listening++;assert.ok(!scene.includes(q.listen),q.id);}
+  if(q.passage)assert.equal(scene,'',q.id);
+ }
+ assert.equal(grades.size,12);assert.ok(listening>=177);
+ assert.equal(examScene({id:'unknown',grade:8},'Một câu hỏi chưa thuộc mẫu nào.'),'');
+});
+
+test('exam scenes respect the task and the number of requested words',()=>{
+ const b={};installIntlExams(b,{});const q=b['VN6E-6'];
+ assert.ok(q&&q.prompt.includes('(1 word)')&&q.prompt.includes('Nhập 1 từ'));
+ assert.ok(answerCorrect(q,['so'])&&!answerCorrect(q,['so that']));
+ assert.ok(examScene(q,promptParts(q).text));
+ const m=allGrades.questions['G02T06-V1'];assert.match(reviewLesson(m),/thêm một xe/);
+ const v=englishCourse.questions['EN01T01-V1'];assert.match(reviewLesson(v),/Nghe lại/);
+ assert.ok(!examScene(v,promptParts(v).text).includes(v.listen));
+});
+
+test('wording of the two illustrated reasoning problems matches the data on their diagrams',()=>{
+ const r=stories['LOG-6-0'];assert.ok(r.scene.includes('đỏ, xanh, vàng')&&r.scene.includes('sao, tròn, tam giác, vuông, tim'));
+ const common=Array.from({length:15},(_,i)=>i+1).find(n=>n%3===0&&n%5===0);
+ assert.ok(r.steps.at(-1).includes(`ô ${common+1}`));
+ const fair=stories['LOG-6-3'];assert.ok(fair.steps[1].includes('3 + 3 + 3 = 9')&&fair.steps[2].includes('10 vé'));
+ assert.match(fair.takeaway,/chắc thắng.*9 lượt.*10 lượt/u);
+ assert.match(REASONING_RICH_ALL['LOG-6-3'].lessons[1].trap,/Hai thẻ khác nhau.*chung một hàng/u);
+});

@@ -210,7 +210,8 @@ export function bindLessonReaders(route,grade,units){
    if(start.getAttribute('aria-expanded')==='false')start.click();
    start.focus({preventScroll:true});box.scrollIntoView({block:'start',behavior:'instant'});
   };
-  main.querySelector('h1')?.after(jump);
+  const section=main.querySelector('[data-story]')&&main.querySelector('.pilot-lessons-section .pilot-section-head');
+  if(section)section.append(jump);else main.querySelector('h1')?.after(jump);
  }
  if(page==='learn'||page==='english-lesson'){
   const root=main.querySelector('article.year-theory');

@@ -1,0 +1,293 @@
+{
+  "format": "Bản tóm tắt lượt đọc độc lập của hai hồ sơ giả lập, ngày 02/01/2027. Các mảng số ghi theo thứ tự trong LOG-6-3.json và cards.json.",
+  "question": [
+    "Ở hội chợ trường, em ghé gian hàng bốc bi trúng thưởng. Hộp có 15 viên bi gồm 5 viên đỏ, 5 viên xanh và 5 viên vàng.",
+    "Mỗi vé cho em bốc một viên. Em nhắm mắt bốc và giữ lại từng viên. Chỉ cần có 4 viên cùng màu là em được gấu bông. Màu nào cũng được!",
+    "Em phải mua vé trước khi chơi và không được mua thêm. Mua ít nhất bao nhiêu vé để chắc chắn thắng?"
+  ],
+  "cardRuleRead": "Xếp thẻ thành hàng trước. Sau đó mới lấy một thẻ ở mỗi hàng, kể cả hàng chỉ có một thẻ. Nếu còn thẻ trên bàn, lấy thêm thẻ nào cũng ghép được với một thẻ trong tay. Nếu mọi thẻ đều đứng riêng thì không có đôi nào đạt yêu cầu.",
+  "publishedCardRule": "Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được đứng riêng một hàng. Sau đó em lấy đúng một thẻ từ mỗi hàng. Nếu còn thẻ trên bàn, lấy thêm thẻ nào cũng ghép được với một thẻ trong tay. Nếu mọi thẻ đều đứng riêng thì không có đôi nào đạt yêu cầu.",
+  "publishedLesson": "Ở hội chợ, muốn thắng bằng 4 viên cùng màu thì mỗi màu có thể có 3 viên mà em vẫn chưa thắng. Nếu chỉ cần 3 viên cùng màu, mỗi màu chỉ được có 2 viên khi em chưa thắng.\nMàu nào có ít hơn thì chỉ tính số viên thật có trong hộp. Cộng các nhóm rồi thêm 1 viên nếu hộp còn bi.",
+  "Mai": {
+    "retell": "Em hiểu là em phải mua vé một lần trước khi chơi. Mỗi vé được bốc một viên bi và giữ luôn. Có bốn viên cùng màu nào cũng được thì em thắng.",
+    "why": "Nếu mua 9 vé, em có thể bốc được 3 viên đỏ, 3 viên xanh và 3 viên vàng. Vậy là em vẫn chưa thắng. Bốc thêm viên thứ 10 thì dù ra màu gì, màu đó cũng có đủ 4 viên.",
+    "difficulty": "Lúc đầu em hơi vướng ở chữ “chắc chắn”.",
+    "tickets": 10,
+    "draws": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "thresholds": [
+      9,
+      7,
+      13,
+      12,
+      10,
+      17,
+      11,
+      4
+    ],
+    "held": [
+      [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        1,
+        2,
+        3,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "rest": [
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [],
+      [
+        3,
+        4
+      ]
+    ],
+    "guaranteed": [
+      7,
+      5,
+      6,
+      5,
+      null,
+      6
+    ],
+    "cardNote": "Em thấy dễ nhầm nhất là thẻ 4 khi cần tổng 8. Tuy 4 + 4 = 8 nhưng em chỉ có một thẻ số 4 nên phải cho nó đứng riêng."
+  },
+  "Nam": {
+    "retell": "Em hiểu là em phải mua vé từ đầu, mỗi vé được bốc một viên và giữ luôn. Em chỉ cần có 4 viên cùng màu bất kỳ là thắng.",
+    "why": "Nếu mua 9 vé, em có thể bốc được 3 viên đỏ, 3 viên xanh và 3 viên vàng. Lúc này em vẫn chưa thắng. Nhưng viên thứ 10 dù màu gì cũng làm cho một màu có 4 viên.",
+    "difficulty": "Lúc đầu em tưởng phải đoán trước màu mình muốn trúng. Đọc tới câu “Màu nào cũng được!” thì em hiểu.",
+    "tickets": 10,
+    "draws": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "thresholds": [
+      9,
+      7,
+      13,
+      12,
+      10,
+      17,
+      11,
+      4
+    ],
+    "held": [
+      [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      [
+        1,
+        2,
+        3,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "rest": [
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [],
+      [
+        3,
+        4
+      ]
+    ],
+    "guaranteed": [
+      7,
+      5,
+      6,
+      5,
+      null,
+      6
+    ],
+    "cardNote": "Ban đầu em tưởng xếp tất cả thành một hàng dài. Em còn suýt ghép 4 với 4 để được 8, nhưng bộ thẻ chỉ có một thẻ số 4."
+  }
+}

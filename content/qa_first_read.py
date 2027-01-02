@@ -68,8 +68,47 @@ WALK = r'''async grade=>{
    const logic=id.startsWith('LOG'), isEn=id.startsWith('EN');
    const route=logic?`reasoning/${grade}/${id.split('-')[2]}`:isEn?`english-unit/${id}/theory`:`topic/${id}/theory`;
    await go(route);const heading=txt($('#main h1'));start(id,heading);
-   add('opening',$('#main .section-heading p'));
-   add('core',$('.pilot-core-idea p'),previous);
+   const scene=$('[data-story]');check(scene?.dataset.story===id,'missing story');
+   const opening=['[data-scene]','[data-goal]','[data-story-question]'].map(sel=>txt($(sel,scene)));
+   check(opening.every(Boolean)&&$('#story-discovery',scene).hidden,'story before attempt');
+   write('opening',opening.join('\n'));
+   const more=$('[data-more-examples]');check(!more.open,'example already open');
+   const next=$('[data-story-next]',scene),panel=$('#story-discovery',scene);
+   const memory=JSON.stringify(localStorage),steps=[];
+   check(!panel.childElementCount,'solution before a click');
+   if(id==='LOG-6-3'){
+     const input=$('[data-ticket-count]',scene),play=$('[data-ticket-play]',scene),out=$('[data-round]',scene);
+     for(const total of [0,3,4,9,10,15,16]){
+       input.value=String(total);input.dispatchEvent(new Event('input',{bubbles:true}));play.click();
+       if(total<1||total>15){check(input.getAttribute('aria-invalid')==='true','invalid ticket count');continue;}
+       const counts=all('.fair-row strong',out).map(e=>Number(txt(e)));
+       check(counts.length===3&&counts.every(v=>v>=0&&v<=5)&&counts.reduce((x,y)=>x+y)===total,'lost marbles');
+       check((Math.max(...counts)>=4)===!txt(out).includes('Chưa trúng'),'win mismatch');
+     }
+     input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));
+   }else{
+     const scratch=$('[data-think]',scene);scratch.click();const field=$('textarea',scene);
+     check(field.getClientRects().length,'hidden draft');field.value='nháp';scratch.click();
+   }
+   for(let n=1;n<=3;n++){
+     next.click();check(!panel.hidden&&all('.story-step',panel).length===n,'step count');
+     const step=all('.story-step',panel).at(-1);steps.push(txt($('p',step)));
+     check(steps.at(-1)&&!more.open,'lost story text');
+     if($('.story-takeaway',panel))break;
+   }
+   const takeaway=txt($('.story-takeaway p',panel));check(steps.length>=2&&takeaway,'missing takeaway');
+   if(id==='LOG-6-3'){
+     for(const [i,b] of all('[data-final-ball]',panel).entries()){
+       b.click();const counts=all('[data-last-draw] strong',panel).map(e=>Number(txt(e)));
+       check(counts.length===3&&counts.every((n,j)=>n===(i===j?4:3)),'wrong last colour');
+     }
+   }
+   const intro=opening.join('\n');
+   for(const [i,body] of steps.entries())write('discovery',body,[intro,...steps.slice(0,i)].join('\n'));
+   write('storyTakeaway',takeaway,[intro,...steps].join('\n'));
+   next.click();check(panel.hidden&&!panel.childElementCount&&memory===JSON.stringify(localStorage),'reset or progress');
+   open(more);
+   add('core',$('.pilot-core-idea p'));
    const guide=$('[data-guide]');check(guide?.dataset.guide===id,'missing illustration');
    const visual=await picture(guide);write('picture',visual,previous);
    add('caption',$('.pilot-image-why p',guide),visual);
@@ -182,6 +221,7 @@ WALK = r'''async grade=>{
      const parts=all('.method-block p, .method-block li, .method-limit',method);check(parts.length,'no steps');
      parts.forEach((e,j)=>add('strategy',e,j?previous:''));withhold($('.course-worked',method));
    }
+   const life=$('.pilot-life-section')?.closest('details.story-more');if(life)open(life);
    start(id+'-life',heading);for(const e of all('.life-q-list li'))add('life',e);
  }
  if(grade===4){
@@ -245,6 +285,7 @@ def capture(folder, widths, grades):
                 print(width,totals,flush=True)
                 if len(grades)==12:
                     assert totals['core']==totals['caption']==totals['opening']==283 and totals['picture']>=283
+                    assert totals['storyTakeaway']==283 and 566 <= totals['discovery'] <= 849
                     assert totals['method']==55 and totals['selfCheck']==48
                 page.wait_for_load_state('networkidle')
                 context.close()

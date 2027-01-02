@@ -1,5 +1,6 @@
 """Verify the worked card rules and every diagram in the paired reading log."""
 from itertools import combinations, product
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -40,7 +41,18 @@ def main():
     query = """import {REASONING_RICH_ALL as lessons} from './dist/reasoning.js';
     console.log(JSON.stringify(lessons['LOG-6-3'].lessons[1].trap));"""
     rule = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', query], cwd=ROOT))
-    assert rule == record['reading'], 'Teaching text changed. Repeat the transfer cases.'
+    fair = json.loads((HERE / 'fair-reading.json').read_text('utf8'))
+    assert sha256(record['reading'].encode()).hexdigest() == '715b5b60d850faf2434e44aff30813f4e2fa8d84e9d499251a3586bcc514ab67'
+    assert rule == fair['publishedCardRule']
+    assert 'Hai thẻ khác nhau' in rule and 'đứng riêng một hàng' in rule
+    for i, case in enumerate(record['cases']):
+        maximum, guaranteed = check(case)
+        for name in ('Mai', 'Nam'):
+            held, rest = fair[name]['held'][i], fair[name]['rest'][i]
+            assert sorted(held + rest) == list(range(1, case['cards'] + 1))
+            assert len(held) == maximum and not has_pair(held, case['sum'])
+            assert all(has_pair([*held, n], case['sum']) for n in rest)
+            assert fair[name]['guaranteed'][i] == guaranteed
     assert [check(case) for case in record['cases']] == [
         (6, 7), (4, 5), (5, 6), (4, 5), (5, None), (5, 6)]
     print('Verified six card diagrams, all selections and thresholds. Read the responses separately.')

@@ -25,7 +25,13 @@ File `LOG-6-3.json` lưu những lượt đối chiếu dưới đây. Nội dun
 
 Có thể kiểm tra các ngưỡng bằng `python content/first-read/check_marbles.py`. Chương trình liệt kê số bi có thể lấy từ mỗi màu rồi tìm lần bốc nhiều nhất vẫn chưa đạt. Phần nhận xét về cách hiểu dựa trên việc đọc từng lời kể.
 
-Phần mở đầu hiện tại cho sẵn một lần bốc được 3 đỏ, 3 xanh, 3 vàng. Học sinh kiểm tra xem đã có màu nào đủ 4 viên chưa rồi mới so với một lần bốc khác. Bài tự thử có hình riêng cho hộp hai màu. Lời kể trong `confirmation-4` thuộc lượt trước khi đổi cách mở đầu.
+### Lượt hội chợ ngày 02/01/2027
+
+Bản cũ cho sẵn 3 đỏ, 3 xanh và 3 vàng. Bản hội chợ bắt đầu bằng một quyết định. Em muốn trúng gấu bông và chỉ được mua vé một lần. Em biết mỗi màu có 5 viên và được tự thử số vé trước khi mở từng bước. Hình 9 viên chỉ hiện trong lời giải hoặc khi một lượt thử cho ra đúng kết quả đó.
+
+`fair-reading.json` ghi tóm tắt hai lượt mô phỏng độc lập của Mai và Nam bằng hai sub-agent trong phiên Codex. Hai bạn chỉ đọc tình huống, luật chơi và câu hỏi trước khi trả lời. Cả hai chọn 10 vé, giải thích được vì sao 9 vé vẫn có thể thua và tìm đúng ngưỡng của 8 biến thể. Mai phân biệt được may mắn với chắc thắng. Nam ban đầu nghĩ phải đoán trước màu rồi hiểu nhờ câu “Màu nào cũng được!”. Hai bạn còn làm đúng 6 bộ thẻ. Sau khi Nam nhắc rằng cách xếp hàng chưa rõ, phần hướng dẫn đã nói rõ mỗi đôi ở một hàng và mỗi thẻ không ghép được ở một hàng riêng. `cardRuleRead` và `publishedCardRule` lưu hai bản khác nhau. Chưa dùng học sinh thật để xác nhận.
+
+Các tệp JSON của những lượt trước được giữ nguyên để tra lại câu chữ và cả những lần hiểu nhầm. Hai chương trình kiểm tra đối chiếu tách biệt bản lưu và nội dung đang chạy. Chúng kiểm tra phép tính, từng lần bốc có thể xảy ra và cách lấy thẻ của từng hồ sơ.
 
 ## Ghép hai thẻ thành một đôi
 
@@ -83,6 +89,14 @@ Sau khi nộp và mở phần giải thích, học sinh có thể so trực ti�
 `all-grades-tests.mjs` kiểm tra các ví dụ đúng, sai, trống và ngoài phạm vi. `qa_question_pictures.py` còn kiểm tra trực tiếp thời điểm hiển thị và nội dung sau khi nộp. Thử đề `MX-5-advanced-31-3` với 12 cho hai số khác nhau là 102 và 108. Thử 45 cho cùng kết quả 405. Ở bài `G05T09-T1`, nếu nhập 16, hai diện tích là 24 và 40 cm², cộng lại gấp đôi tổng 32 cm² trong đề. Ở bài `G02T06-V1`, bốn xe hai chỗ chỉ chở được tám trong chín người.
 
 `answer-checks.json` lưu sáu tình huống với hai số nhập sai cho mỗi dạng. Sau khi đọc phần thử lại, cả Mai và Nam đều nêu được sự chênh lệch giữa số mới và tích, giữa tổng hai diện tích và tổng đề cho, hoặc giữa số chỗ và số hành khách. Đây là lượt đọc sau khi nộp, có cung cấp phép kiểm tra. Kết quả đó không cho biết hai bạn có tự làm đúng trước khi mở lời giải hay không.
+
+## Phạm vi kiểm tra ngày 02/01/2027
+
+Có 173 chủ đề Toán, 72 chủ đề tiếng Anh và 38 chủ đề tư duy. Mỗi trang mở bằng một tình huống, lý do cần giải quyết và câu hỏi. Có 79 mở bài có hình ngay trong tình huống. Cả 283 trang đều có phần minh họa chi tiết mở riêng. Bài tập mở đầu cho phép tự so sánh với lời giải, không ghi điểm. Nháp chỉ tồn tại trong lần xem hiện tại.
+
+Trình duyệt đã mở lần lượt 664 bước và 283 kết luận. `qa_first_read.py` ghi riêng `opening`, `discovery` và `storyTakeaway` để không trộn câu hỏi với đáp án. Lượt kiểm tra trên 1.280 và 390 px thu 16.772 mục mỗi chiều rộng. Các bài tập đã có bối cảnh có thể đi thẳng vào câu hỏi. Phần dẫn do Mầm viết cho đề thi có nguồn được đặt trước nhãn đề. Lời thoại nghe, gợi ý, lời giải và đáp án không được dùng làm dữ kiện sinh lời dẫn.
+
+Đối chiếu với dữ liệu trước đợt này trên 617.617 lượt xuất hiện cho thấy 405.278 lượt có thêm phần dẫn trước phần đề giữ nguyên. Các lượt này có thể dùng lại cùng một dạng bài. Ba bản ghi khác còn có sửa câu chữ ở chính phần đề, gồm hai bài tư duy và một câu tiếng Anh của gói làm quen `VN6E-6`. Không thay đổi thứ tự câu, đáp án, yêu cầu chấm hoặc tiêu chí tự luận. Các bài tự soạn vẫn cần đánh giá độc lập về khả năng hiểu và vận dụng của học sinh.
 
 ## Phạm vi kiểm tra ngày 01/01/2027
 

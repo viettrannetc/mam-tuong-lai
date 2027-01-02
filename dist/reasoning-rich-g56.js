@@ -954,50 +954,40 @@ export const REASONING_RICH_G56 = {
  },
 
  'LOG-6-3': {
-  coreIdea: 'Cùng bốc 9 viên, bạn An được 4 đỏ, 3 xanh và 2 vàng. An đã có 4 viên cùng màu. Em được 3 đỏ, 3 xanh và 3 vàng. Mỗi màu còn thiếu 1 viên. Em chỉ cần một màu đủ 4 viên. Nếu viên tiếp theo màu xanh, hàng nào sẽ đủ 4? Nếu bốc được viên đỏ hay vàng thì sao?',
-  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 246" role="img" aria-label="Có 3 viên đỏ, 3 viên xanh và 3 viên vàng. Mỗi hàng còn thiếu đúng 1 viên để đủ 4 viên cùng màu. Chỉ bốc thêm một viên và đặt vào hàng cùng màu với nó.">
-    <rect width="360" height="246" rx="15" fill="#fbfcf6"/>
-    <g font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#153e32">
-    <text x="18" y="26">Một lần bốc được 9 viên</text>
-    ${[['Đỏ','#c3363c'],['Xanh','#2567b1'],['Vàng','#e9ae11']].map(([name,color],i)=>`<g transform="translate(0 ${58+53*i})">
-     <rect x="12" y="-23" width="336" height="46" rx="11" fill="#fff" stroke="#cadbcf"/>
-     <text x="24" y="6">${name}</text>
-     ${[110,156,202].map(x=>`<circle cx="${x}" cy="0" r="15" fill="${color}"/><circle cx="${x-5}" cy="-5" r="4" fill="white" opacity=".7"/>`).join('')}
-     <circle cx="272" cy="0" r="15" fill="none" stroke="${color}" stroke-width="2" stroke-dasharray="4 3"/>
-     <text x="272" y="6" text-anchor="middle">?</text></g>`).join('')}
-    <text x="18" y="213">Bốc 1 viên nữa, đặt vào đúng hàng.</text>
-    <text x="18" y="234" font-size="14">Chỉ một hàng nhận thêm viên thứ tư.</text></g></svg>`,
-  imageWhy: 'Ở hình trên, mỗi hàng có 3 viên. Chỉ có ba màu. Nếu viên thứ 10 màu đỏ, hàng đỏ có 3 + 1 = 4 viên. Nếu viên đó màu xanh hoặc vàng, hàng xanh hoặc hàng vàng sẽ có 4 viên. Còn nếu lúc đầu một hàng đã có 4 viên thì em đã đủ từ trước. Vì thế bốc 9 viên có thể chưa đủ, còn 10 viên thì luôn đủ. Khi đổi đề, em đếm lại số màu và xem đề cần mấy viên cùng màu. Cần 4 viên thì mỗi hàng 3 viên còn thiếu 1. Nếu chỉ cần 3 viên, mỗi hàng 2 viên là đã thiếu đúng 1.',
-  check: ['Em cần 4 viên bi cùng màu. Trước mặt em đã có 3 viên đỏ và 3 viên xanh. Em chưa bốc thêm. Bây giờ em có tất cả mấy viên? Đã có màu nào đủ 4 viên chưa?', 'Lúc đầu em có 3 + 3 = 6 viên. Mỗi màu mới có 3 viên nên em chưa thắng. Trong hộp chỉ còn bi đỏ và xanh. Viên thứ 7 hoặc làm hàng đỏ đủ 4, hoặc làm hàng xanh đủ 4. Chỉ cần một hàng đủ 4 là thắng. Vì vậy 6 viên có thể chưa đủ, còn 7 viên thì chắc chắn đủ.'],
+  coreIdea: 'Có 4 vé, em có thể trúng gấu nếu cả 4 viên cùng màu. Còn muốn chắc thắng, em phải tính cả lúc bốc không may.',
+  svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 180" role="img" aria-label="Bốc 9 viên có thể được 3 đỏ, 3 xanh, 3 vàng. Ví dụ, nếu viên thứ 10 màu xanh thì có 4 viên xanh.">
+    <g font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#183f33">
+     <rect width="368" height="180" rx="12" fill="#f6faf6"/>
+     ${[9,10].map((total,row)=>`<g transform="translate(0 ${row*88})" data-example="${total}">
+      <text x="16" y="28">${row?'10 viên · Đủ 4 viên xanh':'9 viên · Mỗi màu mới có 3 viên'}</text>
+      ${['#bf3844','#2369b4','#e1a31b'].map((fill,j)=>`<g transform="translate(${30+109*j} 56)">${Array.from({length:3+Number(row===1&&j===1)},(_,k)=>`<circle cx="${k*27}" cy="0" r="11" fill="${fill}"/>`).join('')}</g>`).join('')}
+      ${row?'<circle cx="220" cy="56" r="14.5" stroke="#184b76" stroke-width="2" fill="none"/>':''}
+     </g>`).join('')}
+     <path d="M16 87H352" stroke="#cadbcf"/></g></svg>`,
+  imageWhy: 'Nếu 9 viên đầu chia đều cho 3 màu thì chưa màu nào đủ 4. Viên thứ 10 sẽ làm một màu đủ 4. Trong hình, viên đó màu xanh.',
+  check: ['Hộp chỉ có 5 viên bi đỏ và 5 viên bi xanh. Em nhắm mắt bốc từng viên và giữ lại. Bốc ít nhất mấy viên để chắc chắn có 4 viên cùng màu?', 'Bốc 3 đỏ và 3 xanh thì 6 viên vẫn chưa đủ. Viên thứ 7 sẽ làm một trong hai màu đủ 4. Vậy cần ít nhất 7 viên.'],
   applications: {
-   math: [
-    'Em vừa dùng nguyên lý Dirichlet. Trong bài bốc bi, em chia bi thành ba hàng theo màu. Để chưa có 4 viên cùng màu, mỗi hàng được có nhiều nhất 3 viên. Ba hàng chứa được nhiều nhất 9 viên.',
-    'Thử một bài khác. Có 4 con chim, mỗi con bay vào một trong 3 chuồng. Nếu không con nào ở chung thì 3 chuồng chỉ chứa được 3 con. Vậy ít nhất 2 con phải ở chung một chuồng.',
-      'Có thể xếp số theo số dư. Chia cho 7 chỉ có 7 số dư, từ 0 đến 6. Ví dụ, 9 = 7 + 2 và 23 = 21 + 2 nên 9 và 23 ở cùng nhóm. Khi lấy 23 trừ 9, hai phần dư bằng 2 trừ nhau hết. Hiệu 14 chia hết cho 7.',
-   ],
-   realWorld: [
-    'Lớp có 13 bạn. Em vẽ 12 ô, mỗi ô ghi tên một tháng. Viết tên từng bạn vào ô tháng sinh của bạn ấy. Nếu mỗi ô chỉ được ghi một tên thì có đủ ô không?',
-    'Mỗi ô một tên thì 12 ô chỉ đủ chỗ cho 12 bạn. Vì có 13 bạn nên ít nhất một ô phải có từ hai tên trở lên. Vậy ít nhất hai bạn sinh cùng tháng.',
-   ],
+   math: ['Cách đếm này gọi là nguyên lý Dirichlet. Nếu mỗi nhóm có nhiều nhất 3 vật thì 3 nhóm chứa được nhiều nhất 9 vật. Có 10 vật thì ít nhất một nhóm phải có từ 4 vật trở lên.', 'Chia các số tự nhiên theo số dư khi chia cho 7. Có 7 số dư từ 0 đến 6, nên trong 8 số luôn có hai số cùng dư.'],
+   realWorld: ['Một năm có 12 tháng. Nếu mỗi tháng chỉ có một bạn sinh nhật thì lớp có nhiều nhất 12 bạn. Lớp có 13 bạn thì ít nhất hai bạn sinh cùng tháng.'],
   },
   lessons: [
    {
-    title: 'Vì sao bốc 9 viên có khi đủ, có khi chưa?',
-    body: 'Hộp có 5 bi đỏ, 5 bi xanh, 5 bi vàng. Em bốc từng viên mà không nhìn và không bỏ lại. Em muốn có 4 viên cùng màu.\nNếu bốc được 4 đỏ, 3 xanh, 2 vàng thì 9 viên đã đủ. Nhưng nếu bốc được 3 đỏ, 3 xanh, 3 vàng thì 9 viên vẫn chưa đủ.\nNếu chưa có 4 viên cùng màu thì mỗi màu có nhiều nhất 3 viên. Ba màu có nhiều nhất 3 + 3 + 3 = 9 viên. Bốc thêm 1 viên nữa là 10 viên thì chắc chắn đủ.\nKhi đổi đề, em hãy nhìn lại hai điều. Hộp có mấy màu? Đề cần mấy viên cùng màu? Mỗi màu có một hàng. Chỉ đếm chấm màu, đừng đếm dấu hỏi.\nMỗi chấm là một viên bi. Mỗi hàng vẽ ít hơn số viên cần có đúng 1 chấm. Cần 4 viên cùng màu thì vẽ 3 chấm mỗi hàng. Cần 3 viên thì chỉ vẽ 2 chấm mỗi hàng. Nếu màu nào không đủ bi để vẽ, chỉ vẽ số bi có thật.\nCộng các chấm ở tất cả các hàng. Đó là số viên nhiều nhất có thể bốc mà vẫn chưa đủ. Nếu hộp còn bi, bốc thêm đúng 1 viên. Màu nào còn bi trong hộp thì hàng ấy chỉ thiếu 1 viên. Viên vừa bốc sẽ làm hàng của nó đủ số cần tìm.\nEm thử bớt 1 viên so với đáp số của mình. Có thể xếp số viên còn lại sao cho hàng nào cũng chưa đủ không? Nếu không thể, đáp số của em còn lớn quá.',
-    example: 'Hộp có 7 bút đỏ, 9 bút xanh và 2 bút tím. Em nhắm mắt lấy từng chiếc và giữ lại. Tính số bút nhiều nhất có thể lấy mà vẫn chưa có 5 chiếc cùng màu. Vậy phải lấy ít nhất bao nhiêu chiếc để chắc chắn có 5 chiếc cùng màu?\nEm có thể lấy 4 đỏ, 4 xanh và cả 2 bút tím. Tổng cộng 10 chiếc mà chưa có màu nào đủ 5.\nMuốn lấy thêm, em chỉ còn bút đỏ hoặc xanh. Chiếc thứ 11 làm cho một trong hai màu ấy đủ 5 chiếc. Vậy cần 11 chiếc.',
-    trap: 'Đừng cộng 4 bút tím chỉ vì mỗi màu được lấy tối đa 4 chiếc. Hộp chỉ có 2 chiếc tím. Nếu không có màu nào đủ 5 chiếc ngay từ đầu, lấy hết hộp cũng không đạt yêu cầu.',
+    title: 'Nếu hộp có ít bi hơn thì sao?',
+    body: 'Ở hội chợ, muốn thắng bằng 4 viên cùng màu thì mỗi màu có thể có 3 viên mà em vẫn chưa thắng. Nếu chỉ cần 3 viên cùng màu, mỗi màu chỉ được có 2 viên khi em chưa thắng.\nMàu nào có ít hơn thì chỉ tính số viên thật có trong hộp. Cộng các nhóm rồi thêm 1 viên nếu hộp còn bi.',
+    example: 'Hộp có 7 bút đỏ, 9 bút xanh và 2 bút tím. Em nhắm mắt lấy từng chiếc và giữ lại. Lấy ít nhất mấy chiếc để chắc chắn có 5 chiếc cùng màu?\nLấy 4 đỏ, 4 xanh và cả 2 bút tím thì được 10 chiếc mà chưa đủ.\nChỉ còn bút đỏ và xanh. Chiếc thứ 11 sẽ làm một màu đủ 5.',
+    trap: 'Chỉ có 2 bút tím nên em chỉ tính 2 chiếc. Nếu cả hộp không có màu nào đủ 5 chiếc thì lấy hết cũng không thể đạt yêu cầu.',
    },
    {
-    title: 'Hai thẻ nào cộng lại bằng 8? Thẻ nào đứng riêng?',
-    body: 'Trên bàn có 8 thẻ ghi 1, 2, 3, 4, 5, 6, 7, 8. Mỗi số chỉ có trên một thẻ. Trước hết, em xếp hai thẻ thành một đôi nếu hai số trên thẻ cộng lại bằng 8. Thẻ nào không ghép được, em đặt riêng.\nBắt đầu từ thẻ lớn nhất chưa xếp. Lấy 8 trừ số trên thẻ để tìm số cần ghép. Nếu số ấy không có trên bàn hoặc cần đến hai thẻ giống nhau, em đặt thẻ đang xét vào một hàng riêng. Mỗi lần xếp xong, em đánh dấu các thẻ đã xếp.\nNhìn thẻ 8 trước. Nó cần thẻ 0 để ghép thành 8. Không có thẻ 0 nên đặt thẻ 8 riêng một hàng. Em vẫn được lấy thẻ này.\nThẻ 7 cần thẻ 1 vì 8 − 7 = 1. Tương tự, thẻ 6 ghép với 2, thẻ 5 ghép với 3.\nCòn thẻ 4. Vì 4 + 4 = 8 nên muốn ghép với thẻ 4, em cần thêm một thẻ 4 nữa. Trên bàn chỉ có một thẻ 4, nên đặt nó vào một hàng riêng khác.\nKiểm tra lại. Hai thẻ đứng riêng là 8 và 4. Ba đôi có 3 × 2 = 6 thẻ. Tổng cộng 2 + 6 = 8 thẻ. Đọc lại từ 1 đến 8, mỗi số phải có đúng một lần.\nBây giờ em lấy từng thẻ và giữ lại. Lấy ít nhất mấy thẻ thì chắc chắn có hai thẻ cộng lại bằng 8?\nĐếm thẻ trước. Ba hàng đôi có 6 thẻ. Thêm hai thẻ đứng riêng là 6 + 2 = 8 thẻ. Đếm hàng sau. Có 3 hàng đôi và 2 hàng đơn, tức là 5 hàng.\nLấy cả hai thẻ đứng riêng là 8 và 4. Ở mỗi hàng đôi, em chỉ lấy thẻ bên trái. Đó là 1, 2 và 3. Em đã lấy 5 thẻ mà vẫn chưa có hai thẻ cộng lại bằng 8.\nTrên bàn chỉ còn 7, 6 và 5. Lấy 7 thì ghép với 1, lấy 6 thì ghép với 2, lấy 5 thì ghép với 3.\nDù em chọn theo thứ tự nào, nếu lấy 6 thẻ trong 5 hàng, phải có một hàng bị lấy cả hai thẻ. Hai thẻ ấy có tổng bằng 8. Vậy 5 thẻ có thể chưa đủ, còn 6 thẻ thì luôn đủ.',
-    example: 'Có 5 thẻ ghi các số 1, 2, 3, 4, 5. Em lấy các thẻ khác nhau. Phải lấy ít nhất mấy thẻ để chắc chắn có hai thẻ cộng lại bằng 5?\nGhép 1 với 4 và 2 với 3. Thẻ 5 đứng riêng vì không có thẻ 0. Hai hàng đôi và một hàng đơn có đủ 5 thẻ.\nEm có thể lấy 1, 2 và 5 mà chưa được cặp nào. Lấy 4 thẻ trong 3 hàng thì một hàng phải được lấy cả đôi. Vậy cần 4 thẻ.',
-    trap: 'Đầu tiên, xếp thẻ thành hàng. Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được nằm riêng một hàng. Chưa lấy thẻ nào ở bước này. Đếm lại xem đã xếp đủ mọi thẻ chưa.\nBây giờ, lấy thẻ đầu tiên của từng hàng. Hàng có một thẻ cũng lấy thẻ đó. Hàng có hai thẻ thì lấy một, để lại một. Không bỏ qua hàng nào. Ghi hai dòng “đã lấy” và “còn lại”.\nSố thẻ nhiều nhất mà chưa được đôi nào chính là số hàng. Em cộng số hàng đơn với số hàng đôi. Em cũng có thể lấy tổng số thẻ trừ đi số thẻ còn lại trên bàn để kiểm tra.\nNếu còn thẻ, mỗi thẻ còn lại đều có bạn ghép ở dòng “đã lấy”. Em lấy thêm bất kỳ thẻ nào cũng sẽ được một đôi. Nếu không có hàng đôi thì không còn thẻ để lấy và không thể đạt yêu cầu.',
+    title: 'Ghép thẻ có tổng bằng 8',
+    body: 'Có 8 thẻ ghi các số từ 1 đến 8, mỗi số một thẻ. Lấy ít nhất mấy thẻ để chắc chắn có hai thẻ cộng lại bằng 8?\nXếp các đôi (1, 7), (2, 6), (3, 5). Thẻ 8 thiếu thẻ 0. Thẻ 4 thiếu thẻ 4 thứ hai. Vậy có 3 hàng đôi và 2 hàng đơn.\nLấy mỗi hàng một thẻ, chẳng hạn 1, 2, 3, 8, 4, thì 5 thẻ vẫn chưa có đôi. Lấy 6 thẻ trong 5 hàng thì phải có một hàng bị lấy cả đôi.',
+    example: 'Có 5 thẻ ghi 1, 2, 3, 4, 5. Lấy ít nhất mấy thẻ để chắc chắn có hai thẻ cộng lại bằng 5?\nGhép (1, 4) và (2, 3). Thẻ 5 đứng riêng.\nLấy 1, 2, 5 vẫn chưa có đôi. Lấy 4 thẻ trong 3 hàng thì chắc chắn có một đôi.',
+    trap: 'Hai thẻ khác nhau có tổng đúng yêu cầu thì xếp chung một hàng. Mỗi thẻ không ghép được đứng riêng một hàng. Sau đó em lấy đúng một thẻ từ mỗi hàng. Nếu còn thẻ trên bàn, lấy thêm thẻ nào cũng ghép được với một thẻ trong tay. Nếu mọi thẻ đều đứng riêng thì không có đôi nào đạt yêu cầu.',
    },
    {
-    title: 'Có số dư lớn hơn 1 thì cộng bao nhiêu?',
-    body: 'Đem cả 11 viên kẹo chia cho 3 bạn, có thể chia không đều. Nếu mỗi bạn nhận nhiều nhất 3 viên thì chỉ chia được 9 viên. Vì thế phải có bạn nhận ít nhất 4 viên.\nCó thể chia thành 4, 4 và 3 viên. Vì thế không thể đảm bảo có bạn nhận tới 5 viên. Cũng có thể chia thành 6, 3 và 2 viên. Khi đó không ai nhận đúng 4 viên. “Ít nhất 4” nghĩa là 4 hoặc nhiều hơn.\nKhi xếp N vật vào k nhóm, với k là số nguyên dương, hãy chia N cho k. Gọi kết quả chia lấy phần nguyên là thương. Nếu chia hết, ít nhất một nhóm có số vật bằng hoặc lớn hơn thương. Nếu còn dư, ít nhất một nhóm có số vật bằng hoặc lớn hơn thương cộng 1.',
-    example: 'Lớp có 38 bạn. Có thể mỗi tháng chỉ có nhiều nhất 3 bạn sinh nhật không?\n12 tháng, mỗi tháng nhiều nhất 3 bạn thì chỉ được 36 bạn. Hai bạn còn lại có thể sinh vào hai tháng khác nhau.\nVậy chắc chắn có tháng có ít nhất 4 bạn sinh nhật. Có thể có 2 tháng mỗi tháng 4 bạn, còn 10 tháng mỗi tháng 3 bạn.',
-    trap: 'Khi chia có dư, đừng cộng cả số dư vào thương. Những bạn còn lại có thể thuộc các tháng khác nhau. Nếu chia hết, chẳng hạn 36 bạn trong 12 tháng, mỗi tháng có thể có đúng 3 bạn.',
+    title: 'Chia 11 viên kẹo cho 3 bạn',
+    body: 'Chia hết 11 viên kẹo cho 3 bạn, có thể chia không đều. Nếu mỗi bạn nhận nhiều nhất 3 viên thì chỉ chia được 9 viên. Vậy phải có bạn nhận ít nhất 4 viên.\nChia 4, 4, 3 là vừa hết, nên chưa chắc có ai được 5 viên.',
+    example: 'Lớp có 38 bạn. Có thể tháng nào cũng chỉ có nhiều nhất 3 bạn sinh nhật không?\nMỗi tháng 3 bạn thì 12 tháng chỉ có 36 bạn. Vì thế có tháng có ít nhất 4 bạn sinh nhật.',
+    trap: '“Ít nhất 4” nghĩa là 4 hoặc nhiều hơn. Nếu chia 6, 3, 2 thì không ai nhận đúng 4 viên, nhưng có một bạn nhận tới 6 viên.',
    },
   ],
   lifeQuestions: [

@@ -1,3 +1,4 @@
+import {examScene,introScene,deepScenes} from '../dist/exam-reading.js';
 // Run with node content/first_read_questions.mjs OUTPUT_DIR. The input file is
 // deliberately independent of the scoring keys, review copy and hint panels.
 import assert from 'node:assert/strict';
@@ -56,7 +57,7 @@ function visibleFigure(q){
 function record(bank,q,grade=q.grade??4,id=q.id){
   const {text}=promptParts(q);
   const pic=visibleFigure(q);
-  const body=[q.passage,text,q.listeningOnly&&'Nghe: '+questionAudio(q),pic&&'Hình: '+pic,
+  const body=[q.passage,examScene(q,text),text,q.listeningOnly&&'Nghe: '+questionAudio(q),pic&&'Hình: '+pic,
     q.options?.length?'Các lựa chọn: '+q.options.join(' | '):'',q.labels?.length?'Ô trả lời: '+q.labels.join(' | '):''].filter(Boolean).join('\n');
   assert.ok(!q.listeningOnly||questionAudio(q),id);
   if(!q.listeningOnly && q.listen)assert.ok(!body.includes('\nNghe: '),id);
@@ -68,12 +69,12 @@ for(const q of Object.values(englishTests).flat())bank[q.id]=q;
 for(const install of [installReasoning,installIntlExams,installSchoolExams,installSchoolExams910,installG6TermExams,installUniExams,installOlympiaPacks])install(bank,{});
 for(const q of Object.values(bank))record('bank',q);
 for(const [unit,items] of Object.entries(questions))for(const [mode,list] of Object.entries(items)){
-  for(const q of list)add('intro',unit+'/'+mode+'/'+q.id,4,[q.passage,q.prompt,q.options.join(' | ')].filter(Boolean).join('\n'),{answers:[q.options[q.answer]],solution:q.explanation});
+  for(const q of list)add('intro',unit+'/'+mode+'/'+q.id,4,[q.passage,introScene(q),q.prompt,q.options.join(' | ')].filter(Boolean).join('\n'),{answers:[q.options[q.answer]],solution:q.explanation});
 }
 for(const q of Object.values(practice))record('year',q,4);
 for(const q of deepQuestions){
   if(q.image)assert.ok(q.imageAlt?.trim(),`Missing diagram description for deep question ${q.n}`);
-  const body=[q.q,q.image&&'Hình: '+q.imageAlt].filter(Boolean).join('\n');
+  const body=[deepScenes[q.n],q.q,q.image&&'Hình: '+q.imageAlt].filter(Boolean).join('\n');
   add('deep',String(q.n),4,body,{solution:q.answer,rubric:q.rubric});
 }
 // The legacy mission lookup intentionally exposes only chapter 1 of each grade.

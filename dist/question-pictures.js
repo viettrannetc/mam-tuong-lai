@@ -245,13 +245,12 @@ export function checkPicture(id){
  if(id==='G01T04')return drawing('Đĩa mới có 10 quả nho. Chưa lấy quả nào.',range(10).map(i=>`<circle cx="${20+i*30}" cy="25" r="11" fill="#8ec884"/>`).join(''),50);
  if(id==='G01T03')return drawing('Bảy chấm xanh và hai chấm vàng.',range(9).map(i=>`<circle cx="${19+i*32+(i>=7?13:0)}" cy="25" r="11" fill="${i>=7?'#ffcf60':'#207452'}"/>`).join(''),50);
  if(id==='LOG-6-3')return marbleDraw()+`<div class="draw-practice">
-  <p>Trong hộp chỉ còn bi đỏ và bi xanh. Em thắng ngay khi có 4 viên đỏ hoặc 4 viên xanh. Chỉ cần đủ một màu.</p>
-  <p>Thử màu của viên tiếp theo. Mỗi lần thử đều bắt đầu lại với 3 đỏ và 3 xanh.</p>
+  <p>Thử thêm một viên. Mỗi lần em bắt đầu lại từ 3 đỏ và 3 xanh.</p>
   <div class="tray-controls"><button type="button" data-marble="đỏ" aria-pressed="false">Thử thêm 1 viên đỏ</button>
    <button type="button" data-marble="xanh" aria-pressed="false">Thử thêm 1 viên xanh</button>
    <button type="button" data-draw-reset disabled>Xếp lại</button></div>
   <p role="status" data-draw-question></p>
-  <p data-draw-why hidden>Luật chơi là chỉ cần một màu đạt 4 viên thì em thắng. Đỏ hay xanh đều được. Em có 3 viên đỏ và 3 viên xanh. Trong hộp chỉ có bi đỏ và bi xanh. Em bốc thêm đúng 1 viên. Em có chắc thắng không? Hãy kể cả hai trường hợp để giải thích.</p>
+  <p data-draw-why hidden>Đỏ hay xanh đều được. Vì sao bốc thêm một viên từ 3 đỏ và 3 xanh thì em chắc chắn có 4 viên cùng màu?</p>
   <p data-draw-total hidden>Em đã bốc 6 viên. Em bốc thêm đúng 1 viên rồi dừng. Em đã bốc tất cả bao nhiêu viên?</p>
  </div>`;
  return '';

@@ -29,6 +29,7 @@ READ = r'''async ({grade,reader})=>{
   if(location.hash!=='#'+route){const changed=new Promise(ok=>window.addEventListener('hashchange',ok,{once:true}));location.hash=route;await changed;}
   const fail=msg=>{throw Error(id+' '+msg)}, guide=document.querySelector('[data-guide]');
   if(guide?.dataset.guide!==id)fail('wrong overview');
+  const more=guide.closest('[data-more-examples]');if(!more||more.open)fail('examples must start closed');more.open=true;
   const get=s=>guide.querySelector(s), text=s=>get(s).innerText.trim();
   const snapshot=JSON.stringify(localStorage), zoom=get('.figure-zoom');
   const img=get('img');if(img) await img.decode();
@@ -200,6 +201,7 @@ def main():
                     rows.extend(page.evaluate(READ,dict(reader=name,grade=grade)))
                     print(name,grade,len(rows),flush=True)
                 page.goto(f'http://127.0.0.1:{server.server_port}/#reasoning/6/1')
+                page.locator('[data-more-examples] > summary').click()
                 page.locator('[data-guide="LOG-6-1"]').screenshot(path=out/f'{name}.png')
                 page.locator('.figure-zoom').click()
                 page.keyboard.press('Escape')

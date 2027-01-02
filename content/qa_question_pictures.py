@@ -57,6 +57,7 @@ READ = r"""async () => {
   check(!$('.explain-box[open]'),'spoiler');const card=document.querySelectorAll('.result-card')[q.mathBankExam?slot-1:0];card.querySelector('.explain-box summary').click();measure('.explain-box[open] .explain-steps .math-sketch');reviewed++;
   if(q.id==='LOG-6-0-4'){
    check($('.result-card.is-wrong')&&document.querySelectorAll('.explain-steps .stamp').length===16,'wrong correction');
+   card.querySelector('[data-review-toggle]')?.click();
    check($('.explain-steps .theory-prose').innerText.includes('1 + 15 = 16'),'lost position');
   }
  }
